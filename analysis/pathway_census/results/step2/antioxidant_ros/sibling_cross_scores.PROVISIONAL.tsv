@@ -1,0 +1,137 @@
+group	hmm_step	hmm_min_score	ref_of_step	accession	score_on_hmm	at_or_above_min
+cuzn_fold	sod_cuzn	242.7	sod_cu_only	D4B5D4	no hit E<=10	no
+cuzn_fold	sod_cuzn	242.7	sod_cu_only	Q5ACV9	31.1	no
+cuzn_fold	sod_cuzn	242.7	sod_cu_only	Q5AD05	36.7	no
+cuzn_fold	sod_cuzn	242.7	sod_cu_only	Q5AD07	41.8	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	J9VLJ9	35.7	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	O59924	27.5	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	P00445	32.0	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	P07509	26.5	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	P28758	43.4	no
+cuzn_fold	sod_cu_only	66.9	sod_cuzn	Q9Y8D9	30.1	no
+catalase_core	cat_small	519.0	cat_large_l1	P55305	453.8	no
+catalase_core	cat_small	519.0	cat_large_l1	P78574	446.9	no
+catalase_core	cat_small	519.0	cat_large_l1	Q9C168	452.9	no
+catalase_core	cat_small	519.0	cat_large_l2	P78619	434.4	no
+catalase_core	cat_small	519.0	cat_large_l2	Q877A8	435.5	no
+catalase_core	cat_small	519.0	cat_large_l2	Q92405	424.9	no
+catalase_core	cat_small	519.0	cat_large_l2	Q9C169	436.7	no
+catalase_core	cat_small	519.0	cat_large_l2	Q9Y7C2	426.5	no
+catalase_core	cat_large_l1	1180.7	cat_small	O13289	359.9	no
+catalase_core	cat_large_l1	1180.7	cat_small	P06115	321.8	no
+catalase_core	cat_large_l1	1180.7	cat_small	P07820	354.9	no
+catalase_core	cat_large_l1	1180.7	cat_small	P15202	330.8	no
+catalase_core	cat_large_l1	1180.7	cat_small	P55304	336.4	no
+catalase_core	cat_large_l1	1180.7	cat_small	P55306	384.6	no
+catalase_core	cat_large_l1	1180.7	cat_small	Q7S8G4	354.3	no
+catalase_core	cat_large_l1	1180.7	cat_small	Q9HDP7	368.3	no
+catalase_core	cat_large_l1	1180.7	cat_large_l2	P78619	545.1	no
+catalase_core	cat_large_l1	1180.7	cat_large_l2	Q877A8	561.9	no
+catalase_core	cat_large_l1	1180.7	cat_large_l2	Q92405	559.8	no
+catalase_core	cat_large_l1	1180.7	cat_large_l2	Q9C169	577.4	no
+catalase_core	cat_large_l1	1180.7	cat_large_l2	Q9Y7C2	579.5	no
+catalase_core	cat_large_l2	1150.0	cat_small	O13289	361.8	no
+catalase_core	cat_large_l2	1150.0	cat_small	P06115	275.0	no
+catalase_core	cat_large_l2	1150.0	cat_small	P07820	359.2	no
+catalase_core	cat_large_l2	1150.0	cat_small	P15202	327.6	no
+catalase_core	cat_large_l2	1150.0	cat_small	P55304	323.5	no
+catalase_core	cat_large_l2	1150.0	cat_small	P55306	388.2	no
+catalase_core	cat_large_l2	1150.0	cat_small	Q7S8G4	326.3	no
+catalase_core	cat_large_l2	1150.0	cat_small	Q9HDP7	374.0	no
+catalase_core	cat_large_l2	1150.0	cat_large_l1	P55305	580.5	no
+catalase_core	cat_large_l2	1150.0	cat_large_l1	P78574	586.5	no
+catalase_core	cat_large_l2	1150.0	cat_large_l1	Q9C168	609.7	no
+peroxiredoxin	prx_typical_2cys	306.2	prx_1cys	P34227	86.9	no
+peroxiredoxin	prx_typical_2cys	306.2	prx_1cys	Q4WPA3	93.4	no
+peroxiredoxin	prx_typical_2cys	306.2	prx_q	O94561	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx_q	P40553	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	G0S1P8	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	O14313	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	O43099	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	P14292	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	P38013	no hit E<=10	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	P56577	11.8	no
+peroxiredoxin	prx_typical_2cys	306.2	prx5	Q5ASN8	no hit E<=10	no
+peroxiredoxin	prx_1cys	283.5	prx_typical_2cys	A0A5C1DUY5	79.8	no
+peroxiredoxin	prx_1cys	283.5	prx_typical_2cys	O74887	93.9	no
+peroxiredoxin	prx_1cys	283.5	prx_typical_2cys	P34760	79.5	no
+peroxiredoxin	prx_1cys	283.5	prx_typical_2cys	Q04120	74.3	no
+peroxiredoxin	prx_1cys	283.5	prx_typical_2cys	Q9Y7F0	79.7	no
+peroxiredoxin	prx_1cys	283.5	prx_q	O94561	19.0	no
+peroxiredoxin	prx_1cys	283.5	prx_q	P40553	16.5	no
+peroxiredoxin	prx_1cys	283.5	prx5	G0S1P8	no hit E<=10	no
+peroxiredoxin	prx_1cys	283.5	prx5	O14313	12.0	no
+peroxiredoxin	prx_1cys	283.5	prx5	O43099	14.6	no
+peroxiredoxin	prx_1cys	283.5	prx5	P14292	no hit E<=10	no
+peroxiredoxin	prx_1cys	283.5	prx5	P38013	no hit E<=10	no
+peroxiredoxin	prx_1cys	283.5	prx5	P56577	no hit E<=10	no
+peroxiredoxin	prx_1cys	283.5	prx5	Q5ASN8	16.5	no
+peroxiredoxin	prx_q	143.2	prx_typical_2cys	A0A5C1DUY5	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx_typical_2cys	O74887	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx_typical_2cys	P34760	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx_typical_2cys	Q04120	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx_typical_2cys	Q9Y7F0	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx_1cys	P34227	13.7	no
+peroxiredoxin	prx_q	143.2	prx_1cys	Q4WPA3	19.4	no
+peroxiredoxin	prx_q	143.2	prx5	G0S1P8	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx5	O14313	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx5	O43099	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx5	P14292	18.0	no
+peroxiredoxin	prx_q	143.2	prx5	P38013	13.9	no
+peroxiredoxin	prx_q	143.2	prx5	P56577	no hit E<=10	no
+peroxiredoxin	prx_q	143.2	prx5	Q5ASN8	no hit E<=10	no
+peroxiredoxin	prx5	108.6	prx_typical_2cys	A0A5C1DUY5	26.6	no
+peroxiredoxin	prx5	108.6	prx_typical_2cys	O74887	no hit E<=10	no
+peroxiredoxin	prx5	108.6	prx_typical_2cys	P34760	23.0	no
+peroxiredoxin	prx5	108.6	prx_typical_2cys	Q04120	21.5	no
+peroxiredoxin	prx5	108.6	prx_typical_2cys	Q9Y7F0	25.4	no
+peroxiredoxin	prx5	108.6	prx_1cys	P34227	17.9	no
+peroxiredoxin	prx5	108.6	prx_1cys	Q4WPA3	28.3	no
+peroxiredoxin	prx5	108.6	prx_q	O94561	24.2	no
+peroxiredoxin	prx5	108.6	prx_q	P40553	11.9	no
+nox	nox_a	1035.7	nox_b	F8WSD7	383.2	no
+nox	nox_a	1035.7	nox_b	G2XIE8	383.1	no
+nox	nox_a	1035.7	nox_b	V5IKM9	389.0	no
+nox	nox_b	1022.1	nox_a	B0BES1	387.9	no
+nox	nox_b	1022.1	nox_a	G2X9I0	391.6	no
+nox	nox_b	1022.1	nox_a	Q7RW00	373.9	no
+nox	nox_b	1022.1	nox_a	Q8J0N4	383.8	no
+extra_katg_ccp	katg	1184.5	ccp	A4QVH4	61.8	no
+extra_katg_ccp	katg	1184.5	ccp	P00431	39.2	no
+extra_katg_ccp	katg	1184.5	ccp	P0C0V3	59.8	no
+extra_katg_ccp	katg	1184.5	ccp	Q4PBY6	51.7	no
+extra_katg_ccp	katg	1184.5	ccp	Q5AEN1	41.8	no
+extra_katg_ccp	katg	1184.5	ccp	Q6URB0	45.9	no
+extra_katg_ccp	katg	1184.5	ccp	Q7SDV9	59.9	no
+extra_katg_ccp	ccp	406.2	katg	A4QUT2	70.2	no
+extra_katg_ccp	ccp	406.2	katg	A4R5S9	68.2	no
+extra_katg_ccp	ccp	406.2	katg	Q4P914	61.9	no
+extra_katg_ccp	ccp	406.2	katg	Q7Z7W6	59.4	no
+extra_katg_ccp	ccp	406.2	katg	Q8NJN2	67.0	no
+extra_katg_ccp	ccp	406.2	katg	Q8X182	63.8	no
+extra_katg_ccp	ccp	406.2	katg	Q96VT4	59.7	no
+extra_trr_glr	trr	552.1	glr	P41921	no hit E<=10	no
+extra_trr_glr	trr	552.1	glr	P78965	21.3	no
+extra_trr_glr	trr	552.1	glr	Q6BPI1	no hit E<=10	no
+extra_trr_glr	trr	552.1	glr	Q6C5H4	no hit E<=10	no
+extra_trr_glr	trr	552.1	glr	Q873E8	31.6	no
+extra_trr_glr	glr	685.0	trr	P29509	22.1	no
+extra_trr_glr	glr	685.0	trr	P38816	17.6	no
+extra_trr_glr	glr	685.0	trr	P43496	24.8	no
+extra_trr_glr	glr	685.0	trr	P51978	23.2	no
+extra_trr_glr	glr	685.0	trr	Q6HA24	21.6	no
+extra_trr_glr	glr	685.0	trr	Q7Z7S3	22.4	no
+extra_trr_glr	glr	685.0	trr	Q92375	22.6	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	O74790	25.3	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	P32642	15.9	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q02784	38.0	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q03835	15.3	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q4X024	15.5	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q6YFE4	44.1	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q9HDW8	43.0	no
+extra_grx	grx_dithiol	110.2	grx_monothiol	Q9Y7N3	54.4	no
+extra_grx	grx_monothiol	22.2	grx_dithiol	B7ZFT1	60.6	yes
+extra_grx	grx_monothiol	22.2	grx_dithiol	O36032	33.5	yes
+extra_grx	grx_monothiol	22.2	grx_dithiol	P17695	40.9	yes
+extra_grx	grx_monothiol	22.2	grx_dithiol	P25373	44.3	yes
+extra_grx	grx_monothiol	22.2	grx_dithiol	Q9UTI2	37.1	yes
