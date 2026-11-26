@@ -8,15 +8,21 @@
 # Reference checks: refs/manganese_nickel_cobalt/provenance.tsv, refs/manganese_nickel_cobalt/decoys/provenance.tsv, refs/manganese_nickel_cobalt/UNVERIFIED.md.
 # Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
 #
-# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a
-# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,
-# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read
-# to set the flag. It never means a person reviewed it.
-# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,
-# and the accession is not a reference of the same step. A decoy pmid is always null.
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
 #
 # Field notes:
-# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: refs/manganese_nickel_cobalt/parked/.
 # - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
 #   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
 # - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
@@ -31,8 +37,8 @@ id: manganese_nickel_cobalt
 verified: false
 routes:
   - id: manganese_transport
-    name: "manganese uptake and Golgi / vacuolar sequestration (Smf, Pmr1, Gdt1)"
-    step_ids: [nramp_smf, pmr1_p2a_atpase, gdt1]
+    name: "manganese and general divalent metal uptake (Smf); the Golgi transporters Pmr1 and Gdt1 are parked"
+    step_ids: [nramp_smf]
     note: "Not a chain. Vacuolar manganese import by Ccc1 is step vit_ccc1 of pathway siderophore_iron."
   - id: nickel_uptake
     name: "high-affinity nickel uptake (Nic1)"
@@ -48,22 +54,26 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SMF1"
         pmid: "12923174"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38778
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SMF2"
         pmid: "12923174"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12078
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SMF3"
         pmid: "10930410"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10177
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pdt1"
         pmid: "14723709"
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01566]
     copy_expect: multi
     role: catalytic
@@ -71,88 +81,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "General divalent metal transport; cadmium and cobalt enter through this family in yeast (cobalt: GO:0006824 on Smf2). Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 2 assay, 2 function_exp; 4 of 4 references are fungal. Cut: no cut. Tree placement needed: no. Risks: No decoy found (PF01566). All four references are Ascomycota yeasts. Smf3 is an iron transporter (UniProt), so the family is not one metal. Gene names: SMF1 (Saccharomyces cerevisiae); SMF2 (Saccharomyces cerevisiae); SMF3 (Saccharomyces cerevisiae); pdt1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
-
-  - id: pmr1_p2a_atpase
-    name: "Golgi calcium / manganese P2A-type ATPase (Pmr1 of Saccharomyces cerevisiae)"
-    ec: "7.2.2.10"
-    route: manganese_transport
-    refs:
-      - accession: P13586
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "PMR1"
-        pmid: null
-        verified: false
-      - accession: O59868
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "pmr1"
-        pmid: "14723709"
-        verified: true
-      - accession: O43108
-        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
-        gene_name: "PMR1"
-        pmid: null
-        verified: false
-      - accession: Q4WHC8
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "pmrA"
-        pmid: "20097742"
-        verified: true
-    decoys:
-      - accession: P38929
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "PMC1"
-        pmid: null
-        verified: true
-      - accession: P38995
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CCC2"
-        pmid: null
-        verified: true
-      - accession: P05030
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "PMA1"
-        pmid: null
-        verified: true
-      - accession: P13587
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "ENA1"
-        pmid: null
-        verified: true
-    domains_any: [PF00122, PF00689, PF00690, PF13246]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Manganese detoxification through the secretory pathway. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 function_exp, 1 mutant; 4 of 4 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: P-type ATPase superfamily; the primary substrate in the UniProt name is calcium. Kept because the owner named Pmr1 and the entries carry manganese transport GO terms. Gene names: PMR1 (Saccharomyces cerevisiae); pmr1 (Schizosaccharomyces pombe); PMR1 (Yarrowia lipolytica); pmrA (Aspergillus fumigatus). A gene name is valid only with its organism."
-
-  - id: gdt1
-    name: "Golgi divalent cation / proton antiporter (Gdt1 of Saccharomyces cerevisiae)"
-    ec: null
-    route: manganese_transport
-    refs:
-      - accession: P38301
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GDT1"
-        pmid: "36963491"
-        verified: true
-      - accession: Q10320
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "SPAC17G8.08c"
-        pmid: null
-        verified: false
-      - accession: Q9P7Q0
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "SPAC186.05c"
-        pmid: null
-        verified: false
-    domains_any: [PF01169]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Calcium and manganese; weak metal-specific evidence. Evidence (UniProt evidence codes of the 3 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 assay; 3 of 3 references are fungal. Cut: no cut. Tree placement needed: no. Risks: No decoy found (PF01169). The two Schizosaccharomyces pombe references are named GDT1-like by UniProt (annotation only). Gene names: GDT1 (Saccharomyces cerevisiae); SPAC17G8.08c (Schizosaccharomyces pombe); SPAC186.05c (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: nicot_nic1
     name: "high-affinity nickel transporter of the NiCoT family (Nic1 of Schizosaccharomyces pombe and of Cryptococcus neoformans)"
@@ -163,18 +91,21 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "nic1"
         pmid: "10748059"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J9VKM7
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "NIC1"
         pmid: "23653445"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P76425
         species: "Escherichia coli (strain K12)"
         gene_name: "rcnA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03824]
     copy_expect: single
     role: catalytic

@@ -8,15 +8,21 @@
 # Reference checks: refs/siderophore_iron/provenance.tsv, refs/siderophore_iron/decoys/provenance.tsv, refs/siderophore_iron/UNVERIFIED.md.
 # Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
 #
-# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a
-# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,
-# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read
-# to set the flag. It never means a person reviewed it.
-# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,
-# and the accession is not a reference of the same step. A decoy pmid is always null.
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
 #
 # Field notes:
-# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: refs/siderophore_iron/parked_enterobactin/, refs/siderophore_iron/parked/.
 # - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
 #   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
 # - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
@@ -46,10 +52,6 @@ routes:
     name: "rhizoferrin, a carboxylate siderophore made without NRPS (Rhizopus delemar rfs)"
     step_ids: [nis_rhizoferrin_synthetase]
     note: "Module of one step. Shown in Rhizopus delemar (PMID 28610916)."
-  - id: catecholate_enterobactin_hgt
-    name: "enterobactin, a catecholate siderophore (bacterial operon in Wickerhamiella / Starmerella yeasts)"
-    step_ids: [entc_isochorismate_synthase, entb_isochorismatase, enta_dehydrogenase, ente_dhb_amp_ligase, entf_nrps]
-    note: "Module. PMID 30799038 (abstract read) reports the horizontal transfer of a siderophore biosynthesis operon from relatives of Escherichia coli into a group of budding yeasts. The abstract does not list the genes. The five steps are the Escherichia coli enterobactin enzymes of UniProt. UNVERIFIED: which of them the yeasts carry (full text not obtained). The references are bacterial and are never fungal evidence."
   - id: siderophore_uptake
     name: "siderophore-iron transporters (SIT / ARN / MirB family)"
     step_ids: [sit_transporter]
@@ -66,10 +68,6 @@ routes:
     name: "vacuolar iron import (Ccc1) and ferritin"
     step_ids: [vit_ccc1, ferritin]
     note: "Not a chain: two storage systems."
-  - id: iron_regulation
-    name: "iron regulators (SreA / Fep1 GATA repressor, HapX / Php4, Aft1 / Aft2)"
-    step_ids: [sre_gata_repressor, hapx, aft]
-    note: "Not a chain: regulator types. role: auxiliary."
 steps:
   - id: orn_n5_monooxygenase
     name: "L-ornithine N5-monooxygenase (SidA of Aspergillus fumigatus, Sid1 of Ustilago maydis)"
@@ -80,68 +78,81 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidA"
         pmid: "20614882"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: G5EB76
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "sidA"
         pmid: "12828635"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P56584
         species: "Mycosarcoma maydis"
         gene_name: "SID1"
         pmid: "8430103"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9P7T0
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sib2"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: I1RN13
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "SID1"
         pmid: "20507510"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: M2PP75
         species: "Ceriporiopsis subvermispora (strain B)"
         gene_name: "SMO1"
         pmid: "28842536"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: B2KWI1
         species: "Ajellomyces capsulatus"
         gene_name: "SID1"
         pmid: "18404210"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A8NF99
         species: "Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)"
         gene_name: "cpf2"
         pmid: "31496254"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P11295
         species: "Escherichia coli"
         gene_name: "iucD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P9WKF7
         species: "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)"
         gene_name: "mbtG"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0DXB2
         species: "Acinetobacter baumannii (strain ATCC 17978 / DSM 105126 / CIP 53.77 / LMG 1025 / NCDC KC755 / 5377)"
         gene_name: "fbsI"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38866
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FMO1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P31513
         species: "Homo sapiens"
         gene_name: "FMO3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13434]
     copy_expect: single
     role: catalytic
@@ -159,33 +170,39 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidI"
         pmid: "22106303"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J5JLF2
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "SIDI"
         pmid: "39109629"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q01574
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ACS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q42524
         species: "Arabidopsis thaliana"
         gene_name: "4CL1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P30624
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FAA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P10378
         species: "Escherichia coli (strain K12)"
         gene_name: "entE"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00501, PF13193]
     copy_expect: single
     role: catalytic
@@ -203,23 +220,27 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidH"
         pmid: "22106303"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J4KLY0
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "SIDH"
         pmid: "39109629"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P30084
         species: "Homo sapiens"
         gene_name: "ECHS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q13825
         species: "Homo sapiens"
         gene_name: "AUH"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00378]
     copy_expect: single
     role: catalytic
@@ -237,58 +258,69 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidF"
         pmid: "17845073"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J4W0D1
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "SIDF"
         pmid: "39109629"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: W6Q804
         species: "Penicillium roqueforti (strain FM164)"
         gene_name: "copB"
         pmid: "40691645"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: B2KWI2
         species: "Ajellomyces capsulatus"
         gene_name: "SID3"
         pmid: "18404210"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4PEN1
         species: "Mycosarcoma maydis"
         gene_name: "fer5"
         pmid: "20070524"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WJX7
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidL"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J4VSL0
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "SIDL"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q47317
         species: "Escherichia coli"
         gene_name: "iucB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P9WK15
         species: "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)"
         gene_name: "mbtK"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A084API4
         species: "Stachybotrys chartarum (strain CBS 109288 / IBT 7711)"
         gene_name: "SAT14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P19650
         species: "Klebsiella pneumoniae"
         gene_name: "aacA4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13523]
     copy_expect: single
     role: catalytic
@@ -306,38 +338,45 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidL"
         pmid: "21622789"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J4VSL0
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "SIDL"
         pmid: "39109629"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WF55
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidF"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: W6Q804
         species: "Penicillium roqueforti (strain FM164)"
         gene_name: "copB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q47317
         species: "Escherichia coli"
         gene_name: "iucB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P9WK15
         species: "Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)"
         gene_name: "mbtK"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A084API4
         species: "Stachybotrys chartarum (strain CBS 109288 / IBT 7711)"
         gene_name: "SAT14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13523]
     copy_expect: single
     role: catalytic
@@ -355,18 +394,21 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sidG"
         pmid: "17845073"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P13857
         species: "Escherichia coli (strain K12)"
         gene_name: "rimL"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0A948
         species: "Escherichia coli (strain K12)"
         gene_name: "rimJ"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13302]
     copy_expect: single
     role: catalytic
@@ -384,90 +426,106 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS2"
         pmid: "17845073"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O43103
         species: "Mycosarcoma maydis"
         gene_name: "SID2"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q9P7T1
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sib1"
         pmid: "15689108"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: I1RN14
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "NPS2"
         pmid: "17601875"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5D6D7
         species: "Cochliobolus heterostrophus (strain C4 / ATCC 48331 / race T)"
         gene_name: "NPS2"
         pmid: "17601875"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4PEM9
         species: "Mycosarcoma maydis"
         gene_name: "fer3"
         pmid: "20070524"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q52US9
         species: "Omphalotus olearius"
         gene_name: "fso1"
         pmid: "16019163"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: K7NCX6
         species: "Epichloe festucae (strain E2368)"
         gene_name: "sidN"
         pmid: "23658520"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WF61
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P27742
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "acvA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P07702
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LYS2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q01886
         species: "Cochliobolus carbonum"
         gene_name: "HTS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WMJ7
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "gliP"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q00869
         species: "Fusarium equiseti"
         gene_name: "ESYN1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WF53
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A8NF97
         species: "Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)"
         gene_name: "cpf1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00501, PF00550, PF00668]
     copy_expect: single
     role: catalytic
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym. Evidence (UniProt evidence codes of the 8 references; no abstract read unless a PMID is named here): 1 annotation_only, 2 function_exp, 5 mutant; 8 of 8 references are fungal. Cut: PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.. Tree placement needed: yes. Risks: Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated. Gene names: NRPS2 (Aspergillus fumigatus); SID2 (Mycosarcoma maydis); sib1 (Schizosaccharomyces pombe); NPS2 (Gibberella zeae); NPS2 (Cochliobolus heterostrophus); fer3 (Mycosarcoma maydis); fso1 (Omphalotus olearius); sidN (Epichloe festucae). A gene name is valid only with its organism."
+    lineage_note: "The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym. Evidence (UniProt evidence codes of the 8 references; no abstract read unless a PMID is named here): 1 annotation_only, 2 function_exp, 5 mutant; 8 of 8 references are fungal. Cut: PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.. Tree placement needed: yes. Risks: Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated. Gene names: NRPS2 (Aspergillus fumigatus); SID2 (Mycosarcoma maydis); sib1 (Schizosaccharomyces pombe); NPS2 (Gibberella zeae); NPS2 (Cochliobolus heterostrophus); fer3 (Mycosarcoma maydis); fso1 (Omphalotus olearius); sidN (Epichloe festucae). A gene name is valid only with its organism."
 
   - id: nrps_fusarinine_type
     name: "fusarinine / coprogen-type siderophore NRPS (SidD of Aspergillus fumigatus, NPS6 of Cochliobolus heterostrophus)"
@@ -478,58 +536,69 @@ steps:
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS4"
         pmid: "17845073"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5D6D3
         species: "Cochliobolus heterostrophus (strain C4 / ATCC 48331 / race T)"
         gene_name: "NPS6"
         pmid: "15755917"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: I1RIV2
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "NPS6"
         pmid: "17056706"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q09MP4
         species: "Alternaria brassicicola"
         gene_name: "NPS6"
         pmid: "17056706"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WF61
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P27742
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "acvA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P07702
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LYS2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q01886
         species: "Cochliobolus carbonum"
         gene_name: "HTS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WMJ7
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "gliP"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WR82
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A8NF97
         species: "Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)"
         gene_name: "cpf1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00501, PF00550, PF00668]
     copy_expect: single
     role: catalytic
@@ -547,43 +616,51 @@ steps:
         species: "Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)"
         gene_name: "cpf1"
         pmid: "31496254"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A248AFK6
         species: "Ceriporiopsis subvermispora (strain B)"
         gene_name: "NPS2"
         pmid: "28842536"
         verified: true
+        uniprot_checked: true
     decoys:
       - accession: Q4WF61
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P07702
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LYS2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q01886
         species: "Cochliobolus carbonum"
         gene_name: "HTS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WMJ7
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "gliP"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WF53
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WR82
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00501, PF00550, PF00668]
     copy_expect: single
     role: catalytic
@@ -601,38 +678,45 @@ steps:
         species: "Rhizopus delemar (strain RA 99-880 / ATCC MYA-4621 / FGSC 9543 / NRRL 43880)"
         gene_name: "rfs"
         pmid: "28610916"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: A0A397HK89
         species: "Aspergillus thermomutatus"
         gene_name: "ankE"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q47316
         species: "Escherichia coli"
         gene_name: "iucA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q47318
         species: "Escherichia coli"
         gene_name: "iucC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q2G1M9
         species: "Staphylococcus aureus (strain NCTC 8325 / PS 47)"
         gene_name: "sbnE"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0DXD6
         species: "Shewanella sp. (strain MR-4)"
         gene_name: "pubC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q81RQ8
         species: "Bacillus anthracis"
         gene_name: "asbB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF04183, PF06276]
     copy_expect: single
     role: catalytic
@@ -640,156 +724,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "Carboxylate siderophore of Mucorales. The only reviewed fungal siderophore-making NIS entry in UniProt (2 reviewed fungal entries carry PF04183; the other is the decoy ankE). Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 function_exp; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single-reference step. The decoys are bacterial NIS enzymes for other siderophores; the target is bounded by the labelled leaves and is not an ortholog set. Bacterial contamination of an assembly gives hits to this family. Gene names: rfs (Rhizopus delemar). A gene name is valid only with its organism."
-
-  - id: entc_isochorismate_synthase
-    name: "isochorismate synthase of enterobactin biosynthesis (EntC of Escherichia coli)"
-    ec: "5.4.4.2"
-    route: catecholate_enterobactin_hgt
-    refs:
-      - accession: P0AEJ2
-        species: "Escherichia coli (strain K12)"
-        gene_name: "entC"
-        pmid: "2139795"
-        verified: true
-    decoys:
-      - accession: P38051
-        species: "Escherichia coli (strain K12)"
-        gene_name: "menF"
-        pmid: null
-        verified: true
-      - accession: P00899
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "TRP2"
-        pmid: null
-        verified: true
-      - accession: P37254
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "ABZ1"
-        pmid: null
-        verified: true
-    domains_any: [PF30495]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Bacterial reference only; never fungal evidence. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 assay; 0 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single bacterial reference. A hit can be bacterial contamination: the call needs the scaffold context. Fungal paralogues (TRP2, ABZ1) are decoys. Gene names: entC (Escherichia coli). A gene name is valid only with its organism."
-
-  - id: entb_isochorismatase
-    name: "isochorismatase and aryl carrier protein of enterobactin biosynthesis (EntB of Escherichia coli)"
-    ec: "6.3.2.14"
-    route: catecholate_enterobactin_hgt
-    refs:
-      - accession: P0ADI4
-        species: "Escherichia coli (strain K12)"
-        gene_name: "entB"
-        pmid: "2139796"
-        verified: true
-    decoys:
-      - accession: P53184
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "PNC1"
-        pmid: null
-        verified: true
-    domains_any: [PF00550, PF00857]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Bacterial reference only; never fungal evidence. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 assay; 0 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single bacterial reference, one decoy. Contamination risk as for entc. Gene names: entB (Escherichia coli). A gene name is valid only with its organism."
-
-  - id: enta_dehydrogenase
-    name: "2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase (EntA of Escherichia coli)"
-    ec: "1.3.1.28"
-    route: catecholate_enterobactin_hgt
-    refs:
-      - accession: P15047
-        species: "Escherichia coli (strain K12)"
-        gene_name: "entA"
-        pmid: "2144454"
-        verified: true
-    decoys:
-      - accession: P0AEK2
-        species: "Escherichia coli (strain K12)"
-        gene_name: "fabG"
-        pmid: null
-        verified: true
-    domains_any: [PF13561]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Bacterial reference only; never fungal evidence. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 assay; 0 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single bacterial reference in the short-chain dehydrogenase family, which is very large. Expected to be 'family present' only without the operon context. Gene names: entA (Escherichia coli). A gene name is valid only with its organism."
-
-  - id: ente_dhb_amp_ligase
-    name: "2,3-dihydroxybenzoate-AMP ligase (EntE of Escherichia coli)"
-    ec: "6.3.2.14"
-    route: catecholate_enterobactin_hgt
-    refs:
-      - accession: P10378
-        species: "Escherichia coli (strain K12)"
-        gene_name: "entE"
-        pmid: "2531000"
-        verified: true
-    decoys:
-      - accession: Q4WR83
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "sidI"
-        pmid: null
-        verified: true
-      - accession: Q01574
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "ACS1"
-        pmid: null
-        verified: true
-      - accession: Q42524
-        species: "Arabidopsis thaliana"
-        gene_name: "4CL1"
-        pmid: null
-        verified: true
-    domains_any: [PF00501, PF13193]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Bacterial reference only; never fungal evidence. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 assay; 0 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single bacterial reference in the adenylate-forming family (PF00501). Gene names: entE (Escherichia coli). A gene name is valid only with its organism."
-
-  - id: entf_nrps
-    name: "enterobactin synthase NRPS component (EntF of Escherichia coli)"
-    ec: "6.3.2.14"
-    route: catecholate_enterobactin_hgt
-    refs:
-      - accession: P11454
-        species: "Escherichia coli (strain K12)"
-        gene_name: "entF"
-        pmid: "216414"
-        verified: true
-    decoys:
-      - accession: Q4WF53
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "NRPS4"
-        pmid: null
-        verified: true
-      - accession: P07702
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "LYS2"
-        pmid: null
-        verified: true
-      - accession: Q4WMJ7
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "gliP"
-        pmid: null
-        verified: true
-    domains_any: [PF00501, PF00550, PF00668, PF00975]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Bacterial reference only; never fungal evidence. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 assay; 0 of 1 references are fungal. Cut: PROPOSED: adenylation domain, on the joint NRPS tree.. Tree placement needed: yes. Risks: Single bacterial reference. Contamination risk as for entc. Gene names: entF (Escherichia coli). A gene name is valid only with its organism."
 
   - id: sit_transporter
     name: "siderophore-iron transporter of the major facilitator superfamily (Arn1 and Sit1 of Saccharomyces cerevisiae, MirB of Aspergillus)"
@@ -800,88 +734,105 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ARN1"
         pmid: "12721368"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38724
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ARN2"
         pmid: "10744769"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P39980
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SIT1"
         pmid: "9884238"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q08299
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ENB1"
         pmid: "12196168"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q870L2
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "mirB"
         pmid: "12487628"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q8X1Z7
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "mirA"
         pmid: "12487628"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WF31
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "mirB"
         pmid: "36125294"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WGS5
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sit1"
         pmid: "26929401"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74395
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "str1"
         pmid: "12888492"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A1A654
         species: "Mycosarcoma maydis"
         gene_name: "fer7"
         pmid: "17138696"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P25596
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GEX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P36173
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GEX2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q92341
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "str3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P13090
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ATR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P50080
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AZR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P33335
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SGE1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q07824
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TPO1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF06609, PF07690]
     copy_expect: multi
     role: auxiliary
@@ -899,58 +850,69 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FRE1"
         pmid: "1431884"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P36033
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FRE2"
         pmid: "9153234"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q08905
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FRE3"
         pmid: "11120744"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q04800
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "frp1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q4WR75
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "freB"
         pmid: "21840411"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5A446
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CFL1"
         pmid: "25130162"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: G2X8Y4
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "FREB"
         pmid: "29177887"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: G2X9I0
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "NOXA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P04839
         species: "Homo sapiens"
         gene_name: "CYBB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9FIJ0
         species: "Arabidopsis thaliana"
         gene_name: "RBOHD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P53109
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AIM14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01794, PF08030]
     copy_expect: multi
     role: catalytic
@@ -968,75 +930,88 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FET3"
         pmid: "14623105"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P43561
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FET5"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q09920
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "fio1"
         pmid: "8995275"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P78591
         species: "Candida albicans"
         gene_name: "FET3"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: E9R598
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "fetC"
         pmid: "15504822"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4PIF8
         species: "Mycosarcoma maydis"
         gene_name: "fer1"
         pmid: "17138696"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: I1RMG9
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "FET3"
         pmid: "20507510"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WZB4
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "abr1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: E9RBR0
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "abr2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P06811
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "lacc"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: G2WRK6
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "LAC1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P37064
         species: "Cucurbita pepo var. melopepo"
         gene_name: "P37064_ascorbate_oxidase_Cpepo"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12737
         species: "Albifimbria verrucaria"
         gene_name: "Q12737_bilirubin_oxidase_Averr"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00394, PF07731, PF07732]
     copy_expect: multi
     role: catalytic
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "Touches the pigment topic at Abr1. Evidence (UniProt evidence codes of the 7 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 assay, 2 function_exp, 2 mutant; 7 of 7 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Multicopper oxidase family (PF00394, PF07731, PF07732) with laccases. Abr1 is Fet3-like and is a reference of melanin_dhn; the two pathways must use one joint tree or the same protein can be called in both. Gene names: FET3 (Saccharomyces cerevisiae); FET5 (Saccharomyces cerevisiae); fio1 (Schizosaccharomyces pombe); FET3 (Candida albicans); fetC (Aspergillus fumigatus); fer1 (Mycosarcoma maydis); FET3 (Gibberella zeae). A gene name is valid only with its organism."
+    lineage_note: "Touches the pigment topic at Abr1. Evidence (UniProt evidence codes of the 7 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 assay, 2 function_exp, 2 mutant; 7 of 7 references are fungal. Cut: no cut; place on the multicopper oxidase tree of the melanin census, reused with mco_abr1 and laccase_abr2 of pathway melanin_dhn (owner decision, 2026-11-26). The melanin calls may need a rerun on the joint tree for consistency; that is not done here. Tree placement needed: yes. Risks: Multicopper oxidase family (PF00394, PF07731, PF07732) with laccases. Abr1 is Fet3-like and is a reference of melanin_dhn; the two pathways must use one joint tree or the same protein can be called in both. Gene names: FET3 (Saccharomyces cerevisiae); FET5 (Saccharomyces cerevisiae); fio1 (Schizosaccharomyces pombe); FET3 (Candida albicans); fetC (Aspergillus fumigatus); fer1 (Mycosarcoma maydis); FET3 (Gibberella zeae). A gene name is valid only with its organism."
 
   - id: iron_permease_ftr1
     name: "high-affinity iron permease (Ftr1 of Saccharomyces cerevisiae, Fip1 of Schizosaccharomyces pombe)"
@@ -1048,36 +1023,43 @@ steps:
         gene_name: "FTR1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P38310
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FTH1"
         pmid: "10608875"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q09919
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "fip1"
         pmid: "8995275"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: E9QT42
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ftrA"
         pmid: "15504822"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A1A652
         species: "Mycosarcoma maydis"
         gene_name: "fer2"
         pmid: "17138696"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: I1BRD6
         species: "Rhizopus delemar (strain RA 99-880 / ATCC MYA-4621 / FGSC 9543 / NRRL 43880)"
         gene_name: "ftr1"
         pmid: "20545847"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: K7ND00
         species: "Epichloe festucae (strain E2368)"
         gene_name: "ftrA"
         pmid: null
         verified: false
+        uniprot_checked: false
     domains_any: [PF03239]
     copy_expect: multi
     role: catalytic
@@ -1096,11 +1078,13 @@ steps:
         gene_name: "FET4"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q9HFE1
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "fet4"
         pmid: "18203864"
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF04120]
     copy_expect: single
     role: catalytic
@@ -1118,17 +1102,20 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCC1"
         pmid: "11390404"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9P6J2
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pcl1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: D4B5N6
         species: "Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)"
         gene_name: "cccA"
         pmid: null
         verified: false
+        uniprot_checked: false
     domains_any: [PF01988]
     copy_expect: single
     role: catalytic
@@ -1146,33 +1133,39 @@ steps:
         species: "Homo sapiens"
         gene_name: "FTH1"
         pmid: "9003196"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P02792
         species: "Homo sapiens"
         gene_name: "FTL"
         pmid: "19923220"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A068SE08
         species: "Lichtheimia corymbifera JMRC:FSU:9682"
         gene_name: "LCOR_11038.1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: A0AAD5EBB0
         species: "Umbelopsis ramanniana AG"
         gene_name: "K450DRAFT_238793"
         pmid: null
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P0ABT2
         species: "Escherichia coli (strain K12)"
         gene_name: "dps"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P24931
         species: "Nitratidesulfovibrio vulgaris (strain ATCC 29579 / DSM 644 / CCUG 34227 / NCIMB 8303 / VKM B-1760 / Hildenborough)"
         gene_name: "rbr"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00210]
     copy_expect: single
     role: catalytic
@@ -1180,159 +1173,3 @@ steps:
     optional: true
     reactions: []
     lineage_note: "Expected lineage-restricted. ROS boundary: ferritin protects against Fenton chemistry; it is listed here because its function is iron storage. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 assay, 1 function_exp; 2 of 4 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: No reviewed fungal ferritin with a full sequence exists in UniProt: 0 reviewed fungal entries carry PF00210 (search 2026-11-26). The two fungal references are unreviewed (verified: false). The mycelial ferritin of Absidia spinosa is reported as a bacterioferritin (PMID 8706873, abstract read; UniProt Q10985 and Q10986 are fragments of 40 and 33 residues), so one profile may not cover both types. Gene names: FTH1 (Homo sapiens); FTL (Homo sapiens); LCOR_11038.1 (Lichtheimia corymbifera JMRC:FSU:9682); K450DRAFT_238793 (Umbelopsis ramanniana AG). A gene name is valid only with its organism."
-
-  - id: sre_gata_repressor
-    name: "iron-responsive GATA repressor (SreA of Aspergillus, Fep1 of Schizosaccharomyces pombe, Urbs1 of Ustilago maydis)"
-    ec: null
-    route: iron_regulation
-    refs:
-      - accession: Q4WV91
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "sreA"
-        pmid: "18721228"
-        verified: true
-      - accession: G5EB20
-        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
-        gene_name: "sreA"
-        pmid: "9988696"
-        verified: true
-      - accession: Q1K8E7
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "sre"
-        pmid: "9790585"
-        verified: true
-      - accession: P40349
-        species: "Mycosarcoma maydis"
-        gene_name: "URBS1"
-        pmid: null
-        verified: false
-      - accession: Q10134
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "fep1"
-        pmid: "11956219"
-        verified: true
-      - accession: Q5AP95
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "SFU1"
-        pmid: "15387822"
-        verified: true
-      - accession: B4XXY3
-        species: "Ajellomyces capsulatus"
-        gene_name: "SRE1"
-        pmid: "22117028"
-        verified: true
-    decoys:
-      - accession: P17429
-        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
-        gene_name: "areA"
-        pmid: null
-        verified: true
-      - accession: P19212
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "nit-2"
-        pmid: null
-        verified: true
-      - accession: Q01371
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "wc-1"
-        pmid: null
-        verified: true
-      - accession: P78714
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "wc-2"
-        pmid: null
-        verified: true
-      - accession: P42944
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GZF3"
-        pmid: null
-        verified: true
-      - accession: P18494
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GLN3"
-        pmid: null
-        verified: true
-    domains_any: [PF00320]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Regulator; role auxiliary. Evidence (UniProt evidence codes of the 7 references; no abstract read unless a PMID is named here): 1 annotation_only, 2 function_exp, 4 mutant; 7 of 7 references are fungal. Cut: PROPOSED: no cut; the census domain cut takes the GATA zinc-finger region. The iron-binding cysteine-rich region between the two zinc fingers is not a UniProt feature of every reference.. Tree placement needed: yes. Risks: The GATA zinc finger (PF00320) is about 35 residues and is shared by all GATA factors. Placement on so short a domain may not resolve the step; it may end as 'family present'. Gene names: sreA (Aspergillus fumigatus); sreA (Aspergillus nidulans); sre (Neurospora crassa); URBS1 (Mycosarcoma maydis); fep1 (Schizosaccharomyces pombe); SFU1 (Candida albicans); SRE1 (Ajellomyces capsulatus). A gene name is valid only with its organism."
-
-  - id: hapx
-    name: "bZIP iron regulator with the CCAAT-binding-complex interaction domain (HapX of Aspergillus, Php4 of Schizosaccharomyces pombe)"
-    ec: null
-    route: iron_regulation
-    refs:
-      - accession: Q4WER3
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "hapX"
-        pmid: "21062375"
-        verified: true
-      - accession: D4AQY2
-        species: "Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)"
-        gene_name: "hapX"
-        pmid: "26960149"
-        verified: true
-      - accession: G2X4E0
-        species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
-        gene_name: "HAPX"
-        pmid: "30185514"
-        verified: true
-      - accession: O14318
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "php4"
-        pmid: "16963626"
-        verified: true
-    decoys:
-      - accession: P14064
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "HAP4"
-        pmid: null
-        verified: true
-      - accession: Q08182
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "YAP7"
-        pmid: null
-        verified: true
-      - accession: P19880
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "YAP1"
-        pmid: null
-        verified: true
-    domains_any: [PF10297]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Regulator; role auxiliary. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 1 function_exp, 3 mutant; 4 of 4 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Short conserved regions and long disordered regions; a profile of the full protein is weak. Only 6 reviewed entries carry PF10297 (search 2026-11-26), and 2 of them are decoys. Gene names: hapX (Aspergillus fumigatus); hapX (Trichophyton mentagrophytes); HAPX (Verticillium dahliae); php4 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
-
-  - id: aft
-    name: "iron-regulated transcriptional activator (Aft1 and Aft2 of Saccharomyces cerevisiae)"
-    ec: null
-    route: iron_regulation
-    refs:
-      - accession: P22149
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "AFT1"
-        pmid: "26450372"
-        verified: true
-      - accession: Q08957
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "AFT2"
-        pmid: "11448968"
-        verified: true
-      - accession: Q59Z29
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "AFT2"
-        pmid: "23626810"
-        verified: true
-    domains_any: [PF08731]
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Regulator type of budding yeasts; the alternative to the SreA / HapX system. Presence of the type is the signal. Evidence (UniProt evidence codes of the 3 references; no abstract read unless a PMID is named here): 1 function_exp, 2 mutant; 3 of 3 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Only 3 reviewed entries carry PF08731 (search 2026-11-26); all are Saccharomycetes. No decoy. Gene names: AFT1 (Saccharomyces cerevisiae); AFT2 (Saccharomyces cerevisiae); AFT2 (Candida albicans). A gene name is valid only with its organism."

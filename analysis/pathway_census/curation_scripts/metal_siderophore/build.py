@@ -21,10 +21,13 @@ Rules (applied by this script, never by hand):
 - evidence_uniprot: assay (experimental code on a catalytic activity), mutant (experimental code on a
   disruption phenotype), function_exp (experimental code on the function text only), annotation_only.
   This is the evidence code of the record. No abstract was read to set it.
-- verified: true for a reference when the entry is reviewed, the gene name is a name of the record, the
-  evidence is not annotation_only, and the pmid exists in PubMed. It never means a person reviewed it.
-- verified: true for a decoy when the entry is reviewed, the gene name rule holds, and the accession is not
-  a reference of the same step. A decoy pmid is always null (no abstract was read for a decoy).
+- uniprot_checked: true for a reference (the machine rule) when the entry is reviewed, the gene name is a name
+  of the record, the evidence is not annotation_only, and the pmid exists in PubMed. No paper was read for it.
+- uniprot_checked: true for a decoy when the entry is reviewed, the gene name rule holds, and the accession is
+  not a reference of the same step. A decoy pmid is always null (no abstract was read for a decoy).
+- verified: true only for the (step, accession) pairs of plan.READ_ABSTRACT: the abstract of the paper was read
+  and supports the function of that protein in that organism, and the entry cites the paper. In this
+  repository `verified` means that the paper was read (owner decision, 2026-11-26). Every decoy is false.
 """
 import csv
 import json
@@ -41,8 +44,8 @@ from h import CACHE, ROOT, cached, pubmed_titles, uniprot
 TOPIC = ROOT / "refs" / "metal_topic"
 EXP = "ECO:0000269"
 PROV = ["step_id", "accession", "species", "gene_name", "region", "pmid", "source_database", "retrieved_on", "verified",
-        "reviewed", "evidence_uniprot", "protein_name", "length", "pfam", "go_terms", "taxon_group"]
-DPROV = ["step_id", "accession", "species", "gene_name", "pmid", "reason", "source_database", "retrieved_on", "verified"]
+        "uniprot_checked", "reviewed", "evidence_uniprot", "protein_name", "length", "pfam", "go_terms", "taxon_group"]
+DPROV = ["step_id", "accession", "species", "gene_name", "pmid", "reason", "source_database", "retrieved_on", "verified", "uniprot_checked"]
 
 
 def names_of(j):
@@ -109,7 +112,9 @@ def record(acc, expected):
     reviewed = j["entryType"].startswith("UniProtKB reviewed")
     src = ("UniProtKB/Swiss-Prot" if reviewed else "UniProtKB/TrEMBL") + f" (entry v{a['entryVersion']}, sequence v{a['sequenceVersion']})"
     got = date.fromtimestamp(os.path.getmtime(CACHE / f"{acc}.json")).isoformat()
-    return dict(acc=acc, species=org, gene=expected, label=label, names=names, pn=pn, ecs=ecs, pfam=pfam, go=go, group=group,
+    cited = {c["id"] for ref in j.get("references", []) for c in ref["citation"].get("citationCrossReferences", [])
+             if c["database"] == "PubMed"}
+    return dict(cited=cited, acc=acc, species=org, gene=expected, label=label, names=names, pn=pn, ecs=ecs, pfam=pfam, go=go, group=group,
                 level=level, pmid=pmid, reviewed=reviewed, src=src, got=got, seq=seq, hdr=hdr, length=len(seq), j=j)
 
 
@@ -130,7 +135,7 @@ def main():
                 recs[(acc, gene)] = record(acc, gene)
             for acc, gene, _ in st["decoys"]:
                 recs[(acc, gene)] = record(acc, gene)
-    all_pmids = {r["pmid"] for r in recs.values() if r["pmid"]}
+    all_pmids = {r["pmid"] for r in recs.values() if r["pmid"]} | set(plan.READ_ABSTRACT.values())
     titles = pubmed_titles(all_pmids)
     missing = sorted(all_pmids - set(titles))
     if missing:
@@ -142,8 +147,17 @@ def main():
         pid = pw["id"]
         rdir = ROOT / "refs" / pid
         (rdir / "decoys").mkdir(parents=True, exist_ok=True)
+        aside = pw.get("set_aside", [])
+        scan = {x for g in aside for x in g["steps"]}
+        group_of = {x: g for g in aside for x in g["steps"]}
         for old in list(rdir.glob("*.faa")) + list((rdir / "decoys").glob("*.faa")):
             old.unlink()
+        for g in aside:
+            gdir = rdir / g["folder"]
+            (gdir / "decoys").mkdir(parents=True, exist_ok=True)
+            for old in list(gdir.glob("*.faa")) + list((gdir / "decoys").glob("*.faa")):
+                old.unlink()
+            g["rows"] = []
         route_of = {}
         for rid, _, sids, _ in pw["routes"]:
             for s in sids:
@@ -159,15 +173,21 @@ def main():
              f"# Reference checks: refs/{pid}/provenance.tsv, refs/{pid}/decoys/provenance.tsv, refs/{pid}/UNVERIFIED.md.",
              "# Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.",
              "#",
-             "# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a",
-             "# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,",
-             "# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read",
-             "# to set the flag. It never means a person reviewed it.",
-             "# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,",
-             "# and the accession is not a reference of the same step. A decoy pmid is always null.",
+             "# Two flags, two meanings:",
+             "# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the",
+             "#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its",
+             "#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.",
+             "#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a",
+             "#   reference of the same step. No paper was read for this flag.",
+             "# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on",
+             "#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry",
+             "#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.",
              "#",
              "# Field notes:",
-             "# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.",
+             "# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are",
+             "#   reaction chains; each route note says which. A route whose steps are all parked is not written.",
+             "# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each",
+             f"#   folder: {', '.join('refs/' + pid + '/' + g['folder'] + '/' for g in aside) or 'none for this pathway'}.",
              "# - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',",
              "#   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').",
              "# - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the",
@@ -180,11 +200,30 @@ def main():
              "# - lineage_note holds, in this order: evidence, cut rule, tree placement, risks, gene names.",
              f"id: {pid}", "verified: false", "routes:"]
         for rid, rname, sids, rnote in pw["routes"]:
+            sids = [x for x in sids if x not in scan]
+            if not sids:  # every step of the route is set aside: the route is not written
+                continue
             y += [f"  - id: {rid}", f"    name: {q(rname)}", f"    step_ids: [{', '.join(sids)}]", f"    note: {q(rnote)}"]
         y.append("steps:")
         for st in pw["steps"]:
             sid = st["id"]
             refs = [recs[(a, g)] for a, g in st["refs"]]
+            if sid in scan:  # not a census step: FASTA and provenance only, in the set-aside folder
+                g = group_of[sid]
+                gdir = rdir / g["folder"]
+                (gdir / f"{sid}.faa").write_text("".join(fa(r) for r in refs))
+                sdec = [(recs[(a, gn)], why) for a, gn, why in st["decoys"]]
+                if sdec:
+                    (gdir / "decoys" / f"{sid}.faa").write_text("".join(fa(d) for d, _ in sdec))
+                for kind, r, why in [("reference", r, "") for r in refs] + [("decoy", d, why) for d, why in sdec]:
+                    pm = r["pmid"] if (kind == "reference" and r["pmid"] in titles) else None
+                    uc = bool(r["reviewed"] and (kind == "decoy" or (r["level"] != "annotation_only" and pm)))
+                    g["rows"].append(dict(step_id=sid, step_name=st["name"], metals=";".join(st["metals"]), kind=kind, accession=r["acc"],
+                                          species=r["species"], gene_name=r["gene"], pmid=pm or "", source_database=r["src"],
+                                          retrieved_on=r["got"], verified="false", uniprot_checked=str(uc).lower(),
+                                          evidence_uniprot=r["level"] if kind == "reference" else "", length=r["length"],
+                                          pfam=";".join(r["pfam"]), taxon_group=r["group"], decoy_reason=why, note=st["note"], risk=st["risk"]))
+                continue
             decs = [(recs[(a, g)], why) for a, g, why in st["decoys"]]
             assert not {r["acc"] for r in refs} & {d["acc"] for d, _ in decs}, sid
             assert sid in route_of, sid
@@ -196,7 +235,7 @@ def main():
             if decs:
                 (rdir / "decoys" / f"{sid}.faa").write_text("".join(fa(d) for d, _ in decs))
             y += [f"  - id: {sid}", f"    name: {q(st['name'])}", f"    ec: {q(ec) if ec else 'null'}", f"    route: {route_of[sid]}", "    refs:"]
-            nver = 0
+            nver = nuc = 0
             lv = Counter()
             for r in refs:
                 pm = r["pmid"] if r["pmid"] in titles else None
@@ -204,7 +243,12 @@ def main():
                 # a curator label is allowed for a reviewed entry without any name; it does not block verification
                 if r["label"] and r["reviewed"] and r["level"] != "annotation_only" and pm:
                     ok = True
-                nver += ok
+                nuc += ok
+                read = plan.READ_ABSTRACT.get((sid, r["acc"]))
+                if read:
+                    assert ok and read in r["cited"] and read in titles, (sid, r["acc"], read)
+                    pm = read
+                nver += bool(read)
                 lv[r["level"]] += 1
                 if not ok:
                     why = ("unreviewed entry" if not r["reviewed"] else
@@ -212,10 +256,12 @@ def main():
                            else "the PMID of the evidence was not returned by PubMed")
                     unv.append((sid, r, why))
                 y += [f"      - accession: {r['acc']}", f"        species: {q(r['species'])}", f"        gene_name: {q(r['gene'])}",
-                      f"        pmid: {q(pm) if pm else 'null'}", f"        verified: {'true' if ok else 'false'}"]
+                      f"        pmid: {q(pm) if pm else 'null'}", f"        verified: {'true' if read else 'false'}",
+                      f"        uniprot_checked: {'true' if ok else 'false'}"]
                 prov.append(dict(step_id=sid, accession=r["acc"], species=r["species"], gene_name=r["gene"], region="", pmid=pm or "",
-                                 source_database=r["src"] + ("; PubMed esummary (PMID cited by the entry with ECO:0000269)" if pm else ""),
-                                 retrieved_on=r["got"], verified=str(ok).lower(), reviewed=str(r["reviewed"]).lower(),
+                                 source_database=r["src"] + ("; PubMed (abstract read; PMID cited by the entry)" if read else
+                                                             "; PubMed esummary (PMID cited by the entry with ECO:0000269)" if pm else ""),
+                                 retrieved_on=r["got"], verified=str(bool(read)).lower(), uniprot_checked=str(ok).lower(), reviewed=str(r["reviewed"]).lower(),
                                  evidence_uniprot=r["level"], protein_name=r["pn"], length=r["length"], pfam=";".join(r["pfam"]),
                                  go_terms=";".join(r["go"]), taxon_group=r["group"]))
                 if sid.startswith("nrps_") or sid == "entf_nrps":
@@ -228,12 +274,12 @@ def main():
             for d, why in decs:
                 ok = bool(d["reviewed"])
                 y += [f"      - accession: {d['acc']}", f"        species: {q(d['species'])}", f"        gene_name: {q(d['gene'])}",
-                      "        pmid: null", f"        verified: {'true' if ok else 'false'}"]
+                      "        pmid: null", "        verified: false", f"        uniprot_checked: {'true' if ok else 'false'}"]
                 reason = (f"Not the step function. {why}. UniProt entry: {d['pn']}" + (f" (EC {', '.join(d['ecs'])})" if d["ecs"] else "")
                           + f"; Pfam in the record: {', '.join(d['pfam']) or 'none'}; annotation only: no abstract was read for this entry"
                           + ("; curator label, the record has no gene name" if d["label"] else ""))
                 dprov.append(dict(step_id=sid, accession=d["acc"], species=d["species"], gene_name=d["gene"], pmid="", reason=reason,
-                                  source_database=d["src"], retrieved_on=d["got"], verified=str(ok).lower()))
+                                  source_database=d["src"], retrieved_on=d["got"], verified="false", uniprot_checked=str(ok).lower()))
             fungal = sum(r["group"] == "Fungi" for r in refs)
             names = "; ".join(f"{r['gene']} ({r['species'].split(' (')[0]})" for r in refs)
             ev = ", ".join(f"{n} {k}" for k, n in sorted(lv.items()))
@@ -243,8 +289,9 @@ def main():
             y += [f"    domains_any: [{', '.join(doms)}]", f"    copy_expect: {st['copy']}", f"    role: {st['role']}", "    fused_with: []",
                   "    optional: true", "    reactions: []", f"    lineage_note: {q(note)}", ""]
             step_rows.append(dict(pathway=pid, step_id=sid, route=route_of[sid], metals=";".join(st["metals"]), n_refs=len(refs),
-                                  n_refs_fungal=fungal, n_refs_verified=nver, n_refs_unverified=len(refs) - nver, n_decoys=len(decs),
-                                  n_decoys_verified=sum(d["reviewed"] for d, _ in decs), n_assay=lv["assay"], n_mutant=lv["mutant"],
+                                  n_refs_fungal=fungal, n_refs_uniprot_checked=nuc, n_refs_not_uniprot_checked=len(refs) - nuc,
+                                  n_refs_verified=nver, n_decoys=len(decs),
+                                  n_decoys_uniprot_checked=sum(d["reviewed"] for d, _ in decs), n_decoys_verified=0, n_assay=lv["assay"], n_mutant=lv["mutant"],
                                   n_function_exp=lv["function_exp"], n_annotation_only=lv["annotation_only"], copy_expect=st["copy"],
                                   role=st["role"], placement=st["placement"], domains_any=";".join(doms),
                                   ref_length_min=min(r["length"] for r in refs), ref_length_max=max(r["length"] for r in refs),
@@ -255,20 +302,51 @@ def main():
                 w = csv.DictWriter(fh, fieldnames=cols, delimiter="\t", lineterminator="\n")
                 w.writeheader()
                 w.writerows(rows)
+        for g in aside:
+            gdir, rows = rdir / g["folder"], g["rows"]
+            if not any((gdir / "decoys").iterdir()):
+                (gdir / "decoys").rmdir()
+            with open(gdir / "provenance.tsv", "w", newline="") as fh:
+                w = csv.DictWriter(fh, fieldnames=list(rows[0]), delimiter="\t", lineterminator="\n")
+                w.writeheader()
+                w.writerows(rows)
+            nr = [r for r in rows if r["kind"] == "reference"]
+            nd = [r for r in rows if r["kind"] == "decoy"]
+            (gdir / "README.md").write_text("\n".join(
+                [f"# {g['title']} (`{pid}`)", "",
+                 f"Written by `curation_scripts/metal_siderophore/build.py` on {today} from `plan.py`. Do not edit by hand.", "",
+                 f"The {len(g['steps'])} entries here are **not** steps of `pathways/{pid}.yaml`. No census tool reads this folder.", ""]
+                + g["readme"]
+                + ["", f"Content: one FASTA file per entry, `decoys/` where decoys were curated, and `provenance.tsv` "
+                       f"({len(nr)} references and {len(nd)} decoys for {len(g['steps'])} entries).",
+                   f"`uniprot_checked` (machine rule of the build script, no paper read) is true for {sum(r['uniprot_checked'] == 'true' for r in nr)} of {len(nr)} references"
+                   + (f" and {sum(r['uniprot_checked'] == 'true' for r in nd)} of {len(nd)} decoys" if nd else "")
+                   + "; `verified` (paper read) is false for all.", "",
+                   "| Entry | Kind | Accession | Organism | Gene | Length |", "|---|---|---|---|---|---|"]
+                + [f"| `{r['step_id']}` | {r['kind']} | {r['accession']} | {r['species'].split(' (')[0]} | {r['gene_name']} | {r['length']} |" for r in rows]) + "\n")
+            print(pid, g["folder"], "entries", len(g["steps"]), "refs", len(nr), "decoys", len(nd))
         # UNVERIFIED.md: the tool listing plus the reasons found by this script
         listing = subprocess.run([sys.executable, str(ROOT / "bin" / "list_unverified_refs.py"), f"pathways/{pid}.yaml"],
                                  cwd=ROOT, check=True, capture_output=True, text=True).stdout
-        extra = ["", f"## Reasons (written by build.py, {today})", ""]
+        extra = ["", f"## References with uniprot_checked: false (machine rule not met; written by build.py, {today})", ""]
         extra += [f"- **{r['acc']}** ({sid}; {r['gene']}, {r['species']}): {why}." for sid, r, why in unv] or ["None."]
-        extra += ["", "## Decoys with verified: false", ""]
-        extra += [f"- **{d['accession']}** ({d['step_id']}): unreviewed entry." for d in dprov if d["verified"] == "false"] or ["None."]
+        extra += ["", "## Decoys with uniprot_checked: false", ""]
+        extra += [f"- **{d['accession']}** ({d['step_id']}): unreviewed entry." for d in dprov if d["uniprot_checked"] == "false"] or ["None."]
+        nu = sum(p["uniprot_checked"] == "true" for p in prov)
+        hv = [p for p in prov if p["verified"] == "true"]
+        extra += ["", "## The two flags", "",
+                  f"- `uniprot_checked: true` (machine rule, no paper read): {nu} of {len(prov)} references; "
+                  f"{sum(d['uniprot_checked'] == 'true' for d in dprov)} of {len(dprov)} decoys.",
+                  f"- `verified: true` (abstract read by the curation agent, 2026-11-26): {len(hv)} of {len(prov)} references; 0 decoys."]
+        extra += [f"  - {p['accession']} ({p['step_id']}; {p['gene_name']}, {p['species']}), PMID {p['pmid']}." for p in hv]
+        extra += ["- The listing at the top of this file counts `verified` only, so it lists nearly every reference. That is the intended reading: a person has not read the papers."]
         extra += ["", "## Not verified for every row of this pathway", "",
-                  "- No abstract was read to set a `verified` flag. The flag rests on the evidence codes of the UniProt record and on the existence of the PMID in PubMed.",
+                  "- No abstract was read to set a `uniprot_checked` flag. It rests on the evidence codes of the UniProt record and on the existence of the PMID in PubMed.",
                   "- No quote, reaction or compound table exists (`kb/` has no folder for this pathway).",
                   "- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. No HMM was built and no search was run.",
                   "- The open decisions are in `docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md`.", ""]
         (rdir / "UNVERIFIED.md").write_text(listing + "\n".join(extra))
-        print(pid, "steps", len(pw["steps"]), "refs", len(prov), "decoys", len(dprov))
+        print(pid, "steps", len(pw["steps"]) - len(scan), "refs", len(prov), "decoys", len(dprov))
 
     def write(name, cols, rows):
         with open(TOPIC / name, "w", newline="") as fh:
@@ -289,7 +367,8 @@ def main():
             cons.append(("", name, metal, "", "", "", why))
     write("considered_not_steps.tsv", ["accession", "name", "metal", "species", "reviewed", "length", "reason_not_a_step"], cons)
     # counts per pathway and per metal (a step with two metals counts once for each metal)
-    num = ["n_refs", "n_refs_fungal", "n_refs_verified", "n_refs_unverified", "n_decoys", "n_decoys_verified"]
+    num = ["n_refs", "n_refs_fungal", "n_refs_uniprot_checked", "n_refs_not_uniprot_checked", "n_refs_verified", "n_decoys",
+           "n_decoys_uniprot_checked", "n_decoys_verified"]
     byp, bym = defaultdict(Counter), defaultdict(Counter)
     for r in step_rows:
         for key, tab in [(r["pathway"], byp)] + [(m, bym) for m in r["metals"].split(";")]:

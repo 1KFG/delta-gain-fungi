@@ -13,6 +13,16 @@ cut, risk, note. `metals` is used for the per-metal counts only; it is not a sch
 
 R = "A gene name is valid only with its organism."
 
+# References with verified: true. In this repository `verified: true` means that the paper of the reference was
+# read (owner decision, 2026-11-26). Only these (step, accession) pairs get it: the abstract of the PMID was read
+# on 2026-11-26, it names the protein and the organism of the entry, and it states an assay or a mutant phenotype.
+# build.py checks that the UniProt entry cites the PMID and writes it as the pmid of the reference.
+# Every other reference and every decoy has verified: false. The machine rule is the separate key uniprot_checked.
+READ_ABSTRACT = {
+    ("nrps_coprinoferrin_type", "A0A248AFK6"): "28842536",  # CsNPS2 of Ceriporiopsis subvermispora B makes basidioferrin in vitro
+    ("pra1_zincophore", "P87020"): "22761575",              # Pra1 of Candida albicans binds zinc; deletion stops zinc sequestration
+}
+
 # ----------------------------------------------------------------------------------------------- decoy sets
 NRPS_OTHER = [
     ("Q4WF61", "NRPS3", "fungal NRPS sidE of Aspergillus fumigatus; makes fumarylalanine, not a siderophore (UniProt function and disruption phenotype, PMID 23974138)"),
@@ -40,6 +50,26 @@ PATHWAYS = [
  # =========================================================================================== siderophore_iron
  dict(
   id="siderophore_iron",
+  # Owner decision, 2026-11-26: the five enterobactin steps are parked. They are written to
+  # refs/siderophore_iron/parked_enterobactin/ and are not in the YAML, so they are not searched.
+  set_aside=[dict(
+      folder="parked_enterobactin", title="Parked steps: enterobactin (catecholate) biosynthesis of bacterial origin",
+      steps=["entc_isochorismate_synthase", "entb_isochorismatase", "enta_dehydrogenase", "ente_dhb_amp_ligase", "entf_nrps"],
+      readme=["Owner decision (2026-11-26): these five steps are parked. They are kept, not deleted, and they are not searched.",
+              "Reason: every reference is an Escherichia coli protein. A search with bacterial references alone cannot tell a transferred yeast gene from bacterial contamination of an assembly.",
+              "",
+              "They wait for yeast sequences. Needed before they can return to the YAML:",
+              "1. The full text of PMID 30799038 (the operon transfer into budding yeasts) and of PMID 38415839 (Enb1 and the Wickerhamiella / Starmerella clade). Only the abstracts were read. The abstract of PMID 30799038 does not list the genes of the yeast operon; Europe PMC returned no full text on 2026-11-26.",
+              "2. Sequence accessions of the ent proteins of the Wickerhamiella / Starmerella yeasts. Three UniProt searches on 2026-11-26 returned no such entry.",
+              "",
+              "UNVERIFIED: which of the five Escherichia coli enzymes the yeasts carry. The five steps are the enterobactin enzymes of the UniProt Escherichia coli entries, not a gene list from the paper."]),
+   dict(folder="parked", title="Parked steps: iron regulators",
+      steps=["sre_gata_repressor", "hapx", "aft"],
+      readme=["Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.", "", "Why each entry is parked, and what would unpark it:",
+              "- `sre_gata_repressor`: the GATA zinc finger is about 35 residues and is shared by all GATA factors, so placement may not resolve the step. Unpark: a test on a small genome set that shows the SreA / Fep1 references form a clade free of the nitrogen and light GATA decoys.",
+              "- `hapx`: short conserved regions and long disordered regions; only 6 reviewed entries carry PF10297 and 2 of them are decoys. Unpark: the same clade test with Hap4, Yap7 and Yap1 as decoys.",
+              "- `aft`: 3 references, all Saccharomycetes, no decoy. Unpark: a decoy or outgroup for PF08731, or an owner decision to accept the family as the step.",
+              "", "The parked enterobactin entries are in the sibling folder `parked_enterobactin/`."])],
   title="Iron: siderophore biosynthesis and uptake, reductive iron assimilation, storage and iron regulators",
   routes=[
    ("hydroxamate_extracellular", "fusarinine / coprogen type hydroxamate siderophore (Aspergillus fumigatus SidA, SidI, SidH, SidF, SidD, SidG)",
@@ -79,7 +109,7 @@ PATHWAYS = [
         note="First committed step of every hydroxamate siderophore. Decoys are N-hydroxylating monooxygenases with another substrate. Boundary to the ROS topic: none (FAD monooxygenase, not an antioxidant enzyme)."),
    dict(id="sidi_mevalonyl_coa_ligase", name="mevalonyl-CoA ligase (SidI of Aspergillus fumigatus)", metals=["Fe"],
         refs=[("Q4WR83", "sidI"), ("J5JLF2", "SIDI")],
-        decoys=AMP_OTHER + [("P10378", "entE", "bacterial 2,3-dihydroxybenzoate-AMP ligase (PF00501); a reference of step ente_dhb_amp_ligase")],
+        decoys=AMP_OTHER + [("P10378", "entE", "bacterial 2,3-dihydroxybenzoate-AMP ligase (PF00501); a reference of the parked entry ente_dhb_amp_ligase")],
         copy="single", role="catalytic", placement="yes", cut="no cut",
         risk="Promiscuous family (adenylate-forming enzymes, PF00501). Likely to need placement; may end as 'family present'. Two references, both Pezizomycotina.",
         note="Makes mevalonyl-CoA for the anhydromevalonyl group of fusarinine and coprogen type siderophores."),
@@ -118,7 +148,7 @@ PATHWAYS = [
                               ("Q4WF53", "NRPS4", "siderophore NRPS of the other type (SidD): a reference of step nrps_fusarinine_type"),
                               ("A8NF97", "cpf1", "siderophore NRPS of the basidiomycete type: a reference of step nrps_coprinoferrin_type")],
         copy="single", role="catalytic", placement="yes",
-        cut="PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.",
+        cut="PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.",
         risk="Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated.",
         note="The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym."),
    dict(id="nrps_fusarinine_type", name="fusarinine / coprogen-type siderophore NRPS (SidD of Aspergillus fumigatus, NPS6 of Cochliobolus heterostrophus)", metals=["Fe"],
@@ -213,7 +243,8 @@ PATHWAYS = [
                 ("G2WRK6", "LAC1", "fungal multicopper oxidase of melanin biosynthesis"),
                 ("P37064", "P37064_ascorbate_oxidase_Cpepo", "plant L-ascorbate oxidase"),
                 ("Q12737", "Q12737_bilirubin_oxidase_Averr", "fungal bilirubin oxidase")],
-        copy="multi", role="catalytic", placement="yes", cut="no cut",
+        copy="multi", role="catalytic", placement="yes",
+        cut="no cut; place on the multicopper oxidase tree of the melanin census, reused with mco_abr1 and laccase_abr2 of pathway melanin_dhn (owner decision, 2026-11-26). The melanin calls may need a rerun on the joint tree for consistency; that is not done here",
         risk="Multicopper oxidase family (PF00394, PF07731, PF07732) with laccases. Abr1 is Fet3-like and is a reference of melanin_dhn; the two pathways must use one joint tree or the same protein can be called in both.",
         note="Touches the pigment topic at Abr1."),
    dict(id="iron_permease_ftr1", name="high-affinity iron permease (Ftr1 of Saccharomyces cerevisiae, Fip1 of Schizosaccharomyces pombe)", metals=["Fe"],
@@ -261,10 +292,16 @@ PATHWAYS = [
  # =========================================================================================== copper
  dict(
   id="copper",
+  set_aside=[dict(folder="parked", title="Parked steps: mitochondrial copper chaperones and copper-fist regulators",
+      steps=["cox17", "sco1", "copper_fist_tf"],
+      readme=["Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.", "", "Why each entry is parked, and what would unpark it:",
+              "- `cox17`: expected in almost every aerobic fungus, so little composition signal; 69 to 76 residues; no decoy. Unpark: a decision to use it as a control for the recovery of short genes.",
+              "- `sco1`: expected in almost every aerobic fungus; no decoy. Unpark: as for cox17, or a decoy from the thioredoxin-like fold.",
+              "- `copper_fist_tf`: the copper-fist domain is about 40 residues; two functional types (copper-starvation and copper-excess activators) are one family. Unpark: a clade test that separates the references from the Haa1 decoys."])],
   title="Copper: uptake, P1B-type ATPases, chaperones and copper-fist regulators",
   routes=[
    ("copper_uptake", "high-affinity copper uptake (Ctr family)", ["ctr_transporter"], "Module of one multi-copy step. The ferric / cupric reductases are step ferric_reductase of pathway siderophore_iron."),
-   ("copper_distribution", "copper chaperones and the copper-transporting P1B-type ATPase", ["atx1", "cu_atpase_p1b", "ccs1", "cox17", "sco1"], "Not a chain: three delivery routes (Atx1 to Ccc2; Ccs1 to Sod1; Cox17 to Sco1)."),
+   ("copper_distribution", "copper chaperones and the copper-transporting P1B-type ATPase", ["atx1", "cu_atpase_p1b", "ccs1", "cox17", "sco1"], "Not a chain: delivery routes (Atx1 to Ccc2; Ccs1 to Sod1). The mitochondrial route (Cox17 to Sco1) is parked."),
    ("copper_regulation", "copper-fist transcription factors (Mac1, Ace1 / Cup2, Cuf1)", ["copper_fist_tf"], "Regulator family; role auxiliary."),
   ],
   steps=[
@@ -276,9 +313,9 @@ PATHWAYS = [
    dict(id="cu_atpase_p1b", name="copper-transporting P1B-type ATPase (Ccc2 of Saccharomyces cerevisiae, CrpA of Aspergillus fumigatus)", metals=["Cu", "Ag"],
         refs=[("P38995", "CCC2"), ("O59666", "ccc2"), ("Q4WQF3", "ctpA"), ("Q4WYE4", "crpA")],
         decoys=[("P38360", "PCA1", "P1B-type ATPase for cadmium: a reference of step pca1_cd_atpase of pathway heavy_metal_detox"),
-                ("P13586", "PMR1", "P2A-type calcium / manganese ATPase: a reference of step pmr1_p2a_atpase of pathway manganese_nickel_cobalt")] + PTYPE_OTHER,
+                ("P13586", "PMR1", "P2A-type calcium / manganese ATPase: a reference of the parked entry pmr1_p2a_atpase of pathway manganese_nickel_cobalt")] + PTYPE_OTHER,
         copy="multi", role="catalytic", placement="yes",
-        cut="PROPOSED: no cut; call from the ATPase core. The N-terminal heavy-metal-associated domains (PF00403) also hit Atx1 and Ccs1.",
+        cut="PROPOSED: no cut; call from the ATPase core on the joint P1B-type ATPase tree with pca1_cd_atpase of pathway heavy_metal_detox (joint tree accepted by the owner, 2026-11-26). The N-terminal heavy-metal-associated domains (PF00403) also hit Atx1 and Ccs1.",
         risk="P-type ATPase superfamily. Two functional types are expected in one step: Golgi delivery (Ccc2, CtpA) and copper export for resistance (CrpA). Whether they are separate clades is not known. The Candida albicans resistance ATPase CRP1 has unreviewed entries only (A0A1D8PEI4, Q9UVL6) and is not a reference.",
         note="Named leaves for subtypes: Ccc2-type and CrpA-type."),
    dict(id="atx1", name="copper chaperone Atx1 (Atx1 of Saccharomyces cerevisiae)", metals=["Cu"],
@@ -353,9 +390,14 @@ PATHWAYS = [
  # =========================================================================================== manganese_nickel_cobalt
  dict(
   id="manganese_nickel_cobalt",
+  set_aside=[dict(folder="parked", title="Parked steps: Golgi calcium / manganese transporters",
+      steps=["pmr1_p2a_atpase", "gdt1"],
+      readme=["Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.", "", "Why each entry is parked, and what would unpark it:",
+              "- `pmr1_p2a_atpase`: the main substrate in the UniProt records is calcium; 2 of 4 references are annotation only. Unpark: gene-level evidence that the fungal protein handles manganese as a main role, for more than one species.",
+              "- `gdt1`: calcium and manganese; the two Schizosaccharomyces pombe references are annotation only; no decoy. Unpark: as for pmr1_p2a_atpase."])],
   title="Manganese, nickel and cobalt: NRAMP, the Golgi P2A-type ATPase, Gdt1 and the nickel permease",
   routes=[
-   ("manganese_transport", "manganese uptake and Golgi / vacuolar sequestration (Smf, Pmr1, Gdt1)", ["nramp_smf", "pmr1_p2a_atpase", "gdt1"], "Not a chain. Vacuolar manganese import by Ccc1 is step vit_ccc1 of pathway siderophore_iron."),
+   ("manganese_transport", "manganese and general divalent metal uptake (Smf); the Golgi transporters Pmr1 and Gdt1 are parked", ["nramp_smf", "pmr1_p2a_atpase", "gdt1"], "Not a chain. Vacuolar manganese import by Ccc1 is step vit_ccc1 of pathway siderophore_iron."),
    ("nickel_uptake", "high-affinity nickel uptake (Nic1)", ["nicot_nic1"], "Module of one step. Cobalt sequestration by Cot1 is step cdf_zrc1 of pathway zinc."),
   ],
   steps=[
@@ -383,6 +425,10 @@ PATHWAYS = [
  # =========================================================================================== heavy_metal_detox
  dict(
   id="heavy_metal_detox",
+  set_aside=[dict(folder="parked", title="Parked step: chromate transporter",
+      steps=["chromate_transporter_chr"],
+      readme=["Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.", "", "Why each entry is parked, and what would unpark it:",
+              "- `chromate_transporter_chr`: the only fungal reference is an unreviewed Neurospora crassa entry (Q7S816) matched by organism and Pfam PF02417; that it is the CHR-1 protein of PMID 23085746 is UNVERIFIED; the other references are bacterial; no decoy; 0 reviewed fungal entries carry a chromate GO term. Unpark: the full text of PMID 23085746 with the locus of chr-1, and a decoy or outgroup."])],
   title="Cadmium, arsenic, chromium and other toxic metals: phytochelatin, vacuolar ABC transporters, arsenic resistance, chromate transport",
   routes=[
    ("phytochelatin", "phytochelatin synthesis and vacuolar import (Schizosaccharomyces pombe PCS and Hmt1)", ["phytochelatin_synthase", "hmt1_abcb"], "Module, shown in Schizosaccharomyces pombe."),
@@ -405,18 +451,18 @@ PATHWAYS = [
         copy="single", role="catalytic", placement="yes", cut="no cut",
         risk="ABC transporter superfamily. One fungal reference; the second reference is the Caenorhabditis elegans protein. Atm1 is the closest relative with another function.",
         note="Vacuolar sequestration."),
-   dict(id="ycf1_abcc", name="vacuolar ABC transporter of glutathione-metal conjugates (Ycf1 of Saccharomyces cerevisiae)", metals=["Cd", "As", "Hg", "Pb"],
+   dict(id="ycf1_abcc", name="vacuolar ABC transporter of glutathione-metal conjugates (Ycf1 of Saccharomyces cerevisiae)", metals=["Cd", "As"],
         refs=[("P39109", "YCF1"), ("P14772", "BPT1"), ("Q10185", "abc2"), ("Q9P7V2", "abc4")],
         decoys=[("P13569", "CFTR", "human ABCC family member, chloride channel"), ("P12866", "STE6", "full-size ABC transporter of another subfamily (a-factor export)")],
         copy="multi", role="catalytic", placement="yes", cut="no cut",
-        risk="ABCC subfamily is large and its members carry many substrates. Expected to be 'family present' only. Yor1 (P53049) carries cadmium transport GO terms and is neither reference nor decoy. Lead and mercury: the step is listed for them from the UniProt name 'Metal resistance protein YCF1' and PMID 12872132 (title read: yeast YCF1 used for lead and cadmium tolerance in plants); 0 reviewed fungal entries carry a lead or mercury GO term.",
+        risk="ABCC subfamily is large and its members carry many substrates. Expected to be 'family present' only. Yor1 (P53049) carries cadmium transport GO terms and is neither reference nor decoy. Owner decision (2026-11-26): the step is tagged for cadmium and arsenic only. Mercury and lead are literature only, with no gene-level evidence: PMID 12872132 (title read: yeast YCF1 used for lead and cadmium tolerance in plants) and the UniProt name 'Metal resistance protein YCF1'; 0 reviewed fungal entries carry a lead or mercury GO term.",
         note="Glutathione-linked detoxification; boundary to the ROS topic at glutathione."),
    dict(id="pca1_cd_atpase", name="cadmium-exporting P1B-type ATPase (Pca1 of Saccharomyces cerevisiae)", metals=["Cd"],
         refs=[("P38360", "PCA1")],
         decoys=[("P38995", "CCC2", "copper P1B-type ATPase: a reference of step cu_atpase_p1b of pathway copper"),
                 ("Q4WYE4", "crpA", "copper-exporting P1B-type ATPase: a reference of step cu_atpase_p1b of pathway copper"),
-                ("P13586", "PMR1", "P2A-type ATPase: a reference of step pmr1_p2a_atpase")],
-        copy="single", role="catalytic", placement="yes", cut="PROPOSED: no cut; call from the ATPase core on the joint P1B tree with cu_atpase_p1b.",
+                ("P13586", "PMR1", "P2A-type ATPase: a reference of the parked entry pmr1_p2a_atpase")],
+        copy="single", role="catalytic", placement="yes", cut="PROPOSED: no cut; call from the ATPase core on the joint P1B-type ATPase tree with cu_atpase_p1b of pathway copper (joint tree accepted by the owner, 2026-11-26).",
         risk="Single-reference step inside the P1B-type ATPases. Metal specificity cannot be read from a family hit. The target is a tree region bounded by the copper ATPases.",
         note="One tree with cu_atpase_p1b is needed, or one protein can be called in both."),
    dict(id="arr2_arsenate_reductase", name="arsenate reductase (Arr2 / Acr2 of Saccharomyces cerevisiae)", metals=["As"],
@@ -440,11 +486,21 @@ PATHWAYS = [
  # =========================================================================================== metallothionein
  dict(
   id="metallothionein",
-  title="Metallothioneins: one step per UniProt metallothionein family with a reviewed fungal entry",
+  title="Metallothioneins: the three families with more than one reference (the six single-reference families are a short-ORF scan list, not steps)",
+  # Owner decision, 2026-11-26: only the families with more than one reference are HMM census steps. The six
+  # single-reference families are written to refs/metallothionein/short_orf_scan/ and are not in the YAML.
+  set_aside=[dict(
+      folder="short_orf_scan", title="Short-ORF scan list",
+      steps=["mt_type9_cgla_mt1", "mt_type10_cgla_mt2", "mt_type12_cup1", "mt_type13_crs5", "mt_zym1", "mt_cmta"],
+      readme=["Owner decision (2026-11-26): a metallothionein family is an HMM census step only when it has more than one reference.",
+              "The families here have one reference each and no decoy, so the `min_score` rule gives them no cutoff.",
+              "",
+              "A short-ORF scan is a later, separate method. **It is not done here**, and it is not designed here.",
+              "Open points for that design: the search space (six-frame genome translation or unannotated ORFs), the cysteine-motif rule, and a false-positive control."])],
   routes=[
-   ("metallothionein_families", "fungal metallothionein families (UniProt 'metallothionein superfamily', types 8 to 13 and three unplaced families)",
+   ("metallothionein_families", "fungal metallothionein families with more than one reference (UniProt 'metallothionein superfamily', types 8 and 11, and the Cryptococcus family)",
     ["mt_type8", "mt_type9_cgla_mt1", "mt_type10_cgla_mt2", "mt_type11_yarrowia", "mt_type12_cup1", "mt_type13_crs5", "mt_zym1", "mt_cmta", "mt_cmt_cryptococcus"],
-    "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps."),
+    "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps. Six more families with one reference each are not steps (owner decision, 2026-11-26): see refs/metallothionein/short_orf_scan/README.md."),
   ],
   steps=[
    dict(id="mt_type8", name="metallothionein, type 8 family (Cmt of Neurospora crassa)", metals=["Cu"],
@@ -454,28 +510,28 @@ PATHWAYS = [
         note="P04358 and P84865 have no gene name in UniProt; the names are curator labels."),
    dict(id="mt_type9_cgla_mt1", name="metallothionein, type 9 family (MT-I of Candida glabrata)", metals=["Cu", "Ag"],
         refs=[("P15113", "MT-I")], decoys=[], copy="single", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 63 residues.",
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 63 residues.",
         note="P15113 and P15114 are the only reviewed fungal entries retrieved for response to silver ion (GO:0010272, 2 entries)."),
    dict(id="mt_type10_cgla_mt2", name="metallothionein, type 10 family (MT-II of Candida glabrata)", metals=["Cu", "Ag"],
         refs=[("P15114", "MT-II")], decoys=[], copy="multi", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 52 residues.", note="See mt_type9_cgla_mt1."),
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 52 residues.", note="See mt_type9_cgla_mt1."),
    dict(id="mt_type11_yarrowia", name="metallothionein, type 11 family (MTP1 to MTP4 of Yarrowia lipolytica)", metals=["Cu"],
         refs=[("P41927", "MTP1"), ("P41928", "MTP2"), ("Q9HFD0", "MTP3"), ("Q9HFC9", "MTP4")], decoys=[], copy="multi", role="auxiliary", placement="no", cut="no cut",
         risk="All four references are one species, so the leave-one-out score is optimistic. 54 to 55 residues.", note="Pfam PF02066."),
    dict(id="mt_type12_cup1", name="copper metallothionein, type 12 family (Cup1 of Saccharomyces cerevisiae)", metals=["Cu", "Cd"],
         refs=[("P0CX80", "CUP1-1")], decoys=[], copy="multi", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 61 residues. UniProt has two entries for two copies of the locus (CUP1-1, CUP1-2); if the copies are tandem repeats, a collapsed assembly hides the copy number (UNVERIFIED for BFD assemblies).",
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 61 residues. UniProt has two entries for two copies of the locus (CUP1-1, CUP1-2); if the copies are tandem repeats, a collapsed assembly hides the copy number (UNVERIFIED for BFD assemblies).",
         note="P0CX81 (CUP1-2) is the second copy of the same locus and is not listed. Pfam PF11403."),
    dict(id="mt_type13_crs5", name="metallothionein-like protein, type 13 family (Crs5 of Saccharomyces cerevisiae)", metals=["Cu", "Zn"],
         refs=[("P41902", "CRS5")], decoys=[], copy="single", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 69 residues.", note="Pfam PF12809."),
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 69 residues.", note="Pfam PF12809."),
    dict(id="mt_zym1", name="zinc metallothionein (Zym1 of Schizosaccharomyces pombe)", metals=["Zn"],
         refs=[("Q9UTC0", "zym1")], decoys=[], copy="single", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 50 residues.",
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 50 residues.",
         note="Pfam PF12749. The only reviewed fungal entry retrieved for zinc ion sequestering activity (GO:0140486, 1 entry)."),
    dict(id="mt_cmta", name="copper metallothionein A (CmtA of Aspergillus fumigatus)", metals=["Cu"],
         refs=[("A4DA78", "cmtA")], decoys=[], copy="single", role="auxiliary", placement="no", cut="no cut",
-        risk="Single reference, no decoy: the owner min_score rule gives no cutoff. 111 residues.", note="Pfam PF25277."),
+        risk="Single reference, no decoy: the owner min_score rule gives no cutoff, so this family is on the short-ORF scan list and is not a census step. 111 residues.", note="Pfam PF25277."),
    dict(id="mt_cmt_cryptococcus", name="copper metallothioneins of Cryptococcus neoformans (Cmt1 and Cmt2)", metals=["Cu"],
         refs=[("J9VXB3", "CMT1"), ("J9VL95", "CMT2")], decoys=[], copy="multi", role="auxiliary", placement="no", cut="no cut",
         risk="Both references are one species. 122 and 183 residues of repeated cysteine-rich segments; alignment of repeats is ambiguous. No Pfam family in the records.",

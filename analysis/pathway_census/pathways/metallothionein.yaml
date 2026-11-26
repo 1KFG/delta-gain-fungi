@@ -1,4 +1,4 @@
-# Metallothioneins: one step per UniProt metallothionein family with a reviewed fungal entry (metal topic, candidate gene set, 2026-11-26).
+# Metallothioneins: the three families with more than one reference (the six single-reference families are a short-ORF scan list, not steps) (metal topic, candidate gene set, 2026-11-26).
 #
 # Status: DRAFT for the owner's review gate. Pathway-level verified: false.
 # Do not build HMMs and do not run a census against this file before the owner has reviewed the step list.
@@ -8,15 +8,21 @@
 # Reference checks: refs/metallothionein/provenance.tsv, refs/metallothionein/decoys/provenance.tsv, refs/metallothionein/UNVERIFIED.md.
 # Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
 #
-# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a
-# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,
-# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read
-# to set the flag. It never means a person reviewed it.
-# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,
-# and the accession is not a reference of the same step. A decoy pmid is always null.
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
 #
 # Field notes:
-# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: refs/metallothionein/short_orf_scan/.
 # - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
 #   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
 # - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
@@ -31,9 +37,9 @@ id: metallothionein
 verified: false
 routes:
   - id: metallothionein_families
-    name: "fungal metallothionein families (UniProt 'metallothionein superfamily', types 8 to 13 and three unplaced families)"
-    step_ids: [mt_type8, mt_type9_cgla_mt1, mt_type10_cgla_mt2, mt_type11_yarrowia, mt_type12_cup1, mt_type13_crs5, mt_zym1, mt_cmta, mt_cmt_cryptococcus]
-    note: "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps."
+    name: "fungal metallothionein families with more than one reference (UniProt 'metallothionein superfamily', types 8 and 11, and the Cryptococcus family)"
+    step_ids: [mt_type8, mt_type11_yarrowia, mt_cmt_cryptococcus]
+    note: "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps. Six more families with one reference each are not steps (owner decision, 2026-11-26): see refs/metallothionein/short_orf_scan/README.md."
 steps:
   - id: mt_type8
     name: "metallothionein, type 8 family (Cmt of Neurospora crassa)"
@@ -45,26 +51,31 @@ steps:
         gene_name: "cmt"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P04358
         species: "Agaricus bisporus"
         gene_name: "P04358_metallothionein_Abisp"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q00369
         species: "Colletotrichum gloeosporioides"
         gene_name: "CAP5"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q99334
         species: "Colletotrichum gloeosporioides"
         gene_name: "CAP3"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P84865
         species: "Neonectria lugdunensis"
         gene_name: "P84865_metallothionein_Nlugd"
         pmid: "15939401"
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: []
     copy_expect: multi
     role: auxiliary
@@ -72,42 +83,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "P04358 and P84865 have no gene name in UniProt; the names are curator labels. Evidence (UniProt evidence codes of the 5 references; no abstract read unless a PMID is named here): 4 annotation_only, 1 function_exp; 5 of 5 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Proteins of 24 to 27 residues. A profile of this length has low power, and genes this short are often not annotated. Absence from the proteome is not evidence of absence. Gene names: cmt (Neurospora crassa); P04358_metallothionein_Abisp (Agaricus bisporus); CAP5 (Colletotrichum gloeosporioides); CAP3 (Colletotrichum gloeosporioides); P84865_metallothionein_Nlugd (Neonectria lugdunensis). A gene name is valid only with its organism."
-
-  - id: mt_type9_cgla_mt1
-    name: "metallothionein, type 9 family (MT-I of Candida glabrata)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: P15113
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "MT-I"
-        pmid: null
-        verified: false
-    domains_any: []
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "P15113 and P15114 are the only reviewed fungal entries retrieved for response to silver ion (GO:0010272, 2 entries). Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 annotation_only; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 63 residues. Gene names: MT-I (Candida glabrata). A gene name is valid only with its organism."
-
-  - id: mt_type10_cgla_mt2
-    name: "metallothionein, type 10 family (MT-II of Candida glabrata)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: P15114
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "MT-II"
-        pmid: null
-        verified: false
-    domains_any: []
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "See mt_type9_cgla_mt1. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 annotation_only; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 52 residues. Gene names: MT-II (Candida glabrata). A gene name is valid only with its organism."
 
   - id: mt_type11_yarrowia
     name: "metallothionein, type 11 family (MTP1 to MTP4 of Yarrowia lipolytica)"
@@ -119,21 +94,25 @@ steps:
         gene_name: "MTP1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P41928
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "MTP2"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q9HFD0
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "MTP3"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q9HFC9
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "MTP4"
         pmid: null
         verified: false
+        uniprot_checked: false
     domains_any: [PF02066]
     copy_expect: multi
     role: auxiliary
@@ -141,78 +120,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "Pfam PF02066. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 4 annotation_only; 4 of 4 references are fungal. Cut: no cut. Tree placement needed: no. Risks: All four references are one species, so the leave-one-out score is optimistic. 54 to 55 residues. Gene names: MTP1 (Yarrowia lipolytica); MTP2 (Yarrowia lipolytica); MTP3 (Yarrowia lipolytica); MTP4 (Yarrowia lipolytica). A gene name is valid only with its organism."
-
-  - id: mt_type12_cup1
-    name: "copper metallothionein, type 12 family (Cup1 of Saccharomyces cerevisiae)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: P0CX80
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CUP1-1"
-        pmid: null
-        verified: false
-    domains_any: [PF11403]
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "P0CX81 (CUP1-2) is the second copy of the same locus and is not listed. Pfam PF11403. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 annotation_only; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 61 residues. UniProt has two entries for two copies of the locus (CUP1-1, CUP1-2); if the copies are tandem repeats, a collapsed assembly hides the copy number (UNVERIFIED for BFD assemblies). Gene names: CUP1-1 (Saccharomyces cerevisiae). A gene name is valid only with its organism."
-
-  - id: mt_type13_crs5
-    name: "metallothionein-like protein, type 13 family (Crs5 of Saccharomyces cerevisiae)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: P41902
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CRS5"
-        pmid: null
-        verified: false
-    domains_any: [PF12809]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Pfam PF12809. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 annotation_only; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 69 residues. Gene names: CRS5 (Saccharomyces cerevisiae). A gene name is valid only with its organism."
-
-  - id: mt_zym1
-    name: "zinc metallothionein (Zym1 of Schizosaccharomyces pombe)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: Q9UTC0
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "zym1"
-        pmid: "12050156"
-        verified: true
-    domains_any: [PF12749]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Pfam PF12749. The only reviewed fungal entry retrieved for zinc ion sequestering activity (GO:0140486, 1 entry). Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 function_exp; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 50 residues. Gene names: zym1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
-
-  - id: mt_cmta
-    name: "copper metallothionein A (CmtA of Aspergillus fumigatus)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: A4DA78
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "cmtA"
-        pmid: "28467895"
-        verified: true
-    domains_any: [PF25277]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Pfam PF25277. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 mutant; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Single reference, no decoy: the owner min_score rule gives no cutoff. 111 residues. Gene names: cmtA (Aspergillus fumigatus). A gene name is valid only with its organism."
 
   - id: mt_cmt_cryptococcus
     name: "copper metallothioneins of Cryptococcus neoformans (Cmt1 and Cmt2)"
@@ -223,12 +130,14 @@ steps:
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "CMT1"
         pmid: "23498952"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J9VL95
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "CMT2"
         pmid: "23498952"
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: []
     copy_expect: multi
     role: auxiliary

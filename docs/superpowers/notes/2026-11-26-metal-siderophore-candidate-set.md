@@ -11,69 +11,101 @@ toc-depth: 3
 
 - This is a **candidate gene set** for review. It is a list of steps, reference proteins and decoys. It is not a census result. No HMM was built, no search was run and no SLURM job was submitted.
 - All six pathway files have `verified: false`. Every `copy_expect`, cut rule, placement rule and risk statement is PROPOSED.
-- **`verified: true` on a reference is a machine rule, not a reading of the paper.** It means: reviewed UniProt entry, gene name found in the entry, an experimental evidence code (ECO:0000269) on the catalytic activity, disruption phenotype or function text, and a PMID that PubMed returns. No abstract was read to set a flag. 147 of 191 references pass; 44 do not.
-- 8 abstracts were read (listed in section 7). Every other PMID in the files was checked for existence only.
-- The evidence is uneven by metal. Iron has 26 steps and 98 references. Mercury and lead have no gene of their own: 0 reviewed fungal UniProt entries carry a mercury or lead GO term (8 terms checked). Chromium rests on one unreviewed entry.
-- 105 GO terms were checked and gave 738 distinct reviewed fungal entries. Not all 738 were read. The broad terms (for example "metal ion transport", 308 entries) were used as a net, and only the entries listed in section 4 were screened one by one.
-- The owner widened the topic on 2026-11-26 from iron and siderophores to all metals, and asked for a split by metal or function. This note covers the widened topic. The file `pathways/metal_siderophore.yaml` of the first brief was not written; six files replace it (section 2).
+- **Two flags with two meanings** (owner decision, 2026-11-26; section 0):
+  - `verified: true` means that the paper of the reference was read. **2 of 140 references** have it, from abstracts read by the curation agent. No decoy has it.
+  - `uniprot_checked: true` is a **machine rule**; no paper was read for it. For a reference: reviewed UniProt entry, gene name found in the entry, an experimental evidence code (ECO:0000269) on the catalytic activity, disruption phenotype or function text of the entry, and a PMID for that evidence that PubMed returns. 111 of 140 references pass; 29 do not. For a decoy: reviewed entry, gene name found in the entry, not a reference of the same step. 99 of 100 pass.
+- 8 abstracts were read (section 7). Every other PMID in the files was checked for existence only.
+- The evidence is uneven by metal. Iron has 18 steps and 79 references. Mercury and lead have no gene of their own: 0 reviewed fungal UniProt entries carry a mercury or lead GO term (8 terms checked). Mercury, lead and chromium have no census step (section 0).
+- 105 GO terms were checked and gave 738 distinct reviewed fungal entries. Not all 738 were read. The broad terms (for example "metal ion transport", 308 entries) were used as a net, and only the entries under the specific terms were screened one by one.
+- The owner widened the topic on 2026-11-26 from iron and siderophores to all metals, and asked for a split by metal or function. The file `pathways/metal_siderophore.yaml` of the first brief was not written; six files replace it (section 2).
+- **20 of the 56 curated entries are not census steps** (owner decisions, section 0): 14 parked entries and 6 single-reference metallothionein families. They are kept in marked folders, they are not searched, and they are not counted in the tables below. So this census cannot report catecholate siderophores, iron or copper regulators, mitochondrial copper chaperones, Golgi manganese transport or chromate transport.
 :::
+
+## 0. Owner decisions (2026-11-26)
+
+Source: the owner's answers to the questions of the first version of this note, relayed by the coordinating session in four messages on 2026-11-26. The owner stated that all of them will be revisited in later iterations, so parked items are kept and not deleted. All files were regenerated with `build.py` after these decisions; nothing was edited by hand.
+
+| Question (first version) | Decision | Applied as |
+|---|---|---|
+| Q1, split | The six-file split is accepted as it is. | No change. |
+| Q3, the `verified` rule | The machine rule must not be called `verified`. In this repository `verified: true` means that a person read the paper for that reference. | New optional key `uniprot_checked` (YAML bool) on a reference and on a decoy, in `pathway_census/defs.py` (backward compatible; 5 new tests in `tests/test_defs.py`; README schema paragraph updated). The machine-rule result moved to `uniprot_checked`. `verified` is false for every reference and decoy, except the 2 references whose supporting abstract was read (below). |
+| Q4, metallothioneins | Keep as HMM census steps only the three families with more than one reference. Move the other six to a documented short-ORF scan list. | `metallothionein.yaml` has 3 steps. The 6 single-reference families are in `refs/metallothionein/short_orf_scan/` (FASTA, `provenance.tsv`, `README.md`). The scan is a later, separate method and is not done here. |
+| Q5, enterobactin | Park the five steps. Keep them, do not search them. They wait for yeast sequences. | The 5 steps and the route `catecholate_enterobactin_hgt` are out of `siderophore_iron.yaml`. References and decoys are in `refs/siderophore_iron/parked_enterobactin/` (section 4.7). |
+| Q2, routes as modules | Accepted. | Stated in the header and in the route notes of each YAML. A route whose steps are all parked is not written. |
+| Q6 and Q7, joint trees | Three joint trees accepted: the NRPS adenylation-domain tree (the adenylation-domain cut rule is accepted as PROPOSED), the P1B-type ATPase tree, and the multicopper oxidase tree of the melanin census, reused. | Stated in the cut text of the 3 NRPS steps, of `cu_atpase_p1b` and `pca1_cd_atpase`, and of `ferroxidase_fet3`. The melanin calls may need a rerun on the joint tree for consistency. **That rerun is not done here.** No tree was built. |
+| Q8, mercury and lead | Keep `ycf1_abcc`; tag it for arsenic and cadmium only. Mercury and lead are recorded as "literature only, no gene-level evidence". | `metals` of the step is Cd, As. No Hg or Pb row in the metal table. |
+| Q9, chromate | Park `chromate_transporter_chr`. | `refs/heavy_metal_detox/parked/`. |
+| Q10, control and calcium steps | Park `cox17`, `sco1`, `pmr1_p2a_atpase`, `gdt1`. | `refs/copper/parked/` and `refs/manganese_nickel_cobalt/parked/`. |
+| Q11, not included | Do not add heme uptake, siderophore esterases, polyphosphate or zinc regulators now. | They stay in `refs/metal_topic/considered_not_steps.tsv`. |
+| Q12, regulators | Park the four regulator steps. | `sre_gata_repressor`, `hapx`, `aft` in `refs/siderophore_iron/parked/`; `copper_fist_tf` in `refs/copper/parked/`. |
+
+Each parked folder has a `README.md` that lists why each entry is parked and what would unpark it. Section 4.7 lists all of them.
+
+**The 2 references with `verified: true`.** The rule: the abstract was read on 2026-11-26, it names the protein and the organism of the entry, it states an assay or a mutant phenotype, and the UniProt entry cites the paper. This is an abstract read by the curation agent, not a full paper read by a person; the owner may want to hold these two at `false` as well (question 3 in section 12).
+
+| Step | Accession | Protein, organism | PMID | What the abstract states |
+|---|---|---|---|---|
+| `nrps_coprinoferrin_type` | A0A248AFK6 | NPS2 (CsNPS2), *Ceriporiopsis subvermispora* B | 28842536 | the full-length enzyme made the linear trimer basidioferrin in vitro |
+| `pra1_zincophore` | P87020 | Pra1, *Candida albicans* | 22761575 | recombinant Pra1 bound zinc in vitro; deletion of PRA1 prevented sequestration and use of host zinc |
+
+Abstracts read that set no flag: PMID 20038606 names aspf2 of *Aspergillus fumigatus*, but the entry P79017 does not cite it and carries no gene name aspf2. PMID 38415839 shows Enb1 of *Starmerella bombicola*; the reference Q08299 is the *Saccharomyces cerevisiae* protein. PMID 25926993 (*Sporobolomyces* PCS1), 8706873 (*Absidia spinosa* ferritin), 30799038 and 32727924 support no reference of the set.
 
 ## 1. Summary
 
-MEASURED (from `analysis/pathway_census/refs/metal_topic/steps.tsv`, written by `curation_scripts/metal_siderophore/build.py`):
+MEASURED (from `analysis/pathway_census/refs/metal_topic/steps.tsv`, `counts_by_pathway.tsv` and `counts_by_metal.tsv`, written by `curation_scripts/metal_siderophore/build.py`):
 
-- **56 steps in 6 pathway files, 191 references, 126 decoys.**
-- References: 147 `verified: true`, 44 `verified: false`. 175 of 191 are fungal; 16 are bacterial, plant or animal proteins and are never fungal evidence.
-- Evidence level of the 191 references (UniProt evidence codes): 24 assay, 71 mutant phenotype, 52 experimental code on the function text only, 44 annotation only.
-- Decoys: 125 `verified: true`, 1 `verified: false` (Q75QK1, unreviewed). The 126 decoy rows are 101 distinct proteins. 15 proteins are a reference of one step and a decoy of another step.
-- `validate()` gives 0 errors for each of the 6 files. The test suite gives 887 passed, 2 skipped (`/usr/bin/python3.12 -m pytest analysis/pathway_census/tests`, 2026-11-26). No code was added under `bin/` or `pathway_census/`, so no test was added.
+- **36 steps in 6 pathway files, 140 references, 100 decoys.** (The curation holds 56 entries and 191 references; 20 entries with 51 references and 26 decoys are parked or set aside.)
+- References: **2 human-verified** (`verified: true`, abstract read); **111 UniProt-checked (machine rule)**, 29 not UniProt-checked. The 2 human-verified references are also UniProt-checked. 131 of 140 are fungal; 9 are bacterial, plant or animal proteins and are never fungal evidence.
+- Evidence level of the 140 references (UniProt evidence codes, not a reading of papers): 18 assay, 54 mutant phenotype, 39 experimental code on the function text only, 29 annotation only.
+- Decoys: 0 human-verified; 99 UniProt-checked (machine rule), 1 not (Q75QK1, unreviewed). The 100 decoy rows are 83 distinct proteins. 12 proteins are a reference of one step and a decoy of another step.
+- Not steps: 20 entries with 51 references and 26 decoys (14 parked entries in 5 folders, 6 metallothionein families for a short-ORF scan). All 51 references have `verified: false`; 36 are UniProt-checked (machine rule).
+- `validate()` gives 0 errors for each of the 6 files. The test suite result is in section 13.
 
-| Pathway file | Steps | References (fungal; verified) | Decoys (verified) |
-|---|---|---|---|
-| `siderophore_iron` | 25 | 94 (87; 81) | 90 (90) |
-| `copper` | 7 | 37 (37; 26) | 10 (10) |
-| `zinc` | 4 | 12 (11; 10) | 9 (9) |
-| `manganese_nickel_cobalt` | 4 | 13 (13; 9) | 5 (5) |
-| `heavy_metal_detox` | 7 | 18 (10; 16) | 12 (11) |
-| `metallothionein` | 9 | 17 (17; 5) | 0 (0) |
-| **Total** | **56** | **191 (175; 147)** | **126 (125)** |
+Columns: "UniProt-checked" and "not checked" are the machine rule. "Read" is `verified: true`.
 
-Counts per metal. **A step that handles two metals is counted once for each metal, so this table does not sum to 56 steps.** It sums to 77 step-metal pairs. Source: `refs/metal_topic/counts_by_metal.tsv`.
+| Pathway file | Steps | References | fungal | UniProt-checked | not checked | Read (`verified`) | Decoys | UniProt-checked | Read |
+|---|---|---|---|---|---|---|---|---|---|
+| `siderophore_iron` | 17 | 75 | 73 | 63 | 12 | 1 | 70 | 70 | 0 |
+| `copper` | 4 | 21 | 21 | 15 | 6 | 0 | 8 | 8 | 0 |
+| `zinc` | 4 | 12 | 11 | 10 | 2 | 1 | 9 | 9 | 0 |
+| `manganese_nickel_cobalt` | 2 | 6 | 6 | 6 | 0 | 0 | 1 | 1 | 0 |
+| `heavy_metal_detox` | 6 | 15 | 9 | 14 | 1 | 0 | 12 | 11 | 0 |
+| `metallothionein` | 3 | 11 | 11 | 3 | 8 | 0 | 0 | 0 | 0 |
+| **Total** | **36** | **140** | **131** | **111** | **29** | **2** | **100** | **99** | **0** |
 
-| Metal | Steps | References (fungal; verified; UNVERIFIED) | Decoys (verified) | Comment |
-|---|---|---|---|---|
-| Fe | 26 | 98 (91; 85; 13) | 90 (90) | 25 steps of `siderophore_iron` plus `nramp_smf` |
-| Cu | 19 | 73 (70; 46; 27) | 21 (20) | includes 8 metallothionein steps and the shared reductase and ferroxidase |
-| Zn | 7 | 16 (15; 12; 4) | 9 (9) | |
-| Cd | 7 | 19 (15; 17; 2) | 12 (11) | |
-| Mn | 4 | 14 (14; 8; 6) | 4 (4) | |
-| As | 4 | 12 (7; 12; 0) | 7 (6) | |
-| Co | 3 | 9 (9; 9; 0) | 5 (5) | no cobalt-only step |
-| Ag | 3 | 6 (6; 3; 3) | 4 (4) | no silver-only step; copper proteins only |
-| Cr | 1 | 3 (1; 2; 1) | 0 (0) | thin: one unreviewed fungal entry |
-| Ni | 1 | 2 (2; 2; 0) | 1 (1) | |
-| Hg | 1 | 4 (4; 4; 0) | 2 (2) | `ycf1_abcc` only; no mercury evidence in the records |
-| Pb | 1 | 4 (4; 4; 0) | 2 (2) | `ycf1_abcc` only; one paper title |
+Counts per metal. **A step that handles two metals is counted once for each metal, so this table does not sum to 36 steps.** It sums to 51 step-metal pairs.
 
-## 2. The split into six files, and why (PROPOSED)
+| Metal | Steps | References | fungal | UniProt-checked | not checked | Read (`verified`) | Decoys | UniProt-checked | Read |
+|---|---|---|---|---|---|---|---|---|---|
+| Ag | 1 | 4 | 4 | 3 | 1 | 0 | 4 | 4 | 0 |
+| As | 4 | 12 | 7 | 12 | 0 | 0 | 7 | 6 | 0 |
+| Cd | 6 | 18 | 14 | 17 | 1 | 0 | 12 | 11 | 0 |
+| Co | 3 | 9 | 9 | 9 | 0 | 0 | 5 | 5 | 0 |
+| Cu | 11 | 52 | 49 | 34 | 18 | 0 | 19 | 18 | 0 |
+| Fe | 18 | 79 | 77 | 67 | 12 | 1 | 70 | 70 | 0 |
+| Mn | 2 | 7 | 7 | 5 | 2 | 0 | 0 | 0 | 0 |
+| Ni | 1 | 2 | 2 | 2 | 0 | 0 | 1 | 1 | 0 |
+| Zn | 5 | 14 | 13 | 11 | 3 | 1 | 9 | 9 | 0 |
+
+Comments on the metal table: Fe is the 17 steps of `siderophore_iron` plus `nramp_smf`. Cu is the 4 steps of `copper`, the 3 metallothionein steps, the shared reductase, ferroxidase and Fet4, and phytochelatin synthase. Mn is `nramp_smf` and `vit_ccc1`. Co has no cobalt-only step. Ag is `cu_atpase_p1b` only. **Hg, Pb and Cr have no row**: mercury and lead are literature only, with no gene-level evidence, and the chromate step is parked.
+
+## 2. The split into six files, and why (accepted by the owner, 2026-11-26)
 
 The first brief asked for one file, `metal_siderophore.yaml`. The owner then asked for a split. The split is by metal where a metal has its own machinery, and by function where one machinery handles several metals.
 
 | File | Content | Reason for a separate file |
 |---|---|---|
-| `siderophore_iron` | siderophore biosynthesis (hydroxamate, carboxylate, catecholate), siderophore uptake, reductive iron assimilation, low-affinity uptake, storage, iron regulators | the only part with reaction chains; the routes carry "type" signal (which siderophore class a genome can make) |
-| `copper` | Ctr uptake, P1B-type ATPase, chaperones, copper-fist regulators | one metal, one set of families |
+| `siderophore_iron` | siderophore biosynthesis (hydroxamate, carboxylate), siderophore uptake, reductive iron assimilation, low-affinity uptake, storage | the only part with reaction chains; the routes carry "type" signal (which siderophore class a genome can make) |
+| `copper` | Ctr uptake, P1B-type ATPase, the chaperones Atx1 and Ccs1 | one metal, one set of families |
 | `zinc` | ZIP uptake, CDF vacuolar transporters, Pra1 zincophore, Zng1 chaperone | one metal; Cot1 puts cobalt here too |
-| `manganese_nickel_cobalt` | NRAMP, Pmr1, Gdt1, Nic1 | small, general divalent-metal transport; few steps per metal |
-| `heavy_metal_detox` | phytochelatin, vacuolar ABC transporters, cadmium ATPase, arsenic resistance, chromate transporter | toxic metals; defined by detoxification, not by one metal |
-| `metallothionein` | 9 metallothionein families | short proteins that need a different method; a separate file keeps their caveats out of the other files |
+| `manganese_nickel_cobalt` | NRAMP, Nic1 | small, general divalent-metal transport; few steps per metal |
+| `heavy_metal_detox` | phytochelatin, vacuolar ABC transporters, cadmium ATPase, arsenic resistance | toxic metals; defined by detoxification, not by one metal |
+| `metallothionein` | 3 metallothionein families with more than one reference | short proteins; a separate file keeps their caveats out of the other files |
 
 Two reading traps follow from the split:
 
-1. **A route in these files is a module, not always a chain.** The census tool reads a route as a step order. Only the siderophore biosynthesis routes are chains. Each route note says which it is.
-2. **Three steps are shared between metals and live in one file only.** `ferric_reductase` and `ferroxidase_fet3` (iron and copper) are in `siderophore_iron`. `vit_ccc1` (iron and manganese) is in `siderophore_iron`. `cdf_zrc1` (zinc, cobalt, cadmium) is in `zinc`. The per-metal table counts them under each metal.
-
-The alternative is one file with all 56 steps. It was not chosen because the tool reports per pathway, and one report with 56 steps and 25 routes would mix chains and modules.
+1. **A route in these files is a module, not always a chain** (accepted by the owner). The census tool reads a route as a step order. Only the siderophore biosynthesis routes are chains. Each route note says which it is.
+2. **Four steps are shared between metals and live in one file only.** `ferric_reductase`, `ferroxidase_fet3` (iron and copper), `fet4_low_affinity` (iron, copper, zinc) and `vit_ccc1` (iron and manganese) are in `siderophore_iron`. `cdf_zrc1` (zinc, cobalt, cadmium) is in `zinc`. The per-metal table counts them under each metal.
 
 ## 3. Bounding rule (PROPOSED)
 
@@ -94,154 +126,157 @@ A gene is out when it only uses a metal as a cofactor, when it belongs to iron-s
 | Ferritin and Ccc1 (protection against Fenton chemistry) | steps here, because the function is iron storage |
 | Glutathione exchangers Gex1 and Gex2 (SIT family) | decoys of `sit_transporter` |
 | Glutathione biosynthesis (gcs1, gsa1), monothiol glutaredoxins (Grx3, Grx4) | not steps; they carry cadmium and iron GO terms; left to the ROS topic |
-| Yap1 | decoy of `hapx` |
+| Yap1 | decoy of the parked entry `hapx` |
 | Phytochelatin synthase and Ycf1 (use glutathione or its conjugates) | steps here; the enzyme and transporter act on the metal complex |
 | Iron-sulphur cluster assembly (Atm1, Isu1, Nfs1, frataxin) | not steps; Atm1 is a decoy of `hmt1_abcb` |
 
 MEASURED reason for the care: the GO search for zinc and copper homeostasis returns the fungal Sod1 entries (for example O59924 carries GO:0055070, GO:0006878, GO:0006825 and GO:0006882). A list built from GO terms alone would put Sod1 in this topic.
 
-## 4. Proposed step list
+## 4. Step list
 
-Columns: References = number (fungal; verified). Evidence = assay / mutant / function text only / annotation only, from UniProt evidence codes. Length = reference length in residues. Source: `refs/metal_topic/steps.tsv`. The cut rule and the risk text of each step are in the `lineage_note` of the YAML and in the `cut` and `risk` columns of `steps.tsv`.
+Columns: References = number (fungal; UniProt-checked by the machine rule; read, that is `verified: true`). Evidence = assay / mutant / function text only / annotation only, from UniProt evidence codes. Length = reference length in residues. Source: `refs/metal_topic/steps.tsv`. The cut rule and the risk text of each step are in the `lineage_note` of the YAML and in the `cut` and `risk` columns of `steps.tsv`.
 
-### 4.1 `siderophore_iron` (25 steps)
+### 4.1 `siderophore_iron` (17 steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `orn_n5_monooxygenase` | Fe | 8 (8; 7) | 3/2/2/1 | 5 | single | yes | 431-649 |
-| `sidi_mevalonyl_coa_ligase` | Fe | 2 (2; 2) | 0/2/0/0 | 4 | single | yes | 576-590 |
-| `sidh_mevalonyl_coa_hydratase` | Fe | 2 (2; 2) | 0/2/0/0 | 2 | single | yes | 270-280 |
-| `n5_transacylase_sidf` | Fe | 5 (5; 5) | 0/4/1/0 | 6 | single | yes | 427-462 |
-| `n5_acetyltransferase_sidl` | Fe | 2 (2; 2) | 0/2/0/0 | 5 | single | yes | 484-529 |
-| `sidg_fsc_acetyltransferase` | Fe | 1 (1; 1) | 0/1/0/0 | 2 | single | yes | 235 |
-| `nrps_ferrichrome_type` | Fe | 8 (8; 7) | 0/5/2/1 | 8 | single | yes | 4114-5386 |
-| `nrps_fusarinine_type` | Fe | 4 (4; 4) | 0/4/0/0 | 7 | single | yes | 1460-2083 |
-| `nrps_coprinoferrin_type` | Fe | 2 (2; 2) | 0/1/1/0 | 6 | single | yes | 2410-2464 |
-| `nis_rhizoferrin_synthetase` | Fe | 1 (1; 1) | 0/0/1/0 | 6 | single | yes | 634 |
-| `entc_isochorismate_synthase` | Fe | 1 (0; 1) | 1/0/0/0 | 3 | single | yes | 391 |
-| `entb_isochorismatase` | Fe | 1 (0; 1) | 1/0/0/0 | 1 | single | yes | 285 |
-| `enta_dehydrogenase` | Fe | 1 (0; 1) | 1/0/0/0 | 1 | single | yes | 248 |
-| `ente_dhb_amp_ligase` | Fe | 1 (0; 1) | 1/0/0/0 | 3 | single | yes | 536 |
-| `entf_nrps` | Fe | 1 (0; 1) | 1/0/0/0 | 3 | single | yes | 1293 |
-| `sit_transporter` | Fe | 10 (10; 10) | 0/2/8/0 | 7 | multi | yes | 577-659 |
-| `ferric_reductase` | Fe, Cu | 7 (7; 6) | 1/3/2/1 | 4 | multi | yes | 564-760 |
-| `ferroxidase_fet3` | Fe, Cu | 7 (7; 5) | 1/2/2/2 | 6 | multi | yes | 592-636 |
-| `iron_permease_ftr1` | Fe | 7 (7; 5) | 0/3/2/2 | 0 | multi | no | 362-486 |
-| `fet4_low_affinity` | Fe, Cu, Zn | 2 (2; 1) | 0/0/1/1 | 0 | single | no | 552-584 |
-| `vit_ccc1` | Fe, Mn | 3 (3; 1) | 1/0/0/2 | 0 | single | no | 242-322 |
-| `ferritin` | Fe | 4 (2; 2) | 1/0/1/2 | 2 | single | yes | 175-202 |
-| `sre_gata_repressor` | Fe | 7 (7; 6) | 0/4/2/1 | 6 | single | yes | 517-1084 |
-| `hapx` | Fe | 4 (4; 4) | 0/3/1/0 | 3 | single | yes | 295-704 |
-| `aft` | Fe | 3 (3; 3) | 0/2/1/0 | 0 | multi | no | 416-798 |
+| `orn_n5_monooxygenase` | Fe | 8 (8; 7; 0) | 3/2/2/1 | 5 | single | yes | 431-649 |
+| `sidi_mevalonyl_coa_ligase` | Fe | 2 (2; 2; 0) | 0/2/0/0 | 4 | single | yes | 576-590 |
+| `sidh_mevalonyl_coa_hydratase` | Fe | 2 (2; 2; 0) | 0/2/0/0 | 2 | single | yes | 270-280 |
+| `n5_transacylase_sidf` | Fe | 5 (5; 5; 0) | 0/4/1/0 | 6 | single | yes | 427-462 |
+| `n5_acetyltransferase_sidl` | Fe | 2 (2; 2; 0) | 0/2/0/0 | 5 | single | yes | 484-529 |
+| `sidg_fsc_acetyltransferase` | Fe | 1 (1; 1; 0) | 0/1/0/0 | 2 | single | yes | 235 |
+| `nrps_ferrichrome_type` | Fe | 8 (8; 7; 0) | 0/5/2/1 | 8 | single | yes | 4114-5386 |
+| `nrps_fusarinine_type` | Fe | 4 (4; 4; 0) | 0/4/0/0 | 7 | single | yes | 1460-2083 |
+| `nrps_coprinoferrin_type` | Fe | 2 (2; 2; 1) | 0/1/1/0 | 6 | single | yes | 2410-2464 |
+| `nis_rhizoferrin_synthetase` | Fe | 1 (1; 1; 0) | 0/0/1/0 | 6 | single | yes | 634 |
+| `sit_transporter` | Fe | 10 (10; 10; 0) | 0/2/8/0 | 7 | multi | yes | 577-659 |
+| `ferric_reductase` | Fe, Cu | 7 (7; 6; 0) | 1/3/2/1 | 4 | multi | yes | 564-760 |
+| `ferroxidase_fet3` | Fe, Cu | 7 (7; 5; 0) | 1/2/2/2 | 6 | multi | yes | 592-636 |
+| `iron_permease_ftr1` | Fe | 7 (7; 5; 0) | 0/3/2/2 | 0 | multi | no | 362-486 |
+| `fet4_low_affinity` | Fe, Cu, Zn | 2 (2; 1; 0) | 0/0/1/1 | 0 | single | no | 552-584 |
+| `vit_ccc1` | Fe, Mn | 3 (3; 1; 0) | 1/0/0/2 | 0 | single | no | 242-322 |
+| `ferritin` | Fe | 4 (2; 2; 0) | 1/0/1/2 | 2 | single | yes | 175-202 |
 
 How the steps give "type" signal (PROPOSED reading, no data yet):
 
 - **Hydroxamate, extracellular (fusarinine or coprogen type):** `orn_n5_monooxygenase` + `sidi` + `sidh` + `n5_transacylase_sidf` + `nrps_fusarinine_type`; `sidg` adds the triacetylfusarinine C end product.
 - **Hydroxamate, intracellular (ferrichrome type):** `orn_n5_monooxygenase` + `n5_acetyltransferase_sidl` + `nrps_ferrichrome_type`.
 - **Hydroxamate, basidiomycete one-module type:** `orn_n5_monooxygenase` + `nrps_coprinoferrin_type`. Source: PMID 28842536 (abstract read) reports a "type VI siderophore synthetase family" as widespread in basidiomycetes.
-- **Carboxylate (rhizoferrin):** `nis_rhizoferrin_synthetase`. Shown in *Rhizopus delemar* (PMID 28610916; UniProt I1C129). This is the NRPS-independent type.
-- **Catecholate (enterobactin), bacterial origin:** the five `ent*` steps. PMID 30799038 (abstract read) reports the horizontal transfer of a siderophore biosynthesis operon from relatives of *Escherichia coli* into a group of budding yeasts (keywords: *Wickerhamiella*, *Starmerella*, enterobactin). PMID 38415839 (abstract read) names the group the *Wickerhamiella/Starmerella* clade and shows that the fungal transporter Enb1 imports enterobactin.
+- **Carboxylate (rhizoferrin):** `nis_rhizoferrin_synthetase`. Shown in *Rhizopus delemar* (PMID 28610916, title read; UniProt I1C129). This is the NRPS-independent type.
+- **Catecholate (enterobactin), bacterial origin:** parked, not searched (section 4.7). So the census as defined here **cannot** report the catecholate type.
 - **User without a producer:** `sit_transporter` present and no biosynthesis route (the state of *Saccharomyces cerevisiae*, whose four SIT entries are references).
-- **Regulator type:** `sre_gata_repressor` and `hapx` against `aft`.
+- **Regulator type** (SreA / HapX against Aft): parked, not searched (section 4.7).
 
-### 4.2 `copper` (7 steps)
+### 4.2 `copper` (4 steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `ctr_transporter` | Cu | 9 (9; 7) | 2/3/2/2 | 0 | multi | no | 173-406 |
-| `cu_atpase_p1b` | Cu, Ag | 4 (4; 3) | 0/3/0/1 | 4 | multi | yes | 904-1254 |
-| `atx1` | Cu | 3 (3; 2) | 0/1/1/1 | 2 | single | yes | 68-79 |
-| `ccs1` | Cu | 5 (5; 3) | 0/1/2/2 | 2 | single | yes | 234-297 |
-| `cox17` | Cu | 3 (3; 2) | 0/1/1/1 | 0 | single | no | 69-76 |
-| `sco1` | Cu | 3 (3; 1) | 0/1/0/2 | 0 | multi | no | 263-301 |
-| `copper_fist_tf` | Cu | 10 (10; 8) | 0/4/4/2 | 2 | multi | yes | 225-1048 |
+| `ctr_transporter` | Cu | 9 (9; 7; 0) | 2/3/2/2 | 0 | multi | no | 173-406 |
+| `cu_atpase_p1b` | Cu, Ag | 4 (4; 3; 0) | 0/3/0/1 | 4 | multi | yes | 904-1254 |
+| `atx1` | Cu | 3 (3; 2; 0) | 0/1/1/1 | 2 | single | yes | 68-79 |
+| `ccs1` | Cu | 5 (5; 3; 0) | 0/1/2/2 | 2 | single | yes | 234-297 |
 
 ### 4.3 `zinc` (4 steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `zip_zrt_uptake` | Zn | 4 (4; 4) | 1/2/1/0 | 3 | multi | yes | 376-468 |
-| `cdf_zrc1` | Zn, Co, Cd | 3 (3; 3) | 1/2/0/0 | 4 | multi | yes | 387-442 |
-| `pra1_zincophore` | Zn | 2 (2; 1) | 0/1/0/1 | 1 | single | yes | 299-310 |
-| `zng1` | Zn | 3 (2; 2) | 2/0/0/1 | 1 | single | yes | 393-429 |
+| `zip_zrt_uptake` | Zn | 4 (4; 4; 0) | 1/2/1/0 | 3 | multi | yes | 376-468 |
+| `cdf_zrc1` | Zn, Co, Cd | 3 (3; 3; 0) | 1/2/0/0 | 4 | multi | yes | 387-442 |
+| `pra1_zincophore` | Zn | 2 (2; 1; 1) | 0/1/0/1 | 1 | single | yes | 299-310 |
+| `zng1` | Zn | 3 (2; 2; 0) | 2/0/0/1 | 1 | single | yes | 393-429 |
 
 `pra1_zincophore` is the zinc analogue of a siderophore system: PMID 22761575 (abstract read) reports that Pra1 of *Candida albicans* is a secreted zinc scavenger that binds back to the cell through Zrt1, and that PRA1 and ZRT1 are syntenic. The *Aspergillus fumigatus* pair is aspf2 and zrfC (PMID 20038606, abstract read).
 
-### 4.4 `manganese_nickel_cobalt` (4 steps)
+### 4.4 `manganese_nickel_cobalt` (2 steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `nramp_smf` | Mn, Fe, Co, Cd | 4 (4; 4) | 2/0/2/0 | 0 | multi | no | 473-575 |
-| `pmr1_p2a_atpase` | Mn | 4 (4; 2) | 0/1/1/2 | 4 | single | yes | 899-1061 |
-| `gdt1` | Mn | 3 (3; 1) | 1/0/0/2 | 0 | single | no | 262-287 |
-| `nicot_nic1` | Ni, Co | 2 (2; 2) | 0/1/1/0 | 1 | single | yes | 408-492 |
+| `nramp_smf` | Mn, Fe, Co, Cd | 4 (4; 4; 0) | 2/0/2/0 | 0 | multi | no | 473-575 |
+| `nicot_nic1` | Ni, Co | 2 (2; 2; 0) | 0/1/1/0 | 1 | single | yes | 408-492 |
 
-### 4.5 `heavy_metal_detox` (7 steps)
+### 4.5 `heavy_metal_detox` (6 steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `phytochelatin_synthase` | Cd, Cu, As | 4 (1; 4) | 1/1/2/0 | 1 | single | yes | 414-500 |
-| `hmt1_abcb` | Cd | 2 (1; 1) | 0/1/0/1 | 2 | single | yes | 801-830 |
-| `ycf1_abcc` | Cd, As, Hg, Pb | 4 (4; 4) | 1/2/1/0 | 2 | multi | yes | 1469-1559 |
-| `pca1_cd_atpase` | Cd | 1 (1; 1) | 1/0/0/0 | 3 | single | yes | 1216 |
-| `arr2_arsenate_reductase` | As | 1 (1; 1) | 0/0/1/0 | 2 | single | yes | 130 |
-| `acr3_arsenite_efflux` | As | 3 (1; 3) | 0/1/2/0 | 2 | single | yes | 357-404 |
-| `chromate_transporter_chr` | Cr | 3 (1; 2) | 0/0/2/1 | 0 | single | no | 401-560 |
+| `phytochelatin_synthase` | Cd, Cu, As | 4 (1; 4; 0) | 1/1/2/0 | 1 | single | yes | 414-500 |
+| `hmt1_abcb` | Cd | 2 (1; 1; 0) | 0/1/0/1 | 2 | single | yes | 801-830 |
+| `ycf1_abcc` | Cd, As | 4 (4; 4; 0) | 1/2/1/0 | 2 | multi | yes | 1469-1559 |
+| `pca1_cd_atpase` | Cd | 1 (1; 1; 0) | 1/0/0/0 | 3 | single | yes | 1216 |
+| `arr2_arsenate_reductase` | As | 1 (1; 1; 0) | 0/0/1/0 | 2 | single | yes | 130 |
+| `acr3_arsenite_efflux` | As | 3 (1; 3; 0) | 0/1/2/0 | 2 | single | yes | 357-404 |
 
 Phytochelatin synthase is the clearest lineage marker in this file: PMID 25926993 (abstract read) states that PCS homologs have a wide distribution in fungi and that their absence in most Ascomycota and Basidiomycota can be explained by a small number of gene losses.
 
-### 4.6 `metallothionein` (9 steps)
+### 4.6 `metallothionein` (3 steps) and the short-ORF scan list (6 families, not steps)
 
 | Step | Metals | References | Evidence | Decoys | Copy | Placement | Length |
 |---|---|---|---|---|---|---|---|
-| `mt_type8` | Cu | 5 (5; 1) | 0/0/1/4 | 0 | multi | no | 24-27 |
-| `mt_type9_cgla_mt1` | Cu, Ag | 1 (1; 0) | 0/0/0/1 | 0 | single | no | 63 |
-| `mt_type10_cgla_mt2` | Cu, Ag | 1 (1; 0) | 0/0/0/1 | 0 | multi | no | 52 |
-| `mt_type11_yarrowia` | Cu | 4 (4; 0) | 0/0/0/4 | 0 | multi | no | 54-55 |
-| `mt_type12_cup1` | Cu, Cd | 1 (1; 0) | 0/0/0/1 | 0 | multi | no | 61 |
-| `mt_type13_crs5` | Cu, Zn | 1 (1; 0) | 0/0/0/1 | 0 | single | no | 69 |
-| `mt_zym1` | Zn | 1 (1; 1) | 0/0/1/0 | 0 | single | no | 50 |
-| `mt_cmta` | Cu | 1 (1; 1) | 0/1/0/0 | 0 | single | no | 111 |
-| `mt_cmt_cryptococcus` | Cu | 2 (2; 2) | 0/2/0/0 | 0 | multi | no | 122-183 |
+| `mt_type8` | Cu | 5 (5; 1; 0) | 0/0/1/4 | 0 | multi | no | 24-27 |
+| `mt_type11_yarrowia` | Cu | 4 (4; 0; 0) | 0/0/0/4 | 0 | multi | no | 54-55 |
+| `mt_cmt_cryptococcus` | Cu | 2 (2; 2; 0) | 0/2/0/0 | 0 | multi | no | 122-183 |
 
-UniProt has 22 reviewed fungal entries in the "metallothionein superfamily". They fall in 6 numbered types (8 to 13) and 3 families without a type. One step was made per family, because the families are not shown to be homologous and one alignment of all of them would not be meaningful. 17 of the 22 entries are references. The 5 that are not: P0CX81 (second copy of CUP1) and four CRS5 entries of other *Saccharomyces cerevisiae* strains (A6ZNN4, B3LJ84, C8ZHZ1, C7GLG0).
+UniProt has 22 reviewed fungal entries in the "metallothionein superfamily". They fall in 6 numbered types (8 to 13) and 3 families without a type. The families are not shown to be homologous, so each is its own unit. 17 of the 22 entries were curated. The 5 that were not: P0CX81 (second copy of CUP1) and four CRS5 entries of other *Saccharomyces cerevisiae* strains (A6ZNN4, B3LJ84, C8ZHZ1, C7GLG0).
+
+By owner decision the 3 families with more than one reference are census steps (11 references). The 6 families with one reference are the **short-ORF scan list** in `refs/metallothionein/short_orf_scan/`: type 9 (P15113, *Candida glabrata* MT-I), type 10 (P15114, MT-II), type 12 (P0CX80, Cup1), type 13 (P41902, Crs5), Zym1 (Q9UTC0) and CmtA (A4DA78). 2 of the 6 are UniProt-checked (machine rule); none is read. The scan is a later, separate method. It is not done here and it is not designed here.
+
+Reading trap: the 3 remaining steps are still weak. `mt_type8` references are 24 to 27 residues. `mt_type11_yarrowia` has 4 references from one species, and `mt_cmt_cryptococcus` has 2 from one species, so a leave-one-out score is optimistic for both. None of the 3 has a decoy. 8 of the 11 references are not UniProt-checked.
+
+### 4.7 Parked entries (14 entries in 5 folders, not steps)
+
+Parked entries are kept with their references, decoys and provenance. They are out of the YAML, so no census tool reads them. Counts are from the `provenance.tsv` of each folder.
+
+| Folder | Entries | References | Decoys | Why parked | What would unpark |
+|---|---|---|---|---|---|
+| `refs/siderophore_iron/parked_enterobactin/` | `entc_isochorismate_synthase`, `entb_isochorismatase`, `enta_dehydrogenase`, `ente_dhb_amp_ligase`, `entf_nrps` | 5 | 11 | every reference is an *Escherichia coli* protein; a search cannot tell a transferred yeast gene from bacterial contamination | full text of PMID 30799038 and 38415839, and the ent accessions of the *Wickerhamiella/Starmerella* yeasts |
+| `refs/siderophore_iron/parked/` | `sre_gata_repressor`, `hapx`, `aft` | 14 | 9 | short DNA-binding domains; placement may not resolve the step; `aft` has no decoy | a clade test on a small genome set; a decoy for PF08731 |
+| `refs/copper/parked/` | `cox17`, `sco1`, `copper_fist_tf` | 16 | 2 | Cox17 and Sco1: expected in almost every aerobic fungus, little composition signal, no decoy; copper-fist: 40-residue domain, two functional types in one family | a decision to use Cox17 / Sco1 as short-gene controls; a clade test against the Haa1 decoys |
+| `refs/manganese_nickel_cobalt/parked/` | `pmr1_p2a_atpase`, `gdt1` | 7 | 4 | calcium is the main substrate in the records; 4 of 7 references are annotation only | gene-level evidence for a main manganese role in more than one species |
+| `refs/heavy_metal_detox/parked/` | `chromate_transporter_chr` | 3 | 0 | one unreviewed fungal entry, identity with CHR-1 UNVERIFIED, no decoy | full text of PMID 23085746 with the locus of chr-1; a decoy or outgroup |
+
+**Enterobactin, in more detail.** PMID 30799038 (abstract read) reports the horizontal transfer of a siderophore biosynthesis operon from relatives of *Escherichia coli* into a group of budding yeasts (keywords: *Wickerhamiella*, *Starmerella*, enterobactin). PMID 38415839 (abstract read) names the group the *Wickerhamiella/Starmerella* clade. The abstract of 30799038 does not list the genes of the yeast operon, and Europe PMC returned no full text on 2026-11-26. Three UniProt searches returned no yeast ent accession. UNVERIFIED: which of the five *Escherichia coli* enzymes the yeasts carry.
 
 ## 5. Design points for the analysis goal
 
 ### 5.1 Multi-domain proteins and the per-domain cut (PROPOSED)
 
-- **NRPS steps (4 steps: three fungal types and `entf_nrps`).** The references are 1,293 to 5,386 residues and have 1 to 3 or more adenylation domains. They are stored full length. The proposal: build each step model from the first adenylation domain, and call the step by placing every adenylation domain hit on **one joint NRPS tree** with the references of all NRPS steps and the non-siderophore NRPS decoys (SidE, ACV synthetase, Lys2, HC-toxin synthetase, GliP, enniatin synthase). This follows the joint PKS tree of the melanin census.
-- No cut was made here. UniProt gives adenylation Region features for some references and not for others: Q4WR82 (SidC) has three, O43103 (Sid2) and Q9P7T1 (Sib1) have none. The features that exist are in `refs/metal_topic/nrps_domain_features.tsv` (129 rows). A uniform cut needs a domain search of the references, which is an HMM run and was not done.
+- **NRPS steps (3 steps; rule accepted by the owner as PROPOSED).** The references are 1,460 to 5,386 residues and have 1 to 3 or more adenylation domains. They are stored full length. The proposal: build each step model from the first adenylation domain, and call the step by placing every adenylation domain hit on **one joint NRPS tree** with the references of all three NRPS steps and the non-siderophore NRPS decoys (SidE, ACV synthetase, Lys2, HC-toxin synthetase, GliP, enniatin synthase). This follows the joint PKS tree of the melanin census.
+- No cut was made here. UniProt gives adenylation Region features for some references and not for others: Q4WR82 (SidC) has three, O43103 (Sid2) and Q9P7T1 (Sib1) have none. The features that exist are in `refs/metal_topic/nrps_domain_features.tsv` (127 rows). A uniform cut needs a domain search of the references, which is an HMM run and was not done.
 - **P1B-type ATPases (`cu_atpase_p1b`, `pca1_cd_atpase`).** Call from the ATPase core on one joint tree. The N-terminal heavy-metal-associated domain (PF00403) is also the whole of Atx1 and the first domain of Ccs1.
 - **`ccs1`.** The call needs both domains. The second domain is Sod1-like, so a domain-only call would count Sod1.
-- **Short DNA-binding domains (`sre_gata_repressor`, `copper_fist_tf`).** The domain cut gives about 35 to 40 residues. Placement on so short an alignment may not resolve the step.
 
 ### 5.2 Steps that need tree placement
 
-37 of 56 steps are marked "placement: yes". 19 are marked "no": the 9 metallothionein steps and 10 steps for which no reviewed family member with another function was found (`iron_permease_ftr1`, `fet4_low_affinity`, `vit_ccc1`, `aft`, `ctr_transporter`, `cox17`, `sco1`, `nramp_smf`, `gdt1`, `chromate_transporter_chr`). "No decoy found" means that none was found in the reviewed entries that were screened. It does not show that the family has one function.
+28 of 36 steps are marked "placement: yes". 8 are marked "no": the 3 metallothionein steps and 5 steps for which no reviewed family member with another function was found (`iron_permease_ftr1`, `fet4_low_affinity`, `vit_ccc1`, `ctr_transporter`, `nramp_smf`). These 8 are also the 8 steps without a decoy. "No decoy found" means that none was found in the reviewed entries that were screened. It does not show that the family has one function.
 
-Three joint trees are needed, or one protein can be called in two steps:
+Three joint trees are needed, or one protein can be called in two steps. The owner accepted all three on 2026-11-26. None was built.
 
-1. NRPS adenylation domains: the 3 fungal NRPS steps and `entf_nrps`.
+1. NRPS adenylation domains: the 3 NRPS steps.
 2. P1B-type ATPases: `cu_atpase_p1b` and `pca1_cd_atpase`.
-3. Multicopper oxidases: `ferroxidase_fet3` here and `mco_abr1` / `laccase_abr2` of `melanin_dhn`. Abr1 (Q4WZB4) is a reference there and a decoy here.
+3. Multicopper oxidases: `ferroxidase_fet3` here and `mco_abr1` / `laccase_abr2` of `melanin_dhn`, on the melanin tree, reused. Abr1 (Q4WZB4) is a reference there and a decoy here. The melanin calls may need a rerun on the joint tree for consistency; that is not done here.
 
 ### 5.3 Steps likely to be "family present" only (PROPOSED, no data)
 
-`sidi_mevalonyl_coa_ligase` (adenylate-forming family), `sidh_mevalonyl_coa_hydratase` (enoyl-CoA hydratase family), `sidg_fsc_acetyltransferase` (GNAT), `enta_dehydrogenase` (short-chain dehydrogenase), `ycf1_abcc` (ABCC), `pmr1_p2a_atpase`, `sre_gata_repressor`, `atx1`, `arr2_arsenate_reductase` (rhodanese fold). For the siderophore steps, the gene cluster context is the stronger evidence than the family hit; the census has no cluster step yet.
+`sidi_mevalonyl_coa_ligase` (adenylate-forming family), `sidh_mevalonyl_coa_hydratase` (enoyl-CoA hydratase family), `sidg_fsc_acetyltransferase` (GNAT), `ycf1_abcc` (ABCC), `atx1`, `arr2_arsenate_reductase` (rhodanese fold). For the siderophore steps, the gene cluster context is stronger evidence than the family hit; the census has no cluster step yet.
 
 ### 5.4 Single-reference steps and the `min_score` rule
 
-- 15 of 56 steps have one reference. 9 more have two.
-- **6 steps have one reference and no decoy** (`mt_type9_cgla_mt1`, `mt_type10_cgla_mt2`, `mt_type12_cup1`, `mt_type13_crs5`, `mt_zym1`, `mt_cmta`). The owner's rule (2026-11-22) sets the cutoff of a single-reference step from its highest decoy score. For these 6 steps `bin/make_min_scores.py` will stop with an error. They need an owner decision before step 2.
-- 5 steps have no fungal reference at all (the `ent*` steps). Their references are *Escherichia coli* proteins.
+- 4 of 36 steps have one reference: `sidg_fsc_acetyltransferase`, `nis_rhizoferrin_synthetase`, `pca1_cd_atpase`, `arr2_arsenate_reductase`. Each has 2 or more decoys, so the owner's rule (highest decoy score as the floor) can give a cutoff. 9 more steps have two references.
+- No step has one reference and no decoy. The 6 that had were moved to the short-ORF scan list.
+- Every step has at least one fungal reference. The 5 entries without one are parked.
+
+**What can still stop `bin/make_min_scores.py`** (PROPOSED reading of the README rule; no score exists, because step 2 was not run):
+
+1. The script stops when a single-reference step has no decoy score. The 4 single-reference steps have decoys, but a decoy gives a value only if it scores against the step HMM. `sidg_fsc_acetyltransferase` has 2 bacterial GNAT decoys and `arr2_arsenate_reductase` has 2 CDC25-like decoys. Whether they score is UNVERIFIED. If they do not, these two steps need closer decoys or an owner floor.
+2. The 3 NRPS steps hold full-length references of 1,460 to 5,386 residues. The script will give a number for them, but a full-length multi-module profile is not the accepted rule. The adenylation-domain cut (a domain search of the references, then `region` in the YAML) must be done before step 2. This is the main open task.
+3. The 8 steps without a decoy and with two or more references use the lowest leave-one-out score, so they do not stop the script. The cutoff is then not bounded by any decoy. For `mt_type11_yarrowia` and `mt_cmt_cryptococcus` all references are one species, so the leave-one-out score is optimistic.
+4. All six pathways are `verified: false`, so every CLI needs `--provisional`.
 
 ### 5.5 Risks that are specific to this topic
 
-1. **Short genes.** The metallothioneins (24 to 183 residues), Atx1 (68 to 79) and Cox17 (69 to 76) are in the size range where gene prediction often fails. An absence in the protein set is weak evidence. The `absence_check` (tblastn) step is the control, and its `min_query_cover` and `min_bitscore` values were not tested on queries this short.
-2. **Bacterial contamination.** The `ent*` steps, `nis_rhizoferrin_synthetase`, `acr3_arsenite_efflux` and `chromate_transporter_chr` have bacterial references or bacterial decoys. A hit on a bacterial contaminant scaffold looks like a horizontal transfer. A call needs the scaffold context, and the contamination flag of the census has no reference set yet.
-3. **Tandem and repeat copies.** UniProt has two entries for two copies of CUP1. If an assembly collapses the copies, copy number is undercounted. UNVERIFIED for BFD assemblies.
-4. **Transporter steps are tree regions.** For `sit_transporter`, `zip_zrt_uptake`, `cdf_zrc1` and `cu_atpase_p1b` the decoys are transporters of the same family with another substrate or another membrane. The owner's rule applies: a placement target is a tree region, not an ortholog set.
+1. **Short genes.** The metallothioneins (24 to 183 residues) and Atx1 (68 to 79) are in the size range where gene prediction often fails. An absence in the protein set is weak evidence. The `absence_check` (tblastn) step is the control, and its `min_query_cover` and `min_bitscore` values were not tested on queries this short.
+2. **Bacterial contamination.** `nis_rhizoferrin_synthetase` and `acr3_arsenite_efflux` have bacterial references or bacterial decoys. A hit on a bacterial contaminant scaffold looks like a horizontal transfer. A call needs the scaffold context, and the contamination flag of the census has no reference set yet.
+3. **Transporter steps are tree regions.** For `sit_transporter`, `zip_zrt_uptake`, `cdf_zrc1` and `cu_atpase_p1b` the decoys are transporters of the same family with another substrate or another membrane. The owner's rule applies: a placement target is a tree region, not an ortholog set.
 
 ## 6. GO terms checked
 
@@ -393,18 +428,21 @@ According to PubMed, for the 8 papers whose abstracts were read:
 
 PMIDs found by a PubMed search and used by title only (not read): 28610916 (rhizoferrin gene of *Rhizopus delemar*; also the evidence PMID of UniProt I1C129), 23085746 (*Neurospora crassa* chr-1), 26776948 and 29112921 (arsenic methyltransferase of *Westerdykella aurantiaca*), 12872132 (yeast YCF1 for lead and cadmium tolerance in plants), 14975765 (alr0975 of *Nostoc*), 6175618 (*Phycomyces blakesleeanus* ferritin), 19669622, 5032807, 20027864, 15837384 (mycoferritin of *Fusarium verticillioides*, *Mortierella alpina*, *Aspergillus flavus*, *Aspergillus parasiticus*), 42105604 (phosphate and iron/zinc toxicity). The PMIDs in the YAML `pmid` fields come from the UniProt records and were checked for existence in PubMed with esummary; all were returned.
 
+Of these 8 abstracts, 2 set a `verified: true` flag (PMID 28842536 for A0A248AFK6; PMID 22761575 for P87020). See section 0.
+
 ## 8. Negative results
 
 1. **Mercury: no fungal gene found.** 0 reviewed fungal entries for GO:0046689, GO:0071288, GO:0015694 and GO:0050787. A PubMed search for a fungal merA gave 112 hits; the 8 top titles are bacterial or plant-transgene papers. No step.
-2. **Lead: no fungal gene of its own.** 0 reviewed fungal entries for the 4 lead GO terms. The only link is Ycf1, from one paper title (PMID 12872132). `ycf1_abcc` is listed for lead and mercury on that basis; this is weak.
-3. **Silver: no silver-specific gene.** The 2 entries for "response to silver ion" are the *Candida glabrata* metallothioneins. A PubMed search for silver resistance and *Candida albicans* CRP1 gave 0 hits.
-4. **Chromium: 0 reviewed fungal entries** for the 4 chromate GO terms. One step rests on an unreviewed *Neurospora crassa* entry (Q7S816) found by organism and Pfam family. That it is the CHR-1 protein of PMID 23085746 is UNVERIFIED.
+2. **Lead: no fungal gene of its own.** 0 reviewed fungal entries for the 4 lead GO terms. The only link is Ycf1, from one paper title (PMID 12872132). By owner decision mercury and lead are recorded as literature only, with no gene-level evidence, and `ycf1_abcc` is tagged for cadmium and arsenic only.
+3. **Silver: no silver-specific gene.** The 2 entries for "response to silver ion" are the *Candida glabrata* metallothioneins, which are now on the short-ORF scan list. A PubMed search for silver resistance and *Candida albicans* CRP1 gave 0 hits.
+4. **Chromium: 0 reviewed fungal entries** for the 4 chromate GO terms. The one candidate is an unreviewed *Neurospora crassa* entry (Q7S816) found by organism and Pfam family. That it is the CHR-1 protein of PMID 23085746 is UNVERIFIED. The entry is parked.
 5. **Arsenic methylation: 0 reviewed fungal entries** for GO:0030791. 80 unreviewed fungal entries carry the protein name; none was tied to the two *Westerdykella* papers. No step.
-6. **Catecholate biosynthesis: 0 reviewed fungal entries** for GO:0019540. Three UniProt searches for the yeast ent proteins (one in *Starmerella bombicola*, two in Saccharomycotina) returned no biosynthesis entry. The `ent*` steps have bacterial references only.
-7. **Ferritin: 0 reviewed fungal entries carry Pfam PF00210.** The only reviewed fungal ferritin records are two *Absidia spinosa* fragments of 40 and 33 residues. 274 unreviewed fungal entries have the family annotation "ferritin"; 2 were taken as references and both are `verified: false`.
-8. **The full text of PMID 30799038 could not be obtained** through Europe PMC (`fetch_fulltext.py` printed `NO FULL TEXT`). So the list of ent genes that the yeasts carry is UNVERIFIED.
-9. **The machine rule fails well-known proteins.** Ftr1 (P40088), Fet4 (P40988), Pmr1 (P13586), Cup1 (P0CX80), Cup2 (P15315) and Urbs1 (P40349) are `verified: false`, because their UniProt entries carry no ECO:0000269 code on the function, activity or phenotype text. 41 of the 44 unverified references are of this kind; 3 are unreviewed entries. This is a limit of the rule, not evidence against the proteins.
+6. **Catecholate biosynthesis: 0 reviewed fungal entries** for GO:0019540. Three UniProt searches for the yeast ent proteins (one in *Starmerella bombicola*, two in Saccharomycotina) returned no biosynthesis entry. The five entries are parked.
+7. **Ferritin: 0 reviewed fungal entries carry Pfam PF00210.** The only reviewed fungal ferritin records are two *Absidia spinosa* fragments of 40 and 33 residues. 274 unreviewed fungal entries have the family annotation "ferritin"; 2 were taken as references and neither is UniProt-checked.
+8. **The full text of PMID 30799038 could not be obtained** through Europe PMC (`fetch_fulltext.py` printed `NO FULL TEXT`).
+9. **The machine rule fails well-known proteins.** Ftr1 (P40088), Fet4 (P40988), Fet5 (P43561), Frp1 (Q04800) and Sid2 (O43103) have `uniprot_checked: false`, because their UniProt entries carry no ECO:0000269 code on the function, activity or phenotype text. 27 of the 29 references that are not UniProt-checked are of this kind; 2 are unreviewed entries (the fungal ferritins). This is a limit of the rule, not evidence against the proteins.
 10. **No unique gene name was found for 2 proteins named in the brief.** "CRD1" of *Candida albicans*: the search returned the copper ATPase under the gene name CRP1, unreviewed only (A0A1D8PEI4, Q9UVL6). "fer4" of *Ustilago maydis* (named in the UniProt text of fer5): a search by gene name returned 0 entries.
+11. **Only 2 of 140 references are human-verified.** The other 6 abstracts that were read support no reference of the set (section 0).
 
 ## 9. Considered and not made a step
 
@@ -417,11 +455,15 @@ PMIDs found by a PubMed search and used by title only (not read): 28610916 (rhiz
 - **Cadmium and arsenic:** Yor1, hmt2, gcs1 and gsa1 (glutathione synthesis), Arr1 / Yap8, Fps1, the fungal arsenic methyltransferase.
 - **General:** Vtc4 (polyphosphate), organic acid chelation (no gene family identified), sulfate permeases (chromate).
 
+The 20 parked and set-aside entries are not in that table; they have their own folders. By owner decision heme uptake, the siderophore esterases, polyphosphate and the zinc regulators are not added now and stay in the table.
+
 ## 10. Not done here
 
-- No HMM build, no search, no placement, no SLURM job.
+- No HMM build, no search, no placement, no SLURM job. No short-ORF scan.
+- No paper was read in full. 138 of 140 references have no read abstract behind them.
+- No tree was built. The rerun of the melanin multicopper oxidase calls on a joint tree is not done.
 - No `kb/` tables (compounds, reactions, quoted sentences), so `reactions: []` in every step and no evidence tier (T1a to T4) was assigned. The decisive work: one quoted abstract sentence per (protein, function) link, as for the pigment pathways.
-- No test file `tests/test_<pathway>_def.py`. The pigment pathways have one each. They were not written because no code was added; they would pin the YAML to the provenance tables.
+- No test file `tests/test_<pathway>_def.py` for the six pathways. The pigment pathways have one each; they would pin the YAML to the provenance tables.
 - No pairwise identity between references and decoys. This would show which decoys are close enough to matter (the mycosporine curation measured it).
 - No domain search of the NRPS references, so no adenylation domain cut.
 - The 738 GO-derived entries were not all read. The entries under the specific terms were screened; the broad terms were not.
@@ -431,34 +473,32 @@ PMIDs found by a PubMed search and used by title only (not read): 28610916 (rhiz
 
 ## 11. What would change this
 
-- Reading the papers behind the 44 `verified: false` references would move most of them to `verified: true` or show that the entry is annotation by similarity.
-- The full text of PMID 30799038 would settle which ent genes to keep.
+- Reading the papers would move references from UniProt-checked to `verified: true`, or show that an entry is annotation by similarity. The 29 references that are not UniProt-checked need it most.
+- The full texts of PMID 30799038 and 38415839 and the yeast accessions would bring the parked enterobactin steps back.
 - A full-length fungal bacterioferritin record would split `ferritin` into two steps.
 - A pairwise identity table could show that some decoys are too far from the references to bound a target; those steps would need closer decoys.
 - A first search on a small genome set would show which of the steps in section 5.3 are "family present". That is after the gate.
 
 ## 12. Questions for the owner
 
-1. **Split.** Accept the six files of section 2? The alternatives: one file, or `metallothionein` merged into `copper` (8 of its 9 steps are copper).
-2. **Routes as modules.** Accept routes that are functional groups and not chains, with the statement in each route note?
-3. **`verified` rule.** Accept the machine rule (UniProt experimental evidence code plus PMID existence) for this topic, or require one read abstract per reference as for the pigments? The second choice needs about 147 abstracts read for the passing references and a decision for the 44 that fail.
-4. **Metallothioneins.** Six steps have one reference and no decoy, so the `min_score` rule gives no cutoff. Options: (a) leave them out of the HMM census and handle metallothioneins by a separate short-ORF scan; (b) set a floor by another rule; (c) keep only the three multi-reference families. Which?
-5. **Enterobactin steps.** Keep five steps with bacterial references, or wait until the yeast sequences are fetched from the genomes of the paper? Bacterial contamination gives the same hits.
-6. **NRPS cut.** Accept the adenylation-domain rule and one joint NRPS tree for the four NRPS steps? It needs a domain search of the references first.
-7. **Joint trees across pathways.** `ferroxidase_fet3` and the melanin step `mco_abr1` share a family. Should the metal census reuse the melanin multicopper oxidase tree?
-8. **Steps with no evidence of their own.** Keep `ycf1_abcc` tagged for mercury and lead (one paper title, no GO term), or tag it for cadmium and arsenic only?
-9. **Chromate.** Keep `chromate_transporter_chr` (one unreviewed fungal entry, direction is uptake) or drop it?
-10. **Shared and control steps.** Keep `cox17` and `sco1` (expected in almost every aerobic fungus, little composition signal) as controls for short-gene recovery, or drop them? Keep `pmr1_p2a_atpase` and `gdt1` (calcium is the main substrate in the records)?
-11. **Not included.** Add heme uptake (CFEM hemophores), the siderophore esterases (EstB, SidJ), polyphosphate (Vtc4) or the zinc regulators (Zap1 / ZafA)? Each is in the considered table with the reason it is out.
-12. **Regulators.** Keep the four regulator steps (`sre_gata_repressor`, `hapx`, `aft`, `copper_fist_tf`) although the DNA-binding domains are short and placement may fail?
+All 12 questions of the first version were answered on 2026-11-26 (section 0). The owner will revisit them in later iterations. Still open after the answers:
 
-## 13. Files
+1. **The 2 `verified: true` references.** They rest on an abstract read by the curation agent, not on a paper read by a person. Keep them, or set them to `false` until a person reads the papers?
+2. **Remaining metallothionein steps.** The 3 kept families have no decoy, and two of them have references from one species only (section 4.6). Keep them as steps, or move them to the scan list too?
+3. **Single-reference steps with distant decoys.** If the decoys of `sidg_fsc_acetyltransferase` and `arr2_arsenate_reductase` do not score in step 2, which floor applies (section 5.4)?
+4. **Order of work.** Is the adenylation-domain cut of the NRPS references the next task, before step 2 for the other steps?
+
+## 13. Files and checks
 
 All under `analysis/pathway_census/` on branch `pathway-census-metal`:
 
 - `pathways/{siderophore_iron,copper,zinc,manganese_nickel_cobalt,heavy_metal_detox,metallothionein}.yaml`
 - `refs/<id>/<step>.faa`, `refs/<id>/provenance.tsv`, `refs/<id>/decoys/<step>.faa`, `refs/<id>/decoys/provenance.tsv`, `refs/<id>/UNVERIFIED.md` for each of the six ids
+- `refs/siderophore_iron/parked_enterobactin/`, `refs/{siderophore_iron,copper,manganese_nickel_cobalt,heavy_metal_detox}/parked/` and `refs/metallothionein/short_orf_scan/` (not read by any census tool; each has a `README.md`)
 - `refs/metal_topic/steps.tsv`, `counts_by_pathway.tsv`, `counts_by_metal.tsv`, `go_terms.tsv`, `go_reviewed_fungal.tsv`, `considered_not_steps.tsv`, `nrps_domain_features.tsv`
 - `curation_scripts/metal_siderophore/` (`plan.py`, `build.py`, `go_terms.py`, `h.py`, search and display helpers, `README.md`)
+- Schema change: `pathway_census/defs.py` (optional key `uniprot_checked`), `tests/test_defs.py` (5 new test functions, 7 test cases), `README.md` (schema paragraph)
+
+Checks (MEASURED, 2026-11-26): `validate()` gives 0 errors for each of the 6 files. Test suite: 894 passed, 2 skipped (`/usr/bin/python3.12 -m pytest analysis/pathway_census/tests`).
 
 To rebuild: `cd analysis/pathway_census/curation_scripts/metal_siderophore && /usr/bin/python3.12 go_terms.py && /usr/bin/python3.12 build.py`. UniProt changes between releases, so a rebuild on a later date can change entry versions, evidence codes and counts.

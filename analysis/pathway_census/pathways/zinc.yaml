@@ -8,15 +8,21 @@
 # Reference checks: refs/zinc/provenance.tsv, refs/zinc/decoys/provenance.tsv, refs/zinc/UNVERIFIED.md.
 # Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
 #
-# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a
-# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,
-# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read
-# to set the flag. It never means a person reviewed it.
-# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,
-# and the accession is not a reference of the same step. A decoy pmid is always null.
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
 #
 # Field notes:
-# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: none for this pathway.
 # - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
 #   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
 # - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
@@ -52,38 +58,45 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZRT1"
         pmid: "8637895"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12436
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZRT2"
         pmid: "8798516"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O94639
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "zrt1"
         pmid: "18637840"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A1D8PMR6
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "ZRT101"
         pmid: "22761575"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P34240
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZRT3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40544
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YKE4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12067
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ATX2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF02535]
     copy_expect: multi
     role: catalytic
@@ -101,38 +114,45 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZRC1"
         pmid: "11263974"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P32798
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "COT1"
         pmid: "10856230"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O13918
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "zhf1"
         pmid: "18637840"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q03455
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MSC2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P53735
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZRG17"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03218
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MMT1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q08970
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MMT2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01545, PF16916]
     copy_expect: multi
     role: catalytic
@@ -149,19 +169,22 @@ steps:
       - accession: P87020
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "PRA1"
-        pmid: "9440517"
+        pmid: "22761575"
         verified: true
+        uniprot_checked: true
       - accession: P79017
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "AFUA_4G09580"
         pmid: null
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P46076
         species: "Aspergillus oryzae (strain ATCC 42149 / RIB 40)"
         gene_name: "AO090010000493"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13933]
     copy_expect: single
     role: auxiliary
@@ -179,23 +202,27 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ZNG1"
         pmid: "35584675"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74310
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "zng1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q8VEH6
         species: "Mus musculus"
         gene_name: "Zng1"
         pmid: "35584702"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P24203
         species: "Escherichia coli (strain K12)"
         gene_name: "yjiA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF02492, PF07683]
     copy_expect: single
     role: auxiliary

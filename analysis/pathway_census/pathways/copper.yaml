@@ -8,15 +8,21 @@
 # Reference checks: refs/copper/provenance.tsv, refs/copper/decoys/provenance.tsv, refs/copper/UNVERIFIED.md.
 # Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
 #
-# A ref has verified: true only when (1) the UniProt entry was fetched and is reviewed, (2) the gene name is a
-# name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its catalytic activity,
-# disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed. No abstract was read
-# to set the flag. It never means a person reviewed it.
-# A decoy has verified: true when the reviewed UniProt entry was fetched, the gene name is a name of the entry,
-# and the accession is not a reference of the same step. A decoy pmid is always null.
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
 #
 # Field notes:
-# - Routes are modules (functional groups). Only some are reaction chains; each route note says which.
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: refs/copper/parked/.
 # - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
 #   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
 # - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
@@ -36,12 +42,8 @@ routes:
     note: "Module of one multi-copy step. The ferric / cupric reductases are step ferric_reductase of pathway siderophore_iron."
   - id: copper_distribution
     name: "copper chaperones and the copper-transporting P1B-type ATPase"
-    step_ids: [atx1, cu_atpase_p1b, ccs1, cox17, sco1]
-    note: "Not a chain: three delivery routes (Atx1 to Ccc2; Ccs1 to Sod1; Cox17 to Sco1)."
-  - id: copper_regulation
-    name: "copper-fist transcription factors (Mac1, Ace1 / Cup2, Cuf1)"
-    step_ids: [copper_fist_tf]
-    note: "Regulator family; role auxiliary."
+    step_ids: [atx1, cu_atpase_p1b, ccs1]
+    note: "Not a chain: delivery routes (Atx1 to Ccc2; Ccs1 to Sod1). The mitochondrial route (Cox17 to Sco1) is parked."
 steps:
   - id: ctr_transporter
     name: "copper transporter of the Ctr family (Ctr1 and Ctr3 of Saccharomyces cerevisiae, Ctr4 of Schizosaccharomyces pombe)"
@@ -52,47 +54,56 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTR1"
         pmid: "7929270"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q06686
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTR3"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P38865
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTR2"
         pmid: "15494390"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O94722
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ctr4"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q9P7F9
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ctr5"
         pmid: "11274192"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WHY8
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ctrC"
         pmid: "25281782"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q59NP1
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CTR1"
         pmid: "12777486"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J9VLN4
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "CTR4"
         pmid: "23033470"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J9VX37
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "CTR1"
         pmid: "21819456"
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF04145]
     copy_expect: multi
     role: catalytic
@@ -110,50 +121,58 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCC2"
         pmid: "7708696"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O59666
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ccc2"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q4WQF3
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ctpA"
         pmid: "24123270"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WYE4
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "crpA"
         pmid: "28467895"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P38360
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PCA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P13586
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PMR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P05030
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PMA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P13587
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ENA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00122, PF00403, PF00702]
     copy_expect: multi
     role: catalytic
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "Named leaves for subtypes: Ccc2-type and CrpA-type. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 1 annotation_only, 3 mutant; 4 of 4 references are fungal. Cut: PROPOSED: no cut; call from the ATPase core. The N-terminal heavy-metal-associated domains (PF00403) also hit Atx1 and Ccs1.. Tree placement needed: yes. Risks: P-type ATPase superfamily. Two functional types are expected in one step: Golgi delivery (Ccc2, CtpA) and copper export for resistance (CrpA). Whether they are separate clades is not known. The Candida albicans resistance ATPase CRP1 has unreviewed entries only (A0A1D8PEI4, Q9UVL6) and is not a reference. Gene names: CCC2 (Saccharomyces cerevisiae); ccc2 (Schizosaccharomyces pombe); ctpA (Aspergillus fumigatus); crpA (Aspergillus fumigatus). A gene name is valid only with its organism."
+    lineage_note: "Named leaves for subtypes: Ccc2-type and CrpA-type. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 1 annotation_only, 3 mutant; 4 of 4 references are fungal. Cut: PROPOSED: no cut; call from the ATPase core on the joint P1B-type ATPase tree with pca1_cd_atpase of pathway heavy_metal_detox (joint tree accepted by the owner, 2026-11-26). The N-terminal heavy-metal-associated domains (PF00403) also hit Atx1 and Ccs1.. Tree placement needed: yes. Risks: P-type ATPase superfamily. Two functional types are expected in one step: Golgi delivery (Ccc2, CtpA) and copper export for resistance (CrpA). Whether they are separate clades is not known. The Candida albicans resistance ATPase CRP1 has unreviewed entries only (A0A1D8PEI4, Q9UVL6) and is not a reference. Gene names: CCC2 (Saccharomyces cerevisiae); ccc2 (Schizosaccharomyces pombe); ctpA (Aspergillus fumigatus); crpA (Aspergillus fumigatus). A gene name is valid only with its organism."
 
   - id: atx1
     name: "copper chaperone Atx1 (Atx1 of Saccharomyces cerevisiae)"
@@ -164,28 +183,33 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ATX1"
         pmid: "7731983"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74735
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "atx1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q4WTL5
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "atxA"
         pmid: "34468270"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P40202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38995
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCC2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00403]
     copy_expect: single
     role: auxiliary
@@ -203,38 +227,45 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCS1"
         pmid: "9295278"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10357
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ccs1"
         pmid: "15107426"
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q6FU61
         species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
         gene_name: "CCS1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q6BZU2
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "CCS1"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: Q4X1K0
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ccsA"
         pmid: "34468270"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P00445
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SOD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38636
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ATX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00403]
     copy_expect: single
     role: auxiliary
@@ -242,133 +273,3 @@ steps:
     optional: true
     reactions: []
     lineage_note: "Metallochaperone; boundary step to the ROS topic. Evidence (UniProt evidence codes of the 5 references; no abstract read unless a PMID is named here): 2 annotation_only, 2 function_exp, 1 mutant; 5 of 5 references are fungal. Cut: PROPOSED: no cut; the call needs both domains (heavy-metal-associated domain plus the Sod1-like domain).. Tree placement needed: yes. Risks: ROS boundary: Sod1 belongs to the ROS topic and is a decoy here. The reviewed Sod1 entries carry zinc and copper homeostasis GO terms, so a GO-based list mixes the two. Gene names: CCS1 (Saccharomyces cerevisiae); ccs1 (Schizosaccharomyces pombe); CCS1 (Candida glabrata); CCS1 (Yarrowia lipolytica); ccsA (Aspergillus fumigatus). A gene name is valid only with its organism."
-
-  - id: cox17
-    name: "cytochrome c oxidase copper chaperone (Cox17 of Saccharomyces cerevisiae)"
-    ec: null
-    route: copper_distribution
-    refs:
-      - accession: Q12287
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "COX17"
-        pmid: "8662933"
-        verified: true
-      - accession: Q9P7Z7
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "cox17"
-        pmid: null
-        verified: false
-      - accession: Q4WWZ9
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "cox17"
-        pmid: "34468270"
-        verified: true
-    domains_any: [PF05051]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Mitochondrial copper delivery. Expected in almost every aerobic fungus, so it carries little composition signal; kept as a control for short-gene recovery. Evidence (UniProt evidence codes of the 3 references; no abstract read unless a PMID is named here): 1 annotation_only, 1 function_exp, 1 mutant; 3 of 3 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Protein of 69 to 76 residues; annotation gaps as for atx1. No decoy (PF05051). Gene names: COX17 (Saccharomyces cerevisiae); cox17 (Schizosaccharomyces pombe); cox17 (Aspergillus fumigatus). A gene name is valid only with its organism."
-
-  - id: sco1
-    name: "copper chaperone Sco1 of cytochrome c oxidase assembly (Sco1 of Saccharomyces cerevisiae)"
-    ec: null
-    route: copper_distribution
-    refs:
-      - accession: P23833
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "SCO1"
-        pmid: "10854440"
-        verified: true
-      - accession: P38072
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "SCO2"
-        pmid: null
-        verified: false
-      - accession: O42899
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "sco1"
-        pmid: null
-        verified: false
-    domains_any: [PF02630]
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Mitochondrial copper delivery. Cox11 (P19516) was not made a step; see the considered table. Evidence (UniProt evidence codes of the 3 references; no abstract read unless a PMID is named here): 2 annotation_only, 1 mutant; 3 of 3 references are fungal. Cut: no cut. Tree placement needed: no. Risks: No decoy curated (PF02630, thioredoxin-like fold). Expected in almost every aerobic fungus. Gene names: SCO1 (Saccharomyces cerevisiae); SCO2 (Saccharomyces cerevisiae); sco1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
-
-  - id: copper_fist_tf
-    name: "copper-fist transcription factor (Mac1 and Cup2 of Saccharomyces cerevisiae, Cuf1 of Schizosaccharomyces pombe)"
-    ec: null
-    route: copper_regulation
-    refs:
-      - accession: P35192
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "MAC1"
-        pmid: "12011036"
-        verified: true
-      - accession: P15315
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CUP2"
-        pmid: null
-        verified: false
-      - accession: Q09728
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "cuf1"
-        pmid: "10593913"
-        verified: true
-      - accession: Q5AFK0
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "MAC1"
-        pmid: "15256562"
-        verified: true
-      - accession: P41772
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "AMT1"
-        pmid: null
-        verified: false
-      - accession: J9VT33
-        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
-        gene_name: "CUF1"
-        pmid: "17290306"
-        verified: true
-      - accession: Q4WN33
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "aceA"
-        pmid: "28467895"
-        verified: true
-      - accession: Q4WIN8
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "cufA"
-        pmid: "28467895"
-        verified: true
-      - accession: Q92258
-        species: "Podospora anserina"
-        gene_name: "grisea"
-        pmid: "9894921"
-        verified: true
-      - accession: P45815
-        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
-        gene_name: "CRF1"
-        pmid: "12114501"
-        verified: true
-    decoys:
-      - accession: Q12753
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "HAA1"
-        pmid: null
-        verified: true
-      - accession: Q6FKR3
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "HAA1"
-        pmid: null
-        verified: true
-    domains_any: [PF00649]
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Regulator; role auxiliary. Evidence (UniProt evidence codes of the 10 references; no abstract read unless a PMID is named here): 2 annotation_only, 4 function_exp, 4 mutant; 10 of 10 references are fungal. Cut: PROPOSED: the census domain cut takes the copper-fist DNA-binding domain (PF00649, about 40 residues).. Tree placement needed: yes. Risks: Short domain. Two functional types (copper-starvation activators Mac1 / Cuf1 / MacA and copper-excess activators Cup2 / Amt1 / AceA) are one family; whether placement separates them is not known. Gene names: MAC1 (Saccharomyces cerevisiae); CUP2 (Saccharomyces cerevisiae); cuf1 (Schizosaccharomyces pombe); MAC1 (Candida albicans); AMT1 (Candida glabrata); CUF1 (Cryptococcus neoformans); aceA (Aspergillus fumigatus); cufA (Aspergillus fumigatus); grisea (Podospora anserina); CRF1 (Yarrowia lipolytica). A gene name is valid only with its organism."

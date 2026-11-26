@@ -23,4 +23,12 @@ The pathway ids are `siderophore_iron`, `copper`, `zinc`, `manganese_nickel_coba
 and `metallothionein`. The directory name `metal_siderophore` is the name of the first brief; the owner
 widened the topic to all metals on 2026-11-26 and asked for a split into several pathway files.
 
+Two flags (owner decision, 2026-11-26): `uniprot_checked` is the machine rule of `build.py` (no paper read).
+`verified: true` is written only for the (step, accession) pairs of `plan.READ_ABSTRACT`, whose abstract was read.
+
+Parked and set-aside entries (owner decisions, 2026-11-26): a pathway of `plan.py` can carry `set_aside` groups
+(`folder`, `steps`, `readme`). `build.py` writes their references, decoys, `provenance.tsv` and `README.md` to
+`refs/<id>/<folder>/` and leaves them out of the YAML, of `steps.tsv` and of the count tables. To unpark an
+entry, remove its id from the group and run `build.py` again.
+
 The YAML files are generated. To change a step, edit `plan.py` and run `build.py` again.
