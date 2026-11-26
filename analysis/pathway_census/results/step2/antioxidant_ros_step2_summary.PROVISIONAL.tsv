@@ -6,7 +6,6 @@ cat_large_l2	5	5	Ascomycota	5	1388.6	1512.0	1150.0	0	1500.3	609.7	P78619;Q92405;
 cat_small	8	7	Ascomycota	6	772.0	909.2	519.0	0	877.9	562.8	P15202	519.0	lowest leave-one-out score	yes	Q4WZ63:562.8	
 ccp	7	7	Ascomycota;Basidiomycota	7	550.0	635.1	406.2	0	617.0	409.2	P00431;P0C0V3	406.2	lowest leave-one-out score	yes	Q4PD66:409.2	
 egt1	4	4	Ascomycota	4	981.5	1585.4	388.4	0	215.7	215.7		388.4	lowest leave-one-out score	no		
-frmsr	1	1	Ascomycota	2	428.6	428.6		0					undefined: no decoy scores (decoys have no hit at E <= 10)			
 glr	5	5	Ascomycota	4	845.5	891.7	685.0	0	891.7	213.8	P41921	685.0	lowest leave-one-out score	no		
 gpx	6	4	Ascomycota;Microsporidia	4	228.4	294.4	112.0	0				112.0	lowest leave-one-out score			
 grx_dithiol	5	3	Ascomycota;Glomeromycota	7	157.2	166.6	110.2	0	160.0	59.6	P17695;P25373	110.2	lowest leave-one-out score	no		

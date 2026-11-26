@@ -616,6 +616,8 @@ PARKED = {
             "A decision to move CCS back to the ROS set. Note: this parked set has one reference that the metal ccs1 set did not have on 2026-11-26 (Q75DD6, Eremothecium gossypii)."),
     "noxr": ("Owner decision Q7: parked until references are found. All 4 references are unreviewed entries; 0 pass the UniProt machine rule; the domains are general repeat modules.",
              "One or more reviewed NoxR entries, or a paper read for an unreviewed one, and a decoy that shares a Pfam id with the references."),
+    "frmsr": ("Owner decision of 2026-11-26 (Q11, after step 2): parked. Single reference. In step 2 its 2 decoys and the 153 references of other steps had no hit at E <= 10 on its HMM, so the rule gives no min_score and make_min_scores.py stops.",
+              "Closer decoys (other fungal GAF-domain proteins) that score on the frmsr HMM, so that the single-reference floor is defined; or a second reference."),
     "sod_mn_cyto": ("Owner decision Q7: parked until references are found. One reference, an unreviewed entry.",
                     "Two or more cytosolic Mn SOD references from different lineages, with a paper read for each."),
 }

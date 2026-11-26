@@ -5,4 +5,5 @@ gst_omega	glutathione_system	4	3	0	4	3	0	0	1	0	Ascomycota	1	337	370	4	4	0	3	mult
 gst_ure2	glutathione_system	4	1	0	4	1	0	0	3	0	Ascomycota	1	344	355	4	4	0	4	multi	catalytic	true	PF02798;PF00043
 gst_gtt1	glutathione_system	1	1	0	1	1	0	0	0	0	Ascomycota	1	234	234	5	5	0	4	multi	catalytic	true	PF02798;PF00043
 gst_gtt2	glutathione_system	1	1	0	1	1	0	0	0	0	Ascomycota	1	233	233	5	5	0	5	multi	catalytic	true	PF13409;PF00043
+frmsr	oxidised_protein_repair	1	1	0	1	1	0	0	0	0	Ascomycota	1	180	180	2	2	0	2	single	catalytic	true	PF01590
 noxr	ros_source	4	0	0	0	0	0	0	4	0	Ascomycota	1	517	546	2	2	0	0	single	auxiliary	true	PF00564;PF00515

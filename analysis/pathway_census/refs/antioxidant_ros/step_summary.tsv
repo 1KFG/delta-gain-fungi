@@ -23,7 +23,6 @@ gsh2	glutathione_system	2	1	0	2	1	0	0	1	0	Ascomycota	1	491	498	0	0	0	0	single	ca
 glr	glutathione_system	5	2	0	5	2	0	0	3	0	Ascomycota	1	464	490	4	4	0	4	single	catalytic	false	PF07992;PF02852
 msra	oxidised_protein_repair	2	1	0	2	1	0	0	1	0	Ascomycota	1	170	184	0	0	0	0	single	catalytic	false	PF01625
 msrb	oxidised_protein_repair	2	1	0	2	1	0	0	1	0	Ascomycota	1	138	168	0	0	0	0	single	catalytic	false	PF01641
-frmsr	oxidised_protein_repair	1	1	0	1	1	0	0	0	0	Ascomycota	1	180	180	2	2	0	2	single	catalytic	true	PF01590
 alo1	low_mw_antioxidant	4	2	0	4	2	0	0	2	0	Ascomycota	1	461	557	3	3	0	3	single	catalytic	true	PF04030;PF01565
 egt1	low_mw_antioxidant	4	4	0	4	1	2	1	0	0	Ascomycota	1	773	876	4	4	0	4	single	catalytic	true	PF10017;PF03781;PF12867
 aox	respiratory_bypass_no	7	1	0	7	0	1	0	6	0	Ascomycota;Basidiomycota;Chytridiomycota	3	316	401	1	1	0	1	single	catalytic	true	PF01786

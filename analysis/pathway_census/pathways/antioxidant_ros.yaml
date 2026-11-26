@@ -70,7 +70,7 @@ routes:
     note: "gsh1 then gsh2 make glutathione; glr recycles it. Glutathione transferases are one 'family size' observable (owner decision, 2026-11-26); the four class steps are parked in refs/antioxidant_ros/parked/."
   - id: oxidised_protein_repair
     name: "methionine sulfoxide reductases (peptide MsrA and MsrB, free Met-R-SO reductase)"
-    step_ids: [msra, msrb, frmsr]
+    step_ids: [msra, msrb]
     note: "Repair of oxidised methionine. msra and msrb are unrelated folds."
   - id: low_mw_antioxidant
     name: "low-molecular-weight antioxidants other than glutathione (erythroascorbate, ergothioneine)"
@@ -1872,39 +1872,6 @@ steps:
     route: oxidised_protein_repair
     reactions: []
     lineage_note: "Observable: presence or absence and copy number. Placement: Tree placement is not expected to add information: PF01641 had 2 reviewed fungal entries in the survey. Cut: no cut. Risk: ONE characterised reference: Q9Y7K1 is an 'uncharacterized protein' with the SelR domain. No decoy."
-
-  - id: frmsr
-    name: "free methionine-R-sulfoxide reductase (fRMsr; yeast YKL069W)"
-    ec: "1.8.4.14"
-    refs:
-      # UniProt evidence: biochemical; reviewed
-      - accession: P36088
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "YKL069W"
-        pmid: "19049972"
-        verified: false
-        uniprot_checked: true
-    decoys:
-      - accession: O14002
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "mak2"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-      - accession: Q5AHA0
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "CHK1"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-    domains_any: [PF01590]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: oxidised_protein_repair
-    reactions: []
-    lineage_note: "Observable: presence or absence. Placement: Tree placement is needed or a length rule: the target is a stand-alone GAF domain protein of 180 residues; the decoys carry a GAF domain inside large kinases. Cut: no cut for the reference; candidates longer than about twice the reference are multi-domain GAF proteins (PROPOSED rule). Risk: SINGLE REFERENCE; GAF (PF01590) is a general small-molecule-binding domain, so the profile is expected to hit unrelated GAF proteins."
 
   - id: alo1
     name: "D-arabinono-1,4-lactone oxidase (ALO1; last step of D-erythroascorbate synthesis)"

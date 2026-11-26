@@ -357,6 +357,38 @@ steps:
     reactions: []
     lineage_note: "Observable: copy number of the clade around GTT2. Placement: Tree placement is needed (joint GST tree); single-reference target rule. Cut: no cut. Risk: SINGLE REFERENCE. Secondary-metabolite cluster GSTs (reviewed entries gliG, sirG, verG, etpG, tcpG, BoyG) share its Pfam pair PF13409 plus PF00043, so the target region may contain cluster enzymes. Candidate for merging (owner question Q3)."
 
+  - id: frmsr
+    name: "free methionine-R-sulfoxide reductase (fRMsr; yeast YKL069W)"
+    ec: "1.8.4.14"
+    refs:
+      # UniProt evidence: biochemical; reviewed
+      - accession: P36088
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "YKL069W"
+        pmid: "19049972"
+        verified: false
+        uniprot_checked: true
+    decoys:
+      - accession: O14002
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "mak2"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: Q5AHA0
+        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
+        gene_name: "CHK1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+    domains_any: [PF01590]
+    copy_expect: single
+    role: catalytic
+    fused_with: []
+    optional: true
+    reactions: []
+    lineage_note: "Observable: presence or absence. Placement: Tree placement is needed or a length rule: the target is a stand-alone GAF domain protein of 180 residues; the decoys carry a GAF domain inside large kinases. Cut: no cut for the reference; candidates longer than about twice the reference are multi-domain GAF proteins (PROPOSED rule). Risk: SINGLE REFERENCE; GAF (PF01590) is a general small-molecule-binding domain, so the profile is expected to hit unrelated GAF proteins."
+
   - id: noxr
     name: "NADPH oxidase regulator NoxR (p67phox-like; accessory)"
     ec: null
