@@ -45,11 +45,11 @@ verified: false
 routes:
   - id: hr_resection
     name: "break recognition and end resection (MRX complex and Sae2)"
-    step_ids: [mre11, rad50, nbs1, ctip]
+    step_ids: [mre11, rad50]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: hr_strand_exchange
     name: "strand exchange (RecA family and mediators)"
-    step_ids: [rad51, dmc1, rad55, rad57, rad52, rad59, brca2, rad54, rdh54]
+    step_ids: [rad51, dmc1, rad55, rad57, rad52, rad59, rad54, rdh54]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: hr_helicases_resolution
     name: "helicases and junction processing"
@@ -177,68 +177,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: double-strand break sensing (MRX). UniProt function text of P12753 (RAD50, Saccharomyces cerevisiae), quoted: \"Component of the MRN complex, which plays a central role in double-strand break (DSB) repair, DNA recombination, maintenance of telomere integrity and meiosis (PubMed:26896444, PubMed:28134932). The MRN complex is involved in the repair of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P12753 RAD50 (Saccharomyces cerevisiae) level A; Q9UTJ8 rad50 (Schizosaccharomyces pombe) level B; G0SHW7 RAD50 (Thermochaetoides thermophila) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF13476; per reference: P12753 PF04423,PF13476,PF13558 (1312 aa); Q9UTJ8 PF13476 (1285 aa); G0SHW7 PF13476,PF13558 (1315 aa). CUT (PROPOSED): N-terminal and C-terminal ABC ATPase halves, a long coiled coil and a zinc hook; the census would give separate domain hits at the two ends; the coiled coil should be masked or left out of the HMM. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SMC-like ATPase: the coiled coil and the ATPase halves hit SMC proteins. Needs a tree with the SMC decoys. CLASS: recognition. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD50 (Saccharomyces cerevisiae); rad50 (Schizosaccharomyces pombe); RAD50 (Thermochaetoides thermophila). A gene name is valid only with its organism."
-
-  - id: nbs1
-    name: "Xrs2/Nbs1 (FHA-BRCT subunit of the MRX/MRN complex) [S. cerevisiae: XRS2; S. pombe: nbs1; human: NBN (NBS1)]"
-    ec: null
-    refs:
-      # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0043047 'single-stranded telomeric DNA binding' IDA, PMID 17698079
-      - accession: P33301
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "XRS2"
-        pmid: "17698079"
-        verified: false
-        uniprot_checked: true
-      # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000722 'telomere maintenance via recombination' IGI, PMID 18160711
-      - accession: O43070
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "nbs1"
-        pmid: "18160711"
-        verified: false
-        uniprot_checked: true
-      # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
-      - accession: G0SAV1
-        species: "Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719)"
-        gene_name: "NBS1"
-        pmid: "21784248"
-        verified: false
-        uniprot_checked: false
-    decoys: []
-    domains_any: [PF00498]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: links MRX to Tel1/ATM. UniProt function text of P33301 (XRS2, Saccharomyces cerevisiae), quoted: \"Component of the MRN complex, which plays a central role in double-strand break (DSB) repair, DNA recombination, maintenance of telomere integrity and meiosis (PubMed:14522986, PubMed:1468624, PubMed:35501303). The MRN complex is involved in the repair of ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P33301 XRS2 (Saccharomyces cerevisiae) level A; O43070 nbs1 (Schizosaccharomyces pombe) level B; G0SAV1 NBS1 (Thermochaetoides thermophila) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00498; per reference: P33301 PF00498 (854 aa); O43070 PF00498 (613 aa); G0SAV1 PF00498,PF16508 (954 aa). CUT (PROPOSED): N-terminal FHA and BRCT domains, then a long low-complexity region with short Mre11- and Tel1-binding motifs. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: POORLY CONSERVED. An HMM from three distant references may miss true orthologs; an absence call would not be reliable. No decoy. CLASS: recognition. PROTECTANT LINK (PROPOSED): none proposed. Gene names: XRS2 (Saccharomyces cerevisiae); nbs1 (Schizosaccharomyces pombe); NBS1 (Thermochaetoides thermophila). A gene name is valid only with its organism."
-
-  - id: ctip
-    name: "Sae2/Ctp1 (CtIP family resection factor) [S. cerevisiae: SAE2; S. pombe: ctp1; human: RBBP8 (CtIP)]"
-    ec: null
-    refs:
-      # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0004520 'DNA endonuclease activity' EXP, PMID 18042458
-      - accession: P46946
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "SAE2"
-        pmid: "18042458"
-        verified: false
-        uniprot_checked: true
-      # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 25580577
-      - accession: O74986
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "ctp1"
-        pmid: "25580577"
-        verified: false
-        uniprot_checked: true
-    decoys: []
-    domains_any: [PF08573]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Stimulates the Mre11 nuclease. UniProt function text of P46946 (SAE2, Saccharomyces cerevisiae), quoted: \"Endonuclease that cooperates with the MRX complex in processing meiotic and mitotic double-strand breaks by allowing the endonucleolytic removal of SPO11 from the break sites and ensuring both resection and intrachromosomal association of the broken ends. ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P46946 SAE2 (Saccharomyces cerevisiae) level A; O74986 ctp1 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF08573; per reference: P46946 PF08573 (345 aa); O74986 PF08573 (294 aa). CUT (PROPOSED): only a short C-terminal motif region is conserved (curator's memory). No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: POORLY CONSERVED. Absence calls would not be reliable. No decoy. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: SAE2 (Saccharomyces cerevisiae); ctp1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: rad51
     name: "Rad51 recombinase (Rad51 of Saccharomyces cerevisiae, Rhp51 of Schizosaccharomyces pombe, Mei-3 of Neurospora crassa, UvsC of Aspergillus nidulans) [S. cerevisiae: RAD51; S. pombe: rhp51; human: RAD51]"
@@ -592,34 +530,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Strand annealing. A candidate lineage-specific paralog. UniProt function text of Q12223 (RAD59, Saccharomyces cerevisiae), quoted: \"Involved in the repair of double-strand breaks in DNA during vegetative growth via recombination and single-strand annealing. Anneals complementary single-stranded DNA\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q12223 RAD59 (Saccharomyces cerevisiae) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF04098; per reference: Q12223 PF04098 (238 aa). CUT (PROPOSED): Rad52 N-terminal-like domain only. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE STEP. The single-reference target rule of 2026-11-23 applies. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD59 (Saccharomyces cerevisiae). A gene name is valid only with its organism."
-
-  - id: brca2
-    name: "BRCA2 family Rad51 mediator (Brh2 of Ustilago maydis) [human: BRCA2]"
-    ec: null
-    refs:
-      # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
-      - accession: Q8NJ74
-        species: "Mycosarcoma maydis"
-        gene_name: "BRH2"
-        pmid: "12408834"
-        verified: false
-        uniprot_checked: false
-      # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 20729832
-      - accession: P51587
-        species: "Homo sapiens"
-        gene_name: "BRCA2"
-        pmid: "20729832"
-        verified: false
-        uniprot_checked: true
-    decoys: []
-    domains_any: [PF00634, PF09103, PF09169]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Saccharomyces cerevisiae and Schizosaccharomyces pombe have no BRCA2 homolog in reviewed entries (discover.py found none). A candidate presence/absence step across Dikarya. UniProt function text of Q8NJ74 (BRH2, Mycosarcoma maydis), quoted: \"\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q8NJ74 BRH2 (Mycosarcoma maydis, unreviewed) level C; P51587 BRCA2 (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00634, PF09103, PF09169; per reference: Q8NJ74 PF00634,PF09103,PF09169 (1075 aa); P51587 PF00634,PF09103,PF09104,PF09121,PF09169,PF21318,PF22687 (3418 aa). CUT (PROPOSED): BRC repeats and a C-terminal DNA-binding domain (helical domain and OB folds); HMM on the DNA-binding domain. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: One fungal reference, unreviewed (annotation score 1 of 5). The human protein is three times longer. Detection across fungi is uncertain. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: BRH2 (Mycosarcoma maydis); BRCA2 (Homo sapiens). A gene name is valid only with its organism."
 
   - id: rad54
     name: "Rad54 (SNF2-family motor; Rhp54 of Schizosaccharomyces pombe, Mus-25 of Neurospora crassa) [S. cerevisiae: RAD54; S. pombe: rhp54; human: RAD54L]"

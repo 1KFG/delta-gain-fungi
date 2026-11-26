@@ -16,6 +16,10 @@ A decoy row whose accession is an own reference of the step is left out (a refer
 another by design; bin/score_refs_decoys.py counts such a pair as a decoy of its own step). Those accessions are
 named in own_refs_listed_as_decoy. max_decoy_tool is the value of bin/score_refs_decoys.py, which does not
 exclude them. Decoys are the decoy rows of the step's own pathway file, as in the tool.
+Only ACTIVE steps (the steps of the pathway YAML files; refs/<id>/provenance.tsv) are written. Steps parked after
+the run keep their rows in the per-pathway result tables; this script leaves them out, and leaves out target rows
+that belong to a parked step. It also writes the combined rule table for the active steps:
+  results/step3/dna_repair_all/min_scores.combined.PROVISIONAL.tsv   (one row per active step with a min_score)
 Thin margin: the best decoy (own-reference pairs excluded) is at least 0.85 times min_score.
 """
 import csv
@@ -104,7 +108,7 @@ for s in sorted(pw_of, key=lambda x: (PW.index(pw_of[x]), x)):
     r = ss.get(s, {})
     m = ms.get(s)
     mn = f(m["min_score"]) if m else None
-    allt = tg.get(s, [])
+    allt = [x for x in tg.get(s, []) if x["target_step"] in pw_of]
     art = sorted({x["accession"] for x in allt if x["target_kind"] == "decoy" and x["accession"] in own[s]})
     dsc, refsc = {}, {}
     for x in allt:
@@ -152,9 +156,11 @@ print(len(out), "steps")
 sib = []
 for g, steps in GROUPS.items():
     for s in steps:
+        if s not in pw_of:
+            continue
         mn = f(ms[s]["min_score"]) if s in ms else None
         for t in steps:
-            if t == s:
+            if t == s or t not in pw_of:
                 continue
             for acc in sorted(own[t]):
                 sc = [float(x["score"]) for x in union.get(s, []) if x["accession"] == acc]
@@ -172,3 +178,12 @@ with open("results/step2/dna_repair_all/sibling_cross_scores.PROVISIONAL.tsv", "
     w.writeheader()
     w.writerows(sib)
 print(len(sib), "sibling rows")
+
+comb = [ms[r["step"]] for r in out if r["step"] in ms]
+missing = [r["step"] for r in out if r["step"] not in ms]
+os.makedirs("results/step3/dna_repair_all", exist_ok=True)
+with open("results/step3/dna_repair_all/min_scores.combined.PROVISIONAL.tsv", "w", newline="") as fh:
+    w = csv.DictWriter(fh, fieldnames=list(comb[0]), delimiter="\t", lineterminator="\n")
+    w.writeheader()
+    w.writerows(comb)
+print(len(comb), "rows in the combined min_scores table; active steps without a min_score:", missing)

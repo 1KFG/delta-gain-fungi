@@ -303,21 +303,3 @@ alkyltransferase_fold	atl	63.9	mgmt	P0AFH0	no	48.3	no
 alkyltransferase_fold	atl	63.9	mgmt	P16455	no	40.9	no
 alkyltransferase_fold	atl	63.9	mgmt	P26188	no	44.1	no
 alkyltransferase_fold	atl	63.9	mgmt	Q5A0Y8	no	21.2	no
-clamp_9_1_1	rad9	9.7	rad1	P14746	no	no hit E<=10	no
-clamp_9_1_1	rad9	9.7	rad1	P22193	no	no hit E<=10	no
-clamp_9_1_1	rad9	9.7	rad1	P48581	no	no hit E<=10	no
-clamp_9_1_1	rad9	9.7	hus1	P78955	no	no hit E<=10	no
-clamp_9_1_1	rad9	9.7	hus1	Q02574	no	no hit E<=10	no
-clamp_9_1_1	rad1	18.3	rad9	P26306	no	no hit E<=10	no
-clamp_9_1_1	rad1	18.3	rad9	Q08949	no	no hit E<=10	no
-clamp_9_1_1	rad1	18.3	hus1	P78955	no	no hit E<=10	no
-clamp_9_1_1	rad1	18.3	hus1	Q02574	no	no hit E<=10	no
-clamp_9_1_1	hus1		rad9	P26306	no		no min_score for this HMM
-clamp_9_1_1	hus1		rad9	Q08949	no		no min_score for this HMM
-clamp_9_1_1	hus1		rad1	P14746	no		no min_score for this HMM
-clamp_9_1_1	hus1		rad1	P22193	no		no min_score for this HMM
-clamp_9_1_1	hus1		rad1	P48581	no		no min_score for this HMM
-xrcc4_like	xrcc4		xlf	Q06148	no		no min_score for this HMM
-xrcc4_like	xrcc4		xlf	Q9P7J2	no		no min_score for this HMM
-xrcc4_like	xlf		xrcc4	P53150	no		no min_score for this HMM
-xrcc4_like	xlf		xrcc4	Q92361	no		no min_score for this HMM

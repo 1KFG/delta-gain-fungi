@@ -3,7 +3,7 @@
 - Source: `pathways/dna_damage_sensing_checkpoint.yaml`
 - Pathway-level `verified`: **false**
 - `validate()` errors: 0
-- Refs: 48 total, 0 verified, 48 unverified.
+- Refs: 37 total, 0 verified, 37 unverified.
 
 ## Refs with verified: false
 
@@ -11,13 +11,9 @@
 |---|---|---|---|
 | rpa1 | P22336 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 8804316 |
 | rpa1 | Q92372 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 28806726 |
-| rad9 | Q08949 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 12604797 |
-| rad9 | P26306 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12032307 |
 | rad1 | P48581 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 12604797 |
 | rad1 | P22193 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 1563349 |
 | rad1 | P14746 | Mycosarcoma maydis | 2602156 |
-| hus1 | Q02574 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 12604797 |
-| hus1 | P78955 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12032307 |
 | rad17 | P32641 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 9564050 |
 | rad17 | P50531 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 8019001 |
 | topbp1 | P47027 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 10097122 |
@@ -26,18 +22,11 @@
 | atr | Q02099 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 1594599 |
 | atr | A7UVV8 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
 | atr | Q9UVP2 | Aspergillus nidulans | 10747054 |
-| atrip | Q04377 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11983176 |
-| atrip | P36632 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12032307 |
-| atrip | Q9UV54 | Aspergillus nidulans | 10564263 |
 | atm | P38110 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 25628362 |
 | atm | O74630 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 15226425 |
 | atm | Q7RZT9 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
 | atm | Q5BHE2 | Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) | 16372000 |
 | atm | P0CP60 | Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565) | 15653466 |
-| tp53bp1 | P14737 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 9564050 |
-| tp53bp1 | P87074 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18676809 |
-| clspn | P25588 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11331602 |
-| clspn | Q9P7T4 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 19037101 |
 | chek2 | P22216 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 7926756 |
 | chek2 | Q09170 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 22682245 |
 | chek2 | Q7SEK0 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
@@ -65,16 +54,11 @@ None.
 ## Steps with no verified ref
 
 - rpa1 (optional=true)
-- rad9 (optional=true)
 - rad1 (optional=true)
-- hus1 (optional=true)
 - rad17 (optional=true)
 - topbp1 (optional=true)
 - atr (optional=true)
-- atrip (optional=true)
 - atm (optional=true)
-- tp53bp1 (optional=true)
-- clspn (optional=true)
 - chek2 (optional=true)
 - dun1 (optional=true)
 - chek1 (optional=true)
@@ -86,7 +70,7 @@ None.
 
 ## UniProt-checked (machine rule), generated 2026-11-26
 
-`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 34 of 48 references and for 42 of 42 decoy rows.
+`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 24 of 37 references and for 36 of 36 decoy rows.
 
 References with uniprot_checked: false, and why:
 
@@ -95,7 +79,6 @@ References with uniprot_checked: false, and why:
 | rad1 | P14746 | REC1 | Mycosarcoma maydis | C | annotation only (no experimental GO code in the evidence set) |
 | atr | A7UVV8 | mus-9 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | atr | Q9UVP2 | uvsB | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
-| atrip | Q9UV54 | uvsD | Aspergillus nidulans | D | unreviewed entry; none (no GO term of the evidence set on the entry) |
 | atm | Q7RZT9 | mus-21 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
 | atm | Q5BHE2 | tel1 | Aspergillus nidulans | C | annotation only (no experimental GO code in the evidence set) |
 | atm | P0CP60 | TEL1 | Cryptococcus deneoformans | C | annotation only (no experimental GO code in the evidence set) |
@@ -112,8 +95,8 @@ References with uniprot_checked: false, and why:
 - Steps with no fungal reference (probe steps): none
 - Single-reference steps: dun1
 - Steps with fungal references and none at level A or B: rfx, parp
-- Steps with no decoy: atrip, clspn, rfx, timeless, tipin
-- Steps flagged 'family present' or poorly conserved (placement = family): rad9, rad1, hus1, topbp1, atrip, tp53bp1, clspn, rfx, tipin
+- Steps with no decoy: rfx, timeless, tipin
+- Steps flagged 'family present' or poorly conserved (placement = family): rad1, topbp1, rfx, tipin
 
 ## Limits of this file
 

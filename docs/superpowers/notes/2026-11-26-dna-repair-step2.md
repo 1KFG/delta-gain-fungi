@@ -20,6 +20,30 @@ author: "Stajich Lab (curation agent, branch pathway-census-dnarepair)"
 - Nothing is decided here. No override and no `--scale` was used. Owner decisions are in section 9, with a recommendation each.
 :::
 
+## 0. Owner decisions of 2026-11-26 (after this note was first written)
+
+The owner accepted all seven recommendations of section 9 and signed off the floors as PROVISIONAL. The source is the coordinator's message to this session on 2026-11-26. Sections 1 to 12 below are the record of the run on 91 steps and are not rewritten; this section says what changed.
+
+| # | Decision | Applied as |
+|---|---|---|
+| 1 | Single-reference floors with the own reference excluded: `mlh2` 71.2, `fbh1` 20.5, `rad59` 31.3, `dun1` 155.1 | Already in the rule table. No change. |
+| 2 | Park `ctip`, `xlf`, `xrcc4`, `clspn`, `hus1` | Parked through `catalogue.py` and `build.py`: `refs/<id>/parked/` with a README (why, what unparks); removed from the YAML steps and routes. |
+| 3 | Park `brca2` | Parked, same way. |
+| 4 | Park `rad9`, `atrip`, `tp53bp1`, `nbs1`; keep `alkb` | Parked, same way. `alkb` stays active with floor 74.6. |
+| 5 | Very low floors are searched at the rule value and **reported as search hits only** | No value changed. The steps are listed below; the search summary and the step 4 note carry the label. |
+| 6 | Tool fixes are LATER | Not done. Open items: (a) `bin/score_refs_decoys.py` should skip a decoy whose accession is an own reference of the step, with a test; (b) it should catch a per-step failure and report it in `step_scores`, with a test. |
+| 7 | Eso1 cut 1-567 | Accepted as PROPOSED. No change. |
+
+State after these decisions (MEASURED from the regenerated files):
+
+- **81 active steps** in 8 pathway files (BER 12, NER 12, UV/direct 7, MMR 9, HR 15, NHEJ 4, TLS 8, sensing 14), 223 references (0 `verified`, 148 `uniprot_checked`), 245 decoy rows. `validate` gives 0 errors for the 8 files. Step ids are unique across the 8 files (81 of 81).
+- **11 parked steps**: the 10 above and `ddb2` (parked earlier). HR: `nbs1`, `ctip`, `brca2`. NHEJ: `xrcc4`, `xlf`. Sensing: `rad9`, `hus1`, `atrip`, `tp53bp1`, `clspn`, `ddb2`.
+- **Combined rule table: 81 rows, one row per active step.** That is 85 minus the 4 parked steps that had a floor (`rad9`, `atrip`, `tp53bp1`, `nbs1`); the other 6 parked steps had none. File `analysis/pathway_census/results/step3/dna_repair_all/min_scores.combined.PROVISIONAL.tsv`, sha256 `34d508ccc42f02af629991f7a5fd3606c06d973dd3817684d0081269bc6676f3`. Each of the 81 rows is identical to its row in the 85-row table of section 10 (checked). The 85-row table is kept as `min_scores.combined.85_before_parking.PROVISIONAL.tsv` (sha256 `9a454d39...` as in section 10).
+- Step 2 was **not rerun** after the parking. The HMMs of the active steps are built from unchanged references, so their scores do not change. `step2_summary.py` now writes active steps only and drops target rows of parked steps: the summary has 81 rows (sha256 `5d57ddc1ac6ec9f7ecd8ee457ec67dd4bc028040e7f09d1077514fe95ecb11b3`); no value of a remaining row changed against the 91-row table (checked). The sibling table has 304 rows (sha256 `52d8f2d038dbed1d858db433875540381cd40298b3526bc2b548269b61a79cfa`). The 91-row versions are kept with `91_before_parking` in the file name.
+- Counts for the 81 active steps: 15 with a decoy or other-step reference at or above the floor and 17 with a thin margin (the same steps as in section 4; none of them was parked); 6 with no decoy (`mpg`, `ercc1`, `xpa`, `rfx`, `timeless`, `tipin`); 10 with decoys that have no hit; 45 with references from 2 species; 56 with Ascomycota references only; 4 single-reference steps.
+
+**"Search hit only" steps (decision 5).** A hit of these steps at the rule floor is reported as a search hit, not as a step call. PROPOSED list, by the rule "floor below 50 bits": `rad55` 16.1, `rad1` 18.3, `fbh1` 20.5, `rev7` 22.5, `polx` 25.0, `tdp1` 30.2, `topbp1` 31.3, `rad59` 31.3, `tipin` 37.0, `csa` 46.6, `alka` 47.4, `rad17` 49.8 (12 steps). The owner's recommendation row named 10 of these; `fbh1` and `rad59` are added here because their single-reference floors are in the same range. The 50-bit line is the curator's choice and has no measured basis.
+
 ## 1. What was run (MEASURED)
 
 | Item | Value |

@@ -3,7 +3,7 @@
 - Source: `pathways/dna_repair_hr.yaml`
 - Pathway-level `verified`: **false**
 - `validate()` errors: 0
-- Refs: 53 total, 0 verified, 53 unverified.
+- Refs: 46 total, 0 verified, 46 unverified.
 
 ## Refs with verified: false
 
@@ -17,11 +17,6 @@
 | rad50 | P12753 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 17698079 |
 | rad50 | Q9UTJ8 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18160711 |
 | rad50 | G0SHW7 | Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719) | 21784248 |
-| nbs1 | P33301 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 17698079 |
-| nbs1 | O43070 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18160711 |
-| nbs1 | G0SAV1 | Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719) | 21784248 |
-| ctip | P46946 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 18042458 |
-| ctip | O74986 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 25580577 |
 | rad51 | P25454 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 20371520 |
 | rad51 | P36601 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 15899844 |
 | rad51 | Q99133 | Mycosarcoma maydis | 9071580 |
@@ -39,8 +34,6 @@
 | rad52 | Q96UP6 | Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) | 16372000 |
 | rad52 | Q8NK72 | Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) | 15846337 |
 | rad59 | Q12223 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11238918 |
-| brca2 | Q8NJ74 | Mycosarcoma maydis | 12408834 |
-| brca2 | P51587 | Homo sapiens | 20729832 |
 | rad54 | P32863 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11238918 |
 | rad54 | P41410 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 27697832 |
 | rad54 | Q7RVS3 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
@@ -71,15 +64,12 @@
 
 - mre11 (optional=true)
 - rad50 (optional=true)
-- nbs1 (optional=true)
-- ctip (optional=true)
 - rad51 (optional=true)
 - dmc1 (optional=true)
 - rad55 (optional=true)
 - rad57 (optional=true)
 - rad52 (optional=true)
 - rad59 (optional=true)
-- brca2 (optional=true)
 - rad54 (optional=true)
 - rdh54 (optional=true)
 - blm (optional=true)
@@ -90,7 +80,7 @@
 
 ## UniProt-checked (machine rule), generated 2026-11-26
 
-`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 33 of 53 references and for 53 of 53 decoy rows.
+`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 28 of 46 references and for 53 of 53 decoy rows.
 
 References with uniprot_checked: false, and why:
 
@@ -100,14 +90,12 @@ References with uniprot_checked: false, and why:
 | mre11 | Q9UVN9 | MRE11 | Coprinopsis cinerea | C | annotation only (no experimental GO code in the evidence set) |
 | mre11 | G0RYR3 | MRE11 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
 | rad50 | G0SHW7 | RAD50 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
-| nbs1 | G0SAV1 | NBS1 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
 | rad51 | Q99133 | RAD51 | Mycosarcoma maydis | C | annotation only (no experimental GO code in the evidence set) |
 | rad51 | Q1K929 | mei-3 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad51 | P78579 | uvsC | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q9HGI2 | mus-11 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q96UP6 | radC | Aspergillus nidulans | C | annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q8NK72 | RHM52 | Pyricularia oryzae | C | annotation only (no experimental GO code in the evidence set) |
-| brca2 | Q8NJ74 | BRH2 | Mycosarcoma maydis | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad54 | Q7RVS3 | mus-25 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | blm | Q7SDG4 | qde-3 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | blm | Q9P8H3 | musN | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
@@ -121,9 +109,9 @@ References with uniprot_checked: false, and why:
 
 - Steps with no fungal reference (probe steps): none
 - Single-reference steps: rad59, fbh1
-- Steps with fungal references and none at level A or B: brca2
-- Steps with no decoy: nbs1, ctip, brca2
-- Steps flagged 'family present' or poorly conserved (placement = family): nbs1, ctip, brca2
+- Steps with fungal references and none at level A or B: none
+- Steps with no decoy: none
+- Steps flagged 'family present' or poorly conserved (placement = family): none
 
 ## Limits of this file
 

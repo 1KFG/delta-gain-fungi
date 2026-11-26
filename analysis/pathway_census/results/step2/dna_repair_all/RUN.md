@@ -14,3 +14,12 @@
 - sha256 sibling table: e41413a2a88221edd4bb63636adb7f8e7b3714cb13402871c814cc863203839b
 - `bin/target_scores_at_min.py`, `tests/test_target_scores_at_min.py` and `slurm/target_scores_at_min.sbatch` copied unchanged from the ROS worktree (byte-identical to the melanin and metal copies). `slurm/scratch_tmp_wrapper.sbatch` is new.
 - No override, no --scale. No genome search. Note: `docs/superpowers/notes/2026-11-26-dna-repair-step2.md`.
+
+## After the owner decisions of 2026-11-26
+
+- 10 steps parked through `catalogue.py`/`build.py` (`ctip`, `xlf`, `xrcc4`, `clspn`, `hus1`, `brca2`, `rad9`, `atrip`, `tp53bp1`, `nbs1`); 81 active steps.
+- Step 2 not rerun (references of the active steps unchanged). `curation_scripts/dna_repair/step2_summary.py` rerun: summary 81 rows, sibling table 304 rows, combined min_scores 81 rows (each row identical to the 85-row table).
+- sha256 combined min_scores (81 rows): 34d508ccc42f02af629991f7a5fd3606c06d973dd3817684d0081269bc6676f3
+- sha256 summary (81 rows): 5d57ddc1ac6ec9f7ecd8ee457ec67dd4bc028040e7f09d1077514fe95ecb11b3
+- sha256 sibling table (304 rows): 52d8f2d038dbed1d858db433875540381cd40298b3526bc2b548269b61a79cfa
+- The tables of the run on 91 steps are kept as `*.91_before_parking.*` and `../../step3/dna_repair_all/min_scores.combined.85_before_parking.PROVISIONAL.tsv`. The per-pathway tables in `../<id>/` still hold the rows of parked steps.

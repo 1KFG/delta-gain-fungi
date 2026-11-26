@@ -3,7 +3,7 @@
 - Source: `pathways/dna_repair_nhej.yaml`
 - Pathway-level `verified`: **false**
 - `validate()` errors: 0
-- Refs: 20 total, 0 verified, 20 unverified.
+- Refs: 16 total, 0 verified, 16 unverified.
 
 ## Refs with verified: false
 
@@ -23,10 +23,6 @@
 | lig4 | Q7SB49 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 17003123 |
 | lig4 | P0CN08 | Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565) | 15653466 |
 | lig4 | A8N936 | Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003) | 20547848 |
-| xrcc4 | P53150 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 15342630 |
-| xrcc4 | Q92361 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 24847916 |
-| xlf | Q06148 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 21149442 |
-| xlf | Q9P7J2 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 17151234 |
 | polx | P25615 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 8265341 |
 | polx | Q09693 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 16120966 |
 
@@ -39,13 +35,11 @@ None.
 - ku70 (optional=true)
 - ku80 (optional=true)
 - lig4 (optional=true)
-- xrcc4 (optional=true)
-- xlf (optional=true)
 - polx (optional=true)
 
 ## UniProt-checked (machine rule), generated 2026-11-26
 
-`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 12 of 20 references and for 15 of 15 decoy rows.
+`verified` (a person read the paper) is false for every reference and decoy of this pathway. `uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for 8 of 16 references and for 11 of 11 decoy rows.
 
 References with uniprot_checked: false, and why:
 
@@ -66,7 +60,7 @@ References with uniprot_checked: false, and why:
 - Single-reference steps: none
 - Steps with fungal references and none at level A or B: none
 - Steps with no decoy: none
-- Steps flagged 'family present' or poorly conserved (placement = family): xrcc4, xlf
+- Steps flagged 'family present' or poorly conserved (placement = family): none
 
 ## Limits of this file
 

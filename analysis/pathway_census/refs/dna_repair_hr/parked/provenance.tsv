@@ -1,0 +1,8 @@
+step_id	kind	accession	species	gene_name	pmid	source_database	retrieved_on	verified	uniprot_checked	fungal	length	evidence_level	protein_name
+nbs1	reference	P33301	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	XRS2	17698079	UniProtKB/Swiss-Prot (entry v194, sequence v1)	2026-11-26	false	true	true	854	A	DNA repair protein XRS2
+nbs1	reference	O43070	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	nbs1	18160711	UniProtKB/Swiss-Prot (entry v155, sequence v3)	2026-11-26	false	true	true	613	B	DNA repair and telomere maintenance protein nbs1
+nbs1	reference	G0SAV1	Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719)	NBS1		UniProtKB/Swiss-Prot (entry v55, sequence v1)	2026-11-26	false	false	true	954	C	DNA repair and telomere maintenance protein NBS1
+ctip	reference	P46946	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	SAE2	18042458	UniProtKB/Swiss-Prot (entry v174, sequence v1)	2026-11-26	false	false	true	345	A	DNA endonuclease SAE2
+ctip	reference	O74986	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	ctp1	25580577	UniProtKB/Swiss-Prot (entry v139, sequence v2)	2026-11-26	false	false	true	294	A	DNA endonuclease ctp1
+brca2	reference	Q8NJ74	Mycosarcoma maydis	BRH2		UniProtKB/TrEMBL (unreviewed) (entry v74, sequence v1)	2026-11-26	false	false	true	1075	C	Rad51-associated protein Brh2
+brca2	reference	P51587	Homo sapiens	BRCA2	20729832	UniProtKB/Swiss-Prot (entry v253, sequence v4)	2026-11-26	false	false	false	3418	A	Breast cancer type 2 susceptibility protein

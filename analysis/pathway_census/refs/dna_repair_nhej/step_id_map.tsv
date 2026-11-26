@@ -2,6 +2,6 @@ old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
 ku70	ku70	YKU70	pku70	XRCC6 (Ku70)	active
 ku80	ku80	YKU80	pku80	XRCC5 (Ku80)	active
 dnl4	lig4	DNL4	lig4	LIG4	active
-lif1	xrcc4	LIF1	xrc4	XRCC4	active
-nej1	xlf	NEJ1	xlf1	NHEJ1 (XLF)	active
+lif1	xrcc4	LIF1	xrc4	XRCC4	parked
+nej1	xlf	NEJ1	xlf1	NHEJ1 (XLF)	parked
 pol4	polx	POL4	pol4		active
