@@ -18,12 +18,17 @@ Rules (PROPOSED, for the owner's review):
     B  mutant phenotype          IMP or IGI on any term, or IDA/EXP on a process term
     C  annotation only           other codes only (IBA, ISS, ISO, IEA, IC, NAS, TAS, IPI, HDA, HMP ...)
     D  none                      no GO term of the evidence set on the entry
-  a reference has verified: true when (1) the entry is reviewed (Swiss-Prot), (2) gene name and
-  organism match the catalogue, (3) the level is A or B, (4) the annotation that gives the level
+  UniProt-checked (machine rule), key `uniprot_checked` (owner decision of 2026-11-26):
+  a reference has uniprot_checked: true when (1) the entry is reviewed (Swiss-Prot), (2) gene name
+  and organism match the catalogue, (3) the level is A or B, (4) the annotation that gives the level
   carries a PubMed id, and (5) that PMID exists in PubMed. `pmid` is then that PMID.
-  Otherwise verified: false, and `pmid` is the first PubMed id among the entry's citations (if any).
-  a decoy has verified: true when the entry is reviewed and gene name and organism match.
+  Otherwise uniprot_checked: false, and `pmid` is the first PubMed id among the entry's citations.
+  a decoy has uniprot_checked: true when the entry is reviewed and gene name and organism match.
   A decoy `pmid` is always null: no abstract was read.
+  `verified` means that a person read the paper for that reference. No abstract or paper was read
+  for any reference or decoy in this pass, so the script writes verified: false for every one.
+  A step with `parked=True` in the catalogue is not written to the YAML. Its files go to
+  refs/<id>/parked/ with a README.
 
 Outputs, per pathway id: pathways/<id>.yaml, refs/<id>/<step>.faa, refs/<id>/decoys/<step>.faa,
 refs/<id>/provenance.tsv, refs/<id>/decoys/provenance.tsv, refs/<id>/step_design.tsv,
@@ -232,12 +237,66 @@ def short_org(e: dict) -> str:
     return " ".join(e["organism"]["scientificName"].split()[:2])
 
 
+def write_parked(pid: str, parked: list[dict], goset: set[str], titles: dict) -> None:
+    """Write refs/<pid>/parked/ for the steps the owner parked. They are not in the YAML."""
+    import shutil
+    refs_dir = ROOT / "refs" / pid
+    pdir = refs_dir / "parked"
+    if pdir.exists():
+        shutil.rmtree(pdir)
+    for st in parked:   # a parked step must leave no file in the live folders
+        for f in (refs_dir / f"{st['id']}.faa", refs_dir / "decoys" / f"{st['id']}.faa"):
+            if f.exists():
+                f.unlink()
+    if not parked:
+        return
+    (pdir / "decoys").mkdir(parents=True)
+    rows, table, why = [], [], []
+    for st in parked:
+        R = [resolve(s) for s in st["refs"]]
+        D = [resolve(s) for s in st["decoys"]]
+        (pdir / f"{st['id']}.faa").write_text("".join(fasta(e, g) for e, g in R), encoding="utf-8")
+        if D:
+            (pdir / "decoys" / f"{st['id']}.faa").write_text("".join(fasta(e, g) for e, g in D), encoding="utf-8")
+        for kind, items in (("reference", R), ("decoy", D)):
+            for e, g in items:
+                reviewed = "Swiss-Prot" in e["entryType"]
+                lvl, ann = level_of(go_evidence(e, goset)) if kind == "reference" else ("", None)
+                pm = ann[4][0] if ann and ann[4] else None
+                chk = reviewed and (kind == "decoy" or (lvl in ("A", "B") and pm in titles))
+                rows.append([st["id"], kind, e["primaryAccession"], e["organism"]["scientificName"], g,
+                             (pm or "") if kind == "reference" else "", src(e, False), TODAY, "false",
+                             str(chk).lower(), str(is_fungal(e)).lower(), e["sequence"]["length"], lvl, protein_name(e)])
+                table.append(f"| `{st['id']}` | {kind} | {e['primaryAccession']} | {short_org(e)} | {g} | {e['sequence']['length']} | {str(is_fungal(e)).lower()} |")
+        why.append(f"- `{st['id']}` ({st['name']}). Why parked: {st['parked_why']} Unpark: {st['unpark']}")
+    with open(pdir / "provenance.tsv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, delimiter="\t", lineterminator="\n")
+        w.writerow(["step_id", "kind", "accession", "species", "gene_name", "pmid", "source_database", "retrieved_on",
+                    "verified", "uniprot_checked", "fungal", "length", "evidence_level", "protein_name"])
+        w.writerows(rows)
+    md = (f"# Parked steps of `{pid}`\n\n"
+          f"Written by `curation_scripts/dna_repair/build.py` on {TODAY} from `catalogue.py`. Do not edit by hand.\n\n"
+          f"The {len(parked)} entr{'y' if len(parked) == 1 else 'ies'} here {'is' if len(parked) == 1 else 'are'} **not** "
+          f"in `pathways/{pid}.yaml`. No census tool reads this folder.\n\n"
+          "Owner decision (2026-11-26): parked. The files are kept, not deleted, and they are not searched.\n\n"
+          + "\n".join(why) + "\n\n"
+          "`verified` (a person read the paper) is false for every row. `uniprot_checked` (machine rule of the build script, "
+          f"no paper read) is true for {sum(r[9] == 'true' for r in rows)} of {len(rows)} rows. See `provenance.tsv`.\n\n"
+          "| entry | kind | accession | organism | gene | length | fungal |\n|---|---|---|---|---|---|---|\n" + "\n".join(table) + "\n")
+    (pdir / "README.md").write_text(md, encoding="utf-8")
+
+
 def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], pass_no: int, titles: dict):
     """pass 1 collects PMIDs; pass 2 writes files. Returns rows for the summary."""
     refs_dir = ROOT / "refs" / pid
     y: list[str] = []
     prov, dprov, design, summ, extra = [], [], [], [], []
+    parked = [st for st in pw["steps"] if st.get("parked")]
+    if pass_no == 2:
+        write_parked(pid, parked, goset, titles)
     for st in pw["steps"]:
+        if st.get("parked"):
+            continue
         R = [(resolve(s), s) for s in st["refs"]]
         D = [(resolve(s), s) for s in st["decoys"]]
         ref_rows = []
@@ -260,11 +319,11 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
                 reasons.append("the experimental GO annotation has no PubMed id")
             elif pass_no == 2 and pm not in titles:
                 reasons.append(f"PMID {pm} not found in PubMed")
-            verified = not reasons
+            checked = not reasons   # UniProt-checked (machine rule); `verified` (paper read) is always false
             pmid = pm if (pm and lvl in ("A", "B")) else fallback
             if pass_no == 2 and pmid and pmid not in titles:
                 pmid = None
-            ref_rows.append(dict(e=e, gene=gene, spec=spec, ev=ev, lvl=lvl, ann=ann, verified=verified,
+            ref_rows.append(dict(e=e, gene=gene, spec=spec, ev=ev, lvl=lvl, ann=ann, checked=checked,
                                  pmid=pmid, reasons=reasons, fungal=is_fungal(e), reviewed=reviewed))
         if pass_no == 1:
             continue
@@ -292,18 +351,20 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
             tag += "" if r["reviewed"] else "UNREVIEWED entry. "
             annt = (f" GO {r['ann'][0]} '{r['ann'][2]}' {r['ann'][3]}" + (f", PMID {r['ann'][4][0]}" if r['ann'][4] else ", no PubMed id")) if r["ann"] else ""
             y.append(f"      # {tag}Evidence level {r['lvl']}: {LEVEL_TEXT[r['lvl']]}.{annt}")
-            if not r["verified"]:
-                y.append(f"      # verified: false because: {'; '.join(r['reasons'])}. pmid is the first PubMed citation of the entry, not evidence for the step.")
+            if not r["checked"]:
+                y.append(f"      # uniprot_checked: false because: {'; '.join(r['reasons'])}. pmid is the first PubMed citation of the entry, not evidence for the step.")
             y.append(f"      - accession: {e['primaryAccession']}")
             y.append(f"        species: {q(e['organism']['scientificName'])}")
             y.append(f"        gene_name: {q(r['gene'])}")
             y.append(f"        pmid: {q(r['pmid'])}")
-            y.append(f"        verified: {str(r['verified']).lower()}")
+            y.append("        verified: false")
+            y.append(f"        uniprot_checked: {str(r['checked']).lower()}")
             prov.append([st["id"], e["primaryAccession"], e["organism"]["scientificName"], r["gene"], "", r["pmid"] or "",
-                         src(e, r["verified"]), TODAY, str(r["verified"]).lower(), str(r["reviewed"]).lower(),
+                         src(e, r["checked"]), TODAY, "false", str(r["reviewed"]).lower(),
                          str(r["fungal"]).lower(), " > ".join(e["organism"].get("lineage", [])[1:6]), e["sequence"]["length"],
                          r["lvl"], "; ".join(f"{g} {t} {c} {','.join(p) or '-'}" for g, a, t, c, p in r["ev"]),
-                         ",".join(pfam(e)), protein_name(e), titles.get(r["pmid"] or "", ""), "; ".join(r["reasons"])])
+                         ",".join(pfam(e)), protein_name(e), titles.get(r["pmid"] or "", ""), "; ".join(r["reasons"]),
+                         str(r["checked"]).lower()])
         if D:
             y.append("    decoys:")
         else:
@@ -318,9 +379,11 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
             y.append(f"        species: {q(e['organism']['scientificName'])}")
             y.append(f"        gene_name: {q(gene)}")
             y.append("        pmid: null")
-            y.append(f"        verified: {str(reviewed).lower()}")
+            y.append("        verified: false")
+            y.append(f"        uniprot_checked: {str(reviewed).lower()}")
             dprov.append([st["id"], e["primaryAccession"], e["organism"]["scientificName"], gene, "", reason,
-                          src(e, False), TODAY, str(reviewed).lower(), str(is_fungal(e)).lower(), e["sequence"]["length"]])
+                          src(e, False), TODAY, "false", str(is_fungal(e)).lower(), e["sequence"]["length"],
+                          str(reviewed).lower()])
         y.append(f"    domains_any: [{', '.join(common)}]")
         y.append(f"    copy_expect: {st['copy']}")
         y.append(f"    role: {st['role']}")
@@ -345,16 +408,16 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
         y.append(f"    lineage_note: {q(note)}")
         y.append("")
         design.append([st["id"], st["name"], st["cls"], st["copy"], st["role"], st["place"], st["prot"],
-                       len(ref_rows), n_fungal, n_fungal_exp, sum(r["verified"] for r in ref_rows), len(D),
+                       len(ref_rows), n_fungal, n_fungal_exp, sum(r["checked"] for r in ref_rows), len(D),
                        ",".join(common), "/".join(r["lvl"] for r in ref_rows), st["cut"], st["risk"]])
         for r in ref_rows:
-            summ.append([pid, st["id"], "ref", r["e"]["primaryAccession"], str(r["verified"]).lower(), str(r["reviewed"]).lower(),
+            summ.append([pid, st["id"], "ref", r["e"]["primaryAccession"], "false", str(r["checked"]).lower(), str(r["reviewed"]).lower(),
                          str(r["fungal"]).lower(), r["lvl"]])
-            if not r["verified"]:
+            if not r["checked"]:
                 extra.append(f"| {st['id']} | {r['e']['primaryAccession']} | {r['gene']} | {short_org(r['e'])} | {r['lvl']} | {'; '.join(r['reasons'])} |")
         for (e, gene), spec in D:
             rv = "Swiss-Prot" in e["entryType"]
-            summ.append([pid, st["id"], "decoy", e["primaryAccession"], str(rv).lower(), str(rv).lower(), str(is_fungal(e)).lower(), ""])
+            summ.append([pid, st["id"], "decoy", e["primaryAccession"], "false", str(rv).lower(), str(rv).lower(), str(is_fungal(e)).lower(), ""])
     if pass_no == 1:
         return []
     # ---- write pathway yaml
@@ -380,13 +443,15 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
 #     B mutant phenotype or process-level assay (IMP or IGI, or IDA/EXP on a process term)
 #     C annotation only (IBA, ISS, IEA and other non-experimental codes)
 #     D none (no GO term of the evidence set on the entry)
-# - A ref has verified: true only when the entry is reviewed, gene name and organism match the
-#   catalogue, the level is A or B, the annotation carries a PubMed id and the PMID exists in PubMed
-#   (esummary). `pmid` is then the PMID of that GO annotation. It never means a person read the paper.
-#   For a ref with verified: false, `pmid` is the first PubMed citation of the entry (often the
-#   genome paper); it is not evidence for the step.
-# - A decoy has verified: true when its entry is reviewed and gene name and organism match. A decoy
-#   pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
+# - `verified` means that a person read the paper for that reference (repository rule). No abstract
+#   or paper was read for any reference or decoy of this file, so verified is false for every one.
+# - UniProt-checked (machine rule), key `uniprot_checked`: a ref has uniprot_checked: true only when
+#   the entry is reviewed, gene name and organism match the catalogue, the level is A or B, the
+#   annotation carries a PubMed id and the PMID exists in PubMed (esummary). `pmid` is then the PMID
+#   of that GO annotation. For a ref with uniprot_checked: false, `pmid` is the first PubMed citation
+#   of the entry (often the genome paper); it is not evidence for the step.
+# - A decoy has uniprot_checked: true when its entry is reviewed and gene name and organism match.
+#   A decoy pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
 #   and for the decoy-calibrated min_score; it is not a claim that the protein has no repair function.
 #   A decoy of one step can be a reference of another step.
 # - species: the organism name of the UniProt entry, copied exactly. gene_name: the primary gene
@@ -402,7 +467,11 @@ id: {pid}
 verified: false
 routes:
 """
+    live = {st["id"] for st in pw["steps"] if not st.get("parked")}
     for rid, rname, sids in pw["routes"]:
+        sids = [x for x in sids if x in live]
+        if not sids:
+            continue
         head += f"  - id: {rid}\n    name: {q(rname)}\n    step_ids: [{', '.join(sids)}]\n"
         head += f"    note: {q('Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply.')}\n"
     head += "steps:\n"
@@ -417,19 +486,24 @@ routes:
     tsv(refs_dir / "provenance.tsv",
         ["step_id", "accession", "species", "gene_name", "region", "pmid", "source_database", "retrieved_on", "verified",
          "reviewed", "fungal", "lineage", "length", "evidence_level", "go_evidence_in_set", "pfam", "protein_name",
-         "pmid_title_pubmed", "why_not_verified"], prov)
+         "pmid_title_pubmed", "why_not_uniprot_checked", "uniprot_checked"], prov)
     tsv(refs_dir / "decoys" / "provenance.tsv",
         ["step_id", "accession", "species", "gene_name", "pmid", "reason", "source_database", "retrieved_on", "verified",
-         "fungal", "length"], dprov)
+         "fungal", "length", "uniprot_checked"], dprov)
     tsv(refs_dir / "step_design.tsv",
         ["step_id", "name", "class", "copy_expect", "role", "placement", "protectant_link", "n_refs", "n_fungal_refs",
-         "n_fungal_refs_level_A_or_B", "n_refs_verified", "n_decoys", "pfam_common", "evidence_levels", "cut_PROPOSED", "risk"], design)
+         "n_fungal_refs_level_A_or_B", "n_refs_uniprot_checked", "n_decoys", "pfam_common", "evidence_levels", "cut_PROPOSED", "risk"], design)
     p = load_pathway(ypath)
     errs = validate(p)
     if errs:
         raise SystemExit(f"{pid}: validate errors: {errs}")
     md = unverified_report(Path("pathways") / f"{pid}.yaml" if Path("pathways").is_dir() else ypath)
-    md += f"\n## Why each ref has verified: false (generated {TODAY})\n\n"
+    n_chk = sum(d[10] for d in design)
+    md += (f"\n## UniProt-checked (machine rule), generated {TODAY}\n\n"
+           f"`verified` (a person read the paper) is false for every reference and decoy of this pathway. "
+           f"`uniprot_checked` (the machine rule of `curation_scripts/dna_repair/build.py`) is true for "
+           f"{n_chk} of {sum(d[7] for d in design)} references and for {sum(x[11] == 'true' for x in dprov)} of {len(dprov)} decoy rows.\n\n"
+           "References with uniprot_checked: false, and why:\n\n")
     md += ("| step | accession | gene | organism | level | reason |\n|---|---|---|---|---|---|\n" + "\n".join(extra) + "\n") if extra else "None.\n"
     probes = [d for d in design if d[8] == 0]
     single = [d for d in design if d[7] == 1]
@@ -442,7 +516,7 @@ routes:
     md += "- Steps with no decoy: " + (", ".join(d[0] for d in nodec) or "none") + "\n"
     md += "- Steps flagged 'family present' or poorly conserved (placement = family): " + (", ".join(d[0] for d in design if d[5] == "family") or "none") + "\n"
     md += ("\n## Limits of this file\n\n"
-           "- `verified: true` is a rule on the UniProt record (reviewed, experimental GO code, PMID exists). No abstract or paper was read for any reference or decoy.\n"
+           "- `uniprot_checked: true` is a rule on the UniProt record (reviewed, experimental GO code, PMID exists). No abstract or paper was read for any reference or decoy, so no entry is `verified`.\n"
            "- The CURATOR NOTE text in the YAML is unverified general knowledge.\n"
            "- Decoys are chosen by family membership from the curator's knowledge and confirmed only by the shared Pfam ids in `decoys/provenance.tsv`. A decoy with no shared Pfam id is a distant decoy.\n"
            "- No sequence was aligned, no HMM was built, no search was run.\n")
@@ -469,10 +543,12 @@ def main():
         summ += build_pathway(pid, pw, goset, set(), 2, titles)
     with open(HERE / "summary.tsv", "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
-        w.writerow(["pathway", "step_id", "kind", "accession", "verified", "reviewed", "fungal", "evidence_level"])
+        w.writerow(["pathway", "step_id", "kind", "accession", "verified", "uniprot_checked", "reviewed", "fungal", "evidence_level"])
         w.writerows(summ)
     print(f"wrote {len(cat.PATHWAYS)} pathways, {len({(r[0], r[1]) for r in summ})} steps with proteins, "
-          f"{sum(r[2] == 'ref' for r in summ)} reference rows, {sum(r[2] == 'decoy' for r in summ)} decoy rows")
+          f"{sum(r[2] == 'ref' for r in summ)} reference rows ({sum(r[2] == 'ref' and r[5] == 'true' for r in summ)} uniprot_checked, "
+          f"{sum(r[2] == 'ref' and r[4] == 'true' for r in summ)} verified), {sum(r[2] == 'decoy' for r in summ)} decoy rows "
+          f"({sum(r[2] == 'decoy' and r[5] == 'true' for r in summ)} uniprot_checked)")
 
 
 if __name__ == "__main__":

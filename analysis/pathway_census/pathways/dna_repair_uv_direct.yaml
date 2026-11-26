@@ -20,13 +20,15 @@
 #     B mutant phenotype or process-level assay (IMP or IGI, or IDA/EXP on a process term)
 #     C annotation only (IBA, ISS, IEA and other non-experimental codes)
 #     D none (no GO term of the evidence set on the entry)
-# - A ref has verified: true only when the entry is reviewed, gene name and organism match the
-#   catalogue, the level is A or B, the annotation carries a PubMed id and the PMID exists in PubMed
-#   (esummary). `pmid` is then the PMID of that GO annotation. It never means a person read the paper.
-#   For a ref with verified: false, `pmid` is the first PubMed citation of the entry (often the
-#   genome paper); it is not evidence for the step.
-# - A decoy has verified: true when its entry is reviewed and gene name and organism match. A decoy
-#   pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
+# - `verified` means that a person read the paper for that reference (repository rule). No abstract
+#   or paper was read for any reference or decoy of this file, so verified is false for every one.
+# - UniProt-checked (machine rule), key `uniprot_checked`: a ref has uniprot_checked: true only when
+#   the entry is reviewed, gene name and organism match the catalogue, the level is A or B, the
+#   annotation carries a PubMed id and the PMID exists in PubMed (esummary). `pmid` is then the PMID
+#   of that GO annotation. For a ref with uniprot_checked: false, `pmid` is the first PubMed citation
+#   of the entry (often the genome paper); it is not evidence for the step.
+# - A decoy has uniprot_checked: true when its entry is reviewed and gene name and organism match.
+#   A decoy pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
 #   and for the decoy-calibrated min_score; it is not a claim that the protein has no repair function.
 #   A decoy of one step can be a reference of another step.
 # - species: the organism name of the UniProt entry, copied exactly. gene_name: the primary gene
@@ -63,54 +65,63 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PHR1"
         pmid: "2911265"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P27526
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "phr"
         pmid: "1833725"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: J4KQS2
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "PHR1"
         pmid: "22761991"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: E9EYW7
         species: "Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)"
         gene_name: "PHR1"
         pmid: "21253567"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: E9F0S1
         species: "Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)"
         gene_name: "PHR2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: J4WK53
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "PHR2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q7SI68
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cry"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q43125
         species: "Arabidopsis thaliana"
         gene_name: "CRY1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q84KJ5
         species: "Arabidopsis thaliana"
         gene_name: "CRYD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00875, PF03441]
     copy_expect: single
     role: catalytic
@@ -124,46 +135,53 @@ steps:
     ec: "4.1.99.13"
     refs:
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: E9F0S1
         species: "Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)"
         gene_name: "PHR2"
         pmid: "21253567"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: J4WK53
         species: "Beauveria bassiana (strain ARSEF 2860)"
         gene_name: "PHR2"
         pmid: "22761991"
         verified: false
+        uniprot_checked: false
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003914 'DNA (6-4) photolyase activity' IDA, PMID 9421527
       - accession: O48652
         species: "Arabidopsis thaliana"
         gene_name: "UVR3"
         pmid: "9421527"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P05066
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PHR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P27526
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "phr"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q7SI68
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cry"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q43125
         species: "Arabidopsis thaliana"
         gene_name: "CRY1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00875, PF03441]
     copy_expect: single
     role: catalytic
@@ -177,46 +195,53 @@ steps:
     ec: null
     refs:
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q7SI68
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cry"
         pmid: "12655011"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q4I1Q6
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "FGSG_08852"
         pmid: "17823352"
         verified: false
+        uniprot_checked: false
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000719 'photoreactive repair' IMP, PMID 19074258
       - accession: Q84KJ5
         species: "Arabidopsis thaliana"
         gene_name: "CRYD"
         pmid: "19074258"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P05066
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PHR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P27526
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "phr"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: E9F0S1
         species: "Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)"
         gene_name: "PHR2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q43125
         species: "Arabidopsis thaliana"
         gene_name: "CRY1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00875, PF03441]
     copy_expect: single
     role: catalytic
@@ -234,25 +259,29 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "uve1"
         pmid: "10801329"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q01408
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "mus-18"
         pmid: "7774597"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P22936
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "APN1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P50525
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "apn1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03851]
     copy_expect: single
     role: catalytic
@@ -270,38 +299,44 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MGT1"
         pmid: "2065659"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q5A0Y8
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "MGT1"
         pmid: "15123810"
         verified: false
+        uniprot_checked: false
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P16455
         species: "Homo sapiens"
         gene_name: "MGMT"
         pmid: "2405387"
         verified: false
+        uniprot_checked: false
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003908 'methylated-DNA-[protein]-cysteine S-methyltransferase activity' IDA, PMID 2685744
       - accession: P0AFH0
         species: "Escherichia coli (strain K12)"
         gene_name: "ogt"
         pmid: "2685744"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q9UTN9
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "atl1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0AFP2
         species: "Escherichia coli (strain K12)"
         gene_name: "atl"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01035]
     copy_expect: single
     role: catalytic
@@ -319,29 +354,34 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "atl1"
         pmid: "16679453"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 16027108
       - accession: P0AFP2
         species: "Escherichia coli (strain K12)"
         gene_name: "atl"
         pmid: "16027108"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P26188
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MGT1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0AFH0
         species: "Escherichia coli (strain K12)"
         gene_name: "ogt"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P16455
         species: "Homo sapiens"
         gene_name: "MGMT"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01035]
     copy_expect: single
     role: auxiliary
@@ -359,45 +399,53 @@ steps:
         species: "Escherichia coli (strain K12)"
         gene_name: "alkB"
         pmid: "10950872"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006307 'DNA alkylation repair' IDA, PMID 18432238
       - accession: Q6NS38
         species: "Homo sapiens"
         gene_name: "ALKBH2"
         pmid: "18432238"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006307 'DNA alkylation repair' IDA, PMID 20714506
       - accession: Q96Q83
         species: "Homo sapiens"
         gene_name: "ALKBH3"
         pmid: "20714506"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: O60066
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "abh1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: G4MZ21
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "ALKB1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40032
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TPA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q6P6C2
         species: "Homo sapiens"
         gene_name: "ALKBH5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9C0B1
         species: "Homo sapiens"
         gene_name: "FTO"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF13532]
     copy_expect: multi
     role: catalytic

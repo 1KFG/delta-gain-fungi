@@ -1,4 +1,4 @@
-step_id	name	class	copy_expect	role	placement	protectant_link	n_refs	n_fungal_refs	n_fungal_refs_level_A_or_B	n_refs_verified	n_decoys	pfam_common	evidence_levels	cut_PROPOSED	risk
+step_id	name	class	copy_expect	role	placement	protectant_link	n_refs	n_fungal_refs	n_fungal_refs_level_A_or_B	n_refs_uniprot_checked	n_decoys	pfam_common	evidence_levels	cut_PROPOSED	risk
 msh2	MutS homolog Msh2	recognition	single	auxiliary	tree		3	3	2	2	5	PF00488,PF01624,PF05188,PF05190,PF05192	B/B/C	MutS domains I to V; all are shared by the family; HMM on the full protein, call by tree	MutS family with six paralogs in Saccharomyces cerevisiae (Msh1 to Msh6). Msh4 and Msh5 are meiotic crossover proteins, not repair: they are decoys and named leaves.
 msh6	MutS homolog Msh6	recognition	single	auxiliary	tree		2	2	2	2	5	PF00488,PF01624,PF05188,PF05190,PF05192	B/B	as msh2, plus an N-terminal extension	As msh2.
 msh3	MutS homolog Msh3	recognition	single	auxiliary	tree		5	5	2	2	5	PF00488,PF01624,PF05188,PF05190,PF05192	A/B/C/C/C	as msh2	As msh2. Many reviewed fungal MSH3 entries are annotation by similarity.

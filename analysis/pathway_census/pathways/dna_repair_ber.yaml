@@ -20,13 +20,15 @@
 #     B mutant phenotype or process-level assay (IMP or IGI, or IDA/EXP on a process term)
 #     C annotation only (IBA, ISS, IEA and other non-experimental codes)
 #     D none (no GO term of the evidence set on the entry)
-# - A ref has verified: true only when the entry is reviewed, gene name and organism match the
-#   catalogue, the level is A or B, the annotation carries a PubMed id and the PMID exists in PubMed
-#   (esummary). `pmid` is then the PMID of that GO annotation. It never means a person read the paper.
-#   For a ref with verified: false, `pmid` is the first PubMed citation of the entry (often the
-#   genome paper); it is not evidence for the step.
-# - A decoy has verified: true when its entry is reviewed and gene name and organism match. A decoy
-#   pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
+# - `verified` means that a person read the paper for that reference (repository rule). No abstract
+#   or paper was read for any reference or decoy of this file, so verified is false for every one.
+# - UniProt-checked (machine rule), key `uniprot_checked`: a ref has uniprot_checked: true only when
+#   the entry is reviewed, gene name and organism match the catalogue, the level is A or B, the
+#   annotation carries a PubMed id and the PMID exists in PubMed (esummary). `pmid` is then the PMID
+#   of that GO annotation. For a ref with uniprot_checked: false, `pmid` is the first PubMed citation
+#   of the entry (often the genome paper); it is not evidence for the step.
+# - A decoy has uniprot_checked: true when its entry is reviewed and gene name and organism match.
+#   A decoy pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
 #   and for the decoy-calibrated min_score; it is not a claim that the protein has no repair function.
 #   A decoy of one step can be a reference of another step.
 # - species: the organism name of the UniProt entry, copied exactly. gene_name: the primary gene
@@ -63,29 +65,34 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "UNG1"
         pmid: "2644266"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0004844 'uracil DNA N-glycosylase activity' IDA, PMID 12810074
       - accession: O74834
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ung1"
         pmid: "12810074"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: O59825
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "thp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0A9H1
         species: "Escherichia coli (strain K12)"
         gene_name: "mug"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q53HV7
         species: "Homo sapiens"
         gene_name: "SMUG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03167]
     copy_expect: single
     role: catalytic
@@ -103,24 +110,28 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "thp1"
         pmid: "18789404"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0004844 'uracil DNA N-glycosylase activity' IDA, PMID 11889051
       - accession: Q13569
         species: "Homo sapiens"
         gene_name: "TDG"
         pmid: "11889051"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P12887
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "UNG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P12295
         species: "Escherichia coli (strain K12)"
         gene_name: "ung"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03167]
     copy_expect: single
     role: catalytic
@@ -138,34 +149,40 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "OGG1"
         pmid: "8643552"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 14706345
       - accession: O15527
         species: "Homo sapiens"
         gene_name: "OGG1"
         pmid: "14706345"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P31378
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NTG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P22134
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MAG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P04395
         species: "Escherichia coli (strain K12)"
         gene_name: "alkA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q09907
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "nth1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00730, PF07934]
     copy_expect: single
     role: catalytic
@@ -183,47 +200,55 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NTG1"
         pmid: "9020769"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0000703 'oxidized pyrimidine nucleobase lesion DNA N-glycosylase activity' IDA, PMID 9020769
       - accession: Q08214
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NTG2"
         pmid: "9020769"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0000703 'oxidized pyrimidine nucleobase lesion DNA N-glycosylase activity' IDA, PMID 8811082
       - accession: Q09907
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "nth1"
         pmid: "8811082"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: C8VC05
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "nth1"
         pmid: "16372000"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: Q10159
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "myh1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P17802
         species: "Escherichia coli (strain K12)"
         gene_name: "mutY"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P53397
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "OGG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P22134
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MAG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00730]
     copy_expect: multi
     role: catalytic
@@ -241,29 +266,34 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "myh1"
         pmid: "24559510"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000701 'purine-specific mismatch base pair DNA N-glycosylase activity' IMP, PMID 20848659
       - accession: Q9UIF7
         species: "Homo sapiens"
         gene_name: "MUTYH"
         pmid: "20848659"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q09907
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "nth1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P31378
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NTG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0AB83
         species: "Escherichia coli (strain K12)"
         gene_name: "nth"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00633, PF00730, PF14815]
     copy_expect: single
     role: catalytic
@@ -281,40 +311,47 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MAG1"
         pmid: "18472311"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 15722486
       - accession: Q92383
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mag1"
         pmid: "15722486"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0140431 'DNA-(abasic site) binding' IDA, PMID 23245849
       - accession: O94468
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mag2"
         pmid: "23245849"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P53397
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "OGG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P31378
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NTG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q09907
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "nth1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10159
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "myh1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00730]
     copy_expect: multi
     role: catalytic
@@ -328,19 +365,21 @@ steps:
     ec: "3.2.2.21"
     refs:
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P29372
         species: "Homo sapiens"
         gene_name: "MPG"
         pmid: "1924375"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q8SQI1
         species: "Encephalitozoon cuniculi (strain GB-M1)"
         gene_name: "ECU05_1590"
         pmid: "11719806"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF02245]
     copy_expect: single
@@ -359,25 +398,29 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "APN1"
         pmid: "12767225"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P50525
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "apn1"
         pmid: "14704348"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: Q10988
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "uve1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q01408
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "mus-18"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01261]
     copy_expect: single
     role: catalytic
@@ -395,34 +438,40 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "APN2"
         pmid: "10806210"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003906 'DNA-(apurinic or apyrimidinic site) endonuclease activity' IDA, PMID 24559510
       - accession: P87175
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "apn2"
         pmid: "24559510"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P27695
         species: "Homo sapiens"
         gene_name: "APEX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P31384
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCR4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03264
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "NGL2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P50942
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "INP52"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03372]
     copy_expect: single
     role: catalytic
@@ -440,19 +489,22 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TDP1"
         pmid: "10521354"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 15811850
       - accession: Q9NUW8
         species: "Homo sapiens"
         gene_name: "TDP1"
         pmid: "15811850"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P36126
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SPO14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF06087]
     copy_expect: single
     role: catalytic
@@ -470,55 +522,64 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD27"
         pmid: "11825897"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0017108 '5'-flap endonuclease activity' IDA, PMID 10908351
       - accession: P39750
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad2"
         pmid: "10908351"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: A7UW97
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "dnr-8"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P0CS60
         species: "Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)"
         gene_name: "FEN1"
         pmid: "15653466"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q4P1V1
         species: "Mycosarcoma maydis"
         gene_name: "FEN1"
         pmid: "17080091"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P07276
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P39875
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "EXO1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40028
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YEN1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12086
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DIN7"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00752, PF00867]
     copy_expect: single
     role: catalytic
@@ -536,34 +597,40 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CDC9"
         pmid: "1445910"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003909 'DNA ligase activity' IDA, PMID 469945
       - accession: P12000
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "cdc17"
         pmid: "469945"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q08387
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DNL4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74833
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "lig4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P49916
         species: "Homo sapiens"
         gene_name: "LIG3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q01159
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CEG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01068, PF04675, PF04679]
     copy_expect: single
     role: catalytic

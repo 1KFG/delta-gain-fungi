@@ -22,5 +22,5 @@ The versions used are in the `source_database` column of each `refs/<id>/provena
 UniProt returned HTTP 429 (too many requests) at a fast pace on 2026-11-26. The scripts wait 0.5 to
 0.6 s after each request and retry with a longer wait.
 
-Rules for `verified`, evidence levels A to D and the decoy fields: see the docstring of `build.py`
+Rules for `uniprot_checked` (the machine rule; `verified` is false everywhere because no paper was read), evidence levels A to D, parked steps and the decoy fields: see the docstring of `build.py`
 and the header of each YAML. Review note: `docs/superpowers/notes/2026-11-26-dna-repair-candidate-set.md`.

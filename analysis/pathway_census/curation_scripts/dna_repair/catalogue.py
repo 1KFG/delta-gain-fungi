@@ -22,6 +22,8 @@ Step fields:
   risk       known risk for the HMM or the call.
   cls        "repair", "recognition" (lesion recognition inside a repair pathway) or "signalling".
   prot       link to the protectant pathways: "uv", "ox", "uv+ox", "alk", "" (PROPOSED).
+  parked     True = owner parked the step: it is not written to the YAML; its files go to
+             refs/<id>/parked/ with a README built from `parked_why` and `unpark`.
   note       CURATOR NOTE. Written from general knowledge of the field. Not checked against a
              paper in this pass unless a PMID is given. Every such note is labelled in the YAML.
 """
@@ -672,7 +674,10 @@ PATHWAYS = {
                  copy="single", role="auxiliary", place="family", cls="signalling", prot="uv",
                  cut="WD40 propeller only",
                  risk="PROBE STEP, SINGLE REFERENCE, non-fungal. 0 reviewed fungal entries carry the gene name DDB2 or the protein name (MEASURED, discover.py). WD40 repeats are promiscuous: LIKELY 'FAMILY PRESENT' ONLY.",
-                 note="Kept only because the owner asked whether fungi have it. The curator's recommendation is to drop it (see the questions in the review note)."),
+                 note="Kept only because the owner asked whether fungi have it. PARKED by owner decision of 2026-11-26.",
+                 parked=True,
+                 parked_why="0 fungal reference: no reviewed fungal UniProtKB entry has the gene name DDB2 or the protein name 'DNA damage-binding protein 2' (MEASURED 2026-11-26). The only reference is the human protein, and its only Pfam id is the WD40 repeat (PF00400), which is promiscuous.",
+                 unpark="a fungal protein with published evidence of UV-lesion binding as a DDB2 homolog, or a tree of fungal WD40 proteins in which a clade groups with DDB2 and away from Cdt2 and Ckn1."),
         ],
     },
 }

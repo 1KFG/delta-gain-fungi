@@ -20,13 +20,15 @@
 #     B mutant phenotype or process-level assay (IMP or IGI, or IDA/EXP on a process term)
 #     C annotation only (IBA, ISS, IEA and other non-experimental codes)
 #     D none (no GO term of the evidence set on the entry)
-# - A ref has verified: true only when the entry is reviewed, gene name and organism match the
-#   catalogue, the level is A or B, the annotation carries a PubMed id and the PMID exists in PubMed
-#   (esummary). `pmid` is then the PMID of that GO annotation. It never means a person read the paper.
-#   For a ref with verified: false, `pmid` is the first PubMed citation of the entry (often the
-#   genome paper); it is not evidence for the step.
-# - A decoy has verified: true when its entry is reviewed and gene name and organism match. A decoy
-#   pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
+# - `verified` means that a person read the paper for that reference (repository rule). No abstract
+#   or paper was read for any reference or decoy of this file, so verified is false for every one.
+# - UniProt-checked (machine rule), key `uniprot_checked`: a ref has uniprot_checked: true only when
+#   the entry is reviewed, gene name and organism match the catalogue, the level is A or B, the
+#   annotation carries a PubMed id and the PMID exists in PubMed (esummary). `pmid` is then the PMID
+#   of that GO annotation. For a ref with uniprot_checked: false, `pmid` is the first PubMed citation
+#   of the entry (often the genome paper); it is not evidence for the step.
+# - A decoy has uniprot_checked: true when its entry is reviewed and gene name and organism match.
+#   A decoy pmid is always null (no abstract was read). A decoy is a named non-target leaf for tree placement
 #   and for the decoy-calibrated min_score; it is not a claim that the protein has no repair function.
 #   A decoy of one step can be a reference of another step.
 # - species: the organism name of the UniProt entry, copied exactly. gene_name: the primary gene
@@ -59,7 +61,7 @@ routes:
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: other_sensors
     name: "other damage sensors (lineage-variable)"
-    step_ids: [parp, ddb1, ddb2]
+    step_ids: [parp, ddb1]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
 steps:
   - id: rfa1
@@ -71,24 +73,28 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RFA1"
         pmid: "8804316"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' EXP, PMID 28806726
       - accession: Q92372
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ssb1"
         pmid: "28806726"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P26754
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RFA2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P32797
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CDC13"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01336, PF08646, PF16900]
     copy_expect: single
     role: auxiliary
@@ -106,24 +112,28 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DDC1"
         pmid: "12604797"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0031573 'mitotic intra-S DNA damage checkpoint signaling' IMP, PMID 12032307
       - accession: P26306
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad9"
         pmid: "12032307"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P15873
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "POL30"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03392
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pcn1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: []
     copy_expect: single
     role: auxiliary
@@ -141,31 +151,36 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD17"
         pmid: "12604797"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007095 'mitotic G2 DNA damage checkpoint signaling' IMP, PMID 1563349
       - accession: P22193
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad1"
         pmid: "1563349"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P14746
         species: "Mycosarcoma maydis"
         gene_name: "REC1"
         pmid: "2602156"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P15873
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "POL30"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03392
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pcn1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF02144]
     copy_expect: single
     role: auxiliary
@@ -183,24 +198,28 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MEC3"
         pmid: "12604797"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0031573 'mitotic intra-S DNA damage checkpoint signaling' IMP, PMID 12032307
       - accession: P78955
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "hus1"
         pmid: "12032307"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P15873
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "POL30"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03392
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pcn1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF04005]
     copy_expect: single
     role: auxiliary
@@ -218,34 +237,40 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD24"
         pmid: "9564050"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007095 'mitotic G2 DNA damage checkpoint signaling' IMP, PMID 8019001
       - accession: P50531
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad17"
         pmid: "8019001"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P38630
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RFC1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P49956
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTF18"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12050
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ELG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40348
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RFC2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03215, PF25812]
     copy_expect: single
     role: catalytic
@@ -263,29 +288,34 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DPB11"
         pmid: "10097122"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007095 'mitotic G2 DNA damage checkpoint signaling' IMP, PMID 24663817
       - accession: P32372
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad4"
         pmid: "24663817"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P38850
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RTT107"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10337
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "brc1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P87074
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "crb2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00533]
     copy_expect: single
     role: auxiliary
@@ -303,53 +333,62 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MEC1"
         pmid: "17202155"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007095 'mitotic G2 DNA damage checkpoint signaling' IMP, PMID 1594599
       - accession: Q02099
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad3"
         pmid: "1594599"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: A7UVV8
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "mus-9"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q9UVP2
         species: "Aspergillus nidulans"
         gene_name: "uvsB"
         pmid: "10747054"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P38110
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TEL1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74630
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "tel1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P35169
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TOR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38811
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P78527
         species: "Homo sapiens"
         gene_name: "PRKDC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00454, PF02259, PF02260, PF08064, PF23593, PF25030]
     copy_expect: single
     role: catalytic
@@ -367,20 +406,23 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LCD1"
         pmid: "11983176"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0031573 'mitotic intra-S DNA damage checkpoint signaling' IMP, PMID 12032307
       - accession: P36632
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad26"
         pmid: "12032307"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # UNREVIEWED entry. Evidence level D: none (no GO term of the evidence set on the entry).
-      # verified: false because: unreviewed entry; none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q9UV54
         species: "Aspergillus nidulans"
         gene_name: "uvsD"
         pmid: "10564263"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: []
     copy_expect: single
@@ -399,60 +441,70 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TEL1"
         pmid: "25628362"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0044773 'mitotic DNA damage checkpoint signaling' EXP, PMID 15226425
       - accession: O74630
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "tel1"
         pmid: "15226425"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q7RZT9
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "mus-21"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q5BHE2
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "tel1"
         pmid: "16372000"
         verified: false
+        uniprot_checked: false
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P0CP60
         species: "Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)"
         gene_name: "TEL1"
         pmid: "15653466"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P38111
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MEC1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q02099
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "rad3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P35169
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TOR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38811
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P78527
         species: "Homo sapiens"
         gene_name: "PRKDC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00454, PF02260, PF11640]
     copy_expect: single
     role: catalytic
@@ -470,24 +522,28 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD9"
         pmid: "9564050"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IMP, PMID 18676809
       - accession: P87074
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "crb2"
         pmid: "18676809"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P38850
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RTT107"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10337
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "brc1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00533]
     copy_expect: single
     role: auxiliary
@@ -505,13 +561,15 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MRC1"
         pmid: "11331602"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0031573 'mitotic intra-S DNA damage checkpoint signaling' IMP, PMID 19037101
       - accession: Q9P7T4
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mrc1"
         pmid: "19037101"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys: []
     domains_any: [PF09444]
     copy_expect: single
@@ -530,46 +588,54 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD53"
         pmid: "7926756"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0031573 'mitotic intra-S DNA damage checkpoint signaling' IMP, PMID 22682245
       - accession: Q09170
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "cds1"
         pmid: "22682245"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q7SEK0
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "prd-4"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P39009
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DUN1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P24719
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MEK1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q10292
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mek1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P06782
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SNF1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P27466
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CMK1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00069, PF00498]
     copy_expect: multi
     role: catalytic
@@ -587,23 +653,27 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DUN1"
         pmid: "11904430"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P22216
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD53"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q09170
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "cds1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P24719
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MEK1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00069, PF00498]
     copy_expect: single
     role: catalytic
@@ -621,36 +691,42 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CHK1"
         pmid: "11390356"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007095 'mitotic G2 DNA damage checkpoint signaling' IDA, PMID 9034337
       - accession: P34208
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "chk1"
         pmid: "9034337"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P0C198
         species: "Mycosarcoma maydis"
         gene_name: "CHK1"
         pmid: "17080091"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P22216
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RAD53"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P06782
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SNF1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P13185
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "KIN1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00069]
     copy_expect: single
     role: catalytic
@@ -664,26 +740,29 @@ steps:
     ec: null
     refs:
       # Evidence level D: none (no GO term of the evidence set on the entry).
-      # verified: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P48743
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RFX1"
         pmid: "9169871"
         verified: false
+        uniprot_checked: false
       # Evidence level D: none (no GO term of the evidence set on the entry).
-      # verified: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: P48383
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sak1"
         pmid: "7862141"
         verified: false
+        uniprot_checked: false
       # Evidence level D: none (no GO term of the evidence set on the entry).
-      # verified: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: none (no GO term of the evidence set on the entry). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q59V88
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "RFX1"
         pmid: "15123810"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF02257, PF25340]
     copy_expect: multi
@@ -702,13 +781,15 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TOF1"
         pmid: "12944972"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007534 'gene conversion at mating-type locus' IMP, PMID 6587363
       - accession: Q9UUM2
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "swi1"
         pmid: "6587363"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys: []
     domains_any: [PF04821, PF05029, PF27570]
     copy_expect: single
@@ -727,13 +808,15 @@ steps:
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CSM3"
         pmid: "16418273"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0007534 'gene conversion at mating-type locus' IMP, PMID 6587363
       - accession: O14350
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "swi3"
         pmid: "6587363"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys: []
     domains_any: [PF07962]
     copy_expect: single
@@ -748,31 +831,35 @@ steps:
     ec: "2.4.2.30"
     refs:
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: G5EB68
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "ANIA_03129"
         pmid: "16372000"
         verified: false
+        uniprot_checked: false
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
-      # verified: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
+      # uniprot_checked: false because: unreviewed entry; annotation only (no experimental GO code in the evidence set). pmid is the first PubMed citation of the entry, not evidence for the step.
       - accession: Q7S7M3
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "parp"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 22683995
       - accession: P09874
         species: "Homo sapiens"
         gene_name: "PARP1"
         pmid: "22683995"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: O95271
         species: "Homo sapiens"
         gene_name: "TNKS"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00533, PF00644, PF02877, PF05406]
     copy_expect: single
     role: catalytic
@@ -790,29 +877,34 @@ steps:
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ddb1"
         pmid: "27098497"
-        verified: true
+        verified: false
+        uniprot_checked: true
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006974 'DNA damage response' IMP, PMID 16949367
       - accession: Q16531
         species: "Homo sapiens"
         gene_name: "DDB1"
         pmid: "16949367"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q06211
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MMS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q04693
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RSE1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q06632
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CFT1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF03178, PF10433, PF23726]
     copy_expect: single
     role: auxiliary
@@ -820,32 +912,3 @@ steps:
     optional: true
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): The owner asked for DDB1/DDB2 homologues if present in fungi. S. pombe has a reviewed Ddb1; S. cerevisiae has the DDB1-like Mms1 (decoy). UniProt function text of O13807 (ddb1, Schizosaccharomyces pombe), quoted: \"Component of an E3 ubiquitin-protein ligase that includes cul4 (By similarity). Required for ubiquitination and the subsequent degradation of the DNA replication licensing factor cdt1 and of the ribonucleotide reductase inhibitor spd1. Also required for ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): O13807 ddb1 (Schizosaccharomyces pombe) level B; Q16531 DDB1 (Homo sapiens, non-fungal) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF03178, PF10433, PF23726; per reference: O13807 PF03178,PF10433,PF23726 (1072 aa); Q16531 PF03178,PF10433,PF23726 (1140 aa). CUT (PROPOSED): three WD40-like beta-propellers; the fold is shared with Rse1 (SF3b) and Cft1 (CPSF). No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: One fungal reference. The propeller fold family (DDB1, Rse1, Cft1, Mms1) needs a tree. DDB1 is a general Cul4 adaptor; a hit does not show a UV-damage function. CLASS: signalling. PROTECTANT LINK (PROPOSED): uv. Gene names: ddb1 (Schizosaccharomyces pombe); DDB1 (Homo sapiens). A gene name is valid only with its organism."
-
-  - id: ddb2
-    name: "DDB2 (UV-lesion sensor; human DDB2; probe step)"
-    ec: null
-    refs:
-      # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006289 'nucleotide-excision repair' IDA, PMID 19109893
-      - accession: Q92466
-        species: "Homo sapiens"
-        gene_name: "DDB2"
-        pmid: "19109893"
-        verified: true
-    decoys:
-      - accession: Q10990
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "cdt2"
-        pmid: null
-        verified: true
-      - accession: Q9USR0
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "ckn1"
-        pmid: null
-        verified: true
-    domains_any: [PF00400]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Kept only because the owner asked whether fungi have it. The curator's recommendation is to drop it (see the questions in the review note). UniProt function text of Q92466 (DDB2, Homo sapiens), quoted: \"Protein, which is both involved in DNA repair and protein ubiquitination, as part of the UV-DDB complex and DCX (DDB1-CUL4-X-box) complexes, respectively (PubMed:10882109, PubMed:11278856, PubMed:11705987, PubMed:12732143, PubMed:15882621, PubMed:16473935, ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q92466 DDB2 (Homo sapiens, non-fungal) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00400; per reference: Q92466 PF00400 (427 aa). CUT (PROPOSED): WD40 propeller only. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: PROBE STEP, SINGLE REFERENCE, non-fungal. 0 reviewed fungal entries carry the gene name DDB2 or the protein name (MEASURED, discover.py). WD40 repeats are promiscuous: LIKELY 'FAMILY PRESENT' ONLY. CLASS: signalling. PROTECTANT LINK (PROPOSED): uv. Gene names: DDB2 (Homo sapiens). A gene name is valid only with its organism."

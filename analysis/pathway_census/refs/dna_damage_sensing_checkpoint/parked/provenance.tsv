@@ -1,0 +1,4 @@
+step_id	kind	accession	species	gene_name	pmid	source_database	retrieved_on	verified	uniprot_checked	fungal	length	evidence_level	protein_name
+ddb2	reference	Q92466	Homo sapiens	DDB2	19109893	UniProtKB/Swiss-Prot (entry v229, sequence v1)	2026-11-26	false	false	false	427	B	DNA damage-binding protein 2
+ddb2	decoy	Q10990	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	cdt2		UniProtKB/Swiss-Prot (entry v159, sequence v1)	2026-11-26	false	true	true	490		Cell division cycle protein cdt2
+ddb2	decoy	Q9USR0	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	ckn1		UniProtKB/Swiss-Prot (entry v140, sequence v1)	2026-11-26	false	true	true	404		DNA excision repair protein ckn1
