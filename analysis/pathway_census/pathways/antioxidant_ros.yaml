@@ -21,14 +21,19 @@
 # Not included: transcription factors and kinases of the response, NADPH supply, metal handling
 # (sibling topic; CCS is listed as an accessory), lignin-type secreted peroxidases, secondary metabolism.
 #
-# A ref has verified: true only when, on 2026-11-26, the UniProt entry was fetched, the expected gene
-# name matched, the entry is reviewed (Swiss-Prot), UniProt gives a cited paper with a functional scope
-# (not only a sequence paper), the entry carries an EC number or GO term of the step, and PubMed
-# returned a record for the PMID. It never means that a person reviewed it. The evidence level of
-# each ref (biochemical, mutant_phenotype, function_cited, annotation_only) is in
+# uniprot_checked: true is a MACHINE RULE (no paper read). For a ref it needs all of: on 2026-11-26 the
+# UniProt entry was fetched and the expected gene name matched; the entry is reviewed (Swiss-Prot);
+# UniProt gives a cited paper with a functional scope or an experimental evidence tag (not only a
+# sequence paper); the entry carries an EC number or GO term of the step; PubMed returned a record
+# for that PMID. For a decoy: the entry was fetched, the gene name matched and the entry is reviewed.
+# verified: true means that the paper was read (owner decision, 2026-11-26). Here it is set only where
+# the curation agent read the ABSTRACT on 2026-11-26 (no full text, no person) and the abstract names the
+# gene and the organism and states an assay or a mutant result (plan.READ_ABSTRACT; columns
+# name_in_abstract and abstract_supports of reference_details.tsv). Every other ref and every decoy
+# has verified: false. The owner may set these to false too if an abstract read by an agent is not enough.
+# The evidence level of each ref (biochemical, mutant_phenotype, function_cited, annotation_only) is in
 # refs/antioxidant_ros/reference_details.tsv; it comes from UniProt's scope labels and evidence tags,
 # not from reading papers. annotation_only on a reviewed entry means UniProt holds no experimental tag.
-# A decoy has verified: true when the entry was fetched, the gene name matched and the entry is reviewed.
 # A decoy of kind neighbour_subfamily does the same reaction class as the step and is a reference
 # of the neighbouring step; the kind and reason are in refs/antioxidant_ros/decoys/provenance.tsv.
 #
@@ -36,7 +41,8 @@
 # - species: the organism name of the UniProt entry, copied exactly.
 # - gene_name: a gene name of the record (valid only with the species). Three entries have no gene
 #   name; they use the owner's pattern <accession>_<role>_<species code>.
-# - pmid: a paper cited by the UniProt entry (the one with the strongest scope label).
+# - pmid: a paper cited by the UniProt entry: the one with the strongest scope label, or, for a ref with
+#   verified: true, the paper whose abstract was read.
 # - domains_any: Pfam ids; names checked against InterPro (curation_scripts/antioxidant_ros/survey/pfam_families.tsv).
 # - reactions: empty. No kb/ tables exist for this topic (not done).
 # - copy_expect, optional, role and every lineage_note are PROPOSED. No census data exists.
@@ -46,7 +52,7 @@ verified: false
 routes:
   - id: superoxide_removal
     name: "superoxide dismutation (Cu/Zn, Cu-only and Mn superoxide dismutases, and the SOD1 copper chaperone)"
-    step_ids: [sod_cuzn, sod_cu_only, ccs, sod_mn, sod_mn_cyto]
+    step_ids: [sod_cuzn, sod_cu_only, ccs, sod_mn]
     note: "System, not a linear pathway: every step acts on superoxide (EC 1.15.1.1) or loads copper into SOD1. A genome needs one step, not all."
   - id: h2o2_haem
     name: "hydrogen peroxide removal by haem enzymes (monofunctional catalases, catalase-peroxidase, cytochrome c peroxidase)"
@@ -61,9 +67,9 @@ routes:
     step_ids: [trx, trr]
     note: "Reductant supply for peroxiredoxins, GPx-like peroxidases and methionine sulfoxide reductases."
   - id: glutathione_system
-    name: "glutathione synthesis, recycling, dithiol glutaredoxin and four glutathione transferase classes"
-    step_ids: [grx_dithiol, gsh1, gsh2, glr, gst_omega, gst_ure2, gst_gtt1, gst_gtt2]
-    note: "gsh1 then gsh2 make glutathione; glr recycles it. The glutathione transferase steps cover four classes only; the family is not resolved (see the note)."
+    name: "glutathione synthesis, recycling, dithiol and monothiol glutaredoxins, and the glutathione transferase family"
+    step_ids: [grx_dithiol, grx_monothiol, gst_family, gsh1, gsh2, glr]
+    note: "gsh1 then gsh2 make glutathione; glr recycles it. Glutathione transferases are one 'family size' observable (owner decision, 2026-11-26); the four class steps are parked in refs/antioxidant_ros/parked/."
   - id: oxidised_protein_repair
     name: "methionine sulfoxide reductases (peptide MsrA and MsrB, free Met-R-SO reductase)"
     step_ids: [msra, msrb, frmsr]
@@ -77,71 +83,81 @@ routes:
     step_ids: [aox, yhb1]
     note: "aox lowers superoxide formation by the respiratory chain; yhb1 removes nitric oxide. Both act on the source side, not on ROS directly."
   - id: ros_source
-    name: "superoxide-generating NADPH oxidases and the regulator NoxR"
-    step_ids: [nox_a, nox_b, noxr]
-    note: "ROS sources, listed because their presence defines which fungi make ROS as a signal. Not antioxidants."
+    name: "superoxide-generating NADPH oxidases"
+    step_ids: [nox_a, nox_b]
+    note: "ROS sources, listed because their presence defines which fungi make ROS as a signal. Not antioxidants. The regulator NoxR is parked (refs/antioxidant_ros/parked/)."
 steps:
   - id: sod_cuzn
     name: "Cu/Zn superoxide dismutase (SOD1 type, cytosol and mitochondrial intermembrane space)"
     ec: "1.15.1.1"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P00445
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SOD1"
         pmid: "18948262"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P28758
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sod1"
         pmid: "12359231"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P07509
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "sod-1"
         pmid: "2146266"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q9Y8D9
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sod1"
         pmid: "10655345"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: J9VLJ9
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "SOD1"
         pmid: "12496163"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: O59924
         species: "Candida albicans"
         gene_name: "SOD1"
         pmid: "10216241"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: Q5AD07
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5AD05
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCS1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4X1K0
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ccsA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00080]
     copy_expect: single
     role: catalytic
@@ -155,51 +171,59 @@ steps:
     name: "Cu-only extracellular superoxide dismutase (SOD5 type; Candida albicans SOD4, SOD5, SOD6)"
     ec: "1.15.1.1"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: Q5AD07
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD5"
         pmid: "24711423"
         verified: true
-      # evidence: function_cited; reviewed
+        uniprot_checked: true
+      # UniProt evidence: function_cited; reviewed
       - accession: Q5AD05
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD4"
         pmid: "19019164"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q5ACV9
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD6"
         pmid: "15123810"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: D4B5D4
         species: "Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)"
         gene_name: "ARB_03674"
         pmid: "21247460"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P00445
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SOD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O59924
         species: "Candida albicans"
         gene_name: "SOD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9Y8D9
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sod1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4X1K0
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ccsA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00080]
     copy_expect: multi
     role: catalytic
@@ -213,58 +237,67 @@ steps:
     name: "copper chaperone for SOD1 (CCS1; accessory, not a ROS enzyme)"
     ec: null
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P40202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCS1"
-        pmid: "18948262"
+        pmid: "9295278"
         verified: true
-      # evidence: function_cited; reviewed
+        uniprot_checked: true
+      # UniProt evidence: function_cited; reviewed
       - accession: Q10357
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "ccs1"
         pmid: "15107426"
-        verified: true
-      # evidence: mutant_phenotype; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q4X1K0
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "ccsA"
         pmid: "34468270"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q6BZU2
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "CCS1"
         pmid: "15229592"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q6FU61
         species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
         gene_name: "CCS1"
         pmid: "15229592"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q75DD6
         species: "Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)"
         gene_name: "CCS1"
         pmid: "15001715"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P00445
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SOD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P28758
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sod1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38636
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ATX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00403, PF00080]
     copy_expect: single
     role: auxiliary
@@ -278,73 +311,85 @@ steps:
     name: "Mn superoxide dismutase, mitochondrial (SOD2 type; Fe/Mn SOD family)"
     ec: "1.15.1.1"
     refs:
-      # evidence: annotation_only; reviewed
+      # UniProt evidence: annotation_only; reviewed
       - accession: P00447
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SOD2"
         pmid: "3882422"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q9UQX0
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sod2"
         pmid: "11350071"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9Y783
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "sod-2"
         pmid: "12655011"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q92450
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "sodB"
         pmid: "11801664"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: J9VWW9
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "SOD2"
         pmid: "33567338"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O13401
         species: "Candida albicans"
         gene_name: "SOD2"
         pmid: "10076057"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P47141
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "RSM26"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P10662
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MRP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q7S2H6
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "rsm26"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74379
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "SPBC3H7.04"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A1D8PQH5
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD3"
         pmid: null
         verified: false
+        uniprot_checked: false
       - accession: P0AGD3
         species: "Escherichia coli (strain K12)"
         gene_name: "sodB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00081, PF02777]
     copy_expect: single
     role: catalytic
@@ -352,136 +397,105 @@ steps:
     optional: false
     route: superoxide_removal
     reactions: []
-    lineage_note: "Observable: copy number, and which Fe/Mn-family type (mitochondrial Mn, cytosolic Mn, Fe-type). Placement: Tree placement is needed: the mitochondrial ribosomal proteins mS42 and mS43 carry PF02777 and occur in every fungus with mitochondria; one Fe/Mn-SOD-family tree for sod_mn and sod_mn_cyto is PROPOSED. Cut: single two-domain unit (PF00081 then PF02777), 210 to 245 residues; no cut. Risk: metal specificity (Mn or Fe) is not readable from a profile score; no reviewed fungal Fe SOD was found (of the 55 reviewed fungal entries with GO:0004784 in the survey, none is named Fe SOD; one 13-residue fragment is named Mn/Fe), so an Fe-type clade can only be called 'not Mn-reference-like'."
-
-  - id: sod_mn_cyto
-    name: "Mn superoxide dismutase, cytosolic (Candida albicans SOD3 type)"
-    ec: "1.15.1.1"
-    refs:
-      # evidence: annotation_only; UNREVIEWED entry
-      - accession: A0A1D8PQH5
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "SOD3"
-        pmid: "15123810"
-        verified: false
-    decoys:
-      - accession: P00447
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "SOD2"
-        pmid: null
-        verified: true
-      - accession: O13401
-        species: "Candida albicans"
-        gene_name: "SOD2"
-        pmid: null
-        verified: true
-      - accession: Q92450
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "sodB"
-        pmid: null
-        verified: true
-      - accession: J9VWW9
-        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
-        gene_name: "SOD2"
-        pmid: null
-        verified: true
-      - accession: P0AGD3
-        species: "Escherichia coli (strain K12)"
-        gene_name: "sodB"
-        pmid: null
-        verified: true
-    domains_any: [PF00081, PF02777]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: superoxide_removal
-    reactions: []
-    lineage_note: "Observable: presence of a second, non-mitochondrial Mn SOD clade. Placement: Tree placement is needed (joint Fe/Mn-SOD-family tree, see sod_mn). With one reference the single-reference target rule applies: the target is a tree region bounded by the decoys, not an ortholog set. Cut: no cut. Risk: SINGLE REFERENCE, and the entry is unreviewed. Whether cytosolic Mn SODs of different fungi form one clade is UNVERIFIED (PMID 16055318 names cytosolic MnSODs in several pathogens; its abstract gives no tree result). Candidate for removal at the review gate.."
+    lineage_note: "Observable: copy number, and which Fe/Mn-family type (mitochondrial Mn, cytosolic Mn, Fe-type). Placement: Tree placement is needed: the mitochondrial ribosomal proteins mS42 and mS43 carry PF02777 and occur in every fungus with mitochondria; one Fe/Mn-SOD-family tree is PROPOSED; the cytosolic Mn SOD of Candida albicans is a labelled decoy leaf in it (the step sod_mn_cyto is parked). Cut: single two-domain unit (PF00081 then PF02777), 210 to 245 residues; no cut. Risk: metal specificity (Mn or Fe) is not readable from a profile score; no reviewed fungal Fe SOD was found (of the 55 reviewed fungal entries with GO:0004784 in the survey, none is named Fe SOD; one 13-residue fragment is named Mn/Fe), so an Fe-type clade can only be called 'not Mn-reference-like'."
 
   - id: cat_small
     name: "monofunctional catalase, small subunit (yeast CTA1 and CTT1 type)"
     ec: "1.11.1.6"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P15202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTA1"
         pmid: "9931255"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P06115
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTT1"
         pmid: "3536508"
         verified: false
-      # evidence: function_cited; reviewed
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
       - accession: O13289
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CAT1"
         pmid: "18352908"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P55306
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "cta1"
         pmid: "8537298"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P07820
         species: "Candida tropicalis"
         gene_name: "POX9"
         pmid: "3691514"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P55304
         species: "Botrytis cinerea"
         gene_name: "catA"
         pmid: null
         verified: false
-      # evidence: annotation_only; UNREVIEWED entry
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; UNREVIEWED entry; abstract read
       - accession: Q9HDP7
         species: "Aspergillus nidulans"
         gene_name: "catC"
         pmid: "11157957"
-        verified: false
-      # evidence: annotation_only; UNREVIEWED entry
+        verified: true
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q7S8G4
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-4"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: M1WA44
         species: "Claviceps purpurea (strain 20.1)"
         gene_name: "easC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4WZ63
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "easC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A0A2JW88
         species: "Penicillium expansum"
         gene_name: "cnsD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: W6QJS4
         species: "Penicillium roqueforti (strain FM164)"
         gene_name: "ifgD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P55305
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P78619
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00199]
     copy_expect: multi
     role: catalytic
@@ -495,50 +509,58 @@ steps:
     name: "monofunctional catalase, large subunit, L1 type (spore catalase; Aspergillus nidulans catA, Neurospora crassa cat-1)"
     ec: "1.11.1.6"
     refs:
-      # evidence: annotation_only; reviewed
+      # UniProt evidence: annotation_only; reviewed
       - accession: P55305
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catA"
         pmid: "8598056"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P78574
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "catA"
         pmid: "16372009"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: Q9C168
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-1"
-        pmid: "12160934"
+        pmid: "11728803"
         verified: true
+        uniprot_checked: true
     decoys:
       - accession: P78619
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q92405
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "catB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9C169
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P15202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: M1WA44
         species: "Claviceps purpurea (strain 20.1)"
         gene_name: "easC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00199, PF18011]
     copy_expect: single
     role: catalytic
@@ -552,62 +574,72 @@ steps:
     name: "monofunctional catalase, large subunit, L2 type (secreted, stress-induced; Aspergillus nidulans catB, Neurospora crassa cat-3)"
     ec: "1.11.1.6"
     refs:
-      # evidence: annotation_only; reviewed
+      # UniProt evidence: annotation_only; reviewed; abstract read
       - accession: P78619
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catB"
         pmid: "9150225"
-        verified: false
-      # evidence: annotation_only; reviewed
+        verified: true
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q92405
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "catB"
         pmid: "9353056"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q877A8
         species: "Aspergillus oryzae (strain ATCC 42149 / RIB 40)"
         gene_name: "catB"
         pmid: "16233832"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q9C169
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-3"
         pmid: "12160934"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9Y7C2
         species: "Ajellomyces capsulatus"
         gene_name: "CATB"
         pmid: "11932457"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P55305
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P78574
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "catA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9C168
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P15202
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CTA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: M1WA44
         species: "Claviceps purpurea (strain 20.1)"
         gene_name: "easC"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00199, PF18011]
     copy_expect: multi
     role: catalytic
@@ -621,74 +653,86 @@ steps:
     name: "catalase-peroxidase (KatG; bifunctional, class I haem peroxidase)"
     ec: "1.11.1.21"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: A4R5S9
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "katG1"
         pmid: "19000033"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: A4QUT2
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "KATG2"
         pmid: "21971530"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q8X182
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "katG"
         pmid: "12033445"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q96VT4
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "katG"
         pmid: "12455692"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q7Z7W6
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "katG"
         pmid: "12761140"
-        verified: true
-      # evidence: mutant_phenotype; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q8NJN2
         species: "Talaromyces marneffei"
         gene_name: "katG"
         pmid: "23859079"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q4P914
         species: "Mycosarcoma maydis"
         gene_name: "katG"
         pmid: "17080091"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P00431
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P0C0V3
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "ccp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A4R606
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "MGG_10368"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q02567
         species: "Phanerodontia chrysosporium"
         gene_name: "MNP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P28314
         species: "Coprinopsis cinerea"
         gene_name: "CIP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00141]
     copy_expect: multi
     role: catalytic
@@ -702,84 +746,98 @@ steps:
     name: "cytochrome c peroxidase, mitochondrial (CCP1)"
     ec: "1.11.1.5"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P00431
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CCP1"
         pmid: "2851317"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P0C0V3
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "ccp1"
         pmid: "16372000"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q7SDV9
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "ccp-1"
         pmid: "12712197"
         verified: false
-      # evidence: function_cited; reviewed
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
       - accession: Q6URB0
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "CCP1"
         pmid: "15588993"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q4PBY6
         species: "Mycosarcoma maydis"
         gene_name: "CCP1"
         pmid: "17080091"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q5AEN1
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CCP1"
         pmid: "15123810"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: A4QVH4
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "CCP1"
         pmid: "15846337"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: Q59X94
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CCP2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q4PD66
         species: "Mycosarcoma maydis"
         gene_name: "CCP2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5B1Z0
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "AN5440"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: D4AUF4
         species: "Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)"
         gene_name: "ARB_07870"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A4R5S9
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "katG1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P06181
         species: "Phanerodontia chrysosporium"
         gene_name: "LPOA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q02567
         species: "Phanerodontia chrysosporium"
         gene_name: "MNP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00141]
     copy_expect: single
     role: catalytic
@@ -787,69 +845,79 @@ steps:
     optional: false
     route: h2o2_haem
     reactions: []
-    lineage_note: "Observable: presence and copy number of the CCP1 clade. Placement: Tree placement is needed: PF00141 covers KatG, CCP, the 'putative haem-binding peroxidases' and the class II lignin-type peroxidases. One peroxidase-catalase superfamily tree for ccp and katg is PROPOSED. Cut: one peroxidase domain after a mitochondrial transit peptide; no cut. Risk: the 'putative haem-binding peroxidase' entries (CCP2 type) may be a second antioxidant class I peroxidase or hybrid-type B peroxidases (PMID 24846396); they are decoys here only because no function is shown. Owner question Q6."
+    lineage_note: "Observable: presence and copy number of the CCP1 clade. Placement: Tree placement is needed: PF00141 covers KatG, CCP, the 'putative haem-binding peroxidases' and the class II lignin-type peroxidases. One peroxidase-catalase superfamily tree for ccp and katg is PROPOSED. Cut: one peroxidase domain after a mitochondrial transit peptide; no cut. Risk: the 'putative haem-binding peroxidase' entries (CCP2 type) may be a second antioxidant class I peroxidase or hybrid-type B peroxidases (PMID 24846396); they are decoys here because no function is shown (owner decision, 2026-11-26: keep as decoys)."
 
   - id: gpx
     name: "glutathione-peroxidase-like thiol peroxidase (Cys type; yeast GPX1, GPX2, HYR1)"
     ec: "1.11.1.24"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P36014
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GPX1"
-        pmid: "20572871"
+        pmid: "10480913"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P38143
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GPX2"
-        pmid: "16251189"
+        pmid: "10480913"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P40581
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "HYR1"
-        pmid: "12437921"
+        pmid: "10480913"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O59858
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "gpx1"
         pmid: "18162174"
-        verified: true
-      # evidence: mutant_phenotype; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q59WD3
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "GPX3"
         pmid: "23706023"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q8SSH7
         species: "Encephalitozoon cuniculi (strain GB-M1)"
         gene_name: "ECU02_0440"
         pmid: "11719806"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P34760
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38013
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AHP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P22217
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P25373
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00255]
     copy_expect: multi
     role: catalytic
@@ -863,62 +931,72 @@ steps:
     name: "typical 2-Cys peroxiredoxin (AhpC/Prx1 subfamily; yeast TSA1)"
     ec: "1.11.1.24"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P34760
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA1"
         pmid: "9888818"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q04120
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA2"
         pmid: "15210711"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O74887
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "tpx1"
         pmid: "20356456"
-        verified: true
-      # evidence: mutant_phenotype; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q9Y7F0
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "TSA1"
         pmid: "16102003"
-        verified: true
-      # evidence: mutant_phenotype; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: A0A5C1DUY5
         species: "Candidozyma auris"
         gene_name: "TSA1B"
         pmid: "41033005"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P34227
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PRX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40553
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DOT5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O94561
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "bcp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38013
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AHP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O42666
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "but1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00578, PF10417]
     copy_expect: multi
     role: catalytic
@@ -932,39 +1010,45 @@ steps:
     name: "1-Cys peroxiredoxin (Prx6 subfamily; yeast mitochondrial PRX1)"
     ec: "1.11.1.27"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P34227
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PRX1"
-        pmid: "10681558"
+        pmid: "10821871"
         verified: true
-      # evidence: annotation_only; UNREVIEWED entry
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q4WPA3
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "AFUA_4G08580"
         pmid: "16372009"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P34760
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O74887
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "tpx1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40553
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DOT5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38013
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AHP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00578, PF10417]
     copy_expect: single
     role: catalytic
@@ -978,39 +1062,45 @@ steps:
     name: "PrxQ/BCP-type peroxiredoxin (yeast nuclear DOT5, Schizosaccharomyces pombe bcp1)"
     ec: "1.11.1.24"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P40553
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DOT5"
         pmid: "10681558"
-        verified: true
-      # evidence: function_cited; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: function_cited; reviewed
       - accession: O94561
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "bcp1"
         pmid: "20356456"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P34760
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P34227
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PRX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38013
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AHP1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O42666
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "but1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00578]
     copy_expect: single
     role: catalytic
@@ -1024,69 +1114,80 @@ steps:
     name: "Prx5-type peroxiredoxin (yeast AHP1, Aspergillus fumigatus Asp f3, peroxisomal PMP20)"
     ec: "1.11.1.24"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P38013
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AHP1"
         pmid: "9888818"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O43099
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "aspf3"
         pmid: "27624005"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q5ASN8
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "prxA"
         pmid: "17631497"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O14313
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pmp20"
         pmid: "20356456"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P14292
         species: "Candida boidinii"
         gene_name: "PMPA"
         pmid: "2760051"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: G0S1P8
         species: "Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719)"
         gene_name: "AHP1"
         pmid: "36102610"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P56577
         species: "Malassezia furfur"
         gene_name: "P56577_Prx_Mfurf"
         pmid: "9675120"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P0A862
         species: "Escherichia coli (strain K12)"
         gene_name: "tpx"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P34760
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TSA1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P40553
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "DOT5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P34227
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PRX1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF08534]
     copy_expect: multi
     role: catalytic
@@ -1100,29 +1201,33 @@ steps:
     name: "sulfiredoxin (SRX1; reduces the hyperoxidised cysteine of typical 2-Cys peroxiredoxins)"
     ec: "1.8.98.2"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P36077
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "SRX1"
         pmid: "14586471"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q9URV9
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "srx1"
         pmid: "15824112"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P26497
         species: "Bacillus subtilis (strain 168)"
         gene_name: "spo0J"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q1CVJ4
         species: "Myxococcus xanthus (strain DK1622)"
         gene_name: "parB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF02195]
     copy_expect: single
     role: catalytic
@@ -1136,80 +1241,93 @@ steps:
     name: "thioredoxin (TRX1, TRX2 cytosolic; TRX3 mitochondrial)"
     ec: null
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P22217
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRX1"
         pmid: "17932921"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: P22803
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRX2"
         pmid: "17044062"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: P25372
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRX3"
         pmid: "10037727"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: O14463
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "trx1"
         pmid: "11267679"
         verified: false
-      # evidence: mutant_phenotype; reviewed
+        uniprot_checked: false
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: O94504
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "trx2"
         pmid: "18849471"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P29429
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "TRX1"
         pmid: "16372000"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P42115
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "trx"
         pmid: "12712197"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q1RQI9
         species: "Malassezia sympodialis"
         gene_name: "Q1RQI9_Trx_Msymp"
         pmid: "17182577"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: P17967
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PDI1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12404
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MPD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O14095
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "plp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9USR1
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "txl1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03835
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00085]
     copy_expect: multi
     role: catalytic
@@ -1217,70 +1335,80 @@ steps:
     optional: false
     route: thioredoxin_system
     reactions: []
-    lineage_note: "Observable: copy number of single-domain thioredoxins. Placement: Tree placement is needed, and it may not be enough: PF00085 had 39 reviewed fungal entries in the survey, of which protein disulfide isomerases and fusion proteins are a large part. Cytosolic and mitochondrial thioredoxins are NOT proposed as separate steps (no cross-fungal sequence rule found). Cut: single domain; the references are 103 to 133 residues; candidates must be cut to the thioredoxin domain, and multi-domain candidates (PDI, Grx3/4, txl1) removed by a length or architecture rule (PROPOSED). Risk: HIGH: promiscuous Pfam, short domain, low bit scores. The step may have to be reported as 'family present'. Candidate for that label at the review gate."
+    lineage_note: "Observable: REPORTED AS 'FAMILY PRESENT' (owner decision, 2026-11-26; same rule as hppd and hmga): copy number of thioredoxin-family hits, no placed call. Placement: Tree placement is needed, and it may not be enough: PF00085 had 39 reviewed fungal entries in the survey, of which protein disulfide isomerases and fusion proteins are a large part. Cytosolic and mitochondrial thioredoxins are NOT proposed as separate steps (no cross-fungal sequence rule found). Cut: single domain; the references are 103 to 133 residues; candidates must be cut to the thioredoxin domain, and multi-domain candidates (PDI, Grx3/4, txl1) removed by a length or architecture rule (PROPOSED). Risk: HIGH: promiscuous Pfam, short domain, low bit scores. This is why the step is 'family present' and not a placed step."
 
   - id: trr
     name: "thioredoxin reductase, low-molecular-weight type (TRR1; yeast TRR2 is mitochondrial)"
     ec: "1.8.1.9"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P29509
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRR1"
         pmid: "7961686"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: P38816
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRR2"
         pmid: "10037727"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q92375
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "trr1"
         pmid: "8914513"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: P51978
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cys-9"
         pmid: "9136004"
         verified: false
-      # evidence: function_cited; reviewed
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
       - accession: P43496
         species: "Penicillium chrysogenum"
         gene_name: "TRR1"
         pmid: "8106340"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q6HA24
         species: "Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37)"
         gene_name: "TRR1"
         pmid: "15157744"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q7Z7S3
         species: "Pneumocystis carinii"
         gene_name: "TRR1"
         pmid: "12801645"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: E9RAH5
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "gliT"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P41921
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GLR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P09624
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LPD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF07992]
     copy_expect: single
     role: catalytic
@@ -1294,72 +1422,84 @@ steps:
     name: "dithiol glutaredoxin (class I; yeast GRX1 and GRX2)"
     ec: null
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P25373
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX1"
         pmid: "11875065"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: P17695
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX2"
         pmid: "11875065"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: O36032
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "grx1"
         pmid: "11859360"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9UTI2
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "grx2"
         pmid: "11859360"
         verified: false
-      # evidence: function_cited; reviewed
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
       - accession: B7ZFT1
         species: "Rhizophagus irregularis (strain DAOM 181602 / DAOM 197198 / MUCL 43194)"
         gene_name: "GRX1"
         pmid: "18955149"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q02784
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q9HDW8
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "grx5"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q03835
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX3"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P32642
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q12438
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX6"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38068
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX7"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q05926
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GRX8"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00462]
     copy_expect: multi
     role: catalytic
@@ -1367,36 +1507,281 @@ steps:
     optional: false
     route: glutathione_system
     reactions: []
-    lineage_note: "Observable: copy number of the dithiol class. Placement: Tree placement is needed: PF00462 covers dithiol and monothiol glutaredoxins. One glutaredoxin tree with the monothiol classes as decoys is PROPOSED. Cut: single domain, 101 to 143 residues; no cut. Risk: short domain; the monothiol CGFS glutaredoxins (Grx3, Grx4, Grx5) work in iron-sulfur cluster handling and iron sensing and are left to the metal topic (owner question Q4). B7ZFT1 (Rhizophagus irregularis) is the only non-Dikarya reference."
+    lineage_note: "Observable: copy number of the dithiol class. Placement: Tree placement is needed: PF00462 covers dithiol and monothiol glutaredoxins. One glutaredoxin tree for grx_dithiol and grx_monothiol is PROPOSED. Cut: single domain, 101 to 143 residues; no cut. Risk: short domain; the monothiol CGFS glutaredoxins (Grx3, Grx4, Grx5) are the step grx_monothiol of this set (owner decision, 2026-11-26). B7ZFT1 (Rhizophagus irregularis) is the only non-Dikarya reference."
+
+  - id: grx_monothiol
+    name: "monothiol (CGFS) glutaredoxin (yeast GRX3, GRX4 and mitochondrial GRX5)"
+    ec: null
+    refs:
+      # UniProt evidence: biochemical; reviewed
+      - accession: Q02784
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX5"
+        pmid: "12730244"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: mutant_phenotype; reviewed
+      - accession: Q9HDW8
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "grx5"
+        pmid: "23615440"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q6YFE4
+        species: "Lachancea kluyveri"
+        gene_name: "GRX5"
+        pmid: "18550080"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
+      - accession: Q03835
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX3"
+        pmid: "18703840"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
+      - accession: P32642
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX4"
+        pmid: "19715344"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: O74790
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "grx4"
+        pmid: "11859360"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q9Y7N3
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "grx3"
+        pmid: "11859360"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
+      - accession: Q4X024
+        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
+        gene_name: "grxD"
+        pmid: "31525190"
+        verified: false
+        uniprot_checked: true
+    decoys:
+      - accession: P25373
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P17695
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX2"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: Q12438
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX6"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P38068
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX7"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: Q05926
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GRX8"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P22217
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "TRX1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+    domains_any: [PF00462]
+    copy_expect: multi
+    role: catalytic
+    fused_with: []
+    optional: false
+    route: glutathione_system
+    reactions: []
+    lineage_note: "Observable: copy number, and which type: single-domain mitochondrial Grx5 type, or Grx3/Grx4 type with an N-terminal thioredoxin domain. Placement: Tree placement is needed (joint glutaredoxin tree with grx_dithiol). The Grx5 type and the Grx3/Grx4 type are labelled leaves of one step; a split into two steps is not proposed. Cut: Grx3/Grx4-type proteins carry a thioredoxin domain (PF00085) before the glutaredoxin domain; place on the glutaredoxin domain only. Risk: scope: owner decision of 2026-11-26 puts Grx3, Grx4 and Grx5 in the ROS set only. CROSS-REFERENCE for the metal topic: these proteins work in iron-sulfur cluster handling and iron sensing, and the metal set leaves Grx3 and Grx4 out. Whether the secretory-pathway Grx6 and Grx7 separate from the CGFS type in a tree is UNVERIFIED. 7 of 8 references are yeasts."
+
+  - id: gst_family
+    name: "glutathione transferase family (one 'family size' observable; classes not resolved)"
+    ec: "2.5.1.18"
+    refs:
+      # UniProt evidence: biochemical; reviewed; abstract read
+      - accession: P40582
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GTT1"
+        pmid: "9792709"
+        verified: true
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed; abstract read
+      - accession: Q12390
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GTT2"
+        pmid: "9792709"
+        verified: true
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
+      - accession: P48239
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GTO1"
+        pmid: "16709151"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
+      - accession: P36156
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "ECM4"
+        pmid: "16709151"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
+      - accession: Q04806
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "GTO3"
+        pmid: "16709151"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
+      - accession: O94524
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "gst4"
+        pmid: "11859360"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
+      - accession: P23202
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "URE2"
+        pmid: "19321443"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q8NJR5
+        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
+        gene_name: "URE2"
+        pmid: "12177423"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q8NJR2
+        species: "Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)"
+        gene_name: "URE2"
+        pmid: "12177423"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q96WL3
+        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
+        gene_name: "URE2"
+        pmid: "12177423"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
+      - accession: O59827
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "gst2"
+        pmid: "11997110"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q9Y7Q2
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "gst1"
+        pmid: "11513961"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: function_cited; reviewed
+      - accession: Q9P6M1
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "gst3"
+        pmid: "12151111"
+        verified: false
+        uniprot_checked: true
+    decoys:
+      - accession: O43123
+        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
+        gene_name: "maiA"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P29547
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "CAM1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P36008
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "TEF4"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: A4GYZ0
+        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
+        gene_name: "gliG"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: Q6Q882
+        species: "Leptosphaeria maculans"
+        gene_name: "sirG"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+    domains_any: [PF02798, PF00043, PF13409, PF13410]
+    copy_expect: multi
+    role: catalytic
+    fused_with: []
+    optional: false
+    route: glutathione_system
+    reactions: []
+    lineage_note: "Observable: REPORTED AS 'GST FAMILY SIZE' (owner decision, 2026-11-26): the number of GST-fold proteins per genome, no class call. Placement: Tree placement is not expected to add information: the step is a family count. The four class steps (gst_omega, gst_ure2, gst_gtt1, gst_gtt2) are parked in refs/antioxidant_ros/parked/. Cut: count one GST unit (N and C domain) per protein; elongation factor 1-gamma (GST domains plus an EF1G domain) has to be removed by an architecture rule (PROPOSED). Risk: HIGH. The 13 references are of at least three sequence types (Pfam pairs PF02798 plus PF00043, PF13409 plus PF00043, PF13409 plus PF13410), so ONE profile built from all of them may be poor; a count of proteins with any GST Pfam domain is the alternative way to get the same observable (PROPOSED, not tested). The count will include maleylacetoacetate isomerase, elongation factor 1-gamma and the GSTs of secondary-metabolite clusters unless they are removed; the decoys mark them. PMID 15621414: most fungal GSTs do not fit the classic classes. All 13 references are yeasts (Saccharomycotina and Schizosaccharomyces)."
 
   - id: gsh1
     name: "glutamate-cysteine ligase (GSH1; first step of glutathione synthesis)"
     ec: "6.3.2.2"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P32477
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GSH1"
         pmid: "1687097"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q09768
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "gcs1"
         pmid: "8619315"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q8X0X0
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "gcs-1"
         pmid: "12655011"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9HF78
         species: "Candida albicans"
         gene_name: "GCS1"
         pmid: null
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF03074]
     copy_expect: single
@@ -1411,18 +1796,20 @@ steps:
     name: "glutathione synthetase (GSH2; second step of glutathione synthesis)"
     ec: "6.3.2.3"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: Q08220
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GSH2"
         pmid: "9512666"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: P35669
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "gsa1"
         pmid: "10219997"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF03917, PF03199]
     copy_expect: single
@@ -1437,57 +1824,66 @@ steps:
     name: "glutathione reductase (GLR1)"
     ec: "1.8.1.7"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P41921
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GLR1"
         pmid: "7737505"
-        verified: true
-      # evidence: biochemical; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: P78965
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "pgr1"
         pmid: "9287302"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q873E8
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "gtr-1"
         pmid: "12655011"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q6C5H4
         species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
         gene_name: "GLR1"
         pmid: "15229592"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q6BPI1
         species: "Debaryomyces hansenii (strain ATCC 36239 / CBS 767 / BCRC 21394 / JCM 1990 / NBRC 0083 / IGC 2968)"
         gene_name: "GLR1"
         pmid: "15229592"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P09624
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "LPD1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: O00087
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "dld1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q02733
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "IRC15"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P29509
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "TRR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF07992, PF02852]
     copy_expect: single
     role: catalytic
@@ -1497,228 +1893,24 @@ steps:
     reactions: []
     lineage_note: "Observable: presence and copy number. Placement: Tree placement is needed: dihydrolipoyl dehydrogenase has the same domain pair and is in every fungus with mitochondria. Cut: no cut. Risk: all 5 references are Ascomycota."
 
-  - id: gst_omega
-    name: "omega-like glutathione transferase (yeast GTO1, ECM4, GTO3; thiol transferase and dehydroascorbate reductase activity)"
-    ec: "2.5.1.18"
-    refs:
-      # evidence: biochemical; reviewed
-      - accession: P48239
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTO1"
-        pmid: "16709151"
-        verified: true
-      # evidence: biochemical; reviewed
-      - accession: P36156
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "ECM4"
-        pmid: "16709151"
-        verified: true
-      # evidence: biochemical; reviewed
-      - accession: Q04806
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTO3"
-        pmid: "16709151"
-        verified: true
-      # evidence: annotation_only; reviewed
-      - accession: O94524
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "gst4"
-        pmid: "11859360"
-        verified: false
-    decoys:
-      - accession: O43123
-        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
-        gene_name: "maiA"
-        pmid: null
-        verified: true
-      - accession: A4GYZ0
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "gliG"
-        pmid: null
-        verified: true
-      - accession: Q12390
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT2"
-        pmid: null
-        verified: true
-      - accession: P40582
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT1"
-        pmid: null
-        verified: true
-    domains_any: [PF13409, PF13410]
-    copy_expect: multi
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: glutathione_system
-    reactions: []
-    lineage_note: "Observable: copy number of the omega-like class. Placement: Tree placement is needed. One GST tree for the four gst_ steps is PROPOSED. Cut: single GST unit (N and C domain), 337 to 370 residues; no cut. Risk: HIGH for the whole GST part. PMID 15621414: most fungal GSTs do not fit the classic classes (clusters 1, 2, EF1Bgamma, Ure2p, MAK16). PMID 19662500 adds a GTE class and two omega subclasses. The four gst_ steps cover the classes that have a reviewed fungal reference; they do not resolve the family. 3 of 4 references here are paralogues of one species."
-
-  - id: gst_ure2
-    name: "Ure2p-class glutathione transferase (URE2; glutathione peroxidase activity in Saccharomyces cerevisiae)"
-    ec: "1.11.1.9"
-    refs:
-      # evidence: biochemical; reviewed
-      - accession: P23202
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "URE2"
-        pmid: "19321443"
-        verified: true
-      # evidence: annotation_only; reviewed
-      - accession: Q8NJR5
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "URE2"
-        pmid: "12177423"
-        verified: false
-      # evidence: annotation_only; reviewed
-      - accession: Q8NJR2
-        species: "Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)"
-        gene_name: "URE2"
-        pmid: "12177423"
-        verified: false
-      # evidence: annotation_only; reviewed
-      - accession: Q96WL3
-        species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
-        gene_name: "URE2"
-        pmid: "12177423"
-        verified: false
-    decoys:
-      - accession: P40582
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT1"
-        pmid: null
-        verified: true
-      - accession: P29547
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CAM1"
-        pmid: null
-        verified: true
-      - accession: P36008
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "TEF4"
-        pmid: null
-        verified: true
-      - accession: Q9P6M1
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "gst3"
-        pmid: null
-        verified: true
-    domains_any: [PF02798, PF00043]
-    copy_expect: multi
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: glutathione_system
-    reactions: []
-    lineage_note: "Observable: copy number of the Ure2p class. Placement: Tree placement is needed (joint GST tree). Cut: URE2 has an N-terminal prion-forming region before the GST unit; place on the GST unit. Risk: all 4 references are Saccharomycotina orthologues of one gene, and only the Saccharomyces cerevisiae entry carries an EC number; the other 3 are 'Protein URE2' by similarity. In those yeasts URE2 is a nitrogen regulator. A Ure2p-class GST of a filamentous fungus is not among the references."
-
-  - id: gst_gtt1
-    name: "GTT1-type glutathione transferase (Saccharomyces cerevisiae GTT1)"
-    ec: "2.5.1.18"
-    refs:
-      # evidence: biochemical; reviewed
-      - accession: P40582
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT1"
-        pmid: "9792709"
-        verified: true
-    decoys:
-      - accession: Q12390
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT2"
-        pmid: null
-        verified: true
-      - accession: P23202
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "URE2"
-        pmid: null
-        verified: true
-      - accession: P29547
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CAM1"
-        pmid: null
-        verified: true
-      - accession: A4GYZ0
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "gliG"
-        pmid: null
-        verified: true
-      - accession: O43123
-        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
-        gene_name: "maiA"
-        pmid: null
-        verified: true
-    domains_any: [PF02798, PF00043]
-    copy_expect: multi
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: glutathione_system
-    reactions: []
-    lineage_note: "Observable: copy number of the clade around GTT1. Placement: Tree placement is needed (joint GST tree); single-reference target rule. Cut: no cut. Risk: SINGLE REFERENCE. Which cluster of PMID 15621414 holds GTT1 was not read. Candidate for merging into one 'GST family size' observable (owner question Q3)."
-
-  - id: gst_gtt2
-    name: "GTT2-type glutathione transferase (Saccharomyces cerevisiae GTT2)"
-    ec: "2.5.1.18"
-    refs:
-      # evidence: biochemical; reviewed
-      - accession: Q12390
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT2"
-        pmid: "9792709"
-        verified: true
-    decoys:
-      - accession: P40582
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTT1"
-        pmid: null
-        verified: true
-      - accession: P48239
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "GTO1"
-        pmid: null
-        verified: true
-      - accession: A4GYZ0
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "gliG"
-        pmid: null
-        verified: true
-      - accession: Q6Q882
-        species: "Leptosphaeria maculans"
-        gene_name: "sirG"
-        pmid: null
-        verified: true
-      - accession: O43123
-        species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
-        gene_name: "maiA"
-        pmid: null
-        verified: true
-    domains_any: [PF13409, PF00043]
-    copy_expect: multi
-    role: catalytic
-    fused_with: []
-    optional: true
-    route: glutathione_system
-    reactions: []
-    lineage_note: "Observable: copy number of the clade around GTT2. Placement: Tree placement is needed (joint GST tree); single-reference target rule. Cut: no cut. Risk: SINGLE REFERENCE. Secondary-metabolite cluster GSTs (reviewed entries gliG, sirG, verG, etpG, tcpG, BoyG) share its Pfam pair PF13409 plus PF00043, so the target region may contain cluster enzymes. Candidate for merging (owner question Q3)."
-
   - id: msra
     name: "peptide methionine-S-sulfoxide reductase (MsrA; yeast MXR1)"
     ec: "1.8.4.11"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P40029
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MXR1"
         pmid: "10473395"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q09859
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mxr1"
         pmid: "11859360"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF01625]
     copy_expect: single
@@ -1733,18 +1925,20 @@ steps:
     name: "peptide methionine-R-sulfoxide reductase (MsrB; yeast MXR2)"
     ec: "1.8.4.12"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P25566
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MXR2"
         pmid: "15141092"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9Y7K1
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "SPBC216.04c"
         pmid: "11859360"
         verified: false
+        uniprot_checked: false
     decoys: []
     domains_any: [PF01641]
     copy_expect: single
@@ -1759,23 +1953,26 @@ steps:
     name: "free methionine-R-sulfoxide reductase (fRMsr; yeast YKL069W)"
     ec: "1.8.4.14"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed
       - accession: P36088
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YKL069W"
         pmid: "19049972"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: O14002
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "mak2"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5AHA0
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CHK1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01590]
     copy_expect: single
     role: catalytic
@@ -1789,46 +1986,53 @@ steps:
     name: "D-arabinono-1,4-lactone oxidase (ALO1; last step of D-erythroascorbate synthesis)"
     ec: "1.1.3.37"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P54783
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ALO1"
         pmid: "10094636"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: O93852
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "ALO1"
         pmid: "7957197"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q7SGY1
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "alo-1"
         pmid: "12712197"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9HDX8
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "alo1"
         pmid: "11859360"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: A2TBU3
         species: "Epichloe festucae var. lolii"
         gene_name: "easE"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A075TR33
         species: "Penicillium expansum"
         gene_name: "patO"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: B6HNK6
         species: "Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255)"
         gene_name: "sorD"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF04030, PF01565]
     copy_expect: single
     role: catalytic
@@ -1842,51 +2046,59 @@ steps:
     name: "ergothioneine biosynthesis protein 1 (Egt1; histidine methyltransferase fused to hercynylcysteine sulfoxide synthase)"
     ec: "2.1.1.44"
     refs:
-      # evidence: mutant_phenotype; reviewed
+      # UniProt evidence: mutant_phenotype; reviewed; abstract read
       - accession: O94632
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "egt1"
         pmid: "24828577"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: Q7RX33
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "egt-1"
-        pmid: "5484456"
+        pmid: "22209968"
         verified: true
-      # evidence: mutant_phenotype; reviewed
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q4WZV3
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "egtA"
         pmid: "27748436"
-        verified: true
-      # evidence: function_cited; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: function_cited; reviewed
       - accession: Q2UD95
         species: "Aspergillus oryzae (strain ATCC 42149 / RIB 40)"
         gene_name: "egt1"
         pmid: "30286703"
-        verified: true
+        verified: false
+        uniprot_checked: true
     decoys:
       - accession: Q4WZ60
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "easF"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: M1W5Z7
         species: "Claviceps purpurea (strain 20.1)"
         gene_name: "easF"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: A0A346RP51
         species: "Psilocybe serbica"
         gene_name: "trpM"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: B8NR70
         species: "Aspergillus flavus (strain ATCC 200026 / FGSC A1120 / IAM 13836 / NRRL 3357 / JCM 12722 / SRRC 167)"
         gene_name: "dtpB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF10017, PF03781, PF12867]
     copy_expect: single
     role: catalytic
@@ -1894,60 +2106,68 @@ steps:
     optional: true
     route: low_mw_antioxidant
     reactions: []
-    lineage_note: "Observable: presence or absence (expected to vary: Saccharomyces cerevisiae has no reviewed Egt1 entry; the distribution is not measured here). Placement: A two-module rule is PROPOSED: methyltransferase domain (PF10017) and sulfoxide synthase domain (PF03781) in one protein. Tree placement is needed only for single-module hits. Cut: fused protein of 773 to 876 residues (N-terminal methyltransferase module, C-terminal DinB_2 plus FGE-sulfatase module); full-length references; do not cut, the fusion separates Egt1 from the methyltransferase decoys. Risk: scope: ergothioneine is a low-molecular-weight antioxidant, not a ROS enzyme; included by rule 3 of the bounding rule (owner question Q2). The second enzyme (Egt2, a PLP-dependent C-S lyase, PF00266) is not included: PF00266 is a general aminotransferase class V family."
+    lineage_note: "Observable: presence or absence (expected to vary: Saccharomyces cerevisiae has no reviewed Egt1 entry; the distribution is not measured here). Placement: A two-module rule is PROPOSED: methyltransferase domain (PF10017) and sulfoxide synthase domain (PF03781) in one protein. Tree placement is needed only for single-module hits. Cut: fused protein of 773 to 876 residues (N-terminal methyltransferase module, C-terminal DinB_2 plus FGE-sulfatase module); full-length references; do not cut, the fusion separates Egt1 from the methyltransferase decoys. Risk: scope: ergothioneine is a low-molecular-weight antioxidant, not a ROS enzyme; included by rule 3 of the bounding rule (owner decision, 2026-11-26: keep). The second enzyme (Egt2, a PLP-dependent C-S lyase, PF00266) is not included: PF00266 is a general aminotransferase class V family."
 
   - id: aox
     name: "alternative oxidase, mitochondrial (AOX)"
     ec: "1.10.3.11"
     refs:
-      # evidence: mutant_phenotype; reviewed
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q01355
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "aod-1"
         pmid: "8770590"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9P959
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "alxA"
         pmid: "12781676"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed; abstract read
       - accession: O93853
         species: "Candida albicans"
         gene_name: "AOX1"
         pmid: "10383980"
-        verified: false
-      # evidence: annotation_only; reviewed
+        verified: true
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: O93788
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "AOX1"
         pmid: "9804939"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q8NKE2
         species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
         gene_name: "AOX1"
         pmid: "14500501"
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: F4P6T0
         species: "Batrachochytrium dendrobatidis (strain JAM81 / FGSC 10211)"
         gene_name: "AOX"
         pmid: null
         verified: false
-      # evidence: annotation_only; reviewed
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q00912
         species: "Wickerhamomyces anomalus"
         gene_name: "AOX1"
         pmid: "1883836"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: Q56X52
         species: "Arabidopsis thaliana"
         gene_name: "AOX4"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01786]
     copy_expect: single
     role: catalytic
@@ -1961,52 +2181,60 @@ steps:
     name: "flavohaemoglobin, nitric oxide dioxygenase (YHB1)"
     ec: "1.14.12.17"
     refs:
-      # evidence: biochemical; reviewed
+      # UniProt evidence: biochemical; reviewed; abstract read
       - accession: P39676
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YHB1"
-        pmid: "10922365"
+        pmid: "10758168"
         verified: true
-      # evidence: biochemical; reviewed
+        uniprot_checked: true
+      # UniProt evidence: biochemical; reviewed
       - accession: Q59MV9
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "YHB1"
         pmid: "15855504"
-        verified: true
-      # evidence: annotation_only; reviewed
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
       - accession: Q9URY5
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "SPAC869.02c"
         pmid: "11859360"
         verified: false
-      # evidence: biochemical; reviewed
+        uniprot_checked: false
+      # UniProt evidence: biochemical; reviewed
       - accession: Q03331
         species: "Candida norvegensis"
         gene_name: "Q03331_FHb_Cnorv"
         pmid: "4798061"
-        verified: true
-      # evidence: annotation_only; UNREVIEWED entry
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q6XX21
         species: "Cryptococcus neoformans"
         gene_name: "FHB1"
         pmid: "14614821"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: P53857
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YNL234W"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P38626
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "CBR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P36060
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "MCR1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF00042, PF00970, PF00175]
     copy_expect: single
     role: catalytic
@@ -2020,56 +2248,65 @@ steps:
     name: "NADPH oxidase NoxA (Nox1; gp91phox-like)"
     ec: "1.6.3.-"
     refs:
-      # evidence: mutant_phenotype; reviewed
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: G2X9I0
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "NOXA"
         pmid: "33582843"
-        verified: true
-      # evidence: annotation_only; UNREVIEWED entry
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; UNREVIEWED entry; abstract read
       - accession: Q8J0N4
         species: "Aspergillus nidulans"
         gene_name: "noxA"
         pmid: "14622412"
-        verified: false
-      # evidence: annotation_only; UNREVIEWED entry
+        verified: true
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: B0BES1
         species: "Botrytis cinerea"
         gene_name: "noxA"
         pmid: "18624644"
         verified: false
-      # evidence: annotation_only; UNREVIEWED entry
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q7RW00
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "nox-1"
         pmid: "12712197"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: G2XIE8
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "NOXB"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P32791
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FRE1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q04800
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "frp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q5A446
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "CFL1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P53109
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AIM14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01794, PF08022, PF08030]
     copy_expect: single
     role: catalytic
@@ -2083,45 +2320,52 @@ steps:
     name: "NADPH oxidase NoxB (Nox2; gp91phox-like)"
     ec: "1.6.3.-"
     refs:
-      # evidence: mutant_phenotype; reviewed
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: G2XIE8
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "NOXB"
         pmid: "27463643"
-        verified: true
-      # evidence: annotation_only; UNREVIEWED entry
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: V5IKM9
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "nox-2"
         pmid: "12712197"
         verified: false
-      # evidence: annotation_only; UNREVIEWED entry
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: F8WSD7
         species: "Alternaria alternata"
         gene_name: "noxB"
         pmid: "23279187"
         verified: false
+        uniprot_checked: false
     decoys:
       - accession: G2X9I0
         species: "Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)"
         gene_name: "NOXA"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P32791
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "FRE1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: Q04800
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "frp1"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
       - accession: P53109
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "AIM14"
         pmid: null
-        verified: true
+        verified: false
+        uniprot_checked: true
     domains_any: [PF01794, PF08022, PF08030]
     copy_expect: single
     role: catalytic
@@ -2130,51 +2374,3 @@ steps:
     route: ros_source
     reactions: []
     lineage_note: "Observable: presence or absence. Placement: Tree placement is needed (joint NOX/FRE tree, see nox_a). Cut: no cut. Risk: 2 of 3 references are unreviewed entries; all are Pezizomycotina."
-
-  - id: noxr
-    name: "NADPH oxidase regulator NoxR (p67phox-like; accessory)"
-    ec: null
-    refs:
-      # evidence: annotation_only; UNREVIEWED entry
-      - accession: A0JC82
-        species: "Epichloe festucae"
-        gene_name: "noxR"
-        pmid: "17041146"
-        verified: false
-      # evidence: annotation_only; UNREVIEWED entry
-      - accession: B0BER8
-        species: "Botrytis cinerea"
-        gene_name: "noxR"
-        pmid: "18624644"
-        verified: false
-      # evidence: annotation_only; UNREVIEWED entry
-      - accession: Q7SBV8
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "nor-1"
-        pmid: "12712197"
-        verified: false
-      # evidence: annotation_only; UNREVIEWED entry
-      - accession: J7H6V8
-        species: "Alternaria alternata"
-        gene_name: "NoxR"
-        pmid: "23527595"
-        verified: false
-    decoys:
-      - accession: P29366
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "BEM1"
-        pmid: null
-        verified: true
-      - accession: P40996
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "scd2"
-        pmid: null
-        verified: true
-    domains_any: [PF00564, PF00515]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    route: ros_source
-    reactions: []
-    lineage_note: "Observable: presence or absence beside nox_a and nox_b. Placement: Tree placement is needed, and the result may be weak: the references carry tetratricopeptide repeats (PF00515) and a PB1 domain (PF00564), both general protein-interaction modules. Cut: place on the full length; a repeat-only alignment is not informative. Risk: HIGH: all 4 references are unreviewed entries; repeat domains give many low-specificity hits; the two decoys share no Pfam id with the references, so they do not bound the target. Candidate for removal or for 'family present' (owner question Q7)."

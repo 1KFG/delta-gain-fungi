@@ -1,0 +1,7 @@
+step_id	route	n_refs	n_refs_uniprot_checked	n_refs_verified	n_refs_reviewed	n_biochemical	n_mutant_phenotype	n_function_cited	n_annotation_only	n_refs_without_step_pfam	ref_phyla	n_ref_phyla	ref_length_min	ref_length_max	n_decoys	n_decoys_uniprot_checked	n_decoys_verified	n_decoys_sharing_step_pfam	copy_expect	role	optional	domains_any
+sod_mn_cyto	superoxide_removal	1	0	0	0	0	0	0	1	0	Ascomycota	1	206	206	5	5	0	5	single	catalytic	true	PF00081;PF02777
+gst_omega	glutathione_system	4	3	0	4	3	0	0	1	0	Ascomycota	1	337	370	4	4	0	3	multi	catalytic	true	PF13409;PF13410
+gst_ure2	glutathione_system	4	1	0	4	1	0	0	3	0	Ascomycota	1	344	355	4	4	0	4	multi	catalytic	true	PF02798;PF00043
+gst_gtt1	glutathione_system	1	1	0	1	1	0	0	0	0	Ascomycota	1	234	234	5	5	0	4	multi	catalytic	true	PF02798;PF00043
+gst_gtt2	glutathione_system	1	1	0	1	1	0	0	0	0	Ascomycota	1	233	233	5	5	0	5	multi	catalytic	true	PF13409;PF00043
+noxr	ros_source	4	0	0	0	0	0	0	4	0	Ascomycota	1	517	546	2	2	0	0	single	auxiliary	true	PF00564;PF00515
