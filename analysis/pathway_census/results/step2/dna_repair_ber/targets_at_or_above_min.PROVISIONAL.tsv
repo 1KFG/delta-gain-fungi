@@ -1,0 +1,15 @@
+step	target_kind	target_step	accession	score
+alka	decoy	nthl1	P22134	301.3
+alka	decoy	ogg1	P22134	301.3
+mutyh	decoy	alka	Q10159	920.7
+mutyh	decoy	nthl1	Q10159	920.7
+nthl1	decoy	alka	P31378	613.0
+nthl1	decoy	alka	Q09907	445.2
+nthl1	decoy	mutyh	Q09907	445.2
+nthl1	decoy	mutyh	P31378	613.0
+nthl1	decoy	ogg1	P31378	613.0
+nthl1	decoy	ogg1	Q09907	445.2
+ogg1	decoy	alka	P53397	767.9
+ogg1	decoy	nthl1	P53397	767.9
+tdg	decoy	ung	O59825	590.8
+ung	decoy	tdg	P12887	745.5
