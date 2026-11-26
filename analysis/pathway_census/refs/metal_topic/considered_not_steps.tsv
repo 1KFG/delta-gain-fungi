@@ -1,0 +1,39 @@
+accession	name	metal	species	reviewed	length	reason_not_a_step
+P0CX81	CUP1-2	Cu	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	61	second copy of the CUP1 locus; identical role to P0CX80, which is the reference of mt_type12_cup1
+Q10985	Absidia spinosa mycelial ferritin, heavy chain fragment	Fe	Absidia spinosa	true	40	fragment of 40 residues; reported as a bacterioferritin (PMID 8706873); too short for a reference
+Q10986	Absidia spinosa mycelial ferritin, light chain fragment	Fe	Absidia spinosa	true	33	fragment of 33 residues; too short for a reference
+P0ABD3	bfr (Escherichia coli bacterioferritin)	Fe	Escherichia coli (strain K12)	true	158	not a decoy of ferritin, because the Absidia spinosa mycelial ferritin is reported as a bacterioferritin; not a reference, because no full-length fungal bacterioferritin record was curated
+Q51548	pvdA (Pseudomonas aeruginosa)	Fe	Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)	true	443	bacterial L-ornithine N5-monooxygenase; same reaction as the step, so not a decoy; not needed as a reference (8 fungal references)
+Q4WF29	estB (Aspergillus fumigatus)	Fe	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	true	292	triacetylfusarinine C esterase (siderophore use, not synthesis); single reviewed reference, Pfam PF00756; proposed as a later step (owner question)
+Q4WF56	sidJ (Aspergillus fumigatus)	Fe	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	true	354	fusarinine C esterase; single reviewed reference, Pfam PF08538; proposed as a later step (owner question)
+Q59UT4	RBT5 (Candida albicans)	Fe	Candida albicans (strain SC5314 / ATCC MYA-2876)	true	241	CFEM hemophore of heme-iron uptake; the CFEM family (PF05730) has many members without a heme role; owner question
+Q92340	shu1 (Schizosaccharomyces pombe)	Fe	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	true	226	heme transporter; heme uptake was not made a module; owner question
+Q04433	FIT1 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	528	cell wall mannoprotein that retains siderophores; low-complexity repeats, no Pfam family in the record
+P10566	MRS3 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	314	mitochondrial iron carrier of the mitochondrial carrier family (PF00153), a very large family; expected 'family present' only
+P40416	ATM1 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	690	iron-sulphur cluster export; iron-sulphur cluster assembly is the stated boundary (decoy of hmt1_abcb)
+Q07540	YFH1 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	174	frataxin, iron chaperone of iron-sulphur cluster assembly; boundary to iron-sulphur cluster assembly
+Q03835	GRX3 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	250	monothiol glutaredoxin, iron sensing; glutaredoxins belong to the ROS / glutathione topic
+P47977	TIS11 / CTH2 (Saccharomyces cerevisiae)	Fe	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	285	mRNA decay factor of the iron regulon; tandem zinc-finger family, not metal specific
+P19516	COX11 (Saccharomyces cerevisiae)	Cu	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	300	copper insertion into cytochrome c oxidase; respiratory complex assembly; the Schizosaccharomyces pombe entries are fusion proteins
+A0A1D8PEI4	CRP1 (Candida albicans)	Cu, Ag	Candida albicans (strain SC5314 / ATCC MYA-2876)	false	1197	copper resistance P1B-type ATPase; unreviewed entry only; the owner named it as Crp1 / CRD1
+P47043	ZAP1 (Saccharomyces cerevisiae)	Zn	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	880	zinc-responsive regulator; C2H2 zinc fingers (PF00096), a family too large for a step
+A0A0J9U5N0	ZAFA (Fusarium oxysporum)	Zn	Fusarium oxysporum f. sp. lycopersici (strain 4287 / CBS 123668 / FGSC 9935 / NRRL 34936)	true	632	zinc-responsive regulator; C2H2 zinc fingers
+Q12512	ZPS1 (Saccharomyces cerevisiae)	Zn	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	249	PF13933 member with no function text in UniProt; neither reference nor decoy of pra1_zincophore
+G2X2M7	ASPF2 (Verticillium dahliae)	Zn	Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)	true	252	PF13933 member annotated as a secreted metalloprotease and effector; neither reference nor decoy of pra1_zincophore
+D3W9Z8	zrfC (Aspergillus fumigatus)	Zn	Aspergillus fumigatus	false	522	zinc transporter of the alkaline zinc system (PMID 20038606); unreviewed entry only
+P38356	BSD2 (Saccharomyces cerevisiae)	Mn, Cd	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	321	regulator of Smf1 / Smf2 trafficking; single reviewed reference
+Q12697	YPK9 (Saccharomyces cerevisiae)	Mn	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	1472	vacuolar P5B-type ATPase with a manganese homeostasis GO term; substrate is not settled in the record
+P25297	PHO84 (Saccharomyces cerevisiae)	Mn	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	587	phosphate transporter with a manganese transport GO term; primary role is phosphate
+P53049	YOR1 (Saccharomyces cerevisiae)	Cd	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	1477	ABCC transporter with cadmium transport GO terms; primary role is drug export; neither reference nor decoy of ycf1_abcc
+O94284	hmt2 (Schizosaccharomyces pombe)	Cd	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	true	459	sulfide:quinone oxidoreductase needed for cadmium tolerance; primary role is sulfide oxidation
+Q09768	gcs1 (Schizosaccharomyces pombe)	Cd	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	true	669	glutamate-cysteine ligase; glutathione biosynthesis belongs to the ROS topic
+P35669	gsa1 (Schizosaccharomyces pombe)	Cd	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	true	498	glutathione synthetase; glutathione biosynthesis belongs to the ROS topic
+Q06596	ARR1 / YAP8 (Saccharomyces cerevisiae)	As	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	294	arsenic-responsive bZIP regulator; no Pfam family in the record
+P23900	FPS1 (Saccharomyces cerevisiae)	As	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	669	aquaglyceroporin, arsenite entry; general glycerol channel (PF00230)
+	arsM / WaarsM (Westerdykella aurantiaca)	As				fungal arsenic methyltransferase reported in PMID 26776948 and 29112921 (titles read); no UniProt accession was curated; 0 reviewed fungal entries carry GO:0030791
+P38359	SUL1 (Saccharomyces cerevisiae)	Cr	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	859	sulfate permease; UNVERIFIED (from memory, no source fetched): chromate uptake through sulfate transporters; no fungal record with a chromate GO term was retrieved
+P47075	VTC4 (Saccharomyces cerevisiae)	general	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	true	721	polyphosphate polymerase; polyphosphate binds metals, but the primary role is phosphate storage; one 2026 paper on iron and zinc was found by title only (PMID 42105604); owner question
+	mercury	Hg				no fungal gene-level record: 0 reviewed fungal entries for GO:0046689, GO:0071288, GO:0015694 and GO:0050787; a PubMed search for a fungal merA gave bacterial papers only
+	lead	Pb				no fungal gene-level record: 0 reviewed fungal entries for GO:0010288, GO:0071284, GO:0015692 and GO:0015094; Ycf1 is the only lead-linked gene found (PMID 12872132)
+	silver	Ag				no silver-specific fungal gene: 2 reviewed fungal entries for GO:0010272 (the Candida glabrata metallothioneins); 0 for GO:0015673
+	organic acid chelation (oxalate, citrate)	general				no clear metal-specific gene family was identified; not searched further
