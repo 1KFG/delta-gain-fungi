@@ -5,16 +5,10 @@ sod_cuzn	P07509	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 /
 sod_cuzn	Q9Y8D9	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	sod1		10655345	UniProtKB/Swiss-Prot (entry v147, sequence v3); PubMed (cited by the entry)	2026-11-26	false	true
 sod_cuzn	J9VLJ9	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)	SOD1		12496163	UniProtKB/Swiss-Prot (entry v56, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 sod_cuzn	O59924	Candida albicans	SOD1		10216241	UniProtKB/Swiss-Prot (entry v117, sequence v3); PubMed (cited by the entry)	2026-11-26	false	false
-sod_cu_only	Q5AD07	Candida albicans (strain SC5314 / ATCC MYA-2876)	SOD5		24711423	UniProtKB/Swiss-Prot (entry v134, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+sod_cu_only	Q5AD07	Candida albicans (strain SC5314 / ATCC MYA-2876)	SOD5		24711423	UniProtKB/Swiss-Prot (entry v134, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 sod_cu_only	Q5AD05	Candida albicans (strain SC5314 / ATCC MYA-2876)	SOD4		19019164	UniProtKB/Swiss-Prot (entry v134, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 sod_cu_only	Q5ACV9	Candida albicans (strain SC5314 / ATCC MYA-2876)	SOD6		15123810	UniProtKB/Swiss-Prot (entry v127, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 sod_cu_only	D4B5D4	Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)	ARB_03674		21247460	UniProtKB/Swiss-Prot (entry v62, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-ccs	P40202	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	CCS1		9295278	UniProtKB/Swiss-Prot (entry v215, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
-ccs	Q10357	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	ccs1		15107426	UniProtKB/Swiss-Prot (entry v147, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
-ccs	Q4X1K0	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	ccsA		34468270	UniProtKB/Swiss-Prot (entry v109, sequence v2); PubMed (cited by the entry)	2026-11-26	false	true
-ccs	Q6BZU2	Yarrowia lipolytica (strain CLIB 122 / E 150)	CCS1		15229592	UniProtKB/Swiss-Prot (entry v116, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-ccs	Q6FU61	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	CCS1		15229592	UniProtKB/Swiss-Prot (entry v121, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-ccs	Q75DD6	Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)	CCS1		15001715	UniProtKB/Swiss-Prot (entry v123, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 sod_mn	P00447	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	SOD2		3882422	UniProtKB/Swiss-Prot (entry v222, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 sod_mn	Q9UQX0	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	sod2		11350071	UniProtKB/Swiss-Prot (entry v161, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 sod_mn	Q9Y783	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	sod-2		12655011	UniProtKB/Swiss-Prot (entry v149, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
@@ -27,18 +21,18 @@ cat_small	O13289	Candida albicans (strain SC5314 / ATCC MYA-2876)	CAT1		18352908
 cat_small	P55306	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	cta1		8537298	UniProtKB/Swiss-Prot (entry v176, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 cat_small	P07820	Candida tropicalis	POX9		3691514	UniProtKB/Swiss-Prot (entry v121, sequence v4); PubMed (cited by the entry)	2026-11-26	false	false
 cat_small	P55304	Botrytis cinerea	catA			UniProtKB/Swiss-Prot (entry v96, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-cat_small	Q9HDP7	Aspergillus nidulans	catC		11157957	UniProtKB/TrEMBL (entry v100, sequence v2); PubMed (cited by the entry)	2026-11-26	true	false
+cat_small	Q9HDP7	Aspergillus nidulans	catC		11157957	UniProtKB/TrEMBL (entry v100, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 cat_small	Q7S8G4	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	cat-4		12712197	UniProtKB/TrEMBL (entry v127, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 cat_large_l1	P55305	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)	catA		8598056	UniProtKB/Swiss-Prot (entry v149, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 cat_large_l1	P78574	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	catA		16372009	UniProtKB/Swiss-Prot (entry v151, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
-cat_large_l1	Q9C168	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	cat-1		11728803	UniProtKB/Swiss-Prot (entry v162, sequence v2); PubMed (cited by the entry)	2026-11-26	true	true
-cat_large_l2	P78619	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)	catB		9150225	UniProtKB/Swiss-Prot (entry v141, sequence v2); PubMed (cited by the entry)	2026-11-26	true	false
+cat_large_l1	Q9C168	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	cat-1		12160934	UniProtKB/Swiss-Prot (entry v162, sequence v2); PubMed (cited by the entry)	2026-11-26	false	true
+cat_large_l2	P78619	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)	catB		9150225	UniProtKB/Swiss-Prot (entry v141, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 cat_large_l2	Q92405	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	catB		9353056	UniProtKB/Swiss-Prot (entry v147, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 cat_large_l2	Q877A8	Aspergillus oryzae (strain ATCC 42149 / RIB 40)	catB		16233832	UniProtKB/Swiss-Prot (entry v126, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 cat_large_l2	Q9C169	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	cat-3		12160934	UniProtKB/Swiss-Prot (entry v149, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 cat_large_l2	Q9Y7C2	Ajellomyces capsulatus	CATB		11932457	UniProtKB/Swiss-Prot (entry v97, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-katg	A4R5S9	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	katG1		19000033	UniProtKB/Swiss-Prot (entry v108, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
-katg	A4QUT2	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	KATG2		21971530	UniProtKB/Swiss-Prot (entry v115, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+katg	A4R5S9	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	katG1		19000033	UniProtKB/Swiss-Prot (entry v108, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+katg	A4QUT2	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	KATG2		21971530	UniProtKB/Swiss-Prot (entry v115, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 katg	Q8X182	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	katG		12033445	UniProtKB/Swiss-Prot (entry v146, sequence v2); PubMed (cited by the entry)	2026-11-26	false	true
 katg	Q96VT4	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)	katG		12455692	UniProtKB/Swiss-Prot (entry v134, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 katg	Q7Z7W6	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	katG		12761140	UniProtKB/Swiss-Prot (entry v131, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
@@ -51,9 +45,9 @@ ccp	Q6URB0	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 
 ccp	Q4PBY6	Mycosarcoma maydis	CCP1		17080091	UniProtKB/Swiss-Prot (entry v101, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 ccp	Q5AEN1	Candida albicans (strain SC5314 / ATCC MYA-2876)	CCP1		15123810	UniProtKB/Swiss-Prot (entry v109, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 ccp	A4QVH4	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	CCP1		15846337	UniProtKB/Swiss-Prot (entry v104, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-gpx	P36014	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GPX1		10480913	UniProtKB/Swiss-Prot (entry v186, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
-gpx	P38143	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GPX2		10480913	UniProtKB/Swiss-Prot (entry v195, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
-gpx	P40581	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	HYR1		10480913	UniProtKB/Swiss-Prot (entry v202, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+gpx	P36014	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GPX1		20572871	UniProtKB/Swiss-Prot (entry v186, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gpx	P38143	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GPX2		16251189	UniProtKB/Swiss-Prot (entry v195, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gpx	P40581	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	HYR1		12437921	UniProtKB/Swiss-Prot (entry v202, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gpx	O59858	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	gpx1		18162174	UniProtKB/Swiss-Prot (entry v167, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gpx	Q59WD3	Candida albicans (strain SC5314 / ATCC MYA-2876)	GPX3		23706023	UniProtKB/Swiss-Prot (entry v144, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gpx	Q8SSH7	Encephalitozoon cuniculi (strain GB-M1)	ECU02_0440		11719806	UniProtKB/Swiss-Prot (entry v114, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
@@ -62,7 +56,7 @@ prx_typical_2cys	Q04120	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	TS
 prx_typical_2cys	O74887	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	tpx1		20356456	UniProtKB/Swiss-Prot (entry v172, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 prx_typical_2cys	Q9Y7F0	Candida albicans (strain SC5314 / ATCC MYA-2876)	TSA1		16102003	UniProtKB/Swiss-Prot (entry v142, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 prx_typical_2cys	A0A5C1DUY5	Candidozyma auris	TSA1B		41033005	UniProtKB/Swiss-Prot (entry v23, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
-prx_1cys	P34227	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	PRX1		10821871	UniProtKB/Swiss-Prot (entry v199, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+prx_1cys	P34227	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	PRX1		10681558	UniProtKB/Swiss-Prot (entry v199, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 prx_1cys	Q4WPA3	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	AFUA_4G08580		16372009	UniProtKB/TrEMBL (entry v116, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 prx_q	P40553	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	DOT5		10681558	UniProtKB/Swiss-Prot (entry v201, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 prx_q	O94561	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	bcp1		20356456	UniProtKB/Swiss-Prot (entry v135, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
@@ -103,8 +97,8 @@ grx_monothiol	P32642	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GRX4	
 grx_monothiol	O74790	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	grx4		11859360	UniProtKB/Swiss-Prot (entry v157, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 grx_monothiol	Q9Y7N3	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	grx3		11859360	UniProtKB/Swiss-Prot (entry v142, sequence v3); PubMed (cited by the entry)	2026-11-26	false	false
 grx_monothiol	Q4X024	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	grxD		31525190	UniProtKB/Swiss-Prot (entry v116, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
-gst_family	P40582	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT1		9792709	UniProtKB/Swiss-Prot (entry v182, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
-gst_family	Q12390	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT2		9792709	UniProtKB/Swiss-Prot (entry v178, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+gst_family	P40582	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT1		9792709	UniProtKB/Swiss-Prot (entry v182, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_family	Q12390	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT2		9792709	UniProtKB/Swiss-Prot (entry v178, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gst_family	P48239	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTO1		16709151	UniProtKB/Swiss-Prot (entry v161, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gst_family	P36156	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	ECM4		16709151	UniProtKB/Swiss-Prot (entry v179, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 gst_family	Q04806	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTO3		16709151	UniProtKB/Swiss-Prot (entry v161, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
@@ -132,28 +126,28 @@ msra	Q09859	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	mxr1		11859360	U
 msrb	P25566	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	MXR2		15141092	UniProtKB/Swiss-Prot (entry v174, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 msrb	Q9Y7K1	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	SPBC216.04c		11859360	UniProtKB/Swiss-Prot (entry v137, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 frmsr	P36088	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	YKL069W		19049972	UniProtKB/Swiss-Prot (entry v181, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
-alo1	P54783	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	ALO1		10094636	UniProtKB/Swiss-Prot (entry v197, sequence v1); PubMed (cited by the entry)	2026-11-26	true	true
+alo1	P54783	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	ALO1		10094636	UniProtKB/Swiss-Prot (entry v197, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 alo1	O93852	Candida albicans (strain SC5314 / ATCC MYA-2876)	ALO1		7957197	UniProtKB/Swiss-Prot (entry v153, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 alo1	Q7SGY1	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	alo-1		12712197	UniProtKB/Swiss-Prot (entry v129, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 alo1	Q9HDX8	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	alo1		11859360	UniProtKB/Swiss-Prot (entry v147, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-egt1	O94632	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	egt1		24828577	UniProtKB/Swiss-Prot (entry v133, sequence v4); PubMed (cited by the entry)	2026-11-26	true	true
-egt1	Q7RX33	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	egt-1		22209968	UniProtKB/Swiss-Prot (entry v112, sequence v3); PubMed (cited by the entry)	2026-11-26	true	true
+egt1	O94632	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	egt1		24828577	UniProtKB/Swiss-Prot (entry v133, sequence v4); PubMed (cited by the entry)	2026-11-26	false	true
+egt1	Q7RX33	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	egt-1		5484456	UniProtKB/Swiss-Prot (entry v112, sequence v3); PubMed (cited by the entry)	2026-11-26	false	true
 egt1	Q4WZV3	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	egtA		27748436	UniProtKB/Swiss-Prot (entry v104, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 egt1	Q2UD95	Aspergillus oryzae (strain ATCC 42149 / RIB 40)	egt1		30286703	UniProtKB/Swiss-Prot (entry v96, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 aox	Q01355	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	aod-1		8770590	UniProtKB/Swiss-Prot (entry v138, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 aox	Q9P959	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)	alxA		12781676	UniProtKB/Swiss-Prot (entry v116, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
-aox	O93853	Candida albicans	AOX1		10383980	UniProtKB/Swiss-Prot (entry v85, sequence v1); PubMed (cited by the entry)	2026-11-26	true	false
+aox	O93853	Candida albicans	AOX1		10383980	UniProtKB/Swiss-Prot (entry v85, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 aox	O93788	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)	AOX1		9804939	UniProtKB/Swiss-Prot (entry v114, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 aox	Q8NKE2	Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)	AOX1		14500501	UniProtKB/Swiss-Prot (entry v87, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
 aox	F4P6T0	Batrachochytrium dendrobatidis (strain JAM81 / FGSC 10211)	AOX			UniProtKB/Swiss-Prot (entry v50, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 aox	Q00912	Wickerhamomyces anomalus	AOX1		1883836	UniProtKB/Swiss-Prot (entry v99, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
-yhb1	P39676	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	YHB1		10758168	UniProtKB/Swiss-Prot (entry v218, sequence v2); PubMed (cited by the entry)	2026-11-26	true	true
+yhb1	P39676	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	YHB1		10922365	UniProtKB/Swiss-Prot (entry v218, sequence v2); PubMed (cited by the entry)	2026-11-26	false	true
 yhb1	Q59MV9	Candida albicans (strain SC5314 / ATCC MYA-2876)	YHB1		15855504	UniProtKB/Swiss-Prot (entry v138, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
 yhb1	Q9URY5	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	SPAC869.02c		11859360	UniProtKB/Swiss-Prot (entry v157, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 yhb1	Q03331	Candida norvegensis	Q03331_FHb_Cnorv		4798061	UniProtKB/Swiss-Prot (entry v130, sequence v3); PubMed (cited by the entry)	2026-11-26	false	true
 yhb1	Q6XX21	Cryptococcus neoformans	FHB1		14614821	UniProtKB/TrEMBL (entry v104, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 nox_a	G2X9I0	Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)	NOXA		33582843	UniProtKB/Swiss-Prot (entry v58, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
-nox_a	Q8J0N4	Aspergillus nidulans	noxA		14622412	UniProtKB/TrEMBL (entry v111, sequence v1); PubMed (cited by the entry)	2026-11-26	true	false
+nox_a	Q8J0N4	Aspergillus nidulans	noxA		14622412	UniProtKB/TrEMBL (entry v111, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 nox_a	B0BES1	Botrytis cinerea	noxA		18624644	UniProtKB/TrEMBL (entry v75, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 nox_a	Q7RW00	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	nox-1		12712197	UniProtKB/TrEMBL (entry v112, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
 nox_b	G2XIE8	Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)	NOXB		27463643	UniProtKB/Swiss-Prot (entry v62, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true

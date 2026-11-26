@@ -22,8 +22,8 @@ Step fields
 """
 
 ROUTES = [
-    ("superoxide_removal", "superoxide dismutation (Cu/Zn, Cu-only and Mn superoxide dismutases, and the SOD1 copper chaperone)",
-     "System, not a linear pathway: every step acts on superoxide (EC 1.15.1.1) or loads copper into SOD1. A genome needs one step, not all."),
+    ("superoxide_removal", "superoxide dismutation (Cu/Zn, Cu-only and Mn superoxide dismutases)",
+     "System, not a linear pathway: every step acts on superoxide (EC 1.15.1.1). A genome needs one step, not all. The SOD1 copper chaperone CCS is the step ccs1 of the metal pathway copper (branch pathway-census-metal); read it from there."),
     ("h2o2_haem", "hydrogen peroxide removal by haem enzymes (monofunctional catalases, catalase-peroxidase, cytochrome c peroxidase)",
      "System, not a linear pathway. The observable is which catalase types a genome has and how many copies."),
     ("thiol_peroxidase", "thiol peroxidases (glutathione-peroxidase-like and four peroxiredoxin subfamilies) and sulfiredoxin",
@@ -56,10 +56,10 @@ STEPS = [
                ("J9VLJ9", "SOD1"), ("O59924", "SOD1")],
          decoys=[("Q5AD07", "SOD5", "neighbour_subfamily", "Cu-only extracellular SOD (same Pfam PF00080); reference of step sod_cu_only"),
                  ("Q5AD05", "SOD4", "neighbour_subfamily", "cell-surface SOD of the SOD4/5/6 group (PF00080); reference of step sod_cu_only"),
-                 ("P40202", "CCS1", "domain_only", "SOD1 copper chaperone: its domain 2 is SOD1-like; reference of step ccs"),
-                 ("Q4X1K0", "ccsA", "domain_only", "SOD1 copper chaperone whose UniProt entry lists PF00080; reference of step ccs")],
+                 ("P40202", "CCS1", "domain_only", "SOD1 copper chaperone: its domain 2 is SOD1-like; reference of step ccs1 of the metal pathway copper"),
+                 ("Q4X1K0", "ccsA", "domain_only", "SOD1 copper chaperone whose UniProt entry lists PF00080; reference of step ccs1 of the metal pathway copper")],
          observable="presence and copy number of the canonical SOD1 type",
-         placement=TREE + ": PF00080 is shared with the Cu-only SODs and with domain 2 of CCS, so a profile search alone will mix the three steps. One joint Cu/Zn-SOD-fold tree for sod_cuzn, sod_cu_only and ccs is PROPOSED.",
+         placement=TREE + ": PF00080 is shared with the Cu-only SODs and with domain 2 of CCS, so a profile search alone will mix them. One joint Cu/Zn-SOD-fold tree is PROPOSED for sod_cuzn, sod_cu_only and the CCS step of the metal topic (pathway copper, step ccs1; the ROS step ccs is parked). CCS proteins are decoy leaves here.",
          cut="single domain, about 154 residues in all 6 references; no cut",
          risk="expected in nearly every genome, so presence carries little signal; short protein, so bit scores are low and the margin to decoys may be small (UNVERIFIED until scored)"),
     dict(id="sod_cu_only", route="superoxide_removal", ec="1.15.1.1",
@@ -70,7 +70,7 @@ STEPS = [
          decoys=[("P00445", "SOD1", "neighbour_subfamily", "canonical Cu/Zn SOD1; reference of step sod_cuzn"),
                  ("O59924", "SOD1", "neighbour_subfamily", "canonical Cu/Zn SOD1 of the same species as three references; reference of step sod_cuzn"),
                  ("Q9Y8D9", "sod1", "neighbour_subfamily", "canonical Cu/Zn SOD1; reference of step sod_cuzn"),
-                 ("Q4X1K0", "ccsA", "domain_only", "SOD1 copper chaperone with a SOD1-like domain; reference of step ccs")],
+                 ("Q4X1K0", "ccsA", "domain_only", "SOD1 copper chaperone with a SOD1-like domain; reference of step ccs1 of the metal pathway copper")],
          observable="presence and copy number; the step is expected to vary between lineages (PMID 24711423 states that SOD5-like proteins are widespread in fungi; the distribution is not measured here)",
          placement=TREE + " (joint Cu/Zn-SOD-fold tree, see sod_cuzn).",
          cut="mature proteins carry a signal peptide and, for three references, a GPI anchor signal; the SOD-like domain should be cut by the profile alignment (pipeline default: best domain plus 20 residues)",
@@ -565,16 +565,19 @@ STEPS = [
 ]
 
 
-# References with `verified: true` (owner decision, 2026-11-26: `verified` means that the paper was read;
-# the UniProt machine rule is `uniprot_checked`). Here the ABSTRACT was read, by the curation agent, on
-# 2026-11-26; no full text was read and no person read it. A pair is listed only when the abstract
-# (1) names the gene by a name of the UniProt record (`name_in_abstract`), (2) names the organism, and
-# (3) states an assay or a mutant result for this protein (`supports`, the curator's short paraphrase).
-# build.py checks that the PMID is cited by the UniProt entry, is in survey/literature.tsv, and that
-# `name_in_abstract` occurs in the abstract text of survey/abstracts.txt. It then writes this PMID as the
-# pmid of the reference.
+# `verified: true` means that a PERSON read the paper (consistency ruling, 2026-11-26). An abstract read
+# by the curation agent does not count, so READ_ABSTRACT is empty and every reference is verified: false.
+# A person who has read the paper for a reference adds the pair here: (step, accession): (pmid, name, note).
+READ_ABSTRACT = {}
+
+# Candidates for human reading. For these pairs the curation agent read the ABSTRACT on 2026-11-26 and
+# found that it (1) names the gene by a name of the UniProt record (`name_in_abstract`), (2) names the
+# organism, and (3) states an assay or a mutant result for this protein (`supports`, a short paraphrase).
+# This is NOT verification. build.py checks that the PMID is cited by the UniProt entry, is in
+# survey/literature.tsv, and that `name_in_abstract` occurs in the abstract text of survey/abstracts.txt,
+# and writes refs/antioxidant_ros/candidates_for_human_reading.tsv.
 # (step, accession): (pmid, name_in_abstract, supports)
-READ_ABSTRACT = {
+HUMAN_READING_CANDIDATES = {
     ("sod_cu_only", "Q5AD07"): ("24711423", "SOD5", "Candida albicans SOD5: structure; copper-only enzyme that disproportionates superoxide at near diffusion-limited rate"),
     ("ccs", "P40202"): ("9295278", "LYS7", "Saccharomyces cerevisiae LYS7 (a synonym of CCS1 in the UniProt record): the lys7 null mutant fails to put copper into SOD1"),
     ("cat_small", "Q9HDP7"): ("11157957", "catC", "Aspergillus nidulans catC: small-subunit monofunctional catalase; disruption removes a constitutive catalase activity"),
@@ -609,6 +612,8 @@ PARKED = {
                  "As gst_omega; also a second characterised reference of the GTT1 clade."),
     "gst_gtt2": ("Owner decision Q3 (see gst_omega). Single-reference step.",
                  "As gst_omega; also a second characterised reference of the GTT2 clade."),
+    "ccs": ("Ruling of 2026-11-26: the CCS reference set lives once, in the metal pathway `copper` (step ccs1, branch pathway-census-metal). The ROS set has no duplicate step. CCS proteins stay in the ROS set as decoys of sod_cuzn and sod_cu_only, so the Cu/Zn-SOD-fold joint tree keeps its CCS leaves.",
+            "A decision to move CCS back to the ROS set. Note: this parked set has one reference that the metal ccs1 set did not have on 2026-11-26 (Q75DD6, Eremothecium gossypii)."),
     "noxr": ("Owner decision Q7: parked until references are found. All 4 references are unreviewed entries; 0 pass the UniProt machine rule; the domains are general repeat modules.",
              "One or more reviewed NoxR entries, or a paper read for an unreviewed one, and a decoy that shares a Pfam id with the references."),
     "sod_mn_cyto": ("Owner decision Q7: parked until references are found. One reference, an unreviewed entry.",

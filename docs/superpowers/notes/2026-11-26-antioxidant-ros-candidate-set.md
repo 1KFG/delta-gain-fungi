@@ -1,6 +1,6 @@
 ---
 title: "Antioxidant and ROS metabolism: candidate gene set for the pathway census (review packet)"
-subtitle: "32 active steps and 6 parked steps after the owner decisions of 2026-11-26. 160 reference proteins, 120 decoy rows. No HMM built, no search run."
+subtitle: "31 active steps and 7 parked steps after the owner decisions of 2026-11-26. 154 reference proteins, 117 decoy rows, 0 human-verified. No HMM built, no search run."
 date: 2026-11-26
 ---
 
@@ -9,8 +9,8 @@ date: 2026-11-26
 
 - This is a **candidate step set**, revised after the owner's decisions of 2026-11-26 (section 2). It is a working document. Nothing was tested at the bench.
 - **No HMM was built and no genome was searched.** Every statement on what a step will detect, on copy number, and on whether tree placement can separate two subfamilies is PROPOSED.
-- **Two flags, and they mean different things.** `uniprot_checked: true` is a machine rule on the UniProt record; no paper was read (85 of 160 references). `verified: true` means that the paper was read. Here it is set for **19 of 160 references**, and for those the curation agent read the **abstract** only. No person read a paper, and no full text was read. Every decoy is `verified: false`.
-- **The references are narrow.** 148 of 160 reference proteins are Ascomycota (67 are Saccharomycotina). 22 of 32 steps have references from Ascomycota only. Three references are outside Dikarya. A census of 23,000 genomes will test these profiles far outside the lineages that define them.
+- **Two flags, and they mean different things.** `uniprot_checked: true` is a machine rule on the UniProt record; no paper was read (82 of 154 references). `verified: true` means that a person read the paper. **No person has read a paper for this set: 0 of 154 references and 0 of 117 decoy rows are `verified: true`.** For 19 proteins the curation agent read an abstract; they are listed as candidates for human reading (section 5c) and are not verified.
+- **The references are narrow.** 142 of 154 reference proteins are Ascomycota (63 are Saccharomycotina). 21 of 31 steps have references from Ascomycota only. Three references are outside Dikarya. A census of 23,000 genomes will test these profiles far outside the lineages that define them.
 - The subfamily of each reference (for example L1 or L2 catalase) is the curator's assignment from the gene name and the UniProt description. No tree was made.
 - The candidate tree leaves of section 8 were picked by a mechanical rule. Their subfamily was not checked, and some are visibly wrong.
 - Labels: MEASURED = counted from a file or an API response of 2026-11-26. PROPOSED = a design choice. UNVERIFIED = not checked.
@@ -18,15 +18,17 @@ date: 2026-11-26
 
 ## 1. Result in one paragraph
 
-The definition `analysis/pathway_census/pathways/antioxidant_ros.yaml` has **32 active steps in 9 functional systems** (MEASURED; `validate()` gives 0 errors). Six more steps are parked in `analysis/pathway_census/refs/antioxidant_ros/parked/`. It is a set of enzyme families, not a linear pathway. The steps are cut at the subfamily level, because most of these families are expected in nearly every fungus and presence alone will carry little signal. 20 of 32 steps need tree placement to assign a protein to the step (PROPOSED); 7 are expected to work from the profile search; 3 use a two-domain rule first; 2 are reported at the family level (`trx` as "family present", `gst_family` as "GST family size"). **No active step blocks `make_min_scores`**: the one single-reference step (`frmsr`) has 2 decoys.
+The definition `analysis/pathway_census/pathways/antioxidant_ros.yaml` has **31 active steps in 9 functional systems** (MEASURED; `validate()` gives 0 errors). Seven more steps are parked in `analysis/pathway_census/refs/antioxidant_ros/parked/`. It is a set of enzyme families, not a linear pathway. The steps are cut at the subfamily level, because most of these families are expected in nearly every fungus and presence alone will carry little signal. 19 of 31 steps need tree placement to assign a protein to the step (PROPOSED); 7 are expected to work from the profile search; 3 use a two-domain rule first; 2 are reported at the family level (`trx` as "family present", `gst_family` as "GST family size"). **No active step blocks `make_min_scores`**: the one single-reference step (`frmsr`) has 2 decoys.
 
 ## 2. Owner decisions (2026-11-26)
 
-Source: two messages of the coordinating session on 2026-11-26, which relay the owner's decisions. The owner said that all of them will be revisited in later iterations, so parked items are kept, not deleted. Every result that follows stays PROVISIONAL.
+Source: three messages of the coordinating session on 2026-11-26, which relay the owner's decisions and one consistency ruling. The owner said that all of them will be revisited in later iterations, so parked items are kept, not deleted. Every result that follows stays PROVISIONAL.
 
 | item | decision | applied as |
 |---|---|---|
-| Name of the machine rule (was question 9) | The UniProt machine rule must not be called `verified`. In this repository `verified: true` means that the paper was read. Rename; do not read all papers first. | New optional key `uniprot_checked` on references and decoys (`pathway_census/defs.py`, README, tests). `verified: true` only where an abstract was read and supports the gene and organism: 19 references (section 5c). |
+| Name of the machine rule (was question 9) | The UniProt machine rule must not be called `verified`. In this repository `verified: true` means that the paper was read. Rename; do not read all papers first. | New optional key `uniprot_checked` on references and decoys (`pathway_census/defs.py`, README, tests). |
+| Meaning of `verified` (consistency ruling for the three new topics) | `verified: true` means that a PERSON read the paper. An abstract read by an agent does not count. | `READ_ABSTRACT` in `plan.py` is empty; all 154 references and all decoys are `verified: false`. The 19 agent-read cases are kept as candidates for human reading (section 5c; `refs/antioxidant_ros/candidates_for_human_reading.tsv`). |
+| CCS ownership (ruling) | The CCS reference set lives once, in the metal pathway `copper` (step `ccs1`). The ROS set refers to it by a note, with no duplicate step, unless that breaks the Cu/Zn-SOD-fold joint tree. | ROS step `ccs` parked. It does not break the tree: CCS proteins stay as decoys of `sod_cuzn` and `sod_cu_only` (section 9). |
 | Q1 step level | Accept the subfamily steps with joint trees. A step whose placement later proves weak is reported as copy number at the family level ("family present", as for hppd and hmga). | Kept. Stated in section 4a. |
 | Q2 scope | Keep the non-scavenger steps. | `egt1`, `alo1`, `yhb1`, `aox`, `nox_a`, `nox_b` stay. `noxr`: see Q7. |
 | Q3 glutathione transferases | One "GST family size" observable. Park the four class steps. | New step `gst_family` (13 references). `gst_omega`, `gst_ure2`, `gst_gtt1`, `gst_gtt2` parked. |
@@ -38,7 +40,7 @@ Source: two messages of the coordinating session on 2026-11-26, which relay the 
 | Q10 shared families | One shared joint tree each, with the metal topic, for NOX/ferric reductases and for the Cu/Zn-SOD fold (CCS, ATX1). | Section 9 names the reference sets to merge. The metal branch was not edited. |
 | Q11 selenocysteine GPx | Accept the blind spot. A nucleotide-level side check on early-diverging genomes is a later item. | Stated in section 11 and in the `gpx` step. |
 
-**Parked steps (6).** `refs/antioxidant_ros/parked/README.md` gives, for each, why it is parked and what would unpark it. The folder holds their FASTA files, provenance and a YAML fragment that no tool reads. To unpark a step, remove its id from `PARKED` in `curation_scripts/antioxidant_ros/plan.py` and run `build.py`.
+**Parked steps (7).** `refs/antioxidant_ros/parked/README.md` gives, for each, why it is parked and what would unpark it. The folder holds their FASTA files, provenance and a YAML fragment that no tool reads. To unpark a step, remove its id from `PARKED` in `curation_scripts/antioxidant_ros/plan.py` and run `build.py`.
 
 ## 3. Bounding rule (PROPOSED)
 
@@ -56,63 +58,61 @@ Not in the set by this rule: transcription factors and kinases of the oxidative 
 
 Source of every number in this table: `analysis/pathway_census/refs/antioxidant_ros/step_summary.tsv` (MEASURED). The columns `copies` and `assignment` are PROPOSED.
 
-- `UC`: references with `uniprot_checked: true` (machine rule, no paper read).
-- `read`: references with `verified: true` (abstract read by the curation agent).
+- `UC`: references with `uniprot_checked: true` (machine rule, no paper read). `verified: true` is 0 in every step, so it has no column.
 - `evidence B/M/F/A`: references by UniProt evidence level: biochemical / mutant phenotype / function cited / annotation only.
 - `assignment`: `tree` = tree placement is needed. `no tree` = the profile search is expected to be enough. `domain rule` = a two-domain architecture rule first, a tree as a fallback. `family present` and `family size` = reported at the family level, no placed call (owner decisions Q7 and Q3).
 
-| step | system (route) | refs | UC | read | evidence B/M/F/A | reference phyla | decoys | copies | assignment |
-|---|---|---|---|---|---|---|---|---|---|
-| `sod_cuzn` | superoxide_removal | 6 | 3 | 0 | 3/0/0/3 | Asco, Basidio | 4 | single | tree |
-| `sod_cu_only` | superoxide_removal | 4 | 2 | 1 | 1/0/1/2 | Asco | 4 | multi | tree |
-| `ccs` | superoxide_removal | 6 | 3 | 1 | 1/1/1/3 | Asco | 3 | single | tree |
-| `sod_mn` | superoxide_removal | 6 | 4 | 0 | 4/0/0/2 | Asco, Basidio | 6 | single | tree |
-| `cat_small` | h2o2_haem | 8 | 2 | 1 | 1/0/1/6 | Asco | 6 | multi | tree |
-| `cat_large_l1` | h2o2_haem | 3 | 1 | 1 | 1/0/0/2 | Asco | 5 | single | tree |
-| `cat_large_l2` | h2o2_haem | 5 | 2 | 1 | 2/0/0/3 | Asco | 5 | multi | tree |
-| `katg` | h2o2_haem | 7 | 5 | 2 | 4/1/0/2 | Asco, Basidio | 5 | multi | tree |
-| `ccp` | h2o2_haem | 7 | 2 | 0 | 1/0/1/5 | Asco, Basidio | 7 | single | tree |
-| `gpx` | thiol_peroxidase | 6 | 5 | 3 | 4/1/0/1 | Asco, Microsp | 4 | multi | no tree |
-| `prx_typical_2cys` | thiol_peroxidase | 5 | 5 | 0 | 3/2/0/0 | Asco | 5 | multi | tree |
-| `prx_1cys` | thiol_peroxidase | 2 | 1 | 1 | 1/0/0/1 | Asco | 4 | single | tree |
-| `prx_q` | thiol_peroxidase | 2 | 2 | 0 | 1/0/1/0 | Asco | 4 | single | tree |
-| `prx5` | thiol_peroxidase | 7 | 5 | 0 | 5/0/0/2 | Asco, Basidio | 4 | multi | tree |
-| `srx` | thiol_peroxidase | 2 | 2 | 0 | 2/0/0/0 | Asco | 2 | single | no tree |
-| `trx` | thioredoxin_system | 8 | 5 | 0 | 4/1/0/3 | Asco, Basidio | 5 | multi | family present |
-| `trr` | thioredoxin_system | 7 | 3 | 0 | 2/0/1/4 | Asco | 3 | single | tree |
-| `grx_dithiol` | glutathione_system | 5 | 3 | 0 | 2/0/1/2 | Asco, Glomero | 7 | multi | tree |
-| `grx_monothiol` | glutathione_system | 8 | 2 | 0 | 2/1/2/3 | Asco | 6 | multi | tree |
-| `gst_family` | glutathione_system | 13 | 8 | 2 | 6/0/2/5 | Asco | 5 | multi | family size |
-| `gsh1` | glutathione_system | 4 | 2 | 0 | 2/0/0/2 | Asco | 0 | single | no tree |
-| `gsh2` | glutathione_system | 2 | 1 | 0 | 1/0/0/1 | Asco | 0 | single | no tree |
-| `glr` | glutathione_system | 5 | 2 | 0 | 2/0/0/3 | Asco | 4 | single | tree |
-| `msra` | oxidised_protein_repair | 2 | 1 | 0 | 1/0/0/1 | Asco | 0 | single | no tree |
-| `msrb` | oxidised_protein_repair | 2 | 1 | 0 | 1/0/0/1 | Asco | 0 | single | no tree |
-| `frmsr` | oxidised_protein_repair | 1 | 1 | 0 | 1/0/0/0 | Asco | 2 | single | tree |
-| `alo1` | low_mw_antioxidant | 4 | 2 | 1 | 2/0/0/2 | Asco | 3 | single | domain rule |
-| `egt1` | low_mw_antioxidant | 4 | 4 | 2 | 1/2/1/0 | Asco | 4 | single | domain rule |
-| `aox` | respiratory_bypass_no | 7 | 1 | 1 | 0/1/0/6 | Asco, Basidio, Chytrid | 1 | single | no tree |
-| `yhb1` | respiratory_bypass_no | 5 | 3 | 1 | 3/0/0/2 | Asco, Basidio | 3 | single | domain rule |
-| `nox_a` | ros_source | 4 | 1 | 1 | 0/1/0/3 | Asco | 5 | single | tree |
-| `nox_b` | ros_source | 3 | 1 | 0 | 0/1/0/2 | Asco | 4 | single | tree |
+| step | system (route) | refs | UC | evidence B/M/F/A | reference phyla | decoys | copies | assignment |
+|---|---|---|---|---|---|---|---|---|
+| `sod_cuzn` | superoxide_removal | 6 | 3 | 3/0/0/3 | Asco, Basidio | 4 | single | tree |
+| `sod_cu_only` | superoxide_removal | 4 | 2 | 1/0/1/2 | Asco | 4 | multi | tree |
+| `sod_mn` | superoxide_removal | 6 | 4 | 4/0/0/2 | Asco, Basidio | 6 | single | tree |
+| `cat_small` | h2o2_haem | 8 | 2 | 1/0/1/6 | Asco | 6 | multi | tree |
+| `cat_large_l1` | h2o2_haem | 3 | 1 | 1/0/0/2 | Asco | 5 | single | tree |
+| `cat_large_l2` | h2o2_haem | 5 | 2 | 2/0/0/3 | Asco | 5 | multi | tree |
+| `katg` | h2o2_haem | 7 | 5 | 4/1/0/2 | Asco, Basidio | 5 | multi | tree |
+| `ccp` | h2o2_haem | 7 | 2 | 1/0/1/5 | Asco, Basidio | 7 | single | tree |
+| `gpx` | thiol_peroxidase | 6 | 5 | 4/1/0/1 | Asco, Microsp | 4 | multi | no tree |
+| `prx_typical_2cys` | thiol_peroxidase | 5 | 5 | 3/2/0/0 | Asco | 5 | multi | tree |
+| `prx_1cys` | thiol_peroxidase | 2 | 1 | 1/0/0/1 | Asco | 4 | single | tree |
+| `prx_q` | thiol_peroxidase | 2 | 2 | 1/0/1/0 | Asco | 4 | single | tree |
+| `prx5` | thiol_peroxidase | 7 | 5 | 5/0/0/2 | Asco, Basidio | 4 | multi | tree |
+| `srx` | thiol_peroxidase | 2 | 2 | 2/0/0/0 | Asco | 2 | single | no tree |
+| `trx` | thioredoxin_system | 8 | 5 | 4/1/0/3 | Asco, Basidio | 5 | multi | family present |
+| `trr` | thioredoxin_system | 7 | 3 | 2/0/1/4 | Asco | 3 | single | tree |
+| `grx_dithiol` | glutathione_system | 5 | 3 | 2/0/1/2 | Asco, Glomero | 7 | multi | tree |
+| `grx_monothiol` | glutathione_system | 8 | 2 | 2/1/2/3 | Asco | 6 | multi | tree |
+| `gst_family` | glutathione_system | 13 | 8 | 6/0/2/5 | Asco | 5 | multi | family size |
+| `gsh1` | glutathione_system | 4 | 2 | 2/0/0/2 | Asco | 0 | single | no tree |
+| `gsh2` | glutathione_system | 2 | 1 | 1/0/0/1 | Asco | 0 | single | no tree |
+| `glr` | glutathione_system | 5 | 2 | 2/0/0/3 | Asco | 4 | single | tree |
+| `msra` | oxidised_protein_repair | 2 | 1 | 1/0/0/1 | Asco | 0 | single | no tree |
+| `msrb` | oxidised_protein_repair | 2 | 1 | 1/0/0/1 | Asco | 0 | single | no tree |
+| `frmsr` | oxidised_protein_repair | 1 | 1 | 1/0/0/0 | Asco | 2 | single | tree |
+| `alo1` | low_mw_antioxidant | 4 | 2 | 2/0/0/2 | Asco | 3 | single | domain rule |
+| `egt1` | low_mw_antioxidant | 4 | 4 | 1/2/1/0 | Asco | 4 | single | domain rule |
+| `aox` | respiratory_bypass_no | 7 | 1 | 0/1/0/6 | Asco, Basidio, Chytrid | 1 | single | no tree |
+| `yhb1` | respiratory_bypass_no | 5 | 3 | 3/0/0/2 | Asco, Basidio | 3 | single | domain rule |
+| `nox_a` | ros_source | 4 | 1 | 0/1/0/3 | Asco | 5 | single | tree |
+| `nox_b` | ros_source | 3 | 1 | 0/1/0/2 | Asco | 4 | single | tree |
 
-Totals for the active steps (MEASURED): 160 reference rows, each a different accession; 151 are reviewed (Swiss-Prot) entries and 9 are unreviewed. 120 decoy rows from 91 accessions. 15 steps are `optional: true`; 1 step is `role: auxiliary` (`ccs`); 11 steps are `copy_expect: multi`. 14 of 32 steps have one or more references with `verified: true`.
+Totals for the active steps (MEASURED): 154 reference rows, each a different accession; 145 are reviewed (Swiss-Prot) entries and 9 are unreviewed. 117 decoy rows from 89 accessions. 14 steps are `optional: true`; no step is `role: auxiliary` (the only one, `ccs`, is parked); 11 steps are `copy_expect: multi`. No reference is `verified: true`.
 
 For each step, the YAML field `lineage_note` gives four things: the observable, how a protein is assigned to the step, how a fused or multi-domain protein is cut, and the risks.
 
 ::: {.callout-note}
-## Reading trap: 36 steps before, 32 now, and the counts moved in both directions
+## Reading trap: 36 steps before, 31 now, and 154 references both times
 
-The first version of this note had 36 steps, 154 references and 134 decoy rows. The owner decisions removed 6 steps (parked) and added 2 (`gst_family`, `grx_monothiol`). The references rose to 160 because `grx_monothiol` adds 8 proteins (4 of them were decoys before) and `gst_family` adds 3 *S. pombe* GSTs, while 5 proteins are now references of parked steps only (154 + 11 - 5 = 160). The 10 references of the four parked GST class steps are all references of `gst_family`.
+The first version of this note had 36 steps, 154 references and 134 decoy rows. The decisions parked 7 steps and added 2 (`gst_family`, `grx_monothiol`). The reference count is 154 again by coincidence: 11 proteins came in (8 for `grx_monothiol`, of which 4 were decoys before; 3 *S. pombe* GSTs for `gst_family`) and 11 went out (6 of `ccs`, 4 of `noxr`, 1 of `sod_mn_cyto`). The 10 references of the four parked GST class steps are all references of `gst_family`.
 :::
 
 ### 4a. Steps at the subfamily level, joint trees per family (accepted by the owner, Q1; the trees are PROPOSED and not built)
 
-Seven families hold more than one active step. For each, one joint tree with every step's references and decoys is proposed, the same design as the joint PKS tree of the melanin census. A step's neighbour in the tree is a decoy of that step (decoy kind `neighbour_subfamily`). If the placement of a step proves weak, the step is reported as copy number at the family level ("family present"), by the owner's rule.
+Seven families hold more than one step (for the Cu/Zn SOD fold, the third step is `ccs1` of the metal topic). For each, one joint tree with every step's references and decoys is proposed, the same design as the joint PKS tree of the melanin census. A step's neighbour in the tree is a decoy of that step (decoy kind `neighbour_subfamily`). If the placement of a step proves weak, the step is reported as copy number at the family level ("family present"), by the owner's rule.
 
 | joint tree | steps | Pfam ids shared | closest non-target relatives in the decoys |
 |---|---|---|---|
-| Cu/Zn SOD fold (shared with the metal topic, section 9) | `sod_cuzn`, `sod_cu_only`, `ccs` | PF00080 | each other; ATX1 for the HMA domain of CCS |
+| Cu/Zn SOD fold (shared with the metal topic, section 9) | `sod_cuzn`, `sod_cu_only`; and `ccs1` of the metal pathway `copper` | PF00080 | each other; CCS proteins are decoys of both ROS steps |
 | catalase core | `cat_small`, `cat_large_l1`, `cat_large_l2` | PF00199 | easC-type catalase-fold enzymes of alkaloid clusters |
 | peroxidase-catalase superfamily | `katg`, `ccp` | PF00141 | "putative haem-binding peroxidases", lignin and manganese peroxidases |
 | peroxiredoxins | `prx_typical_2cys`, `prx_1cys`, `prx_q`, `prx5` | PF00578, PF10417, PF08534 | each other; *S. pombe* but1; *E. coli* Tpx |
@@ -127,7 +127,7 @@ The first version listed eight joint trees. The GST tree is gone with the class 
 ### 5a. Where the references come from (MEASURED)
 
 - `curation_scripts/antioxidant_ros/survey.py` checked 37 GO ids in QuickGO and 53 Pfam ids in InterPro, and retrieved every reviewed fungal (taxonomy 4751) UniProt entry with one of them: **1,294 entries** (783 by a GO term, 868 by a Pfam id, 357 by both). Output: `curation_scripts/antioxidant_ros/survey/`.
-- 151 of the 160 references are in that table. The other 9 are unreviewed entries found by a search on gene name and organism.
+- 145 of the 154 references are in that table. The other 9 are unreviewed entries found by a search on gene name and organism.
 - `curation_scripts/antioxidant_ros/build.py` fetched each of the 222 distinct proteins of the active and parked steps from UniProt and **stopped if the gene name in the record did not match the name the curator expected**. All 222 matched.
 
 ### 5b. UniProt-checked (machine rule) and the UniProt evidence level (counts MEASURED)
@@ -144,12 +144,12 @@ A decoy is `uniprot_checked: true` when the entry was fetched, the gene name mat
 
 | UniProt evidence level | rule (from the UniProt record) | reference rows |
 |---|---|---|
-| biochemical | a cited paper has an activity, kinetics, cofactor or structure scope, or a catalytic-activity comment has an experimental tag | 64 |
-| mutant_phenotype | else: a disruption phenotype or mutagenesis scope or tag | 12 |
-| function_cited | else: a function scope or tag | 12 |
-| annotation_only | else, and every unreviewed entry | 72 |
+| biochemical | a cited paper has an activity, kinetics, cofactor or structure scope, or a catalytic-activity comment has an experimental tag | 63 |
+| mutant_phenotype | else: a disruption phenotype or mutagenesis scope or tag | 11 |
+| function_cited | else: a function scope or tag | 11 |
+| annotation_only | else, and every unreviewed entry | 69 |
 
-**85 of 160 references are `uniprot_checked: true`; 75 are not.** Of the 75: 63 are reviewed entries with level `annotation_only`; 3 are reviewed entries with experimental evidence but without an expected EC or GO term (*S. cerevisiae* GRX3, GRX4, GRX5 in `grx_monothiol`); 9 are unreviewed entries. 119 of 120 decoy rows are `uniprot_checked: true`; the one that is not is the unreviewed cytosolic Mn SOD (A0A1D8PQH5), a decoy of `sod_mn`.
+**82 of 154 references are `uniprot_checked: true`; 72 are not.** Of the 72: 60 are reviewed entries with level `annotation_only`; 3 are reviewed entries with experimental evidence but without an expected EC or GO term (*S. cerevisiae* GRX3, GRX4, GRX5 in `grx_monothiol`); 9 are unreviewed entries. 116 of 117 decoy rows are `uniprot_checked: true`; the one that is not is the unreviewed cytosolic Mn SOD (A0A1D8PQH5), a decoy of `sod_mn`.
 
 ::: {.callout-note}
 ## Reading trap: `annotation_only` does not mean "no experiment exists"
@@ -157,16 +157,18 @@ A decoy is `uniprot_checked: true` when the entry was fetched, the gene name mat
 The level says what UniProt recorded, not what the literature holds. Example: yeast SOD2 (P00447) and yeast catalase T (P06115, CTT1) are both `annotation_only`. UniProt annotates the SOD2 function by similarity to another entry, and the CTT1 catalytic activity by a PROSITE rule; the papers these two entries cite are sequence papers. Both are textbook enzymes. By the owner's decision the papers are not read first; the flag is named `uniprot_checked` so that it cannot be taken for a reading.
 :::
 
-### 5c. Human-verified, in the sense used here: abstract read (19 references)
+### 5c. Human-verified: 0. Candidates for human reading: 19
 
-`verified: true` is set for the 19 (step, accession) pairs of `READ_ABSTRACT` in `plan.py`. For each pair the curation agent read the abstract on 2026-11-26 and found that it (1) names the gene by a name of the UniProt record, (2) names the organism, and (3) states an assay or a mutant result for this protein. `build.py` checks that the PMID is cited by the UniProt entry and that the gene name occurs in the abstract text. 16 PMIDs cover the 19 pairs. **No full text was read and no person read anything.** If an abstract read by an agent is not enough for `verified`, the owner can empty `READ_ABSTRACT` and all 160 become `verified: false`.
+**No reference is `verified: true`.** By the consistency ruling of 2026-11-26, `verified` needs a person who read the paper, and an abstract read by an agent does not count.
 
-15 of the 19 are also `uniprot_checked: true`. 4 are not: Q9HDP7 and Q8J0N4 are unreviewed entries; P78619 and O93853 are reviewed entries with no experimental tag in UniProt.
+The table below is a work list for a person, not evidence of verification. For each of these 19 proteins the curation agent read the abstract on 2026-11-26 and found that it (1) names the gene by a name of the UniProt record, (2) names the organism, and (3) states an assay or a mutant result for this protein. `build.py` checks that the PMID is cited by the UniProt entry and that the gene name occurs in the abstract text. 16 PMIDs cover the 19 proteins. The same list, with the PubMed title and where each protein is used, is `analysis/pathway_census/refs/antioxidant_ros/candidates_for_human_reading.tsv` (column `human_confirmed` is `false` in every row). A person who reads the paper and agrees adds the pair to `READ_ABSTRACT` in `plan.py` and runs `build.py`; only then does the reference become `verified: true`.
+
+18 of the 19 are references of an active step. P40202 (CCS1) is a decoy of `sod_cuzn` here and a reference of `ccs1` in the metal pathway `copper`. The column `UC` is the machine-rule flag of the protein in the step named.
 
 | step | accession | gene, organism | PMID | what the abstract states (curator's paraphrase) | UC |
 |---|---|---|---|---|---|
 | `sod_cu_only` | Q5AD07 | SOD5, *Candida albicans* | 24711423 | structure; copper-only enzyme that disproportionates superoxide at a near diffusion-limited rate | true |
-| `ccs` | P40202 | CCS1 (abstract: LYS7), *S. cerevisiae* | 9295278 | the lys7 null mutant fails to put copper into SOD1 | true |
+| metal `ccs1` (decoy of `sod_cuzn` here) | P40202 | CCS1 (abstract: LYS7), *S. cerevisiae* | 9295278 | the lys7 null mutant fails to put copper into SOD1 | true (as a decoy) |
 | `cat_small` | Q9HDP7 | catC, *Aspergillus nidulans* | 11157957 | small-subunit monofunctional catalase; disruption removes a constitutive catalase activity | false |
 | `cat_large_l1` | Q9C168 | cat-1, *Neurospora crassa* | 11728803 | purified; 88 kDa monomers; catalase kinetics; increases during asexual spore formation | true |
 | `cat_large_l2` | P78619 | catB, *A. nidulans* | 9150225 | catB encodes catalase B (721 residues); activity accumulates during growth, not in conidia | false |
@@ -185,7 +187,7 @@ The level says what UniProt recorded, not what the literature holds. Example: ye
 | `yhb1` | P39676 | YHB1, *S. cerevisiae* | 10758168 | deletion abolishes the nitric-oxide-consuming activity of the cells | true |
 | `nox_a` | Q8J0N4 | noxA, *A. nidulans* | 14622412 | NADPH oxidase gene; deletion blocks cleistothecia differentiation | false |
 
-Limits of this table. For GPX1 and GPX2 the abstract gives no single-gene phenotype. For KatG1 and KatG2 the abstract uses the older organism name. Abstracts were read for more references than these 19; a pair was left `verified: false` when the abstract did not name the gene (for example sulfiredoxin, fRMsr, *C. albicans* ALO1), or named it in a form that could be read two ways (TSA1, TSA2, AHP1 and DOT5 in PMID 10681558), or was a review (thioredoxins).
+Limits of this table. For GPX1 and GPX2 the abstract gives no single-gene phenotype. For KatG1 and KatG2 the abstract uses the older organism name. Abstracts were read for more references than these 19; a protein was left out of the list when the abstract did not name the gene (for example sulfiredoxin, fRMsr, *C. albicans* ALO1), or named it in a form that could be read two ways (TSA1, TSA2, AHP1 and DOT5 in PMID 10681558), or was a review (thioredoxins).
 
 ### 5d. What the literature abstracts support for the design (abstracts read; full text not read)
 
@@ -212,9 +214,9 @@ One check against UniProt features (MEASURED, `refs/antioxidant_ros/reference_de
 |---|---|---|
 | neighbour_subfamily | same reaction class, the subfamily beside the target; usually a reference of the next step | 46 |
 | other_function | same family or fold, another reaction | 60 |
-| domain_only | carries one domain of a multi-domain target | 14 |
+| domain_only | carries one domain of a multi-domain target | 11 |
 
-35 of the 91 decoy proteins are also a reference of another step. Five decoys are not fungal: *E. coli* sodB and tpx, two bacterial ParB proteins, and *Arabidopsis* PTOX. No paper was read for a decoy; every decoy is `verified: false`.
+32 of the 89 decoy proteins are also a reference of another step. Five decoys are not fungal: *E. coli* sodB and tpx, two bacterial ParB proteins, and *Arabidopsis* PTOX. No paper was read for a decoy; every decoy is `verified: false`.
 
 ::: {.callout-note}
 ## Reading trap: a decoy here can do the same reaction as the step
@@ -283,25 +285,24 @@ Each item cost a query, and each is why something is not in the set.
 4. **OsmC/Ohr, MAPEG and bacterial-type glutathione synthetase: no reviewed fungal entry.** PF02566: 0 of 38. PF01124: 0 of 37. PF02955 and PF02951: 0 of 53 each. No steps.
 5. **NADPH oxidase activator term is empty.** GO:0016176 has 0 reviewed fungal entries. All 4 `noxr` references are unreviewed and 0 pass the machine rule. The step is now parked (Q7).
 6. **Cytosolic Mn SOD: one unreviewed reference.** The only entry found by gene name is *Candida albicans* SOD3 (A0A1D8PQH5). A search for `sod3` in *Aspergillus fumigatus* gave 0 entries. The step is now parked (Q7).
-7. **Evidence is thinner than the fame of these enzymes suggests.** 63 of 151 reviewed references have no experimental tag in UniProt (section 5b).
+7. **Evidence is thinner than the fame of these enzymes suggests.** 60 of 145 reviewed references have no experimental tag in UniProt (section 5b).
 8. **Four literature queries gave no record** (`lambou2010_afum_sods`, `luikenhuis1998_grx`, `garrido2002_gto`, `lee2002_ahp1`). The papers the curator had in mind were not found by these queries, so they are not cited anywhere. In the first run most queries were exact-title phrases and gave 0 records; they were rewritten with an author and title words.
 9. **The first build run failed.** UniProt answered HTTP 429 (too many requests) partway through the fetches. The script now waits 1 s between fetches and retries after 15 s or more; the next run completed. Fetched records are cached, so a failed run loses nothing.
 10. **Three references have no PMID** in UniProt (P55304, Q9HF78, F4P6T0). They pass `validate()` because they have an accession.
-11. **The mechanical leaf rule picks wrong proteins in visible cases** (section 8): 4 of 87 searches found nothing, 9 proteins were picked for two steps each, and two picks have a protein name of another family.
+11. **The mechanical leaf rule picks wrong proteins in visible cases** (section 8): 4 of 84 searches found nothing, 9 proteins were picked for two steps each, and two picks have a protein name of another family.
 
 ## 8. Candidate tree leaves from other phyla (owner decision Q8; no tree built)
 
 **Owner rule.** An unreviewed orthologue from Basidiomycota, Mucoromycota or Chytridiomycota may be added as a named tree leaf. It is never a reference and never enters a score floor. At most one per phylum per step. Each is flagged in a table with accession, taxon and why it was chosen.
 
-**How the candidates were picked (MECHANICAL; `curation_scripts/antioxidant_ros/leaf_candidates.py`).** For each active step and each of the three phyla with no reference in the step: search UniProtKB for unreviewed, non-fragment entries of the phylum that carry the Pfam ids of the step and have a length between 0.8 times the shortest and 1.25 times the longest reference. First with the step EC number; if that gives nothing, without it. Take the first entry by annotation score. No sequence was fetched and no tree was built. The full table, with the organism, protein name, query, number of matching entries and the reason for each pick, is `analysis/pathway_census/refs/antioxidant_ros/candidate_tree_leaves.tsv` (96 rows = 32 steps x 3 phyla).
+**How the candidates were picked (MECHANICAL; `curation_scripts/antioxidant_ros/leaf_candidates.py`).** For each active step and each of the three phyla with no reference in the step: search UniProtKB for unreviewed, non-fragment entries of the phylum that carry the Pfam ids of the step and have a length between 0.8 times the shortest and 1.25 times the longest reference. First with the step EC number; if that gives nothing, without it. Take the first entry by annotation score. No sequence was fetched and no tree was built. The full table, with the organism, protein name, query, number of matching entries and the reason for each pick, is `analysis/pathway_census/refs/antioxidant_ros/candidate_tree_leaves.tsv` (93 rows = 31 steps x 3 phyla).
 
-Result (MEASURED): 9 of 96 cells need no leaf (the step has a reference from that phylum). Of the 87 searches, **83 gave a candidate** and 4 gave none (`katg` and `yhb1` in Mucoromycota, `srx` and `yhb1` in Chytridiomycota). The 83 picks are 74 distinct proteins. 55 picks carry the step EC number; 28 do not.
+Result (MEASURED): 9 of 93 cells need no leaf (the step has a reference from that phylum). Of the 84 searches, **80 gave a candidate** and 4 gave none (`katg` and `yhb1` in Mucoromycota, `srx` and `yhb1` in Chytridiomycota). The 80 picks are 71 distinct proteins. 55 picks carry the step EC number; 25 do not. Candidates for CCS are not listed here: CCS belongs to the metal pathway `copper`.
 
 | step | Basidiomycota | Mucoromycota | Chytridiomycota |
 |---|---|---|---|
 | `sod_cuzn` | (reference exists) | A0A0C9MSW7 | A0A0L0HHV4 |
 | `sod_cu_only` | A0A067M5C9 | A0A0B7NQ85 | A0A0L0HUG3 |
-| `ccs` | A0A165K3G5 | A0A1X2HMM9 | A0A0L0HKJ4 |
 | `sod_mn` | (reference exists) | A0A0B7N6H5 | A0A0L0HA13 |
 | `cat_small` | A0A067MPF6 | A0A068SEU1 | A0ABQ8EUY8 |
 | `cat_large_l1` | A0A165DKP1 | A0A068RUU1 | A0A0L0HHF4 |
@@ -347,19 +348,27 @@ Before a candidate becomes a leaf, a person or a tree must confirm the subfamily
 
 ## 9. Shared trees with the metal topic (owner decision Q10) and the glutaredoxin cross-reference (Q4)
 
-The metal branch `pathway-census-metal` (worktree `DeltaGain_Fungi_wt_metal`, commit `3db74af` plus uncommitted changes on 2026-11-26) was read, not edited. Its accession lists below were read from its working files and may change before it is merged.
+The metal branch `pathway-census-metal` (worktree `DeltaGain_Fungi_wt_metal`) was read at commit `aa6103d`, not edited. Its accession lists below are from that commit.
 
-**Cu/Zn-SOD-fold tree.** Merge these reference sets into one tree:
+**Cu/Zn-SOD-fold tree, and who owns CCS (settled by the ruling of 2026-11-26).** The CCS reference set lives once, in the metal pathway `copper`, step `ccs1`. The ROS set has no CCS step.
+
+What was changed in the ROS set:
+
+- The step `ccs` was removed from `pathways/antioxidant_ros.yaml` and parked (`refs/antioxidant_ros/parked/`, with its 6 references and 3 decoys). It was the only `role: auxiliary` step.
+- The route `superoxide_removal` and the `sod_cuzn` step now say in their notes that CCS is read from `copper`/`ccs1`.
+- **The joint tree is not broken.** CCS proteins were already decoys of the two ROS steps (P40202 and Q4X1K0 for `sod_cuzn`; Q4X1K0 for `sod_cu_only`), and they stay. So the ROS side of the tree still has CCS leaves that bound the SOD1 and SOD5 targets. The decoy reasons now name `ccs1` of the metal pathway as the owner.
+- Nothing was changed on the metal branch.
+
+One difference to hand over: the parked ROS `ccs` set has 6 references and the metal `ccs1` set has 5 (commit `aa6103d`). The one the metal set lacks is **Q75DD6** (CCS1 of *Eremothecium gossypii*; reviewed; UniProt evidence level `annotation_only`). Whether to add it is a decision for the metal set.
+
+Sets to merge into the one shared tree:
 
 | set | branch | references | decoys |
 |---|---|---|---|
 | `sod_cuzn` | ROS | P00445, P28758, P07509, Q9Y8D9, J9VLJ9, O59924 | Q5AD07, Q5AD05, P40202, Q4X1K0 |
 | `sod_cu_only` | ROS | Q5AD07, Q5AD05, Q5ACV9, D4B5D4 | P00445, O59924, Q9Y8D9, Q4X1K0 |
-| `ccs` | ROS | P40202, Q10357, Q4X1K0, Q6BZU2, Q6FU61, Q75DD6 | P00445, P28758, P38636 |
 | `ccs1` (pathway `copper`) | metal | P40202, Q10357, Q6FU61, Q6BZU2, Q4X1K0 | P00445, P38636 |
 | `atx1` (pathway `copper`) | metal | P38636, O74735, Q4WTL5 | P40202, P38995 |
-
-The CCS step exists in both sets. The 5 metal references of `ccs1` are all among the 6 ROS references of `ccs`; the ROS set adds Q75DD6. One of the two steps must become the owner of CCS (not decided).
 
 **NOX and ferric reductase tree.** Merge these reference sets into one tree:
 
@@ -385,6 +394,7 @@ Both sides treat AIM14 (P53109) as a decoy. The metal set adds two non-fungal NO
 | Ferric reductases (FRE family) | metal topic; decoys of the NOX steps; shared tree. | owner: shared tree (Q10) |
 | GST classes (omega, Ure2p, GTT1, GTT2) | one family-size observable instead. | owner: parked (Q3) |
 | NoxR, cytosolic Mn SOD | no reference passes the machine rule. | owner: parked (Q7) |
+| SOD1 copper chaperone CCS | the reference set lives in the metal pathway `copper` (step `ccs1`); CCS proteins are decoys here. | ruling: parked here |
 | D-arabinose dehydrogenase ARA2 | aldo-keto reductase PF00248: 89 reviewed fungal entries. Not separable by profile. | PROPOSED |
 | Egt2 (second ergothioneine enzyme) | aminotransferase class V PF00266: 55 reviewed fungal entries. Not separable by profile. | PROPOSED |
 | EF1-gamma, MAK16, maleylacetoacetate isomerase | GST fold, another function; decoys of `gst_family` (MAK16 not included). | by the bounding rule |
@@ -410,7 +420,7 @@ Both sides treat AIM14 (P53109) as a decoy. The metal set adds two non-fungal NO
 
 **What would change the design**
 
-- If step 2 (scoring references and decoys against each step HMM) shows that the `neighbour_subfamily` decoys score above the lowest reference, the search cannot separate the subfamilies and everything rests on the trees. The test: `bin/score_refs_decoys.py` on this YAML with `--provisional`; read `leave_one_out` against the top decoy score for each of the 31 steps with 2 or more references.
+- If step 2 (scoring references and decoys against each step HMM) shows that the `neighbour_subfamily` decoys score above the lowest reference, the search cannot separate the subfamilies and everything rests on the trees. The test: `bin/score_refs_decoys.py` on this YAML with `--provisional`; read `leave_one_out` against the top decoy score for each of the 30 steps with 2 or more references.
 - If the joint catalase tree does not give L1, L2 and small-subunit clades free of each other's references, the three catalase steps collapse to one step with a copy number. The test: one tree of the 16 catalase references and the 4 easC-type decoys; the outcome is read from `clade_report.json`.
 - If SOD5-type and SOD1-type proteins do not separate, `sod_cu_only` cannot be called and the informative SOD observable is lost.
 - If the `gst_family` profile misses one of the three GST sequence types among its own references (leave-one-out), replace the profile by a domain count.
@@ -418,18 +428,18 @@ Both sides treat AIM14 (P53109) as a decoy. The metal set adds two non-fungal NO
 **Not done here**
 
 - No HMM build, no search, no SLURM job, no tree.
-- No paper was read by a person. No full text was read. 141 of 160 references have `verified: false`.
+- No paper was read by a person. No full text was read. All 154 references and all 117 decoy rows have `verified: false`.
 - No `kb/antioxidant_ros/` tables (compounds, reactions, evidence tiers with quoted sentences). `reactions: []` in every step. The evidence tiers T1 to T4 of the pigment pathways were not applied.
 - No domain coordinates set (`region` is empty for every reference).
 - No reference from Mucoromycota, Zoopagomycota or Blastocladiomycota. 1 from Chytridiomycota, 1 from Glomeromycota, 1 from Microsporidia. The candidate leaves of section 8 are not checked and not added.
-- The shared trees of section 9 are not built and the two CCS steps are not merged.
+- The shared trees of section 9 are not built.
 - No definition test for this pathway under `tests/`. The schema change has tests (`tests/test_defs.py`, the `uniprot_checked` block). The full test suite was run on the branch after the last rebuild: 894 passed, 2 skipped.
 - `curation_scripts/antioxidant_ros/` has no README; the module docstrings of `survey.py`, `literature.py`, `plan.py`, `build.py` and `leaf_candidates.py` describe the run order.
 
 ## 13. Open after the owner decisions
 
-1. Is an abstract read by the curation agent enough for `verified: true` (19 references), or must a person read the paper? If not enough, empty `READ_ABSTRACT` in `plan.py`.
-2. Which topic owns CCS: `ccs` of the ROS set or `ccs1` of the copper pathway (section 9)?
+1. A person has to read the papers of the 19 candidates of section 5c before any reference can be `verified: true`. Who does it?
+2. Should the metal step `ccs1` take Q75DD6 (section 9)?
 3. `gst_family`: one profile from 13 mixed references (as now), or a count of proteins with a GST Pfam domain?
 4. The candidate leaves of section 8 need a check of the subfamily before use. Who does it, and by which test?
 
@@ -439,15 +449,16 @@ All paths are in the worktree `DeltaGain_Fungi_wt_ros`, branch `pathway-census-r
 
 | file | content |
 |---|---|
-| `analysis/pathway_census/pathways/antioxidant_ros.yaml` | the definition (generated; `verified: false`; 32 steps) |
-| `analysis/pathway_census/pathway_census/defs.py`, `README.md`, `tests/test_defs.py` | the optional key `uniprot_checked` (same diff as the metal branch) |
-| `analysis/pathway_census/refs/antioxidant_ros/<step>.faa` | 32 reference FASTA files |
-| `analysis/pathway_census/refs/antioxidant_ros/decoys/<step>.faa` | 28 decoy FASTA files (4 steps have no decoy) |
+| `analysis/pathway_census/pathways/antioxidant_ros.yaml` | the definition (generated; `verified: false`; 31 steps) |
+| `analysis/pathway_census/pathway_census/defs.py`, `README.md`, `tests/test_defs.py` | the optional key `uniprot_checked` (identical to commit `aa6103d` of the metal branch) |
+| `analysis/pathway_census/refs/antioxidant_ros/<step>.faa` | 31 reference FASTA files |
+| `analysis/pathway_census/refs/antioxidant_ros/decoys/<step>.faa` | 27 decoy FASTA files (4 steps have no decoy) |
 | `analysis/pathway_census/refs/antioxidant_ros/provenance.tsv`, `decoys/provenance.tsv` | the 9 columns of the other pathways plus `uniprot_checked` |
 | `analysis/pathway_census/refs/antioxidant_ros/reference_details.tsv`, `decoys/decoy_details.tsv` | reviewed status, evidence level and basis, abstract columns, EC, Pfam, GO terms, signal peptide, phylum |
 | `analysis/pathway_census/refs/antioxidant_ros/step_summary.tsv` | the counts of section 4 |
-| `analysis/pathway_census/refs/antioxidant_ros/UNVERIFIED.md` | the verified references, every reference that fails the machine rule with the reason, flagged decoys |
-| `analysis/pathway_census/refs/antioxidant_ros/candidate_tree_leaves.tsv` | the 96 rows of section 8 |
-| `analysis/pathway_census/refs/antioxidant_ros/parked/` | the 6 parked steps with `README.md` |
+| `analysis/pathway_census/refs/antioxidant_ros/UNVERIFIED.md` | the candidates for human reading, every reference that fails the machine rule with the reason, flagged decoys |
+| `analysis/pathway_census/refs/antioxidant_ros/candidates_for_human_reading.tsv` | the 19 proteins of section 5c (not verification) |
+| `analysis/pathway_census/refs/antioxidant_ros/candidate_tree_leaves.tsv` | the 93 rows of section 8 |
+| `analysis/pathway_census/refs/antioxidant_ros/parked/` | the 7 parked steps with `README.md` |
 | `analysis/pathway_census/curation_scripts/antioxidant_ros/survey.py`, `literature.py`, `plan.py`, `build.py`, `leaf_candidates.py` | the reproducible scripts; `plan.py` holds every curator choice |
 | `analysis/pathway_census/curation_scripts/antioxidant_ros/survey/` | GO and Pfam tables, the 1,294 reviewed fungal entries, PubMed records (abstract text is git-ignored) |

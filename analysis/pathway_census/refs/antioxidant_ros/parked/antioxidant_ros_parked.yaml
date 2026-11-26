@@ -4,6 +4,79 @@
 id: antioxidant_ros_parked
 verified: false
 steps:
+  - id: ccs
+    name: "copper chaperone for SOD1 (CCS1; accessory, not a ROS enzyme)"
+    ec: null
+    refs:
+      # UniProt evidence: biochemical; reviewed
+      - accession: P40202
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "CCS1"
+        pmid: "18948262"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: function_cited; reviewed
+      - accession: Q10357
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "ccs1"
+        pmid: "15107426"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: mutant_phenotype; reviewed
+      - accession: Q4X1K0
+        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
+        gene_name: "ccsA"
+        pmid: "34468270"
+        verified: false
+        uniprot_checked: true
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q6BZU2
+        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+        gene_name: "CCS1"
+        pmid: "15229592"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q6FU61
+        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
+        gene_name: "CCS1"
+        pmid: "15229592"
+        verified: false
+        uniprot_checked: false
+      # UniProt evidence: annotation_only; reviewed
+      - accession: Q75DD6
+        species: "Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)"
+        gene_name: "CCS1"
+        pmid: "15001715"
+        verified: false
+        uniprot_checked: false
+    decoys:
+      - accession: P00445
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "SOD1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P28758
+        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
+        gene_name: "sod1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+      - accession: P38636
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "ATX1"
+        pmid: null
+        verified: false
+        uniprot_checked: true
+    domains_any: [PF00403, PF00080]
+    copy_expect: single
+    role: auxiliary
+    fused_with: []
+    optional: true
+    reactions: []
+    lineage_note: "Observable: presence or absence beside sod_cuzn (a genome with SOD1 and no CCS is the informative case). Placement: Tree placement is needed (joint Cu/Zn-SOD-fold tree) or a two-domain rule (HMA domain plus SOD-like domain in one protein); the rule is PROPOSED, not tested. Cut: two domains (HMA, then SOD1-like); full-length references; do not cut, because the two-domain architecture is what separates CCS from its decoys. Risk: copper handling overlaps the sibling metal topic; 4 of 6 references are Saccharomycotina; UniProt lists no Pfam for Q10357 and only PF00403 for four references, so PF00080 does not detect domain 2 in yeasts."
+
   - id: sod_mn_cyto
     name: "Mn superoxide dismutase, cytosolic (Candida albicans SOD3 type)"
     ec: "1.15.1.1"

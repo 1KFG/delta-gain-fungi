@@ -26,11 +26,9 @@
 # UniProt gives a cited paper with a functional scope or an experimental evidence tag (not only a
 # sequence paper); the entry carries an EC number or GO term of the step; PubMed returned a record
 # for that PMID. For a decoy: the entry was fetched, the gene name matched and the entry is reviewed.
-# verified: true means that the paper was read (owner decision, 2026-11-26). Here it is set only where
-# the curation agent read the ABSTRACT on 2026-11-26 (no full text, no person) and the abstract names the
-# gene and the organism and states an assay or a mutant result (plan.READ_ABSTRACT; columns
-# name_in_abstract and abstract_supports of reference_details.tsv). Every other ref and every decoy
-# has verified: false. The owner may set these to false too if an abstract read by an agent is not enough.
+# verified: true means that a PERSON read the paper (rulings of 2026-11-26). No person has read a paper
+# for this set, so every ref and every decoy has verified: false. An abstract read by the curation agent
+# does not count; those cases are listed in refs/antioxidant_ros/candidates_for_human_reading.tsv.
 # The evidence level of each ref (biochemical, mutant_phenotype, function_cited, annotation_only) is in
 # refs/antioxidant_ros/reference_details.tsv; it comes from UniProt's scope labels and evidence tags,
 # not from reading papers. annotation_only on a reviewed entry means UniProt holds no experimental tag.
@@ -51,9 +49,9 @@ id: antioxidant_ros
 verified: false
 routes:
   - id: superoxide_removal
-    name: "superoxide dismutation (Cu/Zn, Cu-only and Mn superoxide dismutases, and the SOD1 copper chaperone)"
-    step_ids: [sod_cuzn, sod_cu_only, ccs, sod_mn]
-    note: "System, not a linear pathway: every step acts on superoxide (EC 1.15.1.1) or loads copper into SOD1. A genome needs one step, not all."
+    name: "superoxide dismutation (Cu/Zn, Cu-only and Mn superoxide dismutases)"
+    step_ids: [sod_cuzn, sod_cu_only, sod_mn]
+    note: "System, not a linear pathway: every step acts on superoxide (EC 1.15.1.1). A genome needs one step, not all. The SOD1 copper chaperone CCS is the step ccs1 of the metal pathway copper (branch pathway-census-metal); read it from there."
   - id: h2o2_haem
     name: "hydrogen peroxide removal by haem enzymes (monofunctional catalases, catalase-peroxidase, cytochrome c peroxidase)"
     step_ids: [cat_small, cat_large_l1, cat_large_l2, katg, ccp]
@@ -165,18 +163,18 @@ steps:
     optional: false
     route: superoxide_removal
     reactions: []
-    lineage_note: "Observable: presence and copy number of the canonical SOD1 type. Placement: Tree placement is needed: PF00080 is shared with the Cu-only SODs and with domain 2 of CCS, so a profile search alone will mix the three steps. One joint Cu/Zn-SOD-fold tree for sod_cuzn, sod_cu_only and ccs is PROPOSED. Cut: single domain, about 154 residues in all 6 references; no cut. Risk: expected in nearly every genome, so presence carries little signal; short protein, so bit scores are low and the margin to decoys may be small (UNVERIFIED until scored)."
+    lineage_note: "Observable: presence and copy number of the canonical SOD1 type. Placement: Tree placement is needed: PF00080 is shared with the Cu-only SODs and with domain 2 of CCS, so a profile search alone will mix them. One joint Cu/Zn-SOD-fold tree is PROPOSED for sod_cuzn, sod_cu_only and the CCS step of the metal topic (pathway copper, step ccs1; the ROS step ccs is parked). CCS proteins are decoy leaves here. Cut: single domain, about 154 residues in all 6 references; no cut. Risk: expected in nearly every genome, so presence carries little signal; short protein, so bit scores are low and the margin to decoys may be small (UNVERIFIED until scored)."
 
   - id: sod_cu_only
     name: "Cu-only extracellular superoxide dismutase (SOD5 type; Candida albicans SOD4, SOD5, SOD6)"
     ec: "1.15.1.1"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: Q5AD07
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "SOD5"
         pmid: "24711423"
-        verified: true
+        verified: false
         uniprot_checked: true
       # UniProt evidence: function_cited; reviewed
       - accession: Q5AD05
@@ -232,80 +230,6 @@ steps:
     route: superoxide_removal
     reactions: []
     lineage_note: "Observable: presence and copy number; the step is expected to vary between lineages (PMID 24711423 states that SOD5-like proteins are widespread in fungi; the distribution is not measured here). Placement: Tree placement is needed (joint Cu/Zn-SOD-fold tree, see sod_cuzn). Cut: mature proteins carry a signal peptide and, for three references, a GPI anchor signal; the SOD-like domain should be cut by the profile alignment (pipeline default: best domain plus 20 residues). Risk: three of four references are paralogues of one species (Candida albicans); D4B5D4 has no Pfam cross-reference in UniProt; the subfamily boundary to SOD1 rests on one structure paper (PMID 24711423)."
-
-  - id: ccs
-    name: "copper chaperone for SOD1 (CCS1; accessory, not a ROS enzyme)"
-    ec: null
-    refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
-      - accession: P40202
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "CCS1"
-        pmid: "9295278"
-        verified: true
-        uniprot_checked: true
-      # UniProt evidence: function_cited; reviewed
-      - accession: Q10357
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "ccs1"
-        pmid: "15107426"
-        verified: false
-        uniprot_checked: true
-      # UniProt evidence: mutant_phenotype; reviewed
-      - accession: Q4X1K0
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "ccsA"
-        pmid: "34468270"
-        verified: false
-        uniprot_checked: true
-      # UniProt evidence: annotation_only; reviewed
-      - accession: Q6BZU2
-        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
-        gene_name: "CCS1"
-        pmid: "15229592"
-        verified: false
-        uniprot_checked: false
-      # UniProt evidence: annotation_only; reviewed
-      - accession: Q6FU61
-        species: "Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)"
-        gene_name: "CCS1"
-        pmid: "15229592"
-        verified: false
-        uniprot_checked: false
-      # UniProt evidence: annotation_only; reviewed
-      - accession: Q75DD6
-        species: "Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)"
-        gene_name: "CCS1"
-        pmid: "15001715"
-        verified: false
-        uniprot_checked: false
-    decoys:
-      - accession: P00445
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "SOD1"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-      - accession: P28758
-        species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
-        gene_name: "sod1"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-      - accession: P38636
-        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
-        gene_name: "ATX1"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-    domains_any: [PF00403, PF00080]
-    copy_expect: single
-    role: auxiliary
-    fused_with: []
-    optional: true
-    route: superoxide_removal
-    reactions: []
-    lineage_note: "Observable: presence or absence beside sod_cuzn (a genome with SOD1 and no CCS is the informative case). Placement: Tree placement is needed (joint Cu/Zn-SOD-fold tree) or a two-domain rule (HMA domain plus SOD-like domain in one protein); the rule is PROPOSED, not tested. Cut: two domains (HMA, then SOD1-like); full-length references; do not cut, because the two-domain architecture is what separates CCS from its decoys. Risk: copper handling overlaps the sibling metal topic; 4 of 6 references are Saccharomycotina; UniProt lists no Pfam for Q10357 and only PF00403 for four references, so PF00080 does not detect domain 2 in yeasts."
 
   - id: sod_mn
     name: "Mn superoxide dismutase, mitochondrial (SOD2 type; Fe/Mn SOD family)"
@@ -445,12 +369,12 @@ steps:
         pmid: null
         verified: false
         uniprot_checked: false
-      # UniProt evidence: annotation_only; UNREVIEWED entry; abstract read
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q9HDP7
         species: "Aspergillus nidulans"
         gene_name: "catC"
         pmid: "11157957"
-        verified: true
+        verified: false
         uniprot_checked: false
       # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q7S8G4
@@ -523,12 +447,12 @@ steps:
         pmid: "16372009"
         verified: false
         uniprot_checked: false
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: Q9C168
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "cat-1"
-        pmid: "11728803"
-        verified: true
+        pmid: "12160934"
+        verified: false
         uniprot_checked: true
     decoys:
       - accession: P78619
@@ -574,12 +498,12 @@ steps:
     name: "monofunctional catalase, large subunit, L2 type (secreted, stress-induced; Aspergillus nidulans catB, Neurospora crassa cat-3)"
     ec: "1.11.1.6"
     refs:
-      # UniProt evidence: annotation_only; reviewed; abstract read
+      # UniProt evidence: annotation_only; reviewed
       - accession: P78619
         species: "Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139)"
         gene_name: "catB"
         pmid: "9150225"
-        verified: true
+        verified: false
         uniprot_checked: false
       # UniProt evidence: annotation_only; reviewed
       - accession: Q92405
@@ -653,19 +577,19 @@ steps:
     name: "catalase-peroxidase (KatG; bifunctional, class I haem peroxidase)"
     ec: "1.11.1.21"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: A4R5S9
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "katG1"
         pmid: "19000033"
-        verified: true
+        verified: false
         uniprot_checked: true
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: A4QUT2
         species: "Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)"
         gene_name: "KATG2"
         pmid: "21971530"
-        verified: true
+        verified: false
         uniprot_checked: true
       # UniProt evidence: biochemical; reviewed
       - accession: Q8X182
@@ -851,26 +775,26 @@ steps:
     name: "glutathione-peroxidase-like thiol peroxidase (Cys type; yeast GPX1, GPX2, HYR1)"
     ec: "1.11.1.24"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P36014
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GPX1"
-        pmid: "10480913"
-        verified: true
+        pmid: "20572871"
+        verified: false
         uniprot_checked: true
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P38143
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GPX2"
-        pmid: "10480913"
-        verified: true
+        pmid: "16251189"
+        verified: false
         uniprot_checked: true
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P40581
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "HYR1"
-        pmid: "10480913"
-        verified: true
+        pmid: "12437921"
+        verified: false
         uniprot_checked: true
       # UniProt evidence: biochemical; reviewed
       - accession: O59858
@@ -1010,12 +934,12 @@ steps:
     name: "1-Cys peroxiredoxin (Prx6 subfamily; yeast mitochondrial PRX1)"
     ec: "1.11.1.27"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P34227
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "PRX1"
-        pmid: "10821871"
-        verified: true
+        pmid: "10681558"
+        verified: false
         uniprot_checked: true
       # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q4WPA3
@@ -1619,19 +1543,19 @@ steps:
     name: "glutathione transferase family (one 'family size' observable; classes not resolved)"
     ec: "2.5.1.18"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P40582
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GTT1"
         pmid: "9792709"
-        verified: true
+        verified: false
         uniprot_checked: true
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: Q12390
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "GTT2"
         pmid: "9792709"
-        verified: true
+        verified: false
         uniprot_checked: true
       # UniProt evidence: biochemical; reviewed
       - accession: P48239
@@ -1986,12 +1910,12 @@ steps:
     name: "D-arabinono-1,4-lactone oxidase (ALO1; last step of D-erythroascorbate synthesis)"
     ec: "1.1.3.37"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P54783
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "ALO1"
         pmid: "10094636"
-        verified: true
+        verified: false
         uniprot_checked: true
       # UniProt evidence: biochemical; reviewed
       - accession: O93852
@@ -2046,19 +1970,19 @@ steps:
     name: "ergothioneine biosynthesis protein 1 (Egt1; histidine methyltransferase fused to hercynylcysteine sulfoxide synthase)"
     ec: "2.1.1.44"
     refs:
-      # UniProt evidence: mutant_phenotype; reviewed; abstract read
+      # UniProt evidence: mutant_phenotype; reviewed
       - accession: O94632
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "egt1"
         pmid: "24828577"
-        verified: true
+        verified: false
         uniprot_checked: true
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: Q7RX33
         species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
         gene_name: "egt-1"
-        pmid: "22209968"
-        verified: true
+        pmid: "5484456"
+        verified: false
         uniprot_checked: true
       # UniProt evidence: mutant_phenotype; reviewed
       - accession: Q4WZV3
@@ -2126,12 +2050,12 @@ steps:
         pmid: "12781676"
         verified: false
         uniprot_checked: false
-      # UniProt evidence: annotation_only; reviewed; abstract read
+      # UniProt evidence: annotation_only; reviewed
       - accession: O93853
         species: "Candida albicans"
         gene_name: "AOX1"
         pmid: "10383980"
-        verified: true
+        verified: false
         uniprot_checked: false
       # UniProt evidence: annotation_only; reviewed
       - accession: O93788
@@ -2181,12 +2105,12 @@ steps:
     name: "flavohaemoglobin, nitric oxide dioxygenase (YHB1)"
     ec: "1.14.12.17"
     refs:
-      # UniProt evidence: biochemical; reviewed; abstract read
+      # UniProt evidence: biochemical; reviewed
       - accession: P39676
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
         gene_name: "YHB1"
-        pmid: "10758168"
-        verified: true
+        pmid: "10922365"
+        verified: false
         uniprot_checked: true
       # UniProt evidence: biochemical; reviewed
       - accession: Q59MV9
@@ -2255,12 +2179,12 @@ steps:
         pmid: "33582843"
         verified: false
         uniprot_checked: true
-      # UniProt evidence: annotation_only; UNREVIEWED entry; abstract read
+      # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: Q8J0N4
         species: "Aspergillus nidulans"
         gene_name: "noxA"
         pmid: "14622412"
-        verified: true
+        verified: false
         uniprot_checked: false
       # UniProt evidence: annotation_only; UNREVIEWED entry
       - accession: B0BES1

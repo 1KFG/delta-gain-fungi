@@ -34,11 +34,11 @@ comments. The curator did not read the papers unless the abstract is in survey/a
   the evidence level is not annotation_only; the entry carries an EC number or a GO id that plan.py
   expects for the step; the UniProt-evidence PMID is cited by the entry and PubMed returns a record.
   For a decoy it needs: the entry is reviewed and the expected gene name matched.
-`verified: true` means that the paper was read (owner decision, 2026-11-26). It is set only for the
-  (step, accession) pairs of plan.READ_ABSTRACT: the curation agent read the ABSTRACT (no full text, no
-  person), and the abstract names the gene and the organism and states an assay or a mutant result.
-  The script checks that the PMID is cited by the UniProt entry, is in survey/literature.tsv, and that
-  the gene name occurs in survey/abstracts.txt. Every other reference and every decoy is verified: false.
+`verified: true` means that a PERSON read the paper (rulings of 2026-11-26). It is set only for the
+  (step, accession) pairs of plan.READ_ABSTRACT, which is empty: every reference and every decoy is
+  verified: false. An abstract read by the curation agent does not count. The pairs for which the agent
+  read an abstract that names the gene and organism and states an assay or mutant result are in
+  plan.HUMAN_READING_CANDIDATES and are written to candidates_for_human_reading.tsv for a person to confirm.
 
 Outputs
   pathways/antioxidant_ros.yaml
@@ -48,6 +48,7 @@ Outputs
       the same rows plus reviewed status, evidence level and basis, PubMed title, protein name, length,
       EC, Pfam, GO terms, signal and transit peptide, phylum, subphylum and class
   refs/antioxidant_ros/step_summary.tsv   one row per step with counts used by the review note
+  refs/antioxidant_ros/candidates_for_human_reading.tsv   plan.HUMAN_READING_CANDIDATES (not verification)
   refs/antioxidant_ros/UNVERIFIED.md      bin/list_unverified_refs.py output plus generated lists
   refs/antioxidant_ros/parked/            the steps of plan.PARKED: FASTA, provenance, details, a YAML
                                           fragment (not read by any tool) and README.md
@@ -278,9 +279,12 @@ def main():
         if m:
             abstracts[m.group(1)] = " ".join(block.split())
     plan_pairs = {(s["id"], a) for s in plan.STEPS for a, _ in s["refs"]}
-    for (sid, a), (pm, name, _) in plan.READ_ABSTRACT.items():
+    for (sid, a) in plan.READ_ABSTRACT:
         if (sid, a) not in plan_pairs:
             raise SystemExit(f"READ_ABSTRACT {sid} {a}: not a reference of the plan")
+    for (sid, a), (pm, name, _) in {**plan.HUMAN_READING_CANDIDATES, **plan.READ_ABSTRACT}.items():
+        if a not in recs:
+            raise SystemExit(f"candidate {sid} {a}: not a protein of the plan")
         if pm not in {x for x, _ in recs[a]["papers"]}:
             raise SystemExit(f"READ_ABSTRACT {a}: PMID {pm} is not cited by the UniProt entry")
         if pm not in lit or pm not in abstracts:
@@ -295,7 +299,8 @@ def main():
     for s in plan.STEPS:
         for a, _ in s["refs"]:
             chosen[(s["id"], a)] = evidence(recs[a])
-    pmids = sorted({v[1] for v in chosen.values() if v[1]} | {v[0] for v in plan.READ_ABSTRACT.values()}, key=int)
+    pmids = sorted({v[1] for v in chosen.values() if v[1]} | {v[0] for v in plan.READ_ABSTRACT.values()}
+                   | {v[0] for v in plan.HUMAN_READING_CANDIDATES.values()}, key=int)
     titles = {}
     for i in range(0, len(pmids), 100):
         d = json.loads(get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id="
@@ -418,6 +423,21 @@ def main():
     write_tsv(REFS / "reference_details.tsv", ref_rows)
     write_tsv(REFS / "decoys" / "decoy_details.tsv", dec_rows)
     write_tsv(REFS / "step_summary.tsv", sum_rows)
+    role_of = {}
+    for rows, where in ((ref_rows, "reference of active step"), (dec_rows, "decoy of active step"),
+                        (p_ref_rows, "reference of parked step")):
+        for r in rows:
+            role_of.setdefault(r["accession"], []).append(f"{where} {r['step_id']}")
+    cand_rows = []
+    for (sid, a), (pm, name, supports) in plan.HUMAN_READING_CANDIDATES.items():
+        r = recs[a]
+        cand_rows.append(dict(
+            accession=a, gene_names=";".join(r["genes"][:3]), species=r["species"], pmid=pm,
+            pmid_title=titles.get(pm, ""), name_in_abstract=name, abstract_paraphrase=supports,
+            used_as="; ".join(role_of.get(a, [])), uniprot_reviewed=str(r["reviewed"]).lower(),
+            read_by="curation agent, abstract only, " + TODAY, human_confirmed="false"))
+    if cand_rows:
+        write_tsv(REFS / "candidates_for_human_reading.tsv", cand_rows)
     if PARKED:
         write_tsv(PARK / "provenance.tsv", [{k: r[k] for k in ref_std} for r in p_ref_rows])
         write_tsv(PARK / "decoys" / "provenance.tsv", [{k: r[k] for k in dec_std} for r in p_dec_rows])
@@ -455,11 +475,9 @@ def main():
         "# UniProt gives a cited paper with a functional scope or an experimental evidence tag (not only a",
         "# sequence paper); the entry carries an EC number or GO term of the step; PubMed returned a record",
         "# for that PMID. For a decoy: the entry was fetched, the gene name matched and the entry is reviewed.",
-        "# verified: true means that the paper was read (owner decision, 2026-11-26). Here it is set only where",
-        "# the curation agent read the ABSTRACT on " + TODAY + " (no full text, no person) and the abstract names the",
-        "# gene and the organism and states an assay or a mutant result (plan.READ_ABSTRACT; columns",
-        "# name_in_abstract and abstract_supports of reference_details.tsv). Every other ref and every decoy",
-        "# has verified: false. The owner may set these to false too if an abstract read by an agent is not enough.",
+        "# verified: true means that a PERSON read the paper (rulings of 2026-11-26). No person has read a paper",
+        "# for this set, so every ref and every decoy has verified: false. An abstract read by the curation agent",
+        "# does not count; those cases are listed in refs/antioxidant_ros/candidates_for_human_reading.tsv.",
         "# The evidence level of each ref (biochemical, mutant_phenotype, function_cited, annotation_only) is in",
         "# refs/antioxidant_ros/reference_details.tsv; it comes from UniProt's scope labels and evidence tags,",
         "# not from reading papers. annotation_only on a reviewed entry means UniProt holds no experimental tag.",
@@ -533,7 +551,8 @@ def main():
             r = psum[sid]
             M.append(f"| `{sid}` | {r['n_refs']} | {r['n_refs_uniprot_checked']} | {r['n_refs_verified']} | {r['n_decoys']} | {why} | {unpark} |")
         M += ["", "Some parked references are still used by an active step: the 10 references of the four parked GST class "
-                  "steps are references of `gst_family`, and the `sod_mn_cyto` reference is a decoy of `sod_mn`.", ""]
+                  "steps are references of `gst_family`; the `sod_mn_cyto` reference is a decoy of `sod_mn`; "
+                  "CCS proteins are decoys of `sod_cuzn` and `sod_cu_only`.", ""]
         (PARK / "README.md").write_text("\n".join(M))
 
     # ---------------------------------------------------------------- UNVERIFIED.md
@@ -551,7 +570,7 @@ def main():
           f"- Reference rows: {len(ref_rows)} ({len({r['accession'] for r in ref_rows})} distinct accessions); "
           f"`uniprot_checked: true` (machine rule, no paper read) {sum(r['uniprot_checked'] == 'true' for r in ref_rows)}, "
           f"`uniprot_checked: false` {sum(r['uniprot_checked'] == 'false' for r in ref_rows)}; "
-          f"`verified: true` (abstract read by the curation agent) {sum(r['verified'] == 'true' for r in ref_rows)}, "
+          f"`verified: true` (a person read the paper) {sum(r['verified'] == 'true' for r in ref_rows)}, "
           f"`verified: false` {sum(r['verified'] == 'false' for r in ref_rows)}.",
           f"- Of the references with `verified: true`, {sum(r['verified'] == 'true' and r['uniprot_checked'] == 'true' for r in ref_rows)} "
           f"are also `uniprot_checked: true` and {sum(r['verified'] == 'true' and r['uniprot_checked'] == 'false' for r in ref_rows)} are not.",
@@ -565,13 +584,13 @@ def main():
           f"- Decoy rows by kind: " + ", ".join(
               f"{k} {sum(r['kind'] == k for r in dec_rows)}" for k in ("neighbour_subfamily", "other_function", "domain_only")) + ".",
           ""]
-    U += ["## References with verified: true (abstract read by the curation agent; no full text, no person)", "",
-          "| step | accession | gene | PMID | name in the abstract | what the abstract states (curator's paraphrase) | uniprot_checked |",
-          "|---|---|---|---|---|---|---|"]
-    for r in ref_rows:
-        if r["verified"] == "true":
-            U.append(f"| {r['step_id']} | {r['accession']} | {r['gene_name']} | {r['pmid']} | {r['name_in_abstract']} | "
-                     f"{r['abstract_supports']} | {r['uniprot_checked']} |")
+    U += ["## Candidates for human reading (NOT verified: abstract read by the curation agent only)", "",
+          "Also in `candidates_for_human_reading.tsv`. A person who reads the paper and agrees adds the pair to "
+          "`READ_ABSTRACT` in `plan.py`; only then is the reference `verified: true`.", "",
+          "| accession | gene names | PMID | what the abstract states (agent's paraphrase) | used as |",
+          "|---|---|---|---|---|"]
+    for c in cand_rows:
+        U.append(f"| {c['accession']} | {c['gene_names']} | {c['pmid']} | {c['abstract_paraphrase']} | {c['used_as']} |")
     U += ["", "## References with uniprot_checked: false, and the part of the machine rule that is not met", "",
           "| step | accession | gene | reviewed | evidence level | step EC or GO on entry | PMID in PubMed |", "|---|---|---|---|---|---|---|"]
     for r in ref_rows:
@@ -606,9 +625,9 @@ def main():
           "- The evidence level is UniProt's scope label of a cited paper or UniProt's experimental evidence tag. "
           "The curator read no full text. `annotation_only` on a reviewed entry means that UniProt holds no "
           "experimental tag for the function; it does not mean that no experiment exists. "
-          "An abstract was read only for the references with `verified: true` (column `abstract_read` of "
-          "`reference_details.tsv`) and for the review papers of `survey/literature.tsv`.",
-          "- `verified: true` here rests on an abstract read by the curation agent. No person read a paper.",
+          "The curation agent read abstracts for the candidates of `candidates_for_human_reading.tsv` and for the "
+          "review papers of `survey/literature.tsv`.",
+          "- No person read a paper. Every reference and every decoy is `verified: false`.",
           "- The subfamily of each reference (for example L1 or L2 catalase, typical 2-Cys or 1-Cys peroxiredoxin) "
           "is the curator's assignment from the gene name and the UniProt description. No tree was built.",
           "- `copy_expect`, `optional`, `role` and every `lineage_note` are PROPOSED.",
