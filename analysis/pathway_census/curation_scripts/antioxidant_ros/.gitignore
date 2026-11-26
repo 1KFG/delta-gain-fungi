@@ -1,0 +1,4 @@
+cache/
+__pycache__/
+# PubMed abstract text: regenerate with literature.py; not redistributed in git
+survey/abstracts.txt
