@@ -3,7 +3,7 @@
 - Source: `pathways/siderophore_iron.yaml`
 - Pathway-level `verified`: **false**
 - `validate()` errors: 0
-- Refs: 75 total, 0 verified, 75 unverified.
+- Refs: 74 total, 0 verified, 74 unverified.
 
 ## Refs with verified: false
 
@@ -28,7 +28,6 @@
 | n5_transacylase_sidf | Q4PEN1 | Mycosarcoma maydis | 20070524 |
 | n5_acetyltransferase_sidl | Q4WJX7 | Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) | 21622789 |
 | n5_acetyltransferase_sidl | J4VSL0 | Beauveria bassiana (strain ARSEF 2860) | 39109629 |
-| sidg_fsc_acetyltransferase | Q4WF30 | Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) | 17845073 |
 | nrps_ferrichrome_type | Q4WR82 | Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) | 17845073 |
 | nrps_ferrichrome_type | O43103 | Mycosarcoma maydis | - |
 | nrps_ferrichrome_type | Q9P7T1 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 15689108 |
@@ -107,7 +106,6 @@
 - sidh_mevalonyl_coa_hydratase (optional=true)
 - n5_transacylase_sidf (optional=true)
 - n5_acetyltransferase_sidl (optional=true)
-- sidg_fsc_acetyltransferase (optional=true)
 - nrps_ferrichrome_type (optional=true)
 - nrps_fusarinine_type (optional=true)
 - nrps_coprinoferrin_type (optional=true)
@@ -141,8 +139,8 @@ None.
 
 ## The two flags
 
-- `uniprot_checked: true` (machine rule, no paper read): 63 of 75 references; 70 of 70 decoys.
-- `verified: true` (abstract read by the curation agent, 2026-11-26): 0 of 75 references; 0 decoys.
+- `uniprot_checked: true` (machine rule, no paper read): 62 of 74 references; 68 of 68 decoys.
+- `verified: true` (abstract read by the curation agent, 2026-11-26): 0 of 74 references; 0 decoys.
 - The listing at the top of this file counts `verified` only, so it lists nearly every reference. That is the intended reading: a person has not read the papers.
 
 ## Not verified for every row of this pathway

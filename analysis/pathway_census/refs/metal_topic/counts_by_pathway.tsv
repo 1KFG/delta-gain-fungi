@@ -1,7 +1,7 @@
 pathway	n_steps	n_refs	n_refs_fungal	n_refs_uniprot_checked	n_refs_not_uniprot_checked	n_refs_verified	n_decoys	n_decoys_uniprot_checked	n_decoys_verified
-siderophore_iron	17	75	73	63	12	0	70	70	0
+siderophore_iron	16	74	72	62	12	0	68	68	0
 copper	4	21	21	15	6	0	8	8	0
 zinc	4	12	11	10	2	0	9	9	0
 manganese_nickel_cobalt	2	6	6	6	0	0	1	1	0
 heavy_metal_detox	6	15	9	14	1	0	12	11	0
-metallothionein	3	11	11	3	8	0	0	0	0
+metallothionein	2	6	6	2	4	0	0	0	0

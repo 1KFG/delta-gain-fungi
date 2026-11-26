@@ -65,12 +65,13 @@ PATHWAYS = [
               "2. Sequence accessions of the ent proteins of the Wickerhamiella / Starmerella yeasts. Three UniProt searches on 2026-11-26 returned no such entry.",
               "",
               "UNVERIFIED: which of the five Escherichia coli enzymes the yeasts carry. The five steps are the enterobactin enzymes of the UniProt Escherichia coli entries, not a gene list from the paper."]),
-   dict(folder="parked", title="Parked steps: iron regulators",
-      steps=["sre_gata_repressor", "hapx", "aft"],
+   dict(folder="parked", title="Parked steps: iron regulators and sidg_fsc_acetyltransferase",
+      steps=["sre_gata_repressor", "hapx", "aft", "sidg_fsc_acetyltransferase"],
       readme=["Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.", "", "Why each entry is parked, and what would unpark it:",
               "- `sre_gata_repressor`: the GATA zinc finger is about 35 residues and is shared by all GATA factors, so placement may not resolve the step. Unpark: a test on a small genome set that shows the SreA / Fep1 references form a clade free of the nitrogen and light GATA decoys.",
               "- `hapx`: short conserved regions and long disordered regions; only 6 reviewed entries carry PF10297 and 2 of them are decoys. Unpark: the same clade test with Hap4, Yap7 and Yap1 as decoys.",
               "- `aft`: 3 references, all Saccharomycetes, no decoy. Unpark: a decoy or outgroup for PF08731, or an owner decision to accept the family as the step.",
+              "- `sidg_fsc_acetyltransferase` (parked by owner decision, 2026-11-26, after step 2): one reference (SidG of Aspergillus fumigatus) and no decoy scores against its HMM (the 2 bacterial GNAT decoys have no hit at E <= 10, so the single-reference floor rule gives no value). Unpark: closer fungal N-acetyltransferase decoys that score against the step HMM, then re-run step 2.",
               "", "The parked enterobactin entries are in the sibling folder `parked_enterobactin/`."])],
   title="Iron: siderophore biosynthesis and uptake, reductive iron assimilation, storage and iron regulators",
   routes=[
@@ -488,14 +489,15 @@ PATHWAYS = [
  # =========================================================================================== metallothionein
  dict(
   id="metallothionein",
-  title="Metallothioneins: the three families with more than one reference (the six single-reference families are a short-ORF scan list, not steps)",
+  title="Metallothioneins: the two families with more than one reference that stay HMM steps (the other families are a short-ORF scan list, not steps)",
   # Owner decision, 2026-11-26: only the families with more than one reference are HMM census steps. The six
   # single-reference families are written to refs/metallothionein/short_orf_scan/ and are not in the YAML.
   set_aside=[dict(
       folder="short_orf_scan", title="Short-ORF scan list",
-      steps=["mt_type9_cgla_mt1", "mt_type10_cgla_mt2", "mt_type12_cup1", "mt_type13_crs5", "mt_zym1", "mt_cmta"],
+      steps=["mt_type8", "mt_type9_cgla_mt1", "mt_type10_cgla_mt2", "mt_type12_cup1", "mt_type13_crs5", "mt_zym1", "mt_cmta"],
       readme=["Owner decision (2026-11-26): a metallothionein family is an HMM census step only when it has more than one reference.",
-              "The families here have one reference each and no decoy, so the `min_score` rule gives them no cutoff.",
+              "Six families here have one reference each and no decoy, so the `min_score` rule gives them no cutoff.",
+              "`mt_type8` (5 references of 24 to 27 residues, 4 species, no decoy) was moved here by owner decision on 2026-11-26, after step 2: its leave-one-out minimum was 6.9 bits and 2 of 5 held-out references were not found, so the floor was unusable. Its references are kept.",
               "",
               "A short-ORF scan is a later, separate method. **It is not done here**, and it is not designed here.",
               "Open points for that design: the search space (six-frame genome translation or unannotated ORFs), the cysteine-motif rule, and a false-positive control."])],

@@ -1,8 +1,8 @@
-# Parked steps: iron regulators (`siderophore_iron`)
+# Parked steps: iron regulators and sidg_fsc_acetyltransferase (`siderophore_iron`)
 
 Written by `curation_scripts/metal_siderophore/build.py` on 2026-11-26 from `plan.py`. Do not edit by hand.
 
-The 3 entries here are **not** steps of `pathways/siderophore_iron.yaml`. No census tool reads this folder.
+The 4 entries here are **not** steps of `pathways/siderophore_iron.yaml`. No census tool reads this folder.
 
 Owner decision (2026-11-26): parked. The entries are kept, not deleted, and they are not searched. The owner will revisit them in a later iteration.
 
@@ -10,14 +10,18 @@ Why each entry is parked, and what would unpark it:
 - `sre_gata_repressor`: the GATA zinc finger is about 35 residues and is shared by all GATA factors, so placement may not resolve the step. Unpark: a test on a small genome set that shows the SreA / Fep1 references form a clade free of the nitrogen and light GATA decoys.
 - `hapx`: short conserved regions and long disordered regions; only 6 reviewed entries carry PF10297 and 2 of them are decoys. Unpark: the same clade test with Hap4, Yap7 and Yap1 as decoys.
 - `aft`: 3 references, all Saccharomycetes, no decoy. Unpark: a decoy or outgroup for PF08731, or an owner decision to accept the family as the step.
+- `sidg_fsc_acetyltransferase` (parked by owner decision, 2026-11-26, after step 2): one reference (SidG of Aspergillus fumigatus) and no decoy scores against its HMM (the 2 bacterial GNAT decoys have no hit at E <= 10, so the single-reference floor rule gives no value). Unpark: closer fungal N-acetyltransferase decoys that score against the step HMM, then re-run step 2.
 
 The parked enterobactin entries are in the sibling folder `parked_enterobactin/`.
 
-Content: one FASTA file per entry, `decoys/` where decoys were curated, and `provenance.tsv` (14 references and 9 decoys for 3 entries).
-`uniprot_checked` (machine rule of the build script, no paper read) is true for 13 of 14 references and 9 of 9 decoys; `verified` (paper read) is false for all.
+Content: one FASTA file per entry, `decoys/` where decoys were curated, and `provenance.tsv` (15 references and 11 decoys for 4 entries).
+`uniprot_checked` (machine rule of the build script, no paper read) is true for 14 of 15 references and 11 of 11 decoys; `verified` (paper read) is false for all.
 
 | Entry | Kind | Accession | Organism | Gene | Length |
 |---|---|---|---|---|---|
+| `sidg_fsc_acetyltransferase` | reference | Q4WF30 | Aspergillus fumigatus | sidG | 235 |
+| `sidg_fsc_acetyltransferase` | decoy | P13857 | Escherichia coli | rimL | 179 |
+| `sidg_fsc_acetyltransferase` | decoy | P0A948 | Escherichia coli | rimJ | 194 |
 | `sre_gata_repressor` | reference | Q4WV91 | Aspergillus fumigatus | sreA | 546 |
 | `sre_gata_repressor` | reference | G5EB20 | Aspergillus nidulans | sreA | 549 |
 | `sre_gata_repressor` | reference | Q1K8E7 | Neurospora crassa | sre | 587 |

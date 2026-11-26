@@ -38,7 +38,7 @@ verified: false
 routes:
   - id: hydroxamate_extracellular
     name: "fusarinine / coprogen type hydroxamate siderophore (Aspergillus fumigatus SidA, SidI, SidH, SidF, SidD, SidG)"
-    step_ids: [orn_n5_monooxygenase, sidi_mevalonyl_coa_ligase, sidh_mevalonyl_coa_hydratase, n5_transacylase_sidf, nrps_fusarinine_type, sidg_fsc_acetyltransferase]
+    step_ids: [orn_n5_monooxygenase, sidi_mevalonyl_coa_ligase, sidh_mevalonyl_coa_hydratase, n5_transacylase_sidf, nrps_fusarinine_type]
     note: "Module, shown in Aspergillus fumigatus (UniProt records of the references). The step order is the order of the UniProt function text of Q4WF55; it is not checked against a reaction table (no kb tables exist for this topic). sidg is the last step to triacetylfusarinine C only."
   - id: hydroxamate_intracellular
     name: "ferrichrome type hydroxamate siderophore (Aspergillus fumigatus SidA, SidL, SidC)"
@@ -384,38 +384,6 @@ steps:
     optional: true
     reactions: []
     lineage_note: "Acetyl type, for ferricrocin and ferrichrome. Evidence (UniProt evidence codes of the 2 references; no abstract read unless a PMID is named here): 2 mutant; 2 of 2 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Two references, both Pezizomycotina. The deletion of sidL lowers ferricrocin but does not remove it under iron starvation (UniProt disruption phenotype of Q4WJX7), so a second enzyme exists and is not identified. Gene names: sidL (Aspergillus fumigatus); SIDL (Beauveria bassiana). A gene name is valid only with its organism."
-
-  - id: sidg_fsc_acetyltransferase
-    name: "fusarinine C N2-acetyltransferase (SidG of Aspergillus fumigatus)"
-    ec: "2.3.1.-"
-    route: hydroxamate_extracellular
-    refs:
-      - accession: Q4WF30
-        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
-        gene_name: "sidG"
-        pmid: "17845073"
-        verified: false
-        uniprot_checked: true
-    decoys:
-      - accession: P13857
-        species: "Escherichia coli (strain K12)"
-        gene_name: "rimL"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-      - accession: P0A948
-        species: "Escherichia coli (strain K12)"
-        gene_name: "rimJ"
-        pmid: null
-        verified: false
-        uniprot_checked: true
-    domains_any: [PF13302]
-    copy_expect: single
-    role: catalytic
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "Converts fusarinine C to triacetylfusarinine C. Evidence (UniProt evidence codes of the 1 references; no abstract read unless a PMID is named here): 1 mutant; 1 of 1 references are fungal. Cut: no cut. Tree placement needed: yes. Risks: Single-reference step. GNAT family (PF13302) is large. No fungal decoy was curated. Gene names: sidG (Aspergillus fumigatus). A gene name is valid only with its organism."
 
   - id: nrps_ferrichrome_type
     name: "ferrichrome-type siderophore NRPS (SidC of Aspergillus fumigatus, Sid2 of Ustilago maydis, Sib1 of Schizosaccharomyces pombe)"

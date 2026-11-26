@@ -8,3 +8,10 @@
 - sha256 of the combined min_scores: b01445e212bdfa8822e91b1f858e8cb95b0e835ad2bd1b4ea64792ec510819c6
 - sha256 of the summary: 5c48268bf082912a1158c4c2dbc8d8f5dfaa919bc87f35587eb4693de15bbdc2
 - No override was set. No genome search was run. Note: `docs/superpowers/notes/2026-11-26-metal-step2.md`.
+
+## Update 2026-11-26 (owner decisions)
+- `sidg_fsc_acetyltransferase` parked, `mt_type8` moved to the short-ORF scan list (both out of the YAML, via plan.py/build.py). Step 2 re-run for siderophore_iron (32483589) and metallothionein (32483590); add-on 32483601, 32483602. All COMPLETED.
+- New: 34 steps, 134 references, 98 decoys; 34 `min_score` values (31 LOO, 3 floor).
+- sha256 combined min_scores (34 rows): e9eac5815116e1071e450776d5fb9a98dbc146d6d08b772c0aeb8a3f59279d67
+- sha256 summary (34 rows): ce8a67534e7cd1c05e6269a4ddfb27481d1a6454f9c1e3ffb913ea2fdab37c0e
+- The hashes above (b01445e2..., 5c48268b...) are the 36-step state and are superseded.

@@ -54,11 +54,15 @@ Each parked folder has a `README.md` that lists why each entry is parked and wha
 |---|---|---|
 | Question 1 of section 12: the 2 `verified: true` references | Set both to `false`. `verified: true` means that a person read the paper; these rested on an abstract read by an agent. | `plan.READ_ABSTRACT` is empty and `build.py` regenerated the files. A0A248AFK6 (NPS2) and P87020 (Pra1) are `verified: false`. The `pmid` of P87020 is now the evidence PMID of the UniProt record (9440517). Human-verified references: 0 of 140. |
 | Question 2 of section 12: the 3 remaining metallothionein steps | Kept as steps. | No change. |
+| Step 2 result: `sidg_fsc_acetyltransferase` | Parked (owner, 2026-11-26): `refs/siderophore_iron/parked/`. It has one reference and no decoy scores against its HMM. | Removed from the YAML. |
+| Step 2 result: `mt_type8` | Moved to the short-ORF scan list (owner, 2026-11-26): its floor of 6.9 bits was unusable. | Removed from the YAML; now in `refs/metallothionein/short_orf_scan/`. `metallothionein.yaml` keeps `mt_type11_yarrowia` and `mt_cmt_cryptococcus`. |
 | Order of work (question 4) | Build step HMMs and run step 2 for the six pathways. The adenylation-domain cut comes first. Do not run the genome search. | Done: `2026-11-26-metal-step2.md`. The 3 NRPS steps are cut to the first A domain (Pfam PF00501). |
 
 Abstracts read that set no flag: PMID 20038606 names aspf2 of *Aspergillus fumigatus*, but the entry P79017 does not cite it and carries no gene name aspf2. PMID 38415839 shows Enb1 of *Starmerella bombicola*; the reference Q08299 is the *Saccharomyces cerevisiae* protein. PMID 25926993 (*Sporobolomyces* PCS1), 8706873 (*Absidia spinosa* ferritin), 30799038 and 32727924 support no reference of the set.
 
 ## 1. Summary
+
+**Counts after the two moves of 2026-11-26 (see `2026-11-26-metal-step2.md`, section 13).** `sidg_fsc_acetyltransferase` and `mt_type8` are out of the YAML. Now: **34 steps** (siderophore_iron 16, copper 4, zinc 4, manganese_nickel_cobalt 2, heavy_metal_detox 6, metallothionein 2), **134 references** (125 fungal; 109 UniProt-checked, 25 not; 0 `verified`), **98 decoys** (97 UniProt-checked). Parked or set aside: 22 entries (MEASURED, `refs/metal_topic/counts_by_pathway.tsv`). The tables and counts below are the state before the two moves, unless stated.
 
 MEASURED (from `analysis/pathway_census/refs/metal_topic/steps.tsv`, `counts_by_pathway.tsv` and `counts_by_metal.tsv`, written by `curation_scripts/metal_siderophore/build.py`):
 

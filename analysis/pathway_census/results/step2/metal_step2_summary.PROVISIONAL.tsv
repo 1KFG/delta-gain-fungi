@@ -11,7 +11,6 @@ siderophore_iron	nrps_coprinoferrin_type	2	813.2	845.3	497.1	0	839.1	223.8	A8NF9
 siderophore_iron	nrps_ferrichrome_type	8	468.2	572.4	282.9	0	565.0	301.8	Q4WR82	282.9	lowest leave-one-out score	Q4WF61:301.8	
 siderophore_iron	nrps_fusarinine_type	4	724.9	753.5	546.8	0	719.0	362.4	Q4WF53	546.8	lowest leave-one-out score		
 siderophore_iron	orn_n5_monooxygenase	8	554.4	730.6	316.7	0	204.8	204.8		316.7	lowest leave-one-out score		
-siderophore_iron	sidg_fsc_acetyltransferase	1	568.0	568.0		0					undefined: no decoy scores		
 siderophore_iron	sidh_mevalonyl_coa_hydratase	2	538.9	566.5	264.5	0	161.2	161.2		264.5	lowest leave-one-out score		
 siderophore_iron	sidi_mevalonyl_coa_ligase	2	1223.7	1256.5	789.6	0	160.1	160.1		789.6	lowest leave-one-out score		
 siderophore_iron	sit_transporter	10	745.5	873.7	406.8	0	640.0	640.0		406.8	lowest leave-one-out score	P25596:639.2;P36173:640.0;Q92341:496.4	
@@ -34,4 +33,3 @@ heavy_metal_detox	phytochelatin_synthase	4	581.4	636.8	280.9	0	170.5	170.5		280.
 heavy_metal_detox	ycf1_abcc	4	2129.6	2480.3	436.3	0	401.3	401.3		436.3	lowest leave-one-out score		
 metallothionein	mt_cmt_cryptococcus	2	223.9	344.8	162.2	0				162.2	lowest leave-one-out score		
 metallothionein	mt_type11_yarrowia	4	100.1	113.5	91.3	0				91.3	lowest leave-one-out score		
-metallothionein	mt_type8	5	29.3	38.5	6.9	2				6.9	lowest leave-one-out score		J9VL95:11.8

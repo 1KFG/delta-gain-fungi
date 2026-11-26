@@ -1,9 +1,4 @@
 step_id	accession	species	gene_name	region	pmid	source_database	retrieved_on	verified	uniprot_checked	reviewed	evidence_uniprot	protein_name	length	pfam	go_terms	taxon_group
-mt_type8	P02807	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	cmt			UniProtKB/Swiss-Prot (entry v120, sequence v2)	2026-11-26	false	false	true	annotation_only	Metallothionein	26		GO:0046872	Fungi
-mt_type8	P04358	Agaricus bisporus	P04358_metallothionein_Abisp			UniProtKB/Swiss-Prot (entry v44, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein	25			Fungi
-mt_type8	Q00369	Colletotrichum gloeosporioides	CAP5			UniProtKB/Swiss-Prot (entry v52, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein-like protein CAP5	27			Fungi
-mt_type8	Q99334	Colletotrichum gloeosporioides	CAP3			UniProtKB/Swiss-Prot (entry v54, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein-like protein CAP3	26			Fungi
-mt_type8	P84865	Neonectria lugdunensis	P84865_metallothionein_Nlugd		15939401	UniProtKB/Swiss-Prot (entry v21, sequence v1); PubMed esummary (PMID cited by the entry with ECO:0000269)	2026-11-26	false	true	true	function_exp	Metallothionein	24		GO:0046911	Fungi
 mt_type11_yarrowia	P41927	Yarrowia lipolytica (strain CLIB 122 / E 150)	MTP1			UniProtKB/Swiss-Prot (entry v62, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein-1	55	PF02066	GO:0005507	Fungi
 mt_type11_yarrowia	P41928	Yarrowia lipolytica (strain CLIB 122 / E 150)	MTP2			UniProtKB/Swiss-Prot (entry v66, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein-2	54	PF02066	GO:0005507	Fungi
 mt_type11_yarrowia	Q9HFD0	Yarrowia lipolytica (strain CLIB 122 / E 150)	MTP3			UniProtKB/Swiss-Prot (entry v61, sequence v1)	2026-11-26	false	false	true	annotation_only	Metallothionein-3	55	PF02066	GO:0005507;GO:1990748	Fungi

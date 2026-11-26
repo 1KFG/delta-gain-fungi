@@ -1,4 +1,4 @@
-# Metallothioneins: the three families with more than one reference (the six single-reference families are a short-ORF scan list, not steps) (metal topic, candidate gene set, 2026-11-26).
+# Metallothioneins: the two families with more than one reference that stay HMM steps (the other families are a short-ORF scan list, not steps) (metal topic, candidate gene set, 2026-11-26).
 #
 # Status: DRAFT for the owner's review gate. Pathway-level verified: false.
 # Do not build HMMs and do not run a census against this file before the owner has reviewed the step list.
@@ -38,52 +38,9 @@ verified: false
 routes:
   - id: metallothionein_families
     name: "fungal metallothionein families with more than one reference (UniProt 'metallothionein superfamily', types 8 and 11, and the Cryptococcus family)"
-    step_ids: [mt_type8, mt_type11_yarrowia, mt_cmt_cryptococcus]
+    step_ids: [mt_type11_yarrowia, mt_cmt_cryptococcus]
     note: "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps. Six more families with one reference each are not steps (owner decision, 2026-11-26): see refs/metallothionein/short_orf_scan/README.md."
 steps:
-  - id: mt_type8
-    name: "metallothionein, type 8 family (Cmt of Neurospora crassa)"
-    ec: null
-    route: metallothionein_families
-    refs:
-      - accession: P02807
-        species: "Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)"
-        gene_name: "cmt"
-        pmid: null
-        verified: false
-        uniprot_checked: false
-      - accession: P04358
-        species: "Agaricus bisporus"
-        gene_name: "P04358_metallothionein_Abisp"
-        pmid: null
-        verified: false
-        uniprot_checked: false
-      - accession: Q00369
-        species: "Colletotrichum gloeosporioides"
-        gene_name: "CAP5"
-        pmid: null
-        verified: false
-        uniprot_checked: false
-      - accession: Q99334
-        species: "Colletotrichum gloeosporioides"
-        gene_name: "CAP3"
-        pmid: null
-        verified: false
-        uniprot_checked: false
-      - accession: P84865
-        species: "Neonectria lugdunensis"
-        gene_name: "P84865_metallothionein_Nlugd"
-        pmid: "15939401"
-        verified: false
-        uniprot_checked: true
-    domains_any: []
-    copy_expect: multi
-    role: auxiliary
-    fused_with: []
-    optional: true
-    reactions: []
-    lineage_note: "P04358 and P84865 have no gene name in UniProt; the names are curator labels. Evidence (UniProt evidence codes of the 5 references; no abstract read unless a PMID is named here): 4 annotation_only, 1 function_exp; 5 of 5 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Proteins of 24 to 27 residues. A profile of this length has low power, and genes this short are often not annotated. Absence from the proteome is not evidence of absence. Gene names: cmt (Neurospora crassa); P04358_metallothionein_Abisp (Agaricus bisporus); CAP5 (Colletotrichum gloeosporioides); CAP3 (Colletotrichum gloeosporioides); P84865_metallothionein_Nlugd (Neonectria lugdunensis). A gene name is valid only with its organism."
-
   - id: mt_type11_yarrowia
     name: "metallothionein, type 11 family (MTP1 to MTP4 of Yarrowia lipolytica)"
     ec: null
