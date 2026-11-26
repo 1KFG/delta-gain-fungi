@@ -18,10 +18,12 @@ R = "A gene name is valid only with its organism."
 # on 2026-11-26, it names the protein and the organism of the entry, and it states an assay or a mutant phenotype.
 # build.py checks that the UniProt entry cites the PMID and writes it as the pmid of the reference.
 # Every other reference and every decoy has verified: false. The machine rule is the separate key uniprot_checked.
-READ_ABSTRACT = {
-    ("nrps_coprinoferrin_type", "A0A248AFK6"): "28842536",  # CsNPS2 of Ceriporiopsis subvermispora B makes basidioferrin in vitro
-    ("pra1_zincophore", "P87020"): "22761575",              # Pra1 of Candida albicans binds zinc; deletion stops zinc sequestration
-}
+# Owner decision 2026-11-26 (later the same day): the two references that had it were set to false, because their
+# support is an abstract read by an agent. The two pairs, kept here as a record, are:
+#   ("nrps_coprinoferrin_type", "A0A248AFK6") PMID 28842536 (CsNPS2 makes basidioferrin in vitro)
+#   ("pra1_zincophore", "P87020") PMID 22761575 (Pra1 binds zinc; deletion stops zinc sequestration)
+# Add a pair back only when a person has read the paper.
+READ_ABSTRACT = {}
 
 # ----------------------------------------------------------------------------------------------- decoy sets
 NRPS_OTHER = [
@@ -148,7 +150,7 @@ PATHWAYS = [
                               ("Q4WF53", "NRPS4", "siderophore NRPS of the other type (SidD): a reference of step nrps_fusarinine_type"),
                               ("A8NF97", "cpf1", "siderophore NRPS of the basidiomycete type: a reference of step nrps_coprinoferrin_type")],
         copy="single", role="catalytic", placement="yes",
-        cut="PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.",
+        cut="PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The step FASTA holds the cut: the FIRST A domain found by Pfam AMP-binding (PF00501, Pfam 38.2, hmmsearch --cut_ga) plus 20 residues on each side (curation_scripts/metal_siderophore/nrps_a_domains.py; table refs/metal_topic/nrps_a_domains.tsv, which lists every A domain). The full-length sequences are in refs/siderophore_iron/full_length/. That the first A domain is the same module in every reference is UNVERIFIED; the joint tree must show it. Added 2026-11-26.",
         risk="Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated.",
         note="The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym."),
    dict(id="nrps_fusarinine_type", name="fusarinine / coprogen-type siderophore NRPS (SidD of Aspergillus fumigatus, NPS6 of Cochliobolus heterostrophus)", metals=["Fe"],
@@ -156,7 +158,7 @@ PATHWAYS = [
         decoys=NRPS_OTHER + [("Q4WR82", "NRPS2", "siderophore NRPS of the other type (SidC): a reference of step nrps_ferrichrome_type"),
                               ("A8NF97", "cpf1", "siderophore NRPS of the basidiomycete type: a reference of step nrps_coprinoferrin_type")],
         copy="single", role="catalytic", placement="yes",
-        cut="Same PROPOSED rule as nrps_ferrichrome_type (adenylation domain, joint NRPS tree).",
+        cut="Same PROPOSED rule as nrps_ferrichrome_type: first A domain (PF00501) plus 20 residues each side; every reference has one A domain at the gathering threshold. Full length in refs/siderophore_iron/full_length/. Joint NRPS tree.",
         risk="All four references are Pezizomycotina. SidE (Q4WF61) is the closest known non-siderophore NRPS and is a decoy.",
         note="The UniProt gene name of Q4WF53 is NRPS4; sidD is a synonym."),
    dict(id="nrps_coprinoferrin_type", name="one-module siderophore NRPS of Agaricomycetes (Cpf1 of Coprinopsis cinerea, NPS2 of Ceriporiopsis subvermispora)", metals=["Fe"],
@@ -165,7 +167,7 @@ PATHWAYS = [
                + [("Q4WF53", "NRPS4", "siderophore NRPS of the fusarinine type: a reference of step nrps_fusarinine_type"),
                   ("Q4WR82", "NRPS2", "siderophore NRPS of the ferrichrome type: a reference of step nrps_ferrichrome_type")],
         copy="single", role="catalytic", placement="yes",
-        cut="Same PROPOSED rule (adenylation domain, joint NRPS tree). Both references have one adenylation Region feature in UniProt (237-646 and 275-670).",
+        cut="Same PROPOSED rule: first A domain (PF00501) plus 20 residues each side; both references have one A domain at the gathering threshold (237-598 and 282-620; the UniProt Region features are 237-646 and 275-670). Full length in refs/siderophore_iron/full_length/. Joint NRPS tree.",
         risk="Two references, both Agaricomycetes.",
         note="Type VI siderophore synthetase family; reported as widespread in basidiomycetes (PMID 28842536, abstract read)."),
    dict(id="nis_rhizoferrin_synthetase", name="NRPS-independent siderophore synthetase for rhizoferrin (Rfs of Rhizopus delemar)", metals=["Fe"],

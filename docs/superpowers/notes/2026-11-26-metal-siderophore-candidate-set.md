@@ -1,6 +1,6 @@
 ---
 title: "Metal handling and siderophores: candidate gene set for the pathway census"
-subtitle: "Review packet for the owner's gate. No HMM was built and no search was run."
+subtitle: "Review packet for the owner's gate. Written before any HMM was built; steps 1 and 2 followed (see 2026-11-26-metal-step2.md)."
 date: 2026-11-26
 author: "Stajich Lab (curation agent, branch pathway-census-metal)"
 toc-depth: 3
@@ -9,10 +9,10 @@ toc-depth: 3
 ::: {.callout-important}
 ## What this is, what it is not, and where it stops being reliable
 
-- This is a **candidate gene set** for review. It is a list of steps, reference proteins and decoys. It is not a census result. No HMM was built, no search was run and no SLURM job was submitted.
+- This is a **candidate gene set** for review. It is a list of steps, reference proteins and decoys. It is not a census result. When this note was first written, no HMM was built, no search was run and no SLURM job was submitted. Later the same day step 1 and step 2 were run (`2026-11-26-metal-step2.md`); no genome search was run.
 - All six pathway files have `verified: false`. Every `copy_expect`, cut rule, placement rule and risk statement is PROPOSED.
 - **Two flags with two meanings** (owner decision, 2026-11-26; section 0):
-  - `verified: true` means that the paper of the reference was read. **2 of 140 references** have it, from abstracts read by the curation agent. No decoy has it.
+  - `verified: true` means that a person read the paper of the reference. **0 of 140 references** have it. Two had it (from abstracts read by the curation agent) and were set to false on 2026-11-26 (section 0, later decisions). No decoy has it.
   - `uniprot_checked: true` is a **machine rule**; no paper was read for it. For a reference: reviewed UniProt entry, gene name found in the entry, an experimental evidence code (ECO:0000269) on the catalytic activity, disruption phenotype or function text of the entry, and a PMID for that evidence that PubMed returns. 111 of 140 references pass; 29 do not. For a decoy: reviewed entry, gene name found in the entry, not a reference of the same step. 99 of 100 pass.
 - 8 abstracts were read (section 7). Every other PMID in the files was checked for existence only.
 - The evidence is uneven by metal. Iron has 18 steps and 79 references. Mercury and lead have no gene of their own: 0 reviewed fungal UniProt entries carry a mercury or lead GO term (8 terms checked). Mercury, lead and chromium have no census step (section 0).
@@ -28,7 +28,7 @@ Source: the owner's answers to the questions of the first version of this note, 
 | Question (first version) | Decision | Applied as |
 |---|---|---|
 | Q1, split | The six-file split is accepted as it is. | No change. |
-| Q3, the `verified` rule | The machine rule must not be called `verified`. In this repository `verified: true` means that a person read the paper for that reference. | New optional key `uniprot_checked` (YAML bool) on a reference and on a decoy, in `pathway_census/defs.py` (backward compatible; 5 new tests in `tests/test_defs.py`; README schema paragraph updated). The machine-rule result moved to `uniprot_checked`. `verified` is false for every reference and decoy, except the 2 references whose supporting abstract was read (below). |
+| Q3, the `verified` rule | The machine rule must not be called `verified`. In this repository `verified: true` means that a person read the paper for that reference. | New optional key `uniprot_checked` (YAML bool) on a reference and on a decoy, in `pathway_census/defs.py` (backward compatible; 5 new tests in `tests/test_defs.py`; README schema paragraph updated). The machine-rule result moved to `uniprot_checked`. `verified` was false for every reference and decoy, except the 2 references whose supporting abstract was read (below). Those 2 were set to false later the same day (later decisions, below). |
 | Q4, metallothioneins | Keep as HMM census steps only the three families with more than one reference. Move the other six to a documented short-ORF scan list. | `metallothionein.yaml` has 3 steps. The 6 single-reference families are in `refs/metallothionein/short_orf_scan/` (FASTA, `provenance.tsv`, `README.md`). The scan is a later, separate method and is not done here. |
 | Q5, enterobactin | Park the five steps. Keep them, do not search them. They wait for yeast sequences. | The 5 steps and the route `catecholate_enterobactin_hgt` are out of `siderophore_iron.yaml`. References and decoys are in `refs/siderophore_iron/parked_enterobactin/` (section 4.7). |
 | Q2, routes as modules | Accepted. | Stated in the header and in the route notes of each YAML. A route whose steps are all parked is not written. |
@@ -41,12 +41,20 @@ Source: the owner's answers to the questions of the first version of this note, 
 
 Each parked folder has a `README.md` that lists why each entry is parked and what would unpark it. Section 4.7 lists all of them.
 
-**The 2 references with `verified: true`.** The rule: the abstract was read on 2026-11-26, it names the protein and the organism of the entry, it states an assay or a mutant phenotype, and the UniProt entry cites the paper. This is an abstract read by the curation agent, not a full paper read by a person; the owner may want to hold these two at `false` as well (question 3 in section 12).
+**The 2 references that had `verified: true` (history; both are false since the later decision below).** The rule: the abstract was read on 2026-11-26, it names the protein and the organism of the entry, it states an assay or a mutant phenotype, and the UniProt entry cites the paper. This is an abstract read by the curation agent, not a full paper read by a person; the owner may want to hold these two at `false` as well (question 3 in section 12).
 
 | Step | Accession | Protein, organism | PMID | What the abstract states |
 |---|---|---|---|---|
 | `nrps_coprinoferrin_type` | A0A248AFK6 | NPS2 (CsNPS2), *Ceriporiopsis subvermispora* B | 28842536 | the full-length enzyme made the linear trimer basidioferrin in vitro |
 | `pra1_zincophore` | P87020 | Pra1, *Candida albicans* | 22761575 | recombinant Pra1 bound zinc in vitro; deletion of PRA1 prevented sequestration and use of host zinc |
+
+### Later decisions (2026-11-26, after the first answers)
+
+| Question | Decision | Applied as |
+|---|---|---|
+| Question 1 of section 12: the 2 `verified: true` references | Set both to `false`. `verified: true` means that a person read the paper; these rested on an abstract read by an agent. | `plan.READ_ABSTRACT` is empty and `build.py` regenerated the files. A0A248AFK6 (NPS2) and P87020 (Pra1) are `verified: false`. The `pmid` of P87020 is now the evidence PMID of the UniProt record (9440517). Human-verified references: 0 of 140. |
+| Question 2 of section 12: the 3 remaining metallothionein steps | Kept as steps. | No change. |
+| Order of work (question 4) | Build step HMMs and run step 2 for the six pathways. The adenylation-domain cut comes first. Do not run the genome search. | Done: `2026-11-26-metal-step2.md`. The 3 NRPS steps are cut to the first A domain (Pfam PF00501). |
 
 Abstracts read that set no flag: PMID 20038606 names aspf2 of *Aspergillus fumigatus*, but the entry P79017 does not cite it and carries no gene name aspf2. PMID 38415839 shows Enb1 of *Starmerella bombicola*; the reference Q08299 is the *Saccharomyces cerevisiae* protein. PMID 25926993 (*Sporobolomyces* PCS1), 8706873 (*Absidia spinosa* ferritin), 30799038 and 32727924 support no reference of the set.
 
@@ -55,7 +63,7 @@ Abstracts read that set no flag: PMID 20038606 names aspf2 of *Aspergillus fumig
 MEASURED (from `analysis/pathway_census/refs/metal_topic/steps.tsv`, `counts_by_pathway.tsv` and `counts_by_metal.tsv`, written by `curation_scripts/metal_siderophore/build.py`):
 
 - **36 steps in 6 pathway files, 140 references, 100 decoys.** (The curation holds 56 entries and 191 references; 20 entries with 51 references and 26 decoys are parked or set aside.)
-- References: **2 human-verified** (`verified: true`, abstract read); **111 UniProt-checked (machine rule)**, 29 not UniProt-checked. The 2 human-verified references are also UniProt-checked. 131 of 140 are fungal; 9 are bacterial, plant or animal proteins and are never fungal evidence.
+- References: **0 human-verified** (`verified: true`; two were set to false on 2026-11-26); **111 UniProt-checked (machine rule)**, 29 not UniProt-checked. 131 of 140 are fungal; 9 are bacterial, plant or animal proteins and are never fungal evidence.
 - Evidence level of the 140 references (UniProt evidence codes, not a reading of papers): 18 assay, 54 mutant phenotype, 39 experimental code on the function text only, 29 annotation only.
 - Decoys: 0 human-verified; 99 UniProt-checked (machine rule), 1 not (Q75QK1, unreviewed). The 100 decoy rows are 83 distinct proteins. 12 proteins are a reference of one step and a decoy of another step.
 - Not steps: 20 entries with 51 references and 26 decoys (14 parked entries in 5 folders, 6 metallothionein families for a short-ORF scan). All 51 references have `verified: false`; 36 are UniProt-checked (machine rule).
@@ -65,13 +73,13 @@ Columns: "UniProt-checked" and "not checked" are the machine rule. "Read" is `ve
 
 | Pathway file | Steps | References | fungal | UniProt-checked | not checked | Read (`verified`) | Decoys | UniProt-checked | Read |
 |---|---|---|---|---|---|---|---|---|---|
-| `siderophore_iron` | 17 | 75 | 73 | 63 | 12 | 1 | 70 | 70 | 0 |
+| `siderophore_iron` | 17 | 75 | 73 | 63 | 12 | 0 | 70 | 70 | 0 |
 | `copper` | 4 | 21 | 21 | 15 | 6 | 0 | 8 | 8 | 0 |
-| `zinc` | 4 | 12 | 11 | 10 | 2 | 1 | 9 | 9 | 0 |
+| `zinc` | 4 | 12 | 11 | 10 | 2 | 0 | 9 | 9 | 0 |
 | `manganese_nickel_cobalt` | 2 | 6 | 6 | 6 | 0 | 0 | 1 | 1 | 0 |
 | `heavy_metal_detox` | 6 | 15 | 9 | 14 | 1 | 0 | 12 | 11 | 0 |
 | `metallothionein` | 3 | 11 | 11 | 3 | 8 | 0 | 0 | 0 | 0 |
-| **Total** | **36** | **140** | **131** | **111** | **29** | **2** | **100** | **99** | **0** |
+| **Total** | **36** | **140** | **131** | **111** | **29** | **0** | **100** | **99** | **0** |
 
 Counts per metal. **A step that handles two metals is counted once for each metal, so this table does not sum to 36 steps.** It sums to 51 step-metal pairs.
 
@@ -82,10 +90,10 @@ Counts per metal. **A step that handles two metals is counted once for each meta
 | Cd | 6 | 18 | 14 | 17 | 1 | 0 | 12 | 11 | 0 |
 | Co | 3 | 9 | 9 | 9 | 0 | 0 | 5 | 5 | 0 |
 | Cu | 11 | 52 | 49 | 34 | 18 | 0 | 19 | 18 | 0 |
-| Fe | 18 | 79 | 77 | 67 | 12 | 1 | 70 | 70 | 0 |
+| Fe | 18 | 79 | 77 | 67 | 12 | 0 | 70 | 70 | 0 |
 | Mn | 2 | 7 | 7 | 5 | 2 | 0 | 0 | 0 | 0 |
 | Ni | 1 | 2 | 2 | 2 | 0 | 0 | 1 | 1 | 0 |
-| Zn | 5 | 14 | 13 | 11 | 3 | 1 | 9 | 9 | 0 |
+| Zn | 5 | 14 | 13 | 11 | 3 | 0 | 9 | 9 | 0 |
 
 Comments on the metal table: Fe is the 17 steps of `siderophore_iron` plus `nramp_smf`. Cu is the 4 steps of `copper`, the 3 metallothionein steps, the shared reductase, ferroxidase and Fet4, and phytochelatin synthase. Mn is `nramp_smf` and `vit_ccc1`. Co has no cobalt-only step. Ag is `cu_atpase_p1b` only. **Hg, Pb and Cr have no row**: mercury and lead are literature only, with no gene-level evidence, and the chromate step is parked.
 
@@ -148,7 +156,7 @@ Columns: References = number (fungal; UniProt-checked by the machine rule; read,
 | `sidg_fsc_acetyltransferase` | Fe | 1 (1; 1; 0) | 0/1/0/0 | 2 | single | yes | 235 |
 | `nrps_ferrichrome_type` | Fe | 8 (8; 7; 0) | 0/5/2/1 | 8 | single | yes | 4114-5386 |
 | `nrps_fusarinine_type` | Fe | 4 (4; 4; 0) | 0/4/0/0 | 7 | single | yes | 1460-2083 |
-| `nrps_coprinoferrin_type` | Fe | 2 (2; 2; 1) | 0/1/1/0 | 6 | single | yes | 2410-2464 |
+| `nrps_coprinoferrin_type` | Fe | 2 (2; 2; 0) | 0/1/1/0 | 6 | single | yes | 2410-2464 |
 | `nis_rhizoferrin_synthetase` | Fe | 1 (1; 1; 0) | 0/0/1/0 | 6 | single | yes | 634 |
 | `sit_transporter` | Fe | 10 (10; 10; 0) | 0/2/8/0 | 7 | multi | yes | 577-659 |
 | `ferric_reductase` | Fe, Cu | 7 (7; 6; 0) | 1/3/2/1 | 4 | multi | yes | 564-760 |
@@ -183,7 +191,7 @@ How the steps give "type" signal (PROPOSED reading, no data yet):
 |---|---|---|---|---|---|---|---|
 | `zip_zrt_uptake` | Zn | 4 (4; 4; 0) | 1/2/1/0 | 3 | multi | yes | 376-468 |
 | `cdf_zrc1` | Zn, Co, Cd | 3 (3; 3; 0) | 1/2/0/0 | 4 | multi | yes | 387-442 |
-| `pra1_zincophore` | Zn | 2 (2; 1; 1) | 0/1/0/1 | 1 | single | yes | 299-310 |
+| `pra1_zincophore` | Zn | 2 (2; 1; 0) | 0/1/0/1 | 1 | single | yes | 299-310 |
 | `zng1` | Zn | 3 (2; 2; 0) | 2/0/0/1 | 1 | single | yes | 393-429 |
 
 `pra1_zincophore` is the zinc analogue of a siderophore system: PMID 22761575 (abstract read) reports that Pra1 of *Candida albicans* is a secreted zinc scavenger that binds back to the cell through Zrt1, and that PRA1 and ZRT1 are syntenic. The *Aspergillus fumigatus* pair is aspf2 and zrfC (PMID 20038606, abstract read).
@@ -241,7 +249,7 @@ Parked entries are kept with their references, decoys and provenance. They are o
 ### 5.1 Multi-domain proteins and the per-domain cut (PROPOSED)
 
 - **NRPS steps (3 steps; rule accepted by the owner as PROPOSED).** The references are 1,460 to 5,386 residues and have 1 to 3 or more adenylation domains. They are stored full length. The proposal: build each step model from the first adenylation domain, and call the step by placing every adenylation domain hit on **one joint NRPS tree** with the references of all three NRPS steps and the non-siderophore NRPS decoys (SidE, ACV synthetase, Lys2, HC-toxin synthetase, GliP, enniatin synthase). This follows the joint PKS tree of the melanin census.
-- No cut was made here. UniProt gives adenylation Region features for some references and not for others: Q4WR82 (SidC) has three, O43103 (Sid2) and Q9P7T1 (Sib1) have none. The features that exist are in `refs/metal_topic/nrps_domain_features.tsv` (127 rows). A uniform cut needs a domain search of the references, which is an HMM run and was not done.
+- **Update 2026-11-26 (after this note was first written): the cut was made.** The references of the 3 NRPS steps are cut to the first adenylation domain found with Pfam PF00501 (plus 20 residues each side); full-length sequences are in `refs/siderophore_iron/full_length/`. See `2026-11-26-metal-step2.md` section 2. The text below describes the state before the cut: UniProt gives adenylation Region features for some references and not for others: Q4WR82 (SidC) has three, O43103 (Sid2) and Q9P7T1 (Sib1) have none. The features that exist are in `refs/metal_topic/nrps_domain_features.tsv` (127 rows). A uniform cut needs a domain search of the references, which is an HMM run and was not done.
 - **P1B-type ATPases (`cu_atpase_p1b`, `pca1_cd_atpase`).** Call from the ATPase core on one joint tree. The N-terminal heavy-metal-associated domain (PF00403) is also the whole of Atx1 and the first domain of Ccs1.
 - **`ccs1`.** The call needs both domains. The second domain is Sod1-like, so a domain-only call would count Sod1.
 
@@ -268,7 +276,7 @@ Three joint trees are needed, or one protein can be called in two steps. The own
 **What can still stop `bin/make_min_scores.py`** (PROPOSED reading of the README rule; no score exists, because step 2 was not run):
 
 1. The script stops when a single-reference step has no decoy score. The 4 single-reference steps have decoys, but a decoy gives a value only if it scores against the step HMM. `sidg_fsc_acetyltransferase` has 2 bacterial GNAT decoys and `arr2_arsenate_reductase` has 2 CDC25-like decoys. Whether they score is UNVERIFIED. If they do not, these two steps need closer decoys or an owner floor.
-2. The 3 NRPS steps hold full-length references of 1,460 to 5,386 residues. The script will give a number for them, but a full-length multi-module profile is not the accepted rule. The adenylation-domain cut (a domain search of the references, then `region` in the YAML) must be done before step 2. This is the main open task.
+2. (Done 2026-11-26.) The 3 NRPS steps held full-length references of 1,460 to 5,386 residues. They are now cut to the first adenylation domain, so step 2 used the accepted rule.
 3. The 8 steps without a decoy and with two or more references use the lowest leave-one-out score, so they do not stop the script. The cutoff is then not bounded by any decoy. For `mt_type11_yarrowia` and `mt_cmt_cryptococcus` all references are one species, so the leave-one-out score is optimistic.
 4. All six pathways are `verified: false`, so every CLI needs `--provisional`.
 
@@ -428,7 +436,7 @@ According to PubMed, for the 8 papers whose abstracts were read:
 
 PMIDs found by a PubMed search and used by title only (not read): 28610916 (rhizoferrin gene of *Rhizopus delemar*; also the evidence PMID of UniProt I1C129), 23085746 (*Neurospora crassa* chr-1), 26776948 and 29112921 (arsenic methyltransferase of *Westerdykella aurantiaca*), 12872132 (yeast YCF1 for lead and cadmium tolerance in plants), 14975765 (alr0975 of *Nostoc*), 6175618 (*Phycomyces blakesleeanus* ferritin), 19669622, 5032807, 20027864, 15837384 (mycoferritin of *Fusarium verticillioides*, *Mortierella alpina*, *Aspergillus flavus*, *Aspergillus parasiticus*), 42105604 (phosphate and iron/zinc toxicity). The PMIDs in the YAML `pmid` fields come from the UniProt records and were checked for existence in PubMed with esummary; all were returned.
 
-Of these 8 abstracts, 2 set a `verified: true` flag (PMID 28842536 for A0A248AFK6; PMID 22761575 for P87020). See section 0.
+Of these 8 abstracts, 2 had set a `verified: true` flag (PMID 28842536 for A0A248AFK6; PMID 22761575 for P87020). Both flags were set to false on 2026-11-26. See section 0.
 
 ## 8. Negative results
 
@@ -442,7 +450,7 @@ Of these 8 abstracts, 2 set a `verified: true` flag (PMID 28842536 for A0A248AFK
 8. **The full text of PMID 30799038 could not be obtained** through Europe PMC (`fetch_fulltext.py` printed `NO FULL TEXT`).
 9. **The machine rule fails well-known proteins.** Ftr1 (P40088), Fet4 (P40988), Fet5 (P43561), Frp1 (Q04800) and Sid2 (O43103) have `uniprot_checked: false`, because their UniProt entries carry no ECO:0000269 code on the function, activity or phenotype text. 27 of the 29 references that are not UniProt-checked are of this kind; 2 are unreviewed entries (the fungal ferritins). This is a limit of the rule, not evidence against the proteins.
 10. **No unique gene name was found for 2 proteins named in the brief.** "CRD1" of *Candida albicans*: the search returned the copper ATPase under the gene name CRP1, unreviewed only (A0A1D8PEI4, Q9UVL6). "fer4" of *Ustilago maydis* (named in the UniProt text of fer5): a search by gene name returned 0 entries.
-11. **Only 2 of 140 references are human-verified.** The other 6 abstracts that were read support no reference of the set (section 0).
+11. **No reference is human-verified.** The 2 that were (abstract read) were set to false on 2026-11-26. The other 6 abstracts that were read support no reference of the set (section 0).
 
 ## 9. Considered and not made a step
 
@@ -465,7 +473,7 @@ The 20 parked and set-aside entries are not in that table; they have their own f
 - No `kb/` tables (compounds, reactions, quoted sentences), so `reactions: []` in every step and no evidence tier (T1a to T4) was assigned. The decisive work: one quoted abstract sentence per (protein, function) link, as for the pigment pathways.
 - No test file `tests/test_<pathway>_def.py` for the six pathways. The pigment pathways have one each; they would pin the YAML to the provenance tables.
 - No pairwise identity between references and decoys. This would show which decoys are close enough to matter (the mycosporine curation measured it).
-- No domain search of the NRPS references, so no adenylation domain cut.
+- (Done later the same day.) The domain search of the NRPS references and the adenylation domain cut were made after this note was first written; see `2026-11-26-metal-step2.md`.
 - The 738 GO-derived entries were not all read. The entries under the specific terms were screened; the broad terms were not.
 - Pfam and InterPro were used through the cross-references of the UniProt records and through UniProt searches by Pfam id for 11 families (PF00210, PF01758, PF02417, PF03824, PF04183, PF05023, PF08731, PF10297, PF13434, PF13523, PF13933). InterPro and NCBIfam (TIGRFAM) were not queried as separate sources, and no Pfam family name was fetched from InterPro. The Pfam ids in `domains_any` are ids from the records, without names.
 - Unreviewed fungal entries were not searched for more diverse references, except for ferritin and the chromate transporter. Many steps have references from Ascomycota yeasts only (for example `nramp_smf`, `fet4_low_affinity`, `cdf_zrc1`).
@@ -483,10 +491,10 @@ The 20 parked and set-aside entries are not in that table; they have their own f
 
 All 12 questions of the first version were answered on 2026-11-26 (section 0). The owner will revisit them in later iterations. Still open after the answers:
 
-1. **The 2 `verified: true` references.** They rest on an abstract read by the curation agent, not on a paper read by a person. Keep them, or set them to `false` until a person reads the papers?
-2. **Remaining metallothionein steps.** The 3 kept families have no decoy, and two of them have references from one species only (section 4.6). Keep them as steps, or move them to the scan list too?
+1. **The 2 `verified: true` references.** ANSWERED 2026-11-26: set to false (section 0, later decisions).
+2. **Remaining metallothionein steps.** ANSWERED 2026-11-26: kept as steps. (The 3 kept families have no decoy, and two of them have references from one species only, section 4.6.)
 3. **Single-reference steps with distant decoys.** If the decoys of `sidg_fsc_acetyltransferase` and `arr2_arsenate_reductase` do not score in step 2, which floor applies (section 5.4)?
-4. **Order of work.** Is the adenylation-domain cut of the NRPS references the next task, before step 2 for the other steps?
+4. **Order of work.** ANSWERED 2026-11-26: cut first, then step 2 for the six pathways; no genome search (done, see `2026-11-26-metal-step2.md`).
 
 ## 13. Files and checks
 
@@ -499,6 +507,6 @@ All under `analysis/pathway_census/` on branch `pathway-census-metal`:
 - `curation_scripts/metal_siderophore/` (`plan.py`, `build.py`, `go_terms.py`, `h.py`, search and display helpers, `README.md`)
 - Schema change: `pathway_census/defs.py` (optional key `uniprot_checked`), `tests/test_defs.py` (5 new test functions, 7 test cases), `README.md` (schema paragraph)
 
-Checks (MEASURED, 2026-11-26): `validate()` gives 0 errors for each of the 6 files. Test suite: 894 passed, 2 skipped (`/usr/bin/python3.12 -m pytest analysis/pathway_census/tests`).
+Checks (MEASURED, 2026-11-26): `validate()` gives 0 errors for each of the 6 files. Test suite: 894 passed, 2 skipped (`/usr/bin/python3.12 -m pytest analysis/pathway_census/tests`). Update after the step 2 work (2026-11-26): 897 passed, 3 skipped (same command); `validate()` still gives 0 errors for each of the 6 files.
 
 To rebuild: `cd analysis/pathway_census/curation_scripts/metal_siderophore && /usr/bin/python3.12 go_terms.py && /usr/bin/python3.12 build.py`. UniProt changes between releases, so a rebuild on a later date can change entry versions, evidence codes and counts.

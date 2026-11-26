@@ -1,0 +1,17 @@
+step	min_score	basis	n_refs	rule_min_score
+ferric_reductase	118.9	lowest leave-one-out score	7	118.9
+ferritin	205.1	lowest leave-one-out score	4	205.1
+ferroxidase_fet3	601.3	lowest leave-one-out score	7	601.3
+fet4_low_affinity	260.3	lowest leave-one-out score	2	260.3
+iron_permease_ftr1	236.4	lowest leave-one-out score	7	236.4
+n5_acetyltransferase_sidl	227.6	lowest leave-one-out score	2	227.6
+n5_transacylase_sidf	211.8	lowest leave-one-out score	5	211.8
+nis_rhizoferrin_synthetase	151.0	highest decoy score (single reference, floor)	1	151.0
+nrps_coprinoferrin_type	497.1	lowest leave-one-out score	2	497.1
+nrps_ferrichrome_type	282.9	lowest leave-one-out score	8	282.9
+nrps_fusarinine_type	546.8	lowest leave-one-out score	4	546.8
+orn_n5_monooxygenase	316.7	lowest leave-one-out score	8	316.7
+sidh_mevalonyl_coa_hydratase	264.5	lowest leave-one-out score	2	264.5
+sidi_mevalonyl_coa_ligase	789.6	lowest leave-one-out score	2	789.6
+sit_transporter	406.8	lowest leave-one-out score	10	406.8
+vit_ccc1	32.6	lowest leave-one-out score	3	32.6

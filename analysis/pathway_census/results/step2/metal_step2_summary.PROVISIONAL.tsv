@@ -1,0 +1,37 @@
+pathway	step	n_refs	ref_min	ref_max	loo_min	loo_not_found	max_decoy_tool	max_decoy_excl_own_refs	own_refs_listed_as_decoy_elsewhere	min_score	basis	decoys_at_or_above	other_refs_at_or_above
+siderophore_iron	ferric_reductase	7	605.9	1021.7	118.9	0	109.0	109.0		118.9	lowest leave-one-out score		
+siderophore_iron	ferritin	4	313.4	338.0	205.1	0	9.3	9.3		205.1	lowest leave-one-out score		
+siderophore_iron	ferroxidase_fet3	7	876.2	1037.3	601.3	0	552.4	552.4		601.3	lowest leave-one-out score		
+siderophore_iron	fet4_low_affinity	2	1148.0	1160.5	260.3	0				260.3	lowest leave-one-out score		
+siderophore_iron	iron_permease_ftr1	7	520.0	611.0	236.4	0				236.4	lowest leave-one-out score		
+siderophore_iron	n5_acetyltransferase_sidl	2	983.0	1100.2	227.6	0	1100.2	151.5	J4VSL0;Q4WJX7	227.6	lowest leave-one-out score		
+siderophore_iron	n5_transacylase_sidf	5	546.3	772.6	211.8	0	772.6	553.1	Q4WF55;W6Q804	211.8	lowest leave-one-out score	A0A084API4:553.1	
+siderophore_iron	nis_rhizoferrin_synthetase	1	1544.1	1544.1		0	151.0	151.0		151.0	highest decoy score (single reference, floor)	A0A397HK89:151.0	
+siderophore_iron	nrps_coprinoferrin_type	2	813.2	845.3	497.1	0	839.1	223.8	A8NF97	497.1	lowest leave-one-out score		
+siderophore_iron	nrps_ferrichrome_type	8	468.2	572.4	282.9	0	565.0	301.8	Q4WR82	282.9	lowest leave-one-out score	Q4WF61:301.8	
+siderophore_iron	nrps_fusarinine_type	4	724.9	753.5	546.8	0	719.0	362.4	Q4WF53	546.8	lowest leave-one-out score		
+siderophore_iron	orn_n5_monooxygenase	8	554.4	730.6	316.7	0	204.8	204.8		316.7	lowest leave-one-out score		
+siderophore_iron	sidg_fsc_acetyltransferase	1	568.0	568.0		0					undefined: no decoy scores		
+siderophore_iron	sidh_mevalonyl_coa_hydratase	2	538.9	566.5	264.5	0	161.2	161.2		264.5	lowest leave-one-out score		
+siderophore_iron	sidi_mevalonyl_coa_ligase	2	1223.7	1256.5	789.6	0	160.1	160.1		789.6	lowest leave-one-out score		
+siderophore_iron	sit_transporter	10	745.5	873.7	406.8	0	640.0	640.0		406.8	lowest leave-one-out score	P25596:639.2;P36173:640.0;Q92341:496.4	
+siderophore_iron	vit_ccc1	3	316.1	485.4	32.6	0				32.6	lowest leave-one-out score		
+copper	atx1	3	131.8	140.6	75.6	0	140.6	23.8	P38636	75.6	lowest leave-one-out score		
+copper	ccs1	5	281.8	397.5	84.5	0	397.5	25.4	P40202	84.5	lowest leave-one-out score		
+copper	ctr_transporter	9	157.4	314.5	46.0	0				46.0	lowest leave-one-out score		
+copper	cu_atpase_p1b	4	1453.5	1789.9	496.5	0	1628.8	435.8	P38995	496.5	lowest leave-one-out score		
+zinc	cdf_zrc1	3	644.5	836.1	283.6	0	77.4	77.4		283.6	lowest leave-one-out score		
+zinc	pra1_zincophore	2	604.3	628.1	282.8	0				282.8	lowest leave-one-out score		
+zinc	zip_zrt_uptake	4	484.4	613.3	132.0	0				132.0	lowest leave-one-out score		
+zinc	zng1	3	628.0	676.6	247.6	0	156.7	156.7		247.6	lowest leave-one-out score		
+manganese_nickel_cobalt	nicot_nic1	2	538.0	998.9	142.8	0				142.8	lowest leave-one-out score		
+manganese_nickel_cobalt	nramp_smf	4	840.7	938.1	591.5	0				591.5	lowest leave-one-out score		
+heavy_metal_detox	acr3_arsenite_efflux	3	539.3	600.4	102.4	0	24.7	24.7		102.4	lowest leave-one-out score		
+heavy_metal_detox	arr2_arsenate_reductase	1	305.9	305.9		0	35.8	35.8		35.8	highest decoy score (single reference, floor)	P42937:35.8	
+heavy_metal_detox	hmt1_abcb	2	1597.2	1635.8	520.3	0	537.2	537.2		520.3	lowest leave-one-out score	P40416:537.2	
+heavy_metal_detox	pca1_cd_atpase	1	2921.3	2921.3		0	296.9	296.9		296.9	highest decoy score (single reference, floor)	P38995:296.9	
+heavy_metal_detox	phytochelatin_synthase	4	581.4	636.8	280.9	0	170.5	170.5		280.9	lowest leave-one-out score		
+heavy_metal_detox	ycf1_abcc	4	2129.6	2480.3	436.3	0	401.3	401.3		436.3	lowest leave-one-out score		
+metallothionein	mt_cmt_cryptococcus	2	223.9	344.8	162.2	0				162.2	lowest leave-one-out score		
+metallothionein	mt_type11_yarrowia	4	100.1	113.5	91.3	0				91.3	lowest leave-one-out score		
+metallothionein	mt_type8	5	29.3	38.5	6.9	2				6.9	lowest leave-one-out score		J9VL95:11.8

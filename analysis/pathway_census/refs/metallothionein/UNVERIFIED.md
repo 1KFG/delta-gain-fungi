@@ -63,5 +63,5 @@ None.
 
 - No abstract was read to set a `uniprot_checked` flag. It rests on the evidence codes of the UniProt record and on the existence of the PMID in PubMed.
 - No quote, reaction or compound table exists (`kb/` has no folder for this pathway).
-- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. No HMM was built and no search was run.
+- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. Step HMMs and step 2 scores were made 2026-11-26 (results/, git-ignored); no genome search was run.
 - The open decisions are in `docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md`.

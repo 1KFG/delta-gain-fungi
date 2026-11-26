@@ -3,7 +3,7 @@
 - Source: `pathways/siderophore_iron.yaml`
 - Pathway-level `verified`: **false**
 - `validate()` errors: 0
-- Refs: 75 total, 1 verified, 74 unverified.
+- Refs: 75 total, 0 verified, 75 unverified.
 
 ## Refs with verified: false
 
@@ -42,6 +42,7 @@
 | nrps_fusarinine_type | I1RIV2 | Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) | 17056706 |
 | nrps_fusarinine_type | Q09MP4 | Alternaria brassicicola | 17056706 |
 | nrps_coprinoferrin_type | A8NF97 | Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003) | 31496254 |
+| nrps_coprinoferrin_type | A0A248AFK6 | Ceriporiopsis subvermispora (strain B) | 28842536 |
 | nis_rhizoferrin_synthetase | I1C129 | Rhizopus delemar (strain RA 99-880 / ATCC MYA-4621 / FGSC 9543 / NRRL 43880) | 28610916 |
 | sit_transporter | P38731 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 12721368 |
 | sit_transporter | P38724 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 10744769 |
@@ -109,6 +110,7 @@
 - sidg_fsc_acetyltransferase (optional=true)
 - nrps_ferrichrome_type (optional=true)
 - nrps_fusarinine_type (optional=true)
+- nrps_coprinoferrin_type (optional=true)
 - nis_rhizoferrin_synthetase (optional=true)
 - sit_transporter (optional=true)
 - ferric_reductase (optional=true)
@@ -140,13 +142,12 @@ None.
 ## The two flags
 
 - `uniprot_checked: true` (machine rule, no paper read): 63 of 75 references; 70 of 70 decoys.
-- `verified: true` (abstract read by the curation agent, 2026-11-26): 1 of 75 references; 0 decoys.
-  - A0A248AFK6 (nrps_coprinoferrin_type; NPS2, Ceriporiopsis subvermispora (strain B)), PMID 28842536.
+- `verified: true` (abstract read by the curation agent, 2026-11-26): 0 of 75 references; 0 decoys.
 - The listing at the top of this file counts `verified` only, so it lists nearly every reference. That is the intended reading: a person has not read the papers.
 
 ## Not verified for every row of this pathway
 
 - No abstract was read to set a `uniprot_checked` flag. It rests on the evidence codes of the UniProt record and on the existence of the PMID in PubMed.
 - No quote, reaction or compound table exists (`kb/` has no folder for this pathway).
-- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. No HMM was built and no search was run.
+- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. Step HMMs and step 2 scores were made 2026-11-26 (results/, git-ignored); no genome search was run.
 - The open decisions are in `docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md`.

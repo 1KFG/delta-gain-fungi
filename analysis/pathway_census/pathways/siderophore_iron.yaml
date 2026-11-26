@@ -422,51 +422,67 @@ steps:
     ec: "6.3.2.-"
     route: hydroxamate_intracellular
     refs:
+      # region 1-435 is the whole cut record; positions on the full protein: 253-687 (first A domain, PF00501, +/-20)
       - accession: Q4WR82
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS2"
+        region: [1, 435]
         pmid: "17845073"
         verified: false
         uniprot_checked: true
+      # region 1-412 is the whole cut record; positions on the full protein: 229-640 (first A domain, PF00501, +/-20)
       - accession: O43103
         species: "Mycosarcoma maydis"
         gene_name: "SID2"
+        region: [1, 412]
         pmid: null
         verified: false
         uniprot_checked: false
+      # region 1-371 is the whole cut record; positions on the full protein: 219-589 (first A domain, PF00501, +/-20)
       - accession: Q9P7T1
         species: "Schizosaccharomyces pombe (strain 972 / ATCC 24843)"
         gene_name: "sib1"
+        region: [1, 371]
         pmid: "15689108"
         verified: false
         uniprot_checked: true
+      # region 1-396 is the whole cut record; positions on the full protein: 7-402 (first A domain, PF00501, +/-20)
       - accession: I1RN14
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "NPS2"
+        region: [1, 396]
         pmid: "17601875"
         verified: false
         uniprot_checked: true
+      # region 1-392 is the whole cut record; positions on the full protein: 24-415 (first A domain, PF00501, +/-20)
       - accession: Q5D6D7
         species: "Cochliobolus heterostrophus (strain C4 / ATCC 48331 / race T)"
         gene_name: "NPS2"
+        region: [1, 392]
         pmid: "17601875"
         verified: false
         uniprot_checked: true
+      # region 1-416 is the whole cut record; positions on the full protein: 178-593 (first A domain, PF00501, +/-20)
       - accession: Q4PEM9
         species: "Mycosarcoma maydis"
         gene_name: "fer3"
+        region: [1, 416]
         pmid: "20070524"
         verified: false
         uniprot_checked: true
+      # region 1-409 is the whole cut record; positions on the full protein: 180-588 (first A domain, PF00501, +/-20)
       - accession: Q52US9
         species: "Omphalotus olearius"
         gene_name: "fso1"
+        region: [1, 409]
         pmid: "16019163"
         verified: false
         uniprot_checked: true
+      # region 1-409 is the whole cut record; positions on the full protein: 218-626 (first A domain, PF00501, +/-20)
       - accession: K7NCX6
         species: "Epichloe festucae (strain E2368)"
         gene_name: "sidN"
+        region: [1, 409]
         pmid: "23658520"
         verified: false
         uniprot_checked: true
@@ -525,34 +541,42 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym. Evidence (UniProt evidence codes of the 8 references; no abstract read unless a PMID is named here): 1 annotation_only, 2 function_exp, 5 mutant; 8 of 8 references are fungal. Cut: PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The references are stored full length. UniProt gives adenylation Region features for some references only (refs/metal_topic/nrps_domain_features.tsv), so no cut was made here.. Tree placement needed: yes. Risks: Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated. Gene names: NRPS2 (Aspergillus fumigatus); SID2 (Mycosarcoma maydis); sib1 (Schizosaccharomyces pombe); NPS2 (Gibberella zeae); NPS2 (Cochliobolus heterostrophus); fer3 (Mycosarcoma maydis); fso1 (Omphalotus olearius); sidN (Epichloe festucae). A gene name is valid only with its organism."
+    lineage_note: "The UniProt gene name of Q4WR82 is NRPS2; sidC is a synonym. Evidence (UniProt evidence codes of the 8 references; no abstract read unless a PMID is named here): 1 annotation_only, 2 function_exp, 5 mutant; 8 of 8 references are fungal. Cut: PROPOSED rule, accepted by the owner on 2026-11-26 as PROPOSED: build the step model from the first adenylation domain of each reference and call the step from the placement of adenylation domains on one joint NRPS tree of the three NRPS steps. The step FASTA holds the cut: the FIRST A domain found by Pfam AMP-binding (PF00501, Pfam 38.2, hmmsearch --cut_ga) plus 20 residues on each side (curation_scripts/metal_siderophore/nrps_a_domains.py; table refs/metal_topic/nrps_a_domains.tsv, which lists every A domain). The full-length sequences are in refs/siderophore_iron/full_length/. That the first A domain is the same module in every reference is UNVERIFIED; the joint tree must show it. Added 2026-11-26.. Tree placement needed: yes. Risks: Multi-module proteins of 4,114 to 5,386 residues with three or more adenylation domains. A full-length profile is not usable; a domain profile hits every NRPS. Gene models of this length are often split or truncated. Gene names: NRPS2 (Aspergillus fumigatus); SID2 (Mycosarcoma maydis); sib1 (Schizosaccharomyces pombe); NPS2 (Gibberella zeae); NPS2 (Cochliobolus heterostrophus); fer3 (Mycosarcoma maydis); fso1 (Omphalotus olearius); sidN (Epichloe festucae). A gene name is valid only with its organism."
 
   - id: nrps_fusarinine_type
     name: "fusarinine / coprogen-type siderophore NRPS (SidD of Aspergillus fumigatus, NPS6 of Cochliobolus heterostrophus)"
     ec: "6.3.2.-"
     route: hydroxamate_extracellular
     refs:
+      # region 1-382 is the whole cut record; positions on the full protein: 212-593 (first A domain, PF00501, +/-20)
       - accession: Q4WF53
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
         gene_name: "NRPS4"
+        region: [1, 382]
         pmid: "17845073"
         verified: false
         uniprot_checked: true
+      # region 1-385 is the whole cut record; positions on the full protein: 43-427 (first A domain, PF00501, +/-20)
       - accession: Q5D6D3
         species: "Cochliobolus heterostrophus (strain C4 / ATCC 48331 / race T)"
         gene_name: "NPS6"
+        region: [1, 385]
         pmid: "15755917"
         verified: false
         uniprot_checked: true
+      # region 1-383 is the whole cut record; positions on the full protein: 208-590 (first A domain, PF00501, +/-20)
       - accession: I1RIV2
         species: "Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1)"
         gene_name: "NPS6"
+        region: [1, 383]
         pmid: "17056706"
         verified: false
         uniprot_checked: true
+      # region 1-382 is the whole cut record; positions on the full protein: 42-423 (first A domain, PF00501, +/-20)
       - accession: Q09MP4
         species: "Alternaria brassicicola"
         gene_name: "NPS6"
+        region: [1, 382]
         pmid: "17056706"
         verified: false
         uniprot_checked: true
@@ -605,24 +629,28 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "The UniProt gene name of Q4WF53 is NRPS4; sidD is a synonym. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 4 mutant; 4 of 4 references are fungal. Cut: Same PROPOSED rule as nrps_ferrichrome_type (adenylation domain, joint NRPS tree).. Tree placement needed: yes. Risks: All four references are Pezizomycotina. SidE (Q4WF61) is the closest known non-siderophore NRPS and is a decoy. Gene names: NRPS4 (Aspergillus fumigatus); NPS6 (Cochliobolus heterostrophus); NPS6 (Gibberella zeae); NPS6 (Alternaria brassicicola). A gene name is valid only with its organism."
+    lineage_note: "The UniProt gene name of Q4WF53 is NRPS4; sidD is a synonym. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 4 mutant; 4 of 4 references are fungal. Cut: Same PROPOSED rule as nrps_ferrichrome_type: first A domain (PF00501) plus 20 residues each side; every reference has one A domain at the gathering threshold. Full length in refs/siderophore_iron/full_length/. Joint NRPS tree.. Tree placement needed: yes. Risks: All four references are Pezizomycotina. SidE (Q4WF61) is the closest known non-siderophore NRPS and is a decoy. Gene names: NRPS4 (Aspergillus fumigatus); NPS6 (Cochliobolus heterostrophus); NPS6 (Gibberella zeae); NPS6 (Alternaria brassicicola). A gene name is valid only with its organism."
 
   - id: nrps_coprinoferrin_type
     name: "one-module siderophore NRPS of Agaricomycetes (Cpf1 of Coprinopsis cinerea, NPS2 of Ceriporiopsis subvermispora)"
     ec: "6.3.2.-"
     route: hydroxamate_basidiomycete
     refs:
+      # region 1-402 is the whole cut record; positions on the full protein: 217-618 (first A domain, PF00501, +/-20)
       - accession: A8NF97
         species: "Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)"
         gene_name: "cpf1"
+        region: [1, 402]
         pmid: "31496254"
         verified: false
         uniprot_checked: true
+      # region 1-379 is the whole cut record; positions on the full protein: 262-640 (first A domain, PF00501, +/-20)
       - accession: A0A248AFK6
         species: "Ceriporiopsis subvermispora (strain B)"
         gene_name: "NPS2"
+        region: [1, 379]
         pmid: "28842536"
-        verified: true
+        verified: false
         uniprot_checked: true
     decoys:
       - accession: Q4WF61
@@ -667,7 +695,7 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "Type VI siderophore synthetase family; reported as widespread in basidiomycetes (PMID 28842536, abstract read). Evidence (UniProt evidence codes of the 2 references; no abstract read unless a PMID is named here): 1 function_exp, 1 mutant; 2 of 2 references are fungal. Cut: Same PROPOSED rule (adenylation domain, joint NRPS tree). Both references have one adenylation Region feature in UniProt (237-646 and 275-670).. Tree placement needed: yes. Risks: Two references, both Agaricomycetes. Gene names: cpf1 (Coprinopsis cinerea); NPS2 (Ceriporiopsis subvermispora). A gene name is valid only with its organism."
+    lineage_note: "Type VI siderophore synthetase family; reported as widespread in basidiomycetes (PMID 28842536, abstract read). Evidence (UniProt evidence codes of the 2 references; no abstract read unless a PMID is named here): 1 function_exp, 1 mutant; 2 of 2 references are fungal. Cut: Same PROPOSED rule: first A domain (PF00501) plus 20 residues each side; both references have one A domain at the gathering threshold (237-598 and 282-620; the UniProt Region features are 237-646 and 275-670). Full length in refs/siderophore_iron/full_length/. Joint NRPS tree.. Tree placement needed: yes. Risks: Two references, both Agaricomycetes. Gene names: cpf1 (Coprinopsis cinerea); NPS2 (Ceriporiopsis subvermispora). A gene name is valid only with its organism."
 
   - id: nis_rhizoferrin_synthetase
     name: "NRPS-independent siderophore synthetase for rhizoferrin (Rfs of Rhizopus delemar)"

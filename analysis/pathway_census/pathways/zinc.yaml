@@ -169,8 +169,8 @@ steps:
       - accession: P87020
         species: "Candida albicans (strain SC5314 / ATCC MYA-2876)"
         gene_name: "PRA1"
-        pmid: "22761575"
-        verified: true
+        pmid: "9440517"
+        verified: false
         uniprot_checked: true
       - accession: P79017
         species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"

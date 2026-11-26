@@ -118,6 +118,15 @@ def record(acc, expected):
                 level=level, pmid=pmid, reviewed=reviewed, src=src, got=got, seq=seq, hdr=hdr, length=len(seq), j=j)
 
 
+def load_a_domain_cuts():
+    """{(step, accession): (cut_from, cut_to)} from refs/metal_topic/nrps_a_domains.tsv (nrps_a_domains.py), first A domain."""
+    p = TOPIC / "nrps_a_domains.tsv"
+    if not p.exists():
+        return {}
+    return {(r["step_id"], r["accession"]): (int(r["cut_from"]), int(r["cut_to"]))
+            for r in csv.DictReader(open(p), delimiter="\t") if r["is_cut_domain"] == "true"}
+
+
 def fa(r):
     s = r["seq"]
     return f">{r['acc']} {r['hdr'][1:]}\n" + "\n".join(s[i:i + 60] for i in range(0, len(s), 60)) + "\n"
@@ -142,6 +151,7 @@ def main():
         print("PMIDs cited by UniProt and not returned by PubMed esummary:", missing)
     TOPIC.mkdir(parents=True, exist_ok=True)
     step_rows, nrps_rows = [], []
+    cuts = load_a_domain_cuts()
     today = date.today().isoformat()
     for pw in plan.PATHWAYS:
         pid = pw["id"]
@@ -231,7 +241,17 @@ def main():
             doms = sorted(shared) or sorted({p for r in refs for p in r["pfam"]})
             ecs = Counter(e for r in refs for e in r["ecs"])
             ec = ecs.most_common(1)[0][0] if ecs else None
-            (rdir / f"{sid}.faa").write_text("".join(fa(r) for r in refs))
+            cutof = {r["acc"]: cuts[(sid, r["acc"])] for r in refs if (sid, r["acc"]) in cuts}
+            assert not cutof or len(cutof) == len(refs), (sid, "A-domain cut for some references only")
+            if cutof:  # NRPS step: the step FASTA holds the first A domain, the full sequences go to full_length/
+                (rdir / "full_length").mkdir(exist_ok=True)
+                (rdir / "full_length" / f"{sid}.faa").write_text("".join(fa(r) for r in refs))
+                refs_fa = [dict(r, seq=r["seq"][cutof[r["acc"]][0] - 1:cutof[r["acc"]][1]],
+                                hdr=f">region={cutof[r['acc']][0]}-{cutof[r['acc']][1]} " + r["hdr"][1:])
+                           for r in refs]
+            else:
+                refs_fa = refs
+            (rdir / f"{sid}.faa").write_text("".join(fa(r) for r in refs_fa))
             if decs:
                 (rdir / "decoys" / f"{sid}.faa").write_text("".join(fa(d) for d, _ in decs))
             y += [f"  - id: {sid}", f"    name: {q(st['name'])}", f"    ec: {q(ec) if ec else 'null'}", f"    route: {route_of[sid]}", "    refs:"]
@@ -255,10 +275,15 @@ def main():
                            "no experimental evidence code on function, catalytic activity or disruption phenotype (annotation only)" if r["level"] == "annotation_only"
                            else "the PMID of the evidence was not returned by PubMed")
                     unv.append((sid, r, why))
-                y += [f"      - accession: {r['acc']}", f"        species: {q(r['species'])}", f"        gene_name: {q(r['gene'])}",
-                      f"        pmid: {q(pm) if pm else 'null'}", f"        verified: {'true' if read else 'false'}",
+                cr = cutof.get(r["acc"])
+                if cr:
+                    y.append(f"      # region 1-{cr[1] - cr[0] + 1} is the whole cut record; positions on the full protein: {cr[0]}-{cr[1]} (first A domain, PF00501, +/-20)")
+                y += [f"      - accession: {r['acc']}", f"        species: {q(r['species'])}", f"        gene_name: {q(r['gene'])}"]
+                if cr:
+                    y.append(f"        region: [1, {cr[1] - cr[0] + 1}]")
+                y += [f"        pmid: {q(pm) if pm else 'null'}", f"        verified: {'true' if read else 'false'}",
                       f"        uniprot_checked: {'true' if ok else 'false'}"]
-                prov.append(dict(step_id=sid, accession=r["acc"], species=r["species"], gene_name=r["gene"], region="", pmid=pm or "",
+                prov.append(dict(step_id=sid, accession=r["acc"], species=r["species"], gene_name=r["gene"], region=f"{cr[0]}-{cr[1]}" if cr else "", pmid=pm or "",
                                  source_database=r["src"] + ("; PubMed (abstract read; PMID cited by the entry)" if read else
                                                              "; PubMed esummary (PMID cited by the entry with ECO:0000269)" if pm else ""),
                                  retrieved_on=r["got"], verified=str(bool(read)).lower(), uniprot_checked=str(ok).lower(), reviewed=str(r["reviewed"]).lower(),
@@ -343,7 +368,7 @@ def main():
         extra += ["", "## Not verified for every row of this pathway", "",
                   "- No abstract was read to set a `uniprot_checked` flag. It rests on the evidence codes of the UniProt record and on the existence of the PMID in PubMed.",
                   "- No quote, reaction or compound table exists (`kb/` has no folder for this pathway).",
-                  "- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. No HMM was built and no search was run.",
+                  "- `copy_expect`, `role`, the cut rule and the placement rule of each step are PROPOSED. Step HMMs and step 2 scores were made 2026-11-26 (results/, git-ignored); no genome search was run.",
                   "- The open decisions are in `docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md`.", ""]
         (rdir / "UNVERIFIED.md").write_text(listing + "\n".join(extra))
         print(pid, "steps", len(pw["steps"]) - len(scan), "refs", len(prov), "decoys", len(dprov))
