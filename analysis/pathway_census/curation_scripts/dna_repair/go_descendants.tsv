@@ -1,0 +1,435 @@
+root_id	go_id	name
+GO:0006281	GO:0006281	DNA repair
+GO:0006281	GO:0000012	single strand break repair
+GO:0006281	GO:0000706	meiotic DNA double-strand break processing
+GO:0006281	GO:0000707	meiotic DNA recombinase assembly
+GO:0006281	GO:0000710	meiotic mismatch repair
+GO:0006281	GO:0000711	meiotic DNA repair synthesis
+GO:0006281	GO:0000715	nucleotide-excision repair, DNA damage recognition
+GO:0006281	GO:0000716	transcription-coupled nucleotide-excision repair, DNA damage recognition
+GO:0006281	GO:0000719	photoreactive repair
+GO:0006281	GO:0000720	pyrimidine dimer repair by nucleotide-excision repair
+GO:0006281	GO:0000724	double-strand break repair via homologous recombination
+GO:0006281	GO:0000725	recombinational repair
+GO:0006281	GO:0000727	double-strand break repair via break-induced replication
+GO:0006281	GO:0000729	DNA double-strand break processing
+GO:0006281	GO:0000730	DNA recombinase assembly
+GO:0006281	GO:0000731	DNA synthesis involved in DNA repair
+GO:0006281	GO:0000736	double-strand break repair via single-strand annealing, removal of nonhomologous ends
+GO:0006281	GO:0006281	DNA repair
+GO:0006281	GO:0006283	transcription-coupled nucleotide-excision repair
+GO:0006281	GO:0006284	base-excision repair
+GO:0006281	GO:0006285	base-excision repair, AP site formation
+GO:0006281	GO:0006289	nucleotide-excision repair
+GO:0006281	GO:0006290	pyrimidine dimer repair
+GO:0006281	GO:0006293	nucleotide-excision repair, preincision complex stabilization
+GO:0006281	GO:0006294	nucleotide-excision repair, preincision complex assembly
+GO:0006281	GO:0006297	nucleotide-excision repair, DNA gap filling
+GO:0006281	GO:0006298	mismatch repair
+GO:0006281	GO:0006302	double-strand break repair
+GO:0006281	GO:0006303	double-strand break repair via nonhomologous end joining
+GO:0006281	GO:0006307	DNA alkylation repair
+GO:0006281	GO:0007146	meiotic recombination nodule assembly
+GO:0006281	GO:0010213	non-photoreactive DNA repair
+GO:0006281	GO:0010705	meiotic DNA double-strand break processing involved in reciprocal meiotic recombination
+GO:0006281	GO:0010709	heteroduplex formation involved in double-strand break repair via synthesis-dependent strand annealing
+GO:0006281	GO:0010772	meiotic DNA recombinase assembly involved in reciprocal meiotic recombination
+GO:0006281	GO:0010777	meiotic mismatch repair involved in reciprocal meiotic recombination
+GO:0006281	GO:0010778	meiotic DNA repair synthesis involved in reciprocal meiotic recombination
+GO:0006281	GO:0010791	DNA double-strand break processing involved in repair via synthesis-dependent strand annealing
+GO:0006281	GO:0010792	DNA double-strand break processing involved in repair via single-strand annealing
+GO:0006281	GO:0036297	interstrand cross-link repair
+GO:0006281	GO:0036298	recombinational interstrand cross-link repair
+GO:0006281	GO:0036299	non-recombinational interstrand cross-link repair
+GO:0006281	GO:0042139	early meiotic recombination nodule assembly
+GO:0006281	GO:0042140	late meiotic recombination nodule assembly
+GO:0006281	GO:0043150	DNA synthesis involved in double-strand break repair via homologous recombination
+GO:0006281	GO:0043504	mitochondrial DNA repair
+GO:0006281	GO:0045002	double-strand break repair via single-strand annealing
+GO:0006281	GO:0045003	double-strand break repair via synthesis-dependent strand annealing
+GO:0006281	GO:0045004	DNA replication proofreading
+GO:0006281	GO:0045007	depurination
+GO:0006281	GO:0045008	depyrimidination
+GO:0006281	GO:0046787	viral DNA repair
+GO:0006281	GO:0061674	gap filling involved in double-strand break repair via nonhomologous end joining
+GO:0006281	GO:0070716	mismatch repair involved in maintenance of fidelity involved in DNA-dependent DNA replication
+GO:0006281	GO:0070911	global genome nucleotide-excision repair
+GO:0006281	GO:0070914	UV-damage excision repair
+GO:0006281	GO:0097510	base-excision repair, AP site formation via deaminated base removal
+GO:0006281	GO:0097551	mitochondrial double-strand break repair
+GO:0006281	GO:0097552	mitochondrial double-strand break repair via homologous recombination
+GO:0006281	GO:0097680	double-strand break repair via classical nonhomologous end joining
+GO:0006281	GO:0097681	double-strand break repair via alternative nonhomologous end joining
+GO:0006281	GO:0097698	telomere maintenance via base-excision repair
+GO:0006281	GO:0106044	guanine deglycation
+GO:0006281	GO:0106046	guanine deglycation, glyoxal removal
+GO:0006281	GO:0106300	protein-DNA covalent cross-linking repair
+GO:0006281	GO:0106400	double-strand break repair via transcription-associated homologous recombination
+GO:0006281	GO:0141168	chromosomal 5-methylcytosine DNA demethylation, oxidative deamination pathway
+GO:0006281	GO:1901255	nucleotide-excision repair involved in interstrand cross-link repair
+GO:0006281	GO:1902346	meiotic strand displacement involved in double-strand break repair via SDSA
+GO:0006281	GO:1903823	telomere single strand break repair
+GO:0006281	GO:1904161	DNA synthesis involved in UV-damage excision repair
+GO:0006281	GO:1990396	single-strand break repair via homologous recombination
+GO:0006281	GO:1990414	replication-born double-strand break repair via sister chromatid exchange
+GO:0006281	GO:1990516	ribonucleotide excision repair
+GO:0006281	GO:1990918	double-strand break repair involved in meiotic recombination
+GO:0006281	GO:7770137	short-patch base-excision repair
+GO:0006281	GO:7770138	long-patch base-excision repair
+GO:0006974	GO:0006974	DNA damage response
+GO:0006974	GO:0000012	single strand break repair
+GO:0006974	GO:0000077	DNA damage checkpoint signaling
+GO:0006974	GO:0000706	meiotic DNA double-strand break processing
+GO:0006974	GO:0000707	meiotic DNA recombinase assembly
+GO:0006974	GO:0000710	meiotic mismatch repair
+GO:0006974	GO:0000711	meiotic DNA repair synthesis
+GO:0006974	GO:0000715	nucleotide-excision repair, DNA damage recognition
+GO:0006974	GO:0000716	transcription-coupled nucleotide-excision repair, DNA damage recognition
+GO:0006974	GO:0000719	photoreactive repair
+GO:0006974	GO:0000720	pyrimidine dimer repair by nucleotide-excision repair
+GO:0006974	GO:0000724	double-strand break repair via homologous recombination
+GO:0006974	GO:0000725	recombinational repair
+GO:0006974	GO:0000727	double-strand break repair via break-induced replication
+GO:0006974	GO:0000729	DNA double-strand break processing
+GO:0006974	GO:0000730	DNA recombinase assembly
+GO:0006974	GO:0000731	DNA synthesis involved in DNA repair
+GO:0006974	GO:0000736	double-strand break repair via single-strand annealing, removal of nonhomologous ends
+GO:0006974	GO:0006281	DNA repair
+GO:0006974	GO:0006283	transcription-coupled nucleotide-excision repair
+GO:0006974	GO:0006284	base-excision repair
+GO:0006974	GO:0006285	base-excision repair, AP site formation
+GO:0006974	GO:0006289	nucleotide-excision repair
+GO:0006974	GO:0006290	pyrimidine dimer repair
+GO:0006974	GO:0006293	nucleotide-excision repair, preincision complex stabilization
+GO:0006974	GO:0006294	nucleotide-excision repair, preincision complex assembly
+GO:0006974	GO:0006297	nucleotide-excision repair, DNA gap filling
+GO:0006974	GO:0006298	mismatch repair
+GO:0006974	GO:0006301	DNA damage tolerance
+GO:0006974	GO:0006302	double-strand break repair
+GO:0006974	GO:0006303	double-strand break repair via nonhomologous end joining
+GO:0006974	GO:0006307	DNA alkylation repair
+GO:0006974	GO:0006974	DNA damage response
+GO:0006974	GO:0007095	mitotic G2 DNA damage checkpoint signaling
+GO:0006974	GO:0007146	meiotic recombination nodule assembly
+GO:0006974	GO:0008630	intrinsic apoptotic signaling pathway in response to DNA damage
+GO:0006974	GO:0009432	SOS response
+GO:0006974	GO:0010213	non-photoreactive DNA repair
+GO:0006974	GO:0010705	meiotic DNA double-strand break processing involved in reciprocal meiotic recombination
+GO:0006974	GO:0010709	heteroduplex formation involved in double-strand break repair via synthesis-dependent strand annealing
+GO:0006974	GO:0010772	meiotic DNA recombinase assembly involved in reciprocal meiotic recombination
+GO:0006974	GO:0010777	meiotic mismatch repair involved in reciprocal meiotic recombination
+GO:0006974	GO:0010778	meiotic DNA repair synthesis involved in reciprocal meiotic recombination
+GO:0006974	GO:0010791	DNA double-strand break processing involved in repair via synthesis-dependent strand annealing
+GO:0006974	GO:0010792	DNA double-strand break processing involved in repair via single-strand annealing
+GO:0006974	GO:0019985	translesion synthesis
+GO:0006974	GO:0030330	DNA damage response, signal transduction by p53 class mediator
+GO:0006974	GO:0031571	mitotic G1 DNA damage checkpoint signaling
+GO:0006974	GO:0031573	mitotic intra-S DNA damage checkpoint signaling
+GO:0006974	GO:0031848	protection from non-homologous end joining at telomere
+GO:0006974	GO:0036297	interstrand cross-link repair
+GO:0006974	GO:0036298	recombinational interstrand cross-link repair
+GO:0006974	GO:0036299	non-recombinational interstrand cross-link repair
+GO:0006974	GO:0042139	early meiotic recombination nodule assembly
+GO:0006974	GO:0042140	late meiotic recombination nodule assembly
+GO:0006974	GO:0042275	error-free postreplication DNA repair
+GO:0006974	GO:0042276	error-prone translesion synthesis
+GO:0006974	GO:0042770	signal transduction in response to DNA damage
+GO:0006974	GO:0042771	intrinsic apoptotic signaling pathway in response to DNA damage by p53 class mediator
+GO:0006974	GO:0042772	DNA damage response, signal transduction resulting in transcription
+GO:0006974	GO:0043150	DNA synthesis involved in double-strand break repair via homologous recombination
+GO:0006974	GO:0043247	telomere maintenance in response to DNA damage
+GO:0006974	GO:0043504	mitochondrial DNA repair
+GO:0006974	GO:0044773	mitotic DNA damage checkpoint signaling
+GO:0006974	GO:0045002	double-strand break repair via single-strand annealing
+GO:0006974	GO:0045003	double-strand break repair via synthesis-dependent strand annealing
+GO:0006974	GO:0045004	DNA replication proofreading
+GO:0006974	GO:0045007	depurination
+GO:0006974	GO:0045008	depyrimidination
+GO:0006974	GO:0046787	viral DNA repair
+GO:0006974	GO:0061674	gap filling involved in double-strand break repair via nonhomologous end joining
+GO:0006974	GO:0070716	mismatch repair involved in maintenance of fidelity involved in DNA-dependent DNA replication
+GO:0006974	GO:0070911	global genome nucleotide-excision repair
+GO:0006974	GO:0070914	UV-damage excision repair
+GO:0006974	GO:0070987	error-free translesion synthesis
+GO:0006974	GO:0097510	base-excision repair, AP site formation via deaminated base removal
+GO:0006974	GO:0097551	mitochondrial double-strand break repair
+GO:0006974	GO:0097552	mitochondrial double-strand break repair via homologous recombination
+GO:0006974	GO:0097680	double-strand break repair via classical nonhomologous end joining
+GO:0006974	GO:0097681	double-strand break repair via alternative nonhomologous end joining
+GO:0006974	GO:0097698	telomere maintenance via base-excision repair
+GO:0006974	GO:0106044	guanine deglycation
+GO:0006974	GO:0106046	guanine deglycation, glyoxal removal
+GO:0006974	GO:0106300	protein-DNA covalent cross-linking repair
+GO:0006974	GO:0106400	double-strand break repair via transcription-associated homologous recombination
+GO:0006974	GO:0140861	DNA repair-dependent chromatin remodeling
+GO:0006974	GO:0141112	broken chromosome clustering
+GO:0006974	GO:0141168	chromosomal 5-methylcytosine DNA demethylation, oxidative deamination pathway
+GO:0006974	GO:1901255	nucleotide-excision repair involved in interstrand cross-link repair
+GO:0006974	GO:1902346	meiotic strand displacement involved in double-strand break repair via SDSA
+GO:0006974	GO:1903823	telomere single strand break repair
+GO:0006974	GO:1904161	DNA synthesis involved in UV-damage excision repair
+GO:0006974	GO:1990396	single-strand break repair via homologous recombination
+GO:0006974	GO:1990414	replication-born double-strand break repair via sister chromatid exchange
+GO:0006974	GO:1990516	ribonucleotide excision repair
+GO:0006974	GO:1990918	double-strand break repair involved in meiotic recombination
+GO:0006974	GO:7770137	short-patch base-excision repair
+GO:0006974	GO:7770138	long-patch base-excision repair
+GO:0019985	GO:0019985	translesion synthesis
+GO:0019985	GO:0019985	translesion synthesis
+GO:0019985	GO:0042276	error-prone translesion synthesis
+GO:0019985	GO:0070987	error-free translesion synthesis
+GO:0006301	GO:0006301	DNA damage tolerance
+GO:0006301	GO:0006301	DNA damage tolerance
+GO:0006301	GO:0019985	translesion synthesis
+GO:0006301	GO:0042275	error-free postreplication DNA repair
+GO:0006301	GO:0042276	error-prone translesion synthesis
+GO:0006301	GO:0070987	error-free translesion synthesis
+GO:0006301	GO:1990396	single-strand break repair via homologous recombination
+GO:0031570	GO:0031570	DNA integrity checkpoint signaling
+GO:0031570	GO:0000076	DNA replication checkpoint signaling
+GO:0031570	GO:0000077	DNA damage checkpoint signaling
+GO:0031570	GO:0007095	mitotic G2 DNA damage checkpoint signaling
+GO:0031570	GO:0031570	DNA integrity checkpoint signaling
+GO:0031570	GO:0031571	mitotic G1 DNA damage checkpoint signaling
+GO:0031570	GO:0031573	mitotic intra-S DNA damage checkpoint signaling
+GO:0031570	GO:0033314	mitotic DNA replication checkpoint signaling
+GO:0031570	GO:0033315	meiotic G2/MI DNA replication checkpoint signaling
+GO:0031570	GO:0044773	mitotic DNA damage checkpoint signaling
+GO:0031570	GO:0044774	mitotic DNA integrity checkpoint signaling
+GO:0031570	GO:0044778	meiotic DNA integrity checkpoint signaling
+GO:0034644	GO:0034644	cellular response to UV
+GO:0034644	GO:0007604	phototransduction, UV
+GO:0034644	GO:0034644	cellular response to UV
+GO:0034644	GO:0070914	UV-damage excision repair
+GO:0034644	GO:0071492	cellular response to UV-A
+GO:0034644	GO:0071493	cellular response to UV-B
+GO:0034644	GO:0071494	cellular response to UV-C
+GO:0034644	GO:1902629	regulation of mRNA stability involved in cellular response to UV
+GO:0034644	GO:1904161	DNA synthesis involved in UV-damage excision repair
+GO:0034644	GO:1904803	regulation of translation involved in cellular response to UV
+GO:0006310	GO:0006310	DNA recombination
+GO:0006310	GO:0000150	DNA strand exchange activity
+GO:0006310	GO:0000707	meiotic DNA recombinase assembly
+GO:0006310	GO:0000708	meiotic strand invasion
+GO:0006310	GO:0000709	meiotic joint molecule formation
+GO:0006310	GO:0000712	resolution of meiotic recombination intermediates
+GO:0006310	GO:0000713	meiotic heteroduplex formation
+GO:0006310	GO:0000714	meiotic strand displacement
+GO:0006310	GO:0000722	telomere maintenance via recombination
+GO:0006310	GO:0000724	double-strand break repair via homologous recombination
+GO:0006310	GO:0000725	recombinational repair
+GO:0006310	GO:0000727	double-strand break repair via break-induced replication
+GO:0006310	GO:0000730	DNA recombinase assembly
+GO:0006310	GO:0000732	DNA strand displacement
+GO:0006310	GO:0002204	somatic recombination of immunoglobulin genes involved in immune response
+GO:0006310	GO:0002206	gene conversion of immunoglobulin genes
+GO:0006310	GO:0002345	peripheral B cell receptor editing
+GO:0006310	GO:0002452	B cell receptor editing
+GO:0006310	GO:0002511	central B cell receptor editing
+GO:0006310	GO:0002562	somatic diversification of immune receptors via germline recombination within a single locus
+GO:0006310	GO:0002565	somatic diversification of immune receptors via gene conversion
+GO:0006310	GO:0002570	somatic diversification of immunoglobulin genes by N region addition
+GO:0006310	GO:0002571	somatic diversification of T cell receptor genes by N region addition
+GO:0006310	GO:0002681	somatic recombination of T cell receptor gene segments
+GO:0006310	GO:0006310	DNA recombination
+GO:0006310	GO:0006311	meiotic gene conversion
+GO:0006310	GO:0006312	mitotic recombination
+GO:0006310	GO:0006313	DNA transposition
+GO:0006310	GO:0006314	intron homing
+GO:0006310	GO:0006315	homing of group II introns
+GO:0006310	GO:0006316	movement of group I intron
+GO:0006310	GO:0007131	reciprocal meiotic recombination
+GO:0006310	GO:0007146	meiotic recombination nodule assembly
+GO:0006310	GO:0007534	gene conversion at mating-type locus
+GO:0006310	GO:0010705	meiotic DNA double-strand break processing involved in reciprocal meiotic recombination
+GO:0006310	GO:0010709	heteroduplex formation involved in double-strand break repair via synthesis-dependent strand annealing
+GO:0006310	GO:0010772	meiotic DNA recombinase assembly involved in reciprocal meiotic recombination
+GO:0006310	GO:0010774	meiotic strand invasion involved in reciprocal meiotic recombination
+GO:0006310	GO:0010777	meiotic mismatch repair involved in reciprocal meiotic recombination
+GO:0006310	GO:0010778	meiotic DNA repair synthesis involved in reciprocal meiotic recombination
+GO:0006310	GO:0010780	meiotic DNA double-strand break formation involved in reciprocal meiotic recombination
+GO:0006310	GO:0010791	DNA double-strand break processing involved in repair via synthesis-dependent strand annealing
+GO:0006310	GO:0016444	somatic cell DNA recombination
+GO:0006310	GO:0016447	somatic recombination of immunoglobulin gene segments
+GO:0006310	GO:0033151	V(D)J recombination
+GO:0006310	GO:0033152	immunoglobulin V(D)J recombination
+GO:0006310	GO:0033153	T cell receptor V(D)J recombination
+GO:0006310	GO:0035708	interleukin-4-dependent isotype switching to IgE isotypes
+GO:0006310	GO:0035822	gene conversion
+GO:0006310	GO:0035823	short tract gene conversion
+GO:0006310	GO:0035824	long tract gene conversion
+GO:0006310	GO:0035825	homologous recombination
+GO:0006310	GO:0036298	recombinational interstrand cross-link repair
+GO:0006310	GO:0042139	early meiotic recombination nodule assembly
+GO:0006310	GO:0042140	late meiotic recombination nodule assembly
+GO:0006310	GO:0042148	DNA strand invasion
+GO:0006310	GO:0042150	plasmid recombination
+GO:0006310	GO:0042152	RNA-mediated DNA recombination
+GO:0006310	GO:0043150	DNA synthesis involved in double-strand break repair via homologous recombination
+GO:0006310	GO:0045003	double-strand break repair via synthesis-dependent strand annealing
+GO:0006310	GO:0045190	isotype switching
+GO:0006310	GO:0045458	recombination within rDNA repeats
+GO:0006310	GO:0048289	isotype switching to IgE isotypes
+GO:0006310	GO:0048290	isotype switching to IgA isotypes
+GO:0006310	GO:0048291	isotype switching to IgG isotypes
+GO:0006310	GO:0048292	isotype switching to IgD isotypes
+GO:0006310	GO:0051026	chiasma assembly
+GO:0006310	GO:0061819	telomeric DNA-containing double minutes formation
+GO:0006310	GO:0062209	spatial regulation of meiotic DNA double-strand break formation involved in reciprocal meiotic recombination
+GO:0006310	GO:0071139	resolution of DNA recombination intermediates
+GO:0006310	GO:0071140	resolution of mitotic recombination intermediates
+GO:0006310	GO:0071707	immunoglobulin heavy chain V-D-J recombination
+GO:0006310	GO:0071708	immunoglobulin light chain V-J recombination
+GO:0006310	GO:0097552	mitochondrial double-strand break repair via homologous recombination
+GO:0006310	GO:0098038	non-replicative DNA transposition
+GO:0006310	GO:0098039	replicative DNA transposition
+GO:0006310	GO:0106400	double-strand break repair via transcription-associated homologous recombination
+GO:0006310	GO:0140527	reciprocal homologous recombination
+GO:0006310	GO:1902346	meiotic strand displacement involved in double-strand break repair via SDSA
+GO:0006310	GO:1905261	regulation of meiotic DNA double-strand break formation involved in reciprocal meiotic recombination
+GO:0006310	GO:1905262	negative regulation of meiotic DNA double-strand break formation involved in reciprocal meiotic recombination
+GO:0006310	GO:1905263	positive regulation of meiotic DNA double-strand break formation involved in reciprocal meiotic recombination
+GO:0006310	GO:1905951	mitochondrion DNA recombination
+GO:0006310	GO:1990067	intrachromosomal DNA recombination
+GO:0006310	GO:1990396	single-strand break repair via homologous recombination
+GO:0006310	GO:1990414	replication-born double-strand break repair via sister chromatid exchange
+GO:0006310	GO:1990918	double-strand break repair involved in meiotic recombination
+GO:0003684	GO:0003684	damaged DNA binding
+GO:0003684	GO:0003684	damaged DNA binding
+GO:0003684	GO:0032131	alkylated DNA binding
+GO:0003684	GO:0032132	O6-alkylguanine-DNA binding
+GO:0003684	GO:0032356	oxidized DNA binding
+GO:0003684	GO:0032357	oxidized purine DNA binding
+GO:0003684	GO:0032358	oxidized pyrimidine DNA binding
+GO:0003684	GO:0140431	DNA-(abasic site) binding
+GO:0003684	GO:1905773	8-hydroxy-2'-deoxyguanosine DNA binding
+GO:0003684	GO:1990165	single-strand break-containing DNA binding
+GO:0140612	GO:0140612	DNA damage sensor activity
+GO:0140612	GO:0140612	DNA damage sensor activity
+GO:0140612	GO:0140664	ATP-dependent DNA damage sensor activity
+GO:0030983	GO:0030983	mismatched DNA binding
+GO:0030983	GO:0000404	heteroduplex DNA loop binding
+GO:0030983	GO:0030983	mismatched DNA binding
+GO:0030983	GO:0032135	DNA insertion or deletion binding
+GO:0030983	GO:0032136	adenine/cytosine mispair binding
+GO:0030983	GO:0032137	guanine/thymine mispair binding
+GO:0030983	GO:0032138	single base insertion or deletion binding
+GO:0030983	GO:0032139	dinucleotide insertion or deletion binding
+GO:0030983	GO:0032140	single adenine insertion binding
+GO:0030983	GO:0032141	single cytosine insertion binding
+GO:0030983	GO:0032142	single guanine insertion binding
+GO:0030983	GO:0032143	single thymine insertion binding
+GO:0030983	GO:0032181	dinucleotide repeat insertion binding
+GO:0030983	GO:0035484	adenine/adenine mispair binding
+GO:0030983	GO:0035485	adenine/guanine mispair binding
+GO:0030983	GO:0035486	cytosine/cytosine mispair binding
+GO:0030983	GO:0035487	thymine/thymine mispair binding
+GO:0030983	GO:0035488	cytosine/thymine mispair binding
+GO:0030983	GO:0035489	guanine/guanine mispair binding
+GO:0019104	GO:0019104	DNA N-glycosylase activity
+GO:0019104	GO:0000700	mismatch base pair DNA N-glycosylase activity
+GO:0019104	GO:0000701	purine-specific mismatch base pair DNA N-glycosylase activity
+GO:0019104	GO:0000702	oxidized base lesion DNA N-glycosylase activity
+GO:0019104	GO:0000703	oxidized pyrimidine nucleobase lesion DNA N-glycosylase activity
+GO:0019104	GO:0000704	pyrimidine dimer DNA N-glycosylase activity
+GO:0019104	GO:0003905	alkylbase DNA N-glycosylase activity
+GO:0019104	GO:0004844	uracil DNA N-glycosylase activity
+GO:0019104	GO:0008263	pyrimidine-specific mismatch base pair DNA N-glycosylase activity
+GO:0019104	GO:0008534	oxidized purine nucleobase lesion DNA N-glycosylase activity
+GO:0019104	GO:0008725	DNA-3-methyladenine glycosylase activity
+GO:0019104	GO:0017065	single-strand selective uracil DNA N-glycosylase activity
+GO:0019104	GO:0019104	DNA N-glycosylase activity
+GO:0019104	GO:0034039	8-oxo-7,8-dihydroguanine DNA N-glycosylase activity
+GO:0019104	GO:0034042	5-formyluracil DNA N-glycosylase activity
+GO:0019104	GO:0034043	5-hydroxymethyluracil DNA N-glycosylase activity
+GO:0019104	GO:0043733	DNA-3-methylbase glycosylase activity
+GO:0019104	GO:0043739	G/U mismatch-specific uracil-DNA glycosylase activity
+GO:0019104	GO:0043916	DNA-7-methylguanine glycosylase activity
+GO:0019104	GO:0052820	DNA-1,N6-ethenoadenine N-glycosylase activity
+GO:0019104	GO:0097506	deaminated base DNA N-glycosylase activity
+GO:0019104	GO:0097507	hypoxanthine DNA N-glycosylase activity
+GO:0019104	GO:0097508	xanthine DNA N-glycosylase activity
+GO:0019104	GO:0097509	oxanine DNA N-glycosylase activity
+GO:0019104	GO:0141016	G/T mismatch-specific thymine-DNA glycosylase activity
+GO:0019104	GO:1990053	DNA-5-methylcytosine glycosylase activity
+GO:0003906	GO:0003906	DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0003906	GO:0003906	DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0003906	GO:0052720	class II DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0003906	GO:0140078	class I DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0003913	GO:0003913	DNA photolyase activity
+GO:0003913	GO:0003904	deoxyribodipyrimidine photo-lyase activity
+GO:0003913	GO:0003913	DNA photolyase activity
+GO:0003913	GO:0003914	DNA (6-4) photolyase activity
+GO:0003908	GO:0003908	methylated-DNA-[protein]-cysteine S-methyltransferase activity
+GO:0003908	GO:0003908	methylated-DNA-[protein]-cysteine S-methyltransferase activity
+GO:0003678	GO:0003678	DNA helicase activity
+GO:0003678	GO:0003678	DNA helicase activity
+GO:0003678	GO:0009378	four-way junction helicase activity
+GO:0003678	GO:0017116	single-stranded DNA helicase activity
+GO:0003678	GO:0036121	double-stranded DNA helicase activity
+GO:0003678	GO:0043138	3'-5' DNA helicase activity
+GO:0003678	GO:0043139	5'-3' DNA helicase activity
+GO:0003678	GO:0061749	forked DNA-dependent helicase activity
+GO:0003678	GO:1990518	single-stranded 3'-5' DNA helicase activity
+GO:0004536	GO:0004536	DNA nuclease activity
+GO:0004536	GO:0000014	single-stranded DNA endonuclease activity
+GO:0004536	GO:0003906	DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0004536	GO:0004520	DNA endonuclease activity
+GO:0004536	GO:0004529	DNA exonuclease activity
+GO:0004536	GO:0004530	deoxyribonuclease I activity
+GO:0004536	GO:0004531	deoxyribonuclease II activity
+GO:0004536	GO:0004536	DNA nuclease activity
+GO:0004536	GO:0008296	3'-5'-DNA exonuclease activity
+GO:0004536	GO:0008297	single-stranded DNA exodeoxyribonuclease activity
+GO:0004536	GO:0008309	double-stranded DNA exodeoxyribonuclease activity
+GO:0004536	GO:0008310	single-stranded DNA 3'-5' DNA exonuclease activity
+GO:0004536	GO:0008311	double-stranded DNA 3'-5' DNA exonuclease activity
+GO:0004536	GO:0008821	crossover junction DNA endonuclease activity
+GO:0004536	GO:0008833	deoxyribonuclease IV (phage-T4-induced) activity
+GO:0004536	GO:0008854	exodeoxyribonuclease V activity
+GO:0004536	GO:0008855	exodeoxyribonuclease VII activity
+GO:0004536	GO:0009035	type I site-specific deoxyribonuclease activity
+GO:0004536	GO:0009036	type II site-specific deoxyribonuclease activity
+GO:0004536	GO:0009381	excinuclease ABC activity
+GO:0004536	GO:0015666	restriction endodeoxyribonuclease activity
+GO:0004536	GO:0015668	type III site-specific deoxyribonuclease activity
+GO:0004536	GO:0016888	DNA endonuclease activity, producing 5'-phosphomonoesters
+GO:0004536	GO:0016889	DNA endonuclease activity, producing 3'-phosphomonoesters
+GO:0004536	GO:0016895	DNA exonuclease activity, producing 5'-phosphomonoesters
+GO:0004536	GO:0017108	5'-flap endonuclease activity
+GO:0004536	GO:0032067	type IV site-specific deoxyribonuclease activity
+GO:0004536	GO:0033891	CC-preferring endodeoxyribonuclease activity
+GO:0004536	GO:0033892	deoxyribonuclease (pyrimidine dimer) activity
+GO:0004536	GO:0035312	5'-3' DNA exonuclease activity
+GO:0004536	GO:0043737	deoxyribonuclease V activity
+GO:0004536	GO:0043765	T/G mismatch-specific endonuclease activity
+GO:0004536	GO:0044824	retroviral 3' processing activity
+GO:0004536	GO:0045145	single-stranded DNA 5'-3' DNA exonuclease activity
+GO:0004536	GO:0048256	flap endonuclease activity
+GO:0004536	GO:0048257	3'-flap endonuclease activity
+GO:0004536	GO:0051908	double-stranded DNA 5'-3' DNA exonuclease activity
+GO:0004536	GO:0052720	class II DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0004536	GO:0106332	ds/ssDNA junction-specific dsDNA endonuclease activity
+GO:0004536	GO:0140078	class I DNA-(apurinic or apyrimidinic site) endonuclease activity
+GO:0004536	GO:0170076	gap endonuclease activity
+GO:0004536	GO:1990238	double-stranded DNA endonuclease activity
+GO:0004536	GO:1990599	3' overhang single-stranded DNA endonuclease activity
+GO:0004536	GO:1990601	5' overhang single-stranded DNA endonuclease activity
+GO:0003909	GO:0003909	DNA ligase activity
+GO:0003909	GO:0003909	DNA ligase activity
+GO:0003909	GO:0003910	DNA ligase (ATP) activity
+GO:0003909	GO:0003911	DNA ligase (NAD+) activity
+GO:0003887	GO:0003887	DNA-directed DNA polymerase activity
+GO:0003887	GO:0003887	DNA-directed DNA polymerase activity
+GO:0003697	GO:0003697	single-stranded DNA binding
+GO:0003697	GO:0003697	single-stranded DNA binding
+GO:0003697	GO:0036310	ATP-dependent DNA/DNA annealing activity
+GO:0003697	GO:0043047	single-stranded telomeric DNA binding
+GO:0003697	GO:0061730	C-rich strand telomeric DNA binding
+GO:0003697	GO:0098505	G-rich strand telomeric DNA binding
+GO:0003697	GO:0098847	sequence-specific single stranded DNA binding
+GO:0003697	GO:1990814	DNA/DNA annealing activity
+GO:0003697	GO:1990829	C-rich single-stranded DNA binding
+GO:0003697	GO:1990955	G-rich single-stranded DNA binding
+GO:0003950	GO:0003950	NAD+ poly-ADP-ribosyltransferase activity
+GO:0003950	GO:0003950	NAD+ poly-ADP-ribosyltransferase activity
