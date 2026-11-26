@@ -23,8 +23,8 @@
 | msh1 | O13921 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11859360 |
 | mlh1 | P38920 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 2617054 |
 | mlh1 | Q9P7W6 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11859360 |
-| pms1 | P14242 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 2617054 |
-| pms1 | P54280 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 9258673 |
+| pms2 | P14242 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 2617054 |
+| pms2 | P54280 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 9258673 |
 | mlh2 | Q07980 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 10679328 |
 | mlh3 | Q12083 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 23316435 |
 | mlh3 | Q9UHC1 | Homo sapiens | 10615123 |
@@ -42,7 +42,7 @@ None.
 - msh3 (optional=true)
 - msh1 (optional=true)
 - mlh1 (optional=true)
-- pms1 (optional=true)
+- pms2 (optional=true)
 - mlh2 (optional=true)
 - mlh3 (optional=true)
 - exo1 (optional=true)

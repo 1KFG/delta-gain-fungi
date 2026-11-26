@@ -1,124 +1,124 @@
 pathway	step_id	kind	accession	verified	uniprot_checked	reviewed	fungal	evidence_level
-dna_repair_ber	ung1	ref	P12887	false	true	true	true	A
-dna_repair_ber	ung1	ref	O74834	false	true	true	true	A
-dna_repair_ber	ung1	decoy	O59825	false	true	true	true	
-dna_repair_ber	ung1	decoy	P0A9H1	false	true	true	false	
-dna_repair_ber	ung1	decoy	Q53HV7	false	true	true	false	
-dna_repair_ber	thp1	ref	O59825	false	true	true	true	A
-dna_repair_ber	thp1	ref	Q13569	false	true	true	false	A
-dna_repair_ber	thp1	decoy	P12887	false	true	true	true	
-dna_repair_ber	thp1	decoy	P12295	false	true	true	false	
+dna_repair_ber	ung	ref	P12887	false	true	true	true	A
+dna_repair_ber	ung	ref	O74834	false	true	true	true	A
+dna_repair_ber	ung	decoy	O59825	false	true	true	true	
+dna_repair_ber	ung	decoy	P0A9H1	false	true	true	false	
+dna_repair_ber	ung	decoy	Q53HV7	false	true	true	false	
+dna_repair_ber	tdg	ref	O59825	false	true	true	true	A
+dna_repair_ber	tdg	ref	Q13569	false	true	true	false	A
+dna_repair_ber	tdg	decoy	P12887	false	true	true	true	
+dna_repair_ber	tdg	decoy	P12295	false	true	true	false	
 dna_repair_ber	ogg1	ref	P53397	false	true	true	true	A
 dna_repair_ber	ogg1	ref	O15527	false	true	true	false	A
 dna_repair_ber	ogg1	decoy	P31378	false	true	true	true	
 dna_repair_ber	ogg1	decoy	P22134	false	true	true	true	
 dna_repair_ber	ogg1	decoy	P04395	false	true	true	false	
 dna_repair_ber	ogg1	decoy	Q09907	false	true	true	true	
-dna_repair_ber	nth	ref	P31378	false	true	true	true	A
-dna_repair_ber	nth	ref	Q08214	false	true	true	true	A
-dna_repair_ber	nth	ref	Q09907	false	true	true	true	A
-dna_repair_ber	nth	ref	C8VC05	false	false	true	true	C
-dna_repair_ber	nth	decoy	Q10159	false	true	true	true	
-dna_repair_ber	nth	decoy	P17802	false	true	true	false	
-dna_repair_ber	nth	decoy	P53397	false	true	true	true	
-dna_repair_ber	nth	decoy	P22134	false	true	true	true	
-dna_repair_ber	myh	ref	Q10159	false	true	true	true	A
-dna_repair_ber	myh	ref	Q9UIF7	false	true	true	false	B
-dna_repair_ber	myh	decoy	Q09907	false	true	true	true	
-dna_repair_ber	myh	decoy	P31378	false	true	true	true	
-dna_repair_ber	myh	decoy	P0AB83	false	true	true	false	
-dna_repair_ber	mag1	ref	P22134	false	true	true	true	A
-dna_repair_ber	mag1	ref	Q92383	false	true	true	true	A
-dna_repair_ber	mag1	ref	O94468	false	true	true	true	A
-dna_repair_ber	mag1	decoy	P53397	false	true	true	true	
-dna_repair_ber	mag1	decoy	P31378	false	true	true	true	
-dna_repair_ber	mag1	decoy	Q09907	false	true	true	true	
-dna_repair_ber	mag1	decoy	Q10159	false	true	true	true	
+dna_repair_ber	nthl1	ref	P31378	false	true	true	true	A
+dna_repair_ber	nthl1	ref	Q08214	false	true	true	true	A
+dna_repair_ber	nthl1	ref	Q09907	false	true	true	true	A
+dna_repair_ber	nthl1	ref	C8VC05	false	false	true	true	C
+dna_repair_ber	nthl1	decoy	Q10159	false	true	true	true	
+dna_repair_ber	nthl1	decoy	P17802	false	true	true	false	
+dna_repair_ber	nthl1	decoy	P53397	false	true	true	true	
+dna_repair_ber	nthl1	decoy	P22134	false	true	true	true	
+dna_repair_ber	mutyh	ref	Q10159	false	true	true	true	A
+dna_repair_ber	mutyh	ref	Q9UIF7	false	true	true	false	B
+dna_repair_ber	mutyh	decoy	Q09907	false	true	true	true	
+dna_repair_ber	mutyh	decoy	P31378	false	true	true	true	
+dna_repair_ber	mutyh	decoy	P0AB83	false	true	true	false	
+dna_repair_ber	alka	ref	P22134	false	true	true	true	A
+dna_repair_ber	alka	ref	Q92383	false	true	true	true	A
+dna_repair_ber	alka	ref	O94468	false	true	true	true	A
+dna_repair_ber	alka	decoy	P53397	false	true	true	true	
+dna_repair_ber	alka	decoy	P31378	false	true	true	true	
+dna_repair_ber	alka	decoy	Q09907	false	true	true	true	
+dna_repair_ber	alka	decoy	Q10159	false	true	true	true	
 dna_repair_ber	mpg	ref	P29372	false	false	true	false	C
 dna_repair_ber	mpg	ref	Q8SQI1	false	false	true	true	C
-dna_repair_ber	apn1	ref	P22936	false	true	true	true	A
-dna_repair_ber	apn1	ref	P50525	false	false	true	true	C
-dna_repair_ber	apn1	decoy	Q10988	false	true	true	true	
-dna_repair_ber	apn1	decoy	Q01408	false	true	true	true	
-dna_repair_ber	apn2	ref	P38207	false	true	true	true	A
-dna_repair_ber	apn2	ref	P87175	false	true	true	true	A
-dna_repair_ber	apn2	decoy	P27695	false	true	true	false	
-dna_repair_ber	apn2	decoy	P31384	false	true	true	true	
-dna_repair_ber	apn2	decoy	Q03264	false	true	true	true	
-dna_repair_ber	apn2	decoy	P50942	false	true	true	true	
+dna_repair_ber	endo4	ref	P22936	false	true	true	true	A
+dna_repair_ber	endo4	ref	P50525	false	false	true	true	C
+dna_repair_ber	endo4	decoy	Q10988	false	true	true	true	
+dna_repair_ber	endo4	decoy	Q01408	false	true	true	true	
+dna_repair_ber	apex2	ref	P38207	false	true	true	true	A
+dna_repair_ber	apex2	ref	P87175	false	true	true	true	A
+dna_repair_ber	apex2	decoy	P27695	false	true	true	false	
+dna_repair_ber	apex2	decoy	P31384	false	true	true	true	
+dna_repair_ber	apex2	decoy	Q03264	false	true	true	true	
+dna_repair_ber	apex2	decoy	P50942	false	true	true	true	
 dna_repair_ber	tdp1	ref	P38319	false	true	true	true	B
 dna_repair_ber	tdp1	ref	Q9NUW8	false	true	true	false	A
 dna_repair_ber	tdp1	decoy	P36126	false	true	true	true	
-dna_repair_ber	rad27	ref	P26793	false	true	true	true	A
-dna_repair_ber	rad27	ref	P39750	false	true	true	true	A
-dna_repair_ber	rad27	ref	A7UW97	false	false	true	true	C
-dna_repair_ber	rad27	ref	P0CS60	false	false	true	true	C
-dna_repair_ber	rad27	ref	Q4P1V1	false	false	true	true	C
-dna_repair_ber	rad27	decoy	P07276	false	true	true	true	
-dna_repair_ber	rad27	decoy	P39875	false	true	true	true	
-dna_repair_ber	rad27	decoy	P40028	false	true	true	true	
-dna_repair_ber	rad27	decoy	Q12086	false	true	true	true	
-dna_repair_ber	cdc9	ref	P04819	false	true	true	true	A
-dna_repair_ber	cdc9	ref	P12000	false	true	true	true	A
-dna_repair_ber	cdc9	decoy	Q08387	false	true	true	true	
-dna_repair_ber	cdc9	decoy	O74833	false	true	true	true	
-dna_repair_ber	cdc9	decoy	P49916	false	true	true	false	
-dna_repair_ber	cdc9	decoy	Q01159	false	true	true	true	
-dna_repair_ner	rad4	ref	P14736	false	true	true	true	A
-dna_repair_ner	rad4	ref	Q06665	false	true	true	true	B
-dna_repair_ner	rad4	ref	Q10445	false	true	true	true	B
-dna_repair_ner	rad4	ref	P87235	false	true	true	true	B
-dna_repair_ner	rad4	decoy	Q02890	false	true	true	true	
+dna_repair_ber	fen1	ref	P26793	false	true	true	true	A
+dna_repair_ber	fen1	ref	P39750	false	true	true	true	A
+dna_repair_ber	fen1	ref	A7UW97	false	false	true	true	C
+dna_repair_ber	fen1	ref	P0CS60	false	false	true	true	C
+dna_repair_ber	fen1	ref	Q4P1V1	false	false	true	true	C
+dna_repair_ber	fen1	decoy	P07276	false	true	true	true	
+dna_repair_ber	fen1	decoy	P39875	false	true	true	true	
+dna_repair_ber	fen1	decoy	P40028	false	true	true	true	
+dna_repair_ber	fen1	decoy	Q12086	false	true	true	true	
+dna_repair_ber	lig1	ref	P04819	false	true	true	true	A
+dna_repair_ber	lig1	ref	P12000	false	true	true	true	A
+dna_repair_ber	lig1	decoy	Q08387	false	true	true	true	
+dna_repair_ber	lig1	decoy	O74833	false	true	true	true	
+dna_repair_ber	lig1	decoy	P49916	false	true	true	false	
+dna_repair_ber	lig1	decoy	Q01159	false	true	true	true	
+dna_repair_ner	xpc	ref	P14736	false	true	true	true	A
+dna_repair_ner	xpc	ref	Q06665	false	true	true	true	B
+dna_repair_ner	xpc	ref	Q10445	false	true	true	true	B
+dna_repair_ner	xpc	ref	P87235	false	true	true	true	B
+dna_repair_ner	xpc	decoy	Q02890	false	true	true	true	
 dna_repair_ner	rad23	ref	P32628	false	true	true	true	A
 dna_repair_ner	rad23	ref	O74803	false	true	true	true	B
 dna_repair_ner	rad23	decoy	P48510	false	true	true	true	
 dna_repair_ner	rad23	decoy	P40087	false	true	true	true	
-dna_repair_ner	rad14	ref	P28519	false	true	true	true	A
-dna_repair_ner	rad14	ref	O59753	false	true	true	true	B
-dna_repair_ner	rad3	ref	P06839	false	true	true	true	A
-dna_repair_ner	rad3	ref	P26659	false	true	true	true	B
-dna_repair_ner	rad3	decoy	P22516	false	true	true	true	
-dna_repair_ner	rad3	decoy	Q4WWE9	false	true	true	true	
-dna_repair_ner	rad3	decoy	Q9NZ71	false	true	true	false	
-dna_repair_ner	rad3	decoy	Q9BX63	false	true	true	false	
-dna_repair_ner	rad25	ref	Q00578	false	true	true	true	A
-dna_repair_ner	rad25	ref	O13768	false	false	true	true	C
-dna_repair_ner	rad25	decoy	P40352	false	true	true	true	
-dna_repair_ner	rad25	decoy	P32597	false	true	true	true	
-dna_repair_ner	rad25	decoy	P06839	false	true	true	true	
-dna_repair_ner	rad2	ref	P07276	false	true	true	true	A
-dna_repair_ner	rad2	ref	P28706	false	true	true	true	B
-dna_repair_ner	rad2	decoy	P26793	false	true	true	true	
-dna_repair_ner	rad2	decoy	P39875	false	true	true	true	
-dna_repair_ner	rad2	decoy	P40028	false	true	true	true	
-dna_repair_ner	rad2	decoy	Q12086	false	true	true	true	
-dna_repair_ner	rad1	ref	P06777	false	true	true	true	A
-dna_repair_ner	rad1	ref	P36617	false	true	true	true	A
-dna_repair_ner	rad1	ref	Q7RW07	false	false	false	true	C
-dna_repair_ner	rad1	decoy	Q04149	false	true	true	true	
-dna_repair_ner	rad1	decoy	P87231	false	true	true	true	
-dna_repair_ner	rad10	ref	P06838	false	true	true	true	A
-dna_repair_ner	rad10	ref	Q06182	false	true	true	true	B
-dna_repair_ner	rad10	ref	Q7S6F7	false	false	false	true	C
-dna_repair_ner	rad7	ref	P06779	false	true	true	true	B
-dna_repair_ner	rad7	ref	O74999	false	true	true	true	B
-dna_repair_ner	rad7	decoy	P24814	false	true	true	true	
-dna_repair_ner	rad7	decoy	P38285	false	true	true	true	
-dna_repair_ner	rad16	ref	P31244	false	true	true	true	B
-dna_repair_ner	rad16	ref	P79051	false	true	true	true	B
-dna_repair_ner	rad16	decoy	P32849	false	true	true	true	
-dna_repair_ner	rad16	decoy	Q08562	false	true	true	true	
-dna_repair_ner	rad16	decoy	P36607	false	true	true	true	
-dna_repair_ner	rad26	ref	P40352	false	true	true	true	B
-dna_repair_ner	rad26	ref	Q9UR24	false	true	true	true	B
-dna_repair_ner	rad26	decoy	P22082	false	true	true	true	
-dna_repair_ner	rad26	decoy	P32597	false	true	true	true	
-dna_repair_ner	rad26	decoy	P32863	false	true	true	true	
-dna_repair_ner	rad26	decoy	P53115	false	true	true	true	
-dna_repair_ner	rad28	ref	Q12021	false	true	true	true	B
-dna_repair_ner	rad28	ref	Q9USR0	false	true	true	true	B
-dna_repair_ner	rad28	decoy	Q10990	false	true	true	true	
-dna_repair_ner	rad28	decoy	Q12417	false	true	true	true	
+dna_repair_ner	xpa	ref	P28519	false	true	true	true	A
+dna_repair_ner	xpa	ref	O59753	false	true	true	true	B
+dna_repair_ner	xpd	ref	P06839	false	true	true	true	A
+dna_repair_ner	xpd	ref	P26659	false	true	true	true	B
+dna_repair_ner	xpd	decoy	P22516	false	true	true	true	
+dna_repair_ner	xpd	decoy	Q4WWE9	false	true	true	true	
+dna_repair_ner	xpd	decoy	Q9NZ71	false	true	true	false	
+dna_repair_ner	xpd	decoy	Q9BX63	false	true	true	false	
+dna_repair_ner	xpb	ref	Q00578	false	true	true	true	A
+dna_repair_ner	xpb	ref	O13768	false	false	true	true	C
+dna_repair_ner	xpb	decoy	P40352	false	true	true	true	
+dna_repair_ner	xpb	decoy	P32597	false	true	true	true	
+dna_repair_ner	xpb	decoy	P06839	false	true	true	true	
+dna_repair_ner	xpg	ref	P07276	false	true	true	true	A
+dna_repair_ner	xpg	ref	P28706	false	true	true	true	B
+dna_repair_ner	xpg	decoy	P26793	false	true	true	true	
+dna_repair_ner	xpg	decoy	P39875	false	true	true	true	
+dna_repair_ner	xpg	decoy	P40028	false	true	true	true	
+dna_repair_ner	xpg	decoy	Q12086	false	true	true	true	
+dna_repair_ner	xpf	ref	P06777	false	true	true	true	A
+dna_repair_ner	xpf	ref	P36617	false	true	true	true	A
+dna_repair_ner	xpf	ref	Q7RW07	false	false	false	true	C
+dna_repair_ner	xpf	decoy	Q04149	false	true	true	true	
+dna_repair_ner	xpf	decoy	P87231	false	true	true	true	
+dna_repair_ner	ercc1	ref	P06838	false	true	true	true	A
+dna_repair_ner	ercc1	ref	Q06182	false	true	true	true	B
+dna_repair_ner	ercc1	ref	Q7S6F7	false	false	false	true	C
+dna_repair_ner	rad7_ggr	ref	P06779	false	true	true	true	B
+dna_repair_ner	rad7_ggr	ref	O74999	false	true	true	true	B
+dna_repair_ner	rad7_ggr	decoy	P24814	false	true	true	true	
+dna_repair_ner	rad7_ggr	decoy	P38285	false	true	true	true	
+dna_repair_ner	rad16_ggr	ref	P31244	false	true	true	true	B
+dna_repair_ner	rad16_ggr	ref	P79051	false	true	true	true	B
+dna_repair_ner	rad16_ggr	decoy	P32849	false	true	true	true	
+dna_repair_ner	rad16_ggr	decoy	Q08562	false	true	true	true	
+dna_repair_ner	rad16_ggr	decoy	P36607	false	true	true	true	
+dna_repair_ner	csb	ref	P40352	false	true	true	true	B
+dna_repair_ner	csb	ref	Q9UR24	false	true	true	true	B
+dna_repair_ner	csb	decoy	P22082	false	true	true	true	
+dna_repair_ner	csb	decoy	P32597	false	true	true	true	
+dna_repair_ner	csb	decoy	P32863	false	true	true	true	
+dna_repair_ner	csb	decoy	P53115	false	true	true	true	
+dna_repair_ner	csa	ref	Q12021	false	true	true	true	B
+dna_repair_ner	csa	ref	Q9USR0	false	true	true	true	B
+dna_repair_ner	csa	decoy	Q10990	false	true	true	true	
+dna_repair_ner	csa	decoy	Q12417	false	true	true	true	
 dna_repair_uv_direct	cpd_photolyase	ref	P05066	false	true	true	true	A
 dna_repair_uv_direct	cpd_photolyase	ref	P27526	false	false	true	true	C
 dna_repair_uv_direct	cpd_photolyase	ref	J4KQS2	false	false	true	true	C
@@ -142,21 +142,21 @@ dna_repair_uv_direct	cry_dash	decoy	P05066	false	true	true	true
 dna_repair_uv_direct	cry_dash	decoy	P27526	false	true	true	true	
 dna_repair_uv_direct	cry_dash	decoy	E9F0S1	false	true	true	true	
 dna_repair_uv_direct	cry_dash	decoy	Q43125	false	true	true	false	
-dna_repair_uv_direct	uve1	ref	Q10988	false	true	true	true	A
-dna_repair_uv_direct	uve1	ref	Q01408	false	false	true	true	C
-dna_repair_uv_direct	uve1	decoy	P22936	false	true	true	true	
-dna_repair_uv_direct	uve1	decoy	P50525	false	true	true	true	
-dna_repair_uv_direct	mgt1	ref	P26188	false	true	true	true	A
-dna_repair_uv_direct	mgt1	ref	Q5A0Y8	false	false	true	true	C
-dna_repair_uv_direct	mgt1	ref	P16455	false	false	true	false	C
-dna_repair_uv_direct	mgt1	ref	P0AFH0	false	true	true	false	A
-dna_repair_uv_direct	mgt1	decoy	Q9UTN9	false	true	true	true	
-dna_repair_uv_direct	mgt1	decoy	P0AFP2	false	true	true	false	
-dna_repair_uv_direct	atl1	ref	Q9UTN9	false	true	true	true	A
-dna_repair_uv_direct	atl1	ref	P0AFP2	false	true	true	false	A
-dna_repair_uv_direct	atl1	decoy	P26188	false	true	true	true	
-dna_repair_uv_direct	atl1	decoy	P0AFH0	false	true	true	false	
-dna_repair_uv_direct	atl1	decoy	P16455	false	true	true	false	
+dna_repair_uv_direct	uvde	ref	Q10988	false	true	true	true	A
+dna_repair_uv_direct	uvde	ref	Q01408	false	false	true	true	C
+dna_repair_uv_direct	uvde	decoy	P22936	false	true	true	true	
+dna_repair_uv_direct	uvde	decoy	P50525	false	true	true	true	
+dna_repair_uv_direct	mgmt	ref	P26188	false	true	true	true	A
+dna_repair_uv_direct	mgmt	ref	Q5A0Y8	false	false	true	true	C
+dna_repair_uv_direct	mgmt	ref	P16455	false	false	true	false	C
+dna_repair_uv_direct	mgmt	ref	P0AFH0	false	true	true	false	A
+dna_repair_uv_direct	mgmt	decoy	Q9UTN9	false	true	true	true	
+dna_repair_uv_direct	mgmt	decoy	P0AFP2	false	true	true	false	
+dna_repair_uv_direct	atl	ref	Q9UTN9	false	true	true	true	A
+dna_repair_uv_direct	atl	ref	P0AFP2	false	true	true	false	A
+dna_repair_uv_direct	atl	decoy	P26188	false	true	true	true	
+dna_repair_uv_direct	atl	decoy	P0AFH0	false	true	true	false	
+dna_repair_uv_direct	atl	decoy	P16455	false	true	true	false	
 dna_repair_uv_direct	alkb	ref	P05050	false	true	true	false	B
 dna_repair_uv_direct	alkb	ref	Q6NS38	false	true	true	false	B
 dna_repair_uv_direct	alkb	ref	Q96Q83	false	true	true	false	B
@@ -203,12 +203,12 @@ dna_repair_mmr	mlh1	decoy	P14242	false	true	true	true
 dna_repair_mmr	mlh1	decoy	Q07980	false	true	true	true	
 dna_repair_mmr	mlh1	decoy	Q12083	false	true	true	true	
 dna_repair_mmr	mlh1	decoy	P02829	false	true	true	true	
-dna_repair_mmr	pms1	ref	P14242	false	true	true	true	B
-dna_repair_mmr	pms1	ref	P54280	false	true	true	true	B
-dna_repair_mmr	pms1	decoy	P38920	false	true	true	true	
-dna_repair_mmr	pms1	decoy	Q07980	false	true	true	true	
-dna_repair_mmr	pms1	decoy	Q12083	false	true	true	true	
-dna_repair_mmr	pms1	decoy	P02829	false	true	true	true	
+dna_repair_mmr	pms2	ref	P14242	false	true	true	true	B
+dna_repair_mmr	pms2	ref	P54280	false	true	true	true	B
+dna_repair_mmr	pms2	decoy	P38920	false	true	true	true	
+dna_repair_mmr	pms2	decoy	Q07980	false	true	true	true	
+dna_repair_mmr	pms2	decoy	Q12083	false	true	true	true	
+dna_repair_mmr	pms2	decoy	P02829	false	true	true	true	
 dna_repair_mmr	mlh2	ref	Q07980	false	true	true	true	B
 dna_repair_mmr	mlh2	decoy	P38920	false	true	true	true	
 dna_repair_mmr	mlh2	decoy	P14242	false	true	true	true	
@@ -238,11 +238,11 @@ dna_repair_hr	rad50	decoy	P32908	false	true	true	true
 dna_repair_hr	rad50	decoy	P38989	false	true	true	true	
 dna_repair_hr	rad50	decoy	Q08204	false	true	true	true	
 dna_repair_hr	rad50	decoy	Q12749	false	true	true	true	
-dna_repair_hr	xrs2	ref	P33301	false	true	true	true	A
-dna_repair_hr	xrs2	ref	O43070	false	true	true	true	B
-dna_repair_hr	xrs2	ref	G0SAV1	false	false	true	true	C
-dna_repair_hr	sae2	ref	P46946	false	true	true	true	A
-dna_repair_hr	sae2	ref	O74986	false	true	true	true	A
+dna_repair_hr	nbs1	ref	P33301	false	true	true	true	A
+dna_repair_hr	nbs1	ref	O43070	false	true	true	true	B
+dna_repair_hr	nbs1	ref	G0SAV1	false	false	true	true	C
+dna_repair_hr	ctip	ref	P46946	false	true	true	true	A
+dna_repair_hr	ctip	ref	O74986	false	true	true	true	A
 dna_repair_hr	rad51	ref	P25454	false	true	true	true	A
 dna_repair_hr	rad51	ref	P36601	false	true	true	true	A
 dna_repair_hr	rad51	ref	Q99133	false	false	true	true	C
@@ -285,8 +285,8 @@ dna_repair_hr	rad59	ref	Q12223	false	true	true	true	B
 dna_repair_hr	rad59	decoy	P06778	false	true	true	true	
 dna_repair_hr	rad59	decoy	P36592	false	true	true	true	
 dna_repair_hr	rad59	decoy	O42905	false	true	true	true	
-dna_repair_hr	brh2	ref	Q8NJ74	false	false	false	true	C
-dna_repair_hr	brh2	ref	P51587	false	true	true	false	A
+dna_repair_hr	brca2	ref	Q8NJ74	false	false	false	true	C
+dna_repair_hr	brca2	ref	P51587	false	true	true	false	A
 dna_repair_hr	rad54	ref	P32863	false	true	true	true	B
 dna_repair_hr	rad54	ref	P41410	false	true	true	true	B
 dna_repair_hr	rad54	ref	Q7RVS3	false	false	false	true	C
@@ -300,20 +300,20 @@ dna_repair_hr	rdh54	ref	Q09772	false	true	true	true	B
 dna_repair_hr	rdh54	decoy	P32863	false	true	true	true	
 dna_repair_hr	rdh54	decoy	P41410	false	true	true	true	
 dna_repair_hr	rdh54	decoy	P40352	false	true	true	true	
-dna_repair_hr	sgs1	ref	P35187	false	true	true	true	A
-dna_repair_hr	sgs1	ref	Q09811	false	true	true	true	A
-dna_repair_hr	sgs1	ref	Q7SDG4	false	false	false	true	C
-dna_repair_hr	sgs1	ref	Q9P8H3	false	false	false	true	C
-dna_repair_hr	sgs1	decoy	Q05549	false	true	true	true	
-dna_repair_hr	sgs1	decoy	P15043	false	true	true	false	
-dna_repair_hr	sgs1	decoy	P24783	false	true	true	true	
-dna_repair_hr	mph1	ref	P40562	false	true	true	true	A
-dna_repair_hr	mph1	ref	Q9UT23	false	true	true	true	A
-dna_repair_hr	mph1	ref	Q9HE09	false	false	true	true	C
-dna_repair_hr	mph1	ref	Q7SDF3	false	false	true	true	C
-dna_repair_hr	mph1	ref	A4RN08	false	false	true	true	C
-dna_repair_hr	mph1	decoy	Q09884	false	true	true	true	
-dna_repair_hr	mph1	decoy	Q05549	false	true	true	true	
+dna_repair_hr	blm	ref	P35187	false	true	true	true	A
+dna_repair_hr	blm	ref	Q09811	false	true	true	true	A
+dna_repair_hr	blm	ref	Q7SDG4	false	false	false	true	C
+dna_repair_hr	blm	ref	Q9P8H3	false	false	false	true	C
+dna_repair_hr	blm	decoy	Q05549	false	true	true	true	
+dna_repair_hr	blm	decoy	P15043	false	true	true	false	
+dna_repair_hr	blm	decoy	P24783	false	true	true	true	
+dna_repair_hr	fancm	ref	P40562	false	true	true	true	A
+dna_repair_hr	fancm	ref	Q9UT23	false	true	true	true	A
+dna_repair_hr	fancm	ref	Q9HE09	false	false	true	true	C
+dna_repair_hr	fancm	ref	Q7SDF3	false	false	true	true	C
+dna_repair_hr	fancm	ref	A4RN08	false	false	true	true	C
+dna_repair_hr	fancm	decoy	Q09884	false	true	true	true	
+dna_repair_hr	fancm	decoy	Q05549	false	true	true	true	
 dna_repair_hr	srs2	ref	P12954	false	true	true	true	A
 dna_repair_hr	srs2	ref	Q10213	false	true	true	true	B
 dna_repair_hr	srs2	decoy	Q9USU3	false	true	true	true	
@@ -343,28 +343,28 @@ dna_repair_nhej	ku80	ref	Q7RX73	false	false	true	true	C
 dna_repair_nhej	ku80	ref	Q5B4H8	false	false	true	true	C
 dna_repair_nhej	ku80	decoy	P32807	false	true	true	true	
 dna_repair_nhej	ku80	decoy	O94395	false	true	true	true	
-dna_repair_nhej	dnl4	ref	Q08387	false	true	true	true	A
-dna_repair_nhej	dnl4	ref	O74833	false	true	true	true	B
-dna_repair_nhej	dnl4	ref	Q7SB49	false	false	true	true	C
-dna_repair_nhej	dnl4	ref	P0CN08	false	false	true	true	C
-dna_repair_nhej	dnl4	ref	A8N936	false	false	true	true	C
-dna_repair_nhej	dnl4	decoy	P04819	false	true	true	true	
-dna_repair_nhej	dnl4	decoy	P12000	false	true	true	true	
-dna_repair_nhej	dnl4	decoy	P49916	false	true	true	false	
-dna_repair_nhej	lif1	ref	P53150	false	true	true	true	B
-dna_repair_nhej	lif1	ref	Q92361	false	true	true	true	B
-dna_repair_nhej	lif1	decoy	Q06148	false	true	true	true	
-dna_repair_nhej	lif1	decoy	Q9P7J2	false	true	true	true	
-dna_repair_nhej	nej1	ref	Q06148	false	true	true	true	B
-dna_repair_nhej	nej1	ref	Q9P7J2	false	true	true	true	B
-dna_repair_nhej	nej1	decoy	P53150	false	true	true	true	
-dna_repair_nhej	nej1	decoy	Q92361	false	true	true	true	
-dna_repair_nhej	pol4	ref	P25615	false	true	true	true	A
-dna_repair_nhej	pol4	ref	Q09693	false	true	true	true	A
-dna_repair_nhej	pol4	decoy	P06746	false	true	true	false	
-dna_repair_nhej	pol4	decoy	Q9NP87	false	true	true	false	
-dna_repair_nhej	pol4	decoy	P04053	false	true	true	false	
-dna_repair_nhej	pol4	decoy	P53632	false	true	true	true	
+dna_repair_nhej	lig4	ref	Q08387	false	true	true	true	A
+dna_repair_nhej	lig4	ref	O74833	false	true	true	true	B
+dna_repair_nhej	lig4	ref	Q7SB49	false	false	true	true	C
+dna_repair_nhej	lig4	ref	P0CN08	false	false	true	true	C
+dna_repair_nhej	lig4	ref	A8N936	false	false	true	true	C
+dna_repair_nhej	lig4	decoy	P04819	false	true	true	true	
+dna_repair_nhej	lig4	decoy	P12000	false	true	true	true	
+dna_repair_nhej	lig4	decoy	P49916	false	true	true	false	
+dna_repair_nhej	xrcc4	ref	P53150	false	true	true	true	B
+dna_repair_nhej	xrcc4	ref	Q92361	false	true	true	true	B
+dna_repair_nhej	xrcc4	decoy	Q06148	false	true	true	true	
+dna_repair_nhej	xrcc4	decoy	Q9P7J2	false	true	true	true	
+dna_repair_nhej	xlf	ref	Q06148	false	true	true	true	B
+dna_repair_nhej	xlf	ref	Q9P7J2	false	true	true	true	B
+dna_repair_nhej	xlf	decoy	P53150	false	true	true	true	
+dna_repair_nhej	xlf	decoy	Q92361	false	true	true	true	
+dna_repair_nhej	polx	ref	P25615	false	true	true	true	A
+dna_repair_nhej	polx	ref	Q09693	false	true	true	true	A
+dna_repair_nhej	polx	decoy	P06746	false	true	true	false	
+dna_repair_nhej	polx	decoy	Q9NP87	false	true	true	false	
+dna_repair_nhej	polx	decoy	P04053	false	true	true	false	
+dna_repair_nhej	polx	decoy	P53632	false	true	true	true	
 dna_repair_tls	rev1	ref	P12689	false	true	true	true	A
 dna_repair_tls	rev1	ref	O94623	false	true	true	true	B
 dna_repair_tls	rev1	decoy	Q04049	false	true	true	true	
@@ -379,11 +379,11 @@ dna_repair_tls	rev3	decoy	P13382	false	true	true	true
 dna_repair_tls	rev7	ref	P38927	false	true	true	true	B
 dna_repair_tls	rev7	ref	Q0E7J8	false	false	true	true	C
 dna_repair_tls	rev7	decoy	P40958	false	true	true	true	
-dna_repair_tls	rad30	ref	Q04049	false	true	true	true	A
-dna_repair_tls	rad30	ref	O42917	false	true	true	true	B
-dna_repair_tls	rad30	decoy	P12689	false	true	true	true	
-dna_repair_tls	rad30	decoy	O74944	false	true	true	true	
-dna_repair_tls	rad30	decoy	P43605	false	true	true	true	
+dna_repair_tls	polh	ref	Q04049	false	true	true	true	A
+dna_repair_tls	polh	ref	O42917	false	true	true	true	B
+dna_repair_tls	polh	decoy	P12689	false	true	true	true	
+dna_repair_tls	polh	decoy	O74944	false	true	true	true	
+dna_repair_tls	polh	decoy	P43605	false	true	true	true	
 dna_repair_tls	polk	ref	O74944	false	true	true	true	B
 dna_repair_tls	polk	ref	Q9UBT6	false	true	true	false	A
 dna_repair_tls	polk	decoy	Q04049	false	true	true	true	
@@ -409,87 +409,87 @@ dna_repair_tls	rad5	ref	P0CQ66	false	false	true	true	C
 dna_repair_tls	rad5	decoy	P31244	false	true	true	true	
 dna_repair_tls	rad5	decoy	Q08562	false	true	true	true	
 dna_repair_tls	rad5	decoy	P32863	false	true	true	true	
-dna_damage_sensing_checkpoint	rfa1	ref	P22336	false	true	true	true	A
-dna_damage_sensing_checkpoint	rfa1	ref	Q92372	false	true	true	true	A
-dna_damage_sensing_checkpoint	rfa1	decoy	P26754	false	true	true	true	
-dna_damage_sensing_checkpoint	rfa1	decoy	P32797	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_rad9	ref	Q08949	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_rad9	ref	P26306	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_rad9	decoy	P15873	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_rad9	decoy	Q03392	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_rad1	ref	P48581	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_rad1	ref	P22193	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_rad1	ref	P14746	false	false	true	true	C
-dna_damage_sensing_checkpoint	clamp_rad1	decoy	P15873	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_rad1	decoy	Q03392	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_hus1	ref	Q02574	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_hus1	ref	P78955	false	true	true	true	B
-dna_damage_sensing_checkpoint	clamp_hus1	decoy	P15873	false	true	true	true	
-dna_damage_sensing_checkpoint	clamp_hus1	decoy	Q03392	false	true	true	true	
-dna_damage_sensing_checkpoint	rad24	ref	P32641	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad24	ref	P50531	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad24	decoy	P38630	false	true	true	true	
-dna_damage_sensing_checkpoint	rad24	decoy	P49956	false	true	true	true	
-dna_damage_sensing_checkpoint	rad24	decoy	Q12050	false	true	true	true	
-dna_damage_sensing_checkpoint	rad24	decoy	P40348	false	true	true	true	
-dna_damage_sensing_checkpoint	dpb11	ref	P47027	false	true	true	true	B
-dna_damage_sensing_checkpoint	dpb11	ref	P32372	false	true	true	true	B
-dna_damage_sensing_checkpoint	dpb11	decoy	P38850	false	true	true	true	
-dna_damage_sensing_checkpoint	dpb11	decoy	Q10337	false	true	true	true	
-dna_damage_sensing_checkpoint	dpb11	decoy	P87074	false	true	true	true	
-dna_damage_sensing_checkpoint	mec1	ref	P38111	false	true	true	true	B
-dna_damage_sensing_checkpoint	mec1	ref	Q02099	false	true	true	true	B
-dna_damage_sensing_checkpoint	mec1	ref	A7UVV8	false	false	false	true	C
-dna_damage_sensing_checkpoint	mec1	ref	Q9UVP2	false	false	false	true	C
-dna_damage_sensing_checkpoint	mec1	decoy	P38110	false	true	true	true	
-dna_damage_sensing_checkpoint	mec1	decoy	O74630	false	true	true	true	
-dna_damage_sensing_checkpoint	mec1	decoy	P35169	false	true	true	true	
-dna_damage_sensing_checkpoint	mec1	decoy	P38811	false	true	true	true	
-dna_damage_sensing_checkpoint	mec1	decoy	P78527	false	true	true	false	
-dna_damage_sensing_checkpoint	ddc2	ref	Q04377	false	true	true	true	A
-dna_damage_sensing_checkpoint	ddc2	ref	P36632	false	true	true	true	B
-dna_damage_sensing_checkpoint	ddc2	ref	Q9UV54	false	false	false	true	D
-dna_damage_sensing_checkpoint	tel1	ref	P38110	false	true	true	true	B
-dna_damage_sensing_checkpoint	tel1	ref	O74630	false	true	true	true	B
-dna_damage_sensing_checkpoint	tel1	ref	Q7RZT9	false	false	true	true	C
-dna_damage_sensing_checkpoint	tel1	ref	Q5BHE2	false	false	true	true	C
-dna_damage_sensing_checkpoint	tel1	ref	P0CP60	false	false	true	true	C
-dna_damage_sensing_checkpoint	tel1	decoy	P38111	false	true	true	true	
-dna_damage_sensing_checkpoint	tel1	decoy	Q02099	false	true	true	true	
-dna_damage_sensing_checkpoint	tel1	decoy	P35169	false	true	true	true	
-dna_damage_sensing_checkpoint	tel1	decoy	P38811	false	true	true	true	
-dna_damage_sensing_checkpoint	tel1	decoy	P78527	false	true	true	false	
-dna_damage_sensing_checkpoint	rad9	ref	P14737	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad9	ref	P87074	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad9	decoy	P38850	false	true	true	true	
-dna_damage_sensing_checkpoint	rad9	decoy	Q10337	false	true	true	true	
-dna_damage_sensing_checkpoint	mrc1	ref	P25588	false	true	true	true	B
-dna_damage_sensing_checkpoint	mrc1	ref	Q9P7T4	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad53	ref	P22216	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad53	ref	Q09170	false	true	true	true	B
-dna_damage_sensing_checkpoint	rad53	ref	Q7SEK0	false	false	false	true	C
-dna_damage_sensing_checkpoint	rad53	decoy	P39009	false	true	true	true	
-dna_damage_sensing_checkpoint	rad53	decoy	P24719	false	true	true	true	
-dna_damage_sensing_checkpoint	rad53	decoy	Q10292	false	true	true	true	
-dna_damage_sensing_checkpoint	rad53	decoy	P06782	false	true	true	true	
-dna_damage_sensing_checkpoint	rad53	decoy	P27466	false	true	true	true	
+dna_damage_sensing_checkpoint	rpa1	ref	P22336	false	true	true	true	A
+dna_damage_sensing_checkpoint	rpa1	ref	Q92372	false	true	true	true	A
+dna_damage_sensing_checkpoint	rpa1	decoy	P26754	false	true	true	true	
+dna_damage_sensing_checkpoint	rpa1	decoy	P32797	false	true	true	true	
+dna_damage_sensing_checkpoint	rad9	ref	Q08949	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad9	ref	P26306	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad9	decoy	P15873	false	true	true	true	
+dna_damage_sensing_checkpoint	rad9	decoy	Q03392	false	true	true	true	
+dna_damage_sensing_checkpoint	rad1	ref	P48581	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad1	ref	P22193	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad1	ref	P14746	false	false	true	true	C
+dna_damage_sensing_checkpoint	rad1	decoy	P15873	false	true	true	true	
+dna_damage_sensing_checkpoint	rad1	decoy	Q03392	false	true	true	true	
+dna_damage_sensing_checkpoint	hus1	ref	Q02574	false	true	true	true	B
+dna_damage_sensing_checkpoint	hus1	ref	P78955	false	true	true	true	B
+dna_damage_sensing_checkpoint	hus1	decoy	P15873	false	true	true	true	
+dna_damage_sensing_checkpoint	hus1	decoy	Q03392	false	true	true	true	
+dna_damage_sensing_checkpoint	rad17	ref	P32641	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad17	ref	P50531	false	true	true	true	B
+dna_damage_sensing_checkpoint	rad17	decoy	P38630	false	true	true	true	
+dna_damage_sensing_checkpoint	rad17	decoy	P49956	false	true	true	true	
+dna_damage_sensing_checkpoint	rad17	decoy	Q12050	false	true	true	true	
+dna_damage_sensing_checkpoint	rad17	decoy	P40348	false	true	true	true	
+dna_damage_sensing_checkpoint	topbp1	ref	P47027	false	true	true	true	B
+dna_damage_sensing_checkpoint	topbp1	ref	P32372	false	true	true	true	B
+dna_damage_sensing_checkpoint	topbp1	decoy	P38850	false	true	true	true	
+dna_damage_sensing_checkpoint	topbp1	decoy	Q10337	false	true	true	true	
+dna_damage_sensing_checkpoint	topbp1	decoy	P87074	false	true	true	true	
+dna_damage_sensing_checkpoint	atr	ref	P38111	false	true	true	true	B
+dna_damage_sensing_checkpoint	atr	ref	Q02099	false	true	true	true	B
+dna_damage_sensing_checkpoint	atr	ref	A7UVV8	false	false	false	true	C
+dna_damage_sensing_checkpoint	atr	ref	Q9UVP2	false	false	false	true	C
+dna_damage_sensing_checkpoint	atr	decoy	P38110	false	true	true	true	
+dna_damage_sensing_checkpoint	atr	decoy	O74630	false	true	true	true	
+dna_damage_sensing_checkpoint	atr	decoy	P35169	false	true	true	true	
+dna_damage_sensing_checkpoint	atr	decoy	P38811	false	true	true	true	
+dna_damage_sensing_checkpoint	atr	decoy	P78527	false	true	true	false	
+dna_damage_sensing_checkpoint	atrip	ref	Q04377	false	true	true	true	A
+dna_damage_sensing_checkpoint	atrip	ref	P36632	false	true	true	true	B
+dna_damage_sensing_checkpoint	atrip	ref	Q9UV54	false	false	false	true	D
+dna_damage_sensing_checkpoint	atm	ref	P38110	false	true	true	true	B
+dna_damage_sensing_checkpoint	atm	ref	O74630	false	true	true	true	B
+dna_damage_sensing_checkpoint	atm	ref	Q7RZT9	false	false	true	true	C
+dna_damage_sensing_checkpoint	atm	ref	Q5BHE2	false	false	true	true	C
+dna_damage_sensing_checkpoint	atm	ref	P0CP60	false	false	true	true	C
+dna_damage_sensing_checkpoint	atm	decoy	P38111	false	true	true	true	
+dna_damage_sensing_checkpoint	atm	decoy	Q02099	false	true	true	true	
+dna_damage_sensing_checkpoint	atm	decoy	P35169	false	true	true	true	
+dna_damage_sensing_checkpoint	atm	decoy	P38811	false	true	true	true	
+dna_damage_sensing_checkpoint	atm	decoy	P78527	false	true	true	false	
+dna_damage_sensing_checkpoint	tp53bp1	ref	P14737	false	true	true	true	B
+dna_damage_sensing_checkpoint	tp53bp1	ref	P87074	false	true	true	true	B
+dna_damage_sensing_checkpoint	tp53bp1	decoy	P38850	false	true	true	true	
+dna_damage_sensing_checkpoint	tp53bp1	decoy	Q10337	false	true	true	true	
+dna_damage_sensing_checkpoint	clspn	ref	P25588	false	true	true	true	B
+dna_damage_sensing_checkpoint	clspn	ref	Q9P7T4	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek2	ref	P22216	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek2	ref	Q09170	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek2	ref	Q7SEK0	false	false	false	true	C
+dna_damage_sensing_checkpoint	chek2	decoy	P39009	false	true	true	true	
+dna_damage_sensing_checkpoint	chek2	decoy	P24719	false	true	true	true	
+dna_damage_sensing_checkpoint	chek2	decoy	Q10292	false	true	true	true	
+dna_damage_sensing_checkpoint	chek2	decoy	P06782	false	true	true	true	
+dna_damage_sensing_checkpoint	chek2	decoy	P27466	false	true	true	true	
 dna_damage_sensing_checkpoint	dun1	ref	P39009	false	true	true	true	B
 dna_damage_sensing_checkpoint	dun1	decoy	P22216	false	true	true	true	
 dna_damage_sensing_checkpoint	dun1	decoy	Q09170	false	true	true	true	
 dna_damage_sensing_checkpoint	dun1	decoy	P24719	false	true	true	true	
-dna_damage_sensing_checkpoint	chk1	ref	P38147	false	true	true	true	B
-dna_damage_sensing_checkpoint	chk1	ref	P34208	false	true	true	true	B
-dna_damage_sensing_checkpoint	chk1	ref	P0C198	false	false	true	true	C
-dna_damage_sensing_checkpoint	chk1	decoy	P22216	false	true	true	true	
-dna_damage_sensing_checkpoint	chk1	decoy	P06782	false	true	true	true	
-dna_damage_sensing_checkpoint	chk1	decoy	P13185	false	true	true	true	
-dna_damage_sensing_checkpoint	rfx1	ref	P48743	false	false	true	true	D
-dna_damage_sensing_checkpoint	rfx1	ref	P48383	false	false	true	true	D
-dna_damage_sensing_checkpoint	rfx1	ref	Q59V88	false	false	true	true	D
-dna_damage_sensing_checkpoint	tof1	ref	P53840	false	true	true	true	B
-dna_damage_sensing_checkpoint	tof1	ref	Q9UUM2	false	true	true	true	B
-dna_damage_sensing_checkpoint	csm3	ref	Q04659	false	true	true	true	B
-dna_damage_sensing_checkpoint	csm3	ref	O14350	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek1	ref	P38147	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek1	ref	P34208	false	true	true	true	B
+dna_damage_sensing_checkpoint	chek1	ref	P0C198	false	false	true	true	C
+dna_damage_sensing_checkpoint	chek1	decoy	P22216	false	true	true	true	
+dna_damage_sensing_checkpoint	chek1	decoy	P06782	false	true	true	true	
+dna_damage_sensing_checkpoint	chek1	decoy	P13185	false	true	true	true	
+dna_damage_sensing_checkpoint	rfx	ref	P48743	false	false	true	true	D
+dna_damage_sensing_checkpoint	rfx	ref	P48383	false	false	true	true	D
+dna_damage_sensing_checkpoint	rfx	ref	Q59V88	false	false	true	true	D
+dna_damage_sensing_checkpoint	timeless	ref	P53840	false	true	true	true	B
+dna_damage_sensing_checkpoint	timeless	ref	Q9UUM2	false	true	true	true	B
+dna_damage_sensing_checkpoint	tipin	ref	Q04659	false	true	true	true	B
+dna_damage_sensing_checkpoint	tipin	ref	O14350	false	true	true	true	B
 dna_damage_sensing_checkpoint	parp	ref	G5EB68	false	false	false	true	C
 dna_damage_sensing_checkpoint	parp	ref	Q7S7M3	false	false	false	true	C
 dna_damage_sensing_checkpoint	parp	ref	P09874	false	true	true	false	A

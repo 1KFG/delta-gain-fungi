@@ -1,0 +1,13 @@
+old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
+ung1	ung	UNG1	ung1	UNG	active
+thp1	tdg		thp1	TDG	active
+ogg1	ogg1	OGG1		OGG1	active
+nth	nthl1	NTG1; NTG2	nth1	NTHL1	active
+myh	mutyh		myh1	MUTYH	active
+mag1	alka	MAG1	mag1; mag2		active
+mpg	mpg			MPG	active
+apn1	endo4	APN1	apn1		active
+apn2	apex2	APN2	apn2	APEX2	active
+tdp1	tdp1	TDP1		TDP1	active
+rad27	fen1	RAD27	rad2	FEN1	active
+cdc9	lig1	CDC9	cdc17	LIG1	active

@@ -45,27 +45,27 @@ verified: false
 routes:
   - id: ssdna_and_clamp
     name: "single-stranded DNA sensing and 9-1-1 clamp loading"
-    step_ids: [rfa1, clamp_rad9, clamp_rad1, clamp_hus1, rad24, dpb11]
+    step_ids: [rpa1, rad9, rad1, hus1, rad17, topbp1]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: pikk_kinases
     name: "apical kinases and partners"
-    step_ids: [mec1, ddc2, tel1]
+    step_ids: [atr, atrip, atm]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: mediators_effectors
     name: "mediators and effector kinases"
-    step_ids: [rad9, mrc1, rad53, chk1, dun1, rfx1]
+    step_ids: [tp53bp1, clspn, chek2, chek1, dun1, rfx]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: fork_protection
     name: "fork protection complex"
-    step_ids: [tof1, csm3, mrc1]
+    step_ids: [timeless, tipin, clspn]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: other_sensors
     name: "other damage sensors (lineage-variable)"
     step_ids: [parp, ddb1]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
 steps:
-  - id: rfa1
-    name: "replication protein A, large subunit (Rfa1 of Saccharomyces cerevisiae, Ssb1 of Schizosaccharomyces pombe)"
+  - id: rpa1
+    name: "replication protein A, large subunit (Rfa1 of Saccharomyces cerevisiae, Ssb1 of Schizosaccharomyces pombe) [S. cerevisiae: RFA1; S. pombe: ssb1; human: RPA1]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 8804316
@@ -103,8 +103,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): RPA-coated single-stranded DNA is the signal that recruits Mec1-Ddc2, Rad24 and Rad18. Primary function is replication; listed here at the owner's request. UniProt function text of P22336 (RFA1, Saccharomyces cerevisiae), quoted: \"As part of the replication protein A (RPA/RP-A), a single-stranded DNA-binding heterotrimeric complex, may play an essential role in DNA replication, recombination and repair. Binds and stabilizes single-stranded DNA intermediates, preventing complementary ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P22336 RFA1 (Saccharomyces cerevisiae) level A; Q92372 ssb1 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01336, PF08646, PF16900; per reference: P22336 PF01336,PF08646,PF16900 (621 aa); Q92372 PF01336,PF04057,PF08646,PF16900 (609 aa). CUT (PROPOSED): four OB-fold domains (N-terminal protein-interaction domain and DNA-binding domains A, B, C). No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: Essential replication protein: likely present in every genome, so presence carries no signal; only copy number could. The small subunits Rfa2 and Rfa3 are not steps. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RFA1 (Saccharomyces cerevisiae); ssb1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: clamp_rad9
-    name: "9-1-1 clamp subunit, Rad9 family (Ddc1 of Saccharomyces cerevisiae, Rad9 of Schizosaccharomyces pombe)"
+  - id: rad9
+    name: "9-1-1 clamp subunit, Rad9 family (Ddc1 of Saccharomyces cerevisiae, Rad9 of Schizosaccharomyces pombe) [S. cerevisiae: DDC1; S. pombe: rad9; human: RAD9A]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IDA, PMID 12604797
@@ -140,10 +140,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific PCNA-like clamp. UniProt function text of Q08949 (DDC1, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q08949 DDC1 (Saccharomyces cerevisiae) level B; P26306 rad9 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: none; per reference: Q08949 none (612 aa); P26306 PF04139 (426 aa). CUT (PROPOSED): PCNA-like fold and a disordered C-terminal tail. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: The three 9-1-1 subunits are divergent between yeasts; an HMM of two references may miss orthologs. Gene-name trap: RAD9 of S. cerevisiae is the 53BP1-like mediator (step rad9), rad9 of S. pombe is this clamp subunit, and rad9 of Coprinopsis cinerea is an SCC2 homolog (MEASURED, discover.py). CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: DDC1 (Saccharomyces cerevisiae); rad9 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific PCNA-like clamp. UniProt function text of Q08949 (DDC1, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q08949 DDC1 (Saccharomyces cerevisiae) level B; P26306 rad9 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: none; per reference: Q08949 none (612 aa); P26306 PF04139 (426 aa). CUT (PROPOSED): PCNA-like fold and a disordered C-terminal tail. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: The three 9-1-1 subunits are divergent between yeasts; an HMM of two references may miss orthologs. Gene-name trap: RAD9 of S. cerevisiae is the 53BP1-like mediator (step tp53bp1), rad9 of S. pombe is this clamp subunit, and rad9 of Coprinopsis cinerea is an SCC2 homolog (MEASURED, discover.py). CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: DDC1 (Saccharomyces cerevisiae); rad9 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: clamp_rad1
-    name: "9-1-1 clamp subunit, Rad1 family (Rad17 of Saccharomyces cerevisiae, Rad1 of Schizosaccharomyces pombe, Rec1 of Ustilago maydis)"
+  - id: rad1
+    name: "9-1-1 clamp subunit, Rad1 family (Rad17 of Saccharomyces cerevisiae, Rad1 of Schizosaccharomyces pombe, Rec1 of Ustilago maydis) [S. cerevisiae: RAD17; S. pombe: rad1; human: RAD1]"
     ec: "3.1.11.2"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IDA, PMID 12604797
@@ -187,10 +187,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific clamp. Rec1 of Ustilago maydis is named 'DNA repair exonuclease REC1' in UniProt. UniProt function text of P48581 (RAD17, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P48581 RAD17 (Saccharomyces cerevisiae) level B; P22193 rad1 (Schizosaccharomyces pombe) level B; P14746 REC1 (Mycosarcoma maydis) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02144; per reference: P48581 PF02144 (401 aa); P22193 PF02144 (323 aa); P14746 PF02144 (463 aa). CUT (PROPOSED): PCNA-like fold. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: As clamp_rad9. Gene-name trap: RAD17 of S. cerevisiae is this clamp subunit, rad17 of S. pombe is the clamp loader (step rad24); RAD1 of S. cerevisiae is the XPF nuclease. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD17 (Saccharomyces cerevisiae); rad1 (Schizosaccharomyces pombe); REC1 (Mycosarcoma maydis). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific clamp. Rec1 of Ustilago maydis is named 'DNA repair exonuclease REC1' in UniProt. UniProt function text of P48581 (RAD17, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P48581 RAD17 (Saccharomyces cerevisiae) level B; P22193 rad1 (Schizosaccharomyces pombe) level B; P14746 REC1 (Mycosarcoma maydis) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02144; per reference: P48581 PF02144 (401 aa); P22193 PF02144 (323 aa); P14746 PF02144 (463 aa). CUT (PROPOSED): PCNA-like fold. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: As rad9. Gene-name trap: RAD17 of S. cerevisiae is this clamp subunit, rad17 of S. pombe is the clamp loader (step rad17); RAD1 of S. cerevisiae is the XPF nuclease. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD17 (Saccharomyces cerevisiae); rad1 (Schizosaccharomyces pombe); REC1 (Mycosarcoma maydis). A gene name is valid only with its organism."
 
-  - id: clamp_hus1
-    name: "9-1-1 clamp subunit, Hus1 family (Mec3 of Saccharomyces cerevisiae, Hus1 of Schizosaccharomyces pombe)"
+  - id: hus1
+    name: "9-1-1 clamp subunit, Hus1 family (Mec3 of Saccharomyces cerevisiae, Hus1 of Schizosaccharomyces pombe) [S. cerevisiae: MEC3; S. pombe: hus1; human: HUS1]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IDA, PMID 12604797
@@ -226,10 +226,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific clamp. UniProt function text of Q02574 (MEC3, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q02574 MEC3 (Saccharomyces cerevisiae) level B; P78955 hus1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF04005; per reference: Q02574 PF04005 (474 aa); P78955 PF04005 (287 aa). CUT (PROPOSED): PCNA-like fold. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: As clamp_rad9. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MEC3 (Saccharomyces cerevisiae); hus1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Damage-specific clamp. UniProt function text of Q02574 (MEC3, Saccharomyces cerevisiae), quoted: \"Component of the checkpoint clamp complex involved in the surveillance mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Associates with sites of DNA ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q02574 MEC3 (Saccharomyces cerevisiae) level B; P78955 hus1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF04005; per reference: Q02574 PF04005 (474 aa); P78955 PF04005 (287 aa). CUT (PROPOSED): PCNA-like fold. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: As rad9. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MEC3 (Saccharomyces cerevisiae); hus1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad24
-    name: "9-1-1 clamp loader subunit (Rad24 of Saccharomyces cerevisiae, Rad17 of Schizosaccharomyces pombe)"
+  - id: rad17
+    name: "9-1-1 clamp loader subunit (Rad24 of Saccharomyces cerevisiae, Rad17 of Schizosaccharomyces pombe) [S. cerevisiae: RAD24; S. pombe: rad17; human: RAD17]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IMP, PMID 9564050
@@ -279,8 +279,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Loads the 9-1-1 clamp at 5' junctions. UniProt function text of P32641 (RAD24, Saccharomyces cerevisiae), quoted: \"Participates in checkpoint pathways arrest of the cell cycle, a mechanism that allows the DNA repair pathways to act to restore the integrity of the DNA prior to DNA synthesis or separation of the replicated chromosomes. Regulates the DNA damage checkpoint ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P32641 RAD24 (Saccharomyces cerevisiae) level B; P50531 rad17 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF03215, PF25812; per reference: P32641 PF03215,PF25812 (659 aa); P50531 PF03215,PF25812 (606 aa). CUT (PROPOSED): AAA+ ATPase domain of the RFC type. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: AAA+ family; the RFC large-subunit paralogs (Rfc1, Ctf18, Elg1) and the small subunits are decoys. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD24 (Saccharomyces cerevisiae); rad17 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: dpb11
-    name: "TopBP1 family BRCT scaffold (Dpb11 of Saccharomyces cerevisiae, Rad4/Cut5 of Schizosaccharomyces pombe)"
+  - id: topbp1
+    name: "TopBP1 family BRCT scaffold (Dpb11 of Saccharomyces cerevisiae, Rad4/Cut5 of Schizosaccharomyces pombe) [S. cerevisiae: DPB11; S. pombe: rad4 (cut5); human: TOPBP1]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000076 'DNA replication checkpoint signaling' IMP, PMID 10097122
@@ -324,8 +324,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Activates Mec1/ATR at the 9-1-1 clamp. Primary function is replication initiation; listed at the owner's request. UniProt function text of P47027 (DPB11, Saccharomyces cerevisiae), quoted: \"Has a role in the initiation of DNA replication. Required at S-phase checkpoint. Required for the association of PSF1 with origins. Also required for the proper activation of RAD53 in response to DNA damage and replication blocks. Multicopy suppressor of ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P47027 DPB11 (Saccharomyces cerevisiae) level B; P32372 rad4 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00533; per reference: P47027 PF00533,PF16589 (764 aa); P32372 PF00533,PF12738 (648 aa). CUT (PROPOSED): four BRCT domains in two tandem pairs. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: LIKELY 'FAMILY PRESENT' ONLY: BRCT repeats are promiscuous. Essential replication-initiation protein: likely present in every genome. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: DPB11 (Saccharomyces cerevisiae); rad4 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: mec1
-    name: "ATR kinase (Mec1 of Saccharomyces cerevisiae, Rad3 of Schizosaccharomyces pombe, Mus-9 of Neurospora crassa, UvsB of Aspergillus nidulans)"
+  - id: atr
+    name: "ATR kinase (Mec1 of Saccharomyces cerevisiae, Rad3 of Schizosaccharomyces pombe, Mus-9 of Neurospora crassa, UvsB of Aspergillus nidulans) [S. cerevisiae: MEC1; S. pombe: rad3; human: ATR]"
     ec: "2.7.11.1"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000722 'telomere maintenance via recombination' IGI, PMID 17202155
@@ -395,10 +395,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Apical kinase for single-stranded DNA and stalled forks. Also the kinase for histone H2A phosphorylation, with Tel1 (the owner's 'H2A phosphorylation machinery'). UniProt function text of P38111 (MEC1, Saccharomyces cerevisiae), quoted: \"Serine/threonine protein kinase which activates checkpoint signaling upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling, thereby acting as a DNA damage sensor. Recognizes the substrate consensus ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38111 MEC1 (Saccharomyces cerevisiae) level B; Q02099 rad3 (Schizosaccharomyces pombe) level B; A7UVV8 mus-9 (Neurospora crassa, unreviewed) level C; Q9UVP2 uvsB (Aspergillus nidulans, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00454, PF02259, PF02260, PF08064, PF23593, PF25030; per reference: P38111 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2368 aa); Q02099 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030 (2386 aa); A7UVV8 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2492 aa); Q9UVP2 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2454 aa). CUT (PROPOSED): long HEAT-repeat N-terminus, FAT domain, PI3K-like kinase domain, FATC domain; the kinase, FAT and FATC domains are shared by all PIKK kinases; proteins are 2,300 to 3,000 residues and gene models are often split. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: PIKK family (ATR, ATM, TOR, Tra1, DNA-PKcs): one joint tree for mec1 and tel1. Very long genes: fragmented gene models will give several partial hits per genome and false copy counts. Human DNA-PKcs (PRKDC) is a named leaf. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MEC1 (Saccharomyces cerevisiae); rad3 (Schizosaccharomyces pombe); mus-9 (Neurospora crassa); uvsB (Aspergillus nidulans). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Apical kinase for single-stranded DNA and stalled forks. Also the kinase for histone H2A phosphorylation, with Tel1 (the owner's 'H2A phosphorylation machinery'). UniProt function text of P38111 (MEC1, Saccharomyces cerevisiae), quoted: \"Serine/threonine protein kinase which activates checkpoint signaling upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling, thereby acting as a DNA damage sensor. Recognizes the substrate consensus ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38111 MEC1 (Saccharomyces cerevisiae) level B; Q02099 rad3 (Schizosaccharomyces pombe) level B; A7UVV8 mus-9 (Neurospora crassa, unreviewed) level C; Q9UVP2 uvsB (Aspergillus nidulans, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00454, PF02259, PF02260, PF08064, PF23593, PF25030; per reference: P38111 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2368 aa); Q02099 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030 (2386 aa); A7UVV8 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2492 aa); Q9UVP2 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2454 aa). CUT (PROPOSED): long HEAT-repeat N-terminus, FAT domain, PI3K-like kinase domain, FATC domain; the kinase, FAT and FATC domains are shared by all PIKK kinases; proteins are 2,300 to 3,000 residues and gene models are often split. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: PIKK family (ATR, ATM, TOR, Tra1, DNA-PKcs): one joint tree for atr and atm. Very long genes: fragmented gene models will give several partial hits per genome and false copy counts. Human DNA-PKcs (PRKDC) is a named leaf. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MEC1 (Saccharomyces cerevisiae); rad3 (Schizosaccharomyces pombe); mus-9 (Neurospora crassa); uvsB (Aspergillus nidulans). A gene name is valid only with its organism."
 
-  - id: ddc2
-    name: "ATRIP family partner of ATR (Ddc2/Lcd1 of Saccharomyces cerevisiae, Rad26 of Schizosaccharomyces pombe, UvsD of Aspergillus nidulans)"
+  - id: atrip
+    name: "ATRIP family partner of ATR (Ddc2/Lcd1 of Saccharomyces cerevisiae, Rad26 of Schizosaccharomyces pombe, UvsD of Aspergillus nidulans) [S. cerevisiae: DDC2 (LCD1); S. pombe: rad26; human: ATRIP]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 11983176
@@ -432,8 +432,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Brings Mec1/ATR to RPA-coated DNA. UniProt function text of Q04377 (LCD1, Saccharomyces cerevisiae), quoted: \"Forms a complex with the serine/threonine kinase MEC1 which activates checkpoint signaling upon genotoxic stresses. The MEC1-LCD1 complex is recruited by the single-strand-binding protein complex RPA to DNA lesions in order to initiate the DNA repair by ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q04377 LCD1 (Saccharomyces cerevisiae) level A; P36632 rad26 (Schizosaccharomyces pombe) level B; Q9UV54 uvsD (Aspergillus nidulans, unreviewed) level D. DOMAINS (Pfam ids of the UniProt entries): common to all references: none; per reference: Q04377 PF09798 (747 aa); P36632 PF09798 (614 aa); Q9UV54 PF12331,PF21046 (778 aa). CUT (PROPOSED): N-terminal RPA-binding and coiled-coil region, C-terminal HEAT repeats. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: POORLY CONSERVED. Absence calls would not be reliable. No decoy. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: LCD1 (Saccharomyces cerevisiae); rad26 (Schizosaccharomyces pombe); uvsD (Aspergillus nidulans). A gene name is valid only with its organism."
 
-  - id: tel1
-    name: "ATM kinase (Tel1; Mus-21 of Neurospora crassa)"
+  - id: atm
+    name: "ATM kinase (Tel1; Mus-21 of Neurospora crassa) [S. cerevisiae: TEL1; S. pombe: tel1; human: ATM]"
     ec: "2.7.11.1"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006281 'DNA repair' IGI, PMID 25628362
@@ -511,10 +511,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Apical kinase for double-strand breaks, recruited by the MRX complex. UniProt function text of P38110 (TEL1, Saccharomyces cerevisiae), quoted: \"Serine/threonine protein kinase which activates checkpoint signaling upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling, thereby acting as a DNA damage sensor. Recognizes the substrate consensus ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38110 TEL1 (Saccharomyces cerevisiae) level B; O74630 tel1 (Schizosaccharomyces pombe) level B; Q7RZT9 mus-21 (Neurospora crassa) level C; Q5BHE2 tel1 (Aspergillus nidulans) level C; P0CP60 TEL1 (Cryptococcus deneoformans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00454, PF02260, PF11640; per reference: P38110 PF00454,PF02260,PF11640,PF30718 (2787 aa); O74630 PF00454,PF02259,PF02260,PF11640 (2812 aa); Q7RZT9 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718 (2939 aa); Q5BHE2 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718 (2793 aa); P0CP60 PF00454,PF02259,PF02260,PF11640,PF30718 (3023 aa). CUT (PROPOSED): as mec1. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: As mec1. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: TEL1 (Saccharomyces cerevisiae); tel1 (Schizosaccharomyces pombe); mus-21 (Neurospora crassa); tel1 (Aspergillus nidulans); TEL1 (Cryptococcus deneoformans). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Apical kinase for double-strand breaks, recruited by the MRX complex. UniProt function text of P38110 (TEL1, Saccharomyces cerevisiae), quoted: \"Serine/threonine protein kinase which activates checkpoint signaling upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling, thereby acting as a DNA damage sensor. Recognizes the substrate consensus ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38110 TEL1 (Saccharomyces cerevisiae) level B; O74630 tel1 (Schizosaccharomyces pombe) level B; Q7RZT9 mus-21 (Neurospora crassa) level C; Q5BHE2 tel1 (Aspergillus nidulans) level C; P0CP60 TEL1 (Cryptococcus deneoformans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00454, PF02260, PF11640; per reference: P38110 PF00454,PF02260,PF11640,PF30718 (2787 aa); O74630 PF00454,PF02259,PF02260,PF11640 (2812 aa); Q7RZT9 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718 (2939 aa); Q5BHE2 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718 (2793 aa); P0CP60 PF00454,PF02259,PF02260,PF11640,PF30718 (3023 aa). CUT (PROPOSED): as atr. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: As atr. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: TEL1 (Saccharomyces cerevisiae); tel1 (Schizosaccharomyces pombe); mus-21 (Neurospora crassa); tel1 (Aspergillus nidulans); TEL1 (Cryptococcus deneoformans). A gene name is valid only with its organism."
 
-  - id: rad9
-    name: "53BP1-like checkpoint mediator (Rad9 of Saccharomyces cerevisiae, Crb2 of Schizosaccharomyces pombe)"
+  - id: tp53bp1
+    name: "53BP1-like checkpoint mediator (Rad9 of Saccharomyces cerevisiae, Crb2 of Schizosaccharomyces pombe) [S. cerevisiae: RAD9; S. pombe: crb2; human: TP53BP1]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IMP, PMID 9564050
@@ -552,8 +552,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Reader of phosphorylated H2A and methylated histones; adaptor for Rad53 and Chk1 activation. UniProt function text of P14737 (RAD9, Saccharomyces cerevisiae), quoted: \"Essential for cell cycle arrest at the G2 stage following DNA damage by X-irradiation or inactivation of DNA ligase\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P14737 RAD9 (Saccharomyces cerevisiae) level B; P87074 crb2 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00533; per reference: P14737 PF00533,PF08605 (1309 aa); P87074 PF00533,PF18115,PF22395,PF22520 (778 aa). CUT (PROPOSED): Tudor domain and a C-terminal tandem BRCT pair that binds phosphorylated histone H2A. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: POORLY CONSERVED and BRCT repeats are promiscuous. Absence calls would not be reliable. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD9 (Saccharomyces cerevisiae); crb2 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: mrc1
-    name: "Claspin family replication checkpoint mediator (Mrc1)"
+  - id: clspn
+    name: "Claspin family replication checkpoint mediator (Mrc1) [S. cerevisiae: MRC1; S. pombe: mrc1; human: CLSPN]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000076 'DNA replication checkpoint signaling' IMP, PMID 11331602
@@ -579,8 +579,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Adaptor between Mec1 and Rad53/Cds1 at stalled forks. UniProt function text of P25588 (MRC1, Saccharomyces cerevisiae), quoted: \"Required for normal DNA replication. Phosphorylated in response to DNA replication stress. Phosphorylation allows it to mediate the activation of RAD53\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P25588 MRC1 (Saccharomyces cerevisiae) level B; Q9P7T4 mrc1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF09444; per reference: P25588 PF09444 (1096 aa); Q9P7T4 PF09444 (1019 aa). CUT (PROPOSED): mostly disordered; no Pfam domain common to the references is expected. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: POORLY CONSERVED. Absence calls would not be reliable. No decoy. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MRC1 (Saccharomyces cerevisiae); mrc1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad53
-    name: "Chk2 family effector kinase (Rad53 of Saccharomyces cerevisiae, Cds1 of Schizosaccharomyces pombe, Prd-4 of Neurospora crassa)"
+  - id: chek2
+    name: "Chk2 family effector kinase (Rad53 of Saccharomyces cerevisiae, Cds1 of Schizosaccharomyces pombe, Prd-4 of Neurospora crassa) [S. cerevisiae: RAD53; S. pombe: cds1; human: CHEK2]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IGI, PMID 7926756
@@ -645,7 +645,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Effector kinase of the checkpoint. UniProt function text of P22216 (RAD53, Saccharomyces cerevisiae), quoted: \"Controls S-phase checkpoint as well as G1 and G2 DNA damage checkpoints. Phosphorylates proteins on serine, threonine, and tyrosine. Prevents entry into anaphase and mitotic exit after DNA damage via regulation of the Polo kinase CDC5. Seems to be involved ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P22216 RAD53 (Saccharomyces cerevisiae) level B; Q09170 cds1 (Schizosaccharomyces pombe) level B; Q7SEK0 prd-4 (Neurospora crassa, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00069, PF00498; per reference: P22216 PF00069,PF00498 (821 aa); Q09170 PF00069,PF00498 (460 aa); Q7SEK0 PF00069,PF00498 (702 aa). CUT (PROPOSED): FHA domain(s) and a protein kinase domain; the kinase domain is shared with every CAMK-group kinase. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: PROMISCUOUS FAMILY (protein kinases). FHA-kinase subfamily: Rad53/Cds1, Dun1 and the meiotic Mek1 need one joint tree. Neurospora crassa has two Chk2-like genes (prd-4 and mus-59, both unreviewed): copy number is a signal. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD53 (Saccharomyces cerevisiae); cds1 (Schizosaccharomyces pombe); prd-4 (Neurospora crassa). A gene name is valid only with its organism."
 
   - id: dun1
-    name: "Dun1 kinase (FHA kinase of Saccharomyces cerevisiae; controls ribonucleotide reductase genes through Rfx1/Crt1)"
+    name: "Dun1 kinase (FHA kinase of Saccharomyces cerevisiae; controls ribonucleotide reductase genes through Rfx1/Crt1) [S. cerevisiae: DUN1]"
     ec: "2.7.11.1"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IMP, PMID 11904430
@@ -680,10 +680,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Listed by the owner (Mag1/Dun1 pathway components). Part of the damage-responsive transcription arm. UniProt function text of P39009 (DUN1, Saccharomyces cerevisiae), quoted: \"Transducer of the DNA damage signal. Phosphorylates SML1 on serine residues. Cooperates with the PAN deadenylation complex in the regulation of RAD5 mRNA levels and cell survival in response to replicational stress\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P39009 DUN1 (Saccharomyces cerevisiae) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00069, PF00498; per reference: P39009 PF00069,PF00498 (513 aa). CUT (PROPOSED): as rad53. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE STEP inside the FHA-kinase tree. Whether a Dun1 ortholog exists outside Saccharomycotina is not checked. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: DUN1 (Saccharomyces cerevisiae). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Listed by the owner (Mag1/Dun1 pathway components). Part of the damage-responsive transcription arm. UniProt function text of P39009 (DUN1, Saccharomyces cerevisiae), quoted: \"Transducer of the DNA damage signal. Phosphorylates SML1 on serine residues. Cooperates with the PAN deadenylation complex in the regulation of RAD5 mRNA levels and cell survival in response to replicational stress\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P39009 DUN1 (Saccharomyces cerevisiae) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00069, PF00498; per reference: P39009 PF00069,PF00498 (513 aa). CUT (PROPOSED): as chek2. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE STEP inside the FHA-kinase tree. Whether a Dun1 ortholog exists outside Saccharomycotina is not checked. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: DUN1 (Saccharomyces cerevisiae). A gene name is valid only with its organism."
 
-  - id: chk1
-    name: "Chk1 effector kinase"
+  - id: chek1
+    name: "Chk1 effector kinase [S. cerevisiae: CHK1; S. pombe: chk1; human: CHEK1]"
     ec: "2.7.11.1"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000077 'DNA damage checkpoint signaling' IDA, PMID 11390356
@@ -735,8 +735,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Effector kinase of the DNA damage checkpoint. UniProt function text of P38147 (CHK1, Saccharomyces cerevisiae), quoted: \"Serine/threonine-protein kinase which is required for checkpoint-mediated cell cycle arrest and activation of DNA repair in response to the presence of DNA damage or unreplicated DNA. May also negatively regulate cell cycle progression during unperturbed ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38147 CHK1 (Saccharomyces cerevisiae) level B; P34208 chk1 (Schizosaccharomyces pombe) level B; P0C198 CHK1 (Mycosarcoma maydis) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00069; per reference: P38147 PF00069 (527 aa); P34208 PF00069 (496 aa); P0C198 PF00069 (662 aa). CUT (PROPOSED): N-terminal protein kinase domain and a C-terminal regulatory domain. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: PROMISCUOUS FAMILY (protein kinases): needs a tree with other CAMK-like kinases. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: CHK1 (Saccharomyces cerevisiae); chk1 (Schizosaccharomyces pombe); CHK1 (Mycosarcoma maydis). A gene name is valid only with its organism."
 
-  - id: rfx1
-    name: "RFX-family transcription factor (Rfx1/Crt1 of Saccharomyces cerevisiae; Sak1 of Schizosaccharomyces pombe)"
+  - id: rfx
+    name: "RFX-family transcription factor (Rfx1/Crt1 of Saccharomyces cerevisiae; Sak1 of Schizosaccharomyces pombe) [S. cerevisiae: RFX1 (CRT1); S. pombe: sak1]"
     ec: null
     refs:
       # Evidence level D: none (no GO term of the evidence set on the entry).
@@ -772,8 +772,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Repressor of damage-inducible genes, removed after Dun1 phosphorylation. The owner asked for SOS-like transcription factors 'where HMM-able': the family is HMM-able, the function is not transferable by homology. UniProt function text of P48743 (RFX1, Saccharomyces cerevisiae), quoted: \"\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P48743 RFX1 (Saccharomyces cerevisiae) level D; P48383 sak1 (Schizosaccharomyces pombe) level D; Q59V88 RFX1 (Candida albicans) level D. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02257, PF25340; per reference: P48743 PF02257,PF25340 (811 aa); P48383 PF02257,PF25340 (766 aa); Q59V88 PF02257,PF25340 (851 aa). CUT (PROPOSED): RFX winged-helix DNA-binding domain (PF02257) and a dimerisation region. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: 'FAMILY PRESENT' ONLY: the RFX family is one family in fungi and the DNA-damage role is shown for S. cerevisiae Rfx1/Crt1. Sak1 of S. pombe and other fungal RFX proteins have other described roles (cell cycle, adhesion; UniProt names). A hit shows an RFX factor, not a damage-responsive repressor. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RFX1 (Saccharomyces cerevisiae); sak1 (Schizosaccharomyces pombe); RFX1 (Candida albicans). A gene name is valid only with its organism."
 
-  - id: tof1
-    name: "Timeless family fork protection protein (Tof1 of Saccharomyces cerevisiae, Swi1 of Schizosaccharomyces pombe)"
+  - id: timeless
+    name: "Timeless family fork protection protein (Tof1 of Saccharomyces cerevisiae, Swi1 of Schizosaccharomyces pombe) [S. cerevisiae: TOF1; S. pombe: swi1; human: TIMELESS]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000076 'DNA replication checkpoint signaling' IMP, PMID 12944972
@@ -799,8 +799,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Fork protection complex, with Csm3; needed for the replication checkpoint. UniProt function text of P53840 (TOF1, Saccharomyces cerevisiae), quoted: \"Forms a fork protection complex (FPC) with CSM3 and which is required for chromosome segregation during meiosis and DNA damage repair. FPC coordinates leading and lagging strand synthesis and moves with the replication fork. FPC stabilizes replication ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P53840 TOF1 (Saccharomyces cerevisiae) level B; Q9UUM2 swi1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF04821, PF05029, PF27570; per reference: P53840 PF04821,PF05029,PF27570 (1238 aa); Q9UUM2 PF04821,PF05029,PF27570 (971 aa). CUT (PROPOSED): N-terminal Timeless domain; long variable C-terminus. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: No decoy. Likely present in every genome. Gene-name trap: SWI1 of S. cerevisiae is a SWI/SNF subunit (MEASURED, discover.py). CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: TOF1 (Saccharomyces cerevisiae); swi1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: csm3
-    name: "Tipin family fork protection protein (Csm3 of Saccharomyces cerevisiae, Swi3 of Schizosaccharomyces pombe)"
+  - id: tipin
+    name: "Tipin family fork protection protein (Csm3 of Saccharomyces cerevisiae, Swi3 of Schizosaccharomyces pombe) [S. cerevisiae: CSM3; S. pombe: swi3; human: TIPIN]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006281 'DNA repair' IDA, PMID 16418273
@@ -827,7 +827,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Fork protection complex, with Tof1. UniProt function text of Q04659 (CSM3, Saccharomyces cerevisiae), quoted: \"Forms a fork protection complex (FPC) with TOF1 which is required for chromosome segregation during meiosis and DNA damage repair. FPC coordinates leading and lagging strand synthesis and moves with the replication fork. FPC stabilizes replication forks in ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q04659 CSM3 (Saccharomyces cerevisiae) level B; O14350 swi3 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF07962; per reference: Q04659 PF07962 (317 aa); O14350 PF07962 (181 aa). CUT (PROPOSED): one short conserved domain. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: Short protein with one small conserved region. No decoy. Gene-name trap: SWI3 of S. cerevisiae is a SWI/SNF subunit (MEASURED, discover.py). CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: CSM3 (Saccharomyces cerevisiae); swi3 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: parp
-    name: "poly(ADP-ribose) polymerase (unreviewed entries of Aspergillus nidulans and Neurospora crassa; human PARP1)"
+    name: "poly(ADP-ribose) polymerase (unreviewed entries of Aspergillus nidulans and Neurospora crassa; human PARP1) [human: PARP1]"
     ec: "2.4.2.30"
     refs:
       # UNREVIEWED entry. Evidence level C: annotation only (no experimental GO code in the evidence set).
@@ -869,7 +869,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DNA strand-break sensor. Saccharomyces cerevisiae and Schizosaccharomyces pombe have no reviewed PARP entry, so this is a presence/absence step. Listed with an oxidative link because PARP responds to single-strand breaks, a main product of oxidative damage (PROPOSED). UniProt function text of G5EB68 (ANIA_03129, Aspergillus nidulans), quoted: \"\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): G5EB68 ANIA_03129 (Aspergillus nidulans, unreviewed) level C; Q7S7M3 parp (Neurospora crassa, unreviewed) level C; P09874 PARP1 (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00533, PF00644, PF02877, PF05406; per reference: G5EB68 PF00533,PF00644,PF02877,PF05406 (675 aa); Q7S7M3 PF00533,PF00644,PF02877,PF05406 (670 aa); P09874 PF00533,PF00644,PF00645,PF02877,PF05406,PF08063,PF21728 (1014 aa). CUT (PROPOSED): BRCT, WGR, PARP regulatory and PARP catalytic domains in the fungal entries; the catalytic domain (PF00644) is the HMM target. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: No reviewed fungal entry (MEASURED: 0 reviewed fungal entries with Pfam PF00644). Both fungal references are unreviewed, annotation only. The PF00644 query also found two Aspergillus E2-like proteins with a PARP domain (Q4WQT4, Q5BG47); they are not references and were not examined. CLASS: signalling. PROTECTANT LINK (PROPOSED): ox. Gene names: ANIA_03129 (Aspergillus nidulans); parp (Neurospora crassa); PARP1 (Homo sapiens). A gene name is valid only with its organism."
 
   - id: ddb1
-    name: "DDB1 (Cul4 adaptor; Ddb1 of Schizosaccharomyces pombe)"
+    name: "DDB1 (Cul4 adaptor; Ddb1 of Schizosaccharomyces pombe) [S. pombe: ddb1; human: DDB1]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000724 'double-strand break repair via homologous recombination' EXP, PMID 27098497

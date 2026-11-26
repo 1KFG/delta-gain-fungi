@@ -16,8 +16,8 @@
 | rev3 | Q1K906 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
 | rev7 | P38927 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11313481 |
 | rev7 | Q0E7J8 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11859360 |
-| rad30 | Q04049 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 10601233 |
-| rad30 | O42917 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 20404181 |
+| polh | Q04049 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 10601233 |
+| polh | O42917 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 20404181 |
 | polk | O74944 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12514100 |
 | polk | Q9UBT6 | Homo sapiens | 11024016 |
 | rad6 | P06104 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 23390378 |
@@ -43,7 +43,7 @@ None.
 - rev1 (optional=true)
 - rev3 (optional=true)
 - rev7 (optional=true)
-- rad30 (optional=true)
+- polh (optional=true)
 - polk (optional=true)
 - rad6 (optional=true)
 - rad18 (optional=true)

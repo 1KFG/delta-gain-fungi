@@ -49,15 +49,15 @@ routes:
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: uv_excision
     name: "UV damage endonuclease route (alternative excision repair)"
-    step_ids: [uve1]
+    step_ids: [uvde]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: alkylation_reversal
     name: "direct reversal of alkylation damage"
-    step_ids: [mgt1, atl1, alkb]
+    step_ids: [mgmt, atl, alkb]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
 steps:
   - id: cpd_photolyase
-    name: "CPD photolyase, class I (Phr1 of Saccharomyces cerevisiae, Phr of Neurospora crassa)"
+    name: "CPD photolyase, class I (Phr1 of Saccharomyces cerevisiae, Phr of Neurospora crassa) [S. cerevisiae: PHR1]"
     ec: "4.1.99.3"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003904 'deoxyribodipyrimidine photo-lyase activity' IDA, PMID 2911265
@@ -250,8 +250,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS and BOUNDARY: the owner listed cryptochrome/CRY-DASH as a UV-sensing photoreceptor. It is kept in this file because it is one protein family with the photolyases and can only be called in their joint tree. Whether a fungal CRY-DASH is a photoreceptor, a single-strand DNA photolyase, or both is not decided here. UniProt function text of Q7SI68 (cry, Neurospora crassa), quoted: \"May have a photoreceptor function\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q7SI68 cry (Neurospora crassa) level C; Q4I1Q6 FGSG_08852 (Gibberella zeae) level C; Q84KJ5 CRYD (Arabidopsis thaliana, non-fungal) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00875, PF03441; per reference: Q7SI68 PF00875,PF03441 (745 aa); Q4I1Q6 PF00875,PF03441 (697 aa); Q84KJ5 PF00875,PF03441 (569 aa). CUT (PROPOSED): as cpd_photolyase. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Both fungal entries are named 'Putative cryptochrome DASH' in UniProt. Their function is not shown in the records. CLASS: signalling. PROTECTANT LINK (PROPOSED): uv. Gene names: cry (Neurospora crassa); FGSG_08852 (Gibberella zeae); CRYD (Arabidopsis thaliana). A gene name is valid only with its organism."
 
-  - id: uve1
-    name: "UV damage endonuclease (Uve1 of Schizosaccharomyces pombe, Mus-18 of Neurospora crassa)"
+  - id: uvde
+    name: "UV damage endonuclease (Uve1 of Schizosaccharomyces pombe, Mus-18 of Neurospora crassa) [S. pombe: uve1]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0000404 'heteroduplex DNA loop binding' IDA, PMID 10801329
@@ -288,10 +288,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Cuts DNA at UV photoproducts and starts an excision route that does not need NER. Saccharomyces cerevisiae has no reviewed entry (MEASURED, discover.py). KEY STEP for the pigment comparison. UniProt function text of Q10988 (uve1, Schizosaccharomyces pombe), quoted: \"Endonuclease for the repair of UV-irradiated DNA. Involved in the excision of cyclobutane pyrimidine dimers (CPD) and 6-4 pyrimidine pyrimidones (6-4PP) which forms the UV damage repair (UVDR) pathway. Also functions in oxidative damage repair in vivo. ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q10988 uve1 (Schizosaccharomyces pombe) level A; Q01408 mus-18 (Neurospora crassa) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF03851; per reference: Q10988 PF03851 (599 aa); Q01408 PF03851 (656 aa). CUT (PROPOSED): single UvdE domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: Endonuclease IV (apn1) has a related fold (curator's memory) and is the decoy. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: uve1 (Schizosaccharomyces pombe); mus-18 (Neurospora crassa). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Cuts DNA at UV photoproducts and starts an excision route that does not need NER. Saccharomyces cerevisiae has no reviewed entry (MEASURED, discover.py). KEY STEP for the pigment comparison. UniProt function text of Q10988 (uve1, Schizosaccharomyces pombe), quoted: \"Endonuclease for the repair of UV-irradiated DNA. Involved in the excision of cyclobutane pyrimidine dimers (CPD) and 6-4 pyrimidine pyrimidones (6-4PP) which forms the UV damage repair (UVDR) pathway. Also functions in oxidative damage repair in vivo. ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q10988 uve1 (Schizosaccharomyces pombe) level A; Q01408 mus-18 (Neurospora crassa) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF03851; per reference: Q10988 PF03851 (599 aa); Q01408 PF03851 (656 aa). CUT (PROPOSED): single UvdE domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: Endonuclease IV (step endo4) has a related fold (curator's memory) and is the decoy. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: uve1 (Schizosaccharomyces pombe); mus-18 (Neurospora crassa). A gene name is valid only with its organism."
 
-  - id: mgt1
-    name: "O6-methylguanine-DNA methyltransferase (Mgt1 of Saccharomyces cerevisiae)"
+  - id: mgmt
+    name: "O6-methylguanine-DNA methyltransferase (Mgt1 of Saccharomyces cerevisiae) [S. cerevisiae: MGT1; human: MGMT]"
     ec: "2.1.1.63"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003908 'methylated-DNA-[protein]-cysteine S-methyltransferase activity' IDA, PMID 2065659
@@ -343,10 +343,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Transfers the methyl group of O6-methylguanine to its own cysteine. UniProt function text of P26188 (MGT1, Saccharomyces cerevisiae), quoted: \"Involved in the cellular defense against the biological effects of O6-methylguanine (O6-MeG) and O4-methylthymine (O4-MeT) in DNA. Repairs the methylated nucleobase in DNA by stoichiometrically transferring the methyl group to a cysteine residue in the ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P26188 MGT1 (Saccharomyces cerevisiae) level A; Q5A0Y8 MGT1 (Candida albicans) level C; P16455 MGMT (Homo sapiens, non-fungal) level C; P0AFH0 ogt (Escherichia coli, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01035; per reference: P26188 PF01035 (188 aa); Q5A0Y8 PF01035 (175 aa); P16455 PF01035,PF02870 (207 aa); P0AFH0 PF01035,PF02870 (171 aa). CUT (PROPOSED): single DNA-binding methyltransferase domain (PF01035); no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: All 8 reviewed fungal entries with the gene name MGT1 are Saccharomycotina (MEASURED, discover.py). The alkyltransferase-like proteins (atl1) share the Pfam domain and lack the active-site cysteine (curator's memory): a tree or an active-site check is needed. CLASS: repair. PROTECTANT LINK (PROPOSED): alk. Gene names: MGT1 (Saccharomyces cerevisiae); MGT1 (Candida albicans); MGMT (Homo sapiens); ogt (Escherichia coli). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Transfers the methyl group of O6-methylguanine to its own cysteine. UniProt function text of P26188 (MGT1, Saccharomyces cerevisiae), quoted: \"Involved in the cellular defense against the biological effects of O6-methylguanine (O6-MeG) and O4-methylthymine (O4-MeT) in DNA. Repairs the methylated nucleobase in DNA by stoichiometrically transferring the methyl group to a cysteine residue in the ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P26188 MGT1 (Saccharomyces cerevisiae) level A; Q5A0Y8 MGT1 (Candida albicans) level C; P16455 MGMT (Homo sapiens, non-fungal) level C; P0AFH0 ogt (Escherichia coli, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01035; per reference: P26188 PF01035 (188 aa); Q5A0Y8 PF01035 (175 aa); P16455 PF01035,PF02870 (207 aa); P0AFH0 PF01035,PF02870 (171 aa). CUT (PROPOSED): single DNA-binding methyltransferase domain (PF01035); no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: All 8 reviewed fungal entries with the gene name MGT1 are Saccharomycotina (MEASURED, discover.py). The alkyltransferase-like proteins (step atl) share the Pfam domain and lack the active-site cysteine (curator's memory): a tree or an active-site check is needed. CLASS: repair. PROTECTANT LINK (PROPOSED): alk. Gene names: MGT1 (Saccharomyces cerevisiae); MGT1 (Candida albicans); MGMT (Homo sapiens); ogt (Escherichia coli). A gene name is valid only with its organism."
 
-  - id: atl1
-    name: "alkyltransferase-like protein (Atl1 of Schizosaccharomyces pombe)"
+  - id: atl
+    name: "alkyltransferase-like protein (Atl1 of Schizosaccharomyces pombe) [S. pombe: atl1]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 16679453
@@ -388,10 +388,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: binds O6-alkylguanine without transfer and hands the lesion to NER. mgt1 versus atl1 is a subfamily-composition signal. UniProt function text of Q9UTN9 (atl1, Schizosaccharomyces pombe), quoted: \"Involved in DNA damage recognition. Binds DNA containing O(6)-methylguanine and larger O(6)-alkylguanine adducts. The DNA is bent, the damaged base is rotated out of the DNA duplex into a hydrophobic binding pocket (nucleotide flipping), with Arg-39 ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q9UTN9 atl1 (Schizosaccharomyces pombe) level A; P0AFP2 atl (Escherichia coli, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01035; per reference: Q9UTN9 PF01035 (108 aa); P0AFP2 PF01035 (129 aa). CUT (PROPOSED): single domain (PF01035); no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: One fungal reference; the second is from Escherichia coli. Short protein (108 residues in S. pombe). CLASS: recognition. PROTECTANT LINK (PROPOSED): alk. Gene names: atl1 (Schizosaccharomyces pombe); atl (Escherichia coli). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: binds O6-alkylguanine without transfer and hands the lesion to NER. mgmt versus atl is a subfamily-composition signal. UniProt function text of Q9UTN9 (atl1, Schizosaccharomyces pombe), quoted: \"Involved in DNA damage recognition. Binds DNA containing O(6)-methylguanine and larger O(6)-alkylguanine adducts. The DNA is bent, the damaged base is rotated out of the DNA duplex into a hydrophobic binding pocket (nucleotide flipping), with Arg-39 ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q9UTN9 atl1 (Schizosaccharomyces pombe) level A; P0AFP2 atl (Escherichia coli, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01035; per reference: Q9UTN9 PF01035 (108 aa); P0AFP2 PF01035 (129 aa). CUT (PROPOSED): single domain (PF01035); no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: One fungal reference; the second is from Escherichia coli. Short protein (108 residues in S. pombe). CLASS: recognition. PROTECTANT LINK (PROPOSED): alk. Gene names: atl1 (Schizosaccharomyces pombe); atl (Escherichia coli). A gene name is valid only with its organism."
 
   - id: alkb
-    name: "AlkB family DNA dioxygenase (probe step; Escherichia coli AlkB, human ALKBH2 and ALKBH3)"
+    name: "AlkB family DNA dioxygenase (probe step; Escherichia coli AlkB, human ALKBH2 and ALKBH3) [human: ALKBH2; ALKBH3]"
     ec: "1.14.11.33"
     refs:
       # NON-FUNGAL reference: for tree placement only, never fungal evidence. Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006281 'DNA repair' IMP, PMID 10950872

@@ -19,14 +19,14 @@
 | cry_dash | Q7SI68 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12655011 |
 | cry_dash | Q4I1Q6 | Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) | 17823352 |
 | cry_dash | Q84KJ5 | Arabidopsis thaliana | 19074258 |
-| uve1 | Q10988 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 10801329 |
-| uve1 | Q01408 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 7774597 |
-| mgt1 | P26188 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 2065659 |
-| mgt1 | Q5A0Y8 | Candida albicans (strain SC5314 / ATCC MYA-2876) | 15123810 |
-| mgt1 | P16455 | Homo sapiens | 2405387 |
-| mgt1 | P0AFH0 | Escherichia coli (strain K12) | 2685744 |
-| atl1 | Q9UTN9 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 16679453 |
-| atl1 | P0AFP2 | Escherichia coli (strain K12) | 16027108 |
+| uvde | Q10988 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 10801329 |
+| uvde | Q01408 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 7774597 |
+| mgmt | P26188 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 2065659 |
+| mgmt | Q5A0Y8 | Candida albicans (strain SC5314 / ATCC MYA-2876) | 15123810 |
+| mgmt | P16455 | Homo sapiens | 2405387 |
+| mgmt | P0AFH0 | Escherichia coli (strain K12) | 2685744 |
+| atl | Q9UTN9 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 16679453 |
+| atl | P0AFP2 | Escherichia coli (strain K12) | 16027108 |
 | alkb | P05050 | Escherichia coli (strain K12) | 10950872 |
 | alkb | Q6NS38 | Homo sapiens | 18432238 |
 | alkb | Q96Q83 | Homo sapiens | 20714506 |
@@ -40,9 +40,9 @@ None.
 - cpd_photolyase (optional=true)
 - photolyase_64 (optional=true)
 - cry_dash (optional=true)
-- uve1 (optional=true)
-- mgt1 (optional=true)
-- atl1 (optional=true)
+- uvde (optional=true)
+- mgmt (optional=true)
+- atl (optional=true)
 - alkb (optional=true)
 
 ## UniProt-checked (machine rule), generated 2026-11-26
@@ -60,9 +60,9 @@ References with uniprot_checked: false, and why:
 | photolyase_64 | J4WK53 | PHR2 | Beauveria bassiana | C | annotation only (no experimental GO code in the evidence set) |
 | cry_dash | Q7SI68 | cry | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
 | cry_dash | Q4I1Q6 | FGSG_08852 | Gibberella zeae | C | annotation only (no experimental GO code in the evidence set) |
-| uve1 | Q01408 | mus-18 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
-| mgt1 | Q5A0Y8 | MGT1 | Candida albicans | C | annotation only (no experimental GO code in the evidence set) |
-| mgt1 | P16455 | MGMT | Homo sapiens | C | annotation only (no experimental GO code in the evidence set) |
+| uvde | Q01408 | mus-18 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
+| mgmt | Q5A0Y8 | MGT1 | Candida albicans | C | annotation only (no experimental GO code in the evidence set) |
+| mgmt | P16455 | MGMT | Homo sapiens | C | annotation only (no experimental GO code in the evidence set) |
 
 ## Steps to look at first
 

@@ -45,7 +45,7 @@ verified: false
 routes:
   - id: tls_polymerases
     name: "translesion polymerases"
-    step_ids: [rev1, rev3, rev7, rad30, polk]
+    step_ids: [rev1, rev3, rev7, polh, polk]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: prr_ubiquitin_control
     name: "PCNA ubiquitination (Rad6-Rad18) and template switching (Rad5)"
@@ -53,7 +53,7 @@ routes:
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
 steps:
   - id: rev1
-    name: "Rev1 (Y-family deoxycytidyl transferase)"
+    name: "Rev1 (Y-family deoxycytidyl transferase) [S. cerevisiae: REV1; S. pombe: rev1; human: REV1]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003887 'DNA-directed DNA polymerase activity' IDA, PMID 8751446
@@ -95,10 +95,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Scaffold and dCMP transferase for mutagenic bypass. UniProt function text of P12689 (REV1, Saccharomyces cerevisiae), quoted: \"Involved in the translesion DNA synthesis (TLS) branch of the DNA damage tolerance (DDT) pathway, that bypasses replication-blocking lesions without removing them; can play both a catalytic role as a deoxycytidyl transferase and a non-catalytic role as a ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P12689 REV1 (Saccharomyces cerevisiae) level A; O94623 rev1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00817, PF11799, PF16589, PF21999; per reference: P12689 PF00817,PF11799,PF16589,PF21999 (985 aa); O94623 PF00817,PF11799,PF16589,PF16727,PF21999 (935 aa). CUT (PROPOSED): N-terminal BRCT domain, Y-family polymerase core (catalytic domain plus little-finger domain) and C-terminal interaction domain; the core is shared by the Y family. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Y-family polymerases (Rev1, Pol eta, Pol kappa): one joint tree for rev1, rad30 and polk. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: REV1 (Saccharomyces cerevisiae); rev1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Scaffold and dCMP transferase for mutagenic bypass. UniProt function text of P12689 (REV1, Saccharomyces cerevisiae), quoted: \"Involved in the translesion DNA synthesis (TLS) branch of the DNA damage tolerance (DDT) pathway, that bypasses replication-blocking lesions without removing them; can play both a catalytic role as a deoxycytidyl transferase and a non-catalytic role as a ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P12689 REV1 (Saccharomyces cerevisiae) level A; O94623 rev1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00817, PF11799, PF16589, PF21999; per reference: P12689 PF00817,PF11799,PF16589,PF21999 (985 aa); O94623 PF00817,PF11799,PF16589,PF16727,PF21999 (935 aa). CUT (PROPOSED): N-terminal BRCT domain, Y-family polymerase core (catalytic domain plus little-finger domain) and C-terminal interaction domain; the core is shared by the Y family. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Y-family polymerases (Rev1, Pol eta, Pol kappa): one joint tree for rev1, polh and polk. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: REV1 (Saccharomyces cerevisiae); rev1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: rev3
-    name: "DNA polymerase zeta catalytic subunit (Rev3; Upr-1 of Neurospora crassa)"
+    name: "DNA polymerase zeta catalytic subunit (Rev3; Upr-1 of Neurospora crassa) [S. cerevisiae: REV3; S. pombe: rev3; human: REV3L]"
     ec: "2.7.7.7"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003887 'DNA-directed DNA polymerase activity' IDA, PMID 8658138
@@ -151,7 +151,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Extension step of mutagenic bypass. UniProt function text of P14284 (REV3, Saccharomyces cerevisiae), quoted: \"Catalytic subunit of the DNA polymerase zeta complex, an error-prone polymerase specialized in translesion DNA synthesis (TLS) (PubMed:2676986, PubMed:8658138, PubMed:11316789). Has a role in the bypass of abasic sites and T-T (6-4) UV photoproducts; this ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P14284 REV3 (Saccharomyces cerevisiae) level A; Q9P6L6 rev3 (Schizosaccharomyces pombe) level B; Q1K906 upr-1 (Neurospora crassa, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00136, PF03104, PF14260, PF24055; per reference: P14284 PF00136,PF03104,PF14260,PF24055,PF24065 (1504 aa); Q9P6L6 PF00136,PF03104,PF14260,PF24055 (1480 aa); Q1K906 PF00136,PF03104,PF14260,PF24055,PF24065 (1938 aa). CUT (PROPOSED): B-family polymerase: N-terminal domain, exonuclease-like domain, polymerase domain, C-terminal zinc-finger domain; all shared with the replicative polymerases. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: B-family polymerases alpha, delta, epsilon are decoys: needs a tree. Long protein (about 1,500 to 1,900 residues). CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: REV3 (Saccharomyces cerevisiae); rev3 (Schizosaccharomyces pombe); upr-1 (Neurospora crassa). A gene name is valid only with its organism."
 
   - id: rev7
-    name: "Rev7 (HORMA-domain subunit of polymerase zeta)"
+    name: "Rev7 (HORMA-domain subunit of polymerase zeta) [S. cerevisiae: REV7; S. pombe: rev7; human: MAD2L2 (REV7)]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0042276 'error-prone translesion synthesis' IDA, PMID 11313481
@@ -184,8 +184,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Regulatory subunit of polymerase zeta. UniProt function text of P38927 (REV7, Saccharomyces cerevisiae), quoted: \"Processivity subunit of the DNA polymerase zeta complex, an error-prone polymerase specialized in translesion DNA synthesis (TLS) (PubMed:7871890, PubMed:8658138, PubMed:11316789, PubMed:20388628). Has a role in the bypass of abasic sites and T-T (6-4) UV ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P38927 REV7 (Saccharomyces cerevisiae) level B; Q0E7J8 rev7 (Schizosaccharomyces pombe) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02301; per reference: P38927 PF02301 (245 aa); Q0E7J8 PF02301 (213 aa). CUT (PROPOSED): single HORMA domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Mad2 shares the HORMA domain. Short and divergent. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: REV7 (Saccharomyces cerevisiae); rev7 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad30
-    name: "DNA polymerase eta (Rad30 of Saccharomyces cerevisiae; N-terminal part of Eso1 of Schizosaccharomyces pombe)"
+  - id: polh
+    name: "DNA polymerase eta (Rad30 of Saccharomyces cerevisiae; N-terminal part of Eso1 of Schizosaccharomyces pombe) [S. cerevisiae: RAD30; S. pombe: eso1 (N-terminal part); human: POLH]"
     ec: "2.7.7.7"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003887 'DNA-directed DNA polymerase activity' IDA, PMID 10601233
@@ -202,6 +202,9 @@ steps:
         pmid: "20404181"
         verified: false
         uniprot_checked: true
+        # PROPOSED cut: residues 1-567 of the 872 aa protein. The FASTA record is the cut;
+        # region [1, 567] is the whole cut record. Basis: hmmscan --cut_ga with Pfam 38.2 (polh_pfam_domains.tsv): polymerase-part domains IMS PF00817 (env 32-254), POLH-Rev1_HhH PF21704 (env 276-331) and zf_UBZ PF18439 (env 536-567); acetyltransferase-part domains zf-C2H2_3 PF13878 (env 643-679) and Acetyltransf_13 PF13880 (env 794-861). The cut 1-567 ends at the last residue of the last polymerase-part envelope. PROPOSED.
+        region: [1, 567]
     decoys:
       - accession: P12689
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
@@ -227,10 +230,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Error-free bypass of UV cyclobutane dimers. KEY STEP for the pigment comparison. UniProt function text of Q04049 (RAD30, Saccharomyces cerevisiae), quoted: \"DNA polymerase specifically involved in DNA repair. Plays an important role in translesion synthesis, where the normal high fidelity DNA polymerases cannot proceed and DNA synthesis stalls. Plays an important role in the repair of UV-induced pyrimidine ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q04049 RAD30 (Saccharomyces cerevisiae) level A; O42917 eso1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00817; per reference: Q04049 PF00817,PF11799 (632 aa); O42917 PF00817,PF13878,PF13880,PF18439,PF21704 (872 aa). CUT (PROPOSED): FUSION CASE. Eso1 of S. pombe is a fusion of polymerase eta (N-terminal) and the Eco1-type cohesin acetyltransferase (C-terminal), by its UniProt name 'N-acetyltransferase eso1 (ECO1 homolog)'. The reference must be cut to the polymerase region before the HMM build; the region coordinates are NOT set in this pass (the YAML has no `region` for it). No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Until the Eso1 reference is cut, an HMM built from this file would also hit Eco1 acetyltransferases. Eco1 of S. cerevisiae is the decoy for that reason. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD30 (Saccharomyces cerevisiae); eso1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Error-free bypass of UV cyclobutane dimers. KEY STEP for the pigment comparison. UniProt function text of Q04049 (RAD30, Saccharomyces cerevisiae), quoted: \"DNA polymerase specifically involved in DNA repair. Plays an important role in translesion synthesis, where the normal high fidelity DNA polymerases cannot proceed and DNA synthesis stalls. Plays an important role in the repair of UV-induced pyrimidine ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q04049 RAD30 (Saccharomyces cerevisiae) level A; O42917 eso1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00817; per reference: Q04049 PF00817,PF11799 (632 aa); O42917 PF00817,PF13878,PF13880,PF18439,PF21704 (872 aa). CUT (PROPOSED): FUSION CASE. Eso1 of S. pombe is a fusion of polymerase eta (N-terminal) and the Eco1-type cohesin acetyltransferase (C-terminal), by its UniProt name 'N-acetyltransferase eso1 (ECO1 homolog)'. The Eso1 reference is cut to residues 1-567 (PROPOSED, from a Pfam 38.2 domain search); the step FASTA holds the cut record and refs/dna_repair_tls/full_length/polh.faa holds the full sequences. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: The cut point is PROPOSED from Pfam domain envelopes, not from a structure or a paper. Eco1 of S. cerevisiae stays as a decoy to show that the cut record does not hit Eco1 acetyltransferases. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD30 (Saccharomyces cerevisiae); eso1 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: polk
-    name: "DNA polymerase kappa, DinB family (Mug40 of Schizosaccharomyces pombe)"
+    name: "DNA polymerase kappa, DinB family (Mug40 of Schizosaccharomyces pombe) [S. pombe: mug40; human: POLK]"
     ec: "2.7.7.7"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006974 'DNA damage response' IMP, PMID 12514100
@@ -269,7 +272,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Saccharomyces cerevisiae has no reviewed DinB-family entry (discover.py). A candidate loss step. UniProt function text of O74944 (mug40, Schizosaccharomyces pombe), quoted: \"DNA polymerase specifically involved in DNA repair. Plays an important role in translesion synthesis, where the normal high-fidelity DNA polymerases cannot proceed and DNA synthesis stalls. Has a role in meiosis\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): O74944 mug40 (Schizosaccharomyces pombe) level B; Q9UBT6 POLK (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00817, PF11799; per reference: O74944 PF00817,PF11799 (547 aa); Q9UBT6 PF00817,PF11798,PF11799 (870 aa). CUT (PROPOSED): Y-family polymerase core. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: One fungal reference; the second is human. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: mug40 (Schizosaccharomyces pombe); POLK (Homo sapiens). A gene name is valid only with its organism."
 
   - id: rad6
-    name: "Rad6/Ubc2 ubiquitin-conjugating enzyme (Rhp6 of Schizosaccharomyces pombe, Mus-8 of Neurospora crassa, UvsJ of Aspergillus nidulans)"
+    name: "Rad6/Ubc2 ubiquitin-conjugating enzyme (Rhp6 of Schizosaccharomyces pombe, Mus-8 of Neurospora crassa, UvsJ of Aspergillus nidulans) [S. cerevisiae: RAD6; S. pombe: rhp6; human: UBE2A; UBE2B]"
     ec: "2.3.2.23"
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000722 'telomere maintenance via recombination' IGI, PMID 23390378
@@ -345,7 +348,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): E2 for PCNA monoubiquitination, with Rad18. Rad6 also has roles outside DNA repair (histone H2B ubiquitination, N-end rule). UniProt function text of P06104 (RAD6, Saccharomyces cerevisiae), quoted: \"E2 ubiquitin-conjugating enzyme that accepts ubiquitin from the ubiquitin-activating enzyme E1 and transfers it to a E3 ubiquitin-protein ligase (PubMed:10880451, PubMed:12226657, PubMed:1651502, PubMed:2157209, PubMed:3306404, PubMed:34789879, ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P06104 RAD6 (Saccharomyces cerevisiae) level B; P23566 rhp6 (Schizosaccharomyces pombe) level C; P52493 mus-8 (Neurospora crassa) level C; Q96UP5 uvsJ (Aspergillus nidulans) level C; P0CS16 UBC2 (Cryptococcus deneoformans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00179; per reference: P06104 PF00179 (172 aa); P23566 PF00179 (151 aa); P52493 PF00179 (151 aa); Q96UP5 PF00179 (151 aa); P0CS16 PF00179 (169 aa). CUT (PROPOSED): single UBC domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: LIKELY 'FAMILY PRESENT' unless the tree separates the Ubc2 clade from the other E2 enzymes (about 150 residues, very conserved fold). Likely present in every genome. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD6 (Saccharomyces cerevisiae); rhp6 (Schizosaccharomyces pombe); mus-8 (Neurospora crassa); uvsJ (Aspergillus nidulans); UBC2 (Cryptococcus deneoformans). A gene name is valid only with its organism."
 
   - id: rad18
-    name: "Rad18 E3 ubiquitin ligase (Rhp18 of Schizosaccharomyces pombe, Uvs-2 of Neurospora crassa, UvsH of Aspergillus nidulans)"
+    name: "Rad18 E3 ubiquitin ligase (Rhp18 of Schizosaccharomyces pombe, Uvs-2 of Neurospora crassa, UvsH of Aspergillus nidulans) [S. cerevisiae: RAD18; S. pombe: rhp18; human: RAD18]"
     ec: "2.3.2.27"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 7926769
@@ -393,7 +396,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: recruited to RPA-coated single-stranded DNA at stalled forks; ubiquitinates PCNA. UniProt function text of P10862 (RAD18, Saccharomyces cerevisiae), quoted: \"Together with the E2 ubiquitin conjugating enzyme RAD6/UBC2, monoubiquitinates POL30/PCNA on 'Lys-164' to promote two parallel branches of the DNA damage tolerance (DDT) pathway (also known as the post-replication repair (PRR) pathway) that bypasses ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P10862 RAD18 (Saccharomyces cerevisiae) level A; O74747 rhp18 (Schizosaccharomyces pombe) level B; P33288 uvs-2 (Neurospora crassa) level C; Q02398 uvsH (Aspergillus nidulans) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02037, PF13923; per reference: P10862 PF02037,PF13923 (487 aa); O74747 PF02037,PF13923 (387 aa); P33288 PF02037,PF13923 (501 aa); Q02398 PF02037,PF13923 (443 aa). CUT (PROPOSED): N-terminal RING finger, a zinc finger and a SAP domain; all are short. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: Short promiscuous domains (RING, SAP). The only decoy is Rad5, a distant RING protein; no close non-target family is known to the curator. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD18 (Saccharomyces cerevisiae); rhp18 (Schizosaccharomyces pombe); uvs-2 (Neurospora crassa); uvsH (Aspergillus nidulans). A gene name is valid only with its organism."
 
   - id: rad5
-    name: "Rad5 (SNF2-family ATPase and RING E3; Rad8 of Schizosaccharomyces pombe, Mus-41 of Neurospora crassa)"
+    name: "Rad5 (SNF2-family ATPase and RING E3; Rad8 of Schizosaccharomyces pombe, Mus-41 of Neurospora crassa) [S. cerevisiae: RAD5; S. pombe: rad8]"
     ec: "2.3.2.27"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 33436623

@@ -45,15 +45,15 @@ verified: false
 routes:
   - id: ner_global_genome
     name: "global genome NER"
-    step_ids: [rad4, rad23, rad7, rad16, rad14, rad3, rad25, rad2, rad1, rad10]
+    step_ids: [xpc, rad23, rad7_ggr, rad16_ggr, xpa, xpd, xpb, xpg, xpf, ercc1]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
   - id: ner_transcription_coupled
     name: "transcription-coupled NER"
-    step_ids: [rad26, rad28, rad14, rad3, rad25, rad2, rad1, rad10]
+    step_ids: [csb, csa, xpa, xpd, xpb, xpg, xpf, ercc1]
     note: "Grouping for reading. Not an ordered reaction chain; kb.path_possible does not apply."
 steps:
-  - id: rad4
-    name: "XPC family lesion-recognition protein (Rad4 and Rad34 of Saccharomyces cerevisiae, Rhp41 and Rhp42 of Schizosaccharomyces pombe)"
+  - id: xpc
+    name: "XPC family lesion-recognition protein (Rad4 and Rad34 of Saccharomyces cerevisiae, Rhp41 and Rhp42 of Schizosaccharomyces pombe) [S. cerevisiae: RAD4; RAD34; S. pombe: rhp41; rhp42; human: XPC]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 9813069
@@ -100,7 +100,7 @@ steps:
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: lesion recognition for NER. Gene-name trap: rad4 of Schizosaccharomyces pombe is the Dpb11/TopBP1 homolog (cut5), not XPC. UniProt function text of P14736 (RAD4, Saccharomyces cerevisiae), quoted: \"Involved in nucleotide excision repair of DNA damaged with UV light, bulky adducts, or cross-linking agents\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P14736 RAD4 (Saccharomyces cerevisiae) level A; Q06665 RAD34 (Saccharomyces cerevisiae) level B; Q10445 rhp41 (Schizosaccharomyces pombe) level B; P87235 rhp42 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF10403, PF10405; per reference: P14736 PF03835,PF10403,PF10405 (754 aa); Q06665 PF10403,PF10405 (692 aa); Q10445 PF03835,PF10403,PF10405 (638 aa); P87235 PF03835,PF10403,PF10404,PF10405 (686 aa). CUT (PROPOSED): transglutaminase-like domain plus three beta-hairpin domains (BHD1-3); the BHD domains are specific to the family. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Two paralogs in each yeast: copy number and paralog identity are the signal. Peptide N-glycanase (Png1) shares the transglutaminase-like fold (curator's memory) and is the decoy. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD4 (Saccharomyces cerevisiae); RAD34 (Saccharomyces cerevisiae); rhp41 (Schizosaccharomyces pombe); rhp42 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
   - id: rad23
-    name: "Rad23 (UBL-UBA protein, partner of Rad4)"
+    name: "Rad23 (UBL-UBA protein, partner of Rad4) [S. cerevisiae: RAD23; S. pombe: rhp23; human: RAD23A; RAD23B]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 9813069
@@ -138,8 +138,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: lesion recognition (with Rad4). Also a proteasome shuttle factor. UniProt function text of P32628 (RAD23, Saccharomyces cerevisiae), quoted: \"Plays a central role both in proteasomal degradation of misfolded proteins and DNA repair. Central component of a complex required to couple deglycosylation and proteasome-mediated degradation of misfolded proteins in the endoplasmic reticulum that are ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P32628 RAD23 (Saccharomyces cerevisiae) level A; O74803 rhp23 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00240, PF00627, PF09280; per reference: P32628 PF00240,PF00627,PF09280 (398 aa); O74803 PF00240,PF00627,PF09280 (368 aa). CUT (PROPOSED): ubiquitin-like domain, two UBA domains and the Rad4-binding (XPC-binding) domain; the XPC-binding domain is the specific part. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: UBL and UBA domains are promiscuous. An HMM of the full protein will hit Dsk2 and Ddi1. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD23 (Saccharomyces cerevisiae); rhp23 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad14
-    name: "XPA family protein (Rad14)"
+  - id: xpa
+    name: "XPA family protein (Rad14) [S. cerevisiae: RAD14; S. pombe: rhp14; human: XPA]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 23925126
@@ -165,8 +165,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: damage verification in NER. UniProt function text of P28519 (RAD14, Saccharomyces cerevisiae), quoted: \"Involved in nucleotide excision repair. Binds specifically to damaged DNA. Required for the incision step\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P28519 RAD14 (Saccharomyces cerevisiae) level A; O59753 rhp14 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF05181; per reference: P28519 PF05181 (371 aa); O59753 PF01286,PF05181 (289 aa). CUT (PROPOSED): single zinc-finger and DNA-binding domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: No decoy: no close non-target family is known to the curator. Short protein. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD14 (Saccharomyces cerevisiae); rhp14 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad3
-    name: "XPD helicase of TFIIH (Rad3 of Saccharomyces cerevisiae, Rad15 of Schizosaccharomyces pombe)"
+  - id: xpd
+    name: "XPD helicase of TFIIH (Rad3 of Saccharomyces cerevisiae, Rad15 of Schizosaccharomyces pombe) [S. cerevisiae: RAD3; S. pombe: rad15; human: ERCC2 (XPD)]"
     ec: "5.6.2.3"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003684 'damaged DNA binding' IDA, PMID 8132553
@@ -216,8 +216,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): 5' to 3' helicase of TFIIH. UniProt function text of P06839 (RAD3, Saccharomyces cerevisiae), quoted: \"ATP-dependent 5'-3' DNA helicase (PubMed:25775526, PubMed:2827162). Component of the general transcription and DNA repair factor IIH (TFIIH) core complex, which is involved in general and transcription-coupled nucleotide excision repair (NER) of damaged ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P06839 RAD3 (Saccharomyces cerevisiae) level A; P26659 rad15 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF06733, PF06777, PF13307; per reference: P06839 PF06733,PF06777,PF13307 (778 aa); P26659 PF06733,PF06777,PF13307 (772 aa). CUT (PROPOSED): DEAD_2 helicase domain, an iron-sulfur domain and a C-terminal helicase domain; the family (XPD, Chl1, RTEL1, FANCJ) shares all of them. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Promiscuous helicase family. Essential TFIIH subunit: likely present in every genome, so presence carries little signal. Gene-name trap: rad3 of Schizosaccharomyces pombe is the ATR kinase. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD3 (Saccharomyces cerevisiae); rad15 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad25
-    name: "XPB helicase of TFIIH (Ssl2/Rad25 of Saccharomyces cerevisiae, Ptr8 of Schizosaccharomyces pombe)"
+  - id: xpb
+    name: "XPB helicase of TFIIH (Ssl2/Rad25 of Saccharomyces cerevisiae, Ptr8 of Schizosaccharomyces pombe) [S. cerevisiae: SSL2 (RAD25); S. pombe: ptr8; human: ERCC3 (XPB)]"
     ec: "5.6.2.4"
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003678 'DNA helicase activity' IDA, PMID 8202161
@@ -262,8 +262,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): 3' to 5' translocase of TFIIH. UniProt function text of Q00578 (SSL2, Saccharomyces cerevisiae), quoted: \"ATP-dependent DNA translocase (PubMed:25775526). Component of the general transcription and DNA repair factor IIH (TFIIH) core complex. When complexed to CDK-activating kinase (CAK), involved in RNA transcription by RNA polymerase II (PubMed:14500720, ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): Q00578 SSL2 (Saccharomyces cerevisiae) level A; O13768 ptr8 (Schizosaccharomyces pombe) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF04851, PF13625, PF16203; per reference: Q00578 PF04851,PF13625,PF16203 (843 aa); O13768 PF04851,PF13625,PF16203 (804 aa). CUT (PROPOSED): N-terminal damage-recognition-like domain and a superfamily 2 helicase core; HMM on the full protein. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Superfamily 2 helicase. Essential TFIIH subunit: likely present in every genome. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: SSL2 (Saccharomyces cerevisiae); ptr8 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad2
-    name: "XPG nuclease (Rad2 of Saccharomyces cerevisiae, Rad13 of Schizosaccharomyces pombe)"
+  - id: xpg
+    name: "XPG nuclease (Rad2 of Saccharomyces cerevisiae, Rad13 of Schizosaccharomyces pombe) [S. cerevisiae: RAD2; S. pombe: rad13; human: ERCC5 (XPG)]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0000014 'single-stranded DNA endonuclease activity' IDA, PMID 8247134
@@ -311,10 +311,10 @@ steps:
     fused_with: []
     optional: true
     reactions: []
-    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): 3' incision in NER. UniProt function text of P07276 (RAD2, Saccharomyces cerevisiae), quoted: \"Single-stranded DNA endonuclease involved in excision repair of DNA damaged with UV light, bulky adducts, or cross-linking agents. Essential for the incision step of excision-repair\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P07276 RAD2 (Saccharomyces cerevisiae) level A; P28706 rad13 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00752, PF00867; per reference: P07276 PF00752,PF00867 (1031 aa); P28706 PF00752,PF00867 (1112 aa). CUT (PROPOSED): XPG-N and XPG-I nuclease domains separated by a long spacer; the census would cut two domain hits, both shared with FEN1 and Exo1. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Rad2/XPG nuclease family (see rad27). The split nuclease domain can give two hits for one protein. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD2 (Saccharomyces cerevisiae); rad13 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
+    lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): 3' incision in NER. UniProt function text of P07276 (RAD2, Saccharomyces cerevisiae), quoted: \"Single-stranded DNA endonuclease involved in excision repair of DNA damaged with UV light, bulky adducts, or cross-linking agents. Essential for the incision step of excision-repair\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P07276 RAD2 (Saccharomyces cerevisiae) level A; P28706 rad13 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00752, PF00867; per reference: P07276 PF00752,PF00867 (1031 aa); P28706 PF00752,PF00867 (1112 aa). CUT (PROPOSED): XPG-N and XPG-I nuclease domains separated by a long spacer; the census would cut two domain hits, both shared with FEN1 and Exo1. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Rad2/XPG nuclease family (see fen1). The split nuclease domain can give two hits for one protein. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD2 (Saccharomyces cerevisiae); rad13 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad1
-    name: "XPF nuclease (Rad1 of Saccharomyces cerevisiae, Rad16 of Schizosaccharomyces pombe, Mus-38 of Neurospora crassa)"
+  - id: xpf
+    name: "XPF nuclease (Rad1 of Saccharomyces cerevisiae, Rad16 of Schizosaccharomyces pombe, Mus-38 of Neurospora crassa) [S. cerevisiae: RAD1; S. pombe: rad16; human: ERCC4 (XPF)]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 8253764
@@ -360,8 +360,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): 5' incision in NER, with Rad10. Also acts in single-strand annealing. UniProt function text of P06777 (RAD1, Saccharomyces cerevisiae), quoted: \"Involved in nucleotide excision repair of DNA damaged with UV light, bulky adducts, or cross-linking agents. Along with RAD10 forms an endonuclease that specifically degrades single-stranded DNA\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P06777 RAD1 (Saccharomyces cerevisiae) level A; P36617 rad16 (Schizosaccharomyces pombe) level A; Q7RW07 mus-38 (Neurospora crassa, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF02732; per reference: P06777 PF02732 (1100 aa); P36617 PF02732 (877 aa); Q7RW07 PF02732 (960 aa). CUT (PROPOSED): N-terminal helicase-like domain and the C-terminal ERCC4 nuclease domain; the ERCC4 domain is shared with Mus81. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: ERCC4 nuclease family (XPF, Mus81). Gene-name trap: rad1 of Schizosaccharomyces pombe is a 9-1-1 clamp subunit, and rad16 of S. pombe is XPF while RAD16 of S. cerevisiae is a SNF2 ATPase. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD1 (Saccharomyces cerevisiae); rad16 (Schizosaccharomyces pombe); mus-38 (Neurospora crassa). A gene name is valid only with its organism."
 
-  - id: rad10
-    name: "ERCC1 family protein (Rad10 of Saccharomyces cerevisiae, Swi10 of Schizosaccharomyces pombe, Mus-44 of Neurospora crassa)"
+  - id: ercc1
+    name: "ERCC1 family protein (Rad10 of Saccharomyces cerevisiae, Swi10 of Schizosaccharomyces pombe, Mus-44 of Neurospora crassa) [S. cerevisiae: RAD10; S. pombe: swi10; human: ERCC1]"
     ec: null
     refs:
       # Evidence level A: biochemical assay (GO IDA/EXP on a molecular-function term). GO GO:0003697 'single-stranded DNA binding' IDA, PMID 1741062
@@ -395,8 +395,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): Non-catalytic partner of the XPF nuclease. UniProt function text of P06838 (RAD10, Saccharomyces cerevisiae), quoted: \"Involved in nucleotide excision repair of DNA damaged with UV light, bulky adducts, or cross-linking agents. Along with RAD1 forms an endonuclease that specifically degrades single-stranded DNA\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P06838 RAD10 (Saccharomyces cerevisiae) level A; Q06182 swi10 (Schizosaccharomyces pombe) level B; Q7S6F7 mus-44 (Neurospora crassa, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF03834; per reference: P06838 PF03834 (210 aa); Q06182 PF03834,PF14520 (252 aa); Q7S6F7 PF03834 (405 aa). CUT (PROPOSED): single Rad10 domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED): a search hit above the floor is PROPOSED as the call; a tree with the decoys is still advised. RISK: No decoy. Short protein. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD10 (Saccharomyces cerevisiae); swi10 (Schizosaccharomyces pombe); mus-44 (Neurospora crassa). A gene name is valid only with its organism."
 
-  - id: rad7
-    name: "Rad7 (leucine-rich repeat protein of the global-genome NER complex)"
+  - id: rad7_ggr
+    name: "Rad7 (leucine-rich repeat protein of the global-genome NER complex) [S. cerevisiae: RAD7; S. pombe: rhp7]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000715 'nucleotide-excision repair, DNA damage recognition' IDA, PMID 15177043
@@ -434,8 +434,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: global-genome NER recognition, with Rad16. UniProt function text of P06779 (RAD7, Saccharomyces cerevisiae), quoted: \"Component of the global genome repair (GGR) complex which promotes global genome nucleotide excision repair (GG-NER) which removes DNA damage from nontranscribing DNA. This protein is one of 10 proteins (RAD1, 2,3,4,7,10,14, 16,23 and MMS19) involved in ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P06779 RAD7 (Saccharomyces cerevisiae) level B; O74999 rhp7 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: none; per reference: P06779 none (565 aa); O74999 PF23550 (563 aa). CUT (PROPOSED): leucine-rich repeats; no domain specific to the step is known to the curator. No reference is cut in this pass. PLACEMENT (PROPOSED): likely 'family present' only, or too poorly conserved for a reliable absence call. RISK: LIKELY 'FAMILY PRESENT' ONLY: leucine-rich repeats are promiscuous. A call needs placement against F-box LRR proteins. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD7 (Saccharomyces cerevisiae); rhp7 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad16
-    name: "Rad16 (SNF2-family ATPase with a RING finger, global-genome NER)"
+  - id: rad16_ggr
+    name: "Rad16 (SNF2-family ATPase with a RING finger, global-genome NER) [S. cerevisiae: RAD16; S. pombe: rhp16]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0000715 'nucleotide-excision repair, DNA damage recognition' IDA, PMID 15177043
@@ -479,8 +479,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: global-genome NER recognition, with Rad7. UniProt function text of P31244 (RAD16, Saccharomyces cerevisiae), quoted: \"Component of the global genome repair (GGR) complex which promotes global genome nucleotide excision repair (GG-NER) which removes DNA damage from nontranscribing DNA. Involved in differential repair of DNA after UV damage. Will repair preferentially the ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P31244 RAD16 (Saccharomyces cerevisiae) level B; P79051 rhp16 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00097, PF00176, PF00271; per reference: P31244 PF00097,PF00176,PF00271 (790 aa); P79051 PF00097,PF00176,PF00271 (861 aa). CUT (PROPOSED): SNF2 ATPase domain with a RING finger inserted and a C-terminal helicase domain; all three are shared with Rad5 and Uls1. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SNF2 family, RING-containing subgroup (Rad5, Rad16, Uls1): needs a tree. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD16 (Saccharomyces cerevisiae); rhp16 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad26
-    name: "CSB family ATPase (Rad26 of Saccharomyces cerevisiae, Rhp26 of Schizosaccharomyces pombe)"
+  - id: csb
+    name: "CSB family ATPase (Rad26 of Saccharomyces cerevisiae, Rhp26 of Schizosaccharomyces pombe) [S. cerevisiae: RAD26; S. pombe: rhp26; human: ERCC6 (CSB)]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006283 'transcription-coupled nucleotide-excision repair' IMP, PMID 32690696
@@ -530,8 +530,8 @@ steps:
     reactions: []
     lineage_note: "CURATOR NOTE (general knowledge, not checked against a paper in this pass): DETECTION CLASS: recognition of stalled RNA polymerase II in transcription-coupled NER. UniProt function text of P40352 (RAD26, Saccharomyces cerevisiae), quoted: \"A DNA-dependent ATPase that plays a role in transcription-coupled repair (TCR) (Probable). Does not have detectable helicase activity; ATPase is more active with single-stranded (ss)DNA than double-stranded (ds)DNA (PubMed:8702468). RNA does not stimulate ...\" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header): P40352 RAD26 (Saccharomyces cerevisiae) level B; Q9UR24 rhp26 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00176, PF00271; per reference: P40352 PF00176,PF00271,PF25875 (1085 aa); Q9UR24 PF00176,PF00271 (973 aa). CUT (PROPOSED): SNF2 ATPase domain and C-terminal helicase domain; shared with every SNF2-family protein. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SNF2 family: needs a tree. Gene-name trap: rad26 of Schizosaccharomyces pombe is the ATRIP homolog. CLASS: recognition. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD26 (Saccharomyces cerevisiae); rhp26 (Schizosaccharomyces pombe). A gene name is valid only with its organism."
 
-  - id: rad28
-    name: "CSA family WD40 protein (Rad28 of Saccharomyces cerevisiae, Ckn1 of Schizosaccharomyces pombe)"
+  - id: csa
+    name: "CSA family WD40 protein (Rad28 of Saccharomyces cerevisiae, Ckn1 of Schizosaccharomyces pombe) [S. cerevisiae: RAD28; S. pombe: ckn1; human: ERCC8 (CSA)]"
     ec: null
     refs:
       # Evidence level B: mutant phenotype or process-level assay (GO IMP/IGI, or IDA/EXP on a process term). GO GO:0006281 'DNA repair' IGI, PMID 8830695

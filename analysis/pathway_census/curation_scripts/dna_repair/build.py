@@ -221,10 +221,16 @@ def src(e: dict, with_pubmed: bool) -> str:
     return s + ("; PubMed (PMID of the GO annotation, checked with esummary)" if with_pubmed else "")
 
 
-def fasta(e: dict, gene: str) -> str:
+def fasta(e: dict, gene: str, region: tuple[int, int] | None = None) -> str:
     tag = "sp" if "Swiss-Prot" in e["entryType"] else "tr"
     seq = e["sequence"]["value"]
-    head = (f">{e['primaryAccession']} {tag}|{e['primaryAccession']}|{e['uniProtkbId']} {protein_name(e)} "
+    cut = ""
+    if region:
+        if not (1 <= region[0] <= region[1] <= len(seq)):
+            raise SystemExit(f"{e['primaryAccession']}: region {region} is outside the sequence ({len(seq)} aa)")
+        cut = f" region={region[0]}-{region[1]} (cut of the {len(seq)} aa protein, PROPOSED)"
+        seq = seq[region[0] - 1:region[1]]
+    head = (f">{e['primaryAccession']}{cut} {tag}|{e['primaryAccession']}|{e['uniProtkbId']} {protein_name(e)} "
             f"OS={e['organism']['scientificName']} OX={e['organism']['taxonId']} GN={gene}")
     return head + "\n" + "\n".join(seq[i:i + 60] for i in range(0, len(seq), 60)) + "\n"
 
@@ -235,6 +241,13 @@ def q(s) -> str:
 
 def short_org(e: dict) -> str:
     return " ".join(e["organism"]["scientificName"].split()[:2])
+
+
+def full_name(st: dict) -> str:
+    """Step name plus the equivalent gene names of the family table (owner decision Q12)."""
+    old, sc, sp, hs = cat.FAMILY[st["id"]]
+    eq = "; ".join(f"{lab}: {v}" for lab, v in (("S. cerevisiae", sc), ("S. pombe", sp), ("human", hs)) if v)
+    return st["name"] + (f" [{eq}]" if eq else "")
 
 
 def write_parked(pid: str, parked: list[dict], goset: set[str], titles: dict) -> None:
@@ -337,12 +350,21 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
         n_fungal_exp = sum(r["fungal"] and r["lvl"] in ("A", "B") for r in ref_rows)
         # ---- files
         (refs_dir / "decoys").mkdir(parents=True, exist_ok=True)
-        (refs_dir / f"{st['id']}.faa").write_text("".join(fasta(r["e"], r["gene"]) for r in ref_rows), encoding="utf-8")
+        regions = st.get("regions", {})
+        unknown = set(regions) - {r["e"]["primaryAccession"] for r in ref_rows}
+        if unknown:
+            raise SystemExit(f"step {st['id']}: regions for accessions that are not references: {sorted(unknown)}")
+        (refs_dir / f"{st['id']}.faa").write_text(
+            "".join(fasta(r["e"], r["gene"], regions.get(r["e"]["primaryAccession"])) for r in ref_rows), encoding="utf-8")
+        if regions:
+            (refs_dir / "full_length").mkdir(exist_ok=True)
+            (refs_dir / "full_length" / f"{st['id']}.faa").write_text(
+                "".join(fasta(r["e"], r["gene"]) for r in ref_rows), encoding="utf-8")
         if D:
             (refs_dir / "decoys" / f"{st['id']}.faa").write_text("".join(fasta(e, g) for (e, g), _ in D), encoding="utf-8")
         # ---- yaml
         y.append(f"  - id: {st['id']}")
-        y.append(f"    name: {q(st['name'])}")
+        y.append(f"    name: {q(full_name(st))}")
         y.append(f"    ec: {q(ec)}")
         y.append("    refs:")
         for r in ref_rows:
@@ -359,7 +381,13 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
             y.append(f"        pmid: {q(r['pmid'])}")
             y.append("        verified: false")
             y.append(f"        uniprot_checked: {str(r['checked']).lower()}")
-            prov.append([st["id"], e["primaryAccession"], e["organism"]["scientificName"], r["gene"], "", r["pmid"] or "",
+            reg = regions.get(e["primaryAccession"])
+            if reg:
+                y.append(f"        # PROPOSED cut: residues {reg[0]}-{reg[1]} of the {e['sequence']['length']} aa protein. The FASTA record is the cut;")
+                y.append(f"        # region [1, {reg[1] - reg[0] + 1}] is the whole cut record. Basis: {st['region_basis']}.")
+                y.append(f"        region: [1, {reg[1] - reg[0] + 1}]")
+            prov.append([st["id"], e["primaryAccession"], e["organism"]["scientificName"], r["gene"],
+                         f"{reg[0]}-{reg[1]}" if reg else "", r["pmid"] or "",
                          src(e, r["checked"]), TODAY, "false", str(r["reviewed"]).lower(),
                          str(r["fungal"]).lower(), " > ".join(e["organism"].get("lineage", [])[1:6]), e["sequence"]["length"],
                          r["lvl"], "; ".join(f"{g} {t} {c} {','.join(p) or '-'}" for g, a, t, c, p in r["ev"]),
@@ -407,9 +435,10 @@ def build_pathway(pid: str, pw: dict, goset: set[str], titles_needed: set[str], 
                 f"Gene names: {gnames}. A gene name is valid only with its organism.")
         y.append(f"    lineage_note: {q(note)}")
         y.append("")
-        design.append([st["id"], st["name"], st["cls"], st["copy"], st["role"], st["place"], st["prot"],
+        design.append([st["id"], full_name(st), st["cls"], st["copy"], st["role"], st["place"], st["prot"],
                        len(ref_rows), n_fungal, n_fungal_exp, sum(r["checked"] for r in ref_rows), len(D),
-                       ",".join(common), "/".join(r["lvl"] for r in ref_rows), st["cut"], st["risk"]])
+                       ",".join(common), "/".join(r["lvl"] for r in ref_rows), st["cut"], st["risk"],
+                       *cat.FAMILY[st["id"]]])
         for r in ref_rows:
             summ.append([pid, st["id"], "ref", r["e"]["primaryAccession"], "false", str(r["checked"]).lower(), str(r["reviewed"]).lower(),
                          str(r["fungal"]).lower(), r["lvl"]])
@@ -492,7 +521,17 @@ routes:
          "fungal", "length", "uniprot_checked"], dprov)
     tsv(refs_dir / "step_design.tsv",
         ["step_id", "name", "class", "copy_expect", "role", "placement", "protectant_link", "n_refs", "n_fungal_refs",
-         "n_fungal_refs_level_A_or_B", "n_refs_uniprot_checked", "n_decoys", "pfam_common", "evidence_levels", "cut_PROPOSED", "risk"], design)
+         "n_fungal_refs_level_A_or_B", "n_refs_uniprot_checked", "n_decoys", "pfam_common", "evidence_levels", "cut_PROPOSED", "risk",
+         "step_id_before_rename", "s_cerevisiae_gene", "s_pombe_gene", "human_gene"], design)
+    tsv(refs_dir / "step_id_map.tsv",
+        ["old_step_id", "new_step_id", "s_cerevisiae_gene", "s_pombe_gene", "human_gene", "status"],
+        [[cat.FAMILY[st["id"]][0], st["id"], *cat.FAMILY[st["id"]][1:], "parked" if st.get("parked") else "active"]
+         for st in pw["steps"]])
+    live_files = {f"{st['id']}.faa" for st in pw["steps"] if not st.get("parked")}
+    for d in (refs_dir, refs_dir / "decoys", refs_dir / "full_length"):   # remove FASTA files of renamed or removed steps
+        for f in (d.glob("*.faa") if d.is_dir() else []):
+            if f.name not in live_files:
+                f.unlink()
     p = load_pathway(ypath)
     errs = validate(p)
     if errs:

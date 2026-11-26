@@ -1,0 +1,13 @@
+old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
+rad4	xpc	RAD4; RAD34	rhp41; rhp42	XPC	active
+rad23	rad23	RAD23	rhp23	RAD23A; RAD23B	active
+rad14	xpa	RAD14	rhp14	XPA	active
+rad3	xpd	RAD3	rad15	ERCC2 (XPD)	active
+rad25	xpb	SSL2 (RAD25)	ptr8	ERCC3 (XPB)	active
+rad2	xpg	RAD2	rad13	ERCC5 (XPG)	active
+rad1	xpf	RAD1	rad16	ERCC4 (XPF)	active
+rad10	ercc1	RAD10	swi10	ERCC1	active
+rad7	rad7_ggr	RAD7	rhp7		active
+rad16	rad16_ggr	RAD16	rhp16		active
+rad26	csb	RAD26	rhp26	ERCC6 (CSB)	active
+rad28	csa	RAD28	ckn1	ERCC8 (CSA)	active

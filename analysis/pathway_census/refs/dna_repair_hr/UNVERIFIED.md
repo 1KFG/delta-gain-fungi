@@ -17,11 +17,11 @@
 | rad50 | P12753 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 17698079 |
 | rad50 | Q9UTJ8 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18160711 |
 | rad50 | G0SHW7 | Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719) | 21784248 |
-| xrs2 | P33301 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 17698079 |
-| xrs2 | O43070 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18160711 |
-| xrs2 | G0SAV1 | Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719) | 21784248 |
-| sae2 | P46946 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 18042458 |
-| sae2 | O74986 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 25580577 |
+| nbs1 | P33301 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 17698079 |
+| nbs1 | O43070 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18160711 |
+| nbs1 | G0SAV1 | Thermochaetoides thermophila (strain DSM 1495 / CBS 144.50 / DAOM 24625 / IMI 039719) | 21784248 |
+| ctip | P46946 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 18042458 |
+| ctip | O74986 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 25580577 |
 | rad51 | P25454 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 20371520 |
 | rad51 | P36601 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 15899844 |
 | rad51 | Q99133 | Mycosarcoma maydis | 9071580 |
@@ -39,22 +39,22 @@
 | rad52 | Q96UP6 | Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) | 16372000 |
 | rad52 | Q8NK72 | Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) | 15846337 |
 | rad59 | Q12223 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11238918 |
-| brh2 | Q8NJ74 | Mycosarcoma maydis | 12408834 |
-| brh2 | P51587 | Homo sapiens | 20729832 |
+| brca2 | Q8NJ74 | Mycosarcoma maydis | 12408834 |
+| brca2 | P51587 | Homo sapiens | 20729832 |
 | rad54 | P32863 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 11238918 |
 | rad54 | P41410 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 27697832 |
 | rad54 | Q7RVS3 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
 | rdh54 | P38086 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 16831867 |
 | rdh54 | Q09772 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 14551247 |
-| sgs1 | P35187 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 9545297 |
-| sgs1 | Q09811 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12478586 |
-| sgs1 | Q7SDG4 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
-| sgs1 | Q9P8H3 | Aspergillus nidulans | - |
-| mph1 | P40562 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 15634678 |
-| mph1 | Q9UT23 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18851838 |
-| mph1 | Q9HE09 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11859360 |
-| mph1 | Q7SDF3 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
-| mph1 | A4RN08 | Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) | 15846337 |
+| blm | P35187 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 9545297 |
+| blm | Q09811 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 12478586 |
+| blm | Q7SDG4 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
+| blm | Q9P8H3 | Aspergillus nidulans | - |
+| fancm | P40562 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 15634678 |
+| fancm | Q9UT23 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 18851838 |
+| fancm | Q9HE09 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11859360 |
+| fancm | Q7SDF3 | Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987) | 12712197 |
+| fancm | A4RN08 | Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) | 15846337 |
 | srs2 | P12954 | Saccharomyces cerevisiae (strain ATCC 204508 / S288c) | 8419328 |
 | srs2 | Q10213 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 11452021 |
 | fbh1 | Q9USU3 | Schizosaccharomyces pombe (strain 972 / ATCC 24843) | 25165823 |
@@ -65,25 +65,25 @@
 
 ## Refs missing an accession or a PMID
 
-- sgs1: accession=Q9P8H3, pmid=-
+- blm: accession=Q9P8H3, pmid=-
 
 ## Steps with no verified ref
 
 - mre11 (optional=true)
 - rad50 (optional=true)
-- xrs2 (optional=true)
-- sae2 (optional=true)
+- nbs1 (optional=true)
+- ctip (optional=true)
 - rad51 (optional=true)
 - dmc1 (optional=true)
 - rad55 (optional=true)
 - rad57 (optional=true)
 - rad52 (optional=true)
 - rad59 (optional=true)
-- brh2 (optional=true)
+- brca2 (optional=true)
 - rad54 (optional=true)
 - rdh54 (optional=true)
-- sgs1 (optional=true)
-- mph1 (optional=true)
+- blm (optional=true)
+- fancm (optional=true)
 - srs2 (optional=true)
 - fbh1 (optional=true)
 - mus81 (optional=true)
@@ -100,20 +100,20 @@ References with uniprot_checked: false, and why:
 | mre11 | Q9UVN9 | MRE11 | Coprinopsis cinerea | C | annotation only (no experimental GO code in the evidence set) |
 | mre11 | G0RYR3 | MRE11 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
 | rad50 | G0SHW7 | RAD50 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
-| xrs2 | G0SAV1 | NBS1 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
+| nbs1 | G0SAV1 | NBS1 | Thermochaetoides thermophila | C | annotation only (no experimental GO code in the evidence set) |
 | rad51 | Q99133 | RAD51 | Mycosarcoma maydis | C | annotation only (no experimental GO code in the evidence set) |
 | rad51 | Q1K929 | mei-3 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad51 | P78579 | uvsC | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q9HGI2 | mus-11 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q96UP6 | radC | Aspergillus nidulans | C | annotation only (no experimental GO code in the evidence set) |
 | rad52 | Q8NK72 | RHM52 | Pyricularia oryzae | C | annotation only (no experimental GO code in the evidence set) |
-| brh2 | Q8NJ74 | BRH2 | Mycosarcoma maydis | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
+| brca2 | Q8NJ74 | BRH2 | Mycosarcoma maydis | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
 | rad54 | Q7RVS3 | mus-25 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
-| sgs1 | Q7SDG4 | qde-3 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
-| sgs1 | Q9P8H3 | musN | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
-| mph1 | Q9HE09 | fml2 | Schizosaccharomyces pombe | C | annotation only (no experimental GO code in the evidence set) |
-| mph1 | Q7SDF3 | mph1 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
-| mph1 | A4RN08 | MPH1 | Pyricularia oryzae | C | annotation only (no experimental GO code in the evidence set) |
+| blm | Q7SDG4 | qde-3 | Neurospora crassa | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
+| blm | Q9P8H3 | musN | Aspergillus nidulans | C | unreviewed entry; annotation only (no experimental GO code in the evidence set) |
+| fancm | Q9HE09 | fml2 | Schizosaccharomyces pombe | C | annotation only (no experimental GO code in the evidence set) |
+| fancm | Q7SDF3 | mph1 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
+| fancm | A4RN08 | MPH1 | Pyricularia oryzae | C | annotation only (no experimental GO code in the evidence set) |
 | mus81 | Q7SD49 | mus-81 | Neurospora crassa | C | annotation only (no experimental GO code in the evidence set) |
 | mus81 | Q5B8L2 | mus81 | Aspergillus nidulans | C | annotation only (no experimental GO code in the evidence set) |
 
@@ -121,9 +121,9 @@ References with uniprot_checked: false, and why:
 
 - Steps with no fungal reference (probe steps): none
 - Single-reference steps: rad59, fbh1
-- Steps with fungal references and none at level A or B: brh2
-- Steps with no decoy: xrs2, sae2, brh2
-- Steps flagged 'family present' or poorly conserved (placement = family): xrs2, sae2, brh2
+- Steps with fungal references and none at level A or B: brca2
+- Steps with no decoy: nbs1, ctip, brca2
+- Steps flagged 'family present' or poorly conserved (placement = family): nbs1, ctip, brca2
 
 ## Limits of this file
 
