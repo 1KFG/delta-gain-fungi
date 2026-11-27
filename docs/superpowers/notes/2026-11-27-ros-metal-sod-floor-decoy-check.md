@@ -21,7 +21,7 @@ date: 2026-11-27
 | Decoys of `sod_cuzn` in the curated set (Q5AD07, Q5AD05; P40202 and Q4X1K0 give no hit) | 41.8 (Q5AD07) | `inputs_sod/screen_refs_decoys.tsv` |
 | Other-step references (4 Cu-only SODs, 5 CCS) | 41.8 (Cu-only SODs: 31.1 to 41.8; D4B5D4 and all CCS: no hit at E 1000) | same |
 | Reviewed non-SOD relatives in Pfam PF00080 (10 entries; `inputs_sod/screen_family.tsv`) | **134.6** (Q6PWT7, a mammalian CCS); 5 animal CCS entries score 119.2 to 134.6; the others 33.5 to 44.2 | MEASURED |
-| Reviewed entries named "superoxide dismutase" (185 entries, fungal and non-fungal) | 157 of 185 score below 242.7; 111.8 to 142.3 for 15 of them (for example Q12548, the named leaf, 142.3) | MEASURED |
+| Reviewed entries named "superoxide dismutase" (185 entries, fungal and non-fungal) | 157 of 185 score below 242.7; 111.8 to 142.3 for 14 of them (for example Q12548, the named leaf, 142.3) | MEASURED |
 | The five unverified ROS SOD picks | 145.2 to 212.1 (A0A0L0HHV4 145.2; A0A0L0HUG3 148.5; A0A0B7NQ85 155.8; A0A067M5C9 197.6; A0A0C9MSW7 212.1) | `sod_joint/extra_picks/hmm_choice.tsv` |
 
 - The curated decoys never exceed 41.8, so a floor of 145 or 140 is far above them (by 98 to 103 bits). The highest non-SOD relative is a mammalian CCS at 134.6.
