@@ -31,7 +31,7 @@ for p, s, _ in sc:
 focus = ["Basidiomycota", "Mucoromycota", "Chytridiomycota", "Ascomycota"]
 out = open(d + "/floor_table.tsv", "w")
 out.write("floor\tphylum\tgenomes_in_phylum\tgenomes_with_hit_at_rule_floor\textra_rows\tgenomes_with_extra_rows\tgenomes_gaining_a_first_hit\n")
-for fl in (200, 175, 150, 145, 125, 100):
+for fl in (200, 175, 150, 145, 140, 125, 100):
     for phy in focus:
         ex = [(p, s) for p, s, _ in sc if fl <= s < RULE and ph.get(p.split("_")[0], "?") == phy]
         eg = {p.split("_")[0] for p, s in ex}
