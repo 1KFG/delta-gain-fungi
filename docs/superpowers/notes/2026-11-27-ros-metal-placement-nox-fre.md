@@ -13,7 +13,7 @@ date: 2026-11-27
 - **The representatives were drawn per step, not per phylum alone** (section 3). This is a change from the melanin rule (PROPOSED). Without it, about 3 NOX clusters would have been drawn of 47.
 - All three steps have a target on this tree. The `nox_a` target has 7 leaves and the `nox_b` target 6 leaves, one of which is the human NOX2 decoy P04839.
 - Trim: `gappy -g 0.9`, not the smart-gap default (section 5). PROPOSED.
-- Stability: 20 standard bootstrap replicates (section 5).
+- **Stability is low for the `ferric_reductase` target:** the default rule gives a target in 4 of 20 bootstrap trees (section 5). Only 20 standard replicates were run.
 - Target = tree region, not an ortholog set. No protein is shown to be a NADPH oxidase or a ferric reductase.
 :::
 
@@ -63,7 +63,17 @@ Same rule as the SOD tree: non-fungal reviewed family members that pass the alig
 | Alignment | mafft 7.505 `--auto`, 3,407 columns |
 | Trim | clipkit 1.3.0 `gappy -g 0.9`: 972 columns, 59.31% gaps. The smart-gap trim (the default) of the same alignment gives 2,679 columns and 83.28% gaps. A first raxml-ng run on it was stopped after about 5 min. **The gappy trim is a change from the melanin method. PROPOSED.** |
 | Search | raxml-ng 2.0.4, LG+G4, alpha 1.8365, 2 parsimony starts, seed 1, 4 threads (in session); log-likelihood -264,864.09; 3,263.8 s |
-| Bootstrap | **Standard** raxml-ng `--bootstrap` (not NNI), 20 replicates (10 array tasks of 2 replicates, 1 thread each, job 32505201) were still running when this note was committed. See the section 'Bootstrap result' if it has been added. |
+| Bootstrap | **Standard** raxml-ng `--bootstrap`, **20 replicates only** (full search, LG+G4; not NNI, not the fast preset; 10 array tasks of 2 replicates, 1 thread each, 2,608 to 3,775 s per task, job 32505201). Support trees: `support.raxml.supportFBP`, `support.raxml.supportTBE`. |
+
+Stability of the clade rule over the 20 bootstrap trees (MEASURED, `bootstrap/stability.tsv`; the 10 named leaves and the 4 outgroups were passed as bounding leaves; the decoys per step; the last line of the tool output, about wA, belongs to the PKS tree):
+
+| Step | Replicate trees where the default rule gives a target | Target leaf set equals the best-tree target |
+|---|---|---|
+| nox_a | 20 of 20 | 12 of 20 |
+| nox_b | 20 of 20 | 4 of 20 |
+| ferric_reductase | **4 of 20 (20%)** | 0 of 20 |
+
+In 16 of 20 replicates the 7 ferric-reductase references are not a region free of the labelled non-target leaves (decoys, named AIM14 leaves, outgroups, NOX references). So the 290-leaf target of the best tree is not a stable result. The NOX targets exist in all replicates, but their leaf sets (which representatives lie next to the references) change.
 
 ## 6. Targets and placement per step
 
@@ -128,7 +138,7 @@ Three picks, fetched from UniProt on 2026-11-27 (lengths equal the table: 3 of 3
 
 ## 10. Not done here
 
-- A larger cap for `ferric_reductase` (for example 1,000 representatives); subfamily separation inside the 290-leaf block (Fre, Frp, Aim14).
+- More than 20 bootstrap replicates; a larger cap for `ferric_reductase` (for example 1,000 representatives); subfamily separation inside the 290-leaf block (Fre, Frp, Aim14).
 - A second tree with other named leaves.
 - A check of the 14,260 `ferric_reductase` hits that lie in no target.
 

@@ -11,7 +11,7 @@ date: 2026-11-27
 - **`cu_atpase_p1b` has no target on this tree.** Its 4 references do not form a region free of the outgroups and the Pca1 reference. A variant with only one outgroup (KdpB) gave the same result. The label for this step stays "family present" (HMM hit).
 - **The `pca1_cd_atpase` target is half of the tree** (153 of 311 leaves) and holds one reference (P38360). A call "in the target" means "on the same side of the tree as Pca1, not on the side of the four copper references and the outgroups". It is not a Cd-ATPase call.
 - The references are far apart. Patristic distance between two fungal copper references is 1.65 to 3.25 substitutions per site; between a copper reference and the Pca1 reference 3.51 to 4.00 (MEASURED, `joint_report/labelled_distances.tsv`). The six outgroups are 2.41 to 4.60 from them. The tree does not resolve the base of the family.
-- Only 300 of 727 clusters have a representative. Stability: 20 standard bootstrap replicates (section 5).
+- Only 300 of 727 clusters have a representative. Stability is low: 20 standard bootstrap replicates; the default rule gives a `cu_atpase_p1b` target in 3 of 20 and the same `pca1_cd_atpase` target in 0 of 20 (section 5).
 - The 6 outgroups are themselves P1B ATPases of other kingdoms, apart from KdpB (a P-type K+ ATPase). This rule is PROPOSED and needs an owner decision (section 4).
 - Target = tree region, not an ortholog set. No metal specificity is claimed.
 :::
@@ -61,7 +61,16 @@ Same rule as the SOD tree: non-fungal reviewed family members that pass the alig
 | Alignment | mafft 7.505 `--auto`, 4,689 columns |
 | Trim | clipkit 1.3.0 `gappy -g 0.9`: 1,339 columns, 51.90% gaps. The smart-gap trim (the default) of the same alignment gives 2,957 columns and 76.18% gaps (`smartgap_default_aborted/`). A first raxml-ng run on the smart-gap alignment was stopped after about 35 min (4 threads, first start not finished). **The gappy trim is a change from the melanin method. PROPOSED.** |
 | Search | raxml-ng 2.0.4, LG+G4, alpha 1.4100, 2 parsimony starts, seed 1, 8 threads; log-likelihood -329,053.23; 2,000.8 s (job 32504321) |
-| Bootstrap | **Standard** raxml-ng `--bootstrap` (not NNI), 20 replicates (10 array tasks of 2 replicates, 1 thread each, job 32505200) were still running when this note was committed. See the section 'Bootstrap result' if it has been added. |
+| Bootstrap | **Standard** raxml-ng `--bootstrap`, **20 replicates only** (full search, LG+G4; not NNI, not the fast preset; 10 array tasks of 2 replicates, 1 thread each, 3,754 to 4,236 s per task, job 32505200). Support trees: `support.raxml.supportFBP`, `support.raxml.supportTBE`. |
+
+Stability of the clade rule over the 20 bootstrap trees (MEASURED, `bootstrap/stability.tsv`; the 6 outgroups were passed as bounding leaves; the last line of the tool output, about wA, belongs to the PKS tree):
+
+| Step | Replicate trees where the default rule gives a target | Target leaf set equals the best-tree target |
+|---|---|---|
+| cu_atpase_p1b | 3 of 20 (15%); the best tree has none | not applicable |
+| pca1_cd_atpase | 20 of 20 | 0 of 20 |
+
+The `pca1_cd_atpase` target exists in every replicate (the Pca1 reference is a single leaf on one side of a split), but its leaf set is not the same in any replicate. The half-tree split is not stable.
 
 ## 6. Targets and placement per step
 
@@ -107,7 +116,7 @@ Reading: the HMM hits are already split by step in most proteins (65,838 of 66,9
 
 - A tree with a P2-type outgroup that passes the screen; none was available.
 - Subtype separation inside the copper block (Cu, Cd, Zn, Pb P1B subtypes).
-- More than the bootstrap replicates named in section 5.
+- More than 20 bootstrap replicates.
 
 ## 10. Open decisions for the owner
 
