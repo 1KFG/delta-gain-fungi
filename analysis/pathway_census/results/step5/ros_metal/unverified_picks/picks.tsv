@@ -1,0 +1,9 @@
+accession	steps	phylum	organism	protein_name	length_table	length_fetched	length_equal
+A0A0C9MSW7	sod_cuzn	Mucoromycota	Mucor ambiguus	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	152	152	True
+A0A0L0HHV4	sod_cuzn	Chytridiomycota	Spizellomyces punctatus (strain DAOM BR117)	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	180	180	True
+A0A067M5C9	sod_cu_only	Basidiomycota	Botryobasidium botryosum (strain FD-172 SS1)	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	205	205	True
+A0A0B7NQ85	sod_cu_only	Mucoromycota	Parasitella parasitica	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	188	188	True
+A0A0L0HUG3	sod_cu_only	Chytridiomycota	Spizellomyces punctatus (strain DAOM BR117)	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	182	182	True
+A0A060S2I1	nox_a,nox_b	Basidiomycota	Pycnoporus cinnabarinus (Cinnabar-red polypore) (Trametes cinnabarina)	FAD-binding FR-type domain-containing protein	607	607	True
+A0A0B7MUQ4	nox_a,nox_b	Mucoromycota	Parasitella parasitica	FAD-binding FR-type domain-containing protein	565	565	True
+A0A4P9X7L8	nox_a,nox_b	Chytridiomycota	Caulochytrium protostelioides	FAD-binding FR-type domain-containing protein	681	681	True

@@ -1,0 +1,225 @@
+id: sod_joint
+verified: false
+routes: []
+steps:
+- id: sod_cuzn
+  name: Cu/Zn superoxide dismutase (SOD1 type, cytosol and mitochondrial intermembrane
+    space)
+  ec: 1.15.1.1
+  refs:
+  - accession: P00445
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SOD1
+    pmid: '18948262'
+    verified: false
+    uniprot_checked: true
+  - accession: P28758
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: sod1
+    pmid: '12359231'
+    verified: false
+    uniprot_checked: false
+  - accession: P07509
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: sod-1
+    pmid: '2146266'
+    verified: false
+    uniprot_checked: false
+  - accession: Q9Y8D9
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: sod1
+    pmid: '10655345'
+    verified: false
+    uniprot_checked: true
+  - accession: J9VLJ9
+    species: Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC
+      9487)
+    gene_name: SOD1
+    pmid: '12496163'
+    verified: false
+    uniprot_checked: true
+  - accession: O59924
+    species: Candida albicans
+    gene_name: SOD1
+    pmid: '10216241'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q5AD07
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: SOD5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q5AD05
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: SOD4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40202
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CCS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q4X1K0
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: ccsA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00080
+  copy_expect: single
+  role: catalytic
+  optional: false
+  reactions: []
+  lineage_note: 'Observable: presence and copy number of the canonical SOD1 type.
+    Placement: Tree placement is needed: PF00080 is shared with the Cu-only SODs and
+    with domain 2 of CCS, so a profile search alone will mix them. One joint Cu/Zn-SOD-fold
+    tree is PROPOSED for sod_cuzn, sod_cu_only and the CCS step of the metal topic
+    (pathway copper, step ccs1; the ROS step ccs is parked). CCS proteins are decoy
+    leaves here. Cut: single domain, about 154 residues in all 6 references; no cut.
+    Risk: expected in nearly every genome, so presence carries little signal; short
+    protein, so bit scores are low and the margin to decoys may be small (UNVERIFIED
+    until scored).'
+- id: sod_cu_only
+  name: Cu-only extracellular superoxide dismutase (SOD5 type; Candida albicans SOD4,
+    SOD5, SOD6)
+  ec: 1.15.1.1
+  refs:
+  - accession: Q5AD07
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: SOD5
+    pmid: '24711423'
+    verified: false
+    uniprot_checked: true
+  - accession: Q5AD05
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: SOD4
+    pmid: '19019164'
+    verified: false
+    uniprot_checked: true
+  - accession: Q5ACV9
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: SOD6
+    pmid: '15123810'
+    verified: false
+    uniprot_checked: false
+  - accession: D4B5D4
+    species: Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371)
+    gene_name: ARB_03674
+    pmid: '21247460'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P00445
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SOD1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O59924
+    species: Candida albicans
+    gene_name: SOD1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9Y8D9
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: sod1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q4X1K0
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: ccsA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00080
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'Observable: presence and copy number; the step is expected to vary
+    between lineages (PMID 24711423 states that SOD5-like proteins are widespread
+    in fungi; the distribution is not measured here). Placement: Tree placement is
+    needed (joint Cu/Zn-SOD-fold tree, see sod_cuzn). Cut: mature proteins carry a
+    signal peptide and, for three references, a GPI anchor signal; the SOD-like domain
+    should be cut by the profile alignment (pipeline default: best domain plus 20
+    residues). Risk: three of four references are paralogues of one species (Candida
+    albicans); D4B5D4 has no Pfam cross-reference in UniProt; the subfamily boundary
+    to SOD1 rests on one structure paper (PMID 24711423).'
+- id: ccs1
+  name: copper chaperone for superoxide dismutase 1 (Ccs1 of Saccharomyces cerevisiae)
+  ec: null
+  refs:
+  - accession: P40202
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CCS1
+    pmid: '9295278'
+    verified: false
+    uniprot_checked: true
+  - accession: Q10357
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: ccs1
+    pmid: '15107426'
+    verified: false
+    uniprot_checked: true
+  - accession: Q6FU61
+    species: Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622
+      / NRRL Y-65 / CBS 138)
+    gene_name: CCS1
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: Q6BZU2
+    species: Yarrowia lipolytica (strain CLIB 122 / E 150)
+    gene_name: CCS1
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: Q4X1K0
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: ccsA
+    pmid: '34468270'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P00445
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SOD1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P38636
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: ATX1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00403
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'Metallochaperone; boundary step to the ROS topic. Evidence (UniProt
+    evidence codes of the 5 references; no abstract read unless a PMID is named here):
+    2 annotation_only, 2 function_exp, 1 mutant; 5 of 5 references are fungal. Cut:
+    PROPOSED: no cut; the call needs both domains (heavy-metal-associated domain plus
+    the Sod1-like domain).. Tree placement needed: yes. Risks: ROS boundary: Sod1
+    belongs to the ROS topic and is a decoy here. The reviewed Sod1 entries carry
+    zinc and copper homeostasis GO terms, so a GO-based list mixes the two. Gene names:
+    CCS1 (Saccharomyces cerevisiae); ccs1 (Schizosaccharomyces pombe); CCS1 (Candida
+    glabrata); CCS1 (Yarrowia lipolytica); ccsA (Aspergillus fumigatus). A gene name
+    is valid only with its organism.'
