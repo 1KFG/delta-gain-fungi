@@ -1,0 +1,247 @@
+id: mutl
+verified: false
+routes: []
+steps:
+- id: mlh1
+  name: 'MutL homolog Mlh1 [S. cerevisiae: MLH1; S. pombe: mlh1; human: MLH1]'
+  ec: null
+  refs:
+  - accession: P38920
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH1
+    pmid: '2617054'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9P7W6
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mlh1
+    pmid: '11859360'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P14242
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q07980
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12083
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P02829
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HSP82
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01119
+  - PF13589
+  - PF16413
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Common subunit of the MutL heterodimers. UniProt function text of P38920
+    (MLH1, Saccharomyces cerevisiae), quoted: "Required for DNA mismatch repair (MMR),
+    correcting base-base mismatches and insertion-deletion loops (IDLs) resulting
+    from DNA replication, DNA damage or from recombination events between non-identical
+    sequences during meiosis. Component of different MutL ..." EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): P38920 MLH1 (Saccharomyces cerevisiae) level
+    B; Q9P7W6 mlh1 (Schizosaccharomyces pombe) level C. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF01119, PF13589, PF16413; per reference:
+    P38920 PF01119,PF13589,PF16413 (769 aa); Q9P7W6 PF01119,PF13589,PF16413 (684 aa).
+    CUT (PROPOSED): N-terminal GHKL ATPase domain and C-terminal dimerisation domain;
+    both shared by the MutL paralogs. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: MutL family with four paralogs in Saccharomyces
+    cerevisiae. The GHKL ATPase domain also hits Hsp90 and type II topoisomerases.
+    CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: MLH1 (Saccharomyces
+    cerevisiae); mlh1 (Schizosaccharomyces pombe). A gene name is valid only with
+    its organism.'
+- id: mlh2
+  name: 'MutL homolog Mlh2 [S. cerevisiae: MLH2]'
+  ec: null
+  refs:
+  - accession: Q07980
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH2
+    pmid: '10679328'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P38920
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P14242
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12083
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01119
+  - PF13589
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Accessory MutL paralog. A candidate loss step. UniProt function text of
+    Q07980 (MLH2, Saccharomyces cerevisiae), quoted: "Involved in DNA mismatch repair
+    (MMR), correcting insertion-deletion loops (IDLs) resulting from DNA replication,
+    DNA damage or from recombination events between non-identical sequences during
+    meiosis. Component of a MutL heterodimer with MLH1, which ..." EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): Q07980 MLH2 (Saccharomyces cerevisiae) level
+    B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01119,
+    PF13589; per reference: Q07980 PF01119,PF13589 (695 aa). CUT (PROPOSED): as mlh1.
+    No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the
+    decoys is needed for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE
+    STEP. The single-reference target rule of 2026-11-23 applies. CLASS: repair. PROTECTANT
+    LINK (PROPOSED): none proposed. Gene names: MLH2 (Saccharomyces cerevisiae). A
+    gene name is valid only with its organism.'
+- id: mlh3
+  name: 'MutL homolog Mlh3 [S. cerevisiae: MLH3; human: MLH3]'
+  ec: null
+  refs:
+  - accession: Q12083
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH3
+    pmid: '23316435'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UHC1
+    species: Homo sapiens
+    gene_name: MLH3
+    pmid: '10615123'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P38920
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P14242
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q07980
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF13589
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): A candidate loss step. UniProt function text of Q12083 (MLH3, Saccharomyces
+    cerevisiae), quoted: "Involved in DNA mismatch repair (MMR), correcting insertion-deletion
+    loops (IDLs) resulting from DNA replication, DNA damage or from recombination
+    events between non-identical sequences during meiosis. Component of the MutLbeta
+    heterodimer, which probably ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    Q12083 MLH3 (Saccharomyces cerevisiae) level B; Q9UHC1 MLH3 (Homo sapiens, non-fungal)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF13589; per reference: Q12083 PF13589 (715 aa); Q9UHC1 PF01119,PF08676,PF13589
+    (1453 aa). CUT (PROPOSED): as mlh1. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: One fungal reference; the second is human. Mlh3
+    acts mainly in meiotic crossover resolution. CLASS: repair. PROTECTANT LINK (PROPOSED):
+    none proposed. Gene names: MLH3 (Saccharomyces cerevisiae); MLH3 (Homo sapiens).
+    A gene name is valid only with its organism.'
+- id: pms2
+  name: 'MutL homolog Pms1 (the endonuclease subunit; human PMS2) [S. cerevisiae:
+    PMS1; S. pombe: pms1; human: PMS2]'
+  ec: null
+  refs:
+  - accession: P14242
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMS1
+    pmid: '2617054'
+    verified: false
+    uniprot_checked: true
+  - accession: P54280
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pms1
+    pmid: '9258673'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P38920
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q07980
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12083
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MLH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P02829
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HSP82
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01119
+  - PF08676
+  - PF13589
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Endonuclease subunit of MutL-alpha. UniProt function text of P14242 (PMS1,
+    Saccharomyces cerevisiae), quoted: "Required for DNA mismatch repair (MMR), correcting
+    base-base mismatches and insertion-deletion loops (IDLs) resulting from DNA replication,
+    DNA damage or from recombination events between non-identical sequences during
+    meiosis. Component of the MutLalpha ..." EVIDENCE (GO evidence codes of the UniProt
+    entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the
+    file header): P14242 PMS1 (Saccharomyces cerevisiae) level B; P54280 pms1 (Schizosaccharomyces
+    pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF01119, PF08676, PF13589; per reference: P14242 PF01119,PF08676,PF13589 (873
+    aa); P54280 PF01119,PF08676,PF13589 (794 aa). CUT (PROPOSED): as mlh1. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: As mlh1. Name trap:
+    yeast Pms1 corresponds to human PMS2, and human PMS1 corresponds to yeast Mlh2
+    (curator''s memory, not checked). CLASS: repair. PROTECTANT LINK (PROPOSED): none
+    proposed. Gene names: PMS1 (Saccharomyces cerevisiae); pms1 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'
