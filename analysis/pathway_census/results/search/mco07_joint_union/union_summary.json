@@ -1,0 +1,26 @@
+{
+ "steps": [
+  "ferroxidase_fet3",
+  "laccase_abr2",
+  "mco_abr1",
+  "laccase_diphenol"
+ ],
+ "joint_id": "mco07_joint",
+ "rows_per_step": {
+  "laccase_abr2": 9631,
+  "mco_abr1": 1918,
+  "laccase_diphenol": 402,
+  "ferroxidase_fet3": 35539
+ },
+ "proteins_union": 47232,
+ "proteins_by_n_steps_hit": {
+  "1": 46974,
+  "2": 258
+ },
+ "per_chunk": {
+  "candidates.chunk00000.PROVISIONAL.tsv.zst": {
+   "rows_steps": 47490,
+   "rows_union": 47232
+  }
+ }
+}

@@ -101,3 +101,8 @@ The NNI search is less thorough than the standard search (REPORTED for the PKS t
 - `ferroxidase_fet3` stays "family present". A variant target (for example the Fet3-only side) is not defined.
 - The effect of the 6 changed genomes is not measured.
 - Owner: label for `laccase_abr2` (target holds 21.0% of hits), and whether the 444 Fet3 hits near ABR1 should be counted as MCO-ABR1 type.
+
+## Update (owner decisions of 2026-11-27, later)
+
+- `laccase_abr2` keeps its target label. The 444 Fet3 hits near ABR1 do not count as MCO-ABR1 type; `ferroxidase_fet3` stays "family present" (`step_labels.tsv`).
+- This 0.5 tree is kept as a record. The tree at 0.7 identity is in `2026-11-27-ros-metal-placement-mco-joint-id07.md`.

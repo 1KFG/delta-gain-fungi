@@ -25,6 +25,21 @@ ls $W/parts/part*.faa | xargs -P $CPUS -I{} sh -c 'hmmalign --outformat afa '$O'
 cat $W/parts/part*.faa.aln > $W/aln.afa
 [ "$(grep -c '^>' $W/aln.afa)" = "$(grep -c '^>' $O/domains.faa)" ] || { echo "hmmalign lost sequences" >&2; exit 1; }
 $PY $UPO match-cols $W/aln.afa --length $NCOL --out $W/q.fa
+# epa-ng stops on a query with fewer than 5 non-gap sites (epa-ng aborts on one with 1); drop such queries and list them (they are not placed)
+$PY - $W/q.fa $W/q2.fa $O/no_site_queries.txt <<'PYEOF'
+import sys
+name=None; seq=[]; out=open(sys.argv[2],"w"); bad=open(sys.argv[3],"w")
+def flush():
+    if name is None: return
+    s="".join(seq)
+    if len(s) - s.count("-") - s.count(".") >= 5: out.write(f">{name}\n{s}\n")
+    else: bad.write(name+"\n")
+for l in open(sys.argv[1]):
+    if l.startswith(">"): flush(); name=l[1:].split()[0]; seq=[]
+    else: seq.append(l.strip())
+flush()
+PYEOF
+mv $W/q2.fa $W/q.fa
 $PX epa-ng --ref-msa $O/ref_set.trim.afa --tree $O/ref.raxml.bestTree --query $W/q.fa --model $O/ref.raxml.bestModel -w $W --redo -T $CPUS \
   --filter-acc-lwr 0.999 --filter-max 10000 > $O/epa-ng.log 2>&1
 gzip -c $W/epa_result.jplace > $O/epa_result.jplace.gz
