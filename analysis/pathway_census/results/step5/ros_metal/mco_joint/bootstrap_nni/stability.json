@@ -1,0 +1,39 @@
+{
+ "n_bootstrap_trees": 100,
+ "decoy_scope": "per_step",
+ "steps": {
+  "ferroxidase_fet3": {
+   "target_in_best_tree": false,
+   "trees_with_target": 2,
+   "fraction_with_target": 0.02,
+   "median_jaccard_with_best_target": null,
+   "n_exact_same_target": 0
+  },
+  "laccase_abr2": {
+   "target_in_best_tree": true,
+   "trees_with_target": 100,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 51
+  },
+  "laccase_diphenol": {
+   "target_in_best_tree": true,
+   "trees_with_target": 100,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 52
+  },
+  "mco_abr1": {
+   "target_in_best_tree": true,
+   "trees_with_target": 100,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 0.75,
+   "n_exact_same_target": 15
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 100,
+  "in_best_tree": null
+ }
+}

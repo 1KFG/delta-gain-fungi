@@ -9,7 +9,8 @@ command -v clipkit >/dev/null || export PATH=/opt/linux/rocky/8.x/x86_64/pkgs/cl
 clipkit $O/ref_set.aln.faa -m gappy -g ${PC_GAP:-0.9} -o $O/ref_set.trim.afa > $O/clipkit.log 2>&1
 awk '/^>/{n++; next} n==1{L+=length($0)}END{print "trimmed columns", L}' $O/ref_set.trim.afa
 export PC_ROOT=$PWD PC_STEP=$J PC_OUT=$O PC_REFS_STEPS="$REFSTEPS" PC_DECOYS_FA=$I/decoys_all.faa PC_STEP_DECOYS="$STEPDEC" \
-  PC_MEMBERS_FA=$I/named_members.faa PC_OUTGROUP_FA=$I/outgroups.faa PC_RAXML_STARTS='pars{2}' PC_RAXML_WORKERS=${PC_RAXML_WORKERS:-1}
+  PC_MEMBERS_FA=$I/named_members.faa PC_RAXML_STARTS='pars{2}' PC_RAXML_WORKERS=${PC_RAXML_WORKERS:-1}
+[ -n "${NOOG:-}" ] || export PC_OUTGROUP_FA=$I/outgroups.faa
 if [ "$MODE" = local ]; then
   SLURM_CPUS_PER_TASK=$CPUS nohup bash $PWD/slurm/step5_tree_joint.sbatch > $O/local_tree.out 2>&1 &
   echo "local pid $!"

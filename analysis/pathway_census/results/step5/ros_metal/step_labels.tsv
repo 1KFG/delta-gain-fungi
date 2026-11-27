@@ -10,3 +10,4 @@ nox_b	antioxidant_ros	nox_joint	tree region (6 leaves, includes human CYBB decoy
 pca1_cd_atpase	heavy_metal_detox	p1b_joint	tree region (153 of 311 leaves, half tree)	leaf set differs in 20 of 20 replicates	PROVISIONAL
 nrps_fusarinine_type	siderophore_iron	nrps_joint	tree region (7 leaves)	20 of 20; same set 17 of 20	PROVISIONAL
 nrps_coprinoferrin_type	siderophore_iron	nrps_joint	tree region (18 leaves, no outgroup)	20 of 20; leaf set differs	PROVISIONAL
+ferroxidase_fet3	siderophore_iron	mco_joint	family present	references not isolated; target in 2 of 100 NNI bootstrap trees	PROVISIONAL
