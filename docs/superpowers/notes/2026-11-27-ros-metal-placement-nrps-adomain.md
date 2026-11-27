@@ -9,7 +9,7 @@ date: 2026-11-27
 
 - All results are PROVISIONAL (`verified: false`). Labels: MEASURED = read from a file or log named here; REPORTED = from an earlier note; PROPOSED = a choice made here; UNVERIFIED = not checked.
 - **`nrps_ferrichrome_type` has no target on this tree.** Its 8 references do not form a region free of other labelled leaves. The smallest side that holds them has 105 leaves and also holds the 2 coprinoferrin references and the rice 4CL outgroup. This is a result. The label for this step stays "family present" (HMM hit), not a tree region.
-- The tree has 215 leaves and 66.73% gaps (smart-gap trim). Stability (bootstrap) was not measured (UNVERIFIED).
+- The tree has 215 leaves and 66.73% gaps (smart-gap trim). Only 20 standard bootstrap replicates were run (section 5).
 - UNVERIFIED: that the A domain cut from a candidate is the same module as the first A domain used for the 14 references. The candidates are cut at the best HMM domain. The references use the first A domain that passes GA (REPORTED, `results/nrps_cut/RUN.md`). Most siderophore NRPS have several A domains.
 - Target = tree region bounded by labelled leaves, not an ortholog set. No product or function is claimed.
 - The root is the MRCA of 3 outgroups; the rule is PROPOSED (section 4).
@@ -57,7 +57,17 @@ Same rule as the SOD tree: non-fungal reviewed family members that pass the alig
 | Leaves | 215 = 14 references + 6 decoys + 10 named + 3 outgroups + 182 representatives |
 | Alignment | mafft 7.505 `--auto`, 1,722 columns; clipkit 1.3.0 smart-gap (the default): 1,121 columns, 66.73% gaps |
 | Search | raxml-ng 2.0.4, LG+G4, alpha 1.3465, 2 parsimony starts, seed 1, 3 threads; log-likelihood -151,319.14; 3,032 s |
-| Bootstrap | not run. When run: standard raxml-ng `--bootstrap` (`slurm/step5_bootstrap_joint.sbatch`), not NNI. |
+| Bootstrap | **Standard** raxml-ng `--bootstrap` (full search, LG+G4; not NNI, not the fast preset), **20 replicates only** (10 array tasks of 2, 1 thread each, 1,794 to 2,216 s per task; job 32505199). Support trees: `support.raxml.supportFBP`, `support.raxml.supportTBE`. |
+
+Stability of the clade rule over the 20 bootstrap trees (MEASURED, `bootstrap/stability.tsv`; the 10 named leaves and the 3 outgroups were passed as bounding leaves; the last line of the tool output, about wA, belongs to the PKS tree):
+
+| Step | Replicate trees where the default rule gives a target | Target leaf set equals the best-tree target |
+|---|---|---|
+| nrps_ferrichrome_type | 5 of 20 (25%); the best tree has none | not applicable |
+| nrps_fusarinine_type | 20 of 20 | 17 of 20 |
+| nrps_coprinoferrin_type | 20 of 20 | 0 of 20 (median Jaccard index with the best-tree target 0.44) |
+
+The coprinoferrin target exists in every replicate but its leaf set changes (the representatives that lie next to the references differ). The fusarinine target is stable. The ferrichrome result (no target) is the usual result in 15 of 20 replicates; in 5 replicates a target exists.
 
 ## 6. Targets and placement
 
@@ -97,7 +107,7 @@ Genomes by class (`joint_report/genomes_by_class.tsv`; denominator: genomes of t
 
 ## 9. Not done here
 
-- Bootstrap; a second tree; the unchecked-leaf placement (the ROS candidate-leaf table has no NRPS rows).
+- More than 20 bootstrap replicates; a second tree; the unchecked-leaf placement (the ROS candidate-leaf table has no NRPS rows).
 - A variant target for the ferrichrome step (for example the 105-leaf side). Not computed.
 - A check that the candidate domain is the same A-domain position as the reference cut.
 - Per-module analysis of multi-A-domain proteins.
