@@ -21,12 +21,12 @@ date: 2026-11-27
 | Decoys of `sod_cuzn` in the curated set (Q5AD07, Q5AD05; P40202 and Q4X1K0 give no hit) | 41.8 (Q5AD07) | `inputs_sod/screen_refs_decoys.tsv` |
 | Other-step references (4 Cu-only SODs, 5 CCS) | 41.8 (Cu-only SODs: 31.1 to 41.8; D4B5D4 and all CCS: no hit at E 1000) | same |
 | Reviewed non-SOD relatives in Pfam PF00080 (10 entries; `inputs_sod/screen_family.tsv`) | **134.6** (Q6PWT7, a mammalian CCS); 5 animal CCS entries score 119.2 to 134.6; the others 33.5 to 44.2 | MEASURED |
-| Reviewed entries named "superoxide dismutase" (185 entries, fungal and non-fungal) | 157 of 185 score below 242.7; 111.8 to 142.3 for 11 of them (for example Q12548, the named leaf, 142.3) | MEASURED |
+| Reviewed entries named "superoxide dismutase" (185 entries, fungal and non-fungal) | 157 of 185 score below 242.7; 111.8 to 142.3 for 15 of them (for example Q12548, the named leaf, 142.3) | MEASURED |
 | The five unverified ROS SOD picks | 145.2 to 212.1 (A0A0L0HHV4 145.2; A0A0L0HUG3 148.5; A0A0B7NQ85 155.8; A0A067M5C9 197.6; A0A0C9MSW7 212.1) | `sod_joint/extra_picks/hmm_choice.tsv` |
 
 - The curated decoys never exceed 41.8, so a floor of 145 or 140 is far above them (by 98 to 103 bits). The highest non-SOD relative is a mammalian CCS at 134.6.
 - A floor near 145 does admit all five picks, but the lowest pick is 145.2: the margin is 0.2 bit. A floor of 140 admits all five (margin 5.2 bits for the lowest) and stays 5.4 bits above the highest non-SOD relative (134.6).
-- A floor of 140 would exclude reviewed SODs that score 111.8 to 139.9 (the 133 to 140 range holds several short fragments, UNVERIFIED which are full-length).
+- A floor of 140 would exclude the reviewed SODs that score 111.8 to 138.7 (10 of the 185; UNVERIFIED which of them are fragments).
 - UNVERIFIED: that the five picks are Cu/Zn SODs. Their UniProt name is "Superoxide dismutase [Cu-Zn]".
 
 ## 2. Extra hits and genomes by floor (MEASURED, `sod_floor_check/floor_table.tsv`)
@@ -69,7 +69,7 @@ Denominators: genomes of the phylum with proteins (Basidiomycota 3,242; Mucoromy
 | 100 | Mucoromycota | 787 | 66 (8.4%) | 57 |
 | 100 | Chytridiomycota | 177 | 4 (2.3%) | 4 |
 
-At 140, Mucoromycota extra rows that fall in the Cu-only target: 7 at 145 (floor 145: 7 of 769) and 8 Chytridiomycota rows at 145; the rest lie on the other side or are unassigned. The three picks that were placed on this tree before (section 7 of the SOD note) were also outside the target (4 of 5 unassigned, 1 in the Cu-only target).
+At floor 145, 7 of the 769 Mucoromycota extra rows and 8 of the 132 Chytridiomycota extra rows fall in the Cu-only target; the rest lie on the other side or are unassigned. The three picks that were placed on this tree before (section 7 of the SOD note) were also outside the target (4 of 5 unassigned, 1 in the Cu-only target).
 
 ## 4. Reading and PROPOSED floor
 
