@@ -147,3 +147,10 @@ Three picks, fetched from UniProt on 2026-11-27 (lengths equal the table: 3 of 3
 1. Outgroup rule (section 4).
 2. Trim and sampling: gappy 0.9 and the step-stratified draw (sections 3 and 5), or the melanin defaults.
 3. Whether the label of `ferric_reductase` is "family present" (a 290-leaf block) and whether the 6,437 NOX-type hits are removed from its count.
+
+## Update after the owner decisions of 2026-11-27 (PROVISIONAL)
+
+- **Outgroups dropped (decision 1).** The outgroup leaves stay in this tree as unlabelled leaves; the clade rule and the assignment were re-run (no new tree). Targets, counts and stability without outgroups: `2026-11-27-ros-metal-placement-no-outgroup.md`. The sections above describe the run with outgroups and are kept as a record. Rooting: none (unrooted).
+- **Deviations from the melanin method (decision 2), kept:** `clipkit gappy -g 0.9` instead of smart-gap (SOD, NOX, P1B; the NRPS tree used smart-gap) and, for the NOX tree, a step-stratified draw of representatives instead of a phylum-only draw.
+- **Labels (decision 3):** `results/step5/ros_metal/step_labels.tsv`. `ferric_reductase`, `cu_atpase_p1b` and `nrps_ferrichrome_type` are "family present".
+- **Bootstrap (decision 6):** the 20 standard replicates above are kept as a record. NNI bootstrap (`--opt-topology nni`) is used for new trees (the multicopper oxidase tree). No new tree was built for this tree, so no NNI run was made here.

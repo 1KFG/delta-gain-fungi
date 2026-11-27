@@ -123,3 +123,10 @@ Reading: the HMM hits are already split by step in most proteins (65,838 of 66,9
 1. Outgroup rule (section 4).
 2. Whether `cu_atpase_p1b` keeps the label "family present" (HMM hit) given that no target can be made, and whether more references from other fungal groups should be added to the step.
 3. Trim: `gappy -g 0.9` (section 5) or smart-gap with a smaller set.
+
+## Update after the owner decisions of 2026-11-27 (PROVISIONAL)
+
+- **Outgroups dropped (decision 1).** The outgroup leaves stay in this tree as unlabelled leaves; the clade rule and the assignment were re-run (no new tree). Targets, counts and stability without outgroups: `2026-11-27-ros-metal-placement-no-outgroup.md`. The sections above describe the run with outgroups and are kept as a record. Rooting: none (unrooted).
+- **Deviations from the melanin method (decision 2), kept:** `clipkit gappy -g 0.9` instead of smart-gap (SOD, NOX, P1B; the NRPS tree used smart-gap) and, for the NOX tree, a step-stratified draw of representatives instead of a phylum-only draw.
+- **Labels (decision 3):** `results/step5/ros_metal/step_labels.tsv`. `ferric_reductase`, `cu_atpase_p1b` and `nrps_ferrichrome_type` are "family present".
+- **Bootstrap (decision 6):** the 20 standard replicates above are kept as a record. NNI bootstrap (`--opt-topology nni`) is used for new trees (the multicopper oxidase tree). No new tree was built for this tree, so no NNI run was made here.
