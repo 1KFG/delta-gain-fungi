@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "ferric_reductase": 5516,
+  "nox_a": 25,
+  "nox_b": 22
+ },
+ "allocation": {
+  "nox_b": 22,
+  "nox_a": 25,
+  "ferric_reductase": 253
+ },
+ "max_reps": 300,
+ "selected_ferric_reductase": 253,
+ "selected_nox_a": 25,
+ "selected_nox_b": 22,
+ "representatives_total": 5563,
+ "representatives_selected": 300,
+ "clusters": 5563,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

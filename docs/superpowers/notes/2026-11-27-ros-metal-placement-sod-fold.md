@@ -11,7 +11,7 @@ date: 2026-11-27
 - The rows are HMM hits at the step 4 `min_scores`. A "target" is a tree region bounded by the labelled leaves of this tree (15 references, 1 named leaf, 6 outgroups, no decoy). It is not an ortholog set and not a function call.
 - **The three families are not connected by this alignment.** Patristic distance between references of two families is 4.17 to 5.85 substitutions per site (MEASURED, `joint_report/labelled_distances.tsv`). The tree separates the families by alignment blocks, not by shared history. A region call on this tree tells which family block a protein sits in. It does not tell how the families are related.
 - **Sampling is thin for `sod_cuzn`.** At 0.5 identity the 19,839 `sod_cuzn` domains form 25 clusters. The cap of 300 drew 7 of them. The `sod_cuzn` target has 7 leaves (6 references, 1 representative).
-- **No bootstrap was run.** Tree stability is UNVERIFIED (section 5).
+- **Only 20 standard bootstrap replicates were run.** The `sod_cuzn` target exists in 9 of 20 replicate trees (section 5).
 - The root is the MRCA of 6 outgroups. This rule is PROPOSED and needs an owner decision (section 4). The target rule does not use the root.
 - The unchecked ROS candidate leaves were NOT used as tree leaves. They were placed on the finished tree (section 7).
 :::
@@ -78,7 +78,17 @@ Rule used: outgroups are non-fungal reviewed members of the Pfam family of the f
 | Model, search | raxml-ng 2.0.4, LG+G4, alpha 2.4815, 2 parsimony starts (`pars{2}`), seed 1, 4 threads, adaptive search |
 | Log-likelihood | -106,814.31 (best). 5 near-zero branches |
 | Time | raxml-ng 1,226.7 s (`ref.raxml.log`) |
-| Bootstrap | **not run.** The type when run: standard (raxml-ng `--bootstrap`, full search per replicate, LG+G4) through `slurm/step5_bootstrap_joint.sbatch`. No NNI or fast preset. UNVERIFIED stability. |
+| Bootstrap | **Standard** (raxml-ng `--bootstrap`, full search per replicate, LG+G4; not NNI, not the fast preset), **20 replicates only** (10 array tasks of 2 replicates, 1 thread each, 1,201 to 1,450 s per task; `slurm/step5_bootstrap_joint.sbatch`, job 32504454). 20 replicates give support in steps of 5%. Support trees: `support.raxml.supportFBP` and `support.raxml.supportTBE`. |
+
+Stability of the clade rule over the 20 bootstrap trees (MEASURED, `bootstrap/stability.tsv`, `bin/step5_bootstrap.py stability`; the 6 outgroups and the named leaf were passed as bounding leaves):
+
+| Step | Replicate trees where the default rule gives a target | Target leaf set equals the best-tree target |
+|---|---|---|
+| sod_cuzn | 9 of 20 (45%) | 9 of 20 |
+| sod_cu_only | 18 of 20 (90%) | 14 of 20 |
+| ccs1 | 17 of 20 (85%) | 11 of 20 |
+
+The `sod_cuzn` target is not stable: in 11 of 20 replicates the six Cu/Zn references do not form a region free of the outgroups and the named leaf. The last line of the tool output (heptaketide references and wA) belongs to the PKS tree and is not used here.
 
 ## 6. Targets and placement per step
 
@@ -162,7 +172,7 @@ Sizes: `domains.faa` 64,028 sequences; `ref_set.trim.afa` 322 x 405; `epa_result
 
 ## 11. Not done here
 
-- Bootstrap or a second tree with other named leaves.
+- More than 20 bootstrap replicates, or a second tree with other named leaves.
 - A larger representative cap (all 897 clusters).
 - A tree without outgroups.
 - Subfamily separation inside the `sod_cu_only` block.
