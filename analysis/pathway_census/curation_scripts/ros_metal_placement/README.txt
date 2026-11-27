@@ -11,3 +11,8 @@ Order (from analysis/pathway_census; the step 5 tools come from the melanin bran
 Changes to copied tools: slurm/step5_prepare_joint.sbatch reads PC_SKIP_EXTRACT; slurm/step5_tree_joint.sbatch passes PC_OUTGROUP_FA;
 slurm/step5_place_joint.sbatch reads PC_PATHWAY_YAML. Defaults are unchanged.
 These scripts are a record, not a general tool. Python: /usr/bin/python3.12.
+Added during the run: stratified_reps.py (step-stratified representative draw, used for NOX), sampling_check.py (clusters and drawn
+representatives per best step), mco_check.py and slurm/place_on_existing_tree.sbatch (Fet3 hits on the melanin mco_abr1 tree, read-only copy),
+bs_stability.sh (raxml-ng --support and clade-rule stability over the bootstrap trees), submit_place.sh, trim_and_tree.sh.
+Extra changes to copied tools: step5_prepare_joint.sbatch reads PC_SKIP_CLUSTER and PC_REP_IDS_FILE; step5_place_joint.sbatch runs hmmalign in parts
+and allows proteins listed in extract_failures.tsv.
