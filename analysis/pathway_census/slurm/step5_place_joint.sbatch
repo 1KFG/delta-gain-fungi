@@ -35,7 +35,13 @@ NCOL=$(awk '/^>/{n++; next} n==1{L+=length($0)} END{print L}' $OUT/ref_set.trim.
 hmmbuild --symfrac 0 --informat afa -n ${PC_STEP}_ref $OUT/ref.hmm $OUT/ref_set.trim.afa > $OUT/hmmbuild.log
 LEN=$(awk '$1=="LENG"{print $2}' $OUT/ref.hmm)
 [ "$LEN" = "$NCOL" ] || { echo "ref.hmm has $LEN match states, trimmed MSA has $NCOL" >&2; exit 1; }
-hmmalign --outformat afa $OUT/ref.hmm $OUT/domains.faa > $W/aln.afa 2> $OUT/hmmalign.log
+# hmmalign: parallel over CPUS parts (as step5_place_parallel.sbatch; hmmalign is one thread and dominates for 100,000+ domains)
+mkdir -p $W/parts
+awk -v n=$CPUS -v d=$W/parts '/^>/{i++} {print > (d "/part" (i % n) ".faa")}' $OUT/domains.faa
+ls $W/parts/part*.faa | xargs -P $CPUS -I{} sh -c 'hmmalign --outformat afa '$OUT'/ref.hmm {} > {}.aln 2>> '$OUT'/hmmalign.log'
+cat $W/parts/part*.faa.aln > $W/aln.afa
+[ "$(grep -c '^>' $W/aln.afa)" = "$(grep -c '^>' $OUT/domains.faa)" ] || { echo "hmmalign parts lost sequences" >&2; exit 1; }
+rm -rf $W/parts
 # match-cols from upo_place: drop insert columns (lowercase and '.')
 $PY $UPO match-cols $W/aln.afa --length $NCOL --out $W/q.fa
 zstd -qf -T0 -c $W/q.fa > $OUT/query_match_cols.fa.zst   # kept so that the rarefaction runs need no new hmmalign

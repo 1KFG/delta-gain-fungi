@@ -65,13 +65,24 @@ $PY $TOOL extract --candidates $PC_CAND_DIR/candidates.chunk*.PROVISIONAL.tsv.zs
 fi
 
 # 2. cluster at 50% identity, 80% coverage (both directions)
+# PC_SKIP_CLUSTER=1 reuses $OUT/clusters.tsv.zst; PC_REP_IDS_FILE (a made rep_ids.txt, with PC_REP_REPORT/PC_REP_JSON) replaces select-reps (ros_metal run: step-stratified draw)
+if [ "${PC_SKIP_CLUSTER:-0}" = 1 ] && [ -s $OUT/clusters.tsv.zst ]; then
+  echo "cluster skipped: reusing $OUT/clusters.tsv.zst"
+else
 mmseqs easy-cluster $OUT/domains.faa $W/clu $W/tmp --min-seq-id ${PC_MIN_SEQ_ID:-0.5} -c 0.8 --cov-mode 0 --threads $CPUS
 cp $W/clu_cluster.tsv $OUT/clusters.tsv
 mmseqs version > $OUT/mmseqs.version
 zstd -qf -T0 $OUT/clusters.tsv
+fi
+if [ -n "${PC_REP_IDS_FILE:-}" ]; then
+  cp $PC_REP_IDS_FILE $OUT/rep_ids.txt
+  [ -z "${PC_REP_REPORT:-}" ] || cp $PC_REP_REPORT $OUT/reps_by_phylum.tsv
+  [ -z "${PC_REP_JSON:-}" ] || cp $PC_REP_JSON $OUT/reps_summary.json
+else
 $PY $TOOL select-reps --clusters $OUT/clusters.tsv.zst --genomes ${PC_GENOMES:?set PC_GENOMES}  \
   --max-reps $PC_MAX_REPS --seed 1 --out-ids $OUT/rep_ids.txt --out-report $OUT/reps_by_phylum.tsv \
   --out-json $OUT/reps_summary.json
+fi
 $PY - $OUT/domains.faa $OUT/rep_ids.txt $OUT/reps.faa <<'PYEOF'
 import sys
 ids = {l.strip() for l in open(sys.argv[2]) if l.strip()}

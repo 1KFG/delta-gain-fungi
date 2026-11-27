@@ -1,0 +1,4 @@
+{"step": "nrps_fusarinine_type", "candidate_rows": 8845, "candidate_proteins": 8845, "placements": 8838, "queries_missing_from_assign": 7}
+nrps_fusarinine_type: 8845 candidate proteins = 8838 placements + 7 extraction failures
+{"step": "nrps_coprinoferrin_type", "candidate_rows": 687, "candidate_proteins": 687, "placements": 685, "queries_missing_from_assign": 2}
+nrps_coprinoferrin_type: 687 candidate proteins = 685 placements + 2 extraction failures

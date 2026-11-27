@@ -1,0 +1,123 @@
+{
+ "joint_id": "nrps_joint",
+ "n_leaves": 215,
+ "steps": [
+  "nrps_coprinoferrin_type",
+  "nrps_ferrichrome_type",
+  "nrps_fusarinine_type"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [
+  "P09095",
+  "P17814",
+  "Q6D107"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 14,
+ "n_decoys": 6,
+ "n_named_members": 10,
+ "n_outgroups": 3,
+ "n_representatives_in_tree": 182,
+ "references": {
+  "nrps_ferrichrome_type": [
+   "I1RN14",
+   "K7NCX6",
+   "O43103",
+   "Q4PEM9",
+   "Q4WR82",
+   "Q52US9",
+   "Q5D6D7",
+   "Q9P7T1"
+  ],
+  "nrps_fusarinine_type": [
+   "I1RIV2",
+   "Q09MP4",
+   "Q4WF53",
+   "Q5D6D3"
+  ],
+  "nrps_coprinoferrin_type": [
+   "A0A248AFK6",
+   "A8NF97"
+  ]
+ },
+ "decoy_scope": "per_step",
+ "step_decoys": {
+  "nrps_ferrichrome_type": [
+   "P07702",
+   "P27742",
+   "Q00869",
+   "Q01886",
+   "Q4WF61",
+   "Q4WMJ7"
+  ],
+  "nrps_fusarinine_type": [
+   "P07702",
+   "P27742",
+   "Q01886",
+   "Q4WF61",
+   "Q4WMJ7"
+  ],
+  "nrps_coprinoferrin_type": [
+   "P07702",
+   "Q01886",
+   "Q4WF61",
+   "Q4WMJ7"
+  ]
+ },
+ "variant_include": {},
+ "per_step": {
+  "nrps_coprinoferrin_type": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 2,
+   "smallest_side_labelled_leaves": [
+    "A0A248AFK6",
+    "A8NF97"
+   ],
+   "target_size": 8,
+   "target_references": 2,
+   "target_representatives": 6,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 194,
+   "decoy_side_representatives": 176
+  },
+  "nrps_ferrichrome_type": {
+   "n_references": 8,
+   "refs_isolated": false,
+   "smallest_side_with_refs_size": 105,
+   "smallest_side_labelled_leaves": [
+    "A0A248AFK6",
+    "A8NF97",
+    "I1RN14",
+    "K7NCX6",
+    "O43103",
+    "P17814",
+    "Q4PEM9",
+    "Q4WR82",
+    "Q52US9",
+    "Q5D6D7",
+    "Q9P7T1"
+   ]
+  },
+  "nrps_fusarinine_type": {
+   "n_references": 4,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 7,
+   "smallest_side_labelled_leaves": [
+    "I1RIV2",
+    "Q09MP4",
+    "Q4WF53",
+    "Q5D6D3"
+   ],
+   "target_size": 7,
+   "target_references": 4,
+   "target_representatives": 3,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 195,
+   "decoy_side_representatives": 179
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

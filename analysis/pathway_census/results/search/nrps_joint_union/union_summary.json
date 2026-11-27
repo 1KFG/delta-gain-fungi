@@ -1,0 +1,67 @@
+{
+ "steps": [
+  "nrps_ferrichrome_type",
+  "nrps_fusarinine_type",
+  "nrps_coprinoferrin_type"
+ ],
+ "joint_id": "nrps_joint",
+ "rows_per_step": {
+  "nrps_coprinoferrin_type": 687,
+  "nrps_ferrichrome_type": 24645,
+  "nrps_fusarinine_type": 8845
+ },
+ "proteins_union": 34177,
+ "proteins_by_n_steps_hit": {
+  "1": 34177
+ },
+ "per_chunk": {
+  "candidates.chunk00000.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2874,
+   "rows_union": 2874
+  },
+  "candidates.chunk00001.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2977,
+   "rows_union": 2977
+  },
+  "candidates.chunk00002.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2969,
+   "rows_union": 2969
+  },
+  "candidates.chunk00003.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2863,
+   "rows_union": 2863
+  },
+  "candidates.chunk00004.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2997,
+   "rows_union": 2997
+  },
+  "candidates.chunk00005.PROVISIONAL.tsv.zst": {
+   "rows_steps": 3006,
+   "rows_union": 3006
+  },
+  "candidates.chunk00006.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2978,
+   "rows_union": 2978
+  },
+  "candidates.chunk00007.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2890,
+   "rows_union": 2890
+  },
+  "candidates.chunk00008.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2867,
+   "rows_union": 2867
+  },
+  "candidates.chunk00009.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2832,
+   "rows_union": 2832
+  },
+  "candidates.chunk00010.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2871,
+   "rows_union": 2871
+  },
+  "candidates.chunk00011.PROVISIONAL.tsv.zst": {
+   "rows_steps": 2053,
+   "rows_union": 2053
+  }
+ }
+}
