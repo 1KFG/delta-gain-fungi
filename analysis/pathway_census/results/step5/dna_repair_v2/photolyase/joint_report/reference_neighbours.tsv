@@ -1,0 +1,101 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+E9EYW7	cpd_photolyase	1	F4435C56_000826-T1	representative	0.3251	Fusarium	Sordariomycetes	1
+E9EYW7	cpd_photolyase	2	F925DC87_008736-T1	representative	0.3360	Fusarium	Sordariomycetes	66
+E9EYW7	cpd_photolyase	3	F10C0100_014075-T1	representative	0.3438	Fusarium	Sordariomycetes	3
+E9EYW7	cpd_photolyase	4	F1911D08_001764-T1	representative	0.3867	Fusarium	Sordariomycetes	11
+E9EYW7	cpd_photolyase	5	J4KQS2	reference	0.3972			
+E9EYW7	cpd_photolyase	6	P27526	reference	0.5461			
+E9EYW7	cpd_photolyase	7	FA2ADEC2_004645-T1	representative	0.6599	Lepra	Lecanoromycetes	702
+E9EYW7	cpd_photolyase	8	F6397CFF_009465-T1	representative	0.6796	Porpidia	Lecanoromycetes	16
+E9EYW7	cpd_photolyase	9	F2549BC5_001336-T1	representative	0.9225	Ramichloridium	Dothideomycetes	11487
+E9EYW7	cpd_photolyase	10	F1668EC8_010050-T1	representative	0.9540	Penicillium	Eurotiomycetes	6
+E9F0S1	photolyase_64	1	J4WK53	reference	0.3309			
+E9F0S1	photolyase_64	2	F8ECF777_008818-T1	representative	0.3662	Calcarisporium	Sordariomycetes	3770
+E9F0S1	photolyase_64	3	F452EC23_011174-T1	representative	0.4009	Fusarium	Sordariomycetes	1
+E9F0S1	photolyase_64	4	FD1EE2EC_008916-T1	representative	0.4043	Fusarium	Sordariomycetes	187
+E9F0S1	photolyase_64	5	FA739AE8_015510-T1	representative	0.4094	Fusarium	Sordariomycetes	9
+E9F0S1	photolyase_64	6	F1D1A9C3_003901-T1	representative	0.4138	Fusarium	Sordariomycetes	7
+E9F0S1	photolyase_64	7	FB678174_007924-T1	representative	0.5281	Verticillium	Sordariomycetes	4
+E9F0S1	photolyase_64	8	FDBE1EA6_007462-T1	representative	0.5664	Alternaria	Dothideomycetes	41
+E9F0S1	photolyase_64	9	F999CBD1_003038-T1	representative	0.6048	Cryomyces	Dothideomycetes	8
+E9F0S1	photolyase_64	10	FFFED165_011022-T1	representative	0.6120	Didymella	Dothideomycetes	433
+J4KQS2	cpd_photolyase	1	E9EYW7	reference	0.3972			
+J4KQS2	cpd_photolyase	2	F4435C56_000826-T1	representative	0.4434	Fusarium	Sordariomycetes	1
+J4KQS2	cpd_photolyase	3	F925DC87_008736-T1	representative	0.4544	Fusarium	Sordariomycetes	66
+J4KQS2	cpd_photolyase	4	F10C0100_014075-T1	representative	0.4622	Fusarium	Sordariomycetes	3
+J4KQS2	cpd_photolyase	5	F1911D08_001764-T1	representative	0.5051	Fusarium	Sordariomycetes	11
+J4KQS2	cpd_photolyase	6	P27526	reference	0.6645			
+J4KQS2	cpd_photolyase	7	FA2ADEC2_004645-T1	representative	0.7783	Lepra	Lecanoromycetes	702
+J4KQS2	cpd_photolyase	8	F6397CFF_009465-T1	representative	0.7980	Porpidia	Lecanoromycetes	16
+J4KQS2	cpd_photolyase	9	F2549BC5_001336-T1	representative	1.0409	Ramichloridium	Dothideomycetes	11487
+J4KQS2	cpd_photolyase	10	F1668EC8_010050-T1	representative	1.0724	Penicillium	Eurotiomycetes	6
+J4WK53	photolyase_64	1	E9F0S1	reference	0.3309			
+J4WK53	photolyase_64	2	F8ECF777_008818-T1	representative	0.3709	Calcarisporium	Sordariomycetes	3770
+J4WK53	photolyase_64	3	F452EC23_011174-T1	representative	0.4056	Fusarium	Sordariomycetes	1
+J4WK53	photolyase_64	4	FD1EE2EC_008916-T1	representative	0.4090	Fusarium	Sordariomycetes	187
+J4WK53	photolyase_64	5	FA739AE8_015510-T1	representative	0.4141	Fusarium	Sordariomycetes	9
+J4WK53	photolyase_64	6	F1D1A9C3_003901-T1	representative	0.4185	Fusarium	Sordariomycetes	7
+J4WK53	photolyase_64	7	FDBE1EA6_007462-T1	representative	0.5062	Alternaria	Dothideomycetes	41
+J4WK53	photolyase_64	8	FB678174_007924-T1	representative	0.5328	Verticillium	Sordariomycetes	4
+J4WK53	photolyase_64	9	F999CBD1_003038-T1	representative	0.5445	Cryomyces	Dothideomycetes	8
+J4WK53	photolyase_64	10	FFFED165_011022-T1	representative	0.5518	Didymella	Dothideomycetes	433
+O48652	photolyase_64	1	F87CC697_001996-T1	representative	1.0483	Rhizoclosmatium	Chytridiomycetes	2
+O48652	photolyase_64	2	FE719DCE_012322-T1	representative	1.2611	Blyttiomyces	Chytridiomycetes	1
+O48652	photolyase_64	3	F30D4C03_003566-T1	representative	1.2704	Quaeritorhiza	Chytridiomycetes	15
+O48652	photolyase_64	4	FE5E6180_021307-T1	representative	1.3633	Entomophthora	Entomophthoromycetes	2
+O48652	photolyase_64	5	FFB2AB77_003753-T1	representative	1.3650	Aphelidium	Aphelidea	1
+O48652	photolyase_64	6	F57A2A8C_005814-T1	representative	1.4641	Lobulomycetales sp.	Chytridiomycetes	7
+O48652	photolyase_64	7	F9D9D89B_008422-T1	representative	1.4756	Clydaea	Chytridiomycetes	2
+O48652	photolyase_64	8	FA566070_008510-T1	representative	1.4774	Catenaria	Blastocladiomycetes	7
+O48652	photolyase_64	9	F20A2054_031497-T1	representative	1.5372	Phakopsora	Pucciniomycetes	40
+O48652	photolyase_64	10	F8027CAE_002471-T1	representative	1.5547	Dinochytrium	Chytridiomycetes	2
+P05066	cpd_photolyase	1	FD573519_000045-T1	representative	0.0000	Saccharomyces	Saccharomycetes	1
+P05066	cpd_photolyase	2	F0CFFC64_004117-T1	representative	0.0030	Saccharomyces	Saccharomycetes	9
+P05066	cpd_photolyase	3	F683C752_005203-T1	representative	0.0254	Saccharomyces	Saccharomycetes	1
+P05066	cpd_photolyase	4	FED32A2F_005520-T1	representative	0.0512	Saccharomyces	Saccharomycetes	1
+P05066	cpd_photolyase	5	FBC0ED7E_004420-T1	representative	0.2611	Saccharomyces	Saccharomycetes	1276
+P05066	cpd_photolyase	6	FF2F9090_003176-T1	representative	0.3252	Saccharomycetaceae sp.	Saccharomycetes	9
+P05066	cpd_photolyase	7	F0196991_001209-T1	representative	1.0885	Torulaspora	Saccharomycetes	509
+P05066	cpd_photolyase	8	F2B98EBB_003015-T1	representative	1.0921	Kluyveromyces	Saccharomycetes	74
+P05066	cpd_photolyase	9	FD4CCCB8_000084-T1	representative	1.1584	Kazachstania	Saccharomycetes	4
+P05066	cpd_photolyase	10	F6A6B52E_005458-T1	representative	1.4619	Maudiozyma	Saccharomycetes	23
+P27526	cpd_photolyase	1	F4435C56_000826-T1	representative	0.4884	Fusarium	Sordariomycetes	1
+P27526	cpd_photolyase	2	F925DC87_008736-T1	representative	0.4993	Fusarium	Sordariomycetes	66
+P27526	cpd_photolyase	3	F10C0100_014075-T1	representative	0.5071	Fusarium	Sordariomycetes	3
+P27526	cpd_photolyase	4	E9EYW7	reference	0.5461			
+P27526	cpd_photolyase	5	F1911D08_001764-T1	representative	0.5500	Fusarium	Sordariomycetes	11
+P27526	cpd_photolyase	6	J4KQS2	reference	0.6645			
+P27526	cpd_photolyase	7	FA2ADEC2_004645-T1	representative	0.6917	Lepra	Lecanoromycetes	702
+P27526	cpd_photolyase	8	F6397CFF_009465-T1	representative	0.7114	Porpidia	Lecanoromycetes	16
+P27526	cpd_photolyase	9	F2549BC5_001336-T1	representative	0.9543	Ramichloridium	Dothideomycetes	11487
+P27526	cpd_photolyase	10	F1668EC8_010050-T1	representative	0.9858	Penicillium	Eurotiomycetes	6
+Q4I1Q6	cry_dash	1	F7D5B0B7_002789-T1	representative	0.3703	Fusarium	Sordariomycetes	4
+Q4I1Q6	cry_dash	2	F6804E1D_007195-T1	representative	0.4320	Fusarium	Sordariomycetes	2
+Q4I1Q6	cry_dash	3	FDAC5ADA_012652-T1	representative	0.5308	Fusarium	Sordariomycetes	1
+Q4I1Q6	cry_dash	4	F01E5862_000235-T1	representative	0.6352	Fusarium	Sordariomycetes	2
+Q4I1Q6	cry_dash	5	F96D7D63_009124-T1	representative	0.7313	Cordyceps	Sordariomycetes	4
+Q4I1Q6	cry_dash	6	F993DEB9_001484-T1	representative	0.7641	Cladobotryum	Sordariomycetes	2358
+Q4I1Q6	cry_dash	7	F0D49E95_005911-T1	representative	0.7823	Hypomyces	Sordariomycetes	406
+Q4I1Q6	cry_dash	8	F9D09B68_013267-T1	representative	0.8529	Fusarium	Sordariomycetes	1
+Q4I1Q6	cry_dash	9	FA48F006_003401-T1	representative	0.9753	Epichloe	Sordariomycetes	4
+Q4I1Q6	cry_dash	10	FA8D96BC_005802-T1	representative	0.9949	Verticillium	Sordariomycetes	2
+Q7SI68	cry_dash	1	FD58FCF6_010080-T1	representative	0.7296	Madurella	Sordariomycetes	1
+Q7SI68	cry_dash	2	F96D7D63_009124-T1	representative	0.8743	Cordyceps	Sordariomycetes	4
+Q7SI68	cry_dash	3	F6804E1D_007195-T1	representative	0.8949	Fusarium	Sordariomycetes	2
+Q7SI68	cry_dash	4	F81F8576_007156-T1	representative	0.9178	Daldinia	Sordariomycetes	54
+Q7SI68	cry_dash	5	FA8D96BC_005802-T1	representative	0.9527	Verticillium	Sordariomycetes	2
+Q7SI68	cry_dash	6	FE37F312_010935-T1	representative	0.9647	Verticillium	Sordariomycetes	2
+Q7SI68	cry_dash	7	FEA5966C_008395-T1	representative	0.9806	Sordariomycetes sp.	Sordariomycetes	1
+Q7SI68	cry_dash	8	FA48F006_003401-T1	representative	0.9914	Epichloe	Sordariomycetes	4
+Q7SI68	cry_dash	9	F6B8AD0C_011158-T1	representative	0.9939	Apiospora	Sordariomycetes	1
+Q7SI68	cry_dash	10	F993DEB9_001484-T1	representative	1.0020	Cladobotryum	Sordariomycetes	2358
+Q84KJ5	cry_dash	1	F5A00E72_004019-T1	representative	1.5446	Synchytrium	Chytridiomycetes	2
+Q84KJ5	cry_dash	2	FC303ED2_013797-T1	representative	1.7281	Geosiphon	Glomeromycetes	1
+Q84KJ5	cry_dash	3	F5C4F326_005986-T1	representative	1.7846	Sorochytrium	Blastocladiomycetes	1
+Q84KJ5	cry_dash	4	FB0E0703_000593-T1	representative	1.9162	Waitea	Agaricomycetes	2
+Q84KJ5	cry_dash	5	F65A18B5_007786-T1	representative	1.9584	Chytriomyces	Chytridiomycetes	10
+Q84KJ5	cry_dash	6	FC3A2542_019812-T1	representative	1.9817	Obelidium	Chytridiomycetes	1
+Q84KJ5	cry_dash	7	F3B19FD7_001997-T1	representative	1.9826	Cladochytrium	Chytridiomycetes	1
+Q84KJ5	cry_dash	8	FA0FA9DE_005537-T1	representative	2.0251	Spinellus	Mucoromycetes	1
+Q84KJ5	cry_dash	9	F077008D_019043-T1	representative	2.0597	Ceratobasidium	Agaricomycetes	1
+Q84KJ5	cry_dash	10	F55217E3_000785-T1	representative	2.0878	Cystobasidium	Cystobasidiomycetes	29

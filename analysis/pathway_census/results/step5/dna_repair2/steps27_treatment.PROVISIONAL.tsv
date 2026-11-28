@@ -1,0 +1,28 @@
+step	pathway	rows	genomes	share_genomes	decoys_listed	decoys_alignable	decoys_used	decoy_reason	decoy_best_score_over_hmm_coverage	treatment	reason_no_tree
+apex2	dna_repair_ber	22122	21423	91.6%	4	0			P27695:37.4/0.367; P31384:no hit/-; Q03264:no hit/-; P50942:no hit/-	family present (HMM hit only)	0 of 4 curated decoys alignable (need 2)
+endo4	dna_repair_ber	20726	20206	86.4%	2	0			Q10988:no hit/-; Q01408:no hit/-	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+tdp1	dna_repair_ber	27735	20120	86.1%	1	0			P36126:no hit/-	family present (HMM hit only)	0 of 1 curated decoys alignable (need 2)
+mpg	dna_repair_ber	23	18	0.1%	0	0				family present (HMM hit only)	no curated decoy
+alkb	dna_repair_uv_direct	11516	11044	47.2%	5	0			O60066:21.6/0.377; G4MZ21:no hit/-; P40032:no hit/-; Q6P6C2:no hit/-; Q9C0B1:no hit/-	family present (HMM hit only)	0 of 5 curated decoys alignable (need 2)
+uvde	dna_repair_uv_direct	14990	14314	61.2%	2	0			P22936:no hit/-; P50525:no hit/-	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+polx	dna_repair_nhej	37443	19964	85.4%	4	2	P06746,P04053	P06746 (POLB, Homo sapiens): DNA polymerase beta; P04053 (DNTT, Homo sapiens): DNA nucleotidylexotransferase	P06746:101.6/0.542; Q9NP87:95.4/0.479; P04053:99.5/0.521; P53632:no hit/-	decoy tree	
+rev7	dna_repair_tls	43722	22695	97.1%	1	1	P40958	P40958 (MAD2, Saccharomyces cerevisiae): Mitotic spindle checkpoint component MAD2	P40958:50.5/0.557	family present (HMM hit only)	1 of 1 curated decoys alignable (need 2)
+rad6	dna_repair_tls	22714	21876	93.6%	4	4	P15731,P52490,P14682,P21734	P15731 (UBC4, Saccharomyces cerevisiae): Ubiquitin-conjugating enzyme E2 4; P52490 (UBC13, Saccharomyces cerevisiae): Ubiquitin-conjugating enzyme E2 13; P14682 (CDC34, Saccharomyces cerevisiae): Ubiquitin-conjugating enzyme E2-34 kDa; P21734 (UBC1, Saccharomyces cerevisiae): Ubiquitin-conjugating enzyme E2 1	P15731:135.3/0.927; P52490:114.4/0.881; P14682:100.5/0.967; P21734:94.1/0.887	decoy tree	
+rad18	dna_repair_tls	15350	15022	64.3%	1	0			P32849:10.8/0.099	family present (HMM hit only)	0 of 1 curated decoys alignable (need 2)
+rev3	dna_repair_tls	21621	21130	90.4%	3	1	P15436	P15436 (POL3, Saccharomyces cerevisiae): DNA polymerase delta catalytic subunit	P15436:327.7/0.58; P21951:no hit/-; P13382:67.4/0.227	family present (HMM hit only)	1 of 3 curated decoys alignable (need 2)
+rad1	dna_damage_sensing_checkpoint	23473	22644	96.9%	2	0			P15873:no hit/-; Q03392:no hit/-	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+rad17	dna_damage_sensing_checkpoint	22697	21932	93.8%	4	0			P38630:9.4/0.103; P49956:no hit/-; Q12050:no hit/-; P40348:19.8/0.141	family present (HMM hit only)	0 of 4 curated decoys alignable (need 2)
+rpa1	dna_damage_sensing_checkpoint	20102	19525	83.5%	2	0			P26754:no hit/-; P32797:no hit/-	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+topbp1	dna_damage_sensing_checkpoint	21845	20853	89.2%	3	0			P38850:no hit/-; Q10337:16.5/0.099; P87074:no hit/-	family present (HMM hit only)	0 of 3 curated decoys alignable (need 2)
+rfx	dna_damage_sensing_checkpoint	20509	19875	85.0%	0	0				family present (HMM hit only)	no curated decoy
+timeless	dna_damage_sensing_checkpoint	22931	22211	95.0%	0	0				family present (HMM hit only)	no curated decoy
+tipin	dna_damage_sensing_checkpoint	22442	21743	93.0%	0	0				family present (HMM hit only)	no curated decoy
+parp	dna_damage_sensing_checkpoint	14370	12874	55.1%	1	0			O95271:25.8/0.148	family present (HMM hit only)	0 of 1 curated decoys alignable (need 2)
+ddb1	dna_damage_sensing_checkpoint	14442	13804	59.1%	3	0			Q06211:no hit/-; Q04693:no hit/-; Q06632:no hit/-	family present (HMM hit only)	0 of 3 curated decoys alignable (need 2)
+xpc	dna_repair_ner	40100	22893	97.9%	1	0			Q02890:12.2/0.14	family present (HMM hit only)	0 of 1 curated decoys alignable (need 2)
+rad23	dna_repair_ner	22487	21850	93.5%	2	0			P48510:45.3/0.212; P40087:11.8/0.088	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+xpa	dna_repair_ner	22723	22112	94.6%	0	0				family present (HMM hit only)	no curated decoy
+rad7_ggr	dna_repair_ner	17400	16915	72.4%	2	0			P24814:27.0/0.461; P38285:21.6/0.254	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+csa	dna_repair_ner	43210	20834	89.1%	2	0			Q10990:19.6/0.222; Q12417:31.8/0.285	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+mre11	dna_repair_hr	22179	21618	92.5%	2	0			P24309:no hit/-; P38759:no hit/-	family present (HMM hit only)	0 of 2 curated decoys alignable (need 2)
+rad50	dna_repair_hr	22064	21577	92.3%	4	0			P32908:no hit/-; P38989:11.2/0.305; Q08204:no hit/-; Q12749:8.0/0.196	family present (HMM hit only)	0 of 4 curated decoys alignable (need 2)

@@ -4,7 +4,7 @@ and none of another step is not unique when a step has one reference). For every
 file of S is `target`, and of those the proteins that are NOT `target` under the clade file of any other step of the tree (exclusive).
 Run from analysis/pathway_census. Output: results/step5/dna_repair/{os.environ.get("DR_SUFFIX","")}step_exclusive.PROVISIONAL.tsv"""
 import csv, os, sys
-R = "results/step5/dna_repair"
+R = "results/step5/" + os.environ.get("DR_RESDIR", "dna_repair")
 trees = list(csv.DictReader(open(os.environ.get("DR_TREES", "curation_scripts/dna_repair_placement/trees.tsv")), delimiter="\t"))
 out = []
 for t in trees:

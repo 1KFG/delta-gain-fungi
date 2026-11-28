@@ -2,7 +2,7 @@
 """Per-tree sizes and timings (PROVISIONAL). Run from analysis/pathway_census. Input: a sacct -P dump (JobID,JobName,State,Elapsed,MaxRSS,AllocCPUS) given as argv[1].
 Output: results/step5/dna_repair/tree_timing.PROVISIONAL.tsv"""
 import json, os, re, sys
-R = "results/step5/dna_repair"
+R = "results/step5/" + os.environ.get("DR_RESDIR", "dna_repair")
 name, el, rss = {}, {}, {}
 for l in open(sys.argv[1]):
     r = l.rstrip("\n").split("|")

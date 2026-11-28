@@ -1,0 +1,54 @@
+{
+ "joint_id": "rad6",
+ "n_leaves": 11,
+ "steps": [
+  "rad6"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [
+  "P14682",
+  "P15731",
+  "P21734",
+  "P52490"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 5,
+ "n_decoys": 4,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 2,
+ "references": {
+  "rad6": [
+   "P06104",
+   "P0CS16",
+   "P23566",
+   "P52493",
+   "Q96UP5"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "rad6": {
+   "n_references": 5,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 7,
+   "smallest_side_labelled_leaves": [
+    "P06104",
+    "P0CS16",
+    "P23566",
+    "P52493",
+    "Q96UP5"
+   ],
+   "target_size": 7,
+   "target_references": 5,
+   "target_representatives": 2,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 4,
+   "decoy_side_representatives": 0
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

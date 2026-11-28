@@ -1,0 +1,7 @@
+hmm_hits	target_of	proteins
+rad52	rad52	10351
+rad52+rad59	rad52	8926
+rad59	rad52+rad59	4602
+rad52+rad59	rad52+rad59	2589
+rad52	rad52+rad59	455
+rad59	rad52	150

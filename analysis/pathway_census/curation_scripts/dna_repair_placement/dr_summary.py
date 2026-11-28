@@ -4,7 +4,7 @@ Output: results/step5/dna_repair/{os.environ.get("DR_SUFFIX","")}step_calls.PROV
 Label rule (PROPOSED): `target` when the step has a target in the best tree, the target holds at most 90% of the tree leaves, and the target
 exists in at least 80% of the NNI bootstrap trees; otherwise `family present`. A target with fewer than half of its proteins exclusive to the step (label D) is `family present`. A target whose median Jaccard (replicate target against best-tree target) is below 0.5 is flagged in the label. A tree without bootstrap gets `unknown stability`."""
 import csv, json, os, sys
-R = "results/step5/dna_repair"
+R = "results/step5/" + os.environ.get("DR_RESDIR", "dna_repair")
 trees = list(csv.DictReader(open(os.environ.get("DR_TREES", "curation_scripts/dna_repair_placement/trees.tsv")), delimiter="\t"))
 hits = {r["step"]: r for r in csv.DictReader(open("results/search/dna_repair_merged_v2/search_hits_per_step.PROVISIONAL.tsv"), delimiter="\t")}
 excl = {(r["tree"], r["step"]): r for r in csv.DictReader(open(f"{R}/{os.environ.get("DR_SUFFIX","")}step_exclusive.PROVISIONAL.tsv"), delimiter="\t")}
