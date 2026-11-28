@@ -1,0 +1,55 @@
+tree	step	proteins_with_hit	target	other_side	unassigned	not_extracted	genomes_with_hit	genomes_with_target_protein	tree_leaves	target_leaves	target_refs	target_reps	in_target_only_of_this_step	bootstrap_trees_with_target	target_edge_tbe	median_jaccard	label	flag_unstable_leaf_set	reason
+mutl	mlh1	22571	22571	0	0	0	21959	21959	407	107	2	105	22571	50/50	0.998868	1.00	target	False	target
+mutl	mlh2	16600	8403	8197	0	0	12656	8190	407	107	1	106	8403	50/50	0.87717	0.96	target	False	target
+mutl	mlh3	55482	12370	43112	0	0	22823	12026	407	92	2	90	12370	50/50	0.885275	0.98	target	False	target
+mutl	pms2	23790	23760	30	0	0	22547	22546	407	101	2	99	23760	47/50	0.9408	0.99	target	False	target
+muts	msh1	19023	19023	0	0	0	18594	18594	412	114	2	112	19023	50/50	1.0	1.00	target	False	target
+muts	msh2	23313	23313	0	0	0	22594	22594	412	95	3	92	23313	50/50	0.999787	1.00	target	False	target
+muts	msh3	23594	22562	1032	0	0	22167	22053	412	165	5	160	22562	50/50	0.999756	1.00	target	False	target
+muts	msh6	21599	21596	0	3	0	21095	21092	412	38	2	36	21596	50/50	1.0	1.00	target	False	target
+reca	dmc1	10899	10016	42	841	0	10439	9613	411	7	2	5	10016	48/50	0.983333	1.00	target	False	target
+reca	rad51	20065	16811	0	3254	0	19561	16380	411	6	5	1	16811	50/50	1.0	1.00	target	False	target
+reca	rad55	29243	18404	10839	0	0	19040	17370	411	167	2	165	18404	47/50	0.876506	0.87	target	False	target
+reca	rad57	16624	16624	0	0	0	16189	16189	411	225	2	223	16624	40/50	0.901946	0.95	target	False	target
+rad52	rad52	22321	22321	0	0	0	21565	21565	306	305	5	300	19478	50/50		1.00	family present	False	family present (target > 90% of leaves)
+rad52	rad59	16267	6940	9327	0	0	15517	6582	306	173	1	172	0	50/50	0.719545	0.68	family present	False	family present (D: target overlaps the target of a sibling step)
+snf2	csb	18346	17026	0	1320	0	17931	16625	458	32	2	30	17026	100/100	1.0	1.00	target	False	target
+snf2	rad16_ggr	23658	23651	7	0	0	22780	22779	458	140	2	138	23651	97/100	0.957914	0.99	target	False	target
+snf2	rad5	21237	21237	0	0	0	20711	20711	458	149	4	145	21237	96/100	0.978649	1.00	target	False	target
+snf2	rad54	22420	22420	0	0	0	21919	21919	458	15	3	12	22420	100/100	0.99	0.94	target	False	target
+snf2	rdh54	38256	15933	22323	0	0	22379	15423	458	122	2	120	15933	60/100	0.919587	1.00	family present	False	family present (unstable target)
+uvrd	fbh1	12865	1815	11050	0	0	12074	1678	303	130	1	129	62	50/50	0.875194	0.85	family present	False	family present (D: target overlaps the target of a sibling step)
+uvrd	srs2	21359	21359	0	0	0	20619	20619	303	302	2	300	21243	50/50		1.00	family present	False	family present (target > 90% of leaves)
+sf2hel	blm	103	101	0	2	0	103	101	413	14	4	10	101	100/100	0.999231	1.00	target	False	target
+sf2hel	fancm	22700	22698	1	1	0	21991	21989	413	189	5	184	22698	74/100	0.960426	0.99	family present	False	family present (unstable target)
+sf2hel	xpb	26654	26653	1	0	0	23061	23061	413	206	2	204	26653	100/100	0.982634	0.99	target	False	target
+sf2hel	xpd	20286	19646	142	498	0	19872	19251	413	4	2	2	19646	100/100	1.0	1.00	target	False	target
+photolyase	cpd_photolyase	19846	19846	0	0	0	16613	16613	310	114	4	110	19846	48/50	0.920708	1.00	target	False	target
+photolyase	cry_dash	23295	11791	11503	1	0	14276	10998	310	144	3	141	11791	47/50	0.975524	1.00	target	False	target
+photolyase	photolyase_64	10617	10604	0	13	0	10334	10323	310	52	3	49	10604	50/50	1.0	1.00	target	False	target
+xpg_nuc	exo1	24354	24354	0	0	0	22124	22124	309	150	2	148	24354	49/50	0.994362	1.00	target	False	target
+xpg_nuc	fen1	22938	22148	0	790	0	22287	21534	309	9	5	4	22148	50/50	1.0	1.00	target	False	target
+xpg_nuc	xpg	23408	23401	2	5	0	22580	22573	309	150	2	148	23401	45/50	0.98953	1.00	target	False	target
+ercc4	ercc1	21748	21698	47	3	0	21078	21038	310	103	3	100	21698	48/50	0.982745	1.00	target	False	target
+ercc4	mus81	14431	14008	0	423	0	14139	13725	310	104	4	100	14008	44/50	0.935922	1.00	target	False	target
+ercc4	xpf	22646	22315	0	331	0	21920	21595	310	103	3	100	22315	45/50	0.966471	1.00	target	False	target
+hhgpd	alka	21829	21758	0	71	0	20939	20869	409	107	3	104	21758	50/50	0.999623	1.00	target	False	target
+hhgpd	mutyh	3162	3162	0	0	0	3059	3059	409	88	2	86	3162	50/50	1.0	1.00	target	False	target
+hhgpd	nthl1	23925	23913	0	12	0	21514	21503	409	108	4	104	23913	48/50	0.978692	1.00	target	False	target
+hhgpd	ogg1	20312	20302	0	10	0	19771	19762	409	106	2	104	20302	46/50	0.96	1.00	target	False	target
+udg	tdg	15618	15618	0	0	0	14802	14802	269	242	2	240	15618	50/50	0.713846	0.95	target	False	target
+udg	ung	21635	21631	0	4	0	20795	20791	269	38	2	36	18545	50/50	1.0	0.95	target	False	target
+ligase	lig1	22369	22177	0	192	0	21806	21622	307	11	2	9	21803	50/50	1.0	0.69	target	False	target
+ligase	lig4	22151	22151	0	0	0	21547	21547	307	297	5	292	22151	50/50	0.946667	1.00	family present	False	family present (target > 90% of leaves)
+ku	ku70	22776	22776	0	0	0	22100	22100	309	158	5	153	22716	50/50	0.993867	0.83	target	False	target
+ku	ku80	22597	22597	0	0	0	21751	21751	309	155	4	151	22521	50/50	0.988758	0.97	target	False	target
+yfam	polh	23783	23778	0	5	0	22177	22173	306	111	2	109	23778	50/50	0.999091	1.00	target	False	target
+yfam	polk	16767	16767	0	0	0	16228	16228	306	84	2	82	16767	43/50	0.928675	1.00	target	False	target
+yfam	rev1	22638	22602	2	34	0	22002	21969	306	111	2	109	22602	47/50	0.972727	1.00	target	False	target
+chek	chek1	20335	20335	0	0	0	19689	19689	307	153	3	150	20335	76/100	0.920987	0.87	family present	False	family present (unstable target)
+chek	chek2	135406	no clade (references not isolated)						307					52/100			family present	False	family present (no target)
+chek	dun1	48424	5574	42844	6	0	22487	5353	307	28	1	27	5574	100/100	0.581481	0.25	target	True	target (leaf set unstable: median Jaccard < 0.5)
+pikk	atm	22243	22243	0	0	0	21493	21493	309	192	5	187	22238	50/50	0.935517	1.00	target	False	target
+pikk	atr	21771	21771	0	0	0	21178	21178	309	156	4	152	18842	50/50	1.0	1.00	target	False	target
+mgmt_atl	atl	14170	14170	0	0	0	13822	13822	208	81	2	79	14155	100/100	0.802125	0.78	target	False	target
+mgmt_atl	mgmt	4187	4187	0	0	0	4032	4032	208	149	4	145	3034	100/100	0.93431	0.92	target	False	target

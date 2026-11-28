@@ -91,3 +91,8 @@ Reading (MEASURED facts, interpretation UNVERIFIED): for `alkb` and `parp` the n
 1. The 14 steps (13 without any new decoy, plus `rad23`) stay "family present". More decoys need either lower alignability (coverage under 0.5 of the HMM) or other sources.
 2. Whether to accept `ddb1` (target 96% of the leaves) and `csa` (target in 60% of replicates) as "family present", as the rule gives.
 3. Whether the two viral AlkB-domain decoys of `alkb` should be dropped (the tree has no target either way).
+
+### Owner decisions of 2026-11-28 (PROVISIONAL)
+
+- Decision 1: the 14 steps stay "family present" with the reason "no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)".
+- Decision 3: the two viral AlkB-domain decoys of `alkb` (Q5UQK2, B1PS76) are kept. They are of doubtful value (UNVERIFIED): Q5UQK2 is an uncharacterized mimivirus protein, and B1PS76 is an RdRp-helicase polyprotein of a plant virus. No check of their AlkB-type activity or alignment quality was done. See `2026-11-28-dna-repair-bootstrap-100.md`.
