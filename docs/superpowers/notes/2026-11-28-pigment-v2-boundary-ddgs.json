@@ -1,0 +1,37 @@
+{
+ "leaves_old": 156,
+ "leaves_new": 153,
+ "shared_leaves": 153,
+ "target_old": 133,
+ "target_new": 131,
+ "target_report_old": 133,
+ "target_report_new": 131,
+ "anchor_leaves_shared": 25,
+ "anchor_label_changes": 0,
+ "anchor_changes": {},
+ "anchors_in_target_old": [
+  "B2J6X9",
+  "Q3M6C3",
+  "WEV88679.1"
+ ],
+ "anchors_in_target_new": [
+  "B2J6X9",
+  "Q3M6C3",
+  "WEV88679.1"
+ ],
+ "shared_leaf_label_changes_all": 0,
+ "label_counts_old": {
+  "-": 10,
+  "outgroup": 6,
+  "target": 133,
+  "decoy": 7
+ },
+ "label_counts_new": {
+  "-": 10,
+  "outgroup": 6,
+  "target": 131,
+  "decoy": 6
+ },
+ "anchors_only_old": [],
+ "anchors_only_new": []
+}

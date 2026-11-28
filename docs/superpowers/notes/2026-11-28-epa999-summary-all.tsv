@@ -1,0 +1,43 @@
+tree	pathway	step	queries	target_before	target_after	unassigned_before	unassigned_after	genomes_target_before	genomes_target_after	label_changes	genomes_lost	genomes_gained	ncap7_before	ncap7_after	source
+acaa	carotenoid	acaa	2358	495	495	189	188	284	284	1	0	0	0	0	new run (2026-11-28)
+acaa_best	carotenoid	acaa	2358	495	495	178	178	284	284	0	0	0	0	0	new run (2026-11-28)
+astaxanthin_synthase	carotenoid	astaxanthin_synthase	4459	0	0	12	12	0	0	0	0	0	0	0	existing run, same settings
+cars	carotenoid	cars	1804	0	0	299	299	0	0	0	0	0	0	4	new run (2026-11-28)
+cars_v2	carotenoid	cars	1804	331	331	122	122	292	292	0	0	0	0	2	new run (2026-11-28)
+cars_v2best	carotenoid	cars	1804	329	329	81	81	291	291	0	0	0	0	2	new run (2026-11-28)
+cart	carotenoid	cart	5533	5303	5303	230	230	4610	4610	0	0	0	0	0	new run (2026-11-28)
+cart_alldomains	carotenoid	cart	5533	5308	5308	35	35	4690	4690	0	0	0	0	0	new run (2026-11-28)
+ggpp_synthase	carotenoid	ggpp_synthase	52474	31243	31260	5787	5762	21933	21943	25	0	10	348	908	existing run, same settings
+lycopene_cyclase_v2	carotenoid	lycopene_cyclase	9530	9492	9492	0	0	9277	9277	0	0	0	69	226	new run (2026-11-28)
+phytoene_desaturase	carotenoid	phytoene_desaturase	9784	9760	9760	24	24	9473	9473	0	0	0	0	0	new run (2026-11-28)
+phytoene_synthase	carotenoid	phytoene_synthase	10863	10708	10708	0	0	9896	9896	0	0	0	5	11	new run (2026-11-28)
+phytoene_synthase_v2	carotenoid	phytoene_synthase	10863	10815	10815	0	0	10003	10003	0	0	0	6	8	new run (2026-11-28)
+tdh	carotenoid	tdh	6142	481	481	1389	1389	269	269	0	0	0	0	0	new run (2026-11-28)
+tdh_id80	carotenoid	tdh	6142	882	882	0	0	288	288	0	0	0	5	58	new run (2026-11-28)
+tsp2	carotenoid	tsp2	1196	829	829	8	8	263	263	0	0	0	0	4	new run (2026-11-28)
+tsp3	carotenoid	tsp3	2208	218	218	143	143	196	196	0	0	0	0	0	new run (2026-11-28)
+tsp3_v2	carotenoid	tsp3	2208	319	319	89	89	291	291	0	0	0	0	1	new run (2026-11-28)
+ayg1	melanin_dhn	ayg1	11835	11835	11835	0	0	8525	8525	0	0	0	1	10	existing run, same settings
+ayg1_id50	melanin_dhn	ayg1	11835	11826	11826	9	9	8525	8525	0	0	0	1	4	new run (2026-11-28)
+laccase_abr2	melanin_dhn	laccase_abr2	9631	3809	3809	0	0	3411	3411	0	0	0	0	0	new run (2026-11-28)
+laccase_abr2_id50	melanin_dhn	laccase_abr2	9631	1045	1045	808	808	1019	1019	0	0	0	0	0	new run (2026-11-28)
+mco_abr1	melanin_dhn	mco_abr1	1918	1918	1918	0	0	1897	1897	0	0	0	0	1	new run (2026-11-28)
+mco_abr1_id50	melanin_dhn	mco_abr1	1918	1648	1648	270	270	1630	1630	0	0	0	0	0	new run (2026-11-28)
+scytalone_dehydratase_v2	melanin_dhn	scytalone_dehydratase	8604	8050	8050	21	21	7408	7408	0	0	0	255	1037	new run (2026-11-28)
+t3hn_reductase	melanin_dhn	t3hn_reductase	2240	2236	2236	4	4	2199	2199	0	0	0	0	2	new run (2026-11-28)
+t4hn_reductase	melanin_dhn	t4hn_reductase	10010	8457	8457	887	887	7852	7852	0	0	0	8	32	new run (2026-11-28)
+asp_melanin_tyrosinase	melanin_ldopa	asp_melanin_tyrosinase	2471	42	42	0	0	42	42	0	0	0	0	0	new run (2026-11-28)
+asp_melanin_tyrosinase_id50	melanin_ldopa	asp_melanin_tyrosinase	2471	0	0	165	165	0	0	0	0	0	0	0	new run (2026-11-28)
+aspulvinone_e_synthase	melanin_ldopa	aspulvinone_e_synthase	168	83	83	0	0	49	49	0	0	0	0	0	new run (2026-11-28)
+aspulvinone_e_synthase_id50	melanin_ldopa	aspulvinone_e_synthase	168	44	44	119	119	41	41	0	0	0	0	0	new run (2026-11-28)
+hmga	melanin_ldopa	hmga	2313	2313	2313	0	0	2280	2280	0	0	0	1	1	new run (2026-11-28)
+hppd	melanin_ldopa	hppd	20098	5850	5850	32	14	5685	5685	18	0	0	191	1266	existing run, same settings
+hppd_v2	melanin_ldopa	hppd	20098	20083	20097	14	0	16830	16842	14	0	12	302	1005	existing run, same settings
+laccase_diphenol	melanin_ldopa	laccase_diphenol	402	402	402	0	0	215	215	0	0	0	0	0	new run (2026-11-28)
+laccase_diphenol_id50	melanin_ldopa	laccase_diphenol	402	402	402	0	0	215	215	0	0	0	0	0	new run (2026-11-28)
+laccase_diphenol_v2	melanin_ldopa	laccase_diphenol	402	198	402	204	0	135	215	204	0	80	226	238	new run (2026-11-28)
+tyrosinase	melanin_ldopa	tyrosinase	50447	50426	50446	21	1	14212	14219	20	0	7	88	218	existing run, same settings
+tyrosinase_v2	melanin_ldopa	tyrosinase	50447	50433	50447	14	0	14216	14219	14	0	3	62	190	existing run, same settings
+ddgs	mycosporine	ddgs	8865	8864	8864	0	0	8760	8760	0	0	0	90	161	existing run, same settings
+ddgs_id50	mycosporine	ddgs	8865	8861	8861	1	1	8757	8757	0	0	0	0	0	new run (2026-11-28)
+omt_v2	mycosporine	omt	14439	11730	11730	6	6	10446	10446	0	0	0	104	559	existing run, same settings

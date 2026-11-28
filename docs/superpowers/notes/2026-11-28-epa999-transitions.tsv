@@ -1,0 +1,10 @@
+tree	transition	proteins
+acaa	unassigned->decoy	1
+laccase_diphenol_v2	unassigned->target	204
+tree	transition	proteins
+hppd	unassigned->decoy	18
+tyrosinase	unassigned->target	20
+ggpp_synthase	unassigned->decoy	8
+ggpp_synthase	unassigned->target	17
+hppd_v2	unassigned->target	14
+tyrosinase_v2	unassigned->target	14

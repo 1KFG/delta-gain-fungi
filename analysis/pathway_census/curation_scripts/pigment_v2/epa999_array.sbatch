@@ -1,7 +1,7 @@
 #!/bin/bash
 # Array wrapper: line N of PC_LIST (name, pathway, step, nq, src) -> epa999.sbatch logic. Env: PC_ROOT PC_LIST PC_RES (results folder)
 #SBATCH -p intel
-#SBATCH -c 4
+#SBATCH -c 2
 #SBATCH --mem=8G
 #SBATCH -t 4:00:00
 #SBATCH -o epa999_arr_%A_%a.out
