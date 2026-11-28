@@ -2,8 +2,8 @@
 # Submit stages for one DNA repair joint tree (run from analysis/pathway_census). No BASH_SOURCE: paths from $PWD.
 # Usage: dr_submit.sh place <tree> [cpus] [mem] [dependency job id] | boot <tree> <replicates per task> <tasks> [dependency job id] | stab <tree> [dependency]
 S=$1; T=$2
-R=$PWD/results/step5/dna_repair; O=$R/$T; I=$R/inputs_$T
-STEPS=$(awk -F'\t' -v t=$T '$1==t{gsub(",", " ", $2); print $2}' $PWD/curation_scripts/dna_repair_placement/trees.tsv)
+R=$PWD/results/step5/${DR_RESDIR:-dna_repair}; O=$R/$T; I=$R/inputs_$T
+STEPS=$(awk -F'\t' -v t=$T '$1==t{gsub(",", " ", $2); print $2}' ${DR_TREES:-$PWD/curation_scripts/dna_repair_placement/trees.tsv})
 mkdir -p $PWD/logs_dr
 case $S in
 place)

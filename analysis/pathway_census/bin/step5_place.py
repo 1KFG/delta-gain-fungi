@@ -136,7 +136,45 @@ def fetch_tag(seqdb, tag, ids):
     return dict(read_fasta_text(r.stdout)), ""
 
 
-def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16):
+def load_proteins_map(searched_files, alias_tsv=None):
+    """prefix -> proteins_path from the `searched.chunk*.tsv` files of the search (columns locustag, proteins_path). These are the files the
+    search scored. alias_tsv (columns locustag, alias_prefix) adds the protein id prefix of re-annotated genomes (same path as the locustag)."""
+    m = {}
+    for f in searched_files:
+        with open(f) as fh:
+            for ln in fh:
+                if ln.startswith("#") or ln.startswith("locustag"):
+                    continue
+                x = ln.rstrip("\n").split("\t")
+                m[x[0]] = x[1]
+    if alias_tsv:
+        for r in read_tsv(alias_tsv):
+            if r["locustag"] in m:
+                m[r["alias_prefix"]] = m[r["locustag"]]
+    return m
+
+
+def fetch_ids_from_file(path, ids):
+    """Stream one protein FASTA (plain or .gz) and return {id: seq} for the wanted ids; error string '' or a cause."""
+    path = Path(path)
+    if not path.exists():
+        return {}, "protein_file_missing"
+    want = set(ids)
+    out, name, buf = {}, None, []
+    with open_text(path) as fh:
+        for ln in fh:
+            if ln.startswith(">"):
+                if name in want:
+                    out[name] = "".join(buf)
+                name, buf = ln[1:].split()[0], []
+            else:
+                buf.append(ln.strip())
+        if name in want:
+            out[name] = "".join(buf)
+    return out, ""
+
+
+def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16, proteins_map=None):
     rows = []
     for p in cand_paths:
         rows.extend(read_tsv(p))
@@ -144,9 +182,15 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
     by_tag = defaultdict(list)
     for r in sel:
         by_tag[locustag_of(r["protein_id"])].append(r)
+    def _fetch(t):
+        ids = [r["protein_id"] for r in by_tag[t]]
+        if proteins_map is None:
+            return fetch_tag(seqdb, t, ids)
+        if t not in proteins_map:
+            return {}, "no_protein_file_listed_for_prefix"
+        return fetch_ids_from_file(proteins_map[t], ids)
     with ThreadPoolExecutor(workers) as ex:
-        res = dict(zip(by_tag, ex.map(lambda t: fetch_tag(seqdb, t, [r["protein_id"] for r in by_tag[t]]),
-                                      by_tag)))
+        res = dict(zip(by_tag, ex.map(_fetch, by_tag)))
     n_ok, fails = 0, []
     with open(out_fasta, "w") as fa, open(out_coords, "w", newline="") as fc:
         w = csv.writer(fc, delimiter="\t", lineterminator="\n")
@@ -158,6 +202,9 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
                 pid = r["protein_id"]
                 if err or pid not in seqs:
                     fails.append((pid, err or "id_not_in_protein_file"))
+                    continue
+                if proteins_map is not None and int(r["ali_to"]) > len(seqs[pid]):
+                    fails.append((pid, f"hit_end_beyond_protein_length:{r['ali_to']}>{len(seqs[pid])}"))
                     continue
                 try:
                     s, e, sub = cut_domain(seqs[pid], int(r["ali_from"]), int(r["ali_to"]), pad)
@@ -715,6 +762,8 @@ def main(argv=None):
     e.add_argument("--seqdb", type=Path, required=True)
     e.add_argument("--pad", type=int, default=PAD_DEFAULT)
     e.add_argument("--workers", type=int, default=16)
+    e.add_argument("--searched", nargs="*", default=[], help="searched.chunk*.tsv of the search: read each protein from the file the search scored (proteins_path) instead of seqdb")
+    e.add_argument("--alias", help="prefix alias table (locustag, alias_prefix) for genomes whose protein ids carry another prefix")
     e.add_argument("--out-fasta", required=True)
     e.add_argument("--out-coords", required=True)
     e.add_argument("--out-fail", required=True)
@@ -774,8 +823,9 @@ def main(argv=None):
     m.add_argument("--out", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "extract":
+        pm = load_proteins_map(a.searched, a.alias) if a.searched else None
         r = extract(a.candidates, a.step, a.seqdb, a.out_fasta, a.out_coords, a.out_fail,
-                    a.pad, a.workers)
+                    a.pad, a.workers, proteins_map=pm)
         Path(a.out_json).write_text(json.dumps(r, indent=1) + "\n")
     elif a.cmd == "select-reps":
         r = select_reps(a.clusters, a.genomes, a.max_reps, a.seed, a.out_ids, a.out_report)

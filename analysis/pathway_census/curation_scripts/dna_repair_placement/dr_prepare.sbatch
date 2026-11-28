@@ -57,7 +57,7 @@ rm -f ref.raxml.startTree ref.raxml.rba ref.raxml.reduced.phy
 T3=$(date +%s)
 REFARGS=""; for f in $I/refs_*.faa; do b=$(basename $f .faa); [ "$b" = refs_all ] && continue; REFARGS="$REFARGS ${b#refs_}=$f"; done
 set +e
-$PY $PC_ROOT/bin/step5_joint.py clades --decoy-scope union --tree ref.raxml.bestTree --refs $REFARGS --reps rep_ids.txt --joint-id $T --out-dir $OUT
+$PY $PC_ROOT/bin/step5_joint.py clades --decoy-scope union --decoys $I/decoys_all.faa --tree ref.raxml.bestTree --refs $REFARGS --reps rep_ids.txt --joint-id $T --out-dir $OUT
 rc=$?
 set -e
 T4=$(date +%s)

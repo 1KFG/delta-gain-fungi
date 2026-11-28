@@ -6,10 +6,10 @@ Reads curation_scripts/dna_repair_placement/trees.tsv. Labelled leaves = the ref
 bin/cut_leaves_to_domain.py (best domain, pad 20), the same cut as the candidates get.
 Writes results/step5/dna_repair/inputs_<tree>/ (refs_<step>.faa, refs_all.faa, empty decoys_all.faa, joint pathway yaml)
 and the candidate folders results/search/dr_<tree>/ (rows of the steps), dr_<tree>_union/ (one row per protein), pks_scores.tsv."""
-import csv, subprocess, sys, yaml
+import csv, os, subprocess, sys, yaml
 from pathlib import Path
 T = sys.argv[1]
-rows = {r["tree"]: r for r in csv.DictReader(open("curation_scripts/dna_repair_placement/trees.tsv"), delimiter="\t")}
+rows = {r["tree"]: r for r in csv.DictReader(open("curation_scripts/dna_repair_placement/trees.tsv" if not os.environ.get("DR_TREES") else os.environ["DR_TREES"]), delimiter="\t")}
 steps = rows[T]["steps"].split(",")
 pw = {r["step"]: r["pathway"] for r in csv.DictReader(open("results/step3/dna_repair_all/step_pathway.tsv"), delimiter="\t")}
 I = Path(f"results/step5/dna_repair/inputs_{T}"); I.mkdir(parents=True, exist_ok=True)
@@ -29,7 +29,12 @@ for s in steps:
         seen[acc] = s
     allrecs.append(text)
 (I / "refs_all.faa").write_text("".join(allrecs))
-(I / "decoys_all.faa").write_text("")
+dec = ""
+if os.environ.get("DR_DECOYS") == "1":  # curated decoys that passed dr_decoy_screen.py (kept.faa, cut to the domain), one folder per step
+    for s_ in steps:
+        f = Path(f"results/step5/dna_repair2/decoys_{s_}/kept.faa")
+        if f.exists(): dec += f.read_text()
+(I / "decoys_all.faa").write_text(dec)
 # joint pathway yaml for assign_steps
 out = []
 for s in steps:

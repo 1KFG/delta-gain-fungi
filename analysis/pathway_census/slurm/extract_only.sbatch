@@ -16,4 +16,4 @@ set -eu
 mkdir -p "$PC_OUT"
 /usr/bin/python3.12 $PC_ROOT/bin/step5_place.py extract --candidates $PC_CAND_DIR/candidates.chunk*.PROVISIONAL.tsv.zst --step $PC_STEP \
   --seqdb $PC_SEQDB --out-fasta $PC_OUT/domains.faa --out-coords $PC_OUT/domain_coords.tsv \
-  --out-fail $PC_OUT/extract_failures.tsv --out-json $PC_OUT/extract_summary.json --workers ${SLURM_CPUS_PER_TASK:-8}
+  --out-fail $PC_OUT/extract_failures.tsv --out-json $PC_OUT/extract_summary.json --workers ${SLURM_CPUS_PER_TASK:-8} ${PC_SEARCHED:+--searched $PC_SEARCHED} ${PC_ALIAS:+--alias $PC_ALIAS}

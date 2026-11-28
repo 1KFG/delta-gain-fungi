@@ -1,0 +1,28 @@
+step	pathway	decoys_listed	decoys_alignable	kept_ids
+apex2	dna_repair_ber	4	0	
+endo4	dna_repair_ber	2	0	
+tdp1	dna_repair_ber	1	0	
+mpg	dna_repair_ber	0	0	
+alkb	dna_repair_uv_direct	5	0	
+uvde	dna_repair_uv_direct	2	0	
+polx	dna_repair_nhej	4	0	
+rev7	dna_repair_tls	1	1	P40958
+rad6	dna_repair_tls	4	4	P15731,P52490,P14682,P21734
+rad18	dna_repair_tls	1	0	
+rev3	dna_repair_tls	3	0	
+rad1	dna_damage_sensing_checkpoint	2	0	
+rad17	dna_damage_sensing_checkpoint	4	0	
+rpa1	dna_damage_sensing_checkpoint	2	0	
+topbp1	dna_damage_sensing_checkpoint	3	0	
+rfx	dna_damage_sensing_checkpoint	0	0	
+timeless	dna_damage_sensing_checkpoint	0	0	
+tipin	dna_damage_sensing_checkpoint	0	0	
+parp	dna_damage_sensing_checkpoint	1	0	
+ddb1	dna_damage_sensing_checkpoint	3	0	
+xpc	dna_repair_ner	1	0	
+rad23	dna_repair_ner	2	0	
+xpa	dna_repair_ner	0	0	
+rad7_ggr	dna_repair_ner	2	0	
+csa	dna_repair_ner	2	0	
+mre11	dna_repair_hr	2	0	
+rad50	dna_repair_hr	4	0	
