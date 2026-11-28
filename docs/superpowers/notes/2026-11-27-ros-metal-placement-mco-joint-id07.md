@@ -75,3 +75,7 @@ Genomes (of 23,376): laccase_abr2 hit 4,923, assigned 1,128 (4.8%); mco_abr1 hit
 
 - `laccase_abr2` keeps its target label (tree region; 9 leaves here).
 - The 262 (0.7) or 444 (0.5) Fet3 hits near ABR1 do **not** count as MCO-ABR1 type. `ferroxidase_fet3` stays "family present".
+
+## Update (owner decision 3, later 2026-11-27)
+
+This 0.7 tree is carried forward; the 0.5 tree is record only. After the extraction fix the placement was re-run on this tree (`mco07_fix/`; section "MCO" of `2026-11-27-ros-metal-extraction-fix-and-sod-extra-tree.md`). The tree itself was not rebuilt.

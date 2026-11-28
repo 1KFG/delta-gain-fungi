@@ -106,3 +106,7 @@ The NNI search is less thorough than the standard search (REPORTED for the PKS t
 
 - `laccase_abr2` keeps its target label. The 444 Fet3 hits near ABR1 do not count as MCO-ABR1 type; `ferroxidase_fet3` stays "family present" (`step_labels.tsv`).
 - This 0.5 tree is kept as a record. The tree at 0.7 identity is in `2026-11-27-ros-metal-placement-mco-joint-id07.md`.
+
+## Update (owner decision 3, later 2026-11-27)
+
+The 0.7 tree (`2026-11-27-ros-metal-placement-mco-joint-id07.md`) is carried forward. **This 0.5 tree is record only** (`step_labels.tsv`, status "RECORD ONLY").
