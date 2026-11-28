@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+atl	atl+mgmt	14050
+mgmt	mgmt	4161
+atl	atl	96
+mgmt	atl+mgmt	23
+atl	mgmt	22
+mgmt	no_target	3
+atl	no_target	2

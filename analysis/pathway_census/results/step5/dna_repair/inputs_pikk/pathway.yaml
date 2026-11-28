@@ -1,0 +1,201 @@
+id: pikk
+verified: false
+routes: []
+steps:
+- id: atr
+  name: 'ATR kinase (Mec1 of Saccharomyces cerevisiae, Rad3 of Schizosaccharomyces
+    pombe, Mus-9 of Neurospora crassa, UvsB of Aspergillus nidulans) [S. cerevisiae:
+    MEC1; S. pombe: rad3; human: ATR]'
+  ec: 2.7.11.1
+  refs:
+  - accession: P38111
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MEC1
+    pmid: '17202155'
+    verified: false
+    uniprot_checked: true
+  - accession: Q02099
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad3
+    pmid: '1594599'
+    verified: false
+    uniprot_checked: true
+  - accession: A7UVV8
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-9
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: Q9UVP2
+    species: Aspergillus nidulans
+    gene_name: uvsB
+    pmid: '10747054'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P38110
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TEL1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74630
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: tel1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P35169
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TOR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P38811
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TRA1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P78527
+    species: Homo sapiens
+    gene_name: PRKDC
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00454
+  - PF02259
+  - PF02260
+  - PF08064
+  - PF23593
+  - PF25030
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Apical kinase for single-stranded DNA and stalled forks. Also the kinase
+    for histone H2A phosphorylation, with Tel1 (the owner''s ''H2A phosphorylation
+    machinery''). UniProt function text of P38111 (MEC1, Saccharomyces cerevisiae),
+    quoted: "Serine/threonine protein kinase which activates checkpoint signaling
+    upon genotoxic stresses such as ionizing radiation (IR), ultraviolet light (UV),
+    or DNA replication stalling, thereby acting as a DNA damage sensor. Recognizes
+    the substrate consensus ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P38111 MEC1 (Saccharomyces cerevisiae) level B; Q02099 rad3 (Schizosaccharomyces
+    pombe) level B; A7UVV8 mus-9 (Neurospora crassa, unreviewed) level C; Q9UVP2 uvsB
+    (Aspergillus nidulans, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries):
+    common to all references: PF00454, PF02259, PF02260, PF08064, PF23593, PF25030;
+    per reference: P38111 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385
+    (2368 aa); Q02099 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030 (2386 aa); A7UVV8
+    PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385 (2492 aa); Q9UVP2 PF00454,PF02259,PF02260,PF08064,PF23593,PF25030,PF25385
+    (2454 aa). CUT (PROPOSED): long HEAT-repeat N-terminus, FAT domain, PI3K-like
+    kinase domain, FATC domain; the kinase, FAT and FATC domains are shared by all
+    PIKK kinases; proteins are 2,300 to 3,000 residues and gene models are often split.
+    No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the
+    decoys is needed for a step call (paralog-rich or promiscuous family). RISK: PIKK
+    family (ATR, ATM, TOR, Tra1, DNA-PKcs): one joint tree for atr and atm. Very long
+    genes: fragmented gene models will give several partial hits per genome and false
+    copy counts. Human DNA-PKcs (PRKDC) is a named leaf. CLASS: signalling. PROTECTANT
+    LINK (PROPOSED): none proposed. Gene names: MEC1 (Saccharomyces cerevisiae); rad3
+    (Schizosaccharomyces pombe); mus-9 (Neurospora crassa); uvsB (Aspergillus nidulans).
+    A gene name is valid only with its organism.'
+- id: atm
+  name: 'ATM kinase (Tel1; Mus-21 of Neurospora crassa) [S. cerevisiae: TEL1; S. pombe:
+    tel1; human: ATM]'
+  ec: 2.7.11.1
+  refs:
+  - accession: P38110
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TEL1
+    pmid: '25628362'
+    verified: false
+    uniprot_checked: true
+  - accession: O74630
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: tel1
+    pmid: '15226425'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7RZT9
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-21
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: Q5BHE2
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: tel1
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CP60
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: TEL1
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P38111
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MEC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q02099
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P35169
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TOR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P38811
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: TRA1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P78527
+    species: Homo sapiens
+    gene_name: PRKDC
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00454
+  - PF02260
+  - PF11640
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Apical kinase for double-strand breaks, recruited by the MRX complex. UniProt
+    function text of P38110 (TEL1, Saccharomyces cerevisiae), quoted: "Serine/threonine
+    protein kinase which activates checkpoint signaling upon genotoxic stresses such
+    as ionizing radiation (IR), ultraviolet light (UV), or DNA replication stalling,
+    thereby acting as a DNA damage sensor. Recognizes the substrate consensus ..."
+    EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper
+    was read; levels A-D are defined in the file header): P38110 TEL1 (Saccharomyces
+    cerevisiae) level B; O74630 tel1 (Schizosaccharomyces pombe) level B; Q7RZT9 mus-21
+    (Neurospora crassa) level C; Q5BHE2 tel1 (Aspergillus nidulans) level C; P0CP60
+    TEL1 (Cryptococcus deneoformans) level C. DOMAINS (Pfam ids of the UniProt entries):
+    common to all references: PF00454, PF02260, PF11640; per reference: P38110 PF00454,PF02260,PF11640,PF30718
+    (2787 aa); O74630 PF00454,PF02259,PF02260,PF11640 (2812 aa); Q7RZT9 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718
+    (2939 aa); Q5BHE2 PF00454,PF02259,PF02260,PF11640,PF30717,PF30718 (2793 aa); P0CP60
+    PF00454,PF02259,PF02260,PF11640,PF30718 (3023 aa). CUT (PROPOSED): as atr. No
+    reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys
+    is needed for a step call (paralog-rich or promiscuous family). RISK: As atr.
+    CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names: TEL1
+    (Saccharomyces cerevisiae); tel1 (Schizosaccharomyces pombe); mus-21 (Neurospora
+    crassa); tel1 (Aspergillus nidulans); TEL1 (Cryptococcus deneoformans). A gene
+    name is valid only with its organism.'

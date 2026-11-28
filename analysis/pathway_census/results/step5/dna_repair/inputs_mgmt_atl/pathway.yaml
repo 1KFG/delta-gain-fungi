@@ -1,0 +1,134 @@
+id: mgmt_atl
+verified: false
+routes: []
+steps:
+- id: mgmt
+  name: 'O6-methylguanine-DNA methyltransferase (Mgt1 of Saccharomyces cerevisiae)
+    [S. cerevisiae: MGT1; human: MGMT]'
+  ec: 2.1.1.63
+  refs:
+  - accession: P26188
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MGT1
+    pmid: '2065659'
+    verified: false
+    uniprot_checked: true
+  - accession: Q5A0Y8
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: MGT1
+    pmid: '15123810'
+    verified: false
+    uniprot_checked: false
+  - accession: P16455
+    species: Homo sapiens
+    gene_name: MGMT
+    pmid: '2405387'
+    verified: false
+    uniprot_checked: false
+  - accession: P0AFH0
+    species: Escherichia coli (strain K12)
+    gene_name: ogt
+    pmid: '2685744'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q9UTN9
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: atl1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P0AFP2
+    species: Escherichia coli (strain K12)
+    gene_name: atl
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01035
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Transfers the methyl group of O6-methylguanine to its own cysteine. UniProt
+    function text of P26188 (MGT1, Saccharomyces cerevisiae), quoted: "Involved in
+    the cellular defense against the biological effects of O6-methylguanine (O6-MeG)
+    and O4-methylthymine (O4-MeT) in DNA. Repairs the methylated nucleobase in DNA
+    by stoichiometrically transferring the methyl group to a cysteine residue in the
+    ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): P26188 MGT1 (Saccharomyces
+    cerevisiae) level A; Q5A0Y8 MGT1 (Candida albicans) level C; P16455 MGMT (Homo
+    sapiens, non-fungal) level C; P0AFH0 ogt (Escherichia coli, non-fungal) level
+    A. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF01035;
+    per reference: P26188 PF01035 (188 aa); Q5A0Y8 PF01035 (175 aa); P16455 PF01035,PF02870
+    (207 aa); P0AFH0 PF01035,PF02870 (171 aa). CUT (PROPOSED): single DNA-binding
+    methyltransferase domain (PF01035); no cut. No reference is cut in this pass.
+    PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call
+    (paralog-rich or promiscuous family). RISK: All 8 reviewed fungal entries with
+    the gene name MGT1 are Saccharomycotina (MEASURED, discover.py). The alkyltransferase-like
+    proteins (step atl) share the Pfam domain and lack the active-site cysteine (curator''s
+    memory): a tree or an active-site check is needed. CLASS: repair. PROTECTANT LINK
+    (PROPOSED): alk. Gene names: MGT1 (Saccharomyces cerevisiae); MGT1 (Candida albicans);
+    MGMT (Homo sapiens); ogt (Escherichia coli). A gene name is valid only with its
+    organism.'
+- id: atl
+  name: 'alkyltransferase-like protein (Atl1 of Schizosaccharomyces pombe) [S. pombe:
+    atl1]'
+  ec: null
+  refs:
+  - accession: Q9UTN9
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: atl1
+    pmid: '16679453'
+    verified: false
+    uniprot_checked: true
+  - accession: P0AFP2
+    species: Escherichia coli (strain K12)
+    gene_name: atl
+    pmid: '16027108'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P26188
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MGT1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P0AFH0
+    species: Escherichia coli (strain K12)
+    gene_name: ogt
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P16455
+    species: Homo sapiens
+    gene_name: MGMT
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01035
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: binds O6-alkylguanine without transfer and hands the lesion
+    to NER. mgmt versus atl is a subfamily-composition signal. UniProt function text
+    of Q9UTN9 (atl1, Schizosaccharomyces pombe), quoted: "Involved in DNA damage recognition.
+    Binds DNA containing O(6)-methylguanine and larger O(6)-alkylguanine adducts.
+    The DNA is bent, the damaged base is rotated out of the DNA duplex into a hydrophobic
+    binding pocket (nucleotide flipping), with Arg-39 ..." EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): Q9UTN9 atl1 (Schizosaccharomyces pombe) level A;
+    P0AFP2 atl (Escherichia coli, non-fungal) level A. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF01035; per reference: Q9UTN9 PF01035 (108
+    aa); P0AFP2 PF01035 (129 aa). CUT (PROPOSED): single domain (PF01035); no cut.
+    No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the
+    decoys is needed for a step call (paralog-rich or promiscuous family). RISK: One
+    fungal reference; the second is from Escherichia coli. Short protein (108 residues
+    in S. pombe). CLASS: recognition. PROTECTANT LINK (PROPOSED): alk. Gene names:
+    atl1 (Schizosaccharomyces pombe); atl (Escherichia coli). A gene name is valid
+    only with its organism.'

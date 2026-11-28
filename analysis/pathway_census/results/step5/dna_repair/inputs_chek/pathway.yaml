@@ -1,0 +1,206 @@
+id: chek
+verified: false
+routes: []
+steps:
+- id: chek2
+  name: 'Chk2 family effector kinase (Rad53 of Saccharomyces cerevisiae, Cds1 of Schizosaccharomyces
+    pombe, Prd-4 of Neurospora crassa) [S. cerevisiae: RAD53; S. pombe: cds1; human:
+    CHEK2]'
+  ec: null
+  refs:
+  - accession: P22216
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD53
+    pmid: '7926756'
+    verified: false
+    uniprot_checked: true
+  - accession: Q09170
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: cds1
+    pmid: '22682245'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SEK0
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: prd-4
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P39009
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DUN1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P24719
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MEK1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q10292
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mek1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P06782
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SNF1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P27466
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CMK1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00069
+  - PF00498
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Effector kinase of the checkpoint. UniProt function text of P22216 (RAD53,
+    Saccharomyces cerevisiae), quoted: "Controls S-phase checkpoint as well as G1
+    and G2 DNA damage checkpoints. Phosphorylates proteins on serine, threonine, and
+    tyrosine. Prevents entry into anaphase and mitotic exit after DNA damage via regulation
+    of the Polo kinase CDC5. Seems to be involved ..." EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): P22216 RAD53 (Saccharomyces cerevisiae) level B;
+    Q09170 cds1 (Schizosaccharomyces pombe) level B; Q7SEK0 prd-4 (Neurospora crassa,
+    unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common to all
+    references: PF00069, PF00498; per reference: P22216 PF00069,PF00498 (821 aa);
+    Q09170 PF00069,PF00498 (460 aa); Q7SEK0 PF00069,PF00498 (702 aa). CUT (PROPOSED):
+    FHA domain(s) and a protein kinase domain; the kinase domain is shared with every
+    CAMK-group kinase. No reference is cut in this pass. PLACEMENT (PROPOSED): tree
+    placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: PROMISCUOUS FAMILY (protein kinases). FHA-kinase subfamily: Rad53/Cds1,
+    Dun1 and the meiotic Mek1 need one joint tree. Neurospora crassa has two Chk2-like
+    genes (prd-4 and mus-59, both unreviewed): copy number is a signal. CLASS: signalling.
+    PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD53 (Saccharomyces cerevisiae);
+    cds1 (Schizosaccharomyces pombe); prd-4 (Neurospora crassa). A gene name is valid
+    only with its organism.'
+- id: dun1
+  name: 'Dun1 kinase (FHA kinase of Saccharomyces cerevisiae; controls ribonucleotide
+    reductase genes through Rfx1/Crt1) [S. cerevisiae: DUN1]'
+  ec: 2.7.11.1
+  refs:
+  - accession: P39009
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DUN1
+    pmid: '11904430'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P22216
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD53
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q09170
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: cds1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P24719
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MEK1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00069
+  - PF00498
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Listed by the owner (Mag1/Dun1 pathway components). Part of the damage-responsive
+    transcription arm. UniProt function text of P39009 (DUN1, Saccharomyces cerevisiae),
+    quoted: "Transducer of the DNA damage signal. Phosphorylates SML1 on serine residues.
+    Cooperates with the PAN deadenylation complex in the regulation of RAD5 mRNA levels
+    and cell survival in response to replicational stress" EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): P39009 DUN1 (Saccharomyces cerevisiae) level B. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF00069, PF00498;
+    per reference: P39009 PF00069,PF00498 (513 aa). CUT (PROPOSED): as chek2. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE STEP
+    inside the FHA-kinase tree. Whether a Dun1 ortholog exists outside Saccharomycotina
+    is not checked. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed.
+    Gene names: DUN1 (Saccharomyces cerevisiae). A gene name is valid only with its
+    organism.'
+- id: chek1
+  name: 'Chk1 effector kinase [S. cerevisiae: CHK1; S. pombe: chk1; human: CHEK1]'
+  ec: 2.7.11.1
+  refs:
+  - accession: P38147
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CHK1
+    pmid: '11390356'
+    verified: false
+    uniprot_checked: true
+  - accession: P34208
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: chk1
+    pmid: '9034337'
+    verified: false
+    uniprot_checked: true
+  - accession: P0C198
+    species: Mycosarcoma maydis
+    gene_name: CHK1
+    pmid: '17080091'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P22216
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD53
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P06782
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SNF1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P13185
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: KIN1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00069
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Effector kinase of the DNA damage checkpoint. UniProt function text of
+    P38147 (CHK1, Saccharomyces cerevisiae), quoted: "Serine/threonine-protein kinase
+    which is required for checkpoint-mediated cell cycle arrest and activation of
+    DNA repair in response to the presence of DNA damage or unreplicated DNA. May
+    also negatively regulate cell cycle progression during unperturbed ..." EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P38147 CHK1 (Saccharomyces cerevisiae)
+    level B; P34208 chk1 (Schizosaccharomyces pombe) level B; P0C198 CHK1 (Mycosarcoma
+    maydis) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00069; per reference: P38147 PF00069 (527 aa); P34208 PF00069 (496 aa); P0C198
+    PF00069 (662 aa). CUT (PROPOSED): N-terminal protein kinase domain and a C-terminal
+    regulatory domain. No reference is cut in this pass. PLACEMENT (PROPOSED): tree
+    placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: PROMISCUOUS FAMILY (protein kinases): needs a tree with other CAMK-like
+    kinases. CLASS: signalling. PROTECTANT LINK (PROPOSED): none proposed. Gene names:
+    CHK1 (Saccharomyces cerevisiae); chk1 (Schizosaccharomyces pombe); CHK1 (Mycosarcoma
+    maydis). A gene name is valid only with its organism.'

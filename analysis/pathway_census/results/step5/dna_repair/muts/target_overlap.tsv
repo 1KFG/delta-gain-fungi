@@ -1,0 +1,7 @@
+step_a	step_b	size_a	size_b	shared_leaves
+msh1	msh2	100	179	0
+msh1	msh3	100	93	0
+msh1	msh6	100	38	0
+msh2	msh3	179	93	0
+msh2	msh6	179	38	0
+msh3	msh6	93	38	0

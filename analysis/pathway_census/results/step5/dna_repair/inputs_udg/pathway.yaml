@@ -1,0 +1,116 @@
+id: udg
+verified: false
+routes: []
+steps:
+- id: ung
+  name: 'uracil-DNA glycosylase, family 1 (Ung1 of Saccharomyces cerevisiae) [S. cerevisiae:
+    UNG1; S. pombe: ung1; human: UNG]'
+  ec: 3.2.2.27
+  refs:
+  - accession: P12887
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: UNG1
+    pmid: '2644266'
+    verified: false
+    uniprot_checked: true
+  - accession: O74834
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: ung1
+    pmid: '12810074'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: O59825
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: thp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P0A9H1
+    species: Escherichia coli (strain K12)
+    gene_name: mug
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q53HV7
+    species: Homo sapiens
+    gene_name: SMUG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF03167
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Removes uracil from DNA. UniProt function text of P12887 (UNG1, Saccharomyces
+    cerevisiae), quoted: "Excises uracil residues from the DNA which can arise as
+    a result of misincorporation of dUMP residues by DNA polymerase or due to deamination
+    of cytosine. Not involved in strand-directed mismatch repair" EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): P12887 UNG1 (Saccharomyces cerevisiae) level
+    A; O74834 ung1 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF03167; per reference: P12887 PF03167 (359
+    aa); O74834 PF03167 (322 aa). CUT (PROPOSED): single domain; no cut. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: The uracil-DNA glycosylase
+    superfamily has several families (UNG, TDG/MUG, SMUG). Thp1 of Schizosaccharomyces
+    pombe is a separate step and has the same Pfam id as Ung1 (PF03167, MEASURED from
+    the UniProt entries), so ung and tdg need one joint tree. CLASS: repair. PROTECTANT
+    LINK (PROPOSED): none proposed. Gene names: UNG1 (Saccharomyces cerevisiae); ung1
+    (Schizosaccharomyces pombe). A gene name is valid only with its organism.'
+- id: tdg
+  name: 'G/U mismatch-specific uracil-DNA glycosylase, TDG/MUG family (Thp1 of Schizosaccharomyces
+    pombe) [S. pombe: thp1; human: TDG]'
+  ec: null
+  refs:
+  - accession: O59825
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: thp1
+    pmid: '18789404'
+    verified: false
+    uniprot_checked: true
+  - accession: Q13569
+    species: Homo sapiens
+    gene_name: TDG
+    pmid: '11889051'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P12887
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: UNG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P12295
+    species: Escherichia coli (strain K12)
+    gene_name: ung
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF03167
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Saccharomyces cerevisiae has no reviewed entry of this family (discover.py,
+    gene thp1: the S. cerevisiae THP1 is an mRNA export protein). A candidate loss/presence
+    step. UniProt function text of O59825 (thp1, Schizosaccharomyces pombe), quoted:
+    "Removes uracil from G/U mispairs in ssDNA. Also corrects G/G mispairs. Does not
+    catalyze the removal of thymine from G/T mispairs" EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): O59825 thp1 (Schizosaccharomyces pombe) level A;
+    Q13569 TDG (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF03167; per reference: O59825 PF03167 (325
+    aa); Q13569 PF03167 (410 aa). CUT (PROPOSED): single domain; no cut. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: One fungal reference.
+    The second reference is human. Same Pfam id as Ung1 (PF03167, MEASURED): one joint
+    tree with ung. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene
+    names: thp1 (Schizosaccharomyces pombe); TDG (Homo sapiens). A gene name is valid
+    only with its organism.'

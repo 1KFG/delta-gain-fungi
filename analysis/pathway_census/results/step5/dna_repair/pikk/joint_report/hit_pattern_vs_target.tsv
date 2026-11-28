@@ -1,0 +1,9 @@
+hmm_hits	target_of	proteins
+atm	atm	22027
+atr	atr	18813
+atr	atm+atr	2914
+atm	atm+atr	191
+atr	no_target	29
+atm	no_target	24
+atr	atm	15
+atm	atr	1

@@ -1,0 +1,350 @@
+id: snf2
+verified: false
+routes: []
+steps:
+- id: rad54
+  name: 'Rad54 (SNF2-family motor; Rhp54 of Schizosaccharomyces pombe, Mus-25 of Neurospora
+    crassa) [S. cerevisiae: RAD54; S. pombe: rhp54; human: RAD54L]'
+  ec: null
+  refs:
+  - accession: P32863
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD54
+    pmid: '11238918'
+    verified: false
+    uniprot_checked: true
+  - accession: P41410
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp54
+    pmid: '27697832'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7RVS3
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-25
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P38086
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RDH54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q09772
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rdh54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40352
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD26
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P22082
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SNF2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32849
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00176
+  - PF00271
+  - PF08658
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Stimulates Rad51 strand exchange. UniProt function text of P32863 (RAD54,
+    Saccharomyces cerevisiae), quoted: "Multifunctional ATPase that plays a role in
+    homologous recombination (HR) which is a major pathway for repairing DNA double-strand
+    breaks (DSBs), single-stranded DNA (ssDNA) gaps, and stalled or collapsed replication
+    forks (PubMed:12453424). Acts as a ..." EVIDENCE (GO evidence codes of the UniProt
+    entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the
+    file header): P32863 RAD54 (Saccharomyces cerevisiae) level B; P41410 rhp54 (Schizosaccharomyces
+    pombe) level B; Q7RVS3 mus-25 (Neurospora crassa, unreviewed) level C. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF00176, PF00271,
+    PF08658; per reference: P32863 PF00176,PF00271,PF08658 (898 aa); P41410 PF00176,PF00271,PF08658
+    (852 aa); Q7RVS3 PF00176,PF00271,PF08658 (835 aa). CUT (PROPOSED): SNF2 ATPase
+    domain and C-terminal helicase domain. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: SNF2 family. Rdh54 is the close paralog. CLASS:
+    repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD54 (Saccharomyces
+    cerevisiae); rhp54 (Schizosaccharomyces pombe); mus-25 (Neurospora crassa). A
+    gene name is valid only with its organism.'
+- id: rdh54
+  name: 'Rad54 paralog Rdh54 (Tid1) [S. cerevisiae: RDH54; S. pombe: rdh54]'
+  ec: null
+  refs:
+  - accession: P38086
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RDH54
+    pmid: '16831867'
+    verified: false
+    uniprot_checked: true
+  - accession: Q09772
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rdh54
+    pmid: '14551247'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P32863
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P41410
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40352
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD26
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00176
+  - PF00271
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Works with Dmc1 in meiosis. A candidate loss step together with dmc1. UniProt
+    function text of P38086 (RDH54, Saccharomyces cerevisiae), quoted: "Involved in
+    the recombinational repair of double-strand breaks (DSB) in DNA during mitosis
+    and meiosis. Has DNA dependent ATPase activity. Promotes D-loop (displacement
+    loop) formation with RAD51 recombinase. Modifies the topology of double-stranded
+    DNA ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): P38086 RDH54 (Saccharomyces
+    cerevisiae) level B; Q09772 rdh54 (Schizosaccharomyces pombe) level B. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF00176, PF00271;
+    per reference: P38086 PF00176,PF00271 (958 aa); Q09772 PF00176,PF00271 (811 aa).
+    CUT (PROPOSED): as rad54. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: As rad54. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed.
+    Gene names: RDH54 (Saccharomyces cerevisiae); rdh54 (Schizosaccharomyces pombe).
+    A gene name is valid only with its organism.'
+- id: rad16_ggr
+  name: 'Rad16 (SNF2-family ATPase with a RING finger, global-genome NER) [S. cerevisiae:
+    RAD16; S. pombe: rhp16]'
+  ec: null
+  refs:
+  - accession: P31244
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD16
+    pmid: '15177043'
+    verified: false
+    uniprot_checked: true
+  - accession: P79051
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp16
+    pmid: '8879272'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P32849
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q08562
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: ULS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P36607
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad8
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00097
+  - PF00176
+  - PF00271
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: global-genome NER recognition, with Rad7. UniProt function
+    text of P31244 (RAD16, Saccharomyces cerevisiae), quoted: "Component of the global
+    genome repair (GGR) complex which promotes global genome nucleotide excision repair
+    (GG-NER) which removes DNA damage from nontranscribing DNA. Involved in differential
+    repair of DNA after UV damage. Will repair preferentially the ..." EVIDENCE (GO
+    evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read;
+    levels A-D are defined in the file header): P31244 RAD16 (Saccharomyces cerevisiae)
+    level B; P79051 rhp16 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF00097, PF00176, PF00271; per
+    reference: P31244 PF00097,PF00176,PF00271 (790 aa); P79051 PF00097,PF00176,PF00271
+    (861 aa). CUT (PROPOSED): SNF2 ATPase domain with a RING finger inserted and a
+    C-terminal helicase domain; all three are shared with Rad5 and Uls1. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: SNF2 family, RING-containing
+    subgroup (Rad5, Rad16, Uls1): needs a tree. CLASS: recognition. PROTECTANT LINK
+    (PROPOSED): uv. Gene names: RAD16 (Saccharomyces cerevisiae); rhp16 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'
+- id: rad5
+  name: 'Rad5 (SNF2-family ATPase and RING E3; Rad8 of Schizosaccharomyces pombe,
+    Mus-41 of Neurospora crassa) [S. cerevisiae: RAD5; S. pombe: rad8]'
+  ec: 2.3.2.27
+  refs:
+  - accession: P32849
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD5
+    pmid: '33436623'
+    verified: false
+    uniprot_checked: true
+  - accession: P36607
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad8
+    pmid: '8709952'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7S1P9
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-41
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CQ66
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: RAD5
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P31244
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD16
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q08562
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: ULS1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32863
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00176
+  - PF00271
+  - PF08797
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): PCNA polyubiquitination and template switching. UniProt function text of
+    P32849 (RAD5, Saccharomyces cerevisiae), quoted: "Promotes two parallel branches
+    of the DNA damage tolerance (DDT) pathway (also known as the post-replication
+    repair (PRR) pathway) that bypass replication-blocking lesions without removing
+    them; the translesion DNA synthesis (TLS) branch and the ..." EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): P32849 RAD5 (Saccharomyces cerevisiae) level
+    A; P36607 rad8 (Schizosaccharomyces pombe) level B; Q7S1P9 mus-41 (Neurospora
+    crassa) level C; P0CQ66 RAD5 (Cryptococcus deneoformans) level C. DOMAINS (Pfam
+    ids of the UniProt entries): common to all references: PF00176, PF00271, PF08797;
+    per reference: P32849 PF00097,PF00176,PF00271,PF08797 (1169 aa); P36607 PF00097,PF00176,PF00271,PF08797,PF14555
+    (1133 aa); Q7S1P9 PF00176,PF00271,PF08797,PF24975 (1228 aa); P0CQ66 PF00097,PF00176,PF00271,PF08797
+    (1198 aa). CUT (PROPOSED): HIRAN domain, SNF2 ATPase domain with an inserted RING
+    finger, C-terminal helicase domain; the HIRAN domain is specific to Rad5. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: SNF2 RING subgroup
+    with Rad16 and Uls1. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed.
+    Gene names: RAD5 (Saccharomyces cerevisiae); rad8 (Schizosaccharomyces pombe);
+    mus-41 (Neurospora crassa); RAD5 (Cryptococcus deneoformans). A gene name is valid
+    only with its organism.'
+- id: csb
+  name: 'CSB family ATPase (Rad26 of Saccharomyces cerevisiae, Rhp26 of Schizosaccharomyces
+    pombe) [S. cerevisiae: RAD26; S. pombe: rhp26; human: ERCC6 (CSB)]'
+  ec: null
+  refs:
+  - accession: P40352
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD26
+    pmid: '32690696'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UR24
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp26
+    pmid: '10480889'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P22082
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SNF2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32597
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: STH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32863
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD54
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53115
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: INO80
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00176
+  - PF00271
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: recognition of stalled RNA polymerase II in transcription-coupled
+    NER. UniProt function text of P40352 (RAD26, Saccharomyces cerevisiae), quoted:
+    "A DNA-dependent ATPase that plays a role in transcription-coupled repair (TCR)
+    (Probable). Does not have detectable helicase activity; ATPase is more active
+    with single-stranded (ss)DNA than double-stranded (ds)DNA (PubMed:8702468). RNA
+    does not stimulate ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved
+    2026-11-26; no paper was read; levels A-D are defined in the file header): P40352
+    RAD26 (Saccharomyces cerevisiae) level B; Q9UR24 rhp26 (Schizosaccharomyces pombe)
+    level B. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00176, PF00271; per reference: P40352 PF00176,PF00271,PF25875 (1085 aa); Q9UR24
+    PF00176,PF00271 (973 aa). CUT (PROPOSED): SNF2 ATPase domain and C-terminal helicase
+    domain; shared with every SNF2-family protein. No reference is cut in this pass.
+    PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call
+    (paralog-rich or promiscuous family). RISK: SNF2 family: needs a tree. Gene-name
+    trap: rad26 of Schizosaccharomyces pombe is the ATRIP homolog. CLASS: recognition.
+    PROTECTANT LINK (PROPOSED): uv. Gene names: RAD26 (Saccharomyces cerevisiae);
+    rhp26 (Schizosaccharomyces pombe). A gene name is valid only with its organism.'

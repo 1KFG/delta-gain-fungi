@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "tdg": 292,
+  "ung": 82
+ },
+ "allocation": {
+  "ung": 82,
+  "tdg": 218
+ },
+ "max_reps": 300,
+ "selected_tdg": 218,
+ "selected_ung": 82,
+ "representatives_total": 374,
+ "representatives_selected": 300,
+ "clusters": 374,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

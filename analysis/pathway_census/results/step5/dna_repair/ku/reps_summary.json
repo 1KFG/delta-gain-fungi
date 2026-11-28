@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "ku80": 666,
+  "ku70": 555
+ },
+ "allocation": {
+  "ku70": 150,
+  "ku80": 150
+ },
+ "max_reps": 300,
+ "selected_ku70": 150,
+ "selected_ku80": 150,
+ "representatives_total": 1221,
+ "representatives_selected": 300,
+ "clusters": 1221,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

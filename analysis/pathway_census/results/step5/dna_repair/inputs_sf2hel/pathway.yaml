@@ -1,0 +1,295 @@
+id: sf2hel
+verified: false
+routes: []
+steps:
+- id: blm
+  name: 'RecQ helicase, BLM subfamily (Sgs1 of Saccharomyces cerevisiae, Rqh1 of Schizosaccharomyces
+    pombe, Qde-3 of Neurospora crassa, MusN of Aspergillus nidulans) [S. cerevisiae:
+    SGS1; S. pombe: rqh1; human: BLM]'
+  ec: 5.6.2.4
+  refs:
+  - accession: P35187
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SGS1
+    pmid: '9545297'
+    verified: false
+    uniprot_checked: true
+  - accession: Q09811
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rqh1
+    pmid: '12478586'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SDG4
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: qde-3
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: Q9P8H3
+    species: Aspergillus nidulans
+    gene_name: musN
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q05549
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HRQ1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P15043
+    species: Escherichia coli (strain K12)
+    gene_name: recQ
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P24783
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DBP2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00270
+  - PF00271
+  - PF09382
+  - PF16124
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Dissolves recombination intermediates; also long-range resection. UniProt
+    function text of P35187 (SGS1, Saccharomyces cerevisiae), quoted: "ATP-dependent
+    3''-5'' DNA helicase able to unwind duplex DNA or DNA:RNA heteroduplex (PubMed:8878475,
+    PubMed:9545297). Unwinds G-quadruplex DNA; unwinding occurs in the 3''-5'' direction,
+    requires a 3'' single-stranded end of at least 7 nucleotides ..." EVIDENCE (GO
+    evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read;
+    levels A-D are defined in the file header): P35187 SGS1 (Saccharomyces cerevisiae)
+    level A; Q09811 rqh1 (Schizosaccharomyces pombe) level A; Q7SDG4 qde-3 (Neurospora
+    crassa, unreviewed) level C; Q9P8H3 musN (Aspergillus nidulans, unreviewed) level
+    C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00270,
+    PF00271, PF09382, PF16124; per reference: P35187 PF00270,PF00271,PF09382,PF11408,PF16124
+    (1447 aa); Q09811 PF00270,PF00271,PF00570,PF09382,PF16124 (1328 aa); Q7SDG4 PF00270,PF00271,PF09382,PF16124
+    (2330 aa); Q9P8H3 PF00270,PF00271,PF09382,PF16124 (1534 aa). CUT (PROPOSED): DEAD/DEAH
+    helicase core, RecQ C-terminal (RQC) domain and HRDC domain; the RQC and HRDC
+    domains are specific to RecQ helicases. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: Promiscuous helicase superfamily 2. Fungi have more
+    than one RecQ subfamily (Neurospora crassa has qde-3 and recQ-2; Hrq1 is the RecQ4-like
+    subfamily): subfamily composition is the signal. Hrq1 is a named leaf, not a step.
+    CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: SGS1 (Saccharomyces
+    cerevisiae); rqh1 (Schizosaccharomyces pombe); qde-3 (Neurospora crassa); musN
+    (Aspergillus nidulans). A gene name is valid only with its organism.'
+- id: xpb
+  name: 'XPB helicase of TFIIH (Ssl2/Rad25 of Saccharomyces cerevisiae, Ptr8 of Schizosaccharomyces
+    pombe) [S. cerevisiae: SSL2 (RAD25); S. pombe: ptr8; human: ERCC3 (XPB)]'
+  ec: 5.6.2.4
+  refs:
+  - accession: Q00578
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SSL2
+    pmid: '8202161'
+    verified: false
+    uniprot_checked: true
+  - accession: O13768
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: ptr8
+    pmid: '11859360'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P40352
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD26
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32597
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: STH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P06839
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF04851
+  - PF13625
+  - PF16203
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): 3'' to 5'' translocase of TFIIH. UniProt function text of Q00578 (SSL2,
+    Saccharomyces cerevisiae), quoted: "ATP-dependent DNA translocase (PubMed:25775526).
+    Component of the general transcription and DNA repair factor IIH (TFIIH) core
+    complex. When complexed to CDK-activating kinase (CAK), involved in RNA transcription
+    by RNA polymerase II (PubMed:14500720, ..." EVIDENCE (GO evidence codes of the
+    UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): Q00578 SSL2 (Saccharomyces cerevisiae) level A; O13768 ptr8
+    (Schizosaccharomyces pombe) level C. DOMAINS (Pfam ids of the UniProt entries):
+    common to all references: PF04851, PF13625, PF16203; per reference: Q00578 PF04851,PF13625,PF16203
+    (843 aa); O13768 PF04851,PF13625,PF16203 (804 aa). CUT (PROPOSED): N-terminal
+    damage-recognition-like domain and a superfamily 2 helicase core; HMM on the full
+    protein. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: Superfamily 2 helicase. Essential TFIIH subunit: likely present in every
+    genome. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names: SSL2 (Saccharomyces
+    cerevisiae); ptr8 (Schizosaccharomyces pombe). A gene name is valid only with
+    its organism.'
+- id: xpd
+  name: 'XPD helicase of TFIIH (Rad3 of Saccharomyces cerevisiae, Rad15 of Schizosaccharomyces
+    pombe) [S. cerevisiae: RAD3; S. pombe: rad15; human: ERCC2 (XPD)]'
+  ec: 5.6.2.3
+  refs:
+  - accession: P06839
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD3
+    pmid: '8132553'
+    verified: false
+    uniprot_checked: true
+  - accession: P26659
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad15
+    pmid: '1534406'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P22516
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CHL1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q4WWE9
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: chl1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9NZ71
+    species: Homo sapiens
+    gene_name: RTEL1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9BX63
+    species: Homo sapiens
+    gene_name: BRIP1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF06733
+  - PF06777
+  - PF13307
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): 5'' to 3'' helicase of TFIIH. UniProt function text of P06839 (RAD3, Saccharomyces
+    cerevisiae), quoted: "ATP-dependent 5''-3'' DNA helicase (PubMed:25775526, PubMed:2827162).
+    Component of the general transcription and DNA repair factor IIH (TFIIH) core
+    complex, which is involved in general and transcription-coupled nucleotide excision
+    repair (NER) of damaged ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P06839 RAD3 (Saccharomyces cerevisiae) level A; P26659 rad15 (Schizosaccharomyces
+    pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF06733, PF06777, PF13307; per reference: P06839 PF06733,PF06777,PF13307 (778
+    aa); P26659 PF06733,PF06777,PF13307 (772 aa). CUT (PROPOSED): DEAD_2 helicase
+    domain, an iron-sulfur domain and a C-terminal helicase domain; the family (XPD,
+    Chl1, RTEL1, FANCJ) shares all of them. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: Promiscuous helicase family. Essential TFIIH subunit:
+    likely present in every genome, so presence carries little signal. Gene-name trap:
+    rad3 of Schizosaccharomyces pombe is the ATR kinase. CLASS: repair. PROTECTANT
+    LINK (PROPOSED): uv. Gene names: RAD3 (Saccharomyces cerevisiae); rad15 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'
+- id: fancm
+  name: 'FANCM family helicase (Mph1 of Saccharomyces cerevisiae, Fml1 and Fml2 of
+    Schizosaccharomyces pombe) [S. cerevisiae: MPH1; S. pombe: fml1; fml2; human:
+    FANCM]'
+  ec: 5.6.2.4
+  refs:
+  - accession: P40562
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MPH1
+    pmid: '15634678'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UT23
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: fml1
+    pmid: '18851838'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9HE09
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: fml2
+    pmid: '11859360'
+    verified: false
+    uniprot_checked: false
+  - accession: Q7SDF3
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mph1
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: A4RN08
+    species: Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)
+    gene_name: MPH1
+    pmid: '15846337'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q09884
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: dcr1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q05549
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HRQ1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00271
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Fork reversal and D-loop dissociation. UniProt function text of P40562
+    (MPH1, Saccharomyces cerevisiae), quoted: "ATP-dependent DNA helicase involved
+    in DNA damage repair by homologous recombination and in genome maintenance (PubMed:10880470,
+    PubMed:15126389, PubMed:15634678, PubMed:16121259). Capable of unwinding D-loops
+    (PubMed:19136626). Plays a role in limiting ..." EVIDENCE (GO evidence codes of
+    the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): P40562 MPH1 (Saccharomyces cerevisiae) level A; Q9UT23 fml1
+    (Schizosaccharomyces pombe) level A; Q9HE09 fml2 (Schizosaccharomyces pombe) level
+    C; Q7SDF3 mph1 (Neurospora crassa) level C; A4RN08 MPH1 (Pyricularia oryzae) level
+    C. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00271;
+    per reference: P40562 PF00271,PF04851 (993 aa); Q9UT23 PF00270,PF00271 (834 aa);
+    Q9HE09 PF00271,PF04851 (783 aa); Q7SDF3 PF00271,PF04851 (1168 aa); A4RN08 PF00271,PF04851
+    (1102 aa). CUT (PROPOSED): N-terminal superfamily 2 helicase core; C-terminus
+    variable. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: Helicase core is shared with Dicer and other DEAH-like helicases. Two paralogs
+    in S. pombe. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names:
+    MPH1 (Saccharomyces cerevisiae); fml1 (Schizosaccharomyces pombe); fml2 (Schizosaccharomyces
+    pombe); mph1 (Neurospora crassa); MPH1 (Pyricularia oryzae). A gene name is valid
+    only with its organism.'
