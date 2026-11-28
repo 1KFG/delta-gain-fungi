@@ -415,7 +415,39 @@ What this is, what it is not, and where it stops being reliable
 </section>
 <section id="genetic-code" class="level3">
 <h3 class="anchored" data-anchor-id="genetic-code">4.4 Genetic code</h3>
-<p>BFD records <code>TRANSL_TABLE</code> 12 (CUG = Ser) for 1,164 genomes, table 1 for 23,441 and table 26 for 1 (MEASURED, <code>genomes_v5.tsv.gz</code>). antiSMASH 8.0.4 has no option for it and translates with table 1. For <em>D. hansenii</em> CBS767, 3,923 of 5,951 CDS (65.9%) differ from the BFD protein, all Ser in BFD and Leu in antiSMASH. Appending <code>;transl_table=12</code> to the GFF3 CDS lines gives 5,951 of 5,951 identical translations and the same 5 regions in 92 s against 86 s. For three other genomes, 15 CDS translate much shorter than the BFD protein; the cause was not investigated. Table 26 was not tested.</p>
+<p>BFD records <code>TRANSL_TABLE</code> 12 (CUG = Ser) for 1,164 genomes, table 1 for 23,441 and table 26 for 1 (MEASURED, <code>genomes_v5.tsv.gz</code>). antiSMASH 8.0.4 has no option for it and translates with table 1. For <em>D. hansenii</em> CBS767, 3,923 of 5,951 CDS (65.9%) differ from the BFD protein, all Ser in BFD and Leu in antiSMASH. Appending <code>;transl_table=12</code> to the GFF3 CDS lines gives 5,951 of 5,951 identical translations and the same 5 regions in 92 s against 86 s. For three other genomes, 15 CDS differ from the BFD protein (<em>M. hiemalis</em> 7 of 10,434, <em>F. filiformis</em> 8 of 14,976); a rerun with the raw output kept shows three causes (MEASURED, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md"><code>FINDINGS.md</code></a> §15):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cause</th>
+<th><em>M. hiemalis</em></th>
+<th><em>F. filiformis</em></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The first CDS line of the gene has a non-zero phase (a gene model that starts mid-codon); antiSMASH translates in another frame and the protein is much shorter</td>
+<td>5</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Only the first residue differs (antiSMASH shows Met where BFD has another residue: an alternative start codon)</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>The BFD protein itself has an internal stop codon</td>
+<td>0</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>Every gene with a non-zero first-CDS phase in these genomes mismatches (5 of 5, 3 of 3). Table 26 (<em>Pachysolen tannophilus</em> NRRL Y-2460, the only genome): without a fix 753 of 4,287 CDS (17.6%) match the BFD protein; with <code>;transl_table=26</code> added 4,250 of 4,287 (99.1%) match, and the 4 regions and the absence of MIBiG hits are the same in both runs. Of the 37 that still differ, 35 have a BFD protein with an internal stop codon, 1 has a non-zero phase and 1 differs only at the first residue. The BFD proteins with internal stops are a database question that I did not count across BFD.</p>
 </section>
 </section>
 <section id="reading-the-mibig-hits" class="level2">
@@ -643,8 +675,7 @@ What this is, what it is not, and where it stops being reliable
 <ul>
 <li><strong>A genome type where <code>--cb-general</code> matters:</strong> the equality test covers 7 genomes. A BFD-wide check of region counts with and without it would settle whether it ever changes the regions. About 15 minutes per genome without it on <code>short</code>.</li>
 <li><strong>The wrong genetic code on genomes that have clusters:</strong> only <em>D. hansenii</em>, with no MIBiG hits, was tested. A genome with table 12 and many regions would show whether the wrong code changes region or MIBiG calls.</li>
-<li><strong>Table 26</strong> (1 genome): not tested.</li>
-<li><strong>The cause of 15 short antiSMASH translations:</strong> not investigated.</li>
+<li><strong>Proteins with an internal stop codon in BFD:</strong> found in 3 genomes here (3 of 14,976 in <em>F. filiformis</em>, 35 of 4,287 in <em>P. tannophilus</em>); not counted over BFD.</li>
 <li><strong>Intact clusters:</strong> no check that a <code>known</code> region is a complete cluster.</li>
 <li><strong>Bench confirmation:</strong> none.</li>
 <li><strong>v5 cost and flags:</strong> not measured by me.</li>
