@@ -1,0 +1,15 @@
+{
+ "clusters_by_step": {
+  "polx": 922
+ },
+ "allocation": {
+  "polx": 300
+ },
+ "max_reps": 300,
+ "selected_polx": 300,
+ "representatives_total": 922,
+ "representatives_selected": 300,
+ "clusters": 922,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

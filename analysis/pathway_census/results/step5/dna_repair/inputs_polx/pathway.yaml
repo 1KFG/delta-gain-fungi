@@ -1,0 +1,75 @@
+id: polx
+verified: false
+routes: []
+steps:
+- id: polx
+  name: 'DNA polymerase IV, family X (Pol4) [S. cerevisiae: POL4; S. pombe: pol4]'
+  ec: 2.7.7.7
+  refs:
+  - accession: P25615
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: POL4
+    pmid: '8265341'
+    verified: false
+    uniprot_checked: true
+  - accession: Q09693
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pol4
+    pmid: '16120966'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P06746
+    species: Homo sapiens
+    gene_name: POLB
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9NP87
+    species: Homo sapiens
+    gene_name: POLM
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P04053
+    species: Homo sapiens
+    gene_name: DNTT
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53632
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PAP2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF14716
+  - PF14791
+  - PF14792
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): The owner asked about the absence of Pol beta in yeast: 0 reviewed fungal
+    entries have the protein name ''DNA polymerase beta'' (MEASURED, discover.py).
+    That is not evidence of absence from fungal genomes; the census with POLB as a
+    named leaf is the test. UniProt function text of P25615 (POL4, Saccharomyces cerevisiae),
+    quoted: "Repair polymerase. Involved in gap-filling in DNA non-homologous end
+    joining (NHEJ) required for double-strand break repair. Seems to conduct DNA synthesis
+    in a stepwise distributive fashion rather than in a processive fashion as for
+    other DNA polymerases. ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P25615 POL4 (Saccharomyces cerevisiae) level A; Q09693 pol4 (Schizosaccharomyces
+    pombe) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF14716, PF14791, PF14792; per reference: P25615 PF14716,PF14791,PF14792 (582
+    aa); Q09693 PF10391,PF14716,PF14791,PF14792 (506 aa). CUT (PROPOSED): N-terminal
+    BRCT domain and the Pol X polymerase core (several small Pfam domains). No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: Family X polymerases:
+    Pol beta, Pol lambda, Pol mu and TdT share the core. The human enzymes are named
+    leaves so that a fungal Pol beta-type gene is seen as such and is not called pol4.
+    CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: POL4 (Saccharomyces
+    cerevisiae); pol4 (Schizosaccharomyces pombe). A gene name is valid only with
+    its organism.'
