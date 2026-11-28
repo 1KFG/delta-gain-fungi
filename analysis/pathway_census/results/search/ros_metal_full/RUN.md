@@ -106,3 +106,14 @@ zinc (4) 131,196; 131,196; 23,038.
 manganese_nickel_cobalt (2) 44,769; 44,769; 21,376.
 metallothionein (2) 535; 535; 264.
 The per-step table is in the note `docs/superpowers/notes/2026-11-26-ros-metal-step4-results.md`.
+
+## Owner override of the sod_cuzn floor (2026-11-27; PROVISIONAL)
+
+- Owner decision: `sod_cuzn` `min_score` = 140. The rule value 242.7 (lowest leave-one-out score) stays in the column `rule_min_score`. Basis text: `owner override 2026-11-27 (floor decoy check; extra hits on sod2 tree)`. The rule table was not edited; new tables sit next to the old ones, which are kept as records.
+- New tables (MEASURED, sha256 in `results/step3/ros_metal/min_scores_sodfloor140.sha256`):
+  - `results/step3/ros_metal/min_scores.ros_metal.sodfloor140.PROVISIONAL.tsv` 62484b1609e1e50c... (old `min_scores.ros_metal.PROVISIONAL.tsv` 4540b645ebc2fff4...)
+  - `results/step3/antioxidant_ros/min_scores.combined.sodfloor140.PROVISIONAL.tsv` 94ff036120100ca6... (old 195389b32209936f...)
+  - `results/step3/ros_metal/ros.min_scores.sodfloor140.tsv` 94ff036120100ca6... (old 195389b32209936f...)
+  - The metal tables have no `sod_cuzn` row and are unchanged.
+- The `sod_cuzn` candidate set at 140 was built from the floor-100 search of the unchanged HMM (`results/step5/ros_metal/sod_floor_check/search/`, 12 chunks, all 23,376 genomes), not from a new search: `results/search/sod_cuzn_floor140/`. Rows: 24,174 at 100; **23,783 at 140**; 19,846 at 242.7. The 19,846 old rows are a subset of the new rows at 242.7, with identical scores (0 mismatches). Expected 19,846 + 2,867 = 22,713 (the three phyla of the SOD tree); the full set at 140 is 23,783 because 1,070 more rows score 140 to 242.7 in Ascomycota (566) and in other early-diverging phyla (504: Kickxellomycota 219, Mortierellomycota 109, Glomeromycota 75, Basidiobolomycota 72, Zoopagomycota 11, Blastocladiomycota 10, Monoblepharomycota 7, Aphelidiomycota 1). The 1,070 were placed on the `sod2_joint` tree in `sod2_floor_rest/`.
+- Other steps keep their floors; the full 64-step search table of 2026-11-26 is unchanged.
