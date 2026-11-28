@@ -1,0 +1,9 @@
+{
+ "rows_in_step": 66944,
+ "duplicate_rows_dropped": 0,
+ "genomes": 22926,
+ "domains_extracted": 66944,
+ "failures": 0,
+ "failures_by_cause": {},
+ "source": "search protein files (manifest)"
+}

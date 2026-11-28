@@ -1,0 +1,131 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+A2R3T0	mco_abr1	1	F6107C2C_003450-T1	representative	0.0062	Aspergillus	Eurotiomycetes	8
+A2R3T0	mco_abr1	2	F3C7A9FA_011434-T1	representative	0.0326	Aspergillus	Eurotiomycetes	188
+A2R3T0	mco_abr1	3	F4672276_009006-T1	representative	0.5061	Aspergillus	Eurotiomycetes	22
+A2R3T0	mco_abr1	4	F76FAD96_007923-T1	representative	0.8435	Aspergillus	Eurotiomycetes	1
+A2R3T0	mco_abr1	5	F5821478_010298-T1	representative	0.8704	Aspergillus	Eurotiomycetes	6
+A2R3T0	mco_abr1	6	F1328CD0_001942-T1	representative	0.8854	Thermomyces	Eurotiomycetes	87
+A2R3T0	mco_abr1	7	FC6BB738_005955-T1	representative	0.8875	Aspergillus	Eurotiomycetes	3
+A2R3T0	mco_abr1	8	F3781AE9_004977-T1	representative	0.9455	Penicillium	Eurotiomycetes	212
+A2R3T0	mco_abr1	9	F1DD88B0_000127-T1	representative	0.9579	Aspergillus	Eurotiomycetes	139
+A2R3T0	mco_abr1	10	F336EB25_006894-T1	representative	0.9880	Penicillium	Eurotiomycetes	420
+E9R598	ferroxidase_fet3	1	FF2F3D3E_008110-T1	representative	0.0682	Aspergillus	Eurotiomycetes	1415
+E9R598	ferroxidase_fet3	2	F855ED7D_005319-T1	representative	0.4378	Diplodia	Dothideomycetes	81
+E9R598	ferroxidase_fet3	3	FD8E17CB_006140-T1	representative	0.5377	Phyllosticta	Dothideomycetes	53
+E9R598	ferroxidase_fet3	4	FAD40812_014961-T1	representative	0.5844	Pseudocercospora	Dothideomycetes	1
+E9R598	ferroxidase_fet3	5	F02F1A16_000070-T1	representative	0.6722	Cytospora	Sordariomycetes	23
+E9R598	ferroxidase_fet3	6	F55D623D_000297-T1	representative	0.7112	Coniella	Sordariomycetes	2
+E9R598	ferroxidase_fet3	7	FA94C438_000031-T1	representative	0.8292	Tricharina	Pezizomycetes	10
+E9R598	ferroxidase_fet3	8	FD4D4E23_004588-T1	representative	0.8484	Trichophaea	Pezizomycetes	2
+E9R598	ferroxidase_fet3	9	F393BADB_000937-T1	representative	0.8684	Patellaria	Dothideomycetes	2
+E9R598	ferroxidase_fet3	10	F81AE428_005273-T1	representative	0.8815	Pyrenula	Eurotiomycetes	5
+E9RBR0	laccase_abr2	1	F5EA1789_012059-T1	representative	0.4966	Aspergillus	Eurotiomycetes	1
+E9RBR0	laccase_abr2	2	F41CC00D_003297-T1	representative	0.6290	Talaromyces	Eurotiomycetes	4
+E9RBR0	laccase_abr2	3	F5E6814F_006002-T1	representative	0.6531	Aspergillus	Eurotiomycetes	137
+E9RBR0	laccase_abr2	4	F6EA8F79_001849-T1	representative	0.6675	Penicillium	Eurotiomycetes	1
+E9RBR0	laccase_abr2	5	F131F154_000554-T1	representative	1.2533	Paecilomyces	Eurotiomycetes	91
+E9RBR0	laccase_abr2	6	F6397CFF_007756-T1	representative	1.2940	Porpidia	Lecanoromycetes	1
+E9RBR0	laccase_abr2	7	FAE46C32_000372-T1	representative	1.3091	Porpidia	Lecanoromycetes	1
+E9RBR0	laccase_abr2	8	FBE0DD22_001225-T1	representative	1.3433	Cladonia	Lecanoromycetes	13
+E9RBR0	laccase_abr2	9	F2B9220E_000812-T1	representative	1.3954	Cladonia	Lecanoromycetes	10
+E9RBR0	laccase_abr2	10	FD1C370C_005483-T1	representative	1.4028	Cirrosporium	Xylobotryomycetes	1
+I1RMG9	ferroxidase_fet3	1	F425027C_007059-T1	representative	0.4489	Claviceps	Sordariomycetes	1035
+I1RMG9	ferroxidase_fet3	2	F80570FC_000550-T1	representative	0.6308	Hypoxylon	Sordariomycetes	248
+I1RMG9	ferroxidase_fet3	3	F4A33759_003835-T1	representative	0.6571	Thermocarpiscus	Sordariomycetes	121
+I1RMG9	ferroxidase_fet3	4	F24BF5E1_012024-T1	representative	0.7077	Apiospora	Sordariomycetes	24
+I1RMG9	ferroxidase_fet3	5	F1E40D87_010679-T1	representative	0.7374	Nectriaceae sp.	Sordariomycetes	1664
+I1RMG9	ferroxidase_fet3	6	FEBB829A_005744-T1	representative	0.7401	Verticillium	Sordariomycetes	15
+I1RMG9	ferroxidase_fet3	7	F728D440_009729-T1	representative	0.8273	Beauveria	Sordariomycetes	1
+I1RMG9	ferroxidase_fet3	8	FC4E1EF5_008153-T1	representative	0.8296	Drepanopeziza	Leotiomycetes	3
+I1RMG9	ferroxidase_fet3	9	F2E51F58_009802-T1	representative	0.8408	Ramulariopsis	Dothideomycetes	1
+I1RMG9	ferroxidase_fet3	10	F92E40FD_006851-T1	representative	0.8934	Cladorrhinum	Sordariomycetes	5
+J9VQZ4	laccase_diphenol	1	F6378112_004643-T1	representative	0.2992	Cryptococcus	Tremellomycetes	402
+J9VQZ4	laccase_diphenol	2	J9VY90	reference	0.2992			
+J9VQZ4	laccase_diphenol	3	Q55P57	reference	0.3323			
+J9VQZ4	laccase_diphenol	4	F4173319_000630-T1	representative	2.1460	Neolecta	Neolectomycetes	1
+J9VQZ4	laccase_diphenol	5	FA94C438_000031-T1	representative	2.2131	Tricharina	Pezizomycetes	10
+J9VQZ4	laccase_diphenol	6	FD4D4E23_004588-T1	representative	2.2323	Trichophaea	Pezizomycetes	2
+J9VQZ4	laccase_diphenol	7	FF2F3D3E_008110-T1	representative	2.2355	Aspergillus	Eurotiomycetes	1415
+J9VQZ4	laccase_diphenol	8	FAD40812_014961-T1	representative	2.2376	Pseudocercospora	Dothideomycetes	1
+J9VQZ4	laccase_diphenol	9	E9R598	reference	2.2380			
+J9VQZ4	laccase_diphenol	10	F393BADB_000937-T1	representative	2.2523	Patellaria	Dothideomycetes	2
+J9VY90	laccase_diphenol	1	F6378112_004643-T1	representative	0.0000	Cryptococcus	Tremellomycetes	402
+J9VY90	laccase_diphenol	2	Q55P57	reference	0.0922			
+J9VY90	laccase_diphenol	3	J9VQZ4	reference	0.2992			
+J9VY90	laccase_diphenol	4	F4173319_000630-T1	representative	2.1428	Neolecta	Neolectomycetes	1
+J9VY90	laccase_diphenol	5	FA94C438_000031-T1	representative	2.2099	Tricharina	Pezizomycetes	10
+J9VY90	laccase_diphenol	6	FD4D4E23_004588-T1	representative	2.2291	Trichophaea	Pezizomycetes	2
+J9VY90	laccase_diphenol	7	FF2F3D3E_008110-T1	representative	2.2324	Aspergillus	Eurotiomycetes	1415
+J9VY90	laccase_diphenol	8	FAD40812_014961-T1	representative	2.2344	Pseudocercospora	Dothideomycetes	1
+J9VY90	laccase_diphenol	9	E9R598	reference	2.2348			
+J9VY90	laccase_diphenol	10	F393BADB_000937-T1	representative	2.2491	Patellaria	Dothideomycetes	2
+P38993	ferroxidase_fet3	1	FCBBB43A_005453-T1	representative	0.0071	Saccharomyces	Saccharomycetes	6
+P38993	ferroxidase_fet3	2	FE303646_001146-T1	representative	0.4521	Nakaseomyces	Saccharomycetes	126
+P38993	ferroxidase_fet3	3	F27A28DE_010941-T1	representative	0.5376	Zygosaccharomyces	Saccharomycetes	1
+P38993	ferroxidase_fet3	4	FCCFF3FD_000584-T1	representative	0.5498	Oligophagozyma	Saccharomycetes	2
+P38993	ferroxidase_fet3	5	FADDBEF1_002392-T1	representative	0.6808	Wenyingozyma	Pichiomycetes	128
+P38993	ferroxidase_fet3	6	FAAA48E9_005593-T1	representative	0.7490	Liangdongia	Saccharomycetes	1
+P38993	ferroxidase_fet3	7	FB4659B6_003590-T1	representative	0.7551	Ruyongia	Saccharomycetes	3
+P38993	ferroxidase_fet3	8	F0780881_004982-T1	representative	0.7567	Wickerhamomyces	Saccharomycetes	91
+P38993	ferroxidase_fet3	9	FFD23175_000957-T1	representative	0.7763	Cephaloascus	Pichiomycetes	4
+P38993	ferroxidase_fet3	10	F6A8E376_002575-T1	representative	0.7766	Hyphopichia	Pichiomycetes	199
+P43561	ferroxidase_fet3	1	FCB7C4F8_002802-T1	representative	0.5607	Kazachstania	Saccharomycetes	4
+P43561	ferroxidase_fet3	2	F63F63BA_001564-T1	representative	0.6366	Monosporozyma	Saccharomycetes	45
+P43561	ferroxidase_fet3	3	F591856B_004250-T1	representative	0.6741	Jamesozyma	Saccharomycetes	3
+P43561	ferroxidase_fet3	4	F220D13E_001042-T1	representative	0.6778	Liangdongia	Saccharomycetes	6
+P43561	ferroxidase_fet3	5	F4E981EC_002022-T1	representative	1.1782	Saccharomycopsis	Saccharomycetes	4
+P43561	ferroxidase_fet3	6	F7DBE30C_000586-T1	representative	1.1799	Yamadazyma	Pichiomycetes	57
+P43561	ferroxidase_fet3	7	FEA429B6_002751-T1	representative	1.2338	Candida	Pichiomycetes	1
+P43561	ferroxidase_fet3	8	FC95684A_001365-T1	representative	1.2422	Babjeviella	Pichiomycetes	2
+P43561	ferroxidase_fet3	9	F821EE0D_005016-T1	representative	1.2424	Nakazawaea	Pichiomycetes	1
+P43561	ferroxidase_fet3	10	FA4A8713_001071-T1	representative	1.2561	Candidozyma	Pichiomycetes	1
+P78591	ferroxidase_fet3	1	F6A8E376_002575-T1	representative	0.4205	Hyphopichia	Pichiomycetes	199
+P78591	ferroxidase_fet3	2	FA47ACEC_004087-T1	representative	0.4614	Millerozyma	Pichiomycetes	10
+P78591	ferroxidase_fet3	3	FFD23175_000957-T1	representative	0.5872	Cephaloascus	Pichiomycetes	4
+P78591	ferroxidase_fet3	4	FADDBEF1_002392-T1	representative	0.7167	Wenyingozyma	Pichiomycetes	128
+P78591	ferroxidase_fet3	5	FC95684A_001365-T1	representative	0.7348	Babjeviella	Pichiomycetes	2
+P78591	ferroxidase_fet3	6	F287960C_001452-T1	representative	0.7851	Candida	Pichiomycetes	2
+P78591	ferroxidase_fet3	7	F9B8AE0B_002818-T1	representative	0.8404	Ambrosiozyma	Pichiomycetes	10
+P78591	ferroxidase_fet3	8	F011C435_000691-T1	representative	0.8743	Ambrosiozyma	Pichiomycetes	7
+P78591	ferroxidase_fet3	9	P38993	reference	0.8784			
+P78591	ferroxidase_fet3	10	FCBBB43A_005453-T1	representative	0.8855	Saccharomyces	Saccharomycetes	6
+Q09920	ferroxidase_fet3	1	F3B4A0F0_002209-T1	representative	1.0412	Novakomyces	Novakomycetes	1
+Q09920	ferroxidase_fet3	2	F4173319_000630-T1	representative	1.1982	Neolecta	Neolectomycetes	1
+Q09920	ferroxidase_fet3	3	FA94C438_000031-T1	representative	1.5781	Tricharina	Pezizomycetes	10
+Q09920	ferroxidase_fet3	4	FD4D4E23_004588-T1	representative	1.5972	Trichophaea	Pezizomycetes	2
+Q09920	ferroxidase_fet3	5	FF2F3D3E_008110-T1	representative	1.6005	Aspergillus	Eurotiomycetes	1415
+Q09920	ferroxidase_fet3	6	FAD40812_014961-T1	representative	1.6026	Pseudocercospora	Dothideomycetes	1
+Q09920	ferroxidase_fet3	7	E9R598	reference	1.6029			
+Q09920	ferroxidase_fet3	8	FAFA5985_007860-T1	representative	1.6122	Calcarisporiella	Calcarisporiellomycetes	1
+Q09920	ferroxidase_fet3	9	F393BADB_000937-T1	representative	1.6172	Patellaria	Dothideomycetes	2
+Q09920	ferroxidase_fet3	10	F81AE428_005273-T1	representative	1.6303	Pyrenula	Eurotiomycetes	5
+Q4PIF8	ferroxidase_fet3	1	F6F9F3CD_000230-T1	representative	0.7045	Acaromyces	Exobasidiomycetes	1
+Q4PIF8	ferroxidase_fet3	2	FDC7E164_003655-T1	representative	0.8155	Pseudomicrostroma	Exobasidiomycetes	2
+Q4PIF8	ferroxidase_fet3	3	FF2A7A5E_003416-T1	representative	1.0176	Piskurozyma	Tremellomycetes	1
+Q4PIF8	ferroxidase_fet3	4	F22EEA5C_006489-T1	representative	1.0297	Cryptotrichosporon	Tremellomycetes	4
+Q4PIF8	ferroxidase_fet3	5	F053B7B5_000637-T1	representative	1.0709	Malassezia	Malasseziomycetes	1
+Q4PIF8	ferroxidase_fet3	6	FEA489D0_001308-T1	representative	1.0771	Glaciozyma	Microbotryomycetes	6
+Q4PIF8	ferroxidase_fet3	7	FD54F7E9_000718-T1	representative	1.0890	Holtermanniella	Tremellomycetes	5
+Q4PIF8	ferroxidase_fet3	8	FB9887C1_000649-T1	representative	1.0993	Vanrija	Tremellomycetes	8
+Q4PIF8	ferroxidase_fet3	9	FFC159DB_007976-T1	representative	1.1095	Irpex	Agaricomycetes	21
+Q4PIF8	ferroxidase_fet3	10	F878B385_011290-T1	representative	1.1311	Agaricus	Agaricomycetes	21
+Q4WZB4	mco_abr1	1	F06AA5DD_005564-T1	representative	0.1049	Aspergillus	Eurotiomycetes	470
+Q4WZB4	mco_abr1	2	F5EA1789_012060-T1	representative	0.5537	Aspergillus	Eurotiomycetes	1
+Q4WZB4	mco_abr1	3	FAD8D547_006248-T1	representative	0.6270	Aspergillus	Eurotiomycetes	1
+Q4WZB4	mco_abr1	4	F26C8517_009511-T1	representative	0.6502	Aspergillus	Eurotiomycetes	1
+Q4WZB4	mco_abr1	5	F1DD88B0_000127-T1	representative	0.6714	Aspergillus	Eurotiomycetes	139
+Q4WZB4	mco_abr1	6	F5B78CB2_006985-T1	representative	0.7076	Aspergillus	Eurotiomycetes	2
+Q4WZB4	mco_abr1	7	F3781AE9_004977-T1	representative	0.7240	Penicillium	Eurotiomycetes	212
+Q4WZB4	mco_abr1	8	F336EB25_006894-T1	representative	0.7665	Penicillium	Eurotiomycetes	420
+Q4WZB4	mco_abr1	9	F3D18616_007825-T1	representative	0.7754	Penicillium	Eurotiomycetes	25
+Q4WZB4	mco_abr1	10	F1328CD0_001942-T1	representative	0.8473	Thermomyces	Eurotiomycetes	87
+Q55P57	laccase_diphenol	1	F6378112_004643-T1	representative	0.0922	Cryptococcus	Tremellomycetes	402
+Q55P57	laccase_diphenol	2	J9VY90	reference	0.0922			
+Q55P57	laccase_diphenol	3	J9VQZ4	reference	0.3323			
+Q55P57	laccase_diphenol	4	F4173319_000630-T1	representative	2.1759	Neolecta	Neolectomycetes	1
+Q55P57	laccase_diphenol	5	FA94C438_000031-T1	representative	2.2430	Tricharina	Pezizomycetes	10
+Q55P57	laccase_diphenol	6	FD4D4E23_004588-T1	representative	2.2622	Trichophaea	Pezizomycetes	2
+Q55P57	laccase_diphenol	7	FF2F3D3E_008110-T1	representative	2.2655	Aspergillus	Eurotiomycetes	1415
+Q55P57	laccase_diphenol	8	FAD40812_014961-T1	representative	2.2675	Pseudocercospora	Dothideomycetes	1
+Q55P57	laccase_diphenol	9	E9R598	reference	2.2679			
+Q55P57	laccase_diphenol	10	F393BADB_000937-T1	representative	2.2822	Patellaria	Dothideomycetes	2

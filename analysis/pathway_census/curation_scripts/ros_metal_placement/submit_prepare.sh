@@ -5,7 +5,7 @@
 # The extraction output (domains.faa) is reused when present (PC_SKIP_EXTRACT=1).
 T=$1; J=$2; ID=$3; MAXR=$4; REFSTEPS=$5; STEPDEC=$6; CPUS=${7:-8}; DEP=${8:-}
 PWD_ROOT_SBATCH=$PWD/slurm/step5_prepare_joint.sbatch
-R=$PWD/results/step5/ros_metal; I=$R/inputs_$T; O=$R/$J
+R=$PWD/results/step5/ros_metal; I=$R/inputs_$T; O=$R/${OUTNAME:-$J}
 export PC_ROOT=$PWD PC_PATHWAY=${PC_PATHWAY:-antioxidant_ros} PC_STEP=$J PC_CAND_DIR=$PWD/results/search/${J}_union PC_OUT=$O \
   PC_REFS_ALL=$I/refs_all.faa PC_REFS_STEPS="$REFSTEPS" PC_DECOYS_FA=$I/decoys_all.faa PC_STEP_DECOYS="$STEPDEC" \
   PC_MEMBERS_FA=$I/named_members.faa \
