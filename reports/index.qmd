@@ -103,6 +103,17 @@ run was done by other sessions; this page counts its tables and gives no run cos
 
 Source: [`analysis/bgc_subset/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REPORT.md)
 
+### [Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot](antismash_regions/index.html)
+
+A descriptive companion to the antiSMASH page. 327,432 of 840,295 regions (39.0 %) lie on a contig
+edge, from 17 to 27 % in some classes to over 80 % in several early-diverging phyla; dropping them
+halves the Ascomycota median regions per genome. Of the 596,180 regions with no MIBiG hit,
+84.1 % have a single core gene; the page breaks them down by taxon, product type, size and spread
+across species, and lists a subset of 63,566 that are off an edge and have two or more core genes.
+**"Unannotated" does not mean novel**, and the uniqueness measure is coarse (2,185 signatures).
+
+Source: [`analysis/bgc_subset/REGION_SUMMARIES.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md)
+
 ## Not published here
 
 Work that is in the repository but has no page here:
