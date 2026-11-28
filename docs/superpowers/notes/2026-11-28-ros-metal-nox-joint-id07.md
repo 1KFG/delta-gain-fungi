@@ -77,7 +77,7 @@ Ferric reductase hits by placement (`joint_report/hit_pattern_vs_target.tsv`, 22
 
 ## 6. Not done here
 
-- No support-value review beyond the FBP and TBE trees (`bootstrap_nni/support_bootstrap_nni.raxml.supportFBP`, `.supportTBE`).
+- No support-value review beyond the FBP and TBE trees (`support_bootstrap_nni.raxml.supportFBP`, `.supportTBE`).
 - No gap fraction measured for the trimmed alignment (not read from the log).
 - No second identity (for example 0.9) and no larger cap for `ferric_reductase`.
 - The 0.5 tree files were not changed.

@@ -2,9 +2,9 @@ step	tree	target_leaves	tree_leaves	target_fraction	boot_trees_with_target	exclu
 sod_cuzn	sod2_joint	23	315	0.073	0.92	1.000	0.74	target			carried forward
 sod_cu_only	sod2_joint	140	315	0.444	0.84	1.000	0.99	target			carried forward
 ccs1	sod2_joint	143	315	0.454	0.98	1.000	0.99	target			carried forward
-nox_a	nox2_joint	10	326	0.031	1.00	1.000	1.00	target			carried forward (rebuilt, fixed extraction)
-nox_b	nox2_joint	9	326	0.028	1.00	0.728	0.90	target			carried forward (rebuilt, fixed extraction)
-ferric_reductase	nox2_joint		326		0.14	0.989		family present		no target in best tree; target in 14% of bootstrap trees (<80%)	carried forward (rebuilt, fixed extraction)
+nox_a	nox2_joint	10	326	0.031	1.00	1.000	1.00	target			RECORD ONLY (0.5 identity tree, replaced by nox07_joint)
+nox_b	nox2_joint	9	326	0.028	1.00	0.728	0.90	target			RECORD ONLY (0.5 identity tree, replaced by nox07_joint)
+ferric_reductase	nox2_joint		326		0.14	0.989		family present		no target in best tree; target in 14% of bootstrap trees (<80%)	RECORD ONLY (0.5 identity tree, replaced by nox07_joint)
 cu_atpase_p1b	p1b2_joint	304	305	0.997	1.00	0.976	1.00	family present		target 99.7% of leaves (>90%)	carried forward (rebuilt, fixed extraction)
 pca1_cd_atpase	p1b2_joint	106	305	0.348	1.00	0.949	0.99	target			carried forward (rebuilt, fixed extraction)
 nrps_ferrichrome_type	nrps2_joint		160		0.15	1.000		family present		no target in best tree; target in 15% of bootstrap trees (<80%)	carried forward (rebuilt, fixed extraction)
@@ -32,3 +32,6 @@ laccase_abr2	mco_joint_0.5_record	6	197	0.030	1.00	1.000	1.00	target			RECORD ON
 mco_abr1	mco_joint_0.5_record	7	197	0.036	1.00	0.865	0.75	target			RECORD ONLY (old extraction, replaced by the rebuilt tree)
 laccase_diphenol	mco_joint_0.5_record	4	197	0.020	1.00	1.000	1.00	target			RECORD ONLY (old extraction, replaced by the rebuilt tree)
 ferroxidase_fet3	mco07_joint		330		0.27	0.992		family present		no target in best tree; target in 27% of NNI bootstrap trees (<80%)	RECORD ONLY (old extraction, replaced by the rebuilt tree)
+nox_a	nox07_joint	14	326	0.043	1.00	1.000	0.93	target			carried forward (rebuilt, fixed extraction, 0.7)
+nox_b	nox07_joint	12	326	0.037	1.00	0.728	1.00	target			carried forward (rebuilt, fixed extraction, 0.7)
+ferric_reductase	nox07_joint		326		0.16	0.989		family present		no target in best tree; target in 16% of bootstrap trees (<80%)	carried forward (rebuilt, fixed extraction, 0.7)
