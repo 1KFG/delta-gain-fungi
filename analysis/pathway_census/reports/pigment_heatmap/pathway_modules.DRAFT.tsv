@@ -1,0 +1,37 @@
+# DRAFT for owner edit (2026-11-28). Written by Claude from the routes and notes in pathways/*.yaml. NOT owner-approved. Not a biological claim.
+# Edit module, module_order and step_order freely. The heatmap script reads this file; a step not listed is drawn after the listed steps under module "(unassigned)".
+step	pathway	module	module_order	step_order	rationale	source
+thn_synthase	melanin_dhn	DHN: polyketide synthase	1	1	First committed step. Three PKS types start the three yaml routes; they are alternatives, not a chain.	pathways/melanin_dhn.yaml routes pks_thn, pks_hexaketide, pks_heptaketide
+hexaketide_pks	melanin_dhn	DHN: polyketide synthase	1	2	Alternative first step (Exophiala WdPKS1 type); releases 2-acetyl-T4HN.	pathways/melanin_dhn.yaml route pks_hexaketide
+heptaketide_pks	melanin_dhn	DHN: polyketide synthase	1	3	Alternative first step (Aspergillus Alb1 type); releases the naphthopyrone YWA1.	pathways/melanin_dhn.yaml route pks_heptaketide
+ayg1	melanin_dhn	DHN: chain shortening	2	1	Needed after the hexaketide and heptaketide PKS, not after THN synthase. Own module so a gap here is not read as a gap in the core.	pathways/melanin_dhn.yaml routes (b) and (c); no ayg1 in route (a)
+t4hn_reductase	melanin_dhn	DHN: reduction and dehydration core	3	1	T4HN to scytalone. In all three routes.	pathways/melanin_dhn.yaml step_ids of all PKS routes
+scytalone_dehydratase	melanin_dhn	DHN: reduction and dehydration core	3	2	Used twice in the route (scytalone to T3HN, vermelone to DHN); one step column.	pathways/melanin_dhn.yaml step_ids list scytalone_dehydratase twice
+t3hn_reductase	melanin_dhn	DHN: reduction and dehydration core	3	3	T3HN to vermelone. In all three routes.	pathways/melanin_dhn.yaml step_ids of all PKS routes
+laccase_abr2	melanin_dhn	DHN: polymerisation oxidases	4	1	Two oxidase families with colour-phenotype evidence only; order not settled; not a chain.	pathways/melanin_dhn.yaml route polymerisation
+mco_abr1	melanin_dhn	DHN: polymerisation oxidases	4	2	As above (Abr1 link held at tier T3).	pathways/melanin_dhn.yaml route polymerisation
+tyrosinase	melanin_ldopa	L-DOPA: phenol oxidase	5	1	Oxidises L-tyrosine and L-DOPA to L-dopaquinone. Route tyrosinase_dopa.	pathways/melanin_ldopa.yaml route tyrosinase_dopa
+laccase_diphenol	melanin_ldopa	L-DOPA: phenol oxidase	5	2	Cryptococcus-type laccase; substrate comes from outside the fungus. Same module as tyrosinase because both oxidise phenols to quinones for L-DOPA-type melanin; owner may split it.	pathways/melanin_ldopa.yaml route laccase_exogenous
+aspulvinone_e_synthase	melanin_ldopa	L-DOPA: Asp-melanin	6	1	Asp-melanin route, step 1 (A. terreus melA).	pathways/melanin_ldopa.yaml route asp_melanin
+asp_melanin_tyrosinase	melanin_ldopa	L-DOPA: Asp-melanin	6	2	Asp-melanin route, step 2 (tyrP, acts on aspulvinone E).	pathways/melanin_ldopa.yaml route asp_melanin
+hppd	melanin_ldopa	L-DOPA: tyrosine degradation (family present)	7	1	Pyomelanin route; owner decision 6: family present, not a placed step.	pathways/melanin_ldopa.yaml routes pyomelanin, tyrosine_degradation
+hmga	melanin_ldopa	L-DOPA: tyrosine degradation (family present)	7	2	Removes homogentisic acid; yaml declares it so that hmgA counts against pyomelanin; treated as family present (decision 2026-11-24).	pathways/melanin_ldopa.yaml route tyrosine_degradation
+ddgs	mycosporine	Mycosporine: core scaffold	8	1	Sedoheptulose 7-phosphate cyclase; first step of all three routes.	pathways/mycosporine.yaml routes (all begin ddgs, omt)
+omt	mycosporine	Mycosporine: core scaffold	8	2	O-methyltransferase; second step of all routes.	pathways/mycosporine.yaml routes
+atp_grasp_ligase	mycosporine	Mycosporine: side-chain ligation	9	1	Adds glutaminol; glutaminol routes. Search-hit step only (no placement).	pathways/mycosporine.yaml route mycosporine_glutaminol
+mg_glucosyltransferase	mycosporine	Mycosporine: side-chain ligation	9	2	Gene not identified (tier T4, no refs). Not searched. Listed so the module is complete.	pathways/mycosporine.yaml route mycosporine_glutaminol_glucoside
+glutamicol_formation	mycosporine	Mycosporine: side-chain ligation	9	3	Enzyme not identified (tier T4). Not searched.	pathways/mycosporine.yaml route mycosporine_glutamicol
+ggpp_synthase	carotenoid	Carotenoid: precursor	10	1	GGPP serves all terpenoid metabolism, so it is not carotenoid-specific; the presence heatmap script leaves it out of the 3-core count.	pathways/carotenoid.yaml route core; reports/carotenoid/figures/bin/fig_presence_heatmap.py CORE_STEPS
+phytoene_synthase	carotenoid	Carotenoid: core C40 route	11	1	Shared by all routes. Fused with lycopene_cyclase in most fungi (one protein), so the two columns are not independent.	pathways/carotenoid.yaml route core; carotenoid REPORT gain/loss run note
+phytoene_desaturase	carotenoid	Carotenoid: core C40 route	11	2	Shared by all routes.	pathways/carotenoid.yaml route core
+lycopene_cyclase	carotenoid	Carotenoid: core C40 route	11	3	Shared by all routes; N-terminal domain of the al-2 type protein.	pathways/carotenoid.yaml route core
+carx	carotenoid	Carotenoid: cleavage to retinal	12	1	Beta-carotene to retinal (route retinal).	pathways/carotenoid.yaml route retinal
+cart	carotenoid	Carotenoid: neurosporaxanthin	13	1	Torulene cleavage (route neurosporaxanthin).	pathways/carotenoid.yaml route neurosporaxanthin
+ylo1	carotenoid	Carotenoid: neurosporaxanthin	13	2	Apo-carotenal dehydrogenase (route neurosporaxanthin).	pathways/carotenoid.yaml route neurosporaxanthin
+crtr	carotenoid	Carotenoid: astaxanthin	14	1	P450 reductase, first ketolation (route astaxanthin).	pathways/carotenoid.yaml route astaxanthin
+astaxanthin_synthase	carotenoid	Carotenoid: astaxanthin	14	2	P450 (route astaxanthin).	pathways/carotenoid.yaml route astaxanthin
+cars	carotenoid	Carotenoid: trisporoid (mating)	15	1	Phycomyces CarS then AcaA; alternative tsp3.	pathways/carotenoid.yaml route trisporoid
+acaa	carotenoid	Carotenoid: trisporoid (mating)	15	2	Follows cars.	pathways/carotenoid.yaml route trisporoid
+tsp3	carotenoid	Carotenoid: trisporoid (mating)	15	3	Alternative of cars, not a successor of acaa.	pathways/carotenoid.yaml route trisporoid_tsp3
+tsp2	carotenoid	Carotenoid: trisporoid dehydrogenases	16	1	Not a chain (route trisporoid_late).	pathways/carotenoid.yaml route trisporoid_late
+tdh	carotenoid	Carotenoid: trisporoid dehydrogenases	16	2	Not a chain (route trisporoid_late).	pathways/carotenoid.yaml route trisporoid_late
