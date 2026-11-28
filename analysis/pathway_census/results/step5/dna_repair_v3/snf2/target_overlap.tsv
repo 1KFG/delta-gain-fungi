@@ -1,0 +1,11 @@
+step_a	step_b	size_a	size_b	shared_leaves
+csb	rad16_ggr	32	140	0
+csb	rad5	32	149	0
+csb	rad54	32	15	0
+csb	rdh54	32	122	0
+rad16_ggr	rad5	140	149	0
+rad16_ggr	rad54	140	15	0
+rad16_ggr	rdh54	140	122	0
+rad5	rad54	149	15	0
+rad5	rdh54	149	122	0
+rad54	rdh54	15	122	0

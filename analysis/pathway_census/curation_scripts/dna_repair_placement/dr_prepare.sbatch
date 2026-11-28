@@ -11,7 +11,7 @@
 set -euo pipefail
 : "${PC_ROOT:?}" "${PC_TREE:?}" "${PC_CAP:?}"
 T=$PC_TREE; PY=/usr/bin/python3.12
-OUT=$PC_ROOT/results/step5/dna_repair/$T; I=$PC_ROOT/results/step5/dna_repair/inputs_$T
+OUT=$PC_ROOT/results/step5/${DR_RESDIR:-dna_repair}/$T; I=$PC_ROOT/results/step5/dna_repair/inputs_$T
 SC=$PC_ROOT/results/search/dr_$T/pks_scores.tsv
 CPUS=${SLURM_CPUS_PER_TASK:-4}
 export PATH="$HOME/.pixi/bin:$PATH"

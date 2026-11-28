@@ -1,0 +1,19 @@
+{
+ "steps": [
+  "csb",
+  "rad16_ggr",
+  "rad5",
+  "rad54",
+  "rdh54"
+ ],
+ "steps_with_clade": [
+  "csb",
+  "rad16_ggr",
+  "rad5",
+  "rad54",
+  "rdh54"
+ ],
+ "proteins_target_for_more_than_one_step": 0,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

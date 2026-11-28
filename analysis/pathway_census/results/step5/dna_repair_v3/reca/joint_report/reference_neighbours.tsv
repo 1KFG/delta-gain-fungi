@@ -1,0 +1,111 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+O14129	rad55	1	F665ECE5_008570-T1	representative	1.2073	Pyrenula	Eurotiomycetes	1
+O14129	rad55	2	F2AAA608_007164-T1	representative	1.8782	Morchella	Pezizomycetes	38
+O14129	rad55	3	FCE40C36_013337-T1	representative	1.9528	Phymatotrichopsis	Pezizomycetes	4
+O14129	rad55	4	FCB676E6_003729-T1	representative	2.0608	Ophidiomyces	Eurotiomycetes	4
+O14129	rad55	5	FB78945D_001316-T1	representative	2.2511	Terfezia	Pezizomycetes	2
+O14129	rad55	6	F009D8E7_002241-T1	representative	2.3352	Neohortaea	Dothideomycetes	1
+O14129	rad55	7	FCD5D898_004860-T1	representative	2.4228	Xylographa	Lecanoromycetes	2
+O14129	rad55	8	F4A8841F_000217-T1	representative	2.4618	Phaeococcomyces	Arthoniomycetes	1
+O14129	rad55	9	FDEA6464_001442-T1	representative	2.5511	Thelotrema	Lecanoromycetes	7
+O14129	rad55	10	FCE8A7C3_000013-T1	representative	2.5766	Penicillium	Eurotiomycetes	5
+O42634	dmc1	1	F23FEA93_008292-T1	representative	0.5174	Bryoria	Lecanoromycetes	1
+O42634	dmc1	2	F478870C_001966-T1	representative	0.5285	Parmelia	Lecanoromycetes	4979
+O42634	dmc1	3	P25453	reference	0.5462			
+O42634	dmc1	4	FD5CCD54_007089-T1	representative	0.5693	Pichia	Pichiomycetes	3751
+O42634	dmc1	5	FE13C428_000599-T1	representative	0.6014	Mycena	Agaricomycetes	2170
+O42634	dmc1	6	FA016F9F_006273-T1	representative	0.8431	Rachicladosporium	Dothideomycetes	9
+O42634	dmc1	7	P25454	reference	0.9576			
+O42634	dmc1	8	P36601	reference	0.9599			
+O42634	dmc1	9	P78579	reference	1.0413			
+O42634	dmc1	10	Q1K929	reference	1.1000			
+P25301	rad57	1	FA1C393D_000223-T1	representative	0.0000	Saccharomyces	Saccharomycetes	3
+P25301	rad57	2	F4CE38C7_002167-T1	representative	0.0130	Saccharomyces	Saccharomycetes	1
+P25301	rad57	3	FC4F48FF_000847-T1	representative	0.0146	Saccharomyces	Saccharomycetes	2
+P25301	rad57	4	F009C6B0_001083-T1	representative	0.0880	Saccharomyces	Saccharomycetes	1
+P25301	rad57	5	FA7E3540_000258-T1	representative	0.1010	Saccharomyces	Saccharomycetes	10
+P25301	rad57	6	F6F8C65A_001782-T1	representative	0.1037	Saccharomyces	Saccharomycetes	3
+P25301	rad57	7	F0CFFC64_005265-T1	representative	0.1105	Saccharomyces	Saccharomycetes	1
+P25301	rad57	8	F620E934_000164-T1	representative	0.1397	Saccharomyces	Saccharomycetes	1
+P25301	rad57	9	F5947F14_010346-T1	representative	0.1557	Saccharomyces	Saccharomycetes	2
+P25301	rad57	10	FCB7C4F8_000247-T1	representative	0.5250	Kazachstania	Saccharomycetes	2184
+P25453	dmc1	1	FD5CCD54_007089-T1	representative	0.3553	Pichia	Pichiomycetes	3751
+P25453	dmc1	2	O42634	reference	0.5462			
+P25453	dmc1	3	F23FEA93_008292-T1	representative	0.6165	Bryoria	Lecanoromycetes	1
+P25453	dmc1	4	F478870C_001966-T1	representative	0.6276	Parmelia	Lecanoromycetes	4979
+P25453	dmc1	5	FE13C428_000599-T1	representative	0.7005	Mycena	Agaricomycetes	2170
+P25453	dmc1	6	FA016F9F_006273-T1	representative	0.9422	Rachicladosporium	Dothideomycetes	9
+P25453	dmc1	7	P25454	reference	0.9595			
+P25453	dmc1	8	P36601	reference	0.9617			
+P25453	dmc1	9	P78579	reference	1.0431			
+P25453	dmc1	10	Q1K929	reference	1.1018			
+P25454	rad51	1	P36601	reference	0.3328			
+P25454	rad51	2	P78579	reference	0.4142			
+P25454	rad51	3	Q1K929	reference	0.4730			
+P25454	rad51	4	Q99133	reference	0.4738			
+P25454	rad51	5	F43056C2_000378-T1	representative	0.5547	Pyricularia	Sordariomycetes	20065
+P25454	rad51	6	O42634	reference	0.9576			
+P25454	rad51	7	P25453	reference	0.9595			
+P25454	rad51	8	FD5CCD54_007089-T1	representative	0.9825	Pichia	Pichiomycetes	3751
+P25454	rad51	9	F23FEA93_008292-T1	representative	1.0279	Bryoria	Lecanoromycetes	1
+P25454	rad51	10	F478870C_001966-T1	representative	1.0390	Parmelia	Lecanoromycetes	4979
+P36601	rad51	1	P78579	reference	0.2459			
+P36601	rad51	2	Q1K929	reference	0.3047			
+P36601	rad51	3	Q99133	reference	0.3055			
+P36601	rad51	4	P25454	reference	0.3328			
+P36601	rad51	5	F43056C2_000378-T1	representative	0.3864	Pyricularia	Sordariomycetes	20065
+P36601	rad51	6	O42634	reference	0.9599			
+P36601	rad51	7	P25453	reference	0.9617			
+P36601	rad51	8	FD5CCD54_007089-T1	representative	0.9847	Pichia	Pichiomycetes	3751
+P36601	rad51	9	F23FEA93_008292-T1	representative	1.0302	Bryoria	Lecanoromycetes	1
+P36601	rad51	10	F478870C_001966-T1	representative	1.0412	Parmelia	Lecanoromycetes	4979
+P38953	rad55	1	FE31C64C_000925-T1	representative	0.0000	Saccharomyces	Saccharomycetes	5
+P38953	rad55	2	FA7E3540_001795-T1	representative	0.1057	Saccharomyces	Saccharomycetes	3
+P38953	rad55	3	FCDCE9C2_004297-T1	representative	0.1876	Saccharomyces	Saccharomycetes	1
+P38953	rad55	4	F620E934_001162-T1	representative	0.2332	Saccharomyces	Saccharomycetes	1
+P38953	rad55	5	FD723F1E_002529-T1	representative	0.9408	Henningerozyma	Saccharomycetes	2
+P38953	rad55	6	F0D68637_003676-T1	representative	0.9794	Cylindricascospora	Saccharomycetes	2
+P38953	rad55	7	F531291F_000944-T1	representative	1.2318	Maudiozyma	Saccharomycetes	1
+P38953	rad55	8	F33100FF_001422-T1	representative	1.4382	Nakaseomyces	Saccharomycetes	1
+P38953	rad55	9	F5C53A39_003289-T1	representative	1.4758	Nakaseomyces	Saccharomycetes	1
+P38953	rad55	10	F4EF0EB8_003168-T1	representative	1.4817	Maudiozyma	Saccharomycetes	1
+P78579	rad51	1	Q1K929	reference	0.1068			
+P78579	rad51	2	F43056C2_000378-T1	representative	0.1885	Pyricularia	Sordariomycetes	20065
+P78579	rad51	3	P36601	reference	0.2459			
+P78579	rad51	4	Q99133	reference	0.3068			
+P78579	rad51	5	P25454	reference	0.4142			
+P78579	rad51	6	O42634	reference	1.0413			
+P78579	rad51	7	P25453	reference	1.0431			
+P78579	rad51	8	FD5CCD54_007089-T1	representative	1.0661	Pichia	Pichiomycetes	3751
+P78579	rad51	9	F23FEA93_008292-T1	representative	1.1115	Bryoria	Lecanoromycetes	1
+P78579	rad51	10	F478870C_001966-T1	representative	1.1226	Parmelia	Lecanoromycetes	4979
+Q1K929	rad51	1	P78579	reference	0.1068			
+Q1K929	rad51	2	F43056C2_000378-T1	representative	0.1143	Pyricularia	Sordariomycetes	20065
+Q1K929	rad51	3	P36601	reference	0.3047			
+Q1K929	rad51	4	Q99133	reference	0.3656			
+Q1K929	rad51	5	P25454	reference	0.4730			
+Q1K929	rad51	6	O42634	reference	1.1000			
+Q1K929	rad51	7	P25453	reference	1.1018			
+Q1K929	rad51	8	FD5CCD54_007089-T1	representative	1.1249	Pichia	Pichiomycetes	3751
+Q1K929	rad51	9	F23FEA93_008292-T1	representative	1.1703	Bryoria	Lecanoromycetes	1
+Q1K929	rad51	10	F478870C_001966-T1	representative	1.1813	Parmelia	Lecanoromycetes	4979
+Q99133	rad51	1	P36601	reference	0.3055			
+Q99133	rad51	2	P78579	reference	0.3068			
+Q99133	rad51	3	Q1K929	reference	0.3656			
+Q99133	rad51	4	F43056C2_000378-T1	representative	0.4473	Pyricularia	Sordariomycetes	20065
+Q99133	rad51	5	P25454	reference	0.4738			
+Q99133	rad51	6	O42634	reference	1.1009			
+Q99133	rad51	7	P25453	reference	1.1027			
+Q99133	rad51	8	FD5CCD54_007089-T1	representative	1.1257	Pichia	Pichiomycetes	3751
+Q99133	rad51	9	F23FEA93_008292-T1	representative	1.1711	Bryoria	Lecanoromycetes	1
+Q99133	rad51	10	F478870C_001966-T1	representative	1.1822	Parmelia	Lecanoromycetes	4979
+Q9UUL2	rad57	1	F4F3D201_001435-T1	representative	0.0000	Schizosaccharomyces	Schizosaccharomycetes	67
+Q9UUL2	rad57	2	FE701F89_002110-T1	representative	1.1621	Taphrina	Taphrinomycetes	21
+Q9UUL2	rad57	3	F64935A0_002130-T1	representative	1.3818	Saitoella	Saitoellomycetes	2
+Q9UUL2	rad57	4	FE07740F_000892-T1	representative	1.3888	Pneumocystis	Pneumocystomycetes	9
+Q9UUL2	rad57	5	F4173319_001101-T1	representative	1.3899	Neolecta	Neolectomycetes	1
+Q9UUL2	rad57	6	FFD00E29_004166-T1	representative	1.5110	Morchella	Pezizomycetes	2
+Q9UUL2	rad57	7	FB78945D_003102-T1	representative	1.5233	Terfezia	Pezizomycetes	6
+Q9UUL2	rad57	8	FA317975_006932-T1	representative	1.6080	Hydnotrya	Pezizomycetes	1
+Q9UUL2	rad57	9	F86FBC68_008559-T1	representative	1.6132	Pseudoverpa	Pezizomycetes	118
+Q9UUL2	rad57	10	FE042A26_003369-T1	representative	1.6232	Babjevia	Lipomycetes	1

@@ -1,0 +1,18 @@
+{
+ "n_bootstrap_trees": 50,
+ "decoy_scope": "union",
+ "steps": {
+  "csa": {
+   "target_in_best_tree": true,
+   "trees_with_target": 30,
+   "fraction_with_target": 0.6,
+   "median_jaccard_with_best_target": 0.5461254612546126,
+   "n_exact_same_target": 0
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 50,
+  "in_best_tree": null
+ }
+}

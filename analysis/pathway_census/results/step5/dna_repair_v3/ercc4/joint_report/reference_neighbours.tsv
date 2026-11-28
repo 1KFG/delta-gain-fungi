@@ -1,0 +1,101 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+P06777	xpf	1	F136DA52_002355-T1	representative	0.0155	Saccharomyces	Saccharomycetes	7
+P06777	xpf	2	F8F02EF7_005728-T1	representative	0.0564	Saccharomyces	Saccharomycetes	1
+P06777	xpf	3	F134C6A4_004788-T1	representative	0.1550	Saccharomyces	Saccharomycetes	5
+P06777	xpf	4	FF2F9090_002235-T1	representative	0.4523	Saccharomycetaceae sp.	Saccharomycetes	21
+P06777	xpf	5	F2EB2BFB_000299-T1	representative	0.9792	Saccharomycodes	Saccharomycetes	16
+P06777	xpf	6	F94C01F7_001412-T1	representative	1.1255	Petasospora	Saccharomycetes	1
+P06777	xpf	7	F03ED6E4_003848-T1	representative	1.1796	Petasospora	Saccharomycetes	2
+P06777	xpf	8	FB0F3951_005632-T1	representative	1.5077	Waltiozyma	Saccharomycetes	2
+P06777	xpf	9	F73882C0_001968-T1	representative	1.5887	Kuraishia	Pichiomycetes	1
+P06777	xpf	10	FA11E3A1_003848-T1	representative	1.6098	Ascoidea	Saccharomycetes	6
+P06838	ercc1	1	FDB8D0B0_006560-T1	representative	0.0689	Saccharomyces	Saccharomycetes	124
+P06838	ercc1	2	F2153A63_004468-T1	representative	0.1877	Saccharomyces	Saccharomycetes	1
+P06838	ercc1	3	F3D5BC04_004979-T1	representative	2.0669	Petasospora	Saccharomycetes	83
+P06838	ercc1	4	F82E1D3B_002389-T1	representative	2.2779	Ruyongia	Saccharomycetes	1
+P06838	ercc1	5	FE6E598B_005661-T1	representative	2.7670	Saccharomycopsis	Saccharomycetes	3
+P06838	ercc1	6	FB0F3951_004173-T1	representative	2.7703	Waltiozyma	Saccharomycetes	2
+P06838	ercc1	7	FBC2DBEE_005433-T1	representative	2.8015	Citeromyces	Pichiomycetes	6
+P06838	ercc1	8	F79DEE58_000293-T1	representative	2.8074	Groenewaldozyma	Dipodascomycetes	26
+P06838	ercc1	9	FC8F7EDF_003359-T1	representative	2.8098	Kluyveromyces	Saccharomycetes	1
+P06838	ercc1	10	F5F0D4F4_000422-T1	representative	2.8554	Sporopachydermia	Sporopachydermiomycetes	4
+P36617	xpf	1	F2F5DFA4_003754-T1	representative	0.0050	Schizosaccharomyces	Schizosaccharomycetes	1
+P36617	xpf	2	F2F5DFA4_003753-T1	representative	0.0163	Schizosaccharomyces	Schizosaccharomycetes	1
+P36617	xpf	3	FD34AFB0_008541-T1	representative	1.2240	Beauveria	Sordariomycetes	8
+P36617	xpf	4	FC371E62_005202-T1	representative	1.2338	Claviceps	Sordariomycetes	3
+P36617	xpf	5	F13E772D_003452-T1	representative	1.2344	Fusarium	Sordariomycetes	158
+P36617	xpf	6	F3B4A0F0_004541-T1	representative	1.2531	Novakomyces	Novakomycetes	1
+P36617	xpf	7	F56B5128_007787-T1	representative	1.2536	Cordyceps	Sordariomycetes	46
+P36617	xpf	8	Q7RW07	reference	1.2559			
+P36617	xpf	9	FAD82866_012179-T1	representative	1.2575	Fusarium	Sordariomycetes	1
+P36617	xpf	10	FA5947F8_012036-T1	representative	1.2614	Neurospora	Sordariomycetes	1
+P87231	mus81	1	F534F167_004445-T1	representative	0.6410	Schizosaccharomyces	Schizosaccharomycetes	63
+P87231	mus81	2	F64935A0_005453-T1	representative	1.6889	Saitoella	Saitoellomycetes	2
+P87231	mus81	3	F4173319_003680-T1	representative	1.7288	Neolecta	Neolectomycetes	1
+P87231	mus81	4	F1AD082B_002271-T1	representative	1.9439	Protomyces	Taphrinomycetes	21
+P87231	mus81	5	F7B4B958_002057-T1	representative	1.9635	Antarctolithica	(no label)	6
+P87231	mus81	6	FC82CE09_007901-T1	representative	2.2324	Ascobolus	Pezizomycetes	1
+P87231	mus81	7	F8F21DF4_006214-T1	representative	2.2673	Sordariomycetes sp.	Sordariomycetes	5685
+P87231	mus81	8	FC7A6CCD_002472-T1	representative	2.2765	Usnea	Lecanoromycetes	18
+P87231	mus81	9	F22945DF_008149-T1	representative	2.3129	Bifiguratus	Endogonomycetes	1
+P87231	mus81	10	FD664435_007393-T1	representative	2.3563	Sticta	Lecanoromycetes	13
+Q04149	mus81	1	F7CCD23E_010641-T1	representative	0.0000	Saccharomyces	Saccharomycetes	9
+Q04149	mus81	2	F38ACB8F_001347-T1	representative	0.0000	Saccharomyces	Saccharomycetes	8
+Q04149	mus81	3	F4940CA5_000964-T1	representative	0.0268	Saccharomyces	Saccharomycetes	1
+Q04149	mus81	4	FF34232F_004096-T1	representative	0.0282	Saccharomyces	Saccharomycetes	2
+Q04149	mus81	5	FE3C4120_001334-T1	representative	0.1260	Saccharomyces	Saccharomycetes	1
+Q04149	mus81	6	F2E9A4C9_008044-T1	representative	0.6235	Zygosaccharomyces	Saccharomycetes	4
+Q04149	mus81	7	F2CD093D_004790-T1	representative	1.0049	Jamesozyma	Saccharomycetes	11
+Q04149	mus81	8	FEA57547_003284-T1	representative	1.5739	Eremothecium	Saccharomycetes	7
+Q04149	mus81	9	FDD11F56_001014-T1	representative	1.5816	Kluyveromyces	Saccharomycetes	76
+Q04149	mus81	10	F2EB2BFB_000982-T1	representative	1.6505	Saccharomycodes	Saccharomycetes	8
+Q06182	ercc1	1	F88801A2_004743-T1	representative	1.4649	Protomyces	Taphrinomycetes	8
+Q06182	ercc1	2	F597E6BA_004646-T1	representative	1.6785	Penicillium	Eurotiomycetes	131
+Q06182	ercc1	3	FFFB0CD2_000809-T1	representative	1.7453	Borealophlyctis	Chytridiomycetes	19
+Q06182	ercc1	4	FA582544_011617-T1	representative	1.7897	Xylaria	Sordariomycetes	97
+Q06182	ercc1	5	F99CFEB3_009861-T1	representative	1.8431	Piromyces	Neocallimastigomycetes	7
+Q06182	ercc1	6	FFDE7030_011549-T1	representative	1.8460	Rosellinia	Sordariomycetes	1
+Q06182	ercc1	7	F077FC9D_010553-T1	representative	1.8514	Parastagonospora	Dothideomycetes	2
+Q06182	ercc1	8	FE8A7AB7_000482-T1	representative	1.8516	Fusarium	Sordariomycetes	2
+Q06182	ercc1	9	F5F0D4F4_000422-T1	representative	1.8544	Sporopachydermia	Sporopachydermiomycetes	4
+Q06182	ercc1	10	F52B72D5_001362-T1	representative	1.8604	uncultured sp.	Dothideomycetes	6498
+Q5B8L2	mus81	1	FF12F13B_004798-T1	representative	0.7052	Coccidioides	Eurotiomycetes	1
+Q5B8L2	mus81	2	FC7A6CCD_002472-T1	representative	1.2802	Usnea	Lecanoromycetes	18
+Q5B8L2	mus81	3	FDE1693B_001165-T1	representative	1.3343	Agyrium	Lecanoromycetes	1
+Q5B8L2	mus81	4	FD664435_007393-T1	representative	1.3600	Sticta	Lecanoromycetes	13
+Q5B8L2	mus81	5	F592176C_004938-T1	representative	1.3906	Circinaria	Lecanoromycetes	11
+Q5B8L2	mus81	6	F8F21DF4_006214-T1	representative	1.3977	Sordariomycetes sp.	Sordariomycetes	5685
+Q5B8L2	mus81	7	F7DCCD49_005337-T1	representative	1.5047	Sarcosagium	(no label)	1
+Q5B8L2	mus81	8	FE8D482B_000830-T1	representative	1.5105	Lichina	Lichinomycetes	19
+Q5B8L2	mus81	9	FB70174C_000693-T1	representative	1.5945	Immersiella	Sordariomycetes	442
+Q5B8L2	mus81	10	F8D102D4_005465-T1	representative	1.6092	Pewenomyces	Eurotiomycetes	3
+Q7RW07	xpf	1	FA5947F8_012036-T1	representative	0.0177	Neurospora	Sordariomycetes	1
+Q7RW07	xpf	2	FD34AFB0_008541-T1	representative	0.2376	Beauveria	Sordariomycetes	8
+Q7RW07	xpf	3	FC371E62_005202-T1	representative	0.2474	Claviceps	Sordariomycetes	3
+Q7RW07	xpf	4	F13E772D_003452-T1	representative	0.2479	Fusarium	Sordariomycetes	158
+Q7RW07	xpf	5	FAD82866_012179-T1	representative	0.2711	Fusarium	Sordariomycetes	1
+Q7RW07	xpf	6	F56B5128_007787-T1	representative	0.3499	Cordyceps	Sordariomycetes	46
+Q7RW07	xpf	7	F895D1D7_004552-T1	representative	0.6836	Pseudosagedia	Lecanoromycetes	1
+Q7RW07	xpf	8	F69CD7EB_007643-T1	representative	0.6956	Penicillium	Eurotiomycetes	24
+Q7RW07	xpf	9	F7584170_001968-T1	representative	0.8319	Orbilia	Orbiliomycetes	3
+Q7RW07	xpf	10	FC7F6D4F_003029-T1	representative	1.2121	Limtongia	Lipomycetes	48
+Q7S6F7	ercc1	1	F02DF288_003440-T1	representative	0.5828	Podospora	Sordariomycetes	784
+Q7S6F7	ercc1	2	FA582544_011617-T1	representative	0.6111	Xylaria	Sordariomycetes	97
+Q7S6F7	ercc1	3	FFDE7030_011549-T1	representative	0.6674	Rosellinia	Sordariomycetes	1
+Q7S6F7	ercc1	4	FE8A7AB7_000482-T1	representative	0.7230	Fusarium	Sordariomycetes	2
+Q7S6F7	ercc1	5	F077FC9D_010553-T1	representative	1.0341	Parastagonospora	Dothideomycetes	2
+Q7S6F7	ercc1	6	F52B72D5_001362-T1	representative	1.0431	uncultured sp.	Dothideomycetes	6498
+Q7S6F7	ercc1	7	F597E6BA_004646-T1	representative	1.0690	Penicillium	Eurotiomycetes	131
+Q7S6F7	ercc1	8	F14E686A_010346-T1	representative	1.0857	Ascochyta	Dothideomycetes	10
+Q7S6F7	ercc1	9	F9114A07_002233-T1	representative	1.0998	Fusarium	Sordariomycetes	1
+Q7S6F7	ercc1	10	FF645591_012183-T1	representative	1.2123	Hortaea	Dothideomycetes	1
+Q7SD49	mus81	1	FA5947F8_012504-T1	representative	0.1685	Neurospora	Sordariomycetes	1
+Q7SD49	mus81	2	FC56D9E3_003406-T1	representative	0.3683	Sordaria	Sordariomycetes	1
+Q7SD49	mus81	3	F8F21DF4_006214-T1	representative	0.9062	Sordariomycetes sp.	Sordariomycetes	5685
+Q7SD49	mus81	4	FB70174C_000693-T1	representative	0.9876	Immersiella	Sordariomycetes	442
+Q7SD49	mus81	5	FE8D482B_000830-T1	representative	1.3101	Lichina	Lichinomycetes	19
+Q7SD49	mus81	6	F32880B1_005873-T1	representative	1.3924	Zalerion	Sordariomycetes	1
+Q7SD49	mus81	7	F7DCCD49_005337-T1	representative	1.4160	Sarcosagium	(no label)	1
+Q7SD49	mus81	8	F328B05A_003647-T1	representative	1.6226	Podospora	Sordariomycetes	1
+Q7SD49	mus81	9	FC7A6CCD_002472-T1	representative	1.6263	Usnea	Lecanoromycetes	18
+Q7SD49	mus81	10	F8D102D4_005465-T1	representative	1.6841	Pewenomyces	Eurotiomycetes	3

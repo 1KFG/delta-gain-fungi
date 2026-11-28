@@ -1,0 +1,19 @@
+step	pfams	family_entries_fetched	selected	kept_after_cut	note
+apex2	PF03372	220	0	0	excluded 0
+endo4	PF01261	303	0	0	excluded 0
+tdp1	PF06087	8	0	0	excluded 1
+alkb	PF13532	51	3	3	excluded 2
+uvde	PF03851	21	0	0	excluded 0
+rad18	PF02037,PF13923	267	0	0	excluded 0
+rad1	PF02144	9	0	0	excluded 1
+rad17	PF03215,PF25812	7	0	0	excluded 0
+rpa1	PF01336,PF08646,PF16900	337	0	0	excluded 0
+topbp1	PF00533	322	0	0	excluded 0
+parp	PF00533,PF00644,PF02877,PF05406	370	3	3	excluded 6
+ddb1	PF03178,PF10433,PF23726	71	6	6	excluded 5
+xpc	PF10403,PF10405	8	0	0	excluded 3
+rad23	PF00240,PF00627,PF09280	420	1	1	excluded 0
+rad7_ggr		0	0	0	no Pfam id shared by the references: no family fetch
+csa	PF00400	800	2	2	excluded 2
+mre11	PF00149,PF04152	372	0	0	excluded 1
+rad50	PF13476	86	0	0	excluded 0

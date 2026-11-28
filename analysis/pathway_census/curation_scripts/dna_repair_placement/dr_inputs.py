@@ -32,8 +32,11 @@ for s in steps:
 dec = ""
 if os.environ.get("DR_DECOYS") == "1":  # curated decoys that passed dr_decoy_screen.py (kept.faa, cut to the domain), one folder per step
     for s_ in steps:
-        f = Path(f"results/step5/dna_repair2/decoys_{s_}/kept.faa")
-        if f.exists(): dec += f.read_text()
+        f = Path(os.environ["DR_DECOYDIR"] + f"/{s_}/kept.faa") if os.environ.get("DR_DECOYDIR") else Path(f"results/step5/dna_repair2/decoys_{s_}/kept.faa")
+        if f.exists():
+            for blk in f.read_text().split(">")[1:]:  # UniProt headers sp|ACC|NAME -> bare accession as leaf id
+                h, _, sq = blk.partition("\n"); w = h.split()[0]; acc = w.split("|")[1] if w.count("|") >= 2 else w
+                dec += ">" + acc + " " + " ".join(h.split()[1:]) + "\n" + sq
 (I / "decoys_all.faa").write_text(dec)
 # joint pathway yaml for assign_steps
 out = []

@@ -96,3 +96,7 @@ The 23 other steps: apex2, endo4, tdp1, alkb, uvde, rad18, rad1, rad17, rpa1, to
 
 - The first `rad6` and `polx` trees used the seqdb extraction. They were stopped and moved to `results/step5/dna_repair_oldextract_newtrees/` before the extraction fix, and rebuilt.
 - `polx`: the prepare job exit code 3 (no clade). Not a job error.
+
+## 7. Update 2026-11-28
+
+The 18 steps with listed decoys but none alignable were searched for new UniProt decoys: see `2026-11-28-dna-repair-18-steps-uniprot-decoys.md`. Result: 4 more trees (alkb, parp, ddb1, csa), no usable target. All 18 steps stay "family present". The rad6 and polx results above are unchanged.

@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "exo1": 163,
+  "xpg": 270,
+  "fen1": 4
+ },
+ "allocation": {
+  "fen1": 4,
+  "exo1": 148,
+  "xpg": 148
+ },
+ "max_reps": 300,
+ "selected_exo1": 148,
+ "selected_fen1": 4,
+ "selected_xpg": 148,
+ "representatives_total": 437,
+ "representatives_selected": 300,
+ "clusters": 437,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

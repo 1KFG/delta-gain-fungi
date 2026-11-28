@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "srs2": 317,
+  "fbh1": 239
+ },
+ "allocation": {
+  "fbh1": 150,
+  "srs2": 150
+ },
+ "max_reps": 300,
+ "selected_fbh1": 150,
+ "selected_srs2": 150,
+ "representatives_total": 556,
+ "representatives_selected": 300,
+ "clusters": 556,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

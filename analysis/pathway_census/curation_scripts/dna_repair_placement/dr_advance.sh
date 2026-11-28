@@ -1,7 +1,7 @@
 #!/bin/bash
 # Idempotent: for every tree whose prepare job finished, submit place and bootstrap (once); when the bootstrap array has finished, submit stab (once).
 # Markers: results/step5/dna_repair/<tree>/.place_job .boot_job .stab_job. Run from analysis/pathway_census.
-D=$PWD/curation_scripts/dna_repair_placement; R=$PWD/results/step5/dna_repair
+D=$PWD/curation_scripts/dna_repair_placement; R=$PWD/results/step5/${DR_RESDIR:-dna_repair}
 for T in $(tail -n +2 ${DR_TREES:-$D/trees.tsv} | cut -f1); do
   O=$R/$T
   [ -s $O/prepare_timing.txt ] && [ -s $O/clade_members.tsv ] || continue

@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "mus81": 181,
+  "xpf": 229,
+  "ercc1": 285
+ },
+ "allocation": {
+  "mus81": 100,
+  "xpf": 100,
+  "ercc1": 100
+ },
+ "max_reps": 300,
+ "selected_ercc1": 100,
+ "selected_mus81": 100,
+ "selected_xpf": 100,
+ "representatives_total": 695,
+ "representatives_selected": 300,
+ "clusters": 695,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

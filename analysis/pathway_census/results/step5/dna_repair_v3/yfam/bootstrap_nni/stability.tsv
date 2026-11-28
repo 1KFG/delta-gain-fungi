@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+polh	default rule target exists	50	50	1.0000
+polh	target leaf set equals the best-tree target	39	50	0.7800
+polk	default rule target exists	43	50	0.8600
+polk	target leaf set equals the best-tree target	36	50	0.7200
+rev1	default rule target exists	47	50	0.9400
+rev1	target leaf set equals the best-tree target	37	50	0.7400
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000
