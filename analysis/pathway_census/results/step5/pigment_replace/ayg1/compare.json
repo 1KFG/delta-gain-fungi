@@ -1,0 +1,94 @@
+{
+ "tree": "ayg1",
+ "rows": 11836,
+ "rows_old_candidates_step": 11836,
+ "before": {
+  "placed": 11835,
+  "labels": {
+   "target": 11835
+  },
+  "target": 11835,
+  "genomes_target": 8525,
+  "assign_steps_labels": {
+   "assigned": 11835,
+   "unassigned": 1
+  },
+  "assign_steps_genomes_assigned": 8525
+ },
+ "ctrl": {
+  "placed": 11835,
+  "labels": {
+   "target": 11835
+  },
+  "target": 11835,
+  "genomes_target": 8525,
+  "assign_steps_labels": {
+   "assigned": 11835,
+   "unassigned": 1
+  },
+  "assign_steps_genomes_assigned": 8525
+ },
+ "after": {
+  "placed": 11836,
+  "labels": {
+   "target": 11836
+  },
+  "target": 11836,
+  "genomes_target": 8526,
+  "assign_steps_labels": {
+   "assigned": 11836
+  },
+  "assign_steps_genomes_assigned": 8526
+ },
+ "genomes_lost_before_to_after": [],
+ "genomes_gained_before_to_after": [
+  "FE41F6C9"
+ ],
+ "genomes_lost_before_to_ctrl": [],
+ "genomes_gained_before_to_ctrl": [],
+ "genomes_lost_ctrl_to_after": [],
+ "genomes_gained_ctrl_to_after": [
+  "FE41F6C9"
+ ],
+ "proteins_in_both": 11835,
+ "proteins_only_after": 1,
+ "proteins_only_before": 0,
+ "clade_changed_before_after_same_protein": 0,
+ "clade_changed_before_ctrl_same_protein": 0,
+ "clade_changed_ctrl_after_same_protein": 0,
+ "clade_transitions_before_after": {},
+ "extract_old": {
+  "rows_in_step": 11836,
+  "duplicate_rows_dropped": 0,
+  "genomes": 8526,
+  "domains_extracted": 11835,
+  "failures": 1,
+  "failures_by_cause": {
+   "protein_file_missing": 1
+  }
+ },
+ "extract_new": {
+  "rows_in_step": 11836,
+  "duplicate_rows_dropped": 0,
+  "genomes": 8526,
+  "domains_extracted": 11836,
+  "failures": 0,
+  "genomes_seqdb_fallback": 23,
+  "rows_seqdb_fallback": 25,
+  "failures_by_cause": {}
+ },
+ "extract_new_failures": [],
+ "domains_old": 11835,
+ "domains_new": 11836,
+ "domains_different_sequence": 0,
+ "domains_only_new": 1,
+ "domains_only_old": 0,
+ "leaves_total": 283,
+ "leaves_bfd_ids": 264,
+ "leaves_bfd_in_new_domains": 264,
+ "leaves_bfd_not_in_new_domains": 0,
+ "leaves_differ_from_search_file": 0,
+ "leaves_differ_new_seq_in_other_clade": 0,
+ "leaves_differ_by_role": {},
+ "leaves_differ_clade_transitions": {}
+}

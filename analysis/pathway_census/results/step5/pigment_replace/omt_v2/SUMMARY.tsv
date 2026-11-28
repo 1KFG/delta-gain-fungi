@@ -1,0 +1,59 @@
+key	value	status
+extract.rows_in_step	14441	MEASURED
+extract.duplicate_rows_dropped	0	MEASURED
+extract.genomes	12097	MEASURED
+extract.domains_extracted	14441	MEASURED
+extract.failures	0	MEASURED
+extract.genomes_seqdb_fallback	11	MEASURED
+extract.rows_seqdb_fallback	11	MEASURED
+clades.step_id	omt	MEASURED
+clades.n_leaves	311	MEASURED
+clades.target_rule	largest side with all references and no labelled leaf of another kind	MEASURED
+clades.rooting_leaves	"[""A0A2H5AIZ6"", ""F4ZGF2"", ""O49499"", ""O81185"", ""P28034"", ""Q86IC8""]"	MEASURED
+clades.rooting_source	outgroup file	MEASURED
+clades.n_references	1	MEASURED
+clades.n_decoys	3	MEASURED
+clades.n_outgroups	6	MEASURED
+clades.n_named_members	1	MEASURED
+clades.refs_form_clade_free_of_decoys	True	MEASURED
+clades.smallest_target_size	1	MEASURED
+clades.decoys_share_side_without_refs	True	MEASURED
+clades.outgroups_monophyletic	False	MEASURED
+clades.outgroup_mrca_size	177	MEASURED
+clades.outgroup_mrca_roles	"{""representative"": 167, ""tree_outgroup"": 6, ""decoy"": 3, ""named_member"": 1}"	MEASURED
+clades.decoys_inside_outgroup_mrca	3	MEASURED
+clades.decoys_monophyletic	False	MEASURED
+clades.decoy_mrca_size	92	MEASURED
+clades.decoy_mrca_roles	"{""representative"": 88, ""decoy"": 3, ""tree_outgroup"": 1}"	MEASURED
+clades.target_size	134	MEASURED
+clades.target_refs	1	MEASURED
+clades.target_representatives	133	MEASURED
+clades.target_named_members	0	MEASURED
+clades.target_is_reference_only	False	MEASURED
+clades.decoy_size	170	MEASURED
+clades.decoy_representatives	167	MEASURED
+placement.queries	14441	MEASURED
+placement.call.decoy	2702	MEASURED
+placement.call.target	11733	MEASURED
+placement.call.unassigned	6	MEASURED
+placement.long_pendant	1	MEASURED
+support_target.n_ge_0.5	11733	MEASURED
+support_target.n_ge_0.7	11733	MEASURED
+support_target.n_ge_0.9	11733	MEASURED
+support_target.n_ge_0.95	11733	MEASURED
+support_target.n	11733	MEASURED
+support_target.median	1.0	MEASURED
+support_target.min	0.999	MEASURED
+support_target.max	1.0	MEASURED
+support_all_queries_best_clade.n_ge_0.5	14435	MEASURED
+support_all_queries_best_clade.n_ge_0.9	14427	MEASURED
+support_all_queries_best_clade.n	14441	MEASURED
+support_all_queries_best_clade.median	1.0	MEASURED
+support_all_queries_best_clade.min	0.0	MEASURED
+support_all_queries_best_clade.max	1.0	MEASURED
+assign_steps.label.assigned	11733	MEASURED
+assign_steps.label.unassigned	2708	MEASURED
+assign_steps.fusion_candidate_true	0	MEASURED
+assign_steps.assigned_proteins	11733	MEASURED
+assign_steps.genomes_with_assigned	10449	MEASURED
+assign_steps.copy_distribution	"{""1"": 9240, ""2"": 1136, ""3"": 71, ""4"": 2}"	MEASURED

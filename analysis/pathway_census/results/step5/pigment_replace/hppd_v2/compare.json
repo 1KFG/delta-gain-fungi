@@ -1,0 +1,137 @@
+{
+ "tree": "hppd_v2",
+ "rows": 20103,
+ "rows_old_candidates_step": 20103,
+ "before": {
+  "placed": 20098,
+  "labels": {
+   "target": 20083,
+   "unassigned": 14,
+   "decoy": 1
+  },
+  "target": 20083,
+  "genomes_target": 16830,
+  "assign_steps_labels": {
+   "assigned": 20083,
+   "unassigned": 20
+  },
+  "assign_steps_genomes_assigned": 16830
+ },
+ "ctrl": {
+  "placed": 20098,
+  "labels": {
+   "target": 20097,
+   "decoy": 1
+  },
+  "target": 20097,
+  "genomes_target": 16842,
+  "assign_steps_labels": {
+   "assigned": 20097,
+   "unassigned": 6
+  },
+  "assign_steps_genomes_assigned": 16842
+ },
+ "after": {
+  "placed": 20103,
+  "labels": {
+   "target": 20102,
+   "decoy": 1
+  },
+  "target": 20102,
+  "genomes_target": 16846,
+  "assign_steps_labels": {
+   "assigned": 20102,
+   "unassigned": 1
+  },
+  "assign_steps_genomes_assigned": 16846
+ },
+ "genomes_lost_before_to_after": [],
+ "genomes_gained_before_to_after": [
+  "F12A8562",
+  "F18FE3D0",
+  "F2ADAE73",
+  "F2DC5960",
+  "F48E269F",
+  "F591A93A",
+  "F6610F88",
+  "F6D07108",
+  "F75533D7",
+  "F8031B74",
+  "F8B45790",
+  "FBF4BF29",
+  "FC399414",
+  "FCC698BD",
+  "FD729873",
+  "FE41F6C9"
+ ],
+ "genomes_lost_before_to_ctrl": [],
+ "genomes_gained_before_to_ctrl": [
+  "F12A8562",
+  "F18FE3D0",
+  "F2ADAE73",
+  "F2DC5960",
+  "F48E269F",
+  "F591A93A",
+  "F6610F88",
+  "F8031B74",
+  "FBF4BF29",
+  "FC399414",
+  "FCC698BD",
+  "FD729873"
+ ],
+ "genomes_lost_ctrl_to_after": [],
+ "genomes_gained_ctrl_to_after": [
+  "F6D07108",
+  "F75533D7",
+  "F8B45790",
+  "FE41F6C9"
+ ],
+ "proteins_in_both": 20098,
+ "proteins_only_after": 5,
+ "proteins_only_before": 0,
+ "clade_changed_before_after_same_protein": 14,
+ "clade_changed_before_ctrl_same_protein": 14,
+ "clade_changed_ctrl_after_same_protein": 0,
+ "clade_transitions_before_after": {
+  "unassigned->target": 14
+ },
+ "extract_old": {
+  "rows_in_step": 20103,
+  "duplicate_rows_dropped": 0,
+  "genomes": 16847,
+  "domains_extracted": 20098,
+  "failures": 5,
+  "failures_by_cause": {
+   "protein_file_missing": 3,
+   "bad_coordinates": 2
+  }
+ },
+ "extract_new": {
+  "rows_in_step": 20103,
+  "duplicate_rows_dropped": 0,
+  "genomes": 16847,
+  "domains_extracted": 20103,
+  "failures": 0,
+  "genomes_seqdb_fallback": 27,
+  "rows_seqdb_fallback": 28,
+  "failures_by_cause": {}
+ },
+ "extract_new_failures": [],
+ "domains_old": 20098,
+ "domains_new": 20103,
+ "domains_different_sequence": 27,
+ "domains_only_new": 5,
+ "domains_only_old": 0,
+ "leaves_total": 667,
+ "leaves_bfd_ids": 662,
+ "leaves_bfd_in_new_domains": 662,
+ "leaves_bfd_not_in_new_domains": 0,
+ "leaves_differ_from_search_file": 22,
+ "leaves_differ_new_seq_in_other_clade": 0,
+ "leaves_differ_by_role": {
+  "representative": 22
+ },
+ "leaves_differ_clade_transitions": {
+  "target->target": 22
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "tree": "ddgs",
+ "rows": 8866,
+ "rows_old_candidates_step": 8866,
+ "before": {
+  "placed": 8865,
+  "labels": {
+   "target": 8864,
+   "decoy": 1
+  },
+  "target": 8864,
+  "genomes_target": 8760,
+  "assign_steps_labels": {
+   "assigned": 8864,
+   "unassigned": 2
+  },
+  "assign_steps_genomes_assigned": 8760
+ },
+ "ctrl": {
+  "placed": 8865,
+  "labels": {
+   "target": 8864,
+   "decoy": 1
+  },
+  "target": 8864,
+  "genomes_target": 8760,
+  "assign_steps_labels": {
+   "assigned": 8864,
+   "unassigned": 2
+  },
+  "assign_steps_genomes_assigned": 8760
+ },
+ "after": {
+  "placed": 8866,
+  "labels": {
+   "target": 8866
+  },
+  "target": 8866,
+  "genomes_target": 8762,
+  "assign_steps_labels": {
+   "assigned": 8866
+  },
+  "assign_steps_genomes_assigned": 8762
+ },
+ "genomes_lost_before_to_after": [],
+ "genomes_gained_before_to_after": [
+  "F2DC5960",
+  "FE41F6C9"
+ ],
+ "genomes_lost_before_to_ctrl": [],
+ "genomes_gained_before_to_ctrl": [],
+ "genomes_lost_ctrl_to_after": [],
+ "genomes_gained_ctrl_to_after": [
+  "F2DC5960",
+  "FE41F6C9"
+ ],
+ "proteins_in_both": 8865,
+ "proteins_only_after": 1,
+ "proteins_only_before": 0,
+ "clade_changed_before_after_same_protein": 1,
+ "clade_changed_before_ctrl_same_protein": 0,
+ "clade_changed_ctrl_after_same_protein": 1,
+ "clade_transitions_before_after": {
+  "decoy->target": 1
+ },
+ "extract_old": {
+  "rows_in_step": 8866,
+  "duplicate_rows_dropped": 0,
+  "genomes": 8762,
+  "domains_extracted": 8865,
+  "failures": 1,
+  "failures_by_cause": {
+   "protein_file_missing": 1
+  }
+ },
+ "extract_new": {
+  "rows_in_step": 8866,
+  "duplicate_rows_dropped": 0,
+  "genomes": 8762,
+  "domains_extracted": 8866,
+  "failures": 0,
+  "genomes_seqdb_fallback": 14,
+  "rows_seqdb_fallback": 14,
+  "failures_by_cause": {}
+ },
+ "extract_new_failures": [],
+ "domains_old": 8865,
+ "domains_new": 8866,
+ "domains_different_sequence": 3,
+ "domains_only_new": 1,
+ "domains_only_old": 0,
+ "leaves_total": 156,
+ "leaves_bfd_ids": 131,
+ "leaves_bfd_in_new_domains": 131,
+ "leaves_bfd_not_in_new_domains": 0,
+ "leaves_differ_from_search_file": 3,
+ "leaves_differ_new_seq_in_other_clade": 1,
+ "leaves_differ_by_role": {
+  "representative": 3
+ },
+ "leaves_differ_clade_transitions": {
+  "target->target": 2,
+  "decoy->target": 1
+ }
+}

@@ -1,0 +1,53 @@
+ddgs ctrl=0 job=32519765 cpus=8 2026-11-27_22:00:42
+ddgs ctrl=1 job=32519766 cpus=8 2026-11-27_22:00:42
+omt_v2 ctrl=0 job=32519767 cpus=8 2026-11-27_22:00:43
+omt_v2 ctrl=1 job=32519768 cpus=8 2026-11-27_22:00:43
+ggpp_synthase ctrl=0 job=32520042 cpus=16 2026-11-27_22:07:57
+ggpp_synthase ctrl=1 job=32520044 cpus=16 2026-11-27_22:07:57
+astaxanthin_synthase ctrl=0 job=32520045 cpus=8 2026-11-27_22:07:57
+astaxanthin_synthase ctrl=1 job=32520046 cpus=8 2026-11-27_22:07:57
+hppd_v2 ctrl=0 job=32520047 cpus=12 2026-11-27_22:07:57
+hppd_v2 ctrl=1 job=32520048 cpus=12 2026-11-27_22:07:57
+tyrosinase_v2 ctrl=0 job=32520049 cpus=16 2026-11-27_22:07:57
+tyrosinase_v2 ctrl=1 job=32520050 cpus=16 2026-11-27_22:07:57
+ayg1 ctrl=0 job=32520051 cpus=8 2026-11-27_22:07:57
+ayg1 ctrl=1 job=32520052 cpus=8 2026-11-27_22:07:57
+# file-only extraction jobs cancelled; relaunched with --newer-than
+ggpp_synthase ctrl=0 job=32520239 cpus=16 2026-11-27_22:12:50
+astaxanthin_synthase ctrl=0 job=32520240 cpus=8 2026-11-27_22:12:50
+hppd_v2 ctrl=0 job=32520241 cpus=12 2026-11-27_22:12:50
+tyrosinase_v2 ctrl=0 job=32520242 cpus=16 2026-11-27_22:12:50
+ddgs ctrl=0 job=32520243 cpus=8 2026-11-27_22:12:50
+omt_v2 ctrl=0 job=32520244 cpus=8 2026-11-27_22:12:50
+ayg1 ctrl=0 job=32520245 cpus=8 2026-11-27_22:12:51
+# resubmitted with --mem 12G (AssocGrpMemLimit; MaxRSS of finished jobs 0.5-0.8 GB)
+ggpp_synthase ctrl=0 job=32520431 cpus=16 2026-11-27_22:16:13
+ggpp_synthase ctrl=1 job=32520432 cpus=16 2026-11-27_22:16:13
+astaxanthin_synthase ctrl=0 job=32520433 cpus=8 2026-11-27_22:16:13
+astaxanthin_synthase ctrl=1 job=32520435 cpus=8 2026-11-27_22:16:13
+hppd_v2 ctrl=0 job=32520436 cpus=12 2026-11-27_22:16:13
+hppd_v2 ctrl=1 job=32520437 cpus=12 2026-11-27_22:16:13
+tyrosinase_v2 ctrl=0 job=32520438 cpus=16 2026-11-27_22:16:13
+tyrosinase_v2 ctrl=1 job=32520439 cpus=16 2026-11-27_22:16:13
+ddgs ctrl=0 job=32520440 cpus=8 2026-11-27_22:16:13
+ddgs ctrl=1 job=32520441 cpus=8 2026-11-27_22:16:13
+omt_v2 ctrl=0 job=32520442 cpus=8 2026-11-27_22:16:13
+omt_v2 ctrl=1 job=32520443 cpus=8 2026-11-27_22:16:13
+ayg1 ctrl=0 job=32520444 cpus=8 2026-11-27_22:16:13
+ayg1 ctrl=1 job=32520445 cpus=8 2026-11-27_22:16:13
+# duplicates cancelled: 32520441 32520443 32520435 32520445 (ctrl runs already finished or running as 32519766 32519768 32520046 32520052)
+# resubmitted again with --mem 5G/8G (still AssocGrpMemLimit at 12G)
+ggpp_synthase ctrl=0 job=32520561 cpus=16 2026-11-27_22:18:33
+astaxanthin_synthase ctrl=0 job=32520562 cpus=8 2026-11-27_22:18:33
+hppd_v2 ctrl=0 job=32520563 cpus=12 2026-11-27_22:18:33
+tyrosinase_v2 ctrl=0 job=32520564 cpus=16 2026-11-27_22:18:33
+ddgs ctrl=0 job=32520565 cpus=8 2026-11-27_22:18:33
+omt_v2 ctrl=0 job=32520566 cpus=8 2026-11-27_22:18:33
+ayg1 ctrl=0 job=32520567 cpus=8 2026-11-27_22:18:33
+ggpp_synthase ctrl=1 job=32520568 cpus=16 2026-11-27_22:18:33
+hppd_v2 ctrl=1 job=32520569 cpus=12 2026-11-27_22:18:33
+tyrosinase_v2 ctrl=1 job=32520570 cpus=16 2026-11-27_22:18:33
+tyrosinase_v2 ctrl=0 job=32530161 (parallel hmmalign, extraction reused; serial job cancelled after 2 h in hmmalign) 2026-11-28_00:26:31
+tyrosinase_v2 ctrl=1 job=32530162 (parallel hmmalign, extraction reused; serial job cancelled after 2 h in hmmalign) 2026-11-28_00:26:31
+tyrosinase_v2 ctrl=0 job=32530282 (6 CPUs; resubmitted, AssocGrpCpuLimit at 16) 2026-11-28_00:39:01
+tyrosinase_v2 ctrl=1 job=32530283 (6 CPUs; resubmitted, AssocGrpCpuLimit at 16) 2026-11-28_00:39:01

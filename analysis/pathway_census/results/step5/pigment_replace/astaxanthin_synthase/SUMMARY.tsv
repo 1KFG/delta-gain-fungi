@@ -1,0 +1,47 @@
+key	value	status
+extract.rows_in_step	4459	MEASURED
+extract.duplicate_rows_dropped	0	MEASURED
+extract.genomes	1937	MEASURED
+extract.domains_extracted	4459	MEASURED
+extract.failures	0	MEASURED
+extract.genomes_seqdb_fallback	17	MEASURED
+extract.rows_seqdb_fallback	74	MEASURED
+clades.step_id	astaxanthin_synthase	MEASURED
+clades.n_leaves	108	MEASURED
+clades.rooting_leaves	"[""A0A2R4SBW0"", ""F1SY77"", ""F1SY85"", ""F1SYB6"", ""F1SYE5"", ""F1SYG6"", ""F1SYH0"", ""F1SYH4"", ""F1SYH7"", ""F1SYI1"", ""I1S163"", ""P9WEI2"", ""P9WEI4"", ""P9WEI8"", ""P9WEI9"", ""P9WEJ0""]"	MEASURED
+clades.rooting_source	outgroup file	MEASURED
+clades.refs_form_clade_free_of_decoys	True	MEASURED
+clades.decoys_share_side_without_refs	False	MEASURED
+clades.outgroups_monophyletic	False	MEASURED
+clades.outgroup_mrca_size	64	MEASURED
+clades.outgroup_mrca_roles	"{""representative"": 48, ""tree_outgroup"": 16}"	MEASURED
+clades.decoys_inside_outgroup_mrca	0	MEASURED
+clades.target_size	2	MEASURED
+clades.target_refs	2	MEASURED
+clades.target_representatives	0	MEASURED
+clades.decoy_size	90	MEASURED
+clades.decoy_representatives	90	MEASURED
+placement.queries	4459	MEASURED
+placement.call.decoy	4288	MEASURED
+placement.call.outgroup	159	MEASURED
+placement.call.unassigned	12	MEASURED
+placement.long_pendant	0	MEASURED
+support_target.n_ge_0.5	0	MEASURED
+support_target.n_ge_0.7	0	MEASURED
+support_target.n_ge_0.9	0	MEASURED
+support_target.n_ge_0.95	0	MEASURED
+support_target.n	0	MEASURED
+support_target.median	0.0	MEASURED
+support_target.min	0.0	MEASURED
+support_target.max	0.0	MEASURED
+support_all_queries_best_clade.n_ge_0.5	4447	MEASURED
+support_all_queries_best_clade.n_ge_0.9	4447	MEASURED
+support_all_queries_best_clade.n	4459	MEASURED
+support_all_queries_best_clade.median	1.0	MEASURED
+support_all_queries_best_clade.min	0.0	MEASURED
+support_all_queries_best_clade.max	1.0	MEASURED
+assign_steps.label.unassigned	4459	MEASURED
+assign_steps.fusion_candidate_true	0	MEASURED
+assign_steps.assigned_proteins	0	MEASURED
+assign_steps.genomes_with_assigned	0	MEASURED
+assign_steps.copy_distribution	{}	MEASURED

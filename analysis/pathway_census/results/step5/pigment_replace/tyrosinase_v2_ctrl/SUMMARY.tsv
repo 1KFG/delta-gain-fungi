@@ -1,0 +1,47 @@
+key	value	status
+clades.step_id	tyrosinase	MEASURED
+clades.n_leaves	1010	MEASURED
+clades.target_rule	largest side with all references and no labelled leaf of another kind	MEASURED
+clades.rooting_leaves	"[""P14679"", ""P55033"", ""Q9BDE0""]"	MEASURED
+clades.rooting_source	outgroup file	MEASURED
+clades.n_references	7	MEASURED
+clades.n_decoys	0	MEASURED
+clades.n_outgroups	3	MEASURED
+clades.n_named_members	0	MEASURED
+clades.refs_form_clade_free_of_decoys	True	MEASURED
+clades.smallest_target_size	892	MEASURED
+clades.decoys_share_side_without_refs	False	MEASURED
+clades.outgroups_monophyletic	True	MEASURED
+clades.outgroup_mrca_size	3	MEASURED
+clades.outgroup_mrca_roles	"{""tree_outgroup"": 3}"	MEASURED
+clades.decoys_inside_outgroup_mrca	0	MEASURED
+clades.target_size	1007	MEASURED
+clades.target_refs	7	MEASURED
+clades.target_representatives	1000	MEASURED
+clades.target_named_members	0	MEASURED
+clades.target_is_reference_only	False	MEASURED
+clades.decoy_size	0	MEASURED
+clades.decoy_representatives	0	MEASURED
+placement.queries	50447	MEASURED
+placement.call.target	50447	MEASURED
+placement.long_pendant	140	MEASURED
+support_target.n_ge_0.5	50447	MEASURED
+support_target.n_ge_0.7	50447	MEASURED
+support_target.n_ge_0.9	50446	MEASURED
+support_target.n_ge_0.95	50446	MEASURED
+support_target.n	50447	MEASURED
+support_target.median	1.0	MEASURED
+support_target.min	0.808	MEASURED
+support_target.max	1.0	MEASURED
+support_all_queries_best_clade.n_ge_0.5	50447	MEASURED
+support_all_queries_best_clade.n_ge_0.9	50446	MEASURED
+support_all_queries_best_clade.n	50447	MEASURED
+support_all_queries_best_clade.median	1.0	MEASURED
+support_all_queries_best_clade.min	0.808	MEASURED
+support_all_queries_best_clade.max	1.0	MEASURED
+assign_steps.label.assigned	50447	MEASURED
+assign_steps.label.unassigned	5	MEASURED
+assign_steps.fusion_candidate_true	0	MEASURED
+assign_steps.assigned_proteins	50447	MEASURED
+assign_steps.genomes_with_assigned	14219	MEASURED
+assign_steps.copy_distribution	"{""1"": 2544, ""2"": 2455, ""3"": 3337, ""4"": 2049, ""5"": 1363, ""6"": 1034, ""7"": 703, ""8"": 352, ""9"": 207, ""10"": 58, ""11"": 42, ""12"": 29, ""13"": 14, ""14"": 9, ""15"": 4, ""16"": 3, ""17"": 1, ""19"": 1, ""20"": 4, ""23"": 5, ""24"": 1, ""25"": 2, ""28"": 2}"	MEASURED

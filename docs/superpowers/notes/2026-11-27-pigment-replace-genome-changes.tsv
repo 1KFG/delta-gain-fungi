@@ -1,0 +1,52 @@
+tree	step	change	genome	species	phylum	due_to
+ggpp_synthase	ggpp_synthase	gained	F13F4723	Malassezia globosa	Basidiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F1CE55E4	Rhizopus microsporus	Mucoromycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F2DC5960	Albifimbria verrucaria	Ascomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F37C41CB	Malassezia globosa	Basidiomycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F3D510C7	Malassezia globosa	Basidiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F4132733	Albifimbria verrucaria	Ascomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F45D6EB2	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F48E269F	Rhizopus microsporus	Mucoromycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F55592AB	Malassezia globosa	Basidiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F591A93A	Batrachochytrium dendrobatidis	Chytridiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F5A5E1F4	Grifola frondosa	Basidiomycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F6610F88	Metschnikowia aff. pulcherrima	Ascomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F751A26D	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F75533D7	Metschnikowia pulcherrima	Ascomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F7CA19EC	Grifola frondosa	Basidiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	F7D2E210	Grifola frondosa	Basidiomycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F86B372C	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	F86E0DCA	Metschnikowia aff. pulcherrima	Ascomycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	FA70C60D	Grifola frondosa	Basidiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	FB53F6ED	Batrachochytrium dendrobatidis	Chytridiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	FC399414	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	FCC698BD	Batrachochytrium dendrobatidis	Chytridiomycota	extraction
+ggpp_synthase	ggpp_synthase	gained	FDCCD568	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	FF46699E	Rhizopus microsporus	Mucoromycota	epa_settings
+ggpp_synthase	ggpp_synthase	gained	FFD2D725	Rhizopus microsporus	Mucoromycota	extraction
+hppd_v2	hppd	gained	F12A8562	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	F18FE3D0	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	F2ADAE73	Batrachochytrium dendrobatidis	Chytridiomycota	epa_settings
+hppd_v2	hppd	gained	F2DC5960	Albifimbria verrucaria	Ascomycota	epa_settings
+hppd_v2	hppd	gained	F48E269F	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	F591A93A	Batrachochytrium dendrobatidis	Chytridiomycota	epa_settings
+hppd_v2	hppd	gained	F6610F88	Metschnikowia aff. pulcherrima	Ascomycota	epa_settings
+hppd_v2	hppd	gained	F6D07108	Sugiyamaella casensis	Ascomycota	extraction
+hppd_v2	hppd	gained	F75533D7	Metschnikowia pulcherrima	Ascomycota	extraction
+hppd_v2	hppd	gained	F8031B74	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	F8B45790	Blastobotrys sasensis	Ascomycota	extraction
+hppd_v2	hppd	gained	FBF4BF29	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	FC399414	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	FCC698BD	Batrachochytrium dendrobatidis	Chytridiomycota	epa_settings
+hppd_v2	hppd	gained	FD729873	Rhizopus microsporus	Mucoromycota	epa_settings
+hppd_v2	hppd	gained	FE41F6C9	Fusarium oxysporum	Ascomycota	extraction
+tyrosinase_v2	tyrosinase	gained	F4132733	Albifimbria verrucaria	Ascomycota	epa_settings
+tyrosinase_v2	tyrosinase	gained	F5386186	Collybia sordida	Basidiomycota	epa_settings
+tyrosinase_v2	tyrosinase	gained	F7D28424	Grifola frondosa	Basidiomycota	epa_settings
+tyrosinase_v2	tyrosinase	gained	FE41F6C9	Fusarium oxysporum	Ascomycota	extraction
+ddgs	ddgs	gained	F2DC5960	Albifimbria verrucaria	Ascomycota	extraction
+ddgs	ddgs	gained	FE41F6C9	Fusarium oxysporum	Ascomycota	extraction
+omt_v2	omt	gained	F4132733	Albifimbria verrucaria	Ascomycota	extraction
+omt_v2	omt	gained	FADCCC61	Albifimbria verrucaria	Ascomycota	extraction
+omt_v2	omt	gained	FE41F6C9	Fusarium oxysporum	Ascomycota	extraction
+ayg1	ayg1	gained	FE41F6C9	Fusarium oxysporum	Ascomycota	extraction

@@ -1,0 +1,49 @@
+key	value	status
+extract.rows_in_step	52479	MEASURED
+extract.duplicate_rows_dropped	0	MEASURED
+extract.genomes	22102	MEASURED
+extract.domains_extracted	52479	MEASURED
+extract.failures	0	MEASURED
+extract.genomes_seqdb_fallback	48	MEASURED
+extract.rows_seqdb_fallback	103	MEASURED
+clades.step_id	ggpp_synthase	MEASURED
+clades.n_leaves	375	MEASURED
+clades.rooting_leaves	"[""A0A1D8PH78"", ""B4YA15"", ""D7PHZ5"", ""O14230"", ""P08524"", ""P49349"", ""Q4WEB8"", ""Q92235"", ""Q92250"", ""V6RG22""]"	MEASURED
+clades.rooting_source	decoys (closest paralogs)	MEASURED
+clades.refs_form_clade_free_of_decoys	True	MEASURED
+clades.decoys_share_side_without_refs	True	MEASURED
+clades.decoys_monophyletic	True	MEASURED
+clades.decoy_mrca_size	10	MEASURED
+clades.decoy_mrca_roles	"{""decoy"": 10}"	MEASURED
+clades.target_size	190	MEASURED
+clades.target_refs	2	MEASURED
+clades.target_representatives	154	MEASURED
+clades.target_named_members	34	MEASURED
+clades.named_members_outside_target	"[""A0A0P0ZD79"", ""A0A0U5G0B1"", ""A0A169T193"", ""A0A1B4XBK0"", ""A0A1L7VFX3"", ""A0A1L9UKS1"", ""A0A1V1FVQ6"", ""A0A1Y1C7Q5"", ""A0A2Z6AQX6"", ""A0A2Z6AQX7"", ""A0A2Z6FZ31"", ""A0A348DU52"", ""A0A8K1AY78"", ""A1C8C3"", ""A1DN30"", ""A2PZA5"", ""B2DBE8"", ""B6HFX8"", ""C9K2Q3"", ""F9XLC1"", ""M2U578"", ""M2V8C1"", ""N4V6D4"", ""P9WEP0"", ""P9WEV6"", ""P9WEV7"", ""S0E627"", ""W6JPP9"", ""W6QAE7""]"	MEASURED
+clades.decoy_size	156	MEASURED
+clades.decoy_representatives	146	MEASURED
+placement.queries	52479	MEASURED
+placement.call.decoy	15430	MEASURED
+placement.call.target	31296	MEASURED
+placement.call.unassigned	5753	MEASURED
+placement.long_pendant	151	MEASURED
+support_target.n_ge_0.5	31296	MEASURED
+support_target.n_ge_0.7	31296	MEASURED
+support_target.n_ge_0.9	31291	MEASURED
+support_target.n_ge_0.95	31288	MEASURED
+support_target.n	31296	MEASURED
+support_target.median	1.0	MEASURED
+support_target.min	0.826	MEASURED
+support_target.max	1.0	MEASURED
+support_all_queries_best_clade.n_ge_0.5	46731	MEASURED
+support_all_queries_best_clade.n_ge_0.9	46447	MEASURED
+support_all_queries_best_clade.n	52479	MEASURED
+support_all_queries_best_clade.median	1.0	MEASURED
+support_all_queries_best_clade.min	0.0	MEASURED
+support_all_queries_best_clade.max	1.0	MEASURED
+assign_steps.label.assigned	31296	MEASURED
+assign_steps.label.unassigned	21183	MEASURED
+assign_steps.fusion_candidate_true	0	MEASURED
+assign_steps.assigned_proteins	31296	MEASURED
+assign_steps.genomes_with_assigned	21958	MEASURED
+assign_steps.copy_distribution	"{""1"": 15734, ""2"": 4164, ""3"": 1253, ""4"": 668, ""5"": 79, ""6"": 31, ""7"": 16, ""8"": 11, ""10"": 1, ""12"": 1}"	MEASURED
