@@ -34,6 +34,8 @@ website:
         text: "Pathways and corpus"
       - href: pathway_carotenoid/index.qmd
         text: "Carotenoid genes"
+      - href: antismash_lite/index.qmd
+        text: "antiSMASH"
 
 # Each report page's title would otherwise render twice: once from the .qmd
 # front matter and again as the included REPORT.md's opening H1. See the

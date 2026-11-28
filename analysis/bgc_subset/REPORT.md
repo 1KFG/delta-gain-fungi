@@ -1,21 +1,8 @@
----
-title: "antiSMASH on the BFD genomes: a lite run, what it keeps, what it costs, and how the EBC collaboration used it"
-subtitle: "Validation on 43 genomes, the 24,345-genome v5 snapshot, evidence classes for MIBiG hits"
-date: 2026-11-28
-date-modified: today
-author: "Stajich Lab (written by a Claude session; nothing here is bench-tested)"
-toc-depth: 3
----
+# antiSMASH on the BFD genomes: a lite run, what it keeps, what it costs, and how the EBC collaboration used it
 
-::: {.callout-note}
-## What this is, what it is not, and where it stops being reliable
+**A lite antiSMASH run on BFD genomes: what was tested, what it keeps, and what the output can and cannot say.**
 
-This is a working analysis. It describes how antiSMASH 8.0.4 was run in a reduced ("lite") form on BFD genomes, what was tested to justify that choice, and what the output can and cannot say. **A region called `known` means that its genes resemble a MIBiG 4.0 entry. It does not show that the cluster is intact or that the compound is made.** No compound was confirmed at the bench, and no metabolomics match is claimed here.
-
-The reliable parts are the timing and equality tests (section 4): same regions and same MIBiG tables with and without the expensive flag, on 7 of 7 genomes. They cover Eurotiomycetes, Sordariomycetes, two yeasts, one basidiomycete and one Mucoromycete. They do not cover the 24,345-genome run itself, which other sessions ran. For that run I only counted the merged tables (section 6).
-
-The evidence-class rule (section 5) is my proposal. Its thresholds were not tuned on data.
-:::
+2026-11-28. Working analysis; nothing here is bench-tested. **A region called `known` means that its genes resemble a MIBiG 4.0 entry; it does not show that the cluster is intact or that the compound is made.** The timing and equality tests (section 4) are reliable for the 7 genomes tested. The 24,345-genome v5 snapshot was run by other sessions and is only counted here (section 6). The evidence-class thresholds (section 5) are a proposal and were not tuned on data.
 
 ## 1. Summary in numbers
 
@@ -35,7 +22,7 @@ The evidence-class rule (section 5) is my proposal. Its thresholds were not tune
 - **Lite flags:** `--taxon fungi --genefinding-gff3 --cb-knownclusters`. The BFD gene models are used as they are, so antiSMASH does not predict genes. MIBiG data version 4.0 in 24,227 of the 24,345 v5 genomes; the other 118 have no version recorded in their `run.json`, and all 118 have zero regions (MEASURED from `genomes_v5.tsv.gz`).
 - **Dropped:** `--fullhmmer`, `--clusterhmmer` (Pfam per gene), `--pfam2go` (GO terms), and in the final BFD set `--cb-general`.
 - **Kept per genome (five small files):** `regions`, `cds` (genes in regions), `known` (MIBiG hits per region), `known_pairs` (our gene to MIBiG gene) and `run.json` (versions and mode). Raw antiSMASH output (177 to 479 MB per genome) stays in `$SCRATCH` and is deleted.
-- **Recipe:** [`run_antismash_one.sbatch`](run_antismash_one.sbatch) (`short`, 8 CPUs, 24 GB, 2 h, works in `$SCRATCH`), extractor [`extract_antismash_subset.py`](extract_antismash_subset.py). Environment hooks: `NO_CBG`, `TOPN`, `TRANSL_TABLE`, `MINLEN`, `KEEP_RAW`.
+- **Recipe:** [`run_antismash_one.sbatch`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/run_antismash_one.sbatch) (`short`, 8 CPUs, 24 GB, 2 h, works in `$SCRATCH`), extractor [`extract_antismash_subset.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/extract_antismash_subset.py). Environment hooks: `NO_CBG`, `TOPN`, `TRANSL_TABLE`, `MINLEN`, `KEEP_RAW`.
 - **BFD Nextflow module:** `modules/BFD/ANTISMASH/main.nf` in `Fungi_BFD` runs the lite set by default and allows a full set. It was changed by other sessions after my first commit (75dc089, c5d2407) and is not described further here.
 
 ## 3. Cost on the first 35 genomes (MEASURED)
@@ -48,7 +35,7 @@ The evidence-class rule (section 5) is my proposal. Its thresholds were not tune
 | Raw directory | 177 to 479 MB; 102 MB against 206 MB for A1163 with `--no-zip-output --no-summary-gbk --no-region-gbks`, with no time saving (951 s against 881 s) |
 | Stored size, five files | 21 to 46 KB per genome (3 genomes measured) |
 
-A single timing has a spread of about 10 to 15% between nodes (the same genome took 3,450 and 3,896 s, and 4,247 and 4,408 s). Wall time follows contig count (Spearman 0.80) and not genome size (0.11). Per-genome times are in [`summary/timings.tsv`](summary/timings.tsv).
+A single timing has a spread of about 10 to 15% between nodes (the same genome took 3,450 and 3,896 s, and 4,247 and 4,408 s). Wall time follows contig count (Spearman 0.80) and not genome size (0.11). Per-genome times are in [`summary/timings.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/timings.tsv).
 
 ## 4. What was tested before the lite set was chosen
 
@@ -66,7 +53,7 @@ On *N. sphaerica* CBS 166.26 (1,129 contigs, the slowest genome), `clusterblast`
 | *F. filiformis* (Basidiomycota) | 787 / 291 | 2.7x | identical (38, 4, 7) |
 | *M. hiemalis* (Mucoromycota) | 437 / 147 | 3.0x | identical (11, 1, 1) |
 
-"Identical" means the same coordinates, classes, contig-edge flags and gene counts for regions, and the same accession, similarity and gene hits for `known`. Source: [`FINDINGS.md`](FINDINGS.md) §5 and §12.
+"Identical" means the same coordinates, classes, contig-edge flags and gene counts for regions, and the same accession, similarity and gene hits for `known`. Source: [`FINDINGS.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md) §5 and §12.
 
 ![Figure 1. Wall time with and without `--cb-general`, 7 genomes.](figures/out/fig1_cbgeneral_time.png)
 
@@ -76,7 +63,7 @@ The only table that needs the general ClusterBlast is `blast_top`, which the BFD
 
 ### 4.2 Dropping short contigs does not help
 
-*N. sphaerica* CBS 166.26 wall time (same genome): control 4,308 s; contigs under 5 kb removed 4,742 s (72 regions, identical); under 10 kb removed 4,061 s (71 regions, one lost); `--minlength 10000` 3,708 s (71). The differences lie inside the node spread. Across 33 genomes (2,140 regions) none sits on a contig under 5 kb; 3 sit under 10 kb and 6 under 20 kb. [`filter_contigs.py`](filter_contigs.py) stays in the folder.
+*N. sphaerica* CBS 166.26 wall time (same genome): control 4,308 s; contigs under 5 kb removed 4,742 s (72 regions, identical); under 10 kb removed 4,061 s (71 regions, one lost); `--minlength 10000` 3,708 s (71). The differences lie inside the node spread. Across 33 genomes (2,140 regions) none sits on a contig under 5 kb; 3 sit under 10 kb and 6 under 20 kb. [`filter_contigs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/filter_contigs.py) stays in the folder.
 
 ### 4.3 Keeping the top 5 MIBiG hits instead of the top 3
 
@@ -192,14 +179,14 @@ EBC's gate (a cluster matched to a compound in two or more species) **still fail
 
 | Path | What |
 |---|---|
-| [`REPORT.md`](REPORT.md) | this report |
-| [`FINDINGS.md`](FINDINGS.md) | the working notes with all test tables (sections 1 to 14) |
-| [`README.md`](README.md) | recipe and note for other agents |
-| [`run_antismash_one.sbatch`](run_antismash_one.sbatch), [`extract_antismash_subset.py`](extract_antismash_subset.py) | per-genome run and the extractor |
-| [`build_ebc_table.py`](build_ebc_table.py) | region table builder (adds `evidence_class`) |
-| [`filter_contigs.py`](filter_contigs.py), [`analyze_topn.py`](analyze_topn.py), [`check_translation.py`](check_translation.py) | the tests of §4 |
-| [`summary/`](summary/) | region table v4, timings, variance, contig-filter table, stemphone strain census |
-| [`refs/mibig_json_4.0.tar.gz`](refs/) | the MIBiG 4.0 JSON the builder reads |
-| [`figures/bin/make_figs.py`](figures/bin/make_figs.py) | regenerates the figures and their CSVs: `make_figs.py <v5 folder> figures/out` |
+| [`REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REPORT.md) | this report |
+| [`FINDINGS.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md) | the working notes with all test tables (sections 1 to 14) |
+| [`README.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/README.md) | recipe and note for other agents |
+| [`run_antismash_one.sbatch`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/run_antismash_one.sbatch), [`extract_antismash_subset.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/extract_antismash_subset.py) | per-genome run and the extractor |
+| [`build_ebc_table.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/build_ebc_table.py) | region table builder (adds `evidence_class`) |
+| [`filter_contigs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/filter_contigs.py), [`analyze_topn.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/analyze_topn.py), [`check_translation.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/check_translation.py) | the tests of §4 |
+| [`summary/`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/) | region table v4, timings, variance, contig-filter table, stemphone strain census |
+| [`refs/mibig_json_4.0.tar.gz`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/refs/) | the MIBiG 4.0 JSON the builder reads |
+| [`figures/bin/make_figs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/figures/bin/make_figs.py) | regenerates the figures and their CSVs: `make_figs.py <v5 folder> figures/out` |
 | `Fungi_BFD`: `modules/BFD/ANTISMASH/main.nf`, `nextflow/bin/export_antismash_ebc.py` | BFD module and v5 export (other sessions) |
 | EBC-KT `collab/to-ebc/` | messages 010 to 015 and `ebc-dgf-doagentwork-001` to `-008` |
