@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+from datetime import datetime
 import gzip
 import hashlib
 import importlib.util
@@ -174,7 +175,8 @@ def fetch_ids_from_file(path, ids):
     return out, ""
 
 
-def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16, proteins_map=None):
+def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16, proteins_map=None,
+            newer_than=None):
     rows = []
     for p in cand_paths:
         rows.extend(read_tsv(p))
@@ -182,12 +184,18 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
     by_tag = defaultdict(list)
     for r in sel:
         by_tag[locustag_of(r["protein_id"])].append(r)
+    fallback = set()
     def _fetch(t):
         ids = [r["protein_id"] for r in by_tag[t]]
         if proteins_map is None:
             return fetch_tag(seqdb, t, ids)
         if t not in proteins_map:
             return {}, "no_protein_file_listed_for_prefix"
+        if newer_than is not None and Path(proteins_map[t]).exists() and Path(proteins_map[t]).stat().st_mtime > newer_than:
+            # the file was rewritten after the search started: the search read an older version, which is not on disk.
+            # Use seqdb (the older version); the hit-end check below still applies.
+            fallback.add(t)
+            return fetch_tag(seqdb, t, ids)
         return fetch_ids_from_file(proteins_map[t], ids)
     with ThreadPoolExecutor(workers) as ex:
         res = dict(zip(by_tag, ex.map(_fetch, by_tag)))
@@ -219,7 +227,8 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
         w.writerow(["protein_id", "reason"])
         w.writerows(fails)
     return {"rows_in_step": len(sel), "duplicate_rows_dropped": n_dup, "genomes": len(by_tag),
-            "domains_extracted": n_ok, "failures": len(fails)}
+            "domains_extracted": n_ok, "failures": len(fails),
+            "genomes_seqdb_fallback": len(fallback), "rows_seqdb_fallback": sum(len(by_tag[t]) for t in fallback)}
 
 
 # ---------- representatives ----------
@@ -763,6 +772,7 @@ def main(argv=None):
     e.add_argument("--pad", type=int, default=PAD_DEFAULT)
     e.add_argument("--workers", type=int, default=16)
     e.add_argument("--searched", nargs="*", default=[], help="searched.chunk*.tsv of the search: read each protein from the file the search scored (proteins_path) instead of seqdb")
+    e.add_argument("--newer-than", help="ISO time (search start). With --searched: a protein file with a later mtime was rewritten after the search; read that genome from seqdb instead")
     e.add_argument("--alias", help="prefix alias table (locustag, alias_prefix) for genomes whose protein ids carry another prefix")
     e.add_argument("--out-fasta", required=True)
     e.add_argument("--out-coords", required=True)
@@ -824,8 +834,9 @@ def main(argv=None):
     a = ap.parse_args(argv)
     if a.cmd == "extract":
         pm = load_proteins_map(a.searched, a.alias) if a.searched else None
+        nt = datetime.fromisoformat(a.newer_than).timestamp() if a.newer_than else None
         r = extract(a.candidates, a.step, a.seqdb, a.out_fasta, a.out_coords, a.out_fail,
-                    a.pad, a.workers, proteins_map=pm)
+                    a.pad, a.workers, proteins_map=pm, newer_than=nt)
         Path(a.out_json).write_text(json.dumps(r, indent=1) + "\n")
     elif a.cmd == "select-reps":
         r = select_reps(a.clusters, a.genomes, a.max_reps, a.seed, a.out_ids, a.out_report)
