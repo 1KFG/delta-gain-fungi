@@ -176,3 +176,19 @@ MEASURED on `summary/ebc_regions_v4_43genomes.tsv.gz` (2,841 regions, 43 genomes
 
 ## 14. Stemphone strain census (ebc-037 part A)
 `summary/stemphone_strain_census_bfd.csv`: 114 strain codes from the EBC map. Matched by collection-code pattern against the BFD protein file names only (no BioSample metadata). 54 hit, 53 no hit, 7 not searched (non-collection names). *A. biplanus* NRRL 5071, *A. diversus* NRRL 5074 and *A. conjunctus* NRRL 5080 are in BFD. A no hit can mean the strain is in BFD under a different label.
+
+## 15. Translation checks: the 15 short translations and genetic code table 26 (2026-11-28)
+
+Reruns with raw JSON kept (`NO_CBG=1 KEEP_RAW=1 TOPN=5`, SLURM 32554909 to 32554912), output in `cbg_check/trans/` (git-ignored), compared with `check_translation.py` against the BFD protein FASTA.
+
+| Genome | CDS | Identical | Different | Cause of the differences |
+|---|---|---|---|---|
+| *M. hiemalis* (F00CDB58) | 10,434 | 10,427 | 7 | 5 with a non-zero first-CDS phase (4 phase 2, 1 phase 1); 2 differ only at residue 1 |
+| *F. filiformis* HNY6 (F67CDA18) | 14,976 | 14,968 | 8 | 3 with a non-zero first-CDS phase; 2 differ only at residue 1; 3 where the BFD protein has an internal stop |
+| *P. tannophilus* NRRL Y-2460 (FEE46F7A), table 26, no fix | 4,287 | 753 | 3,534 | wrong genetic code |
+| same, `;transl_table=26` added | 4,287 | 4,250 | 37 | 35 BFD protein with an internal stop; 1 non-zero phase; 1 residue 1 |
+
+- All genes with a non-zero phase on their first CDS line mismatch: 5 of 5 (*M. hiemalis*), 3 of 3 (*F. filiformis*), 1 of 1 (*P. tannophilus*). antiSMASH translates from the first base of the first CDS, so a 5'-partial gene model of phase 1 or 2 is read in the wrong frame. PROPOSED: the module could drop the first 1 or 2 bases of such CDS lines. I did not test that.
+- Residue-1 differences: antiSMASH writes Met where the BFD protein has another residue (an alternative start codon).
+- Table 26 works through the same `transl_table` attribute as table 12 (4 regions in both runs, no MIBiG hit, 94 s against 96 s). One genome only.
+- Mistake in my own check along the way: my first comparison read the first character of a string translation and reported 0 differences. The corrected version reproduces `check_translation.py` (7, 8 and 37).

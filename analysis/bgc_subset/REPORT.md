@@ -71,7 +71,15 @@ antiSMASH ranks hits by core-gene hits and score, not by similarity. On 12 genom
 
 ### 4.4 Genetic code
 
-BFD records `TRANSL_TABLE` 12 (CUG = Ser) for 1,164 genomes, table 1 for 23,441 and table 26 for 1 (MEASURED, `genomes_v5.tsv.gz`). antiSMASH 8.0.4 has no option for it and translates with table 1. For *D. hansenii* CBS767, 3,923 of 5,951 CDS (65.9%) differ from the BFD protein, all Ser in BFD and Leu in antiSMASH. Appending `;transl_table=12` to the GFF3 CDS lines gives 5,951 of 5,951 identical translations and the same 5 regions in 92 s against 86 s. For three other genomes, 15 CDS translate much shorter than the BFD protein; the cause was not investigated. Table 26 was not tested.
+BFD records `TRANSL_TABLE` 12 (CUG = Ser) for 1,164 genomes, table 1 for 23,441 and table 26 for 1 (MEASURED, `genomes_v5.tsv.gz`). antiSMASH 8.0.4 has no option for it and translates with table 1. For *D. hansenii* CBS767, 3,923 of 5,951 CDS (65.9%) differ from the BFD protein, all Ser in BFD and Leu in antiSMASH. Appending `;transl_table=12` to the GFF3 CDS lines gives 5,951 of 5,951 identical translations and the same 5 regions in 92 s against 86 s. For three other genomes, 15 CDS differ from the BFD protein (*M. hiemalis* 7 of 10,434, *F. filiformis* 8 of 14,976); a rerun with the raw output kept shows three causes (MEASURED, [`FINDINGS.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md) §15):
+
+| Cause | *M. hiemalis* | *F. filiformis* |
+|---|---|---|
+| The first CDS line of the gene has a non-zero phase (a gene model that starts mid-codon); antiSMASH translates in another frame and the protein is much shorter | 5 | 3 |
+| Only the first residue differs (antiSMASH shows Met where BFD has another residue: an alternative start codon) | 2 | 2 |
+| The BFD protein itself has an internal stop codon | 0 | 3 |
+
+Every gene with a non-zero first-CDS phase in these genomes mismatches (5 of 5, 3 of 3). Table 26 (*Pachysolen tannophilus* NRRL Y-2460, the only genome): without a fix 753 of 4,287 CDS (17.6%) match the BFD protein; with `;transl_table=26` added 4,250 of 4,287 (99.1%) match, and the 4 regions and the absence of MIBiG hits are the same in both runs. Of the 37 that still differ, 35 have a BFD protein with an internal stop codon, 1 has a non-zero phase and 1 differs only at the first residue. The BFD proteins with internal stops are a database question that I did not count across BFD.
 
 ## 5. Reading the MIBiG hits
 
@@ -168,8 +176,7 @@ EBC's gate (a cluster matched to a compound in two or more species) **still fail
 
 - **A genome type where `--cb-general` matters:** the equality test covers 7 genomes. A BFD-wide check of region counts with and without it would settle whether it ever changes the regions. About 15 minutes per genome without it on `short`.
 - **The wrong genetic code on genomes that have clusters:** only *D. hansenii*, with no MIBiG hits, was tested. A genome with table 12 and many regions would show whether the wrong code changes region or MIBiG calls.
-- **Table 26** (1 genome): not tested.
-- **The cause of 15 short antiSMASH translations:** not investigated.
+- **Proteins with an internal stop codon in BFD:** found in 3 genomes here (3 of 14,976 in *F. filiformis*, 35 of 4,287 in *P. tannophilus*); not counted over BFD.
 - **Intact clusters:** no check that a `known` region is a complete cluster.
 - **Bench confirmation:** none.
 - **v5 cost and flags:** not measured by me.
