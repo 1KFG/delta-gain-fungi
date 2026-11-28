@@ -103,6 +103,7 @@ def main():
     ap.add_argument("--tree-col", default="tree_rank_primary_rooted_1613")
     ap.add_argument("--order", choices=["taxonomy", "tree"], default="taxonomy")
     ap.add_argument("--min-n", type=int, default=25)
+    ap.add_argument("--footnote", action="append", default=[], help="extra legend line (repeatable)")
     ap.add_argument("--name", required=True)
     ap.add_argument("--out-dir", required=True)
     a = ap.parse_args()
@@ -155,7 +156,7 @@ def main():
     W = x_bar + bar_w + 0.6
     h_step, h_mod, h_pw = 1.35, 0.62, 0.30
     y0 = h_pw + h_mod + h_step + 0.1
-    h_leg = 1.25
+    h_leg = 1.25 + 1.0 + 0.2 * 3
     H = y0 + nrow * rh + 0.3 + h_leg
     fig = plt.figure(figsize=(W, H), dpi=200, facecolor=SURFACE)
     ax = fig.add_axes([0, 0, 1, 1])
@@ -242,13 +243,19 @@ def main():
             fontsize=6.6, color=INK2, va="center")
     # dot legend
     xd = x_ph + 8.1
-    ax.text(xd, yl, "Dot area: median copies among genomes with the step (target steps only)", fontsize=7, color=INK, va="top")
+    yr = yl
+    if xd + 5.0 > W:  # narrow figure: put the second legend block below the first
+        xd, yr = x_ph, yr + 1.0
+    ax.text(xd, yr, "Dot area: median copies among genomes with the step (target steps only)", fontsize=7, color=INK, va="top")
     for k, mv in enumerate([1, 2, 3, 4, 6]):
         cx = xd + 0.2 + k * 0.55
-        ax.add_patch(Circle((cx, yl + 0.30), 0.03 * np.sqrt(mv), facecolor=INK, edgecolor="none"))
-        ax.text(cx, yl + 0.50, f"{mv}" + ("+" if mv == 6 else ""), fontsize=6.4, color=INK2, ha="center", va="top")
-    ax.text(xd, yl + 0.78, "† the target holds nearly all candidate proteins of the step, so the call is close to an HMM hit.", fontsize=6.6, color=INK2, va="top")
-    ax.text(xd, yl + 0.97, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
+        ax.add_patch(Circle((cx, yr + 0.30), 0.03 * np.sqrt(mv), facecolor=INK, edgecolor="none"))
+        ax.text(cx, yr + 0.50, f"{mv}" + ("+" if mv == 6 else ""), fontsize=6.4, color=INK2, ha="center", va="top")
+    if any(c.startswith("target holds") for c in steps.caveat):
+        ax.text(xd, yr + 0.78, "† the target holds nearly all candidate proteins of the step, so the call is close to an HMM hit.", fontsize=6.6, color=INK2, va="top")
+    ax.text(xd, yr + 0.97, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
+    for k, fn in enumerate(a.footnote):
+        ax.text(xd, yr + 1.16 + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
     fig.savefig(out / f"{a.name}.png", dpi=200, facecolor=SURFACE)
     fig.savefig(out / f"{a.name}.svg", facecolor=SURFACE)
     plt.close(fig)
