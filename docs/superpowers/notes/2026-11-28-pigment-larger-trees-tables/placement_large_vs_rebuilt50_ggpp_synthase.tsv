@@ -1,0 +1,2 @@
+tree	pathway	step	queries	placed_before	placed_after	labels_before	labels_after	target_before	target_after	genomes_target_before	genomes_target_after	assign_steps_genomes_before	assign_steps_genomes_after	label_changes	genomes_lost	genomes_gained	n_placements_ge7_before	n_placements_ge7_after
+ggpp_synthase	carotenoid	ggpp_synthase	52479	52479	52479	decoy=881;target=51393;unassigned=205	decoy=17059;target=30799;unassigned=4621	51393	30799	22089	22025	22089	22025	21644	70	6	999	796

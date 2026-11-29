@@ -1,0 +1,33 @@
+{
+ "leaves_old": 311,
+ "leaves_new": 611,
+ "shared_leaves": 190,
+ "target_old": 159,
+ "target_new": 387,
+ "target_report_old": 159,
+ "target_report_new": 387,
+ "anchor_leaves_shared": 11,
+ "anchor_label_changes": 0,
+ "anchor_changes": {},
+ "anchors_in_target_old": [
+  "WEV88680.1"
+ ],
+ "anchors_in_target_new": [
+  "WEV88680.1"
+ ],
+ "shared_leaf_label_changes_all": 2,
+ "label_counts_old": {
+  "outgroup": 6,
+  "-": 1,
+  "decoy": 145,
+  "target": 159
+ },
+ "label_counts_new": {
+  "outgroup": 6,
+  "-": 1,
+  "target": 387,
+  "decoy": 217
+ },
+ "anchors_only_old": [],
+ "anchors_only_new": []
+}

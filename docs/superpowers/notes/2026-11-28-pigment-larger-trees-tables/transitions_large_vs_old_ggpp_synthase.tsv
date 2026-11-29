@@ -1,0 +1,6 @@
+tree	transition	proteins
+ggpp_synthase	decoy->target	101
+ggpp_synthase	decoy->unassigned	827
+ggpp_synthase	target->decoy	564
+ggpp_synthase	target->unassigned	34
+ggpp_synthase	unassigned->decoy	1993

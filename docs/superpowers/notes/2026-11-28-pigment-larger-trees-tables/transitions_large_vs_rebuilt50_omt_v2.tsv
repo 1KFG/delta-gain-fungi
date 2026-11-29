@@ -1,0 +1,4 @@
+tree	transition	proteins
+omt_v2	decoy->target	2
+omt_v2	decoy->unassigned	89
+omt_v2	unassigned->decoy	5

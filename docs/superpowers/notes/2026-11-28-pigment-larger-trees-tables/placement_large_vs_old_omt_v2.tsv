@@ -1,0 +1,2 @@
+tree	pathway	step	queries	placed_before	placed_after	labels_before	labels_after	target_before	target_after	genomes_target_before	genomes_target_after	assign_steps_genomes_before	assign_steps_genomes_after	label_changes	genomes_lost	genomes_gained	n_placements_ge7_before	n_placements_ge7_after
+omt_v2	mycosporine	omt	14441	14441	14441	decoy=2702;target=11733;unassigned=6	decoy=1466;outgroup=1;target=12885;unassigned=89	11733	12885	10449	10629	10449	10629	1243	0	180	561	596
