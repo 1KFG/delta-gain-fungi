@@ -10,6 +10,7 @@ Subcommands (the step id is always an argument):
   make-refset  write the reference-alignment FASTA (refs, decoys, members, outgroups, representatives)
   make-labels  table of labelled leaves (references and named members) with their taxonomic class
   subclade-report  candidates per lineage subclade and nearest labelled leaf of each representative
+  batch        run many of the commands above from a job table; a failing job is recorded and the others run
 Named members (role named_member) are tree leaves only: never references, decoys or cutoff input.
 
 The clade rule and the tree code are reused from analysis/enzymes_UPO (imported, not edited):
@@ -27,8 +28,10 @@ import importlib.util
 import io
 import json
 import random
+import shlex
 import subprocess
 import sys
+import traceback
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -704,6 +707,57 @@ def run_summarize(out_dir, assigned_tsv, summary_path):
     return len(items)
 
 
+# ---------- batch run with per-job failure catching ----------
+
+FAILURE_COLUMNS = ["step", "stage", "error"]
+
+
+def run_jobs(jobs, failures_path=None, log=sys.stderr):
+    """Run jobs one after the other. A failing job does not stop the others.
+
+    jobs: iterable of (step, stage, callable). A job fails when it raises an Exception or ends with
+    SystemExit and a non-zero code (a stage such as `clades` exits 3 when the references do not form
+    a clade). Returns the list of failures: dicts with step, stage, error. When failures_path is given
+    the failures are written there as a TSV (header only when there is none).
+    """
+    failures = []
+    for step, stage, job in jobs:
+        try:
+            job()
+        except SystemExit as e:
+            if e.code not in (0, None):
+                failures.append(dict(step=step, stage=stage, error=f"exit status {e.code}"))
+        except Exception as e:  # noqa: BLE001 - one failing step must not stop the others
+            msg = f"{type(e).__name__}: {e}".replace("\t", " ").replace("\n", " ")
+            failures.append(dict(step=step, stage=stage, error=msg))
+            print(traceback.format_exc(), file=log)
+    if failures_path:
+        _write_dicts(failures_path, failures, FAILURE_COLUMNS)
+    return failures
+
+
+def read_jobs(jobs_tsv):
+    """Job table: TSV with columns step, stage, args. `args` is the argument string of one step5_place
+    command, for example `placements --assign a.tsv --step s --out p.tsv --out-detail d.tsv`.
+    The first word of `args` is the command and must equal `stage`."""
+    rows = read_tsv(jobs_tsv)
+    out = []
+    for r in rows:
+        argv = shlex.split(r["args"])
+        if not argv or argv[0] != r["stage"]:
+            raise ValueError(f"job for step {r['step']}: args must start with the stage {r['stage']!r}")
+        if argv[0] == "batch":
+            raise ValueError(f"job for step {r['step']}: a batch job cannot start a batch")
+        out.append((r["step"], r["stage"], argv))
+    return out
+
+
+def run_batch(jobs_tsv, failures_path):
+    """Run the job table. Returns the failures list; the CLI exits non-zero when it is not empty."""
+    jobs = [(step, stage, (lambda argv=argv: main(argv))) for step, stage, argv in read_jobs(jobs_tsv)]
+    return run_jobs(jobs, failures_path)
+
+
 # ---------- CLI ----------
 
 def main(argv=None):
@@ -768,6 +822,9 @@ def main(argv=None):
     sr.add_argument("--detail", required=True)
     sr.add_argument("--clusters")
     sr.add_argument("--out-dir", required=True)
+    bt = sub.add_parser("batch", help="run the commands of a job table (step, stage, args); failures do not stop the rest")
+    bt.add_argument("--jobs", required=True)
+    bt.add_argument("--failures", required=True, help="TSV written with step, stage, error of each failed job")
     m = sub.add_parser("summarize")
     m.add_argument("--out-dir", required=True)
     m.add_argument("--assigned")
@@ -796,6 +853,13 @@ def main(argv=None):
         r = make_labels(a.refs, a.ref_classes, a.members, a.provenance, a.step, a.out)
     elif a.cmd == "subclade-report":
         r = run_subclade_report(a.tree, a.clade_members, a.labels, a.detail, a.clusters, a.out_dir)
+    elif a.cmd == "batch":
+        failed = run_batch(a.jobs, a.failures)
+        n = len(read_jobs(a.jobs))
+        print(json.dumps({"jobs": n, "failed": len(failed)}), file=sys.stderr)
+        for f in failed:
+            print(f"FAILED step={f['step']} stage={f['stage']}: {f['error']}", file=sys.stderr)
+        sys.exit(1 if failed else 0)
     else:
         r = run_summarize(a.out_dir, a.assigned, a.out)
     print(json.dumps(r), file=sys.stderr)
