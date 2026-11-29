@@ -11,4 +11,4 @@ carotenoid	carotenoid	tsp2	rd	step5/carotenoid/tsp2/assigned.PROVISIONAL.tsv	sin
 carotenoid	carotenoid	tdh	rd	step5/carotenoid/tdh_id80/assigned.PROVISIONAL.tsv	single_ref	
 carotenoid	carotenoid	ylo1	rd	hits	hit_only	
 carotenoid	carotenoid	crtr	rd	hits	hit_only	
-carotenoid	carotenoid	astaxanthin_synthase	rd	hits	hit_only	
+carotenoid	carotenoid	astaxanthin_synthase	rd	hits	hit_only	owner 2026-11-28: search hits at floor 300 bits (4,459 candidates, 1,937 genomes); target holds only the 2 references, so no placed call

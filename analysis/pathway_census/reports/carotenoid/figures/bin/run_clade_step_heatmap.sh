@@ -9,6 +9,7 @@ D=results/copy_matrix_carotenoid_heatmap
  --steps-config reports/carotenoid/figures/bin/carotenoid_heatmap_steps.tsv --modules reports/pigment_heatmap/pathway_modules.DRAFT.tsv \
  --species-parquet "$SP" --class-order reports/pigment_heatmap/tables/tree_vs_taxonomy/class_order_compare.tsv --order taxonomy --min-n 25 \
  --note-below "ggpp_synthase (grey): percent = genomes with a call in the target of the OLD tree (21,958 genomes). The target is unstable under bootstrap on all trees tested, so it is family present, not placed." \
- --note-below "ylo1, crtr, astaxanthin_synthase (grey): percent = genomes with at least one search hit at the cutoff used (crtr: 68.1 bits, family present; astaxanthin_synthase: 12 hits in 12 genomes). No placement." \
+ --note-below "ylo1, crtr, astaxanthin_synthase (grey): percent = genomes with at least one search hit. No placement. ylo1 and crtr: at the cutoff used (crtr 68.1 bits, family present)." \
+ --note-below "astaxanthin_synthase: floor 300 bits, 4,459 hits in 1,937 of 23,376 genomes. The target holds only the 2 references, so these are search hits only." \
  --note-below "cars and tsp3 (‡) are one protein set (319 of 319 tsp3 proteins are also cars proteins), so their columns are not independent. carx cannot be placed and is not shown." \
  --name fig_clade_step_heatmap_class --out-dir reports/carotenoid/figures/out

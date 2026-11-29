@@ -52,7 +52,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--config", type=Path, required=True)
     ap.add_argument("--root", action="append", required=True)
-    ap.add_argument("--search-dir", action="append", required=True, help="PATHWAY_SET=dir with searched.chunk*.tsv and candidates.chunk*.tsv.zst")
+    ap.add_argument("--search-dir", action="append", required=True, help="PATHWAY_SET=dir with searched.chunk*.tsv and candidates.chunk*.tsv.zst. PATHWAY_SET:STEP=dir overrides the folder of the candidates of one hit-only step (the searched genomes still come from PATHWAY_SET=dir).")
     ap.add_argument("--genomes", type=Path, required=True, help="genomes.tsv.zst (locustag, has_proteins, ...)")
     ap.add_argument("--prefix-aliases", type=Path, required=True)
     ap.add_argument("--pathway-set", action="append", required=True)
@@ -79,7 +79,8 @@ def main():
         frames, counts, hitrows = [], [], []
         for _, r in c.iterrows():
             if r.source == "hits":
-                cand = pd.concat([read_tsv(f, usecols=["protein_id", "step_id"]) for f in sorted(glob.glob(str(sd / "candidates.chunk*.tsv.zst")))])
+                hd = Path(sdirs.get(f"{ps}:{r.step}", sd))
+                cand = pd.concat([read_tsv(f, usecols=["protein_id", "step_id"]) for f in sorted(glob.glob(str(hd / "candidates.chunk*.tsv.zst")))])
                 cand = cand[cand.step_id == r.step].drop_duplicates()
                 cand["locustag"] = [alias.get(p.split("_")[0], p.split("_")[0]) for p in cand.protein_id]
                 h = cand.groupby("locustag").protein_id.nunique().rename("hit_copies").reset_index()

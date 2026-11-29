@@ -323,9 +323,9 @@ Sordariomycetes	crtr	5958	report_files	5981	5958	0
 Tremellomycetes	crtr	554	report_files	556	554	0
 Ustilaginomycetes	crtr	132	report_files	133	132	0
 Wallemiomycetes	crtr	51	report_files	51	51	0
-Agaricomycetes	astaxanthin_synthase	0	report_files	1844	0	0
+Agaricomycetes	astaxanthin_synthase	1392	report_files	1844	1392	0
 Chytridiomycetes	astaxanthin_synthase	0	report_files	82	0	0
-Cystobasidiomycetes	astaxanthin_synthase	0	report_files	29	0	0
+Cystobasidiomycetes	astaxanthin_synthase	3	report_files	29	3	0
 Dipodascomycetes	astaxanthin_synthase	0	report_files	393	0	0
 Dothideomycetes	astaxanthin_synthase	0	report_files	2724	0	0
 Eurotiomycetes	astaxanthin_synthase	0	report_files	3201	0	0
@@ -336,7 +336,7 @@ Lecanoromycetes	astaxanthin_synthase	0	report_files	478	0	0
 Leotiomycetes	astaxanthin_synthase	0	report_files	429	0	0
 Lipomycetes	astaxanthin_synthase	0	report_files	59	0	0
 Malasseziomycetes	astaxanthin_synthase	0	report_files	82	0	0
-Microbotryomycetes	astaxanthin_synthase	0	report_files	318	0	0
+Microbotryomycetes	astaxanthin_synthase	1	report_files	318	1	0
 Mortierellomycetes	astaxanthin_synthase	0	report_files	100	0	0
 Mucoromycetes	astaxanthin_synthase	0	report_files	273	0	0
 Neocallimastigomycetes	astaxanthin_synthase	0	report_files	25	0	0
@@ -347,7 +347,7 @@ Pucciniomycetes	astaxanthin_synthase	0	report_files	116	0	0
 Saccharomycetes	astaxanthin_synthase	0	report_files	2560	0	0
 Schizosaccharomycetes	astaxanthin_synthase	0	report_files	67	0	0
 Sordariomycetes	astaxanthin_synthase	0	report_files	5981	0	0
-Tremellomycetes	astaxanthin_synthase	12	report_files	556	12	0
+Tremellomycetes	astaxanthin_synthase	536	report_files	556	536	0
 Ustilaginomycetes	astaxanthin_synthase	0	report_files	133	0	0
 Wallemiomycetes	astaxanthin_synthase	0	report_files	51	0	0
 Agaricomycetes	ggpp_synthase	1683	pv_oldtree_ggpp	1844	1683	0
@@ -674,9 +674,9 @@ Sordariomycetes	crtr	5958	pv_oldtree_ggpp	5981	5958	0
 Tremellomycetes	crtr	554	pv_oldtree_ggpp	556	554	0
 Ustilaginomycetes	crtr	132	pv_oldtree_ggpp	133	132	0
 Wallemiomycetes	crtr	51	pv_oldtree_ggpp	51	51	0
-Agaricomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	1844	0	0
+Agaricomycetes	astaxanthin_synthase	1392	pv_oldtree_ggpp	1844	1392	0
 Chytridiomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	82	0	0
-Cystobasidiomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	29	0	0
+Cystobasidiomycetes	astaxanthin_synthase	3	pv_oldtree_ggpp	29	3	0
 Dipodascomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	393	0	0
 Dothideomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	2724	0	0
 Eurotiomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	3201	0	0
@@ -687,7 +687,7 @@ Lecanoromycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	478	0	0
 Leotiomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	429	0	0
 Lipomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	59	0	0
 Malasseziomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	82	0	0
-Microbotryomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	318	0	0
+Microbotryomycetes	astaxanthin_synthase	1	pv_oldtree_ggpp	318	1	0
 Mortierellomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	100	0	0
 Mucoromycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	273	0	0
 Neocallimastigomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	25	0	0
@@ -698,6 +698,6 @@ Pucciniomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	116	0	0
 Saccharomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	2560	0	0
 Schizosaccharomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	67	0	0
 Sordariomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	5981	0	0
-Tremellomycetes	astaxanthin_synthase	12	pv_oldtree_ggpp	556	12	0
+Tremellomycetes	astaxanthin_synthase	536	pv_oldtree_ggpp	556	536	0
 Ustilaginomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	133	0	0
 Wallemiomycetes	astaxanthin_synthase	0	pv_oldtree_ggpp	51	0	0

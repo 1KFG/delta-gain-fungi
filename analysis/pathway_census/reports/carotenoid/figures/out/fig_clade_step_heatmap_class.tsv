@@ -156,7 +156,7 @@ Schizosaccharomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	sing
 Schizosaccharomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	12.0000
 Schizosaccharomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	67	0	0.0000		0	1	12.0000
 Agaricomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
-Agaricomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1844	1392	0.7549	2.0000	13	1	13.0000
 Agaricomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
 Agaricomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1844	0	0.0000		0	1	13.0000
 Agaricomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1844	1771	0.9604	2.0000	12	1	13.0000
@@ -169,7 +169,7 @@ Agaricomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_r
 Agaricomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
 Agaricomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1844	1	0.0005	1.0000	1	1	13.0000
 Tremellomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
-Tremellomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	556	12	0.0216	1.0000	1	1	14.0000
+Tremellomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	556	536	0.9640	1.0000	9	1	14.0000
 Tremellomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
 Tremellomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	556	0	0.0000		0	1	14.0000
 Tremellomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	556	554	0.9964	1.0000	5	1	14.0000
@@ -182,7 +182,7 @@ Tremellomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_
 Tremellomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
 Tremellomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	556	0	0.0000		0	1	14.0000
 Microbotryomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	318	0	0.0000		0	1	15.0000
-Microbotryomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	318	1	0.0031	1.0000	1	1	15.0000
 Microbotryomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	318	0	0.0000		0	1	15.0000
 Microbotryomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	318	0	0.0000		0	1	15.0000
 Microbotryomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	318	317	0.9969	1.0000	4	1	15.0000
@@ -208,7 +208,7 @@ Pucciniomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_
 Pucciniomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	116	0	0.0000		0	1	16.0000
 Pucciniomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	116	0	0.0000		0	1	16.0000
 Cystobasidiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	29	0	0.0000		0	1	17.0000
-Cystobasidiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	29	3	0.1034	1.0000	1	1	17.0000
 Cystobasidiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	29	0	0.0000		0	1	17.0000
 Cystobasidiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	29	0	0.0000		0	1	17.0000
 Cystobasidiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	29	29	1.0000	1.0000	2	1	17.0000
@@ -393,7 +393,7 @@ Umbelopsidomycetes	Mucoromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	
 Xylobotryomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
 Xylonomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
 Zoopagomycetes	Zoopagomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
-(no label)	Microsporidia	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	177	0	0.0000		0	0	
+(no label)	Microsporidia	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	177	1	0.0056	1.0000	1	0	
 Agaricostilbomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	5	0	0.0000		0	0	
 Alloascoideomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	3	0	0.0000		0	0	
 Aphelidea	Aphelidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
@@ -406,7 +406,7 @@ Candelariomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_on
 Caulochytriomycetes	Chytridiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
 Classiculomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
 Coniocybomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
-Dacrymycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	4	1.0000	7.0000	8	0	
 Dimargaritomycetes	Kickxellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	7	0	0.0000		0	0	
 Endogonomycetes	Mucoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	5	0	0.0000		0	0	
 Entomophthoromycetes	Entomophthoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	9	0	0.0000		0	0	

@@ -7,6 +7,7 @@ import pandas as pd
 ap = argparse.ArgumentParser()
 ap.add_argument("--report-script", required=True); ap.add_argument("--rd-results", required=True)
 ap.add_argument("--pv-results", required=True); ap.add_argument("--genomes", required=True); ap.add_argument("--species", required=True)
+ap.add_argument("--astax-search-dir", default=None, help="search folder whose astaxanthin_synthase hits replace the carotenoid_full ones (floor-300 run)")
 ap.add_argument("--heatmap-tsv", required=True); ap.add_argument("--out", required=True)
 a = ap.parse_args()
 sp = importlib.util.spec_from_file_location("fp", a.report_script); fp = importlib.util.module_from_spec(sp); sp.loader.exec_module(fp)
@@ -16,6 +17,8 @@ R = Path(a.rd_results); P = {s: R / f"step5/carotenoid/{d}/assigned.PROVISIONAL.
 tax = fp.load_taxonomy(a.species)
 loc = [r["locustag"] for r in fp.read_tsv(a.genomes) if r["has_proteins"].strip().lower() == "true"]
 hits = fp.hits_by_step(R / "search/carotenoid_full")
+if a.astax_search_dir:
+    hits["astaxanthin_synthase"] = fp.hits_by_step(a.astax_search_dir)["astaxanthin_synthase"]
 variants = {"report_files": dict(P), "pv_oldtree_ggpp": {**P, "ggpp_synthase": Path(a.pv_results) / "step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv"}}
 steps = list(P) + ["ylo1", "crtr", "astaxanthin_synthase"]
 h = pd.read_csv(a.heatmap_tsv, sep="\t"); h = h[h.shown == 1]
