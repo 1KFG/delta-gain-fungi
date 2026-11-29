@@ -1,0 +1,6 @@
+step	n_tips	present	absent	prevalence	AIC_ER	AIC_ARD	model_lower_AIC	delta_AIC_ARD_minus_ER	rate_01	rate_10	gains	losses	uncertain	gains_tip	gains_internal	losses_tip	losses_internal	parsimony_gains_late	parsimony_gains_early	gains_ER	losses_ER	uncertain_ER	gains_ARD	losses_ARD	uncertain_ARD
+rad5	1609	1336	273	0.8303	1035.1	1008.2	ARD	-26.8	1.1784	0.2448	77	40	110	63	14	38	2	35	45	16	92	95	77	40	110
+polh	1609	1529	80	0.9503	530.6	527.3	ARD	-3.3	1.4734	0.1665	13	34	97	10	3	32	2	0	6	0	59	9	13	34	97
+polk	1609	1357	252	0.8434	590.3	566.6	ARD	-23.6	0.0	0.2381	0	68	6	0	0	55	13	1	4	0	63	18	0	68	6
+rev1	1609	1445	164	0.8981	812.5	790.1	ARD	-22.3	1.0991	0.265	27	54	95	25	2	50	4	17	30	2	77	86	27	54	95
+rad6	1609	1441	168	0.8956	972.5	921.8	ARD	-50.7	3.0123	0.4371	20	52	241	20	0	48	4	16	25	10	92	78	20	52	241

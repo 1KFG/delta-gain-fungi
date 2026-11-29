@@ -1,0 +1,6 @@
+step	n_tips	present	absent	prevalence	AIC_ER	AIC_ARD	model_lower_AIC	delta_AIC_ARD_minus_ER	rate_01	rate_10	gains	losses	uncertain	gains_tip	gains_internal	losses_tip	losses_internal	parsimony_gains_late	parsimony_gains_early	gains_ER	losses_ER	uncertain_ER	gains_ARD	losses_ARD	uncertain_ARD
+cpd_photolyase	1609	975	634	0.606	1159.5	1154.6	ARD	-4.9	0.6772	0.4377	80	46	141	74	6	40	6	93	93	73	50	154	80	46	141
+cry_dash	1609	896	713	0.5569	860.0	853.6	ARD	-6.4	0.2343	0.4251	30	53	73	18	12	46	7	53	48	34	50	67	30	53	73
+photolyase_64	1609	771	838	0.4792	953.3	904.7	ARD	-48.6	0.1376	0.6893	13	85	83	12	1	70	15	46	42	28	66	86	13	85	83
+atl	1609	871	738	0.5413	1914.8	1873.9	ARD	-40.9	0.5972	1.745	10	238	334	9	1	222	16	62	129	21	138	717	10	238	334
+mgmt	1609	80	1529	0.0497	379.9	323.7	ARD	-56.2	0.0531	1.1881	12	22	51	10	2	20	2	33	28	21	6	35	12	22	51

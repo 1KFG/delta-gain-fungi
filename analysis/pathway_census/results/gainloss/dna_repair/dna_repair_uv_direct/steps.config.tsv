@@ -1,0 +1,6 @@
+step	source
+cpd_photolyase	results/step5/dna_repair_v3/photolyase/assigned.cpd_photolyase.PROVISIONAL.tsv
+cry_dash	results/step5/dna_repair_v3/photolyase/assigned.cry_dash.PROVISIONAL.tsv
+photolyase_64	results/step5/dna_repair_v3/photolyase/assigned.photolyase_64.PROVISIONAL.tsv
+atl	results/step5/dna_repair_v3/mgmt_atl/assigned.atl.PROVISIONAL.tsv
+mgmt	results/step5/dna_repair_v3/mgmt_atl/assigned.mgmt.PROVISIONAL.tsv
