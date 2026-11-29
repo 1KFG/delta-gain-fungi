@@ -28,11 +28,15 @@ null_replicate <- function(tree, params, root = "stationary", match_tol = 0) {
 }
 
 # Fit ER and ARD to the real tip states of every step; return params (best model by AIC) for the simulation.
-fit_params_by_aic <- function(tree, calls, steps) {
+# force_er: optional character vector of steps simulated under ER even when ARD has the lower AIC (used when the ARD gain rate is 0, which gives
+# a stationary root with every tip absent and no matched replicate; the choice is recorded in the `model` column and in `forced`).
+fit_params_by_aic <- function(tree, calls, steps, force_er = character(0)) {
   do.call(rbind, lapply(steps, function(s) {
     v <- setNames(suppressWarnings(as.numeric(calls[[s]])), calls$locustag)[tree$tip.label]
     fe <- asr_binary(tree, v, "ER", Ntrials = 5); fa <- asr_binary(tree, v, "ARD", Ntrials = 5)
-    best <- if (fa$AIC < fe$AIC) fa else fe; m <- if (fa$AIC < fe$AIC) "ARD" else "ER"
-    data.frame(step = s, model = m, r01 = best$rate_01, r10 = best$rate_10, root_p1 = best$p1[Ntip(tree) + 1], n_present = sum(v), AIC_ER = fe$AIC, AIC_ARD = fa$AIC)
+    use_ard <- fa$AIC < fe$AIC && !(s %in% force_er)
+    best <- if (use_ard) fa else fe; m <- if (use_ard) "ARD" else "ER"
+    data.frame(step = s, model = m, r01 = best$rate_01, r10 = best$rate_10, root_p1 = best$p1[Ntip(tree) + 1], n_present = sum(v), AIC_ER = fe$AIC, AIC_ARD = fa$AIC,
+               forced = s %in% force_er && fa$AIC < fe$AIC)
   }))
 }

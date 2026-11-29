@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 # Model-aware variant of run_null_sim.R (each step under its AIC-best model, ER or ARD). Parametric-bootstrap null for co-events. One task = `nrep` replicates.
-# Usage: Rscript bin/run_null_sim.R --primary <dir with primary.rds> --outdir <dir> --nrep 100 --task 1 [--root stationary|asr|flat] [--match_tol 0.1] [--seed 20261122]
+# Usage: Rscript bin/run_null_sim.R --primary <dir with primary.rds> --outdir <dir> --nrep 100 --task 1 [--root stationary|asr|flat] [--match_tol 0.1] [--seed 20261122] [--force_er step1,step2]
 # Steps are simulated independently of each other on the common tree of the primary run, with the ARD rates fitted
 # to the real tip states of each step. Each replicate is refitted and reconstructed with the same code as the real data.
 suppressPackageStartupMessages({library(ape)})
@@ -11,7 +11,8 @@ for (i in seq(1, length(a), 2)) opt[[sub("^--", "", a[i])]] <- a[i + 1]
 opt$nrep <- as.integer(opt$nrep); opt$task <- as.integer(opt$task); opt$seed <- as.integer(opt$seed); opt$match_tol <- as.numeric(opt$match_tol)
 prim <- readRDS(file.path(opt$primary, "primary.rds")); tree <- prim$common_tree
 cal <- read.delim(file.path(opt$primary, "calls.tsv"), stringsAsFactors = FALSE)
-params <- fit_params_by_aic(tree, cal, prim$steps)
+force_er <- if (!is.null(opt$force_er) && nzchar(opt$force_er)) strsplit(opt$force_er, ",")[[1]] else character(0)
+params <- fit_params_by_aic(tree, cal, prim$steps, force_er)
 dir.create(opt$outdir, showWarnings = FALSE, recursive = TRUE)
 if (opt$task == 1) write.table(params, file.path(opt$outdir, "sim_params.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
 set.seed(opt$seed + 1000 * opt$task)

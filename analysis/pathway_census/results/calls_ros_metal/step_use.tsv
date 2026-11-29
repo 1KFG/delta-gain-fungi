@@ -1,0 +1,16 @@
+step	label	tree	use	source	rows	rows_assigned	genomes_with_call
+ccs1	target	sod2_joint	placed call (gain/loss)	results/step5/ros_metal/sod2_joint/assigned.ccs1.PROVISIONAL.tsv	19984	19984	19444
+laccase_abr2	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.laccase_abr2.PROVISIONAL.tsv	9631	1151	1125
+laccase_diphenol	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.laccase_diphenol.PROVISIONAL.tsv	402	402	215
+mco_abr1	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.mco_abr1.PROVISIONAL.tsv	1918	1915	1895
+nox_a	target	nox07_joint	placed call (gain/loss)	results/step5/ros_metal/nox07_joint/assigned.nox_a.PROVISIONAL.tsv	12302	12302	11919
+nox_b	target	nox07_joint	placed call (gain/loss)	results/step5/ros_metal/nox07_joint/assigned.nox_b.PROVISIONAL.tsv	8904	8904	8848
+nrps_coprinoferrin_type	target	nrps2_joint	placed call (gain/loss)	results/step5/ros_metal/nrps2_joint/assigned.nrps_coprinoferrin_type.PROVISIONAL.tsv	687	687	674
+nrps_fusarinine_type	target	nrps2_joint	placed call (gain/loss)	results/step5/ros_metal/nrps2_joint/assigned.nrps_fusarinine_type.PROVISIONAL.tsv	8845	8845	8068
+pca1_cd_atpase	target	p1b2_joint	placed call (gain/loss)	results/step5/ros_metal/p1b2_joint/assigned.pca1_cd_atpase.PROVISIONAL.tsv	21516	20458	13234
+sod_cu_only	target	sod2_joint	placed call (gain/loss)	results/step5/ros_metal/sod2_joint/assigned.sod_cu_only.PROVISIONAL.tsv	24216	24209	16479
+sod_cuzn	target	sod2_joint	placed call (gain/loss)	results/calls_ros_metal/sod_cuzn_floor140.assigned.tsv.zst	23783	23039	21172
+cu_atpase_p1b	family present	p1b2_joint	family present (hit only; not in gain/loss)	results/search/ros_metal_full/candidates.chunk*.PROVISIONAL.tsv.zst			22875
+ferric_reductase	family present	nox07_joint	family present (hit only; not in gain/loss)	results/search/ros_metal_full/candidates.chunk*.PROVISIONAL.tsv.zst			23034
+ferroxidase_fet3	family present	mco2_joint	family present (hit only; not in gain/loss)	results/search/ros_metal_full/candidates.chunk*.PROVISIONAL.tsv.zst			20672
+nrps_ferrichrome_type	family present	nrps2_joint	family present (hit only; not in gain/loss)	results/search/ros_metal_full/candidates.chunk*.PROVISIONAL.tsv.zst			13388
