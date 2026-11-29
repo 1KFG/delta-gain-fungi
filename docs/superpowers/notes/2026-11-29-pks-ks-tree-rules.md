@@ -58,3 +58,20 @@ Otherwise the label is `family present`. A flag `unstable_leaf_set` is added whe
 - Leaves: the 532 representatives of the 0.8 joint tree (`pks_joint_id0.8/rep_ids.txt`), the 4 references, 5 decoys, 18 named leaves of the full-length 0.8 tree, plus the outgroups. No new clustering is run. The clusters were made on the full-length domains at identity 0.8, coverage 0.8. The draw did not act (`reps_summary.json`: `capped` false, 532 of 532 selected), so the draw does not depend on the cut.
 - Alignment: mafft `--auto`, clipkit `smart-gap` (same as the other trees). Tree: raxml-ng 2.0.4, LG+G4, `--tree pars{2}`, seed 1 (same as the full-length run). Bootstrap: 100 NNI replicates (`--opt-topology nni`).
 - Placement: all 9,374 candidate domains cut the same way, epa-ng 0.3.8 with `--filter-acc-lwr 0.999 --filter-max 10000`. The protein sequences come from the search protein files named in `results/search/melanin_myco_full/searched.chunk*.tsv` (column `proteins_path`), not from `seqdb`.
+
+## 6. Outgroup selection result (added in commit 2, before any tree; MEASURED)
+
+- Query run on 2026-11-29 (UniProt release 2026_04, 04-November-2026): 96 hits (`x-total-results`; 96 sequences in the FASTA). The query string is the one in section 1, unchanged. Q0C8M3 is not among the 96.
+- hmmsearch (HMMER 3.4, `-E 1e-5 --domE 1e-5`, Pfam 34.0 PF00109.28 and PF02801.24) on the 96 sequences plus LovB. All 97 have a KS hit and a KS_C hit after it. LovB: best KS score 250.0, KS_C 104.7, cut 8 to 396 (before the flank).
+- The first 5 of the ordered list (annotation score descending, then accession) all pass the KS check (the lowest KS score among them is 201.8, against the limit 167.3). No candidate was skipped. Taken:
+
+| Rank | Accession | Annotation score | Organism | Length | Best KS score | Best KS_C score |
+|---|---|---|---|---|---|---|
+| 1 | A0A1R3RGK0 | 5.0 | Aspergillus carbonarius (otaA) | 2541 | 204.5 | 121.1 |
+| 2 | A2R6H1 | 5.0 | Aspergillus niger (otaA) | 2550 | 201.8 | 116.3 |
+| 3 | A0A017SEX7 | 4.0 | Aspergillus ruber (fogA) | 2403 | 210.6 | 118.2 |
+| 4 | A0A098D8A0 | 4.0 | Fusarium graminearum (ZEA2) | 2352 | 243.3 | 123.0 |
+| 5 | A0A0A2JW91 | 4.0 | Penicillium expansum (cnsI) | 2363 | 253.6 | 97.8 |
+
+- Reason: they are the first 5 under the stated order. Ranks 1 and 2 are the same gene in two Aspergillus species (otaA). So the outgroup is not 6 independent lineages. This limit was stated in section 1.
+- Files: `results/step5/melanin_dhn/pks_ks/outgroup/` (`uniprot_hits.tsv`, `outgroup_selection.tsv`, `outgroup_ids.txt`, `og_domtbl.txt`). Scripts: `analysis/pathway_census/curation_scripts/melanin_pks_ks/`.
