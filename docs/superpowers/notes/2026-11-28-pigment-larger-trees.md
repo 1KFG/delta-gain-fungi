@@ -111,3 +111,8 @@ Two remarks for the owner:
 - Queue wait: jobs waited on `AssocGrpMemLimit` and `AssocGrpCpuLimit`. Lowering the rebuild memory to 6 GB let them start. No job failed.
 - Not done: second seed of the representative draw; a rule definition from the owner (section 3); a check of the 17 genomes lost in ggpp larger against old; a test of other clade rules; the decoy leaves of the larger ggpp tree.
 - Placement of the old tree uses the same new domains and epa-ng setting as the larger tree, so the placement columns compare trees only.
+
+
+## Correction 2026-11-29 (owner)
+
+Term (c) of the rule is exclusivity, not the share of queries in the target: at least 50% of the step's proteins in the target are exclusive to the step (not also in another step's target). The column '(c) queries in target' above is the share of queries in the target. It is not the owner's term. Exclusivity was not computed for ggpp_synthase and omt_v2 here. The label 'family present' rests on term (b), which fails on all six trees, and does not depend on term (c).
