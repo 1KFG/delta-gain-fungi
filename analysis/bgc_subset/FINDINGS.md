@@ -192,3 +192,7 @@ Reruns with raw JSON kept (`NO_CBG=1 KEEP_RAW=1 TOPN=5`, SLURM 32554909 to 32554
 - Residue-1 differences: antiSMASH writes Met where the BFD protein has another residue (an alternative start codon).
 - Table 26 works through the same `transl_table` attribute as table 12 (4 regions in both runs, no MIBiG hit, 94 s against 96 s). One genome only.
 - Mistake in my own check along the way: my first comparison read the first character of a string translation and reported 0 differences. The corrected version reproduces `check_translation.py` (7, 8 and 37).
+
+## 16. `--cb-general` check on 33 genomes (2026-11-29)
+
+Selection by `cbg_check/select_genomes.py` (stratified by class, seed 42, genetic code 1, 3 to 120 v5 regions); runs by `run_antismash_one.sbatch` with `TOPN=5` and `--cb-general` (SLURM 32555168 to 32555200, retries 32562439 to 32562442 on `batch`); comparison by `cbg_check/compare_cbg.py` against the v5 per-genome store. Result: 0 of 33 genomes differ in regions, `known` or `known_pairs` (935 regions, 619 hit rows, 2,165 pair rows). 4 genomes needed more than 2 hours with `--cb-general`. Details and limits: `REPORT.md` section 4.1a.

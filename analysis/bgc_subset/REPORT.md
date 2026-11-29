@@ -10,7 +10,7 @@
 |---|---|---|
 | Genomes with a lite antiSMASH result in the v5 snapshot | 24,345 of 24,606 in `samples.csv` (261 without result) | §6 |
 | Regions in v5 | 840,295; of these 327,432 (39.0%) lie on a contig edge | §6 |
-| Time saved by dropping `--cb-general` | 1.8x to 6.9x on 7 genomes; regions and MIBiG tables identical in all 7 | §4.1, Fig. 1 |
+| Time saved by dropping `--cb-general` | 1.8x to 6.9x on 7 genomes; regions and MIBiG tables identical in all 7. A second, wider check on 33 genomes from 18 classes: identical in all 33 | §4.1, Fig. 1 |
 | Peak memory without / with `--cb-general` | 1.6 to 4.6 GB / 7.5 to 12.4 GB | §4.1 |
 | Regions with a best MIBiG hit of similarity 75 or higher that rest on an entry of fewer than 3 proteins | 87,606 of 135,305 (65%) in v5 | §5, Fig. 3 |
 | Regions where the tie-break between equal-similarity hits could change the chosen entry | 890 of 32,876 tied regions (2.7%) | §5.2 |
@@ -60,6 +60,15 @@ On *N. sphaerica* CBS 166.26 (1,129 contigs, the slowest genome), `clusterblast`
 *Evidence that dropping `--cb-general` saves time on every genome tested, by 1.8x in the smallest yeast to 6.9x in the most fragmented Aspergillus, and that the gain grows with the time of the control run. It is **not** evidence about the mean saving over BFD: seven genomes were chosen by size and group, not at random, and one timing has a 10 to 15% node-to-node spread.* [PDF](figures/out/fig1_cbgeneral_time.pdf) · [data](figures/out/fig1_cbgeneral_time.csv)
 
 The only table that needs the general ClusterBlast is `blast_top`, which the BFD set does not keep.
+
+### 4.1a A wider check on 33 genomes: no difference
+
+The v5 snapshot was made without `--cb-general`, so the stored v5 tables are the "without" arm. I picked 33 genomes at random (seed 42) across 18 classes, with genetic code 1 and 3 to 120 regions in v5, and reran each **with** `--cb-general` and the same other flags and top-5 hit setting. I compared each run with the stored v5 tables: regions (start, end, products, contig-edge flag, CDS and core-gene counts), MIBiG hits (rank, accession, similarity, core and gene hits) and gene pairs. Selection: [`summary/cbg_check_selection_33genomes.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_selection_33genomes.tsv); per-genome counts: [`summary/cbg_check_compare_summary_33genomes.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_compare_summary_33genomes.tsv).
+
+- **Result (MEASURED): 0 of 33 genomes differ.** Compared: 935 regions, 619 MIBiG hit rows and 2,165 gene-pair rows, with no region, hit or pair present in only one arm and none changed.
+- **Coverage:** Sordariomycetes, Eurotiomycetes, Dothideomycetes, Leotiomycetes, Lecanoromycetes, Pezizomycetes, yeast classes (Pichiomycetes, Saccharomycetes, Dipodascomycetes), Agaricomycetes and other Basidiomycota, Mucoromycetes, Kickxellomycetes, Mortierellomycetes and Chytridiomycetes.
+- **Cost of `--cb-general` (MEASURED, 8 CPUs, `short`):** of the 33 runs, 29 finished in under 2 hours (minimum 201 s, median 1,677 s, maximum 6,680 s). **4 hit the 2-hour limit** (*Fusarium oxysporum* FDCCD2F5, *Lecanora markjohnstonii* FC665946, *Botrytis cinerea* FBA92C4F, *Phakopsora pachyrhizi* F8C76576, which also had out-of-memory events at 24 GB). Rerun on the `batch` partition with 64 GB they finished in 12,173 s, 12,470 s, 8,228 s and 3,696 s. Those times come from a different partition and are not comparable with the `short` times.
+- **Limits:** genetic code 1 only (genomes with table 12 or 26 were left out on purpose); 33 genomes is a sample, not all of BFD; the tables compared are the stored ones (not `blast_top`, which needs `--cb-general` and is not kept in v5).
 
 ### 4.2 Dropping short contigs does not help
 
@@ -174,7 +183,7 @@ EBC's gate (a cluster matched to a compound in two or more species) **still fail
 
 ## 11. What would change the conclusions, and what was not done
 
-- **A genome type where `--cb-general` matters:** the equality test covers 7 genomes. A BFD-wide check of region counts with and without it would settle whether it ever changes the regions. About 15 minutes per genome without it on `short`.
+- **A genome type where `--cb-general` matters:** the equality test now covers 40 genomes (7 in §4.1, 33 in §4.1a), none differing. A genome type that was not sampled, or a genome with genetic code 12 or 26, could still differ.
 - **The wrong genetic code on genomes that have clusters:** only *D. hansenii*, with no MIBiG hits, was tested. A genome with table 12 and many regions would show whether the wrong code changes region or MIBiG calls.
 - **Proteins with an internal stop codon in BFD:** found in 3 genomes here (3 of 14,976 in *F. filiformis*, 35 of 4,287 in *P. tannophilus*); not counted over BFD.
 - **Intact clusters:** no check that a `known` region is a complete cluster.
