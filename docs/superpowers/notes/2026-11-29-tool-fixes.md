@@ -74,3 +74,8 @@ Do they belong in the shared tool? The function is the same in both: read protei
 - Installed as `/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/.git/hooks/pre-commit`. No `pre-commit` hook existed and `core.hooksPath` was not set when I checked. The hooks directory is shared by every worktree. A worktree without the script runs the hook and does nothing. The main checkout will not warn until this branch is merged and the script exists there.
 - Tests: manual test in a temporary repo in `$SCRATCH` (6 files: 3 listed, 3 not; commit exit 0). Automated: `tests/test_check_large_text_hook.py`, 2 passed.
 - The hook checks the index size, not the compressed size. It was not tested through a commit in a linked worktree.
+
+## 5. Test results (MEASURED)
+
+- New and touched test files, run together: `test_step5_place.py`, `test_score_refs_decoys.py`, `test_make_min_scores.py`, `test_check_large_text_hook.py`, `test_single_ref_tools.py`, `test_tree_members.py`: 122 passed, 2 skipped, 35 s.
+- Full suite of `analysis/pathway_census/tests`: NOT completed. Two runs did not finish. The first hit a 590 s limit. The second was stopped after about 10 minutes at 7% of the tests. I did not find which test is slow. No full-suite pass count is claimed.
