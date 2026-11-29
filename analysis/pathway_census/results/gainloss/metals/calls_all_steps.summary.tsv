@@ -1,0 +1,8 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+ccs1	placed	1654	1092	558	4	18352	0
+pca1_cd_atpase	placed	1654	849	801	4	12385	0
+nrps_fusarinine_type	placed	1654	336	1314	4	7732	0
+nrps_coprinoferrin_type	placed	1654	107	1543	4	567	0
+laccase_abr2	placed	1654	7	1643	4	1118	0
+mco_abr1	placed	1654	84	1566	4	1811	0
+laccase_diphenol	placed	1654	1	1649	4	214	0

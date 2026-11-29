@@ -1,0 +1,101 @@
+step	event	edge_kind	label	n_edges	n_tips_below	mean_top_frac
+ccs1	gain	tip	Agaricomycetes	1	1	
+ccs1	loss	tip	Lecanoromycetes	26	26	
+ccs1	loss	tip	Sordariomycetes	9	9	
+ccs1	loss	tip	Chytridiomycetes	4	4	
+ccs1	loss	tip	Eurotiomycetes	4	4	
+ccs1	loss	tip	Pezizomycetes	4	4	
+ccs1	loss	tip	Tremellomycetes	4	4	
+ccs1	loss	tip	unlabelled	3	3	
+ccs1	loss	tip	Dothideomycetes	2	2	
+ccs1	loss	tip	Zoopagomycetes	2	2	
+ccs1	loss	tip	Agaricomycetes	1	1	
+ccs1	loss	tip	Aphelidea	1	1	
+ccs1	loss	tip	Arthoniomycetes	1	1	
+ccs1	loss	tip	Calcarisporiellomycetes	1	1	
+ccs1	loss	tip	Cystobasidiomycetes	1	1	
+ccs1	loss	tip	Endogonomycetes	1	1	
+ccs1	loss	tip	Geoglossomycetes	1	1	
+ccs1	loss	tip	Glomeromycetes	1	1	
+ccs1	loss	tip	Kickxellomycetes	1	1	
+ccs1	loss	tip	Laboulbeniomycetes	1	1	
+ccs1	loss	tip	Mucoromycetes	1	1	
+ccs1	loss	tip	Neolectomycetes	1	1	
+ccs1	loss	tip	Novakomycetes	1	1	
+ccs1	loss	tip	Physodermatomycetes	1	1	
+ccs1	loss	tip	Pichiomycetes	1	1	
+ccs1	loss	tip	Pneumocystomycetes	1	1	
+ccs1	loss	tip	Saccharomycetes	1	1	
+ccs1	loss	tip	Taphrinomycetes	1	1	
+ccs1	loss	internal	Lecanoromycetes	6	15	1.0
+ccs1	loss	internal	Agaricomycetes	1	315	1.0
+ccs1	loss	internal	Agaricostilbomycetes	1	4	1.0
+ccs1	loss	internal	Chytridiomycetes	1	10	1.0
+ccs1	loss	internal	Entomophthoromycetes	1	5	1.0
+ccs1	loss	internal	Exobasidiomycetes	1	35	0.457
+ccs1	loss	internal	Geminibasidiomycetes	1	2	0.5
+ccs1	loss	internal	Geoglossomycetes	1	4	1.0
+ccs1	loss	internal	Leotiomycetes	1	7	1.0
+ccs1	loss	internal	Microbotryomycetes	1	12	1.0
+ccs1	loss	internal	Neocallimastigomycetes	1	5	1.0
+ccs1	loss	internal	Pezizomycetes	1	2	1.0
+ccs1	loss	internal	Pucciniomycetes	1	7	1.0
+ccs1	loss	internal	Saccharomycetes	1	2	1.0
+ccs1	loss	internal	Tremellomycetes	1	6	1.0
+laccase_abr2	gain	tip	Eurotiomycetes	1	1	
+laccase_abr2	gain	tip	Sordariomycetes	1	1	
+laccase_abr2	gain	internal	Dothideomycetes	1	3	0.333
+laccase_abr2	gain	internal	Eurotiomycetes	1	2	0.5
+mco_abr1	gain	tip	Sordariomycetes	1	1	
+mco_abr1	loss	tip	Lecanoromycetes	25	25	
+mco_abr1	loss	tip	Eurotiomycetes	7	7	
+mco_abr1	loss	tip	Dothideomycetes	5	5	
+mco_abr1	loss	tip	unlabelled	2	2	
+mco_abr1	loss	tip	Sordariomycetes	1	1	
+mco_abr1	loss	internal	Lecanoromycetes	2	6	1.0
+mco_abr1	loss	internal	Candelariomycetes	1	2	1.0
+mco_abr1	loss	internal	Dothideomycetes	1	3	1.0
+nrps_coprinoferrin_type	loss	tip	Agaricomycetes	27	27	
+nrps_coprinoferrin_type	loss	internal	Agaricomycetes	5	50	1.0
+nrps_fusarinine_type	loss	tip	Sordariomycetes	32	32	
+nrps_fusarinine_type	loss	tip	Dothideomycetes	26	26	
+nrps_fusarinine_type	loss	tip	Eurotiomycetes	16	16	
+nrps_fusarinine_type	loss	tip	Leotiomycetes	13	13	
+nrps_fusarinine_type	loss	tip	Laboulbeniomycetes	1	1	
+nrps_fusarinine_type	loss	tip	Lecanoromycetes	1	1	
+nrps_fusarinine_type	loss	tip	Xylobotryomycetes	1	1	
+nrps_fusarinine_type	loss	tip	unlabelled	1	1	
+nrps_fusarinine_type	loss	internal	Sordariomycetes	6	21	1.0
+nrps_fusarinine_type	loss	internal	Dothideomycetes	4	28	1.0
+nrps_fusarinine_type	loss	internal	Eurotiomycetes	3	12	0.792
+nrps_fusarinine_type	loss	internal	Leotiomycetes	3	10	1.0
+pca1_cd_atpase	gain	tip	Agaricomycetes	15	15	
+pca1_cd_atpase	gain	tip	Tremellomycetes	6	6	
+pca1_cd_atpase	gain	tip	Saccharomycetes	4	4	
+pca1_cd_atpase	gain	tip	Chytridiomycetes	3	3	
+pca1_cd_atpase	gain	tip	Sordariomycetes	3	3	
+pca1_cd_atpase	gain	tip	Dipodascomycetes	2	2	
+pca1_cd_atpase	gain	tip	Dothideomycetes	2	2	
+pca1_cd_atpase	gain	tip	Pichiomycetes	2	2	
+pca1_cd_atpase	gain	tip	Agaricostilbomycetes	1	1	
+pca1_cd_atpase	gain	tip	Microbotryomycetes	1	1	
+pca1_cd_atpase	gain	tip	Mortierellomycetes	1	1	
+pca1_cd_atpase	gain	tip	Tritirachiomycetes	1	1	
+pca1_cd_atpase	gain	internal	Agaricomycetes	1	3	1.0
+pca1_cd_atpase	gain	internal	Chytridiomycetes	1	2	1.0
+pca1_cd_atpase	gain	internal	Sordariomycetes	1	2	1.0
+pca1_cd_atpase	loss	tip	Sordariomycetes	26	26	
+pca1_cd_atpase	loss	tip	Lecanoromycetes	20	20	
+pca1_cd_atpase	loss	tip	Dothideomycetes	14	14	
+pca1_cd_atpase	loss	tip	Leotiomycetes	11	11	
+pca1_cd_atpase	loss	tip	Eurotiomycetes	6	6	
+pca1_cd_atpase	loss	tip	Agaricomycetes	4	4	
+pca1_cd_atpase	loss	tip	Pezizomycetes	2	2	
+pca1_cd_atpase	loss	tip	unlabelled	2	2	
+pca1_cd_atpase	loss	tip	Arthoniomycetes	1	1	
+pca1_cd_atpase	loss	internal	Dothideomycetes	3	10	0.833
+pca1_cd_atpase	loss	internal	Lecanoromycetes	2	6	1.0
+pca1_cd_atpase	loss	internal	Sordariomycetes	2	18	1.0
+pca1_cd_atpase	loss	internal	Geoglossomycetes	1	2	1.0
+pca1_cd_atpase	loss	internal	Leotiomycetes	1	10	1.0
+pca1_cd_atpase	loss	internal	Pezizomycetes	1	4	1.0

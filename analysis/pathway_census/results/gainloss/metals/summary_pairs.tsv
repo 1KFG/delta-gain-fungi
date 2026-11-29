@@ -1,0 +1,61 @@
+step_a	step_b	type	n_events_a	n_events_b	observed	perm_expected	perm_p	perm_q	observed.stationary_match0.1.all_edges	null_mean.stationary_match0.1.all_edges	null_lo.stationary_match0.1.all_edges	null_hi.stationary_match0.1.all_edges	p.stationary_match0.1.all_edges	q.stationary_match0.1.all_edges	observed.stationary_match0.1.internal_edges	null_mean.stationary_match0.1.internal_edges	null_lo.stationary_match0.1.internal_edges	null_hi.stationary_match0.1.internal_edges	p.stationary_match0.1.internal_edges	q.stationary_match0.1.internal_edges
+ccs1	pca1_cd_atpase	gain_gain	1	44	1	0.0336906584992343	0.0358964103589641	0.197430256974303	1	0.0405	0	1	0.0399800099950025	1	0	0.002	0	0	1.0	1
+ccs1	pca1_cd_atpase	loss_loss	96	96	8	2.96567505720824	0.0071992800719928	0.0593940605939406	8	7.94	2	15	0.524737631184408	1	0	0.865	0	3	1.0	1
+ccs1	pca1_cd_atpase	gain_loss	1	96	0	0.0	1.0	1.0	0	0.1225	0	1	1.0	1	0	0.009	0	0	1.0	1
+ccs1	pca1_cd_atpase	loss_gain	96	44	0	1.2802450229709	1.0	1.0	0	2.131	0	6	1.0	1	0	0.1765	0	1	1.0	1
+ccs1	nrps_fusarinine_type	gain_gain	1	0	0				0	0.0035	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	nrps_fusarinine_type	loss_loss	96	107	7	1.13588110403397	9.99900009999e-05	0.0016498350164983	7	6.064	1	12	0.406296851574213	1	0	0.7795	0	3	1.0	1
+ccs1	nrps_fusarinine_type	gain_loss	1	107	0	0.0	1.0	1.0	0	0.0555	0	1	1.0	1	0	0.0065	0	0	1.0	1
+ccs1	nrps_fusarinine_type	loss_gain	96	0	0				0	0.088	0	1	1.0	1	0	0.007	0	0	1.0	1
+ccs1	nrps_coprinoferrin_type	gain_gain	1	0	0				0	0.002	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	nrps_coprinoferrin_type	loss_loss	96	32	0	0.0	1.0	1.0	0	2.1435	0	7	1.0	1	0	0.2735	0	2	1.0	1
+ccs1	nrps_coprinoferrin_type	gain_loss	1	32	0	0.0	1.0	1.0	0	0.039	0	1	1.0	1	0	0.0025	0	0	1.0	1
+ccs1	nrps_coprinoferrin_type	loss_gain	96	0	0				0	0.084	0	1	1.0	1	0	0.009	0	0	1.0	1
+ccs1	laccase_abr2	gain_gain	1	4	0	0.0012461059190031	1.0	1.0	0	0.005	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	laccase_abr2	loss_loss	96	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	laccase_abr2	gain_loss	1	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	laccase_abr2	loss_gain	96	4	0	0.119626168224299	1.0	1.0	0	0.3735	0	2	1.0	1	0	0.038	0	1	1.0	1
+ccs1	mco_abr1	gain_gain	1	1	0	0.0003528581510232	1.0	1.0	0	0.0045	0	0	1.0	1	0	0.0	0	0	1.0	1
+ccs1	mco_abr1	loss_loss	96	44	4	2.27586206896552	0.180681931806819	0.851786249946434	4	1.932	0	6	0.169915042478761	1	0	0.227	0	1	1.0	1
+ccs1	mco_abr1	gain_loss	1	44	0	0.0	1.0	1.0	0	0.024	0	0	1.0	1	0	0.0035	0	0	1.0	1
+ccs1	mco_abr1	loss_gain	96	1	0	0.0254057868736768	1.0	1.0	0	0.201	0	1	1.0	1	0	0.01	0	0	1.0	1
+pca1_cd_atpase	nrps_fusarinine_type	gain_gain	44	0	0				0	0.0495	0	1	1.0	1	0	0.009	0	0	1.0	1
+pca1_cd_atpase	nrps_fusarinine_type	loss_loss	96	107	14	3.9755838641189	9.99900009999e-05	0.0016498350164983	14	11.1235	4	19	0.252873563218391	1	1	1.3515	0	4	0.740629685157421	1
+pca1_cd_atpase	nrps_fusarinine_type	gain_loss	44	107	0	0.227176220806794	1.0	1.0	0	1.1965	0	5	1.0	1	0	0.1315	0	1	1.0	1
+pca1_cd_atpase	nrps_fusarinine_type	loss_gain	96	0	0				0	0.1125	0	1	1.0	1	0	0.0055	0	0	1.0	1
+pca1_cd_atpase	nrps_coprinoferrin_type	gain_gain	44	0	0				0	0.038	0	1	1.0	1	0	0.001	0	0	1.0	1
+pca1_cd_atpase	nrps_coprinoferrin_type	loss_loss	96	32	0	0.0	1.0	1.0	0	3.7605	0	10	1.0	1	0	0.4325	0	2	1.0	1
+pca1_cd_atpase	nrps_coprinoferrin_type	gain_loss	44	32	1	0.509554140127389	0.42025797420258	1.0	1	0.675	0	4	0.35432283858071	1	0	0.055	0	1	1.0	1
+pca1_cd_atpase	nrps_coprinoferrin_type	loss_gain	96	0	0				0	0.093	0	1	1.0	1	0	0.01	0	0	1.0	1
+pca1_cd_atpase	laccase_abr2	gain_gain	44	4	0	0.053582554517134	1.0	1.0	0	0.1075	0	1	1.0	1	0	0.007	0	0	1.0	1
+pca1_cd_atpase	laccase_abr2	loss_loss	96	0	0				0	0.0005	0	0	1.0	1	0	0.0005	0	0	1.0	1
+pca1_cd_atpase	laccase_abr2	gain_loss	44	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+pca1_cd_atpase	laccase_abr2	loss_gain	96	4	0	0.119626168224299	1.0	1.0	0	0.367	0	2	1.0	1	0	0.0375	0	1	1.0	1
+pca1_cd_atpase	mco_abr1	gain_gain	44	1	0	0.0148200423429781	1.0	1.0	0	0.082	0	1	1.0	1	0	0.006	0	0	1.0	1
+pca1_cd_atpase	mco_abr1	loss_loss	96	44	6	2.12413793103448	0.0103989601039896	0.0686331366863314	6	3.6385	0	9	0.223888055972014	1	0	0.4205	0	2	1.0	1
+pca1_cd_atpase	mco_abr1	gain_loss	44	44	1	0.303448275862069	0.283171682831717	1.0	1	0.4655	0	3	0.297851074462769	1	0	0.0395	0	1	1.0	1
+pca1_cd_atpase	mco_abr1	loss_gain	96	1	0	0.0261115031757234	1.0	1.0	0	0.257	0	2	1.0	1	0	0.0185	0	0	1.0	1
+nrps_fusarinine_type	nrps_coprinoferrin_type	gain_gain	0	0	0				0	0.0035	0	0	1.0	1	0	0.003	0	0	1.0	1
+nrps_fusarinine_type	nrps_coprinoferrin_type	loss_loss	107	32	0	0.0	1.0	1.0	0	4.036	0	13	1.0	1	0	0.5935	0	3	1.0	1
+nrps_fusarinine_type	nrps_coprinoferrin_type	gain_loss	0	32	0				0	0.0375	0	1	1.0	1	0	0.003	0	0	1.0	1
+nrps_fusarinine_type	nrps_coprinoferrin_type	loss_gain	107	0	0				0	0.0725	0	1	1.0	1	0	0.005	0	0	1.0	1
+nrps_fusarinine_type	laccase_abr2	gain_gain	0	4	0				0	0.0075	0	0	1.0	1	0	0.0005	0	0	1.0	1
+nrps_fusarinine_type	laccase_abr2	loss_loss	107	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+nrps_fusarinine_type	laccase_abr2	gain_loss	0	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+nrps_fusarinine_type	laccase_abr2	loss_gain	107	4	0	0.13208722741433	1.0	1.0	0	0.2645	0	2	1.0	1	0	0.034	0	1	1.0	1
+nrps_fusarinine_type	mco_abr1	gain_gain	0	1	0				0	0.0035	0	0	1.0	1	0	0.0	0	0	1.0	1
+nrps_fusarinine_type	mco_abr1	loss_loss	107	44	6	1.82068965517241	0.0033996600339966	0.0373962603739626	6	5.017	0	13	0.427786106946527	1	0	0.697	0	3	1.0	1
+nrps_fusarinine_type	mco_abr1	gain_loss	0	44	0				0	0.016	0	0	1.0	1	0	0.001	0	0	1.0	1
+nrps_fusarinine_type	mco_abr1	loss_gain	107	1	0	0.0306986591390261	1.0	1.0	0	0.171	0	1	1.0	1	0	0.0155	0	0	1.0	1
+nrps_coprinoferrin_type	laccase_abr2	gain_gain	0	4	0				0	0.005	0	0	1.0	1	0	0.001	0	0	1.0	1
+nrps_coprinoferrin_type	laccase_abr2	loss_loss	32	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+nrps_coprinoferrin_type	laccase_abr2	gain_loss	0	0	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+nrps_coprinoferrin_type	laccase_abr2	loss_gain	32	4	0	0.0398753894080997	1.0	1.0	0	0.094	0	1	1.0	1	0	0.0115	0	0	1.0	1
+nrps_coprinoferrin_type	mco_abr1	gain_gain	0	1	0				0	0.006	0	0	1.0	1	0	0.0025	0	0	1.0	1
+nrps_coprinoferrin_type	mco_abr1	loss_loss	32	44	0	0.0	1.0	1.0	0	1.8365	0	10	1.0	1	0	0.26	0	2	1.0	1
+nrps_coprinoferrin_type	mco_abr1	gain_loss	0	44	0				0	0.0265	0	1	1.0	1	0	0.0055	0	0	1.0	1
+nrps_coprinoferrin_type	mco_abr1	loss_gain	32	1	0	0.0112914608327452	1.0	1.0	0	0.065	0	1	1.0	1	0	0.005	0	0	1.0	1
+laccase_abr2	mco_abr1	gain_gain	4	1	0	0.0	1.0	1.0	0	0.0095	0	0	1.0	1	0	0.001	0	0	1.0	1
+laccase_abr2	mco_abr1	loss_loss	0	44	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
+laccase_abr2	mco_abr1	gain_loss	4	44	0	0.606896551724138	1.0	1.0	0	0.082	0	1	1.0	1	0	0.009	0	0	1.0	1
+laccase_abr2	mco_abr1	loss_gain	0	1	0				0	0.0	0	0	1.0	1	0	0.0	0	0	1.0	1
