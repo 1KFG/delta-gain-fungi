@@ -1,0 +1,14 @@
+step	source	rows_total	rows_assigned	rows_dropped_unknown_prefix	genomes_with_call
+ggpp_synthase	step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv	52479	31296	0	21958
+phytoene_synthase	step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv	10863	10815	0	10003
+lycopene_cyclase	step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv	9530	9492	0	9277
+phytoene_desaturase	step5/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv	9784	9760	0	9473
+cart	step5/carotenoid/cart/assigned.PROVISIONAL.tsv	5533	5303	0	4610
+cars	step5/carotenoid/cars_v2/assigned.PROVISIONAL.tsv	1804	331	0	292
+tsp3	step5/carotenoid/tsp3_v2/assigned.PROVISIONAL.tsv	2208	319	0	291
+acaa	step5/carotenoid/acaa/assigned.PROVISIONAL.tsv	2358	495	0	284
+tsp2	step5/carotenoid/tsp2/assigned.PROVISIONAL.tsv	1196	829	0	263
+tdh	step5/carotenoid/tdh_id80/assigned.PROVISIONAL.tsv	6142	882	0	288
+ylo1	hits	13590	0	0	12848
+crtr	hits	46698	0	0	23021
+astaxanthin_synthase	hits	12	0	0	12

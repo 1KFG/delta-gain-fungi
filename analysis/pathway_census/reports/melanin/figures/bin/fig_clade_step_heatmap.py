@@ -32,6 +32,7 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.colors import LinearSegmentedColormap  # noqa: E402
 from matplotlib.patches import Circle, Rectangle  # noqa: E402
+from matplotlib.textpath import TextPath  # noqa: E402
 
 BLUE = LinearSegmentedColormap.from_list("blue", ["#eef3fb", "#9ecae1", "#2171b5", "#08306b"])
 GREY = LinearSegmentedColormap.from_list("grey", ["#f3f2ef", "#c9c8c2", "#8a8985", "#52514e"])
@@ -104,6 +105,7 @@ def main():
     ap.add_argument("--order", choices=["taxonomy", "tree"], default="taxonomy")
     ap.add_argument("--min-n", type=int, default=25)
     ap.add_argument("--footnote", action="append", default=[], help="extra legend line (repeatable)")
+    ap.add_argument("--note-below", action="append", default=[], help="extra full-width line under the legend (repeatable)")
     ap.add_argument("--name", required=True)
     ap.add_argument("--out-dir", required=True)
     a = ap.parse_args()
@@ -154,9 +156,14 @@ def main():
     x_bar = x_end + 0.35
     bar_w = 1.25
     W = x_bar + bar_w + 0.6
-    h_step, h_mod, h_pw = 1.35, 0.62, 0.30
+    def step_name(st):
+        return st.step + (" †" if st.caveat.startswith("target holds") else "") + (" ‡" if st.label == "single_ref" else "")
+    # header band sized to the longest rotated step name (at most 1.35 in, the old fixed size)
+    longest = max(TextPath((0, 0), step_name(st), size=7.2).get_extents().width / 72 for _, st in steps.iterrows())
+    h_step = min(1.35, longest + 0.14)
+    h_mod, h_pw = 0.62, 0.30
     y0 = h_pw + h_mod + h_step + 0.1
-    h_leg = 1.25 + 1.0 + 0.2 * 3
+    h_leg = 1.25 + 1.0 + 0.2 * 3 + (0.19 * (len(a.note_below) + 1) if a.note_below else 0.0)
     H = y0 + nrow * rh + 0.3 + h_leg
     fig = plt.figure(figsize=(W, H), dpi=200, facecolor=SURFACE)
     ax = fig.add_axes([0, 0, 1, 1])
@@ -185,7 +192,7 @@ def main():
         for j, st in steps.iterrows():
             r_ = tt.loc[(cl, st.step)]
             f = r_.frac
-            hatched = st.label != "target"
+            hatched = st.label not in ("target", "single_ref")
             col = (GREY if hatched else BLUE)(min(1.0, f))
             ax.add_patch(Rectangle((xs[j] + 0.012, yy + 0.012), cw - 0.024, rh - 0.024, facecolor=col, edgecolor="#6b6a66" if hatched else col,
                                    hatch="////" if hatched else None, lw=0.0 if not hatched else 0.0))
@@ -207,8 +214,8 @@ def main():
     ax.text(x_bar, y0 - 0.06, "Searched genomes\n(log scale)", ha="left", va="bottom", fontsize=6.8, color=INK2)
     # headers
     for j, st in steps.iterrows():
-        nm = st.step + (" †" if st.caveat.startswith("target holds") else "")
-        ax.text(xs[j] + cw / 2, y0 - 0.08, nm, rotation=90, ha="center", va="bottom", fontsize=7.2, color=INK2 if st.label != "target" else INK)
+        nm = step_name(st)
+        ax.text(xs[j] + cw / 2, y0 - 0.08, nm, rotation=90, ha="center", va="bottom", fontsize=7.2, color=INK2 if st.label not in ("target", "single_ref") else INK)
     # module and pathway headers
     ytop_mod = h_pw
     seen = []
@@ -239,14 +246,14 @@ def main():
     for k in range(60):
         ax.add_patch(Rectangle((x_ph + k * 0.025, yl + 0.52), 0.025, 0.14, facecolor=GREY(k / 59), edgecolor="none"))
     ax.add_patch(Rectangle((x_ph, yl + 0.52), 1.5, 0.14, facecolor="none", edgecolor="#8a8985", hatch="////", lw=0))
-    ax.text(x_ph + 1.6, yl + 0.59, "grey with hatching: family present or search hit only. The percent is genomes with an HMM hit, not a placed call.",
+    ax.text(x_ph + 1.6, yl + 0.59, "grey with hatching: no placed call (family present or search hit only). The percent is defined in the notes below.",
             fontsize=6.6, color=INK2, va="center")
     # dot legend
     xd = x_ph + 8.1
     yr = yl
     if xd + 5.0 > W:  # narrow figure: put the second legend block below the first
         xd, yr = x_ph, yr + 1.0
-    ax.text(xd, yr, "Dot area: median copies among genomes with the step (target steps only)", fontsize=7, color=INK, va="top")
+    ax.text(xd, yr, "Dot area: median copies among genomes with the step (blue steps only)", fontsize=7, color=INK, va="top")
     for k, mv in enumerate([1, 2, 3, 4, 6]):
         cx = xd + 0.2 + k * 0.55
         ax.add_patch(Circle((cx, yr + 0.30), 0.03 * np.sqrt(mv), facecolor=INK, edgecolor="none"))
@@ -256,6 +263,11 @@ def main():
     ax.text(xd, yr + 0.97, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
     for k, fn in enumerate(a.footnote):
         ax.text(xd, yr + 1.16 + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
+    if any(st.label == "single_ref" for _, st in steps.iterrows()):
+        ax.text(xd, yr + 1.16 + 0.19 * len(a.footnote), "‡ placed in a clade bounded by a few labelled leaves (single-reference step), not an ortholog set.", fontsize=6.6, color=INK2, va="top")
+    ybot = max(yl + 1.0, yr + 1.16 + 0.19 * (len(a.footnote) + 1)) + 0.2
+    for k, fn in enumerate(a.note_below):
+        ax.text(x_ph, ybot + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
     fig.savefig(out / f"{a.name}.png", dpi=200, facecolor=SURFACE)
     fig.savefig(out / f"{a.name}.svg", facecolor=SURFACE)
     plt.close(fig)
