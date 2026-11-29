@@ -1,0 +1,18 @@
+Warning message:
+package ‘ape’ was built under R version 4.2.2 
+Warning message:
+package ‘castor’ was built under R version 4.2.2 
+         step model        r01       r10     root_p1 n_present   AIC_ER
+1    sod_cuzn    ER 0.32782833 0.3278283 0.492869649      1381 860.5284
+2 sod_cu_only   ARD 0.08312561 0.3171394 0.964124410      1026 615.4430
+3       nox_a   ARD 0.01086878 0.6063500 0.005589061       745 683.6346
+4       nox_b   ARD 0.01421281 0.6632853 0.007425387       619 618.9684
+   AIC_ARD forced
+1 848.1645   TRUE
+2 603.3617  FALSE
+3 555.4727  FALSE
+4 496.5074  FALSE
+sod_cuzn ER draws: 4  secs: 0.7 
+sod_cu_only ARD draws: 18  secs: 0.7 
+nox_a ARD draws: 417  secs: 0.6 
+nox_b ARD draws: 42  secs: 0.5 

@@ -1,0 +1,5 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+sod_cuzn	placed	1654	1388	262	4	19784	0
+sod_cu_only	placed	1654	1032	618	4	15447	0
+nox_a	placed	1654	749	901	4	11170	0
+nox_b	placed	1654	620	1030	4	8228	0
