@@ -1,0 +1,7 @@
+step	tree	leaves	target_leaves	target_share	rows_in_target	genomes_in_target	best_target_in_bootstrap_trees	trees_with_any_target	median_jaccard	exclusive_share	label	flag
+thn_synthase	full	559	240	0.429	3163	3124	88/100	100/100	1.0	0.076	family present	
+thn_synthase	ks	559	234	0.419	3136	3098	53/100	100/100	1.0	0.075	family present	
+hexaketide_pks	full	559	56	0.100	609	600	99/100	100/100	1.0	0.035	family present	
+hexaketide_pks	ks	559	56	0.100	609	600	70/100	100/100	1.0	0.035	family present	
+heptaketide_pks	full	559	22	0.039	2123	2091	81/100	100/100	1.0	0.062	family present	
+heptaketide_pks	ks	559	22	0.039	2123	2091	40/100	100/100	0.9166666666666666	0.062	family present	
