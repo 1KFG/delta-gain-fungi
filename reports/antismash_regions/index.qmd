@@ -1,0 +1,20 @@
+---
+title: "Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot"
+subtitle: "How many regions sit on a contig edge, and what the 596,180 regions with no MIBiG hit look like"
+date: 2026-11-28
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## What this is, and where it stops being reliable
+
+Descriptive counts from the v5 tables, not a test, and nothing is bench-tested. **"Unannotated" means only that no MIBiG 4.0 entry matched the region (`evidence_class = none`); it does not mean new or novel, and 84.1% of these regions have a single core gene.** Region size is mostly set by the antiSMASH detection rules and by contig edges, and the signature-based "uniqueness" is coarse (2,185 signatures; no sequence-level comparison). The cause of the edge differences between taxa is not tested, because contig counts and N50 were not joined.
+
+The source of truth is
+[`analysis/bgc_subset/REGION_SUMMARIES.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md)
+in the repository, with the query beside it; this page renders that file, so the two cannot drift. It is the companion of the [antiSMASH lite page](../antismash_lite/index.html).
+:::
+
+{{< include ../../analysis/bgc_subset/REGION_SUMMARIES.md >}}
