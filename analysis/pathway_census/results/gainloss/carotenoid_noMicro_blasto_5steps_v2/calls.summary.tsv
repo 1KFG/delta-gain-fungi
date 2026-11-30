@@ -1,0 +1,6 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+phytoene_synthase	placed	1654	743	907	4	9260	0
+phytoene_desaturase	placed	1654	693	957	4	8780	0
+lycopene_cyclase	placed	1654	688	962	4	8589	0
+cart	placed	1654	217	1433	4	4393	0
+ggpp_synthase	placed	1654	1551	99	4	20407	0
