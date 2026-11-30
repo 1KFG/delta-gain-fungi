@@ -42,16 +42,33 @@ In the companion protein search (EBC message `2026-11-29-ebc-dgf-doagentwork-013
 - **No MIBiG reference set** (it needs a download), so no family is labelled with a known cluster; the MIBiG hits of the same regions are in the antiSMASH tables.
 - **A singleton is not an orphan candidate.** A singleton in 67 genomes can have relatives in the other 24,000 BFD genomes.
 
-## 6. What would change this, and what was not done
+## 6. The same method on 125 *A. niger* genomes
+EBC asked for the optional run on all genomes named *Aspergillus niger* in BFD. The method is the one of section 2. Code and tables: [`analysis/bgc_subset/gcf_aniger125/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset/gcf_aniger125).
+
+- **Regions:** 11,759 in 125 genomes (all genetic code 1); **identical to the stored v5 tables for all 125 genomes**. BiG-SCAPE took 57 minutes on 16 CPUs. Class bins: terpene 2,732, NRPS 2,460, PKSI 2,388, other 2,191, PKS-NRP_Hybrids 1,780, PKSother 124, RiPP 84.
+
+| Cut-off | Families | Singleton families | Families in 2 or more genomes | Families in 100 or more genomes | Largest family (regions) |
+|---|---|---|---|---|---|
+| 0.25 | 516 | 179 (34.7%) | 337 | 31 | 129 |
+| 0.30 | 488 | 168 (34.4%) | 320 | 32 | 129 |
+| 0.35 | 466 | 158 (33.9%) | 308 | 34 | 129 |
+| 0.40 | 459 | 151 (32.9%) | 308 | 37 | 125 |
+
+- **A single species gives far fewer singletons than the 67-genome set** (33 to 35% against 75 to 81%): 11,759 regions fall into only 459 to 516 families, and 23 families at cut-off 0.30 are present in 120 or more of the 125 genomes. This is expected for one species and shows what a core set of clusters looks like in the method; it does not mean the families are the same cluster in each genome.
+- **The pestalamide family.** At every cut-off one family holds the pstD region of **115 of the 125 genomes** (116 regions in 116 genomes at 0.25, 0.30, 0.35 and 0.40; one member does not contain the pstD best hit, not examined). The 10 genomes whose pstD region is in other families are 7 of the 8 genomes that the protein search of EBC message `2026-11-29-ebc-dgf-doagentwork-013` had classed as `fragmented` and all 3 classed `none_or_isolated`. All 114 genomes the search called a full `cluster` are in the family, together with the one remaining `fragmented` genome (derived from the counts, not checked genome by genome).
+- **Limits.** Family ids are numbered by this run and are not comparable with those of the 67-genome run. A family of 129 regions in 125 genomes contains genomes with more than one member. The same caveats as in section 5 apply (legacy classes, no MIBiG reference set, cut-offs not tuned).
+
+## 7. What would change this, and what was not done
 - **More genomes:** families over the full v5 snapshot (840,295 regions) would show which singletons have relatives. BiG-SCAPE at that size needs a different strategy than the 20-minute run here; it was not tested.
 - **Per-class cut-offs** chosen from the paper's own validation pairs, and a comparison with the paper's families, were not done.
-- **The optional 125-genome *A. niger* run** requested by EBC was not run.
+- A second, per-class cut-off for the *A. niger* set was not run.
 
-## 7. Files
+## 8. Files
 | Path | What |
 |---|---|
 | `analysis/bgc_subset/gcf_panel67/results/regions_families.tsv.gz` | genome (LOCUSTAG), record, region, class, category, and one family column per cut-off (4,412 rows) |
 | `results/families_c<cutoff>.tsv.gz` | family_id, class, n_regions, n_genomes, n_genera, genera |
 | `results/cutoffs_summary.tsv` | families, singletons and largest family per cut-off and class |
+| `analysis/bgc_subset/gcf_aniger125/` | the same for the 125 *A. niger* genomes |
 | `run_antismash_gbk_array.sbatch`, `install_bigscape.sbatch`, `run_bigscape.sbatch`, `build_gcf_tables.py`, `make_figs_gcf.py` | the run, the install, the tables and the figure |
-| EBC-KT `collab/to-ebc/` | messages `ebc-dgf-doagentwork-013`, `-014`, `-015`, `-016` |
+| EBC-KT `collab/to-ebc/` | messages `ebc-dgf-doagentwork-013`, `-014`, `-015`, `-016`, `-017` |

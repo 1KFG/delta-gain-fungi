@@ -126,7 +126,7 @@ Source: [`analysis/bgc_subset/REGION_SUMMARIES.md`](https://github.com/1KFG/delt
 ### [Gene-cluster families of the 67 panel genomes](antismash_gcf/index.html)
 
 BiG-SCAPE 2.0.3 families of the 4,412 antiSMASH regions of 67 genomes of a metabolomics collaboration's
-panel, at four distance cut-offs (0.25 to 0.40). 75 to 81 % of the families are singletons. As a control
+panel, at four distance cut-offs (0.25 to 0.40), and of 125 *A. niger* genomes. 75 to 81 % of the 67-genome families are singletons, 33 to 35 % in the single-species set. As a control
 that was not used for tuning, the pestalamide cluster regions of the five carrier genomes form one family
 of exactly five regions at every cut-off, and the non-carrier and a related cluster stay singletons.
 **Legacy BiG-SCAPE classes, no MIBiG reference set, no per-class cut-offs.**

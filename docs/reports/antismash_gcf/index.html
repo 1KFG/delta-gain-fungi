@@ -166,8 +166,9 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#result-families-by-cut-off-measured" id="toc-result-families-by-cut-off-measured" class="nav-link" data-scroll-target="#result-families-by-cut-off-measured">3. Result: families by cut-off (MEASURED)</a></li>
   <li><a href="#a-control-that-was-not-used-for-tuning-the-pestalamide-pst-cluster" id="toc-a-control-that-was-not-used-for-tuning-the-pestalamide-pst-cluster" class="nav-link" data-scroll-target="#a-control-that-was-not-used-for-tuning-the-pestalamide-pst-cluster">4. A control that was not used for tuning: the pestalamide (pst) cluster</a></li>
   <li><a href="#negative-results-and-limits" id="toc-negative-results-and-limits" class="nav-link" data-scroll-target="#negative-results-and-limits">5. Negative results and limits</a></li>
-  <li><a href="#what-would-change-this-and-what-was-not-done" id="toc-what-would-change-this-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-this-and-what-was-not-done">6. What would change this, and what was not done</a></li>
-  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">7. Files</a></li>
+  <li><a href="#the-same-method-on-125-a.-niger-genomes" id="toc-the-same-method-on-125-a.-niger-genomes" class="nav-link" data-scroll-target="#the-same-method-on-125-a.-niger-genomes">6. The same method on 125 <em>A. niger</em> genomes</a></li>
+  <li><a href="#what-would-change-this-and-what-was-not-done" id="toc-what-would-change-this-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-this-and-what-was-not-done">7. What would change this, and what was not done</a></li>
+  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">8. Files</a></li>
   </ul>
 </nav>
     </div>
@@ -344,16 +345,82 @@ What this is, and where it stops being reliable
 <li><strong>A singleton is not an orphan candidate.</strong> A singleton in 67 genomes can have relatives in the other 24,000 BFD genomes.</li>
 </ul>
 </section>
+<section id="the-same-method-on-125-a.-niger-genomes" class="level2">
+<h2 class="anchored" data-anchor-id="the-same-method-on-125-a.-niger-genomes">6. The same method on 125 <em>A. niger</em> genomes</h2>
+<p>EBC asked for the optional run on all genomes named <em>Aspergillus niger</em> in BFD. The method is the one of section 2. Code and tables: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset/gcf_aniger125"><code>analysis/bgc_subset/gcf_aniger125/</code></a>.</p>
+<ul>
+<li><strong>Regions:</strong> 11,759 in 125 genomes (all genetic code 1); <strong>identical to the stored v5 tables for all 125 genomes</strong>. BiG-SCAPE took 57 minutes on 16 CPUs. Class bins: terpene 2,732, NRPS 2,460, PKSI 2,388, other 2,191, PKS-NRP_Hybrids 1,780, PKSother 124, RiPP 84.</li>
+</ul>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cut-off</th>
+<th>Families</th>
+<th>Singleton families</th>
+<th>Families in 2 or more genomes</th>
+<th>Families in 100 or more genomes</th>
+<th>Largest family (regions)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0.25</td>
+<td>516</td>
+<td>179 (34.7%)</td>
+<td>337</td>
+<td>31</td>
+<td>129</td>
+</tr>
+<tr class="even">
+<td>0.30</td>
+<td>488</td>
+<td>168 (34.4%)</td>
+<td>320</td>
+<td>32</td>
+<td>129</td>
+</tr>
+<tr class="odd">
+<td>0.35</td>
+<td>466</td>
+<td>158 (33.9%)</td>
+<td>308</td>
+<td>34</td>
+<td>129</td>
+</tr>
+<tr class="even">
+<td>0.40</td>
+<td>459</td>
+<td>151 (32.9%)</td>
+<td>308</td>
+<td>37</td>
+<td>125</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>A single species gives far fewer singletons than the 67-genome set</strong> (33 to 35% against 75 to 81%): 11,759 regions fall into only 459 to 516 families, and 23 families at cut-off 0.30 are present in 120 or more of the 125 genomes. This is expected for one species and shows what a core set of clusters looks like in the method; it does not mean the families are the same cluster in each genome.</li>
+<li><strong>The pestalamide family.</strong> At every cut-off one family holds the pstD region of <strong>115 of the 125 genomes</strong> (116 regions in 116 genomes at 0.25, 0.30, 0.35 and 0.40; one member does not contain the pstD best hit, not examined). The 10 genomes whose pstD region is in other families are 7 of the 8 genomes that the protein search of EBC message <code>2026-11-29-ebc-dgf-doagentwork-013</code> had classed as <code>fragmented</code> and all 3 classed <code>none_or_isolated</code>. All 114 genomes the search called a full <code>cluster</code> are in the family, together with the one remaining <code>fragmented</code> genome (derived from the counts, not checked genome by genome).</li>
+<li><strong>Limits.</strong> Family ids are numbered by this run and are not comparable with those of the 67-genome run. A family of 129 regions in 125 genomes contains genomes with more than one member. The same caveats as in section 5 apply (legacy classes, no MIBiG reference set, cut-offs not tuned).</li>
+</ul>
+</section>
 <section id="what-would-change-this-and-what-was-not-done" class="level2">
-<h2 class="anchored" data-anchor-id="what-would-change-this-and-what-was-not-done">6. What would change this, and what was not done</h2>
+<h2 class="anchored" data-anchor-id="what-would-change-this-and-what-was-not-done">7. What would change this, and what was not done</h2>
 <ul>
 <li><strong>More genomes:</strong> families over the full v5 snapshot (840,295 regions) would show which singletons have relatives. BiG-SCAPE at that size needs a different strategy than the 20-minute run here; it was not tested.</li>
 <li><strong>Per-class cut-offs</strong> chosen from the paper’s own validation pairs, and a comparison with the paper’s families, were not done.</li>
-<li><strong>The optional 125-genome <em>A. niger</em> run</strong> requested by EBC was not run.</li>
+<li>A second, per-class cut-off for the <em>A. niger</em> set was not run.</li>
 </ul>
 </section>
 <section id="files" class="level2">
-<h2 class="anchored" data-anchor-id="files">7. Files</h2>
+<h2 class="anchored" data-anchor-id="files">8. Files</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -379,12 +446,16 @@ What this is, and where it stops being reliable
 <td>families, singletons and largest family per cut-off and class</td>
 </tr>
 <tr class="even">
+<td><code>analysis/bgc_subset/gcf_aniger125/</code></td>
+<td>the same for the 125 <em>A. niger</em> genomes</td>
+</tr>
+<tr class="odd">
 <td><code>run_antismash_gbk_array.sbatch</code>, <code>install_bigscape.sbatch</code>, <code>run_bigscape.sbatch</code>, <code>build_gcf_tables.py</code>, <code>make_figs_gcf.py</code></td>
 <td>the run, the install, the tables and the figure</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>EBC-KT <code>collab/to-ebc/</code></td>
-<td>messages <code>ebc-dgf-doagentwork-013</code>, <code>-014</code>, <code>-015</code>, <code>-016</code></td>
+<td>messages <code>ebc-dgf-doagentwork-013</code>, <code>-014</code>, <code>-015</code>, <code>-016</code>, <code>-017</code></td>
 </tr>
 </tbody>
 </table>

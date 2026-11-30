@@ -15,13 +15,13 @@ Fungal secondary metabolism is encoded by clusters of genes. The BFD collection 
 | 3. Snapshot v5 | 24,345 genomes, 840,295 regions merged into parquet tables | same page, section 6 |
 | 4. Read the hits | evidence class that separates multigene calls from one-protein matches; tie-break between equal hits | same page, section 5 |
 | 5. Describe the regions | how many sit on a contig edge; what the 596,180 regions without a MIBiG hit look like by taxon, product type and size | [Contig-edge and unannotated regions](https://dgf.fungalgenomes.org/reports/antismash_regions/index.html) |
-| 6. Group regions into families | BiG-SCAPE 2.0.3 families of the regions of 67 panel genomes at four cut-offs | [Gene-cluster families of the 67 panel genomes](https://dgf.fungalgenomes.org/reports/antismash_gcf/index.html) |
+| 6. Group regions into families | BiG-SCAPE 2.0.3 families of the regions of 67 panel genomes and of 125 *A. niger* genomes at four cut-offs | [Gene-cluster families of the 67 panel genomes](https://dgf.fungalgenomes.org/reports/antismash_gcf/index.html) |
 
 ## 3. Key numbers and where they come from
 - **39.0% of the v5 regions** lie on a contig edge, and **70.9%** have no MIBiG hit (84.1% of those have one core gene): see the regions page.
 - Dropping `--cb-general` saved 1.8x to 6.9x on seven genomes, and 40 genomes gave identical regions and MIBiG tables with and without it: see the antiSMASH page, sections 4.1 and 4.1a.
 - **65% of regions at similarity 75 or higher** rest on a MIBiG entry of fewer than 3 proteins, which is why the evidence class exists: see the antiSMASH page, section 5.
-- **75 to 81% of the BiG-SCAPE families** of the 67-genome set are singletons: see the families page.
+- **75 to 81% of the BiG-SCAPE families** of the 67-genome set are singletons, against 33 to 35% in the 125-genome *A. niger* set: see the families page.
 
 ## 4. Data and code
 - Per-genome tables and the v5 snapshot: HPCC `Fungi_BFD_runs/results/function/antismash/` and `results/antismash_merged/20261127/`. A copy for the EBC collaboration is on the password-protected HTTPS share (credentials are not in any repository).
