@@ -22,5 +22,5 @@ Run 2026-11-29. Labels: MEASURED = counted from the files named; PROPOSED = my v
 
 ## Caveats
 - The classes are BiG-SCAPE's legacy classes, not the backbone classes of Caesar et al. 2023 (their definition not checked). I did not tune cut-offs per class. That distance 0.25 to 0.40 corresponds to the paper's similarity 60 to 75 is my assumption (similarity = 1 minus distance), UNVERIFIED.
-- 67 genomes from many genera give mostly singleton families (63 to 81%). A family here means similarity of Pfam domain content, not shared metabolite.
+- 67 genomes from many genera give mostly singleton families (75 to 81%: 2,628 of 3,252 at 0.25, 2,082 of 2,776 at 0.40). A family here means similarity of Pfam domain content, not shared metabolite.
 - No MIBiG reference set was added, so no family is labelled with a known cluster.
