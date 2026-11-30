@@ -8,3 +8,8 @@ Commands: `make_calls_table.py` with `steps.config.tsv` (7 steps), `drop_phylum_
 
 ## Results so far (`summary_steps.tsv`, `summary_pairs.tsv`; permutation test)
 ARD better than ER for all 7 steps. thn_synthase 6 gains, 36 losses, 25 uncertain; hexaketide_pks 0, 43, 143; heptaketide_pks 2, 0, 3; t3hn_reductase 0, 18, 19; scytalone_dehydratase 16, 44, 30; laccase_abr2 7, 39, 458; mco_abr1 1, 45, 106 (old 1, 44, 116). All five earlier matched-null pairs involved t4hn_reductase and are gone. Permutation q (84 tests) below 0.05: thn_synthase with t3hn_reductase and with scytalone_dehydratase (co-loss), hexaketide_pks with scytalone_dehydratase (co-loss), scytalone_dehydratase with mco_abr1 (co-gain).
+
+
+## Null and summaries (completed 2026-11-30)
+Jobs 32599067 (matched null, 4 tasks, 1 h 14 min to 1 h 23 min each), 32599068 (stationary null, 37 to 39 min) COMPLETED, exit 0; 500 replicates per task (logs; sim_counts files have 42,000 rows = 500 x 84 tests). Pagel was not run (owner decision 2026-11-30; jobs 32599070 and 32599071 cancelled). Summaries: `bin/summarise_null_models.R`, `bin/summarise_gainloss_set.py --null-dir`. Figures: `gl_melanin_dhn_v2_{counts,coevents_null_matched,tree}.png|pdf`.
+Matched null (N = 2,000, `q.stationary_match0.1.all_edges`, BH over 84): 0 tests with q below 0.05 (smallest 0.866; internal edges 0). hexaketide_pks x mco_abr1 co-loss 8 vs 1.91 (q 0.866); laccase_abr2 x mco_abr1 5 vs 0.92 (q 0.866). Stationary (unmatched) null: 11 of 84 with q below 0.05 (null means 0.0 to 0.09; not prevalence matched). Before: 5 of 144 (matched).

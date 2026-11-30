@@ -1,41 +1,41 @@
-step_a	step_b	type	n_events_a	n_events_b	observed	perm_expected	perm_p	perm_q
-t3hn_reductase	scytalone_dehydratase	gain_gain	0	16	0			
-t3hn_reductase	scytalone_dehydratase	loss_loss	18	44	2	0.66	0.13958604139586	0.406068484060685
-t3hn_reductase	scytalone_dehydratase	gain_loss	0	44	0			
-t3hn_reductase	scytalone_dehydratase	loss_gain	18	16	0	0.0	1.0	1.0
-t3hn_reductase	laccase_abr2	gain_gain	0	7	0			
-t3hn_reductase	laccase_abr2	loss_loss	18	39	1	0.3	0.271172882711729	0.667502480521179
-t3hn_reductase	laccase_abr2	gain_loss	0	39	0			
-t3hn_reductase	laccase_abr2	loss_gain	18	7	1	0.0303149606299213	0.0312968703129687	0.111277761112778
-t3hn_reductase	mco_abr1	gain_gain	0	1	0			
-t3hn_reductase	mco_abr1	loss_loss	18	45	0	0.0	1.0	1.0
-t3hn_reductase	mco_abr1	gain_loss	0	45	0			
-t3hn_reductase	mco_abr1	loss_gain	18	1	0	0.0062543432939541	1.0	1.0
-t3hn_reductase	any_dhn_pks	gain_gain	0	7	0			
-t3hn_reductase	any_dhn_pks	loss_loss	18	41	4	0.795662100456621	0.0065993400659934	0.0301684117302555
-t3hn_reductase	any_dhn_pks	gain_loss	0	41	0			
-t3hn_reductase	any_dhn_pks	loss_gain	18	7	0	0.0030172413793103	1.0	1.0
-scytalone_dehydratase	laccase_abr2	gain_gain	16	7	1	0.0165354330708661	0.0156984301569843	0.0627937206279372
-scytalone_dehydratase	laccase_abr2	loss_loss	44	39	1	1.2	0.739226077392261	1.0
-scytalone_dehydratase	laccase_abr2	gain_loss	16	39	1	0.6	0.482851714828517	1.0
-scytalone_dehydratase	laccase_abr2	loss_gain	44	7	0	0.0799212598425197	1.0	1.0
-scytalone_dehydratase	mco_abr1	gain_gain	16	1	1	0.0038220986796386	0.0033996600339966	0.021331200213312
-scytalone_dehydratase	mco_abr1	loss_loss	44	45	3	1.24015748031496	0.116488351164884	0.372762723727627
-scytalone_dehydratase	mco_abr1	gain_loss	16	45	0	0.708661417322835	1.0	1.0
-scytalone_dehydratase	mco_abr1	loss_gain	44	1	0	0.0107713690062543	1.0	1.0
-scytalone_dehydratase	any_dhn_pks	gain_gain	16	7	2	0.0331896551724138	0.0002999700029997	0.0031996800319968
-scytalone_dehydratase	any_dhn_pks	loss_loss	44	41	15	1.82534246575342	9.99900009999e-05	0.0031996800319968
-scytalone_dehydratase	any_dhn_pks	gain_loss	16	41	0	0.14041095890411	1.0	1.0
-scytalone_dehydratase	any_dhn_pks	loss_gain	44	7	0	0.0150862068965517	1.0	1.0
-laccase_abr2	mco_abr1	gain_gain	7	1	0	0.0020847810979847	1.0	1.0
-laccase_abr2	mco_abr1	loss_loss	39	45	5	1.41732283464567	0.003999600039996	0.021331200213312
-laccase_abr2	mco_abr1	gain_loss	7	45	1	0.177165354330709	0.178482151784822	0.475952404759524
-laccase_abr2	mco_abr1	loss_gain	39	1	0	0.0086865879082696	1.0	1.0
-laccase_abr2	any_dhn_pks	gain_gain	7	7	0	0.009051724137931	1.0	1.0
-laccase_abr2	any_dhn_pks	loss_loss	39	41	6	0.842465753424658	0.0001999800019998	0.0031996800319968
-laccase_abr2	any_dhn_pks	gain_loss	7	41	0	0.187214611872146	1.0	1.0
-laccase_abr2	any_dhn_pks	loss_gain	39	7	0	0.0603448275862069	1.0	1.0
-mco_abr1	any_dhn_pks	gain_gain	1	7	0	0.0030172413793103	1.0	1.0
-mco_abr1	any_dhn_pks	loss_loss	45	41	6	1.26369863013699	0.0012998700129987	0.0103989601039896
-mco_abr1	any_dhn_pks	gain_loss	1	41	0	0.0	1.0	1.0
-mco_abr1	any_dhn_pks	loss_gain	45	7	0	0.0452586206896552	1.0	1.0
+step_a	step_b	type	n_events_a	n_events_b	observed	perm_expected	perm_p	perm_q	observed.stationary_match0.1.all_edges	null_mean.stationary_match0.1.all_edges	null_lo.stationary_match0.1.all_edges	null_hi.stationary_match0.1.all_edges	p.stationary_match0.1.all_edges	q.stationary_match0.1.all_edges	observed.stationary_match0.1.internal_edges	null_mean.stationary_match0.1.internal_edges	null_lo.stationary_match0.1.internal_edges	null_hi.stationary_match0.1.internal_edges	p.stationary_match0.1.internal_edges	q.stationary_match0.1.internal_edges
+t3hn_reductase	scytalone_dehydratase	gain_gain	0	16	0				0	0.0285	0	1	1.0	1.0	0	0.0105	0	0	1.0	1.0
+t3hn_reductase	scytalone_dehydratase	loss_loss	18	44	2	0.66	0.13958604139586	0.406068484060685	2	0.9715	0	6	0.226886556721639	0.756288522405464	0	0.1315	0	1	1.0	1.0
+t3hn_reductase	scytalone_dehydratase	gain_loss	0	44	0				0	0.129	0	1	1.0	1.0	0	0.035	0	1	1.0	1.0
+t3hn_reductase	scytalone_dehydratase	loss_gain	18	16	0	0.0	1.0	1.0	0	0.261	0	2	1.0	1.0	0	0.054	0	1	1.0	1.0
+t3hn_reductase	laccase_abr2	gain_gain	0	7	0				0	0.035	0	1	1.0	1.0	0	0.002	0	0	1.0	1.0
+t3hn_reductase	laccase_abr2	loss_loss	18	39	1	0.3	0.271172882711729	0.667502480521179	1	0.325	0	3	0.185907046476762	0.726909272636409	0	0.032	0	1	1.0	1.0
+t3hn_reductase	laccase_abr2	gain_loss	0	39	0				0	0.0175	0	0	1.0	1.0	0	0.003	0	0	1.0	1.0
+t3hn_reductase	laccase_abr2	loss_gain	18	7	1	0.0303149606299213	0.0312968703129687	0.111277761112778	1	0.3915	0	2	0.302848575712144	0.923823802384522	0	0.018	0	0	1.0	1.0
+t3hn_reductase	mco_abr1	gain_gain	0	1	0				0	0.008	0	0	1.0	1.0	0	0.0035	0	0	1.0	1.0
+t3hn_reductase	mco_abr1	loss_loss	18	45	0	0.0	1.0	1.0	0	0.511	0	4	1.0	1.0	0	0.067	0	1	1.0	1.0
+t3hn_reductase	mco_abr1	gain_loss	0	45	0				0	0.036	0	1	1.0	1.0	0	0.0085	0	0	1.0	1.0
+t3hn_reductase	mco_abr1	loss_gain	18	1	0	0.0062543432939541	1.0	1.0	0	0.0545	0	1	1.0	1.0	0	0.0025	0	0	1.0	1.0
+t3hn_reductase	any_dhn_pks	gain_gain	0	7	0				0	0.0135	0	0	1.0	1.0	0	0.0045	0	0	1.0	1.0
+t3hn_reductase	any_dhn_pks	loss_loss	18	41	4	0.795662100456621	0.0065993400659934	0.0301684117302555	4	1.2545	0	8	0.126436781609195	0.632183908045977	0	0.171	0	2	1.0	1.0
+t3hn_reductase	any_dhn_pks	gain_loss	0	41	0				0	0.1295	0	1	1.0	1.0	0	0.026	0	1	1.0	1.0
+t3hn_reductase	any_dhn_pks	loss_gain	18	7	0	0.0030172413793103	1.0	1.0	0	0.095	0	1	1.0	1.0	0	0.025	0	0	1.0	1.0
+scytalone_dehydratase	laccase_abr2	gain_gain	16	7	1	0.0165354330708661	0.0156984301569843	0.0627937206279372	1	0.2255	0	1	0.199900049975012	0.726909272636409	0	0.009	0	0	1.0	1.0
+scytalone_dehydratase	laccase_abr2	loss_loss	44	39	1	1.2	0.739226077392261	1.0	1	0.7385	0	4	0.418790604697651	1.0	0	0.0915	0	1	1.0	1.0
+scytalone_dehydratase	laccase_abr2	gain_loss	16	39	1	0.6	0.482851714828517	1.0	1	0.0945	0	1	0.0879560219890055	0.502605839937174	0	0.0085	0	0	1.0	1.0
+scytalone_dehydratase	laccase_abr2	loss_gain	44	7	0	0.0799212598425197	1.0	1.0	0	0.975	0	3	1.0	1.0	0	0.047	0	1	1.0	1.0
+scytalone_dehydratase	mco_abr1	gain_gain	16	1	1	0.0038220986796386	0.0033996600339966	0.021331200213312	1	0.0285	0	1	0.0284857571214393	0.283858070964518	0	0.002	0	0	1.0	1.0
+scytalone_dehydratase	mco_abr1	loss_loss	44	45	3	1.24015748031496	0.116488351164884	0.372762723727627	3	1.2435	0	5	0.198900549725137	0.726909272636409	0	0.147	0	1	1.0	1.0
+scytalone_dehydratase	mco_abr1	gain_loss	16	45	0	0.708661417322835	1.0	1.0	0	0.1545	0	1	1.0	1.0	0	0.015	0	0	1.0	1.0
+scytalone_dehydratase	mco_abr1	loss_gain	44	1	0	0.0107713690062543	1.0	1.0	0	0.13	0	1	1.0	1.0	0	0.012	0	0	1.0	1.0
+scytalone_dehydratase	any_dhn_pks	gain_gain	16	7	2	0.0331896551724138	0.0002999700029997	0.0031996800319968	2	0.1145	0	1	0.0064967516241879	0.106613359986673	2	0.064	0	1	0.000999500249875	0.0399800099950025
+scytalone_dehydratase	any_dhn_pks	loss_loss	44	41	15	1.82534246575342	9.99900009999e-05	0.0031996800319968	15	2.9205	0	11	0.0079960019990005	0.106613359986673	4	0.421	0	2	0.0074962518740629	0.149925037481259
+scytalone_dehydratase	any_dhn_pks	gain_loss	16	41	0	0.14041095890411	1.0	1.0	0	0.7145	0	4	1.0	1.0	0	0.132	0	1	1.0	1.0
+scytalone_dehydratase	any_dhn_pks	loss_gain	44	7	0	0.0150862068965517	1.0	1.0	0	0.279	0	2	1.0	1.0	0	0.0515	0	1	1.0	1.0
+laccase_abr2	mco_abr1	gain_gain	7	1	0	0.0020847810979847	1.0	1.0	0	0.0595	0	1	1.0	1.0	0	0.004	0	0	1.0	1.0
+laccase_abr2	mco_abr1	loss_loss	39	45	5	1.41732283464567	0.003999600039996	0.021331200213312	5	0.981	0	6	0.0599700149925037	0.399800099950025	1	0.132	0	1	0.106946526736632	1.0
+laccase_abr2	mco_abr1	gain_loss	7	45	1	0.177165354330709	0.178482151784822	0.475952404759524	1	0.4165	0	2	0.323338330834583	0.923823802384522	0	0.0305	0	1	1.0	1.0
+laccase_abr2	mco_abr1	loss_gain	39	1	0	0.0086865879082696	1.0	1.0	0	0.044	0	1	1.0	1.0	0	0.0025	0	0	1.0	1.0
+laccase_abr2	any_dhn_pks	gain_gain	7	7	0	0.009051724137931	1.0	1.0	0	0.102	0	1	1.0	1.0	0	0.006	0	0	1.0	1.0
+laccase_abr2	any_dhn_pks	loss_loss	39	41	6	0.842465753424658	0.0001999800019998	0.0031996800319968	6	0.587	0	4	0.0069965017491254	0.106613359986673	0	0.0665	0	1	1.0	1.0
+laccase_abr2	any_dhn_pks	gain_loss	7	41	0	0.187214611872146	1.0	1.0	0	1.1215	0	4	1.0	1.0	0	0.058	0	1	1.0	1.0
+laccase_abr2	any_dhn_pks	loss_gain	39	7	0	0.0603448275862069	1.0	1.0	0	0.06	0	1	1.0	1.0	0	0.0075	0	0	1.0	1.0
+mco_abr1	any_dhn_pks	gain_gain	1	7	0	0.0030172413793103	1.0	1.0	0	0.011	0	0	1.0	1.0	0	0.001	0	0	1.0	1.0
+mco_abr1	any_dhn_pks	loss_loss	45	41	6	1.26369863013699	0.0012998700129987	0.0103989601039896	6	0.9855	0	6	0.0354822588705647	0.283858070964518	1	0.124	0	1	0.104447776111944	1.0
+mco_abr1	any_dhn_pks	gain_loss	1	41	0	0.0	1.0	1.0	0	0.1365	0	1	1.0	1.0	0	0.011	0	0	1.0	1.0
+mco_abr1	any_dhn_pks	loss_gain	45	7	0	0.0452586206896552	1.0	1.0	0	0.08	0	1	1.0	1.0	0	0.008	0	0	1.0	1.0
