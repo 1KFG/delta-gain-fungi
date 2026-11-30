@@ -1,8 +1,8 @@
-step	present	absent	NA	modelled
-csb	954	666	34	1
-rad16_ggr	1550	70	34	1
-xpb	1607	13	34	1
-xpd	1122	498	34	1
-xpg	1561	59	34	1
-ercc1	1497	123	34	1
-xpf	1475	145	34	1
+step	present	absent	NA	modelled	note
+csb	954	666	34	1	
+rad16_ggr	1550	70	34	1	
+xpb	1607	13	34	1	
+xpd	1122	498	34	1	
+xpg	1561	59	34	0	not modelled: degenerate Mk fit (owner decision 2026-11-29)
+ercc1	1497	123	34	1	
+xpf	1475	145	34	1	
