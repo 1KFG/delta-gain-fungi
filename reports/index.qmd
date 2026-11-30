@@ -91,6 +91,15 @@ page lists the negative results and what was not done.
 
 Source: [`analysis/pathway_census/reports/carotenoid/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/carotenoid)
 
+### [Biosynthetic gene clusters in the BFD genomes: overview](bgc/index.html)
+
+The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic
+gene clusters, the workflow in order (detect, check the lite choice, snapshot, read the MIBiG hits,
+describe the regions, group them into families), where the key numbers come from, and the limits that
+apply to every page. **A MIBiG match is similarity, not an intact cluster or a made compound.**
+
+Source: [`analysis/bgc_subset/BGC_OVERVIEW.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md)
+
 ### [antiSMASH on the BFD genomes: a lite run and how it was used](antismash_lite/index.html)
 
 How antiSMASH 8.0.4 was run in a reduced form on BFD genomes, and the tests behind that
@@ -113,6 +122,16 @@ across species, and lists a subset of 63,566 that are off an edge and have two o
 **"Unannotated" does not mean novel**, and the uniqueness measure is coarse (2,185 signatures).
 
 Source: [`analysis/bgc_subset/REGION_SUMMARIES.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md)
+
+### [Gene-cluster families of the 67 panel genomes](antismash_gcf/index.html)
+
+BiG-SCAPE 2.0.3 families of the 4,412 antiSMASH regions of 67 genomes of a metabolomics collaboration's
+panel, at four distance cut-offs (0.25 to 0.40). 75 to 81 % of the families are singletons. As a control
+that was not used for tuning, the pestalamide cluster regions of the five carrier genomes form one family
+of exactly five regions at every cut-off, and the non-carrier and a related cluster stay singletons.
+**Legacy BiG-SCAPE classes, no MIBiG reference set, no per-class cut-offs.**
+
+Source: [`analysis/bgc_subset/gcf_panel67/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/gcf_panel67/REPORT.md)
 
 ## Not published here
 
