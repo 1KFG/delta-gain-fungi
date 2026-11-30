@@ -12,7 +12,7 @@ Inputs
   --steps-config  copy_matrix_steps.tsv (pathway_set, step, label, caveat, dagger); `dagger` = yes is written by reports/pigment_heatmap/bin/dagger_rule.py
   --modules       pathway_modules.DRAFT.tsv (step, pathway, module, module_order, step_order)
   --species-parquet, --class-order (class_order_compare.tsv from class_order_tree_vs_taxonomy.py), --order taxonomy|tree
-Outputs in --out-dir: <name>.png (200 dpi), <name>.svg, <name>.tsv (the table behind the figure, every class of the table, `shown` column),
+Outputs in --out-dir: <name>.png (200 dpi), <name>.svg, <name>.pdf, <name>.tsv (the table behind the figure, every class of the table, `shown` column),
 and <name>.numbers.txt (counts for the caption). Presence = at least one `assigned` protein (copy_raw >= 1); a hit-only step = at least one hit row.
 Genomes that were not searched are not in any denominator. Python 3.12 with pandas, duckdb, matplotlib. No BASH_SOURCE use.
 """
@@ -133,7 +133,7 @@ def main():
     t.sort_values(["row_order", "step"], na_position="last").to_csv(out / f"{a.name}.tsv", sep="\t", index=False, float_format="%.4f")
 
     # ---- figure ----
-    plt.rcParams.update({"font.family": "DejaVu Sans", "hatch.linewidth": 0.7})
+    plt.rcParams.update({"font.family": "DejaVu Sans", "hatch.linewidth": 0.7, "pdf.fonttype": 42})
     nrow, ncol = len(classes), len(steps)
     cw, rh, gap_mod, gap_pw = 0.50, 0.30, 0.14, 0.30
     x_ph, w_ph = 0.15, 1.30
@@ -281,6 +281,7 @@ def main():
         ax.text(x_ph, ybot + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
     fig.savefig(out / f"{a.name}.png", dpi=200, facecolor=SURFACE)
     fig.savefig(out / f"{a.name}.svg", facecolor=SURFACE)
+    fig.savefig(out / f"{a.name}.pdf", facecolor=SURFACE)  # live text (TrueType 42), for archival and caption links
     plt.close(fig)
 
     # numbers for the caption
