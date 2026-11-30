@@ -152,6 +152,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#what-was-tested-before-the-lite-set-was-chosen" id="toc-what-was-tested-before-the-lite-set-was-chosen" class="nav-link" data-scroll-target="#what-was-tested-before-the-lite-set-was-chosen">4. What was tested before the lite set was chosen</a>
   <ul class="collapse">
   <li><a href="#cb-general-is-the-time-sink-and-changes-nothing-that-is-stored" id="toc-cb-general-is-the-time-sink-and-changes-nothing-that-is-stored" class="nav-link" data-scroll-target="#cb-general-is-the-time-sink-and-changes-nothing-that-is-stored">4.1 <code>--cb-general</code> is the time sink and changes nothing that is stored</a></li>
+  <li><a href="#a-a-wider-check-on-33-genomes-no-difference" id="toc-a-a-wider-check-on-33-genomes-no-difference" class="nav-link" data-scroll-target="#a-a-wider-check-on-33-genomes-no-difference">4.1a A wider check on 33 genomes: no difference</a></li>
   <li><a href="#dropping-short-contigs-does-not-help" id="toc-dropping-short-contigs-does-not-help" class="nav-link" data-scroll-target="#dropping-short-contigs-does-not-help">4.2 Dropping short contigs does not help</a></li>
   <li><a href="#keeping-the-top-5-mibig-hits-instead-of-the-top-3" id="toc-keeping-the-top-5-mibig-hits-instead-of-the-top-3" class="nav-link" data-scroll-target="#keeping-the-top-5-mibig-hits-instead-of-the-top-3">4.3 Keeping the top 5 MIBiG hits instead of the top 3</a></li>
   <li><a href="#genetic-code" id="toc-genetic-code" class="nav-link" data-scroll-target="#genetic-code">4.4 Genetic code</a></li>
@@ -202,7 +203,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 28, 2026</p>
+      <p class="date-modified">November 29, 2026</p>
     </div>
   </div>
     
@@ -259,7 +260,7 @@ What this is, what it is not, and where it stops being reliable
 </tr>
 <tr class="odd">
 <td>Time saved by dropping <code>--cb-general</code></td>
-<td>1.8x to 6.9x on 7 genomes; regions and MIBiG tables identical in all 7</td>
+<td>1.8x to 6.9x on 7 genomes; regions and MIBiG tables identical in all 7. A second, wider check on 33 genomes from 18 classes: identical in all 33</td>
 <td>§4.1, Fig. 1</td>
 </tr>
 <tr class="even">
@@ -408,6 +409,16 @@ What this is, what it is not, and where it stops being reliable
 </div>
 <p><em>Evidence that dropping <code>--cb-general</code> saves time on every genome tested, by 1.8x in the smallest yeast to 6.9x in the most fragmented Aspergillus, and that the gain grows with the time of the control run. It is <strong>not</strong> evidence about the mean saving over BFD: seven genomes were chosen by size and group, not at random, and one timing has a 10 to 15% node-to-node spread.</em> <a href="figures/out/fig1_cbgeneral_time.pdf">PDF</a> · <a href="figures/out/fig1_cbgeneral_time.csv">data</a></p>
 <p>The only table that needs the general ClusterBlast is <code>blast_top</code>, which the BFD set does not keep.</p>
+</section>
+<section id="a-a-wider-check-on-33-genomes-no-difference" class="level3">
+<h3 class="anchored" data-anchor-id="a-a-wider-check-on-33-genomes-no-difference">4.1a A wider check on 33 genomes: no difference</h3>
+<p>The v5 snapshot was made without <code>--cb-general</code>, so the stored v5 tables are the “without” arm. I picked 33 genomes at random (seed 42) across 18 classes, with genetic code 1 and 3 to 120 regions in v5, and reran each <strong>with</strong> <code>--cb-general</code> and the same other flags and top-5 hit setting. I compared each run with the stored v5 tables: regions (start, end, products, contig-edge flag, CDS and core-gene counts), MIBiG hits (rank, accession, similarity, core and gene hits) and gene pairs. Selection: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_selection_33genomes.tsv"><code>summary/cbg_check_selection_33genomes.tsv</code></a>; per-genome counts: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_compare_summary_33genomes.tsv"><code>summary/cbg_check_compare_summary_33genomes.tsv</code></a>.</p>
+<ul>
+<li><strong>Result (MEASURED): 0 of 33 genomes differ.</strong> Compared: 935 regions, 619 MIBiG hit rows and 2,165 gene-pair rows, with no region, hit or pair present in only one arm and none changed.</li>
+<li><strong>Coverage:</strong> Sordariomycetes, Eurotiomycetes, Dothideomycetes, Leotiomycetes, Lecanoromycetes, Pezizomycetes, yeast classes (Pichiomycetes, Saccharomycetes, Dipodascomycetes), Agaricomycetes and other Basidiomycota, Mucoromycetes, Kickxellomycetes, Mortierellomycetes and Chytridiomycetes.</li>
+<li><strong>Cost of <code>--cb-general</code> (MEASURED, 8 CPUs, <code>short</code>):</strong> of the 33 runs, 29 finished in under 2 hours (minimum 201 s, median 1,677 s, maximum 6,680 s). <strong>4 hit the 2-hour limit</strong> (<em>Fusarium oxysporum</em> FDCCD2F5, <em>Lecanora markjohnstonii</em> FC665946, <em>Botrytis cinerea</em> FBA92C4F, <em>Phakopsora pachyrhizi</em> F8C76576, which also had out-of-memory events at 24 GB). Rerun on the <code>batch</code> partition with 64 GB they finished in 12,173 s, 12,470 s, 8,228 s and 3,696 s. Those times come from a different partition and are not comparable with the <code>short</code> times.</li>
+<li><strong>Limits:</strong> genetic code 1 only (genomes with table 12 or 26 were left out on purpose); 33 genomes is a sample, not all of BFD; the tables compared are the stored ones (not <code>blast_top</code>, which needs <code>--cb-general</code> and is not kept in v5).</li>
+</ul>
 </section>
 <section id="dropping-short-contigs-does-not-help" class="level3">
 <h3 class="anchored" data-anchor-id="dropping-short-contigs-does-not-help">4.2 Dropping short contigs does not help</h3>
@@ -677,7 +688,7 @@ What this is, what it is not, and where it stops being reliable
 <section id="what-would-change-the-conclusions-and-what-was-not-done" class="level2">
 <h2 class="anchored" data-anchor-id="what-would-change-the-conclusions-and-what-was-not-done">11. What would change the conclusions, and what was not done</h2>
 <ul>
-<li><strong>A genome type where <code>--cb-general</code> matters:</strong> the equality test covers 7 genomes. A BFD-wide check of region counts with and without it would settle whether it ever changes the regions. About 15 minutes per genome without it on <code>short</code>.</li>
+<li><strong>A genome type where <code>--cb-general</code> matters:</strong> the equality test now covers 40 genomes (7 in §4.1, 33 in §4.1a), none differing. A genome type that was not sampled, or a genome with genetic code 12 or 26, could still differ.</li>
 <li><strong>The wrong genetic code on genomes that have clusters:</strong> only <em>D. hansenii</em>, with no MIBiG hits, was tested. A genome with table 12 and many regions would show whether the wrong code changes region or MIBiG calls.</li>
 <li><strong>Proteins with an internal stop codon in BFD:</strong> found in 3 genomes here (3 of 14,976 in <em>F. filiformis</em>, 35 of 4,287 in <em>P. tannophilus</em>); not counted over BFD.</li>
 <li><strong>Intact clusters:</strong> no check that a <code>known</code> region is a complete cluster.</li>
