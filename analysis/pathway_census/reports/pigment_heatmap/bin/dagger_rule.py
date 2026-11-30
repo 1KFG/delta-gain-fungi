@@ -2,10 +2,11 @@
 """Dagger rule for the pigment clade-by-step heatmaps (owner decision 2026-11-30). PROVISIONAL.
 
 A blue step (label target or single_ref) gets the dagger if
-    share = (candidate proteins labelled `assigned` in the step's assigned table, i.e. in the target)
-          / (candidate proteins that were placed)
-is at least THRESHOLD (0.95). A candidate is "placed" if its tree call (our_clade in assign.tsv) is not `unassigned`.
-The candidate set is the set of protein_id rows of the assigned table that the heatmap uses (one row per candidate).
+    share = (candidate proteins whose tree call our_clade in assign.tsv is `target`)
+          / (candidate proteins that were placed, our_clade not `unassigned`)
+is at least THRESHOLD (0.95). The dagger measures the tree only: all counts are taken before any post-placement filter
+(for mco_abr1 the Fet3 dual-hit removal of 254 proteins is NOT applied; the record assigned table with 1,918 candidates is used).
+The candidate set is the set of protein_id rows of the (record) assigned table (one row per candidate).
 Grey steps (family_present, hit_only) get no dagger. The all-candidates share (denominator = every candidate row) is written as a second column.
 
 Writes the table (--out) and, with --write-configs, the `dagger` column (yes or empty) of each steps config.
@@ -53,8 +54,7 @@ def main():
     ap.add_argument("--roots", nargs="+", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--mco-abr1-record", default="step5/melanin_dhn/mco_abr1/assigned.PROVISIONAL.tsv",
-                    help="record table of mco_abr1 (1,918 candidates). The relabelled table (254 Fet3 dual-hit proteins removed from the target) is the numerator; "
-                         "the 254 stay in the candidate set (decision of this run: the candidate table did not change, only the label of 254 rows)")
+                    help="record table of mco_abr1 (1,918 candidates, tree call before the Fet3 filter); used for numerator and denominator (owner 2026-11-30)")
     ap.add_argument("--write-configs", action="store_true")
     a = ap.parse_args()
     rows = []
@@ -71,25 +71,21 @@ def main():
             p = find(a.roots, src)
             asg = read_tsv(p)
             asg = asg.drop_duplicates("protein_id")
-            if "relabel" in src:
-                rec = find(a.roots, a.mco_abr1_record)
-                ap_ = assign_path(rec, s.step, src)
-                n_target_override = int((asg.label == "assigned").sum())
-                asg = read_tsv(rec).drop_duplicates("protein_id")
-            else:
-                ap_ = assign_path(p, s.step, src)
-                n_target_override = None
+            if "relabel" in src:  # use the record table: the tree call before the Fet3 filter
+                p = find(a.roots, a.mco_abr1_record)
+                asg = read_tsv(p).drop_duplicates("protein_id")
+            ap_ = assign_path(p, s.step, src)
             cl = read_tsv(ap_).drop_duplicates("query").set_index("query").our_clade
             cand = asg.protein_id
             call = cl.reindex(cand.values)
             n_cand = len(asg)
-            n_target = n_target_override if n_target_override is not None else int((asg.label == "assigned").sum())
+            n_target = int((call == "target").sum())
             n_placed = int((call.notna() & (call != "unassigned")).sum())
             n_nocall = int(call.isna().sum())
             share = n_target / n_placed if n_placed else float("nan")
             rows.append(dict(pathway_set=s.pathway_set, step=s.step, label=s.label, source_file=src, assign_file=str(ap_.name),
-                             candidates=n_cand, candidates_without_assign_row=n_nocall, placed=n_placed, target=n_target,
-                             share_of_placed=round(share, 5), share_of_all_candidates=round(n_target / n_cand, 5),
+                             candidates=n_cand, candidates_without_assign_row=n_nocall, placed_in_tree=n_placed, target_in_tree=n_target,
+                             share_target_of_placed=round(share, 5), share_of_all_candidates=round(n_target / n_cand, 5),
                              dagger="yes" if share >= THRESHOLD else ""))
     t = pd.DataFrame(rows)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)

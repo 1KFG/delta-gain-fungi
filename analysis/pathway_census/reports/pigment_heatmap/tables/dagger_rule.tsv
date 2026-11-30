@@ -1,4 +1,4 @@
-pathway_set	step	label	source_file	assign_file	candidates	candidates_without_assign_row	placed	target	share_of_placed	share_of_all_candidates	dagger
+pathway_set	step	label	source_file	assign_file	candidates	candidates_without_assign_row	placed_in_tree	target_in_tree	share_target_of_placed	share_of_all_candidates	dagger
 carotenoid	ggpp_synthase	target	step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv	assign.tsv	52479	0	46726	31296	0.66978	0.59635	
 carotenoid	phytoene_synthase	target	step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv	assign.tsv	10863	0	10863	10815	0.99558	0.99558	yes
 carotenoid	lycopene_cyclase	target	step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv	assign.tsv	9530	0	9530	9492	0.99601	0.99601	yes
@@ -17,7 +17,7 @@ melanin	heptaketide_pks	target	step5/melanin_dhn/pks_joint_id0.8/assigned.heptak
 melanin	t3hn_reductase	target	step5/melanin_dhn/t3hn_reductase/assigned.PROVISIONAL.tsv	assign.tsv	2240	0	2236	2236	1.0	0.99821	yes
 melanin	scytalone_dehydratase	target	step5/melanin_dhn/scytalone_dehydratase_v2_allplace/assigned.PROVISIONAL.tsv	assign.tsv	8604	0	8583	8050	0.9379	0.93561	
 melanin	laccase_abr2	target	step5/melanin_dhn/laccase_abr2/assigned.PROVISIONAL.tsv	assign.tsv	9631	0	9631	3809	0.39549	0.39549	
-melanin	mco_abr1	target	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	assign.tsv	1918	0	1918	1664	0.86757	0.86757	
+melanin	mco_abr1	target	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	assign.tsv	1918	0	1918	1918	1.0	1.0	yes
 melanin	laccase_diphenol	target	step5/melanin_ldopa/laccase_diphenol_v2_allplace/assigned.PROVISIONAL.tsv	assign.tsv	402	0	402	402	1.0	1.0	yes
 melanin	aspulvinone_e_synthase	target	step5/melanin_ldopa/aspulvinone_e_synthase/assigned.PROVISIONAL.tsv	assign.tsv	168	0	168	83	0.49405	0.49405	
 melanin	asp_melanin_tyrosinase	target	step5/melanin_ldopa/asp_melanin_tyrosinase/assigned.PROVISIONAL.tsv	assign.tsv	2471	0	2471	42	0.017	0.017	
