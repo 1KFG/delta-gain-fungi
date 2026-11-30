@@ -1,0 +1,85 @@
+step_a	step_b	type	n_events_a	n_events_b	observed	perm_expected	perm_p	perm_q
+thn_synthase	hexaketide_pks	gain_gain	6	0	0			
+thn_synthase	hexaketide_pks	loss_loss	36	43	5	1.68627450980392	0.0148985101489851	0.0975277472252775
+thn_synthase	hexaketide_pks	gain_loss	6	43	0	0.0	1.0	1.0
+thn_synthase	hexaketide_pks	loss_gain	36	0	0			
+thn_synthase	heptaketide_pks	gain_gain	6	2	0	0.0037523452157598	1.0	1.0
+thn_synthase	heptaketide_pks	loss_loss	36	0	0			
+thn_synthase	heptaketide_pks	gain_loss	6	0	0			
+thn_synthase	heptaketide_pks	loss_gain	36	2	0	0.0225140712945591	1.0	1.0
+thn_synthase	t3hn_reductase	gain_gain	6	0	0			
+thn_synthase	t3hn_reductase	loss_loss	36	18	4	0.284810126582278	9.99900009999e-05	0.0025497450254974
+thn_synthase	t3hn_reductase	gain_loss	6	18	0	0.0	1.0	1.0
+thn_synthase	t3hn_reductase	loss_gain	36	0	0			
+thn_synthase	scytalone_dehydratase	gain_gain	6	16	1	0.0401203610832497	0.0393960603939606	0.200919908009199
+thn_synthase	scytalone_dehydratase	loss_loss	36	44	13	0.843333333333333	9.99900009999e-05	0.0025497450254974
+thn_synthase	scytalone_dehydratase	gain_loss	6	44	0	0.0	1.0	1.0
+thn_synthase	scytalone_dehydratase	loss_gain	36	16	0	0.0802407221664995	1.0	1.0
+thn_synthase	laccase_abr2	gain_gain	6	7	0	0.008267716535433	1.0	1.0
+thn_synthase	laccase_abr2	loss_loss	36	39	3	1.2	0.103789621037896	0.395210478952105
+thn_synthase	laccase_abr2	gain_loss	6	39	0	0.15	1.0	1.0
+thn_synthase	laccase_abr2	loss_gain	36	7	0	0.0523622047244095	1.0	1.0
+thn_synthase	mco_abr1	gain_gain	6	1	0	0.0017373175816539	1.0	1.0
+thn_synthase	mco_abr1	loss_loss	36	45	2	0.885826771653543	0.222477752224778	0.667433256674333
+thn_synthase	mco_abr1	gain_loss	6	45	0	0.177165354330709	1.0	1.0
+thn_synthase	mco_abr1	loss_gain	36	1	0	0.0097289784572619	1.0	1.0
+hexaketide_pks	heptaketide_pks	gain_gain	0	2	0			
+hexaketide_pks	heptaketide_pks	loss_loss	43	0	0			
+hexaketide_pks	heptaketide_pks	gain_loss	0	0	0			
+hexaketide_pks	heptaketide_pks	loss_gain	43	2	0	0.0268918073796123	1.0	1.0
+hexaketide_pks	t3hn_reductase	gain_gain	0	0	0			
+hexaketide_pks	t3hn_reductase	loss_loss	43	18	0	0.0	1.0	1.0
+hexaketide_pks	t3hn_reductase	gain_loss	0	18	0			
+hexaketide_pks	t3hn_reductase	loss_gain	43	0	0			
+hexaketide_pks	scytalone_dehydratase	gain_gain	0	16	0			
+hexaketide_pks	scytalone_dehydratase	loss_loss	43	44	7	1.24666666666667	0.0002999700029997	0.0050994900509949
+hexaketide_pks	scytalone_dehydratase	gain_loss	0	44	0			
+hexaketide_pks	scytalone_dehydratase	loss_gain	43	16	0	0.0641925777331996	1.0	1.0
+hexaketide_pks	laccase_abr2	gain_gain	0	7	0			
+hexaketide_pks	laccase_abr2	loss_loss	43	39	3	1.05	0.0707929207079292	0.328221723282217
+hexaketide_pks	laccase_abr2	gain_loss	0	39	0			
+hexaketide_pks	laccase_abr2	loss_gain	43	7	1	0.0799212598425197	0.0777922207779222	0.330616938306169
+hexaketide_pks	mco_abr1	gain_gain	0	1	0			
+hexaketide_pks	mco_abr1	loss_loss	43	45	8	3.18897637795276	0.0053994600539946	0.0518448155184482
+hexaketide_pks	mco_abr1	gain_loss	0	45	0			
+hexaketide_pks	mco_abr1	loss_gain	43	1	0	0.0062543432939541	1.0	1.0
+heptaketide_pks	t3hn_reductase	gain_gain	2	0	0			
+heptaketide_pks	t3hn_reductase	loss_loss	0	18	0			
+heptaketide_pks	t3hn_reductase	gain_loss	2	18	0	0.0	1.0	1.0
+heptaketide_pks	t3hn_reductase	loss_gain	0	0	0			
+heptaketide_pks	scytalone_dehydratase	gain_gain	2	16	0	0.0080240722166499	1.0	1.0
+heptaketide_pks	scytalone_dehydratase	loss_loss	0	44	0			
+heptaketide_pks	scytalone_dehydratase	gain_loss	2	44	0	0.0366666666666667	1.0	1.0
+heptaketide_pks	scytalone_dehydratase	loss_gain	0	16	0			
+heptaketide_pks	laccase_abr2	gain_gain	2	7	0	0.0	1.0	1.0
+heptaketide_pks	laccase_abr2	loss_loss	0	39	0			
+heptaketide_pks	laccase_abr2	gain_loss	2	39	0	0.3	1.0	1.0
+heptaketide_pks	laccase_abr2	loss_gain	0	7	0			
+heptaketide_pks	mco_abr1	gain_gain	2	1	0	0.0	1.0	1.0
+heptaketide_pks	mco_abr1	loss_loss	0	45	0			
+heptaketide_pks	mco_abr1	gain_loss	2	45	0	0.354330708661417	1.0	1.0
+heptaketide_pks	mco_abr1	loss_gain	0	1	0			
+t3hn_reductase	scytalone_dehydratase	gain_gain	0	16	0			
+t3hn_reductase	scytalone_dehydratase	loss_loss	18	44	2	0.66	0.144685531446855	0.491930806919308
+t3hn_reductase	scytalone_dehydratase	gain_loss	0	44	0			
+t3hn_reductase	scytalone_dehydratase	loss_gain	18	16	0	0.0	1.0	1.0
+t3hn_reductase	laccase_abr2	gain_gain	0	7	0			
+t3hn_reductase	laccase_abr2	loss_loss	18	39	1	0.3	0.268673132686731	0.761240542612405
+t3hn_reductase	laccase_abr2	gain_loss	0	39	0			
+t3hn_reductase	laccase_abr2	loss_gain	18	7	1	0.0303149606299213	0.0321967803219678	0.182448421824484
+t3hn_reductase	mco_abr1	gain_gain	0	1	0			
+t3hn_reductase	mco_abr1	loss_loss	18	45	0	0.0	1.0	1.0
+t3hn_reductase	mco_abr1	gain_loss	0	45	0			
+t3hn_reductase	mco_abr1	loss_gain	18	1	0	0.0062543432939541	1.0	1.0
+scytalone_dehydratase	laccase_abr2	gain_gain	16	7	1	0.0165354330708661	0.0152984701529847	0.0975277472252775
+scytalone_dehydratase	laccase_abr2	loss_loss	44	39	1	1.2	0.733426657334267	1.0
+scytalone_dehydratase	laccase_abr2	gain_loss	16	39	1	0.6	0.480751924807519	1.0
+scytalone_dehydratase	laccase_abr2	loss_gain	44	7	0	0.0799212598425197	1.0	1.0
+scytalone_dehydratase	mco_abr1	gain_gain	16	1	1	0.0038220986796386	0.0036996300369963	0.0471702829717028
+scytalone_dehydratase	mco_abr1	loss_loss	44	45	3	1.24015748031496	0.108489151084892	0.395210478952105
+scytalone_dehydratase	mco_abr1	gain_loss	16	45	0	0.708661417322835	1.0	1.0
+scytalone_dehydratase	mco_abr1	loss_gain	44	1	0	0.0107713690062543	1.0	1.0
+laccase_abr2	mco_abr1	gain_gain	7	1	0	0.0020847810979847	1.0	1.0
+laccase_abr2	mco_abr1	loss_loss	39	45	5	1.41732283464567	0.0060993900609939	0.0518448155184482
+laccase_abr2	mco_abr1	gain_loss	7	45	1	0.177165354330709	0.180981901809819	0.576879812018798
+laccase_abr2	mco_abr1	loss_gain	39	1	0	0.0086865879082696	1.0	1.0
