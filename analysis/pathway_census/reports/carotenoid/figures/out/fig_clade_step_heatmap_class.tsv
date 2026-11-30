@@ -1,0 +1,911 @@
+CLASS	PHYLUM	step	module	label	n_genomes	n_with	frac	median_copy_with	max_copy	shown	row_order
+Sordariomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	5981	4584	0.7664	1.0000	4	1	1.0000
+Sordariomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	5981	5958	0.9962	2.0000	14	1	1.0000
+Sordariomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	5981	5886	0.9841	1.0000	4	1	1.0000
+Sordariomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	5981	3823	0.6392	1.0000	2	1	1.0000
+Sordariomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	5981	3931	0.6572	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	5981	4031	0.6740	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	5981	5855	0.9789	1.0000	4	1	1.0000
+Eurotiomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	3201	1	0.0003	1.0000	1	1	2.0000
+Eurotiomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	3201	0	0.0000		0	1	2.0000
+Eurotiomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	3201	1	0.0003	1.0000	1	1	2.0000
+Eurotiomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	3201	2	0.0006	1.0000	1	1	2.0000
+Eurotiomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	3201	3197	0.9988	2.0000	9	1	2.0000
+Eurotiomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	3201	3183	0.9944	2.0000	5	1	2.0000
+Eurotiomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	3201	1039	0.3246	1.0000	4	1	2.0000
+Eurotiomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	3201	1186	0.3705	1.0000	4	1	2.0000
+Eurotiomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	3201	1370	0.4280	1.0000	6	1	2.0000
+Eurotiomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	3201	1	0.0003	2.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	3201	1	0.0003	5.0000	5	1	2.0000
+Eurotiomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	3201	1	0.0003	1.0000	1	1	2.0000
+Eurotiomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	3201	3174	0.9916	1.0000	3	1	2.0000
+Dothideomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	2724	10	0.0037	1.0000	2	1	3.0000
+Dothideomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	2724	2713	0.9960	2.0000	8	1	3.0000
+Dothideomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	2724	2700	0.9912	1.0000	8	1	3.0000
+Dothideomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2724	2610	0.9581	1.0000	4	1	3.0000
+Dothideomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2724	2577	0.9460	1.0000	3	1	3.0000
+Dothideomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	2724	2686	0.9860	1.0000	4	1	3.0000
+Dothideomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2724	2672	0.9809	1.0000	3	1	3.0000
+Lecanoromycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	478	3	0.0063	1.0000	1	1	4.0000
+Lecanoromycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	478	459	0.9603	1.0000	3	1	4.0000
+Lecanoromycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	478	452	0.9456	2.0000	5	1	4.0000
+Lecanoromycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	478	427	0.8933	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	478	421	0.8808	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	478	457	0.9561	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	478	433	0.9059	1.0000	2	1	4.0000
+Leotiomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	429	8	0.0186	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	429	425	0.9907	1.0000	9	1	5.0000
+Leotiomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	429	422	0.9837	1.0000	3	1	5.0000
+Leotiomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	429	334	0.7786	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	429	339	0.7902	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	429	350	0.8159	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	429	422	0.9837	1.0000	3	1	5.0000
+Pezizomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	171	1	0.0058	1.0000	1	1	6.0000
+Pezizomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	171	166	0.9708	1.0000	4	1	6.0000
+Pezizomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	171	164	0.9591	1.0000	2	1	6.0000
+Pezizomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	171	6	0.0351	1.0000	2	1	6.0000
+Pezizomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	171	9	0.0526	1.0000	1	1	6.0000
+Pezizomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	171	11	0.0643	1.0000	2	1	6.0000
+Pezizomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	171	131	0.7661	1.0000	2	1	6.0000
+Orbiliomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	67	67	1.0000	1.0000	2	1	7.0000
+Orbiliomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	67	67	1.0000	1.0000	2	1	7.0000
+Orbiliomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	67	42	0.6269	1.0000	1	1	7.0000
+Orbiliomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	67	60	0.8955	1.0000	1	1	7.0000
+Orbiliomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	67	60	0.8955	1.0000	1	1	7.0000
+Orbiliomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	67	67	1.0000	1.0000	1	1	7.0000
+Pichiomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	2929	2895	0.9884	1.0000	6	1	8.0000
+Pichiomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	2929	2416	0.8249	1.0000	4	1	8.0000
+Pichiomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2929	2	0.0007	1.0000	1	1	8.0000
+Saccharomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	2560	2544	0.9938	2.0000	7	1	9.0000
+Saccharomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	2560	2401	0.9379	1.0000	4	1	9.0000
+Saccharomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2560	3	0.0012	3.0000	6	1	9.0000
+Saccharomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2560	3	0.0012	6.0000	9	1	9.0000
+Saccharomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	2560	3	0.0012	3.0000	6	1	9.0000
+Saccharomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2560	0	0.0000		0	1	9.0000
+Dipodascomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	393	392	0.9975	1.0000	3	1	10.0000
+Dipodascomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	393	378	0.9618	1.0000	2	1	10.0000
+Dipodascomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	393	21	0.0534	1.0000	1	1	10.0000
+Lipomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	59	59	1.0000	1.0000	3	1	11.0000
+Lipomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	59	59	1.0000	1.0000	1	1	11.0000
+Lipomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	59	1	0.0169	1.0000	1	1	11.0000
+Schizosaccharomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	67	67	1.0000	1.0000	1	1	12.0000
+Schizosaccharomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	67	0	0.0000		0	1	12.0000
+Agaricomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1844	1392	0.7549	2.0000	13	1	13.0000
+Agaricomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1844	1771	0.9604	2.0000	12	1	13.0000
+Agaricomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1844	1683	0.9127	2.0000	12	1	13.0000
+Agaricomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1844	24	0.0130	1.0000	5	1	13.0000
+Agaricomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1844	17	0.0092	1.0000	2	1	13.0000
+Agaricomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1844	33	0.0179	1.0000	6	1	13.0000
+Agaricomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1844	1	0.0005	1.0000	1	1	13.0000
+Tremellomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	556	536	0.9640	1.0000	9	1	14.0000
+Tremellomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	556	554	0.9964	1.0000	5	1	14.0000
+Tremellomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	556	547	0.9838	1.0000	2	1	14.0000
+Tremellomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	556	28	0.0504	1.0000	1	1	14.0000
+Tremellomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	556	159	0.2860	1.0000	2	1	14.0000
+Tremellomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	556	82	0.1475	1.0000	1	1	14.0000
+Tremellomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	556	0	0.0000		0	1	14.0000
+Microbotryomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	318	1	0.0031	1.0000	1	1	15.0000
+Microbotryomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	318	317	0.9969	1.0000	4	1	15.0000
+Microbotryomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	318	315	0.9906	1.0000	2	1	15.0000
+Microbotryomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	318	290	0.9119	1.0000	2	1	15.0000
+Microbotryomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	318	285	0.8962	1.0000	2	1	15.0000
+Microbotryomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	318	297	0.9340	1.0000	2	1	15.0000
+Microbotryomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	318	0	0.0000		0	1	15.0000
+Pucciniomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	116	110	0.9483	3.0000	5	1	16.0000
+Pucciniomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	116	109	0.9397	2.0000	8	1	16.0000
+Pucciniomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	116	54	0.4655	1.0000	2	1	16.0000
+Pucciniomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	116	44	0.3793	1.0000	2	1	16.0000
+Pucciniomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	116	60	0.5172	1.0000	3	1	16.0000
+Pucciniomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	116	0	0.0000		0	1	16.0000
+Cystobasidiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	29	3	0.1034	1.0000	1	1	17.0000
+Cystobasidiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	29	29	1.0000	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	29	29	1.0000	1.0000	3	1	17.0000
+Cystobasidiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	29	24	0.8276	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	29	25	0.8621	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	29	29	1.0000	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	29	0	0.0000		0	1	17.0000
+Ustilaginomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	133	132	0.9925	1.0000	3	1	18.0000
+Ustilaginomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	133	133	1.0000	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	133	131	0.9850	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	133	66	0.4962	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	133	132	0.9925	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	133	0	0.0000		0	1	18.0000
+Exobasidiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	91	90	0.9890	1.0000	3	1	19.0000
+Exobasidiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	91	71	0.7802	1.0000	1	1	19.0000
+Exobasidiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	91	89	0.9780	1.0000	1	1	19.0000
+Exobasidiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	91	17	0.1868	1.0000	1	1	19.0000
+Exobasidiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	91	0	0.0000		0	1	19.0000
+Malasseziomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	82	82	1.0000	1.0000	2	1	20.0000
+Malasseziomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	82	70	0.8537	1.0000	2	1	20.0000
+Malasseziomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	82	1	0.0122	1.0000	1	1	20.0000
+Malasseziomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	82	1	0.0122	1.0000	1	1	20.0000
+Malasseziomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	82	1	0.0122	1.0000	1	1	20.0000
+Malasseziomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	82	0	0.0000		0	1	20.0000
+Wallemiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	51	51	1.0000	1.0000	1	1	21.0000
+Wallemiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	51	1	0.0196	1.0000	1	1	21.0000
+Wallemiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	51	0	0.0000		0	1	21.0000
+Mucoromycetes	Mucoromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	273	269	0.9853	1.0000	6	1	22.0000
+Mucoromycetes	Mucoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	cars	Carotenoid: trisporoid (mating)	single_ref	273	271	0.9927	1.0000	3	1	22.0000
+Mucoromycetes	Mucoromycota	cart	Carotenoid: neurosporaxanthin	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	crtr	Carotenoid: astaxanthin	hit_only	273	273	1.0000	6.0000	12	1	22.0000
+Mucoromycetes	Mucoromycota	ggpp_synthase	Carotenoid: precursor	target	273	271	0.9927	2.0000	4	1	22.0000
+Mucoromycetes	Mucoromycota	lycopene_cyclase	Carotenoid: core C40 route	target	273	258	0.9451	1.0000	2	1	22.0000
+Mucoromycetes	Mucoromycota	phytoene_desaturase	Carotenoid: core C40 route	target	273	243	0.8901	1.0000	4	1	22.0000
+Mucoromycetes	Mucoromycota	phytoene_synthase	Carotenoid: core C40 route	target	273	273	1.0000	2.0000	5	1	22.0000
+Mucoromycetes	Mucoromycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	273	272	0.9963	2.0000	11	1	22.0000
+Mucoromycetes	Mucoromycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	273	254	0.9304	3.0000	11	1	22.0000
+Mucoromycetes	Mucoromycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	273	271	0.9927	1.0000	3	1	22.0000
+Mucoromycetes	Mucoromycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	273	0	0.0000		0	1	22.0000
+Kickxellomycetes	Kickxellomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	cars	Carotenoid: trisporoid (mating)	single_ref	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	cart	Carotenoid: neurosporaxanthin	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	crtr	Carotenoid: astaxanthin	hit_only	158	152	0.9620	1.0000	6	1	23.0000
+Kickxellomycetes	Kickxellomycota	ggpp_synthase	Carotenoid: precursor	target	158	134	0.8481	1.0000	3	1	23.0000
+Kickxellomycetes	Kickxellomycota	lycopene_cyclase	Carotenoid: core C40 route	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	phytoene_desaturase	Carotenoid: core C40 route	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	phytoene_synthase	Carotenoid: core C40 route	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	158	0	0.0000		0	1	23.0000
+Mortierellomycetes	Mortierellomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	cars	Carotenoid: trisporoid (mating)	single_ref	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	cart	Carotenoid: neurosporaxanthin	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	crtr	Carotenoid: astaxanthin	hit_only	100	100	1.0000	2.0000	3	1	24.0000
+Mortierellomycetes	Mortierellomycota	ggpp_synthase	Carotenoid: precursor	target	100	98	0.9800	1.0000	3	1	24.0000
+Mortierellomycetes	Mortierellomycota	lycopene_cyclase	Carotenoid: core C40 route	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	phytoene_desaturase	Carotenoid: core C40 route	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	phytoene_synthase	Carotenoid: core C40 route	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	100	0	0.0000		0	1	24.0000
+Chytridiomycetes	Chytridiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	cart	Carotenoid: neurosporaxanthin	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	crtr	Carotenoid: astaxanthin	hit_only	82	80	0.9756	2.0000	7	1	25.0000
+Chytridiomycetes	Chytridiomycota	ggpp_synthase	Carotenoid: precursor	target	82	70	0.8537	1.0000	2	1	25.0000
+Chytridiomycetes	Chytridiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	82	1	0.0122	1.0000	1	1	25.0000
+Chytridiomycetes	Chytridiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	phytoene_synthase	Carotenoid: core C40 route	target	82	1	0.0122	2.0000	2	1	25.0000
+Chytridiomycetes	Chytridiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	82	0	0.0000		0	1	25.0000
+Glomeromycetes	Glomeromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	cars	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	cart	Carotenoid: neurosporaxanthin	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	crtr	Carotenoid: astaxanthin	hit_only	59	57	0.9661	3.0000	5	1	26.0000
+Glomeromycetes	Glomeromycota	ggpp_synthase	Carotenoid: precursor	target	59	56	0.9492	1.0000	3	1	26.0000
+Glomeromycetes	Glomeromycota	lycopene_cyclase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	phytoene_desaturase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	phytoene_synthase	Carotenoid: core C40 route	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	59	0	0.0000		0	1	26.0000
+Neocallimastigomycetes	Neocallimastigomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	cars	Carotenoid: trisporoid (mating)	single_ref	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	cart	Carotenoid: neurosporaxanthin	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	crtr	Carotenoid: astaxanthin	hit_only	25	25	1.0000	1.0000	2	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	ggpp_synthase	Carotenoid: precursor	target	25	13	0.5200	1.0000	2	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	lycopene_cyclase	Carotenoid: core C40 route	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	phytoene_desaturase	Carotenoid: core C40 route	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	phytoene_synthase	Carotenoid: core C40 route	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	25	0	0.0000		0	1	27.0000
+(no label)	Microsporidia	acaa	Carotenoid: trisporoid (mating)	single_ref	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	acaa	Carotenoid: trisporoid (mating)	single_ref	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	acaa	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+(no label)	Microsporidia	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	177	1	0.0056	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	4	1.0000	7.0000	8	0	
+Dimargaritomycetes	Kickxellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	astaxanthin_synthase	Carotenoid: astaxanthin	hit_only	11	0	0.0000		0	0	
+(no label)	Microsporidia	cars	Carotenoid: trisporoid (mating)	single_ref	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	cars	Carotenoid: trisporoid (mating)	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	1	1.0000	2.0000	2	0	
+Candelariomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	cars	Carotenoid: trisporoid (mating)	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	cars	Carotenoid: trisporoid (mating)	single_ref	5	4	0.8000	4.5000	6	0	
+Entomophthoromycetes	Entomophthoromycota	cars	Carotenoid: trisporoid (mating)	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	cars	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	2	1	0.5000	1.0000	1	0	
+Sareomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	cars	Carotenoid: trisporoid (mating)	single_ref	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	cars	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	cars	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+(no label)	Microsporidia	cart	Carotenoid: neurosporaxanthin	target	177	2	0.0113	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	cart	Carotenoid: neurosporaxanthin	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	cart	Carotenoid: neurosporaxanthin	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	cart	Carotenoid: neurosporaxanthin	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	cart	Carotenoid: neurosporaxanthin	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	cart	Carotenoid: neurosporaxanthin	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	cart	Carotenoid: neurosporaxanthin	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	cart	Carotenoid: neurosporaxanthin	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	cart	Carotenoid: neurosporaxanthin	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	cart	Carotenoid: neurosporaxanthin	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	cart	Carotenoid: neurosporaxanthin	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	cart	Carotenoid: neurosporaxanthin	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	cart	Carotenoid: neurosporaxanthin	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	crtr	Carotenoid: astaxanthin	hit_only	177	41	0.2316	1.0000	4	0	
+Agaricostilbomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	5	5	1.0000	1.0000	2	0	
+Alloascoideomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	3	3	1.0000	1.0000	3	0	
+Aphelidea	Aphelidiomycota	crtr	Carotenoid: astaxanthin	hit_only	2	2	1.0000	1.5000	2	0	
+Arthoniomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	13	13	1.0000	1.0000	2	0	
+Atractiellomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Basidiobolomycetes	Basidiobolomycota	crtr	Carotenoid: astaxanthin	hit_only	18	18	1.0000	10.0000	13	0	
+Blastocladiomycetes	Blastocladiomycota	crtr	Carotenoid: astaxanthin	hit_only	11	11	1.0000	3.0000	6	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	9.0000	9	0	
+Candelariomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	4	4	1.0000	2.0000	2	0	
+Caulochytriomycetes	Chytridiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Classiculomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Coniocybomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	4	4	1.0000	2.5000	3	0	
+Dimargaritomycetes	Kickxellomycota	crtr	Carotenoid: astaxanthin	hit_only	7	7	1.0000	1.0000	4	0	
+Endogonomycetes	Mucoromycota	crtr	Carotenoid: astaxanthin	hit_only	5	4	0.8000	3.0000	4	0	
+Entomophthoromycetes	Entomophthoromycota	crtr	Carotenoid: astaxanthin	hit_only	9	8	0.8889	1.5000	5	0	
+Geminibasidiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Geoglossomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	12	12	1.0000	1.0000	2	0	
+Harpellomycetes	Kickxellomycota	crtr	Carotenoid: astaxanthin	hit_only	11	11	1.0000	2.0000	4	0	
+Hyaloraphidiomycetes	Monoblepharomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	2.0000	2	0	
+Laboulbeniomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	10	9	0.9000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	2	2	1.0000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	3.0000	3	0	
+Monoblepharidomycetes	Monoblepharomycota	crtr	Carotenoid: astaxanthin	hit_only	2	2	1.0000	1.0000	1	0	
+Neolectomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Novakomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	2.0000	2	0	
+Olpidiomycetes	Olpidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Peribolosporomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	4	4	1.0000	2.0000	2	0	
+Physodermatomycetes	Blastocladiomycota	crtr	Carotenoid: astaxanthin	hit_only	3	3	1.0000	3.0000	3	0	
+Pneumocystomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	11	8	0.7273	1.0000	2	0	
+Saitoellomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	2	2	1.0000	2.0000	3	0	
+Sareomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	2.0000	2	0	
+Spiculogloeomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	2.0000	2	0	
+Sporopachydermiomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	4	4	1.0000	1.0000	2	0	
+Taphrinomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	22	22	1.0000	1.0000	2	0	
+Trigonopsidomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	16	16	1.0000	1.0000	2	0	
+Tritirachiomycetes	Basidiomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Umbelopsidomycetes	Mucoromycota	crtr	Carotenoid: astaxanthin	hit_only	14	14	1.0000	5.5000	9	0	
+Xylobotryomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	3.0000	3	0	
+Xylonomycetes	Ascomycota	crtr	Carotenoid: astaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	crtr	Carotenoid: astaxanthin	hit_only	11	9	0.8182	2.0000	5	0	
+(no label)	Microsporidia	ggpp_synthase	Carotenoid: precursor	target	177	37	0.2090	1.0000	3	0	
+Agaricostilbomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	5	5	1.0000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	3	3	1.0000	1.0000	1	0	
+Aphelidea	Aphelidiomycota	ggpp_synthase	Carotenoid: precursor	target	2	2	1.0000	1.0000	1	0	
+Arthoniomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	13	13	1.0000	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	2.0000	2	0	
+Basidiobolomycetes	Basidiobolomycota	ggpp_synthase	Carotenoid: precursor	target	18	17	0.9444	1.0000	1	0	
+Blastocladiomycetes	Blastocladiomycota	ggpp_synthase	Carotenoid: precursor	target	11	8	0.7273	1.5000	3	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Candelariomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	4	4	1.0000	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	ggpp_synthase	Carotenoid: precursor	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Coniocybomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	2	2	1.0000	1.5000	2	0	
+Dacrymycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	4	4	1.0000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	ggpp_synthase	Carotenoid: precursor	target	7	7	1.0000	1.0000	3	0	
+Endogonomycetes	Mucoromycota	ggpp_synthase	Carotenoid: precursor	target	5	3	0.6000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	ggpp_synthase	Carotenoid: precursor	target	9	8	0.8889	2.0000	5	0	
+Geminibasidiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Geoglossomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	12	12	1.0000	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	ggpp_synthase	Carotenoid: precursor	target	11	11	1.0000	1.0000	3	0	
+Hyaloraphidiomycetes	Monoblepharomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Laboulbeniomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	10	8	0.8000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	2	2	1.0000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	2.0000	2	0	
+Monoblepharidomycetes	Monoblepharomycota	ggpp_synthase	Carotenoid: precursor	target	2	1	0.5000	1.0000	1	0	
+Neolectomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Olpidiomycetes	Olpidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	4	4	1.0000	1.0000	1	0	
+Physodermatomycetes	Blastocladiomycota	ggpp_synthase	Carotenoid: precursor	target	3	2	0.6667	1.0000	1	0	
+Pneumocystomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	2	2	1.0000	1.0000	1	0	
+Sareomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	4	4	1.0000	1.0000	1	0	
+Taphrinomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	22	22	1.0000	1.0000	1	0	
+Trigonopsidomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	16	14	0.8750	1.0000	1	0	
+Tritirachiomycetes	Basidiomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	2.0000	2	0	
+Umbelopsidomycetes	Mucoromycota	ggpp_synthase	Carotenoid: precursor	target	14	14	1.0000	2.0000	2	0	
+Xylobotryomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	2.0000	2	0	
+Xylonomycetes	Ascomycota	ggpp_synthase	Carotenoid: precursor	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	ggpp_synthase	Carotenoid: precursor	target	11	8	0.7273	1.0000	2	0	
+(no label)	Microsporidia	lycopene_cyclase	Carotenoid: core C40 route	target	177	19	0.1073	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	5	4	0.8000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	13	12	0.9231	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	lycopene_cyclase	Carotenoid: core C40 route	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	4	3	0.7500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	4	3	0.7500	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	lycopene_cyclase	Carotenoid: core C40 route	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	lycopene_cyclase	Carotenoid: core C40 route	target	5	3	0.6000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	lycopene_cyclase	Carotenoid: core C40 route	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	12	1	0.0833	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	lycopene_cyclase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	10	9	0.9000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Novakomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Sareomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	22	21	0.9545	1.0000	2	0	
+Trigonopsidomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	lycopene_cyclase	Carotenoid: core C40 route	target	14	10	0.7143	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	lycopene_cyclase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	lycopene_cyclase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	phytoene_desaturase	Carotenoid: core C40 route	target	177	28	0.1582	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	5	4	0.8000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	13	13	1.0000	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	phytoene_desaturase	Carotenoid: core C40 route	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	4	3	0.7500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	4	3	0.7500	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	phytoene_desaturase	Carotenoid: core C40 route	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	phytoene_desaturase	Carotenoid: core C40 route	target	5	4	0.8000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	phytoene_desaturase	Carotenoid: core C40 route	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	12	1	0.0833	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	phytoene_desaturase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	10	8	0.8000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Novakomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Sareomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	22	19	0.8636	1.0000	1	0	
+Trigonopsidomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	phytoene_desaturase	Carotenoid: core C40 route	target	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	phytoene_desaturase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	phytoene_desaturase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	phytoene_synthase	Carotenoid: core C40 route	target	177	26	0.1469	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	5	4	0.8000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	13	13	1.0000	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	phytoene_synthase	Carotenoid: core C40 route	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	phytoene_synthase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	4	3	0.7500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	4	4	1.0000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	phytoene_synthase	Carotenoid: core C40 route	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	phytoene_synthase	Carotenoid: core C40 route	target	5	4	0.8000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	phytoene_synthase	Carotenoid: core C40 route	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	12	1	0.0833	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	phytoene_synthase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	10	9	0.9000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	phytoene_synthase	Carotenoid: core C40 route	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Novakomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	phytoene_synthase	Carotenoid: core C40 route	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	2	2	1.0000	1.0000	1	0	
+Sareomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	22	22	1.0000	1.0000	2	0	
+Trigonopsidomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	phytoene_synthase	Carotenoid: core C40 route	target	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	phytoene_synthase	Carotenoid: core C40 route	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	phytoene_synthase	Carotenoid: core C40 route	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	5	1	0.2000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	tdh	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+(no label)	Microsporidia	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	14	8	0.5714	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	tsp2	Carotenoid: trisporoid dehydrogenases	single_ref	11	0	0.0000		0	0	
+(no label)	Microsporidia	tsp3	Carotenoid: trisporoid (mating)	single_ref	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	5	4	0.8000	1.5000	2	0	
+Entomophthoromycetes	Entomophthoromycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	2	1	0.5000	1.0000	1	0	
+Sareomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	tsp3	Carotenoid: trisporoid (mating)	single_ref	11	0	0.0000		0	0	
+(no label)	Microsporidia	ylo1	Carotenoid: neurosporaxanthin	hit_only	177	25	0.1412	1.0000	2	0	
+Agaricostilbomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	13	13	1.0000	1.0000	2	0	
+Atractiellomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	4	4	1.0000	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	12	12	1.0000	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	10	8	0.8000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Novakomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	ylo1	Carotenoid: neurosporaxanthin	hit_only	11	0	0.0000		0	0	
