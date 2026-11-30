@@ -1,4 +1,4 @@
 pathway_set	pathway_yaml	step	root	source	label	caveat
 mycosporine	mycosporine	ddgs	s5b	step5/mycosporine/ddgs_allplace/assigned.PROVISIONAL.tsv	target	target holds 8,864 of 8,865 candidates (REPORT mycosporine sec 4)
-mycosporine	mycosporine	omt	s5b	step5/mycosporine/omt_v2/assigned.PROVISIONAL.tsv	family_present	owner 2026-11-28: omt_v2 target unstable under bootstrap; shown as family present
+mycosporine	mycosporine	omt	s5b	step5/mycosporine/omt_v2/assigned.PROVISIONAL.tsv	single_ref	owner 2026-11-29: target again; percent = old omt_v2 tree; leaf-set flag on the rebuilt 50-leaf tree
 mycosporine	mycosporine	atp_grasp_ligase	mel	hits	hit_only	

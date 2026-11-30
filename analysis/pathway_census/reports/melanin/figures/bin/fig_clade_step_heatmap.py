@@ -163,8 +163,15 @@ def main():
     h_step = min(1.35, longest + 0.14)
     h_mod, h_pw = 0.62, 0.30
     y0 = h_pw + h_mod + h_step + 0.1
-    h_leg = 1.25 + 1.0 + 0.2 * 3 + (0.19 * (len(a.note_below) + 1) if a.note_below else 0.0)
-    H = y0 + nrow * rh + 0.3 + h_leg
+    # footnote lines are wrapped to the figure width (about 0.047 in per character at 6.6 pt); the legend height follows from the line counts
+    narrow = x_ph + 8.1 + 5.0 > W
+    xd_ = x_ph if narrow else x_ph + 8.1
+    wrap_fn = [ln for fn in a.footnote for ln in textwrap.wrap(fn, max(40, int((W - xd_ - 0.3) / 0.047)), break_long_words=False)]
+    wrap_nb = [ln for fn in a.note_below for ln in textwrap.wrap(fn, max(40, int((W - x_ph - 0.3) / 0.047)), break_long_words=False)]
+    has_ref = any(st.label == "single_ref" for _, st in steps.iterrows())
+    n_fn_lines = len(wrap_fn) + (1 if has_ref else 0)
+    leg_h = (1.0 if narrow else 0.0) + max(1.0 if not narrow else 0.0, 1.16 + 0.19 * (n_fn_lines + 1)) + 0.2 + 0.19 * len(wrap_nb)
+    H = y0 + nrow * rh + 0.35 + leg_h + 0.25
     fig = plt.figure(figsize=(W, H), dpi=200, facecolor=SURFACE)
     ax = fig.add_axes([0, 0, 1, 1])
     ax.set_xlim(0, W)
@@ -261,12 +268,12 @@ def main():
     if any(c.startswith("target holds") for c in steps.caveat):
         ax.text(xd, yr + 0.78, "† the target holds nearly all candidate proteins of the step, so the call is close to an HMM hit.", fontsize=6.6, color=INK2, va="top")
     ax.text(xd, yr + 0.97, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
-    for k, fn in enumerate(a.footnote):
+    for k, fn in enumerate(wrap_fn):
         ax.text(xd, yr + 1.16 + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
-    if any(st.label == "single_ref" for _, st in steps.iterrows()):
-        ax.text(xd, yr + 1.16 + 0.19 * len(a.footnote), "‡ placed in a clade bounded by a few labelled leaves (single-reference step), not an ortholog set.", fontsize=6.6, color=INK2, va="top")
-    ybot = max(yl + 1.0, yr + 1.16 + 0.19 * (len(a.footnote) + 1)) + 0.2
-    for k, fn in enumerate(a.note_below):
+    if has_ref:
+        ax.text(xd, yr + 1.16 + 0.19 * len(wrap_fn), "‡ placed in a clade bounded by a few labelled leaves (single-reference step), not an ortholog set.", fontsize=6.6, color=INK2, va="top")
+    ybot = max(yl + 1.0, yr + 1.16 + 0.19 * (n_fn_lines + 1)) + 0.2
+    for k, fn in enumerate(wrap_nb):
         ax.text(x_ph, ybot + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
     fig.savefig(out / f"{a.name}.png", dpi=200, facecolor=SURFACE)
     fig.savefig(out / f"{a.name}.svg", facecolor=SURFACE)

@@ -2,13 +2,13 @@ pathway_set	pathway_yaml	step	root	source	label	caveat
 melanin	melanin_dhn	thn_synthase	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.thn_synthase.PROVISIONAL.tsv	target	
 melanin	melanin_dhn	hexaketide_pks	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.hexaketide_pks.PROVISIONAL.tsv	target	
 melanin	melanin_dhn	heptaketide_pks	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.heptaketide_pks.PROVISIONAL.tsv	target	
-melanin	melanin_dhn	ayg1	s5b	step5/melanin_dhn/ayg1/assigned.PROVISIONAL.tsv	target	target holds nearly all candidates (REPORT melanin sec 0)
-melanin	melanin_dhn	t4hn_reductase	s5b	step5/melanin_dhn/t4hn_reductase/assigned.PROVISIONAL.tsv	target	
+melanin	melanin_dhn	ayg1	s5b	step5/melanin_dhn/ayg1/assigned.PROVISIONAL.tsv	family_present	
+melanin	melanin_dhn	t4hn_reductase	s5b	step5/melanin_dhn/t4hn_reductase/assigned.PROVISIONAL.tsv	family_present	
 melanin	melanin_dhn	t3hn_reductase	s5b	step5/melanin_dhn/t3hn_reductase/assigned.PROVISIONAL.tsv	target	
 melanin	melanin_dhn	scytalone_dehydratase	s5b	step5/melanin_dhn/scytalone_dehydratase_v2_allplace/assigned.PROVISIONAL.tsv	target	
 melanin	melanin_dhn	laccase_abr2	s5b	step5/melanin_dhn/laccase_abr2/assigned.PROVISIONAL.tsv	target	
-melanin	melanin_dhn	mco_abr1	s5b	step5/melanin_dhn/mco_abr1/assigned.PROVISIONAL.tsv	target	target holds nearly all candidates (REPORT melanin sec 0)
-melanin	melanin_ldopa	tyrosinase	s5b	step5/melanin_ldopa/tyrosinase_v2_allplace/assigned.PROVISIONAL.tsv	target	target holds nearly all candidates (REPORT melanin sec 0)
+melanin	melanin_dhn	mco_abr1	mel	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	target	target holds nearly all candidates (REPORT melanin sec 0)
+melanin	melanin_ldopa	tyrosinase	s5b	step5/melanin_ldopa/tyrosinase_v2_allplace/assigned.PROVISIONAL.tsv	family_present	
 melanin	melanin_ldopa	laccase_diphenol	s5b	step5/melanin_ldopa/laccase_diphenol_v2_allplace/assigned.PROVISIONAL.tsv	target	target holds nearly all candidates (REPORT melanin sec 0)
 melanin	melanin_ldopa	aspulvinone_e_synthase	s5b	step5/melanin_ldopa/aspulvinone_e_synthase/assigned.PROVISIONAL.tsv	target	
 melanin	melanin_ldopa	asp_melanin_tyrosinase	s5b	step5/melanin_ldopa/asp_melanin_tyrosinase/assigned.PROVISIONAL.tsv	target	

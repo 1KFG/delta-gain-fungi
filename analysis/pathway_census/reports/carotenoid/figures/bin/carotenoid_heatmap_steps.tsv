@@ -1,5 +1,5 @@
 pathway_set	pathway_yaml	step	root	source	label	caveat
-carotenoid	carotenoid	ggpp_synthase	pv	step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv	family_present	owner 2026-11-28: target unstable under bootstrap on all trees; percent = old-tree target (21,958 genomes)
+carotenoid	carotenoid	ggpp_synthase	pv	step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv	target	owner 2026-11-29: target stable by the rule (exists in 100 of 100 bootstrap trees); percent = old-tree target (21,958 genomes)
 carotenoid	carotenoid	phytoene_synthase	rd	step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv	target	
 carotenoid	carotenoid	lycopene_cyclase	rd	step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv	target	
 carotenoid	carotenoid	phytoene_desaturase	rd	step5/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv	target	
