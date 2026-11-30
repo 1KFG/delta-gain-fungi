@@ -1,0 +1,11 @@
+measure	group	n_tips	n_no_value	n	median	q1	q3	n_lt80	pct_lt80	n_lt90	pct_lt90
+genome_complete	t4hn_present	612	0	612.00	99.20	98.70	99.60	11.00	1.80	47.00	7.68
+genome_complete	t4hn_absent_other_present	102	0	102.00	98.80	94.45	99.50	6.00	5.88	18.00	17.65
+genome_complete	t4hn_tip_loss_event	57	0	57.00	98.60	89.20	99.30	5.00	8.77	16.00	28.07
+genome_complete	t4hn_tip_loss_and_cost_tip_loss	35	0	35.00	98.80	90.25	99.30	3.00	8.57	9.00	25.71
+genome_complete	t4hn_tip_loss_no_cost_tip_loss	22	0	22.00	93.20	88.42	99.25	2.00	9.09	7.00	31.82
+prot_complete	t4hn_present	612	0	612.00	98.60	96.60	99.10	20.00	3.27	70.00	11.44
+prot_complete	t4hn_absent_other_present	102	0	102.00	97.15	90.62	98.50	12.00	11.76	25.00	24.51
+prot_complete	t4hn_tip_loss_event	57	0	57.00	94.10	84.90	97.50	8.00	14.04	21.00	36.84
+prot_complete	t4hn_tip_loss_and_cost_tip_loss	35	0	35.00	96.30	84.20	98.40	4.00	11.43	11.00	31.43
+prot_complete	t4hn_tip_loss_no_cost_tip_loss	22	0	22.00	90.95	85.55	94.78	4.00	18.18	10.00	45.45
