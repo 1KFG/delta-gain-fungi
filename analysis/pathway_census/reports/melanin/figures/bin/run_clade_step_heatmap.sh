@@ -14,7 +14,7 @@ for ORD in taxonomy tree; do
    --note-below "t4hn_reductase (grey): the target region exists in 48 of 100 bootstrap trees (rule: at least 80)." \
    --note-below "ayg1 and tyrosinase (grey): the target holds 267 of 283 (94.4%) and 1,007 of 1,010 (99.7%) of the tree leaves (rule: at most 90%). The call is close to an HMM-family hit." \
    --note-below "hppd, hmga (grey): the target holds 662 of 667 and 75 of 76 leaves (99.3% and 98.7%). Family present before the rule was applied." \
-   --note-below "Blue steps with a dagger (mco_abr1, laccase_diphenol): the target holds nearly all candidates and the step stays blue by owner ruling. mco_abr1 is drawn without the 254 Fet3 dual-hit proteins (1,664 of 1,918 rows remain)." \
+   --note-below "Dagger (laccase_diphenol only): the target holds all 402 of 402 candidate proteins, so the call is close to an HMM hit; the step stays blue by owner ruling. mco_abr1 has no dagger: it is drawn without the 254 Fet3 dual-hit proteins and the target holds 1,664 of 1,918 candidate proteins (86.8%)." \
    --note-below "laccase_abr2 (blue, flag): the target region exists in 100 of 100 bootstrap trees; the median Jaccard of the leaf set with the target is 0.317 (flag below 0.5). The leaf set is not stable. The step keeps the target label." \
    --note-below "PKS steps (full-length joint tree): the target exists in 88 (thn_synthase), 99 (hexaketide_pks) and 81 (heptaketide_pks) of 100 NNI bootstrap trees. heptaketide_pks is 1 tree above the 80 line." \
    --name "$NAME" --out-dir reports/melanin/figures/out
