@@ -16,7 +16,7 @@ ccs1	laccase_abr2	loss_loss	0	0
 ccs1	laccase_abr2	gain_loss	0	0
 ccs1	laccase_abr2	loss_gain	0	0
 ccs1	mco_abr1	gain_gain	0	0
-ccs1	mco_abr1	loss_loss	4	0
+ccs1	mco_abr1	loss_loss	2	0
 ccs1	mco_abr1	gain_loss	0	0
 ccs1	mco_abr1	loss_gain	0	0
 pca1_cd_atpase	nrps_fusarinine_type	gain_gain	0	0
@@ -32,7 +32,7 @@ pca1_cd_atpase	laccase_abr2	loss_loss	0	0
 pca1_cd_atpase	laccase_abr2	gain_loss	0	0
 pca1_cd_atpase	laccase_abr2	loss_gain	0	0
 pca1_cd_atpase	mco_abr1	gain_gain	0	0
-pca1_cd_atpase	mco_abr1	loss_loss	6	0
+pca1_cd_atpase	mco_abr1	loss_loss	5	0
 pca1_cd_atpase	mco_abr1	gain_loss	1	0
 pca1_cd_atpase	mco_abr1	loss_gain	0	0
 nrps_fusarinine_type	nrps_coprinoferrin_type	gain_gain	0	0
@@ -44,7 +44,7 @@ nrps_fusarinine_type	laccase_abr2	loss_loss	0	0
 nrps_fusarinine_type	laccase_abr2	gain_loss	0	0
 nrps_fusarinine_type	laccase_abr2	loss_gain	0	0
 nrps_fusarinine_type	mco_abr1	gain_gain	0	0
-nrps_fusarinine_type	mco_abr1	loss_loss	6	0
+nrps_fusarinine_type	mco_abr1	loss_loss	8	1
 nrps_fusarinine_type	mco_abr1	gain_loss	0	0
 nrps_fusarinine_type	mco_abr1	loss_gain	0	0
 nrps_coprinoferrin_type	laccase_abr2	gain_gain	0	0
@@ -57,5 +57,5 @@ nrps_coprinoferrin_type	mco_abr1	gain_loss	0	0
 nrps_coprinoferrin_type	mco_abr1	loss_gain	0	0
 laccase_abr2	mco_abr1	gain_gain	0	0
 laccase_abr2	mco_abr1	loss_loss	0	0
-laccase_abr2	mco_abr1	gain_loss	0	0
+laccase_abr2	mco_abr1	gain_loss	1	0
 laccase_abr2	mco_abr1	loss_gain	0	0

@@ -47,14 +47,14 @@ laccase_abr2	gain	tip	Sordariomycetes	1	1
 laccase_abr2	gain	internal	Dothideomycetes	1	3	0.333
 laccase_abr2	gain	internal	Eurotiomycetes	1	2	0.5
 mco_abr1	gain	tip	Sordariomycetes	1	1	
-mco_abr1	loss	tip	Lecanoromycetes	25	25	
-mco_abr1	loss	tip	Eurotiomycetes	7	7	
-mco_abr1	loss	tip	Dothideomycetes	5	5	
+mco_abr1	loss	tip	Lecanoromycetes	21	21	
+mco_abr1	loss	tip	Eurotiomycetes	8	8	
+mco_abr1	loss	tip	Dothideomycetes	6	6	
 mco_abr1	loss	tip	unlabelled	2	2	
 mco_abr1	loss	tip	Sordariomycetes	1	1	
-mco_abr1	loss	internal	Lecanoromycetes	2	6	1.0
+mco_abr1	loss	internal	Dothideomycetes	3	62	1.0
+mco_abr1	loss	internal	Lecanoromycetes	3	8	1.0
 mco_abr1	loss	internal	Candelariomycetes	1	2	1.0
-mco_abr1	loss	internal	Dothideomycetes	1	3	1.0
 nrps_coprinoferrin_type	loss	tip	Agaricomycetes	27	27	
 nrps_coprinoferrin_type	loss	internal	Agaricomycetes	5	50	1.0
 nrps_fusarinine_type	loss	tip	Sordariomycetes	32	32	

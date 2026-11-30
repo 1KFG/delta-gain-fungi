@@ -5,12 +5,17 @@ A step is a PLACED step only when its current label in step_labels.tsv is `targe
 `carried forward`; rows marked RECORD ONLY are ignored). A genome has a placed call for a step when at least one protein of
 the genome has label `assigned` in the step's assigned.<step>.PROVISIONAL.tsv. Steps labelled `family present` get a hit
 column only (at least one candidate row of the step in the search); they are not used in gain/loss.
+Owner ruling of 2026-11-29: Fet3 hits near ABR1 are not MCO-ABR1 type. By default, assigned mco_abr1 proteins that also have a
+ferroxidase_fet3 candidate row ("dual-hit") are removed from the mco_abr1 call. The proteins are listed in
+mco_abr1_fet3_dual_removed.tsv. The filtered table is written as mco_abr1_no_fet3dual.assigned.tsv.zst and used as the step source.
+Option --keep-fet3-dual restores the earlier rule (no removal).
 sod_cuzn uses the floor-140 table: sod2_joint rows plus the 1,070 rows of sod2_floor_rest (label assigned = our_clade target).
 
 Outputs (--out-dir):
   sod_cuzn_floor140.assigned.tsv.zst   merged assigned table in the format of assigned.*.PROVISIONAL.tsv
   step_use.tsv                         per step: label, tree, use (placed / family present), source file, rows, genomes
   genome_calls.tsv.zst                 one row per genome of the genome table (24,363): taxonomy, searched flag, per-step 0/1
+  mco_abr1_no_fet3dual.assigned.tsv.zst, mco_abr1_fet3_dual_removed.tsv   (unless --keep-fet3-dual)
   steps.config.ros.tsv, steps.config.metals.tsv   (step, source) for bin/make_calls_table.py
   presence_by_class_<topic>.tsv        percent of searched genomes with a call, per class with >= --min-n genomes
   presence_by_class_<topic>.notes.tsv  genomes in hidden groups ((no label), classes below the cut)
@@ -107,6 +112,8 @@ def main(argv=None):
     ap.add_argument("--taxonomy", required=True, help="species.parquet")
     ap.add_argument("--out-dir", required=True)
     ap.add_argument("--min-n", type=int, default=25)
+    ap.add_argument("--keep-fet3-dual", action="store_true",
+                    help="keep assigned mco_abr1 proteins that also have a ferroxidase_fet3 candidate row (default: remove them)")
     a = ap.parse_args(argv)
     root = Path(a.root).resolve()
     st5 = root / "results/step5/ros_metal"
@@ -140,6 +147,22 @@ def main(argv=None):
             sources[s] = sod_zst
         elif cur[s][0] == "target":
             sources[s] = st5 / tree_of[s] / f"assigned.{s}.PROVISIONAL.tsv"
+
+    # Fet3 dual-hit removal for mco_abr1 (owner ruling 2026-11-29)
+    fet3 = set()
+    for f in sorted(glob.glob(str(root / "results/search/ros_metal_full/candidates.chunk*.tsv.zst"))):
+        d = read_tsv(f)
+        fet3 |= set(d.loc[d["step_id"] == "ferroxidase_fet3", "protein_id"])
+    if not a.keep_fet3_dual:
+        m = read_tsv(sources["mco_abr1"])
+        dual = m[(m["label"] == "assigned") & m["protein_id"].isin(fet3)]
+        dual[["protein_id", "step_id", "support", "label"]].assign(genome=[genome_of(x, aliases) for x in dual["protein_id"]]) \
+            .to_csv(out / "mco_abr1_fet3_dual_removed.tsv", sep="\t", index=False)
+        mp = out / "mco_abr1_no_fet3dual.assigned.tsv"
+        m[~m["protein_id"].isin(set(dual["protein_id"]))].to_csv(mp, sep="\t", index=False)
+        subprocess.run(["zstd", "-q", "-f", "--rm", str(mp)], check=True)
+        sources["mco_abr1"] = out / "mco_abr1_no_fet3dual.assigned.tsv.zst"
+        print(f"mco_abr1: removed {len(dual)} assigned dual-hit proteins of {len(m[m['label'] == 'assigned'])} assigned", file=sys.stderr)
 
     # genomes
     gt = read_tsv(root / "results/manifests/genomes.tsv.zst")

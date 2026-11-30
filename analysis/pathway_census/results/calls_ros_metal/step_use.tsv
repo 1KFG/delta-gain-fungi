@@ -2,7 +2,7 @@ step	label	tree	use	source	rows	rows_assigned	genomes_with_call
 ccs1	target	sod2_joint	placed call (gain/loss)	results/step5/ros_metal/sod2_joint/assigned.ccs1.PROVISIONAL.tsv	19984	19984	19444
 laccase_abr2	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.laccase_abr2.PROVISIONAL.tsv	9631	1151	1125
 laccase_diphenol	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.laccase_diphenol.PROVISIONAL.tsv	402	402	215
-mco_abr1	target	mco2_joint	placed call (gain/loss)	results/step5/ros_metal/mco2_joint/assigned.mco_abr1.PROVISIONAL.tsv	1918	1915	1895
+mco_abr1	target	mco2_joint	placed call (gain/loss)	results/calls_ros_metal/mco_abr1_no_fet3dual.assigned.tsv.zst	1664	1661	1645
 nox_a	target	nox07_joint	placed call (gain/loss)	results/step5/ros_metal/nox07_joint/assigned.nox_a.PROVISIONAL.tsv	12302	12302	11919
 nox_b	target	nox07_joint	placed call (gain/loss)	results/step5/ros_metal/nox07_joint/assigned.nox_b.PROVISIONAL.tsv	8904	8904	8848
 nrps_coprinoferrin_type	target	nrps2_joint	placed call (gain/loss)	results/step5/ros_metal/nrps2_joint/assigned.nrps_coprinoferrin_type.PROVISIONAL.tsv	687	687	674
