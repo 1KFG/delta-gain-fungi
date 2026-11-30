@@ -1,0 +1,27 @@
+{
+ "group": "cars_v2",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "cars_v2": {
+   "leaves": 131,
+   "refs": 1,
+   "decoys": 0,
+   "outgroups": 4,
+   "named_members": 3,
+   "stored_target": 13,
+   "rule": "largest_free",
+   "best_target": 13,
+   "target_share_of_leaves": 0.0992,
+   "trees_with_target": 100,
+   "trees_exact_target": 25,
+   "term_b_fraction": 0.25,
+   "median_jaccard_trees_with_target": 0.9231,
+   "median_jaccard_missing_as_0": 0.9231,
+   "jaccard_min": 0.4815,
+   "n_jaccard_ge_0.9": 65
+  }
+ }
+}

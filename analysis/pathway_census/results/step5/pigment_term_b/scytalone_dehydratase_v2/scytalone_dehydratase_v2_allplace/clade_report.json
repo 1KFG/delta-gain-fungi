@@ -1,0 +1,29 @@
+{
+ "step_id": "scytalone_dehydratase",
+ "n_leaves": 218,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "A0A1L9WLL5",
+  "A0A2I1C3Z1",
+  "A0A4P8DJH6",
+  "A0A5B8YW48",
+  "C8VQ71",
+  "M1W851",
+  "P0CU74"
+ ],
+ "rooting_source": "named members",
+ "n_references": 4,
+ "n_decoys": 0,
+ "n_outgroups": 0,
+ "n_named_members": 7,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 117,
+ "decoys_share_side_without_refs": false,
+ "target_size": 167,
+ "target_refs": 4,
+ "target_representatives": 163,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 44,
+ "decoy_representatives": 44
+}

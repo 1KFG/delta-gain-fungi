@@ -1,0 +1,27 @@
+{
+ "group": "phytoene_desaturase",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "phytoene_desaturase": {
+   "leaves": 15,
+   "refs": 4,
+   "decoys": 0,
+   "outgroups": 7,
+   "named_members": 1,
+   "stored_target": 7,
+   "rule": "smallest",
+   "best_target": 7,
+   "target_share_of_leaves": 0.4667,
+   "trees_with_target": 99,
+   "trees_exact_target": 66,
+   "term_b_fraction": 0.66,
+   "median_jaccard_trees_with_target": 1.0,
+   "median_jaccard_missing_as_0": 1.0,
+   "jaccard_min": 0.875,
+   "n_jaccard_ge_0.9": 66
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "step_id": "tsp2",
+ "n_leaves": 64,
+ "target_rule": "largest side with the reference and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "P21158"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 1,
+ "n_decoys": 1,
+ "n_outgroups": 0,
+ "n_named_members": 22,
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": true,
+ "decoys_monophyletic": true,
+ "decoy_mrca_size": 1,
+ "decoy_mrca_roles": {
+  "decoy": 1
+ },
+ "target_size": 9,
+ "target_refs": 1,
+ "target_representatives": 8,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 33,
+ "decoy_representatives": 32
+}

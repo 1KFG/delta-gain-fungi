@@ -1,0 +1,27 @@
+{
+ "group": "tdh_id80",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "tdh_id80": {
+   "leaves": 266,
+   "refs": 1,
+   "decoys": 3,
+   "outgroups": 0,
+   "named_members": 0,
+   "stored_target": 75,
+   "rule": "largest_free",
+   "best_target": 75,
+   "target_share_of_leaves": 0.282,
+   "trees_with_target": 100,
+   "trees_exact_target": 44,
+   "term_b_fraction": 0.44,
+   "median_jaccard_trees_with_target": 0.9615,
+   "median_jaccard_missing_as_0": 0.9615,
+   "jaccard_min": 0.1467,
+   "n_jaccard_ge_0.9": 54
+  }
+ }
+}

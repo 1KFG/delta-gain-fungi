@@ -1,0 +1,28 @@
+{
+ "step_id": "laccase_abr2",
+ "n_leaves": 267,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "P17489"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 1,
+ "n_decoys": 1,
+ "n_outgroups": 0,
+ "n_named_members": 5,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 1,
+ "decoys_share_side_without_refs": true,
+ "decoys_monophyletic": true,
+ "decoy_mrca_size": 1,
+ "decoy_mrca_roles": {
+  "decoy": 1
+ },
+ "target_size": 82,
+ "target_refs": 1,
+ "target_representatives": 81,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 180,
+ "decoy_representatives": 179
+}

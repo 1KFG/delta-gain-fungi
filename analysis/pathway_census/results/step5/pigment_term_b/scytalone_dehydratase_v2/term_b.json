@@ -1,0 +1,27 @@
+{
+ "group": "scytalone_dehydratase_v2",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "scytalone_dehydratase_v2_allplace": {
+   "leaves": 218,
+   "refs": 4,
+   "decoys": 0,
+   "outgroups": 0,
+   "named_members": 7,
+   "stored_target": 167,
+   "rule": "largest_free",
+   "best_target": 167,
+   "target_share_of_leaves": 0.7661,
+   "trees_with_target": 95,
+   "trees_exact_target": 23,
+   "term_b_fraction": 0.23,
+   "median_jaccard_trees_with_target": 0.9641,
+   "median_jaccard_missing_as_0": 0.9641,
+   "jaccard_min": 0.8385,
+   "n_jaccard_ge_0.9": 91
+  }
+ }
+}

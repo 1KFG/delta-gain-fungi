@@ -1,0 +1,45 @@
+{
+ "group": "dhn_reductase_tree",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "t4hn_reductase": {
+   "leaves": 281,
+   "refs": 5,
+   "decoys": 4,
+   "outgroups": 10,
+   "named_members": 12,
+   "stored_target": 192,
+   "rule": "smallest",
+   "best_target": 192,
+   "target_share_of_leaves": 0.6833,
+   "trees_with_target": 48,
+   "trees_exact_target": 8,
+   "term_b_fraction": 0.08,
+   "median_jaccard_trees_with_target": 0.9458,
+   "median_jaccard_missing_as_0": 0.0,
+   "jaccard_min": 0.7899,
+   "n_jaccard_ge_0.9": 36
+  },
+  "t3hn_reductase": {
+   "leaves": 281,
+   "refs": 3,
+   "decoys": 4,
+   "outgroups": 10,
+   "named_members": 14,
+   "stored_target": 5,
+   "rule": "largest_free",
+   "best_target": 5,
+   "target_share_of_leaves": 0.0178,
+   "trees_with_target": 100,
+   "trees_exact_target": 56,
+   "term_b_fraction": 0.56,
+   "median_jaccard_trees_with_target": 1.0,
+   "median_jaccard_missing_as_0": 1.0,
+   "jaccard_min": 0.625,
+   "n_jaccard_ge_0.9": 56
+  }
+ }
+}

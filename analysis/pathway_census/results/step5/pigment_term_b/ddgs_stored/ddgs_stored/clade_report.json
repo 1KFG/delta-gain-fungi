@@ -1,0 +1,45 @@
+{
+ "step_id": "ddgs",
+ "n_leaves": 156,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "A8D7K2",
+  "A9M9B3",
+  "B2UYK8",
+  "B5YHI4",
+  "C4JYG6",
+  "Q4L6G9"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 3,
+ "n_decoys": 6,
+ "n_outgroups": 6,
+ "n_named_members": 10,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 49,
+ "decoys_share_side_without_refs": true,
+ "outgroups_monophyletic": false,
+ "outgroup_mrca_size": 23,
+ "outgroup_mrca_roles": {
+  "decoy": 6,
+  "tree_outgroup": 6,
+  "named_member": 10,
+  "representative": 1
+ },
+ "decoys_inside_outgroup_mrca": 6,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 23,
+ "decoy_mrca_roles": {
+  "decoy": 6,
+  "tree_outgroup": 6,
+  "named_member": 10,
+  "representative": 1
+ },
+ "target_size": 133,
+ "target_refs": 3,
+ "target_representatives": 130,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 7,
+ "decoy_representatives": 1
+}

@@ -1,0 +1,27 @@
+{
+ "group": "tsp2",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "tsp2": {
+   "leaves": 64,
+   "refs": 1,
+   "decoys": 1,
+   "outgroups": 0,
+   "named_members": 22,
+   "stored_target": 9,
+   "rule": "largest_free",
+   "best_target": 9,
+   "target_share_of_leaves": 0.1406,
+   "trees_with_target": 100,
+   "trees_exact_target": 7,
+   "term_b_fraction": 0.07,
+   "median_jaccard_trees_with_target": 0.6923,
+   "median_jaccard_missing_as_0": 0.6923,
+   "jaccard_min": 0.0909,
+   "n_jaccard_ge_0.9": 19
+  }
+ }
+}

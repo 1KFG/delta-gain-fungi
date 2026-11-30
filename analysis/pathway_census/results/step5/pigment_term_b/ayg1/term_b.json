@@ -1,0 +1,28 @@
+{
+ "group": "ayg1",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps",
+  "bs_2.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "ayg1": {
+   "leaves": 283,
+   "refs": 3,
+   "decoys": 4,
+   "outgroups": 6,
+   "named_members": 6,
+   "stored_target": 267,
+   "rule": "largest_free",
+   "best_target": 267,
+   "target_share_of_leaves": 0.9435,
+   "trees_with_target": 91,
+   "trees_exact_target": 91,
+   "term_b_fraction": 0.91,
+   "median_jaccard_trees_with_target": 1.0,
+   "median_jaccard_missing_as_0": 1.0,
+   "jaccard_min": 1.0,
+   "n_jaccard_ge_0.9": 91
+  }
+ }
+}

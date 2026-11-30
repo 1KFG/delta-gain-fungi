@@ -1,0 +1,21 @@
+step	rule	leaves	target_leaves	term_a_share	bootstrap_trees	trees_with_target	trees_exact_target	term_b_fraction	median_jaccard_with_target	median_jaccard_missing_as_0	term_c_exclusive_share	a_ok	b_ok	c_ok	label_rule	label_owner_exceptions	label_now
+phytoene_synthase_v2	smallest	220	185	0.8409	100	74	37	0.37	0.9973	0.9624	0.132	True	False	False	family present	family present	target
+phytoene_desaturase	smallest	15	7	0.4667	100	99	66	0.66	1.0	1.0	0.980	True	False	True	family present	family present	target
+lycopene_cyclase_v2	smallest	66	52	0.7879	100	100	14	0.14	0.8846	0.8846	0.013	True	False	False	family present	family present	target
+cart	smallest	27	22	0.8148	100	100	54	0.54	1.0	1.0	1.000	True	False	True	family present	family present	target
+cars_v2	largest_free	131	13	0.0992	100	100	25	0.25	0.9231	0.9231	0.036	True	False	False	family present	family present	target
+tsp3_v2	largest_free	116	10	0.0862	100	100	19	0.19	0.8333	0.8333	0.000	True	False	False	family present	family present	target
+acaa	largest_free	105	37	0.3524	100	100	87	0.87	1.0	1.0	1.000	True	True	True	target	target	target
+tsp2	largest_free	64	9	0.1406	100	100	7	0.07	0.6923	0.6923	1.000	True	False	True	family present	family present	target
+tdh_id80	largest_free	266	75	0.282	100	100	44	0.44	0.9615	0.9615	1.000	True	False	True	family present	family present	target
+ayg1	largest_free	283	267	0.9435	100	91	91	0.91	1.0	1.0	1.000	False	True	True	family present	family present	target
+t4hn_reductase	smallest	281	192	0.6833	100	48	8	0.08	0.9458	0.0	1.000	True	False	True	family present	family present	target
+t3hn_reductase	largest_free	281	5	0.0178	100	100	56	0.56	1.0	1.0	1.000	True	False	True	family present	family present	target
+scytalone_dehydratase_v2_allplace	largest_free	218	167	0.7661	100	95	23	0.23	0.9641	0.9641	1.000	True	False	True	family present	family present	target
+laccase_abr2	largest_free	267	82	0.3071	100	100	29	0.29	0.3171	0.3171	0.999	True	False	True	family present	family present	target
+mco_abr1	largest_free	124	106	0.8548	100	100	98	0.98	1.0	1.0	0.998	True	True	True	target	target	target
+tyrosinase_v2_allplace	largest_free	1010	1007	0.997	100	100	100	1.0	1.0	1.0	1.000	False	True	True	family present	family present	target
+laccase_diphenol_v2_allplace	smallest	87	70	0.8046	100	100	74	0.74	1.0	1.0	1.000	True	False	True	family present	family present	target
+aspulvinone_e_synthase	largest_free	55	18	0.3273	100	100	14	0.14	0.8889	0.8889	1.000	True	False	True	family present	family present	target
+asp_melanin_tyrosinase	largest_free	112	5	0.0446	100	100	73	0.73	1.0	1.0	1.000	True	False	True	family present	family present	target
+ddgs_stored	largest_free	156	133	0.8526	100	98	3	0.03	0.9851	0.9851	1.000	True	False	True	family present	family present	target

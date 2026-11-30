@@ -1,0 +1,29 @@
+{
+ "step_id": "phytoene_desaturase",
+ "n_leaves": 15,
+ "rooting_leaves": [
+  "P17054",
+  "P21685",
+  "P54979",
+  "Q02861",
+  "Q64FW2",
+  "Q7WT72",
+  "Q8S4R4"
+ ],
+ "rooting_source": "outgroup file",
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 7,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 7
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 7,
+ "target_refs": 4,
+ "target_representatives": 2,
+ "target_named_members": 1,
+ "named_members_outside_target": [],
+ "decoy_size": 1,
+ "decoy_representatives": 1
+}
