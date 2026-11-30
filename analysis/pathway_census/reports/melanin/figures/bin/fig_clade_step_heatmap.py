@@ -9,7 +9,7 @@ is not `target` (family present, search hit only) are drawn in grey with hatchin
 Inputs
   --matrix        <set>_copy_matrix.PROVISIONAL.tsv.zst (bin/build_pigment_copy_matrix.py): locustag, step_id, copy_raw, has_proteins
   --hit-copies    optional <set>_hit_copies.PROVISIONAL.tsv.zst for steps with source `hits`
-  --steps-config  copy_matrix_steps.tsv (pathway_set, step, label, caveat)
+  --steps-config  copy_matrix_steps.tsv (pathway_set, step, label, caveat, dagger); `dagger` = yes is written by reports/pigment_heatmap/bin/dagger_rule.py
   --modules       pathway_modules.DRAFT.tsv (step, pathway, module, module_order, step_order)
   --species-parquet, --class-order (class_order_compare.tsv from class_order_tree_vs_taxonomy.py), --order taxonomy|tree
 Outputs in --out-dir: <name>.png (200 dpi), <name>.svg, <name>.tsv (the table behind the figure, every class of the table, `shown` column),
@@ -157,7 +157,7 @@ def main():
     bar_w = 1.25
     W = x_bar + bar_w + 0.6
     def step_name(st):
-        return st.step + (" †" if st.caveat.startswith("target holds") else "") + (" ‡" if st.label == "single_ref" else "")
+        return st.step + (" †" if st.get("dagger", "") == "yes" else "") + (" ‡" if st.label == "single_ref" else "")
     # header band sized to the longest rotated step name (at most 1.35 in, the old fixed size)
     longest = max(TextPath((0, 0), step_name(st), size=7.2).get_extents().width / 72 for _, st in steps.iterrows())
     h_step = min(1.35, longest + 0.14)
@@ -168,8 +168,12 @@ def main():
     xd_ = x_ph if narrow else x_ph + 8.1
     wrap_fn = [ln for fn in a.footnote for ln in textwrap.wrap(fn, max(40, int((W - xd_ - 0.3) / 0.047)), break_long_words=False)]
     wrap_nb = [ln for fn in a.note_below for ln in textwrap.wrap(fn, max(40, int((W - x_ph - 0.3) / 0.047)), break_long_words=False)]
+    DAG = "† the target holds nearly all candidate proteins of the step (at least 95% of the placed candidates), so the call is close to an HMM hit."
+    has_dag = "dagger" in steps.columns and (steps.dagger == "yes").any()
+    dag_lines = textwrap.wrap(DAG, max(40, int((W - xd_ - 0.3) / 0.047)), break_long_words=False) if has_dag else []
+    dx = 0.19 * max(0, len(dag_lines) - 1)  # extra height when the dagger line wraps
     has_ref = any(st.label == "single_ref" for _, st in steps.iterrows())
-    n_fn_lines = len(wrap_fn) + (1 if has_ref else 0)
+    n_fn_lines = len(wrap_fn) + (1 if has_ref else 0) + int(round(dx / 0.19))
     leg_h = (1.0 if narrow else 0.0) + max(1.0 if not narrow else 0.0, 1.16 + 0.19 * (n_fn_lines + 1)) + 0.2 + 0.19 * len(wrap_nb)
     H = y0 + nrow * rh + 0.35 + leg_h + 0.25
     fig = plt.figure(figsize=(W, H), dpi=200, facecolor=SURFACE)
@@ -265,13 +269,13 @@ def main():
         cx = xd + 0.2 + k * 0.55
         ax.add_patch(Circle((cx, yr + 0.30), 0.03 * np.sqrt(mv), facecolor=INK, edgecolor="none"))
         ax.text(cx, yr + 0.50, f"{mv}" + ("+" if mv == 6 else ""), fontsize=6.4, color=INK2, ha="center", va="top")
-    if any(c.startswith("target holds") for c in steps.caveat):
-        ax.text(xd, yr + 0.78, "† the target holds nearly all candidate proteins of the step, so the call is close to an HMM hit.", fontsize=6.6, color=INK2, va="top")
-    ax.text(xd, yr + 0.97, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
+    for k, ln in enumerate(dag_lines):  # dagger column is generated: reports/pigment_heatmap/bin/dagger_rule.py
+        ax.text(xd, yr + 0.78 + 0.19 * k, ln, fontsize=6.6, color=INK2, va="top")
+    ax.text(xd, yr + 0.97 + dx, f"Rows: classes with {a.min_n} or more searched genomes; order: {a.order} (phylum bands).", fontsize=6.6, color=INK2, va="top")
     for k, fn in enumerate(wrap_fn):
-        ax.text(xd, yr + 1.16 + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
+        ax.text(xd, yr + 1.16 + dx + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")
     if has_ref:
-        ax.text(xd, yr + 1.16 + 0.19 * len(wrap_fn), "‡ placed in a clade bounded by a few labelled leaves (single-reference step), not an ortholog set.", fontsize=6.6, color=INK2, va="top")
+        ax.text(xd, yr + 1.16 + dx + 0.19 * len(wrap_fn), "‡ placed in a clade bounded by a few labelled leaves (single-reference step), not an ortholog set.", fontsize=6.6, color=INK2, va="top")
     ybot = max(yl + 1.0, yr + 1.16 + 0.19 * (n_fn_lines + 1)) + 0.2
     for k, fn in enumerate(wrap_nb):
         ax.text(x_ph, ybot + 0.19 * k, fn, fontsize=6.6, color=INK2, va="top")

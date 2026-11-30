@@ -1,0 +1,23 @@
+pathway_set	step	label	source_file	assign_file	candidates	candidates_without_assign_row	placed	target	share_of_placed	share_of_all_candidates	dagger
+carotenoid	ggpp_synthase	target	step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv	assign.tsv	52479	0	46726	31296	0.66978	0.59635	
+carotenoid	phytoene_synthase	target	step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv	assign.tsv	10863	0	10863	10815	0.99558	0.99558	yes
+carotenoid	lycopene_cyclase	target	step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv	assign.tsv	9530	0	9530	9492	0.99601	0.99601	yes
+carotenoid	phytoene_desaturase	target	step5/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv	assign.tsv	9784	0	9760	9760	1.0	0.99755	yes
+carotenoid	cart	target	step5/carotenoid/cart/assigned.PROVISIONAL.tsv	assign.tsv	5533	0	5303	5303	1.0	0.95843	yes
+carotenoid	cars	single_ref	step5/carotenoid/cars_v2/assigned.PROVISIONAL.tsv	assign.tsv	1804	0	1682	331	0.19679	0.18348	
+carotenoid	tsp3	single_ref	step5/carotenoid/tsp3_v2/assigned.PROVISIONAL.tsv	assign.tsv	2208	0	2119	319	0.15054	0.14447	
+carotenoid	acaa	single_ref	step5/carotenoid/acaa/assigned.PROVISIONAL.tsv	assign.tsv	2358	0	2169	495	0.22822	0.20992	
+carotenoid	tsp2	single_ref	step5/carotenoid/tsp2/assigned.PROVISIONAL.tsv	assign.tsv	1196	0	1188	829	0.69781	0.69314	
+carotenoid	tdh	single_ref	step5/carotenoid/tdh_id80/assigned.PROVISIONAL.tsv	assign.tsv	6142	0	6142	882	0.1436	0.1436	
+mycosporine	ddgs	target	step5/mycosporine/ddgs_allplace/assigned.PROVISIONAL.tsv	assign.tsv	8866	1	8865	8864	0.99989	0.99977	yes
+mycosporine	omt	single_ref	step5/mycosporine/omt_v2/assigned.PROVISIONAL.tsv	assign.tsv	14441	2	14433	11730	0.81272	0.81227	
+melanin	thn_synthase	target	step5/melanin_dhn/pks_joint_id0.8/assigned.thn_synthase.PROVISIONAL.tsv	assign.thn_synthase.tsv	7286	0	7168	3163	0.44127	0.43412	
+melanin	hexaketide_pks	target	step5/melanin_dhn/pks_joint_id0.8/assigned.hexaketide_pks.PROVISIONAL.tsv	assign.hexaketide_pks.tsv	8604	0	8447	609	0.0721	0.07078	
+melanin	heptaketide_pks	target	step5/melanin_dhn/pks_joint_id0.8/assigned.heptaketide_pks.PROVISIONAL.tsv	assign.heptaketide_pks.tsv	2200	0	2130	2123	0.99671	0.965	yes
+melanin	t3hn_reductase	target	step5/melanin_dhn/t3hn_reductase/assigned.PROVISIONAL.tsv	assign.tsv	2240	0	2236	2236	1.0	0.99821	yes
+melanin	scytalone_dehydratase	target	step5/melanin_dhn/scytalone_dehydratase_v2_allplace/assigned.PROVISIONAL.tsv	assign.tsv	8604	0	8583	8050	0.9379	0.93561	
+melanin	laccase_abr2	target	step5/melanin_dhn/laccase_abr2/assigned.PROVISIONAL.tsv	assign.tsv	9631	0	9631	3809	0.39549	0.39549	
+melanin	mco_abr1	target	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	assign.tsv	1918	0	1918	1664	0.86757	0.86757	
+melanin	laccase_diphenol	target	step5/melanin_ldopa/laccase_diphenol_v2_allplace/assigned.PROVISIONAL.tsv	assign.tsv	402	0	402	402	1.0	1.0	yes
+melanin	aspulvinone_e_synthase	target	step5/melanin_ldopa/aspulvinone_e_synthase/assigned.PROVISIONAL.tsv	assign.tsv	168	0	168	83	0.49405	0.49405	
+melanin	asp_melanin_tyrosinase	target	step5/melanin_ldopa/asp_melanin_tyrosinase/assigned.PROVISIONAL.tsv	assign.tsv	2471	0	2471	42	0.017	0.017	

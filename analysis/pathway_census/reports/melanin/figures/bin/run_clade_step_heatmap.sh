@@ -14,7 +14,8 @@ for ORD in taxonomy tree; do
    --note-below "t4hn_reductase (grey): the target region exists in 48 of 100 bootstrap trees (rule: at least 80)." \
    --note-below "ayg1 and tyrosinase (grey): the target holds 267 of 283 (94.4%) and 1,007 of 1,010 (99.7%) of the tree leaves (rule: at most 90%). The call is close to an HMM-family hit." \
    --note-below "hppd, hmga (grey): the target holds 662 of 667 and 75 of 76 leaves (99.3% and 98.7%). Family present before the rule was applied." \
-   --note-below "Dagger (laccase_diphenol only): the target holds all 402 of 402 candidate proteins, so the call is close to an HMM hit; the step stays blue by owner ruling. mco_abr1 has no dagger: it is drawn without the 254 Fet3 dual-hit proteins and the target holds 1,664 of 1,918 candidate proteins (86.8%)." \
+   --note-below "Dagger rule (owner 2026-11-30; reports/pigment_heatmap/tables/dagger_rule.tsv): a blue step has a dagger if the target holds at least 95% of its placed candidate proteins. Dagger: heptaketide_pks (2,123 of 2,130; 99.7%), t3hn_reductase (2,236 of 2,236), laccase_diphenol (402 of 402). The step stays blue." \
+   --note-below "No dagger (below 95%): scytalone_dehydratase 93.8% (8,050 of 8,583), mco_abr1 86.8% (1,664 of 1,918; the 254 Fet3 dual-hit proteins are not counted as target), aspulvinone_e_synthase 49.4%, laccase_abr2 39.5%, thn_synthase 44.1%, hexaketide_pks 7.2%, asp_melanin_tyrosinase 1.7%." \
    --note-below "laccase_abr2 (blue, flag): the target region exists in 100 of 100 bootstrap trees; the median Jaccard of the leaf set with the target is 0.317 (flag below 0.5). The leaf set is not stable. The step keeps the target label." \
    --note-below "PKS steps (full-length joint tree): the target exists in 88 (thn_synthase), 99 (hexaketide_pks) and 81 (heptaketide_pks) of 100 NNI bootstrap trees. heptaketide_pks is 1 tree above the 80 line." \
    --name "$NAME" --out-dir reports/melanin/figures/out
