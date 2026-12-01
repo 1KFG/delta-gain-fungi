@@ -1,0 +1,7 @@
+evidence_class,regions,on_edge,pct_edge,median_len_bp,median_len_edge,median_len_not_edge
+none,596180,236544,39.7,33351.0,28333.0,54569.5
+known_single,87606,32880,37.5,48894.0,32130.5,63972.0
+weak,82947,32498,39.2,62449.0,42322.0,67268.0
+known_multigene,47113,14664,31.1,66447.0,51206.0,67314.0
+partial_multigene,25863,10556,40.8,62553.0,44267.5,66797.0
+known_other,586,290,49.5,65480.0,62012.0,67142.5

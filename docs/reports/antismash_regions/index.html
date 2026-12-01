@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Stajich Lab">
+<meta name="dcterms.date" content="2026-11-28">
+
+<title>Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot – DeltaGain Reports</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c6aa55ccafe579b599e1c08b0f990df4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">DeltaGain Reports</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../delta_gain/index.html"> 
+<span class="menu-text">Delta-gain funnel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../y1000_deposition/index.html"> 
+<span class="menu-text">Y1000+ deposition</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../upo_clades/index.html"> 
+<span class="menu-text">UPO clades</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mucor_secretome.html"> 
+<span class="menu-text">Mucor effectors</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pigments.html"> 
+<span class="menu-text">Fungal pigments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_corpus.html"> 
+<span class="menu-text">Pathways and corpus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_carotenoid/index.html"> 
+<span class="menu-text">Carotenoid genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../antismash_lite/index.html"> 
+<span class="menu-text">antiSMASH</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../antismash_regions/index.html" aria-current="page"> 
+<span class="menu-text">antiSMASH regions</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#contig-edge-regions" id="toc-contig-edge-regions" class="nav-link active" data-scroll-target="#contig-edge-regions">1. Contig-edge regions</a></li>
+  <li><a href="#the-596180-unannotated-regions-how-many-where" id="toc-the-596180-unannotated-regions-how-many-where" class="nav-link" data-scroll-target="#the-596180-unannotated-regions-how-many-where">2. The 596,180 unannotated regions: how many, where</a></li>
+  <li><a href="#unannotated-regions-by-product-type" id="toc-unannotated-regions-by-product-type" class="nav-link" data-scroll-target="#unannotated-regions-by-product-type">3. Unannotated regions by product type</a></li>
+  <li><a href="#size-and-how-widely-the-types-are-spread-over-species" id="toc-size-and-how-widely-the-types-are-spread-over-species" class="nav-link" data-scroll-target="#size-and-how-widely-the-types-are-spread-over-species">4. Size, and how widely the types are spread over species</a></li>
+  <li><a href="#what-to-look-at-and-what-this-does-not-show" id="toc-what-to-look-at-and-what-this-does-not-show" class="nav-link" data-scroll-target="#what-to-look-at-and-what-this-does-not-show">5. What to look at, and what this does not show</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot</h1>
+<p class="subtitle lead">How many regions sit on a contig edge, and what the 596,180 regions with no MIBiG hit look like</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Stajich Lab </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 28, 2026</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">November 29, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this is, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Descriptive counts from the v5 tables, not a test, and nothing is bench-tested. <strong>“Unannotated” means only that no MIBiG 4.0 entry matched the region (<code>evidence_class = none</code>); it does not mean new or novel, and 84.1% of these regions have a single core gene.</strong> Region size is mostly set by the antiSMASH detection rules and by contig edges, and the signature-based “uniqueness” is coarse (2,185 signatures; no sequence-level comparison). The cause of the edge differences between taxa is not tested, because contig counts and N50 were not joined.</p>
+<p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md"><code>analysis/bgc_subset/REGION_SUMMARIES.md</code></a> in the repository, with the query beside it; this page renders that file, so the two cannot drift. It is the companion of the <a href="../antismash_lite/index.html">antiSMASH lite page</a>.</p>
+</div>
+</div>
+<p><strong>How many regions sit on a contig edge, and what the 596,180 regions with no MIBiG hit look like by taxon, product type, size, core-gene count and spread across species.</strong></p>
+<p>2026-11-28. All numbers are counted from the v5 tables (<code>antismash_v5_20261127</code>: <code>regions_v5.tsv.gz</code>, <code>genomes_v5.tsv.gz</code>, <code>bgc_cluster_gene.parquet</code>; 840,295 regions in 24,227 genomes with at least one region). The query is <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/region_summaries/region_summaries.sql"><code>region_summaries/region_summaries.sql</code></a>, run by <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/region_summaries/region_summaries.py"><code>region_summaries.py</code></a> as SLURM job 32554880; one CSV per query is in <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset/region_summaries/out/"><code>region_summaries/out/</code></a>. Figures: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/region_summaries/make_figs_regions.py"><code>region_summaries/make_figs_regions.py</code></a>.</p>
+<blockquote class="blockquote">
+<p><strong>What this is, and where it stops being reliable.</strong> Descriptive counts, not a test, and nothing is bench-tested. “Unannotated” means only that no MIBiG 4.0 entry matched the region among the kept hits (<code>evidence_class = none</code>); it does not mean new or novel. <strong>Most unannotated regions are small: 84.1% have a single core gene.</strong> The size, uniqueness and edge-effect statistics below are coarse (see §5). I did not join contig counts or N50, so the cause of the edge differences between taxa is not tested.</p>
+</blockquote>
+<section id="contig-edge-regions" class="level2">
+<h2 class="anchored" data-anchor-id="contig-edge-regions">1. Contig-edge regions</h2>
+<p><strong>327,432 of 840,295 regions (39.0%) are on a contig edge.</strong> <code>contig_edge</code> is the antiSMASH flag that the region touches the end of its contig; a cluster split by an assembly break looks like two small regions or like a missing one.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Genomes with at least 1 region</td>
+<td>24,227</td>
+</tr>
+<tr class="even">
+<td>Genomes with at least 1 edge region</td>
+<td>19,469 (80.4%)</td>
+</tr>
+<tr class="odd">
+<td>Genomes with no edge region</td>
+<td>4,758 (19.6%)</td>
+</tr>
+<tr class="even">
+<td>Genomes with 50% or more of their regions on an edge</td>
+<td>8,661 (35.7%); they hold 310,772 regions (37.0% of all)</td>
+</tr>
+<tr class="odd">
+<td>Edge fraction per genome: quartiles / 90th percentile</td>
+<td>0.042 / 0.268 / 0.650 / 0.931</td>
+</tr>
+<tr class="even">
+<td>Correlation of regions per genome with edge fraction (Pearson r)</td>
+<td>0.074</td>
+</tr>
+</tbody>
+</table>
+<p><strong>By taxon (regions on an edge).</strong> The share differs more between groups than within the common classes. Rows below 500 or 2,000 regions are not shown.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Regions</th>
+<th>% on edge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Eurotiomycetes</td>
+<td>193,089</td>
+<td>27.3</td>
+</tr>
+<tr class="even">
+<td>Sordariomycetes</td>
+<td>329,699</td>
+<td>38.7</td>
+</tr>
+<tr class="odd">
+<td>Dothideomycetes</td>
+<td>138,919</td>
+<td>43.6</td>
+</tr>
+<tr class="even">
+<td>Agaricomycetes</td>
+<td>69,554</td>
+<td>47.4</td>
+</tr>
+<tr class="odd">
+<td>Lecanoromycetes</td>
+<td>26,737</td>
+<td>78.5</td>
+</tr>
+<tr class="even">
+<td>Saccharomycetes</td>
+<td>13,123</td>
+<td>18.5</td>
+</tr>
+<tr class="odd">
+<td>Mucoromycota (phylum)</td>
+<td>4,239</td>
+<td>52.9</td>
+</tr>
+<tr class="even">
+<td>Mortierellomycota</td>
+<td>1,919</td>
+<td>82.1</td>
+</tr>
+<tr class="odd">
+<td>Kickxellomycota</td>
+<td>1,439</td>
+<td>84.0</td>
+</tr>
+<tr class="even">
+<td>Basidiobolomycota</td>
+<td>1,480</td>
+<td>94.3</td>
+</tr>
+<tr class="odd">
+<td>Neocallimastigomycota</td>
+<td>1,014</td>
+<td>86.9</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig4_contig_edge_by_group.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 4. Share of regions on a contig edge by class (blue) and by smaller phylum (red).</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the edge share is not a constant of the snapshot: it is 17 to 27% in some classes and over 80% in several early-diverging phyla. <strong>It does not show that those taxa have more split clusters in nature</strong>; the likely driver is assembly fragmentation, which I did not test. The dashed line is the overall 39.0%.</em> <a href="figures/out/fig4_contig_edge_by_group.pdf">PDF</a></p>
+<p><strong>By region type and class of hit.</strong></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Regions</th>
+<th>% on edge</th>
+<th>Median length, edge / not edge (bp)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Unannotated (<code>none</code>)</td>
+<td>596,180</td>
+<td>39.7</td>
+<td>28,333 / 54,570</td>
+</tr>
+<tr class="even">
+<td><code>known_single</code></td>
+<td>87,606</td>
+<td>37.5</td>
+<td>32,131 / 63,972</td>
+</tr>
+<tr class="odd">
+<td><code>weak</code></td>
+<td>82,947</td>
+<td>39.2</td>
+<td>42,323 / 67,268</td>
+</tr>
+<tr class="even">
+<td><code>known_multigene</code></td>
+<td>47,113</td>
+<td><strong>31.1</strong></td>
+<td>51,206 / 67,314</td>
+</tr>
+<tr class="odd">
+<td><code>partial_multigene</code></td>
+<td>25,863</td>
+<td>40.8</td>
+<td>44,268 / 66,797</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>14,664 of 47,113 <code>known_multigene</code> regions (31.1%) are on an edge. Edge regions are shorter than the rest in every class, as expected for a region cut by a contig end.</li>
+<li>By product category the edge share runs from 27.6% (NRPS;PKS;terpene) to 44.4% (NRPS).</li>
+<li><strong>Effect on counts.</strong> Dropping edge regions cuts the median regions per genome in Ascomycota from 38 to 16 (37.9% of regions removed), in Basidiomycota from 21 to 7 (44.5%), in Mucoromycota from 14 to 7 (52.9%), in Kickxellomycota from 6 to 1 (84.0%), in Mortierellomycota from 11 to 1 (82.1%).</li>
+</ul>
+<p><strong>Use.</strong> Report counts with and without edge regions. Do not compare region counts across genomes of different assembly quality without it.</p>
+</section>
+<section id="the-596180-unannotated-regions-how-many-where" class="level2">
+<h2 class="anchored" data-anchor-id="the-596180-unannotated-regions-how-many-where">2. The 596,180 unannotated regions: how many, where</h2>
+<ul>
+<li><strong>70.9%</strong> of regions are unannotated. They occur in 24,221 genomes, 7,462 of the 7,465 species and 1,660 genera that have a region.</li>
+<li><strong>Core genes:</strong> 501,566 (84.1%) have 1 core gene, 79,653 (13.4%) have 2, 12,379 (2.1%) have 3, 2,582 (0.4%) have 4 or more.</li>
+<li>By phylum (share of the phylum’s regions that are unannotated): Ascomycota 69.1% (25.8 per genome), Basidiomycota 86.8% (20.8), Mucoromycota 92.7% (13.2), Neocallimastigomycota 100% (25 genomes), Chytridiomycota 92.1%, Mortierellomycota 33.6% (the lowest; not explained).</li>
+<li>By class (share): Eurotiomycetes 60.3%, Sordariomycetes 69.6%, Dothideomycetes 70.7%, Agaricomycetes 87.3%, Saccharomycetes 99.3%, Pichiomycetes 93.0%. The yeasts have few regions per genome (4.6 and 5.0 unannotated), the filamentous Pezizomycotina 33 to 43.</li>
+</ul>
+</section>
+<section id="unannotated-regions-by-product-type" class="level2">
+<h2 class="anchored" data-anchor-id="unannotated-regions-by-product-type">3. Unannotated regions by product type</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+<col style="width: 12%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Broad category (antiSMASH)</th>
+<th>Unannotated regions</th>
+<th>% of all unannotated</th>
+<th>% of the category unannotated</th>
+<th>Genomes</th>
+<th>Species</th>
+<th>Median length (bp)</th>
+<th>% on edge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>terpene</td>
+<td>231,678</td>
+<td>38.9</td>
+<td>80.5</td>
+<td>24,214</td>
+<td>7,459</td>
+<td>31,111</td>
+<td>35.3</td>
+</tr>
+<tr class="even">
+<td>NRPS</td>
+<td>169,049</td>
+<td>28.4</td>
+<td>75.3</td>
+<td>17,584</td>
+<td>5,907</td>
+<td>63,201</td>
+<td>45.9</td>
+</tr>
+<tr class="odd">
+<td>PKS</td>
+<td>102,243</td>
+<td>17.1</td>
+<td>59.3</td>
+<td>15,044</td>
+<td>4,922</td>
+<td>63,322</td>
+<td>45.3</td>
+</tr>
+<tr class="even">
+<td>other</td>
+<td>45,948</td>
+<td>7.7</td>
+<td>92.9</td>
+<td>15,782</td>
+<td>4,465</td>
+<td>31,694</td>
+<td>29.3</td>
+</tr>
+<tr class="odd">
+<td>NRPS;PKS</td>
+<td>23,586</td>
+<td>4.0</td>
+<td>43.2</td>
+<td>10,333</td>
+<td>3,294</td>
+<td>72,228</td>
+<td>43.4</td>
+</tr>
+<tr class="even">
+<td>NRPS;terpene</td>
+<td>7,113</td>
+<td>1.2</td>
+<td>62.0</td>
+<td>5,123</td>
+<td>1,695</td>
+<td>69,346</td>
+<td>32.0</td>
+</tr>
+<tr class="odd">
+<td>PKS;terpene</td>
+<td>4,191</td>
+<td>0.7</td>
+<td>35.9</td>
+<td>3,418</td>
+<td>964</td>
+<td>68,316</td>
+<td>30.8</td>
+</tr>
+</tbody>
+</table>
+<p>The shares of the first product type of a region (<code>products</code>): terpene 176,673 (29.6%), T1PKS 90,156 (15.1%), NRPS-like 81,704 (13.7%), NRPS 67,978 (11.4%), terpene-precursor 54,903 (9.2%), indole 16,703 (2.8%).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5_unannotated_by_product.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5. Unannotated regions by product type: count and share of that type.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the unannotated set is dominated by terpene, PKS, NRPS and NRPS-like regions by count, and that some small types are almost entirely unannotated (betalactone 99.5%, T3PKS 99.4%, isocyanide 99.4%, NI-siderophore 99.1%, terpene-precursor 97.4%). <strong>The right panel does not say these types are novel</strong>: I did not count how many MIBiG entries exist for each type, so a high share may reflect MIBiG’s content.</em> <a href="figures/out/fig5_unannotated_by_product.pdf">PDF</a></p>
+<p>Types with a low unannotated share are the multi-enzyme ones: PKS;terpene 35.9%, NRPS;PKS;terpene 29.1%, NRPS;PKS 43.2%, T1PKS;NRPS 44.1%, T1PKS 56.3%.</p>
+</section>
+<section id="size-and-how-widely-the-types-are-spread-over-species" class="level2">
+<h2 class="anchored" data-anchor-id="size-and-how-widely-the-types-are-spread-over-species">4. Size, and how widely the types are spread over species</h2>
+<p><strong>Region size (bp).</strong> Unannotated regions: 10th percentile 16,938, quartiles 30,972 / 33,351 / 63,398, 90th percentile 69,847, maximum 281,701. Regions with a MIBiG hit (<code>known*</code>): median 63,216, 90th percentile 87,096, maximum 366,622. Unannotated regions have a median of 13 CDS, known regions 18. Median lengths cluster near 31 kb (terpene, other) and 63 to 66 kb (NRPS, PKS) in every group, which looks defined by the antiSMASH detection rules and not by cluster size. I did not check the rule cutoffs. Edge regions are about half as long (28,333 against 54,570 bp for unannotated).</p>
+<p><strong>Spread across species (species with 5 or more genomes: 536).</strong> For each category, how many of these species have at least one unannotated region of it in how many of their genomes:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Species carrying it</th>
+<th>Median share of a species’ genomes</th>
+<th>Species with 90% or more of their genomes</th>
+<th>Species with under 20%</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>terpene</td>
+<td>536</td>
+<td>1.00</td>
+<td>534</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>NRPS</td>
+<td>442</td>
+<td>1.00</td>
+<td>422</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>PKS</td>
+<td>379</td>
+<td>1.00</td>
+<td>353</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>other</td>
+<td>376</td>
+<td>1.00</td>
+<td>314</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>NRPS;PKS</td>
+<td>299</td>
+<td>1.00</td>
+<td>190</td>
+<td>25</td>
+</tr>
+<tr class="even">
+<td>NRPS;terpene</td>
+<td>176</td>
+<td>0.80</td>
+<td>67</td>
+<td>25</td>
+</tr>
+<tr class="odd">
+<td>PKS;terpene</td>
+<td>127</td>
+<td>0.58</td>
+<td>41</td>
+<td>28</td>
+</tr>
+<tr class="even">
+<td>RiPP</td>
+<td>111</td>
+<td>0.57</td>
+<td>35</td>
+<td>32</td>
+</tr>
+</tbody>
+</table>
+<p>Simple types (terpene, NRPS, PKS) are carried in nearly every genome of the species that has them. Hybrid and RiPP types are more sporadic within species.</p>
+<p><strong>Uniqueness of a region (coarse).</strong> A region’s signature here is its product string plus the sorted smCOG ids of its core genes. This gives only <strong>2,185 distinct signatures for the 596,180 regions</strong>:</p>
+<ul>
+<li>78 signatures occur in 100 or more species and cover 566,694 regions (95.1%).</li>
+<li>330 signatures occur in 10 or more species and cover 588,576 regions (98.7%).</li>
+<li>938 signatures occur in a single genome and cover 942 regions (0.16%); 1,081 occur in a single species and cover 1,614 regions.</li>
+<li>The widest signatures are <code>terpene-precursor + SMCOG1182</code> (53,260 regions in 7,364 species), <code>terpene</code> with no smCOG (108,092 regions, 7,179 species), <code>NRPS-like + SMCOG1002</code> (73,720 regions, 5,560 species), <code>T1PKS + SMCOG1022</code> (60,050 regions, 4,523 species).</li>
+</ul>
+<p>So almost all unannotated regions belong to a few very common region types. <strong>This signature does not measure whether two regions are the same cluster.</strong> Two NRPS regions with the same core smCOG can differ in every other gene. A real uniqueness measure needs gene-family or sequence comparison of the cluster genes; I did not do it.</p>
+</section>
+<section id="what-to-look-at-and-what-this-does-not-show" class="level2">
+<h2 class="anchored" data-anchor-id="what-to-look-at-and-what-this-does-not-show">5. What to look at, and what this does not show</h2>
+<ul>
+<li><strong>Candidate subset.</strong> Unannotated, not on a contig edge, and 2 or more core genes: <strong>63,566 regions (10.7% of the unannotated)</strong> in 14,817 genomes, 4,299 species and 1,157 genera. By category: other 12,738, NRPS 12,198, NRPS;PKS 9,302, terpene 9,118, NRPS;terpene 4,832, PKS 3,946, PKS;terpene 2,901. This is the set I would use for any first look at novel clusters or for matching to metabolomics features. It is still defined only by “no MIBiG hit”.</li>
+<li><strong>Reading traps.</strong> (1) “Unannotated” is not “novel”: MIBiG 4.0 has few entries for several region types and for most fungal clades. (2) Region size is mostly set by the detection rule and by contig edges. (3) The signature count (2,185) is not a count of distinct clusters. (4) A species-level share needs 5 or more genomes per species; the other species are not in the table.</li>
+<li><strong>Not done.</strong> No sequence-level grouping of the cluster genes; no join of contig counts, N50 or BUSCO to the edge share; no count of MIBiG entries by region type; no comparison with a second cluster-calling tool; no test of any region against metabolomics features.</li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

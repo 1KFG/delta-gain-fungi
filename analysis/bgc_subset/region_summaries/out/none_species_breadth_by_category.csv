@@ -1,0 +1,12 @@
+categories,species_ge5genomes_carrying,median_within_species_prevalence,species_core_ge90pct,species_sporadic_lt20pct,species_ge5genomes_total
+terpene,536,1.0,534,0,536
+NRPS,442,1.0,422,9,536
+PKS,379,1.0,353,9,536
+other,376,1.0,314,7,536
+NRPS;PKS,299,1.0,190,25,536
+NRPS;terpene,176,0.8,67,25,536
+NRPS;other,132,0.74,44,33,536
+PKS;terpene,127,0.58,41,28,536
+RiPP,111,0.57,35,32,536
+NRPS;PKS;terpene,61,0.68,19,15,536
+other;terpene,55,0.85,24,13,536
