@@ -1,0 +1,29 @@
+pathway_set	pathway_yaml	step	root	source	label	caveat	dagger
+melanin	melanin_dhn	thn_synthase	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.thn_synthase.PROVISIONAL.tsv	target		
+melanin	melanin_dhn	hexaketide_pks	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.hexaketide_pks.PROVISIONAL.tsv	target		
+melanin	melanin_dhn	heptaketide_pks	mel	step5/melanin_dhn/pks_joint_id0.8/assigned.heptaketide_pks.PROVISIONAL.tsv	target		yes
+melanin	melanin_dhn	ayg1	s5b	step5/melanin_dhn/ayg1/assigned.PROVISIONAL.tsv	family_present		
+melanin	melanin_dhn	t4hn_reductase	s5b	step5/melanin_dhn/t4hn_reductase/assigned.PROVISIONAL.tsv	family_present		
+melanin	melanin_dhn	t3hn_reductase	s5b	step5/melanin_dhn/t3hn_reductase/assigned.PROVISIONAL.tsv	target		yes
+melanin	melanin_dhn	scytalone_dehydratase	s5b	step5/melanin_dhn/scytalone_dehydratase_v2_allplace/assigned.PROVISIONAL.tsv	target		
+melanin	melanin_dhn	laccase_abr2	s5b	step5/melanin_dhn/laccase_abr2/assigned.PROVISIONAL.tsv	target		
+melanin	melanin_dhn	mco_abr1	mel	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	target		yes
+melanin	melanin_ldopa	tyrosinase	s5b	step5/melanin_ldopa/tyrosinase_v2_allplace/assigned.PROVISIONAL.tsv	family_present		
+melanin	melanin_ldopa	laccase_diphenol	s5b	step5/melanin_ldopa/laccase_diphenol_v2_allplace/assigned.PROVISIONAL.tsv	target		yes
+melanin	melanin_ldopa	aspulvinone_e_synthase	s5b	step5/melanin_ldopa/aspulvinone_e_synthase/assigned.PROVISIONAL.tsv	target		
+melanin	melanin_ldopa	asp_melanin_tyrosinase	s5b	step5/melanin_ldopa/asp_melanin_tyrosinase/assigned.PROVISIONAL.tsv	target		
+melanin	melanin_ldopa	hppd	s5b	step5/melanin_ldopa/hppd_v2/assigned.PROVISIONAL.tsv	family_present		
+melanin	melanin_ldopa	hmga	s5b	step5/melanin_ldopa/hmga/assigned.PROVISIONAL.tsv	family_present		
+mycosporine	mycosporine	ddgs	s5b	step5/mycosporine/ddgs_allplace/assigned.PROVISIONAL.tsv	target		yes
+mycosporine	mycosporine	omt	s5b	step5/mycosporine/omt_v2/assigned.PROVISIONAL.tsv	target	omt: single reference	
+mycosporine	mycosporine	atp_grasp_ligase	mel	hits	hit_only		
+carotenoid	carotenoid	ggpp_synthase	rd	step5/carotenoid/ggpp_synthase/assigned.PROVISIONAL.tsv	target		
+carotenoid	carotenoid	phytoene_synthase	rd	step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv	target		yes
+carotenoid	carotenoid	lycopene_cyclase	rd	step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv	target		yes
+carotenoid	carotenoid	phytoene_desaturase	rd	step5/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv	target		yes
+carotenoid	carotenoid	cart	rd	step5/carotenoid/cart/assigned.PROVISIONAL.tsv	target		yes
+carotenoid	carotenoid	cars	rd	step5/carotenoid/cars_v2/assigned.PROVISIONAL.tsv	target		
+carotenoid	carotenoid	tsp3	rd	step5/carotenoid/tsp3_v2/assigned.PROVISIONAL.tsv	target		
+carotenoid	carotenoid	acaa	rd	step5/carotenoid/acaa/assigned.PROVISIONAL.tsv	target		
+carotenoid	carotenoid	tsp2	rd	step5/carotenoid/tsp2/assigned.PROVISIONAL.tsv	target		
+carotenoid	carotenoid	tdh	rd	step5/carotenoid/tdh_id80/assigned.PROVISIONAL.tsv	target		

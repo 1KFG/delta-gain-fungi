@@ -1,0 +1,71 @@
+CLASS	tips	mrca_clade_tips	foreign_tips	monophyletic	foreign_phyla	foreign_classes_top3	pure_fragments	largest_fragment_tips	largest_fragment_frac
+Agaricomycetes	318	394	76	0	Basidiomycota:75;(no taxonomy):1	Tremellomycetes:36;Exobasidiomycetes:16;Ustilaginomycetes:15	22	120	0.377
+Sordariomycetes	279	848	569	0	Ascomycota:566;(no taxonomy):3	Dothideomycetes:202;Lecanoromycetes:164;Leotiomycetes:89	26	100	0.358
+Dothideomycetes	202	848	646	0	Ascomycota:643;(no taxonomy):3	Sordariomycetes:279;Lecanoromycetes:164;Leotiomycetes:89	48	19	0.094
+Lecanoromycetes	164	244	80	0	Ascomycota:79;(no taxonomy):1	Eurotiomycetes:70;Sordariomycetes:3;Candelariomycetes:3	5	149	0.909
+Leotiomycetes	89	91	2	0	Ascomycota:2	nan:2	18	27	0.303
+Eurotiomycetes	70	244	174	0	Ascomycota:173;(no taxonomy):1	Lecanoromycetes:164;Sordariomycetes:3;Candelariomycetes:3	27	8	0.114
+Pichiomycetes	66	66	0	1			1	66	1.0
+	44	1592	1548	0	Ascomycota:1020;Basidiomycota:425;Mucoromycota:40;Glomeromycota:15;Kickxellomycota:14;Mortierellomycota:14;Zoopagomycota:8;Entomophthoromycota:5;(no taxonomy):4;Basidiobolomycota:1;Calcarisporiellomycota:1;Olpidiomycota:1	Agaricomycetes:318;Sordariomycetes:279;Dothideomycetes:202	13	30	0.682
+Saccharomycetes	42	108	66	0	Ascomycota:66	Pichiomycetes:66	2	41	0.976
+Tremellomycetes	36	36	0	1			1	36	1.0
+Mucoromycetes	36	36	0	1			1	36	1.0
+Chytridiomycetes	35	36	1	0	Chytridiomycota:1	Caulochytriomycetes:1	2	33	0.943
+Pezizomycetes	31	884	853	0	Ascomycota:850;(no taxonomy):3	Sordariomycetes:279;Dothideomycetes:202;Lecanoromycetes:164	2	30	0.968
+Dipodascomycetes	22	22	0	1			1	22	1.0
+Exobasidiomycetes	16	34	18	0	Basidiomycota:18	Ustilaginomycetes:15;Agaricomycetes:1;Moniliellomycetes:1	8	7	0.438
+Ustilaginomycetes	15	16	1	0	Basidiomycota:1	Malasseziomycetes:1	7	5	0.333
+Glomeromycetes	15	15	0	1			1	15	1.0
+Mortierellomycetes	14	14	0	1			1	14	1.0
+Microbotryomycetes	12	12	0	1			1	12	1.0
+Zoopagomycetes	8	8	0	1			1	8	1.0
+Arthoniomycetes	8	8	0	1			1	8	1.0
+Lipomycetes	7	7	0	1			1	7	1.0
+Kickxellomycetes	7	7	0	1			1	7	1.0
+Pucciniomycetes	7	426	419	0	Basidiomycota:418;(no taxonomy):1	Agaricomycetes:318;Tremellomycetes:36;Exobasidiomycetes:16	2	6	0.857
+Geoglossomycetes	6	6	0	1			1	6	1.0
+Orbiliomycetes	6	6	0	1			1	6	1.0
+Neocallimastigomycetes	5	5	0	1			1	5	1.0
+Blastocladiomycetes	5	1643	1638	0	Ascomycota:1032;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Kickxellomycota:15;Glomeromycota:15;Mortierellomycota:14;Zoopagomycota:8;Neocallimastigomycota:5;Entomophthoromycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Blastocladiomycota:1;Basidiobolomycota:1;Calcarisporiellomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Sordariomycetes:279;Dothideomycetes:202	2	4	0.8
+Cystobasidiomycetes	5	5	0	1			1	5	1.0
+Lichinomycetes	5	5	0	1			1	5	1.0
+Entomophthoromycetes	5	5	0	1			1	5	1.0
+Trigonopsidomycetes	4	4	0	1			1	4	1.0
+Harpellomycetes	4	4	0	1			1	4	1.0
+Agaricostilbomycetes	4	4	0	1			1	4	1.0
+Candelariomycetes	3	3	0	1			1	3	1.0
+Taphrinomycetes	3	3	0	1			1	3	1.0
+Endogonomycetes	3	40	37	0	Mucoromycota:37	Mucoromycetes:36;Umbelopsidomycetes:1	2	2	0.667
+Dimargaritomycetes	3	28	25	0	Kickxellomycota:12;Zoopagomycota:8;Entomophthoromycota:5	Zoopagomycetes:8;Kickxellomycetes:7;Entomophthoromycetes:5	2	2	0.667
+Dacrymycetes	2	2	0	1			1	2	1.0
+Coniocybomycetes	2	2	0	1			1	2	1.0
+Aphelidea	2	2	0	1			1	2	1.0
+Physodermatomycetes	1	1	0	1			1	1	1.0
+Monoblepharidomycetes	1	1	0	1			1	1	1.0
+Hyaloraphidiomycetes	1	1	0	1			1	1	1.0
+Atractiellomycetes	1	1	0	1			1	1	1.0
+Tritirachiomycetes	1	1	0	1			1	1	1.0
+Classiculomycetes	1	1	0	1			1	1	1.0
+Basidiobolomycetes	1	1	0	1			1	1	1.0
+Umbelopsidomycetes	1	1	0	1			1	1	1.0
+Caulochytriomycetes	1	1	0	1			1	1	1.0
+Calcarisporiellomycetes	1	1	0	1			1	1	1.0
+Olpidiomycetes	1	1	0	1			1	1	1.0
+Mixiomycetes	1	1	0	1			1	1	1.0
+Spiculogloeomycetes	1	1	0	1			1	1	1.0
+Wallemiomycetes	1	1	0	1			1	1	1.0
+Malasseziomycetes	1	1	0	1			1	1	1.0
+Moniliellomycetes	1	1	0	1			1	1	1.0
+Peribolosporomycetes	1	1	0	1			1	1	1.0
+Saitoellomycetes	1	1	0	1			1	1	1.0
+Pneumocystomycetes	1	1	0	1			1	1	1.0
+Novakomycetes	1	1	0	1			1	1	1.0
+Schizosaccharomycetes	1	1	0	1			1	1	1.0
+Sporopachydermiomycetes	1	1	0	1			1	1	1.0
+Alloascoideomycetes	1	1	0	1			1	1	1.0
+Geminibasidiomycetes	1	1	0	1			1	1	1.0
+Neolectomycetes	1	1	0	1			1	1	1.0
+Xylonomycetes	1	1	0	1			1	1	1.0
+Laboulbeniomycetes	1	1	0	1			1	1	1.0
+Sareomycetes	1	1	0	1			1	1	1.0
+Xylobotryomycetes	1	1	0	1			1	1	1.0

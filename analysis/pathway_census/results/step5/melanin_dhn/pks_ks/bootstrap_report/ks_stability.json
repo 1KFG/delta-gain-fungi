@@ -1,0 +1,47 @@
+{
+ "n_bootstrap_trees": 100,
+ "n_leaves": 559,
+ "outgroups": [
+  "A0A017SEX7",
+  "A0A098D8A0",
+  "A0A0A2JW91",
+  "A0A1R3RGK0",
+  "A2R6H1",
+  "Q0C8M3"
+ ],
+ "root_rule": {
+  "hr_pks_one_clade_in_best_tree": true,
+  "bootstrap_trees_with_hr_pks_one_clade": 100,
+  "fraction": 1.0
+ },
+ "hepta_refs_smallest_side_without_wA": {
+  "best_tree": true,
+  "bootstrap_trees": 53
+ },
+ "steps": {
+  "heptaketide_pks": {
+   "target_in_best_tree": true,
+   "target_size": 22,
+   "target_fraction_of_leaves": 0.03935599284436494,
+   "trees_with_target": 100,
+   "n_exact_same_target": 40,
+   "median_jaccard_with_best_target": 0.9166666666666666
+  },
+  "hexaketide_pks": {
+   "target_in_best_tree": true,
+   "target_size": 56,
+   "target_fraction_of_leaves": 0.1001788908765653,
+   "trees_with_target": 100,
+   "n_exact_same_target": 70,
+   "median_jaccard_with_best_target": 1.0
+  },
+  "thn_synthase": {
+   "target_in_best_tree": true,
+   "target_size": 234,
+   "target_fraction_of_leaves": 0.4186046511627907,
+   "trees_with_target": 100,
+   "n_exact_same_target": 53,
+   "median_jaccard_with_best_target": 1.0
+  }
+ }
+}

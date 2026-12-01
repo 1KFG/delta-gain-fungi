@@ -1,0 +1,25 @@
+DHN_rule	LDOPA_rule	note	level	DHN_only	LDOPA_only	both	neither	n
+D_pks	L_route	HEADLINE (PROPOSED): any DHN PKS placed; complete L-DOPA-pathway route	genome	5523	250	0	17603	23376
+D_pks	L_route	HEADLINE (PROPOSED): any DHN PKS placed; complete L-DOPA-pathway route	species_any	1858	20	0	5509	7387
+D_pks	L_route	HEADLINE (PROPOSED): any DHN PKS placed; complete L-DOPA-pathway route	species_all	1807	17	0	5563	7387
+D_pks	L_route	HEADLINE (PROPOSED): any DHN PKS placed; complete L-DOPA-pathway route	species_1genome_only	1400	12	0	4133	5545
+D_any	L_any	wide: any placed step of either pathway	genome	10139	249	22	12966	23376
+D_any	L_any	wide: any placed step of either pathway	species_any	2967	19	15	4386	7387
+D_any	L_any	wide: any placed step of either pathway	species_all	2891	16	10	4470	7387
+D_any	L_any	wide: any placed step of either pathway	species_1genome_only	2146	11	8	3380	5545
+D_route	L_route	strict: all placed steps of a yaml PKS route; complete L-DOPA-pathway route	genome	1968	250	0	21158	23376
+D_route	L_route	strict: all placed steps of a yaml PKS route; complete L-DOPA-pathway route	species_any	703	20	0	6664	7387
+D_route	L_route	strict: all placed steps of a yaml PKS route; complete L-DOPA-pathway route	species_all	661	17	0	6709	7387
+D_route	L_route	strict: all placed steps of a yaml PKS route; complete L-DOPA-pathway route	species_1genome_only	515	12	0	5018	5545
+D_pks	L_nontyr	headline DHN rule; L-DOPA without the tyrosinase family	genome	5523	250	0	17603	23376
+D_pks	L_nontyr	headline DHN rule; L-DOPA without the tyrosinase family	species_any	1858	20	0	5509	7387
+D_pks	L_nontyr	headline DHN rule; L-DOPA without the tyrosinase family	species_all	1807	17	0	5563	7387
+D_pks	L_nontyr	headline DHN rule; L-DOPA without the tyrosinase family	species_1genome_only	1400	12	0	4133	5545
+D_route_ox	L_route	DHN route plus an oxidase (laccase_abr2 or mco_abr1); complete L-DOPA route	genome	82	250	0	23044	23376
+D_route_ox	L_route	DHN route plus an oxidase (laccase_abr2 or mco_abr1); complete L-DOPA route	species_any	28	20	0	7339	7387
+D_route_ox	L_route	DHN route plus an oxidase (laccase_abr2 or mco_abr1); complete L-DOPA route	species_all	22	17	0	7348	7387
+D_route_ox	L_route	DHN route plus an oxidase (laccase_abr2 or mco_abr1); complete L-DOPA route	species_1genome_only	20	12	0	5513	5545
+D_hit_any	L_hit_any	search-hit level (not placed): any hit row	genome	218	3638	11036	8484	23376
+D_hit_any	L_hit_any	search-hit level (not placed): any hit row	species_any	105	1610	3124	2548	7387
+D_hit_any	L_hit_any	search-hit level (not placed): any hit row	species_all	116	1634	3048	2589	7387
+D_hit_any	L_hit_any	search-hit level (not placed): any hit row	species_1genome_only	86	1263	2258	1938	5545

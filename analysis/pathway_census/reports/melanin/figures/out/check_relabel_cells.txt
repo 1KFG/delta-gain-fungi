@@ -1,0 +1,6 @@
+melanin: 1050 cells; count differences 3 in ['mco_abr1']; label changes [['ayg1', 'target', 'family_present'], ['t4hn_reductase', 'target', 'family_present'], ['tyrosinase', 'target', 'family_present']]
+melanin_tree: 1050 cells; count differences 3 in ['mco_abr1']; label changes [['ayg1', 'target', 'family_present'], ['t4hn_reductase', 'target', 'family_present'], ['tyrosinase', 'target', 'family_present']]
+mycosporine: 210 cells; count differences 0 in []; label changes [['omt', 'family_present', 'single_ref']]
+carotenoid: 910 cells; count differences 0 in []; label changes [['ggpp_synthase', 'family_present', 'target']]
+melanin: 405 shown cells against the report-method table, mismatches 0
+mycosporine: 81 shown cells against presence_by_class.tsv, mismatches 0
