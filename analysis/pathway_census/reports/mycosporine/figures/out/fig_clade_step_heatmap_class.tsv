@@ -1,0 +1,211 @@
+CLASS	PHYLUM	step	module	label	n_genomes	n_with	frac	median_copy_with	max_copy	shown	row_order
+Sordariomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	5981	4402	0.7360	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	5981	4454	0.7447	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	5981	4593	0.7679	1.0000	4	1	1.0000
+Eurotiomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	3201	396	0.1237	1.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	3201	372	0.1162	1.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	3201	2365	0.7388	1.0000	4	1	2.0000
+Dothideomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2724	2577	0.9460	1.0000	3	1	3.0000
+Dothideomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	2724	2539	0.9321	1.0000	2	1	3.0000
+Dothideomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	2724	2443	0.8968	1.0000	3	1	3.0000
+Lecanoromycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	478	434	0.9079	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	478	416	0.8703	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	478	411	0.8598	1.0000	2	1	4.0000
+Leotiomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	429	348	0.8112	1.0000	4	1	5.0000
+Leotiomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	429	336	0.7832	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	429	292	0.6807	1.0000	3	1	5.0000
+Pezizomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	171	143	0.8363	1.0000	2	1	6.0000
+Pezizomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	171	135	0.7895	1.0000	1	1	6.0000
+Pezizomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	171	136	0.7953	1.0000	1	1	6.0000
+Orbiliomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	67	14	0.2090	1.0000	1	1	7.0000
+Orbiliomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	67	14	0.2090	1.0000	1	1	7.0000
+Orbiliomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	67	17	0.2537	1.0000	1	1	7.0000
+Pichiomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	2929	1	0.0003	1.0000	1	1	8.0000
+Saccharomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	2560	0	0.0000		0	1	9.0000
+Dipodascomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	393	0	0.0000		0	1	10.0000
+Lipomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	59	0	0.0000		0	1	11.0000
+Schizosaccharomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	67	0	0.0000		0	1	12.0000
+Agaricomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1844	73	0.0396	1.0000	2	1	13.0000
+Agaricomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1844	70	0.0380	1.0000	2	1	13.0000
+Agaricomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1844	3	0.0016	1.0000	1	1	13.0000
+Tremellomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	556	133	0.2392	1.0000	2	1	14.0000
+Tremellomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	556	131	0.2356	1.0000	2	1	14.0000
+Tremellomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	556	134	0.2410	1.0000	2	1	14.0000
+Microbotryomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	318	0	0.0000		0	1	15.0000
+Pucciniomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	116	14	0.1207	1.0000	2	1	16.0000
+Pucciniomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	116	9	0.0776	1.0000	2	1	16.0000
+Pucciniomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	116	0	0.0000		0	1	16.0000
+Cystobasidiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	29	28	0.9655	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	29	27	0.9310	1.0000	2	1	17.0000
+Cystobasidiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	29	0	0.0000		0	1	17.0000
+Ustilaginomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	133	128	0.9624	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	133	118	0.8872	1.0000	2	1	18.0000
+Ustilaginomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	133	0	0.0000		0	1	18.0000
+Exobasidiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	91	82	0.9011	1.0000	3	1	19.0000
+Exobasidiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	91	82	0.9011	1.0000	1	1	19.0000
+Exobasidiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	91	0	0.0000		0	1	19.0000
+Malasseziomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	82	1	0.0122	1.0000	1	1	20.0000
+Malasseziomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	82	1	0.0122	1.0000	1	1	20.0000
+Malasseziomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	82	0	0.0000		0	1	20.0000
+Wallemiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	51	0	0.0000		0	1	21.0000
+Mucoromycetes	Mucoromycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	ddgs	Mycosporine: core scaffold	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	omt	Mycosporine: core scaffold	single_ref	273	0	0.0000		0	1	22.0000
+Kickxellomycetes	Kickxellomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	ddgs	Mycosporine: core scaffold	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	omt	Mycosporine: core scaffold	single_ref	158	0	0.0000		0	1	23.0000
+Mortierellomycetes	Mortierellomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	ddgs	Mycosporine: core scaffold	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	omt	Mycosporine: core scaffold	single_ref	100	0	0.0000		0	1	24.0000
+Chytridiomycetes	Chytridiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	82	4	0.0488	1.0000	1	1	25.0000
+Chytridiomycetes	Chytridiomycota	ddgs	Mycosporine: core scaffold	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	omt	Mycosporine: core scaffold	single_ref	82	0	0.0000		0	1	25.0000
+Glomeromycetes	Glomeromycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	ddgs	Mycosporine: core scaffold	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	omt	Mycosporine: core scaffold	single_ref	59	0	0.0000		0	1	26.0000
+Neocallimastigomycetes	Neocallimastigomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	ddgs	Mycosporine: core scaffold	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	omt	Mycosporine: core scaffold	single_ref	25	0	0.0000		0	1	27.0000
+(no label)	Microsporidia	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	177	18	0.1017	1.0000	2	0	
+Agaricostilbomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	5	4	0.8000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	13	11	0.8462	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	18	9	0.5000	1.0000	2	0	
+Blastocladiomycetes	Blastocladiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	4	4	1.0000	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Coniocybomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	4	2	0.5000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Geoglossomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	10	9	0.9000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	2	2	1.0000	1.0000	1	0	
+Sareomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	22	14	0.6364	1.0000	1	0	
+Trigonopsidomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	atp_grasp_ligase	Mycosporine: side-chain ligation	hit_only	11	0	0.0000		0	0	
+(no label)	Microsporidia	ddgs	Mycosporine: core scaffold	target	177	14	0.0791	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	5	4	0.8000	1.0000	1	0	
+Alloascoideomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	ddgs	Mycosporine: core scaffold	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	13	12	0.9231	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	ddgs	Mycosporine: core scaffold	target	18	3	0.1667	1.0000	1	0	
+Blastocladiomycetes	Blastocladiomycota	ddgs	Mycosporine: core scaffold	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	4	4	1.0000	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	1	1.0000	1.0000	1	0	
+Coniocybomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	2	2	1.0000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	4	2	0.5000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	ddgs	Mycosporine: core scaffold	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	ddgs	Mycosporine: core scaffold	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	ddgs	Mycosporine: core scaffold	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	ddgs	Mycosporine: core scaffold	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	10	10	1.0000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	ddgs	Mycosporine: core scaffold	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	ddgs	Mycosporine: core scaffold	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	1	1.0000	1.0000	1	0	
+Sporopachydermiomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	ddgs	Mycosporine: core scaffold	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	ddgs	Mycosporine: core scaffold	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	ddgs	Mycosporine: core scaffold	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	omt	Mycosporine: core scaffold	single_ref	177	18	0.1017	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	omt	Mycosporine: core scaffold	single_ref	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	13	10	0.7692	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	omt	Mycosporine: core scaffold	single_ref	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	omt	Mycosporine: core scaffold	single_ref	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	4	4	1.0000	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	1	1.0000	1.0000	1	0	
+Coniocybomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	2	2	1.0000	1.5000	2	0	
+Dacrymycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	4	2	0.5000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	omt	Mycosporine: core scaffold	single_ref	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	omt	Mycosporine: core scaffold	single_ref	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	omt	Mycosporine: core scaffold	single_ref	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	12	2	0.1667	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	omt	Mycosporine: core scaffold	single_ref	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	10	8	0.8000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	omt	Mycosporine: core scaffold	single_ref	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	4	1	0.2500	1.0000	1	0	
+Physodermatomycetes	Blastocladiomycota	omt	Mycosporine: core scaffold	single_ref	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	omt	Mycosporine: core scaffold	single_ref	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	omt	Mycosporine: core scaffold	single_ref	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	omt	Mycosporine: core scaffold	single_ref	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	omt	Mycosporine: core scaffold	single_ref	11	0	0.0000		0	0	

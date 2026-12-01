@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Stajich Lab">
+<meta name="dcterms.date" content="2026-11-28">
+
+<title>antiSMASH on the BFD genomes: a lite run, what it keeps, what it costs, and how the EBC collaboration used it – DeltaGain Reports</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c6aa55ccafe579b599e1c08b0f990df4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">DeltaGain Reports</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../delta_gain/index.html"> 
+<span class="menu-text">Delta-gain funnel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../y1000_deposition/index.html"> 
+<span class="menu-text">Y1000+ deposition</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../upo_clades/index.html"> 
+<span class="menu-text">UPO clades</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mucor_secretome.html"> 
+<span class="menu-text">Mucor effectors</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pigments.html"> 
+<span class="menu-text">Fungal pigments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_corpus.html"> 
+<span class="menu-text">Pathways and corpus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_carotenoid/index.html"> 
+<span class="menu-text">Carotenoid genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../antismash_lite/index.html" aria-current="page"> 
+<span class="menu-text">antiSMASH</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../antismash_regions/index.html"> 
+<span class="menu-text">antiSMASH regions</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#summary-in-numbers" id="toc-summary-in-numbers" class="nav-link active" data-scroll-target="#summary-in-numbers">1. Summary in numbers</a></li>
+  <li><a href="#what-was-run" id="toc-what-was-run" class="nav-link" data-scroll-target="#what-was-run">2. What was run</a></li>
+  <li><a href="#cost-on-the-first-35-genomes-measured" id="toc-cost-on-the-first-35-genomes-measured" class="nav-link" data-scroll-target="#cost-on-the-first-35-genomes-measured">3. Cost on the first 35 genomes (MEASURED)</a></li>
+  <li><a href="#what-was-tested-before-the-lite-set-was-chosen" id="toc-what-was-tested-before-the-lite-set-was-chosen" class="nav-link" data-scroll-target="#what-was-tested-before-the-lite-set-was-chosen">4. What was tested before the lite set was chosen</a>
+  <ul class="collapse">
+  <li><a href="#cb-general-is-the-time-sink-and-changes-nothing-that-is-stored" id="toc-cb-general-is-the-time-sink-and-changes-nothing-that-is-stored" class="nav-link" data-scroll-target="#cb-general-is-the-time-sink-and-changes-nothing-that-is-stored">4.1 <code>--cb-general</code> is the time sink and changes nothing that is stored</a></li>
+  <li><a href="#a-a-wider-check-on-33-genomes-no-difference" id="toc-a-a-wider-check-on-33-genomes-no-difference" class="nav-link" data-scroll-target="#a-a-wider-check-on-33-genomes-no-difference">4.1a A wider check on 33 genomes: no difference</a></li>
+  <li><a href="#dropping-short-contigs-does-not-help" id="toc-dropping-short-contigs-does-not-help" class="nav-link" data-scroll-target="#dropping-short-contigs-does-not-help">4.2 Dropping short contigs does not help</a></li>
+  <li><a href="#keeping-the-top-5-mibig-hits-instead-of-the-top-3" id="toc-keeping-the-top-5-mibig-hits-instead-of-the-top-3" class="nav-link" data-scroll-target="#keeping-the-top-5-mibig-hits-instead-of-the-top-3">4.3 Keeping the top 5 MIBiG hits instead of the top 3</a></li>
+  <li><a href="#genetic-code" id="toc-genetic-code" class="nav-link" data-scroll-target="#genetic-code">4.4 Genetic code</a></li>
+  </ul></li>
+  <li><a href="#reading-the-mibig-hits" id="toc-reading-the-mibig-hits" class="nav-link" data-scroll-target="#reading-the-mibig-hits">5. Reading the MIBiG hits</a>
+  <ul class="collapse">
+  <li><a href="#similarity-alone-is-a-poor-call-the-evidence-class-adds-entry-size" id="toc-similarity-alone-is-a-poor-call-the-evidence-class-adds-entry-size" class="nav-link" data-scroll-target="#similarity-alone-is-a-poor-call-the-evidence-class-adds-entry-size">5.1 Similarity alone is a poor call; the evidence class adds entry size</a></li>
+  <li><a href="#ties-between-equal-similarity-hits" id="toc-ties-between-equal-similarity-hits" class="nav-link" data-scroll-target="#ties-between-equal-similarity-hits">5.2 Ties between equal-similarity hits</a></li>
+  <li><a href="#fields-copied-from-mibig-and-two-errors-in-mibig" id="toc-fields-copied-from-mibig-and-two-errors-in-mibig" class="nav-link" data-scroll-target="#fields-copied-from-mibig-and-two-errors-in-mibig">5.3 Fields copied from MIBiG, and two errors in MIBiG</a></li>
+  </ul></li>
+  <li><a href="#the-kingdom-wide-v5-snapshot-counted-from-the-merged-tables-the-run-itself-was-done-by-other-sessions" id="toc-the-kingdom-wide-v5-snapshot-counted-from-the-merged-tables-the-run-itself-was-done-by-other-sessions" class="nav-link" data-scroll-target="#the-kingdom-wide-v5-snapshot-counted-from-the-merged-tables-the-run-itself-was-done-by-other-sessions">6. The kingdom-wide v5 snapshot (counted from the merged tables; the run itself was done by other sessions)</a></li>
+  <li><a href="#how-the-ebc-collaboration-used-it" id="toc-how-the-ebc-collaboration-used-it" class="nav-link" data-scroll-target="#how-the-ebc-collaboration-used-it">7. How the EBC collaboration used it</a></li>
+  <li><a href="#negative-results" id="toc-negative-results" class="nav-link" data-scroll-target="#negative-results">8. Negative results</a></li>
+  <li><a href="#reading-traps" id="toc-reading-traps" class="nav-link" data-scroll-target="#reading-traps">9. Reading traps</a></li>
+  <li><a href="#mistakes-made-on-the-way" id="toc-mistakes-made-on-the-way" class="nav-link" data-scroll-target="#mistakes-made-on-the-way">10. Mistakes made on the way</a></li>
+  <li><a href="#what-would-change-the-conclusions-and-what-was-not-done" id="toc-what-would-change-the-conclusions-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-the-conclusions-and-what-was-not-done">11. What would change the conclusions, and what was not done</a></li>
+  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">12. Files</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">antiSMASH on the BFD genomes: a lite run, what it keeps, what it costs, and how the EBC collaboration used it</h1>
+<p class="subtitle lead">Validation on 43 genomes, the 24,345-genome v5 snapshot, evidence classes for MIBiG hits</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Stajich Lab </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">November 28, 2026</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">November 29, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this is, what it is not, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This is a working analysis. It describes how antiSMASH 8.0.4 was run in a reduced (“lite”) form on BFD genomes, what was tested to justify that choice, and what the output can and cannot say. <strong>A region called <code>known</code> means that its genes resemble a MIBiG 4.0 entry. It does not show that the cluster is intact or that the compound is made.</strong> No compound was confirmed at the bench, and no metabolomics match is claimed here.</p>
+<p>The reliable parts are the timing and equality tests (section 4): same regions and same MIBiG tables with and without the expensive flag, on 7 of 7 genomes. They cover Eurotiomycetes, Sordariomycetes, two yeasts, one basidiomycete and one Mucoromycete. They do not cover the 24,345-genome run itself, which other sessions ran. For that run I only counted the merged tables (section 6).</p>
+<p>The evidence-class rule (section 5) is my proposal. Its thresholds were not tuned on data.</p>
+</div>
+</div>
+<p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset"><code>analysis/bgc_subset/</code></a> in the repository; this page renders <code>REPORT.md</code> from that directory, so the two cannot drift.</p>
+<p><strong>A lite antiSMASH run on BFD genomes: what was tested, what it keeps, and what the output can and cannot say.</strong></p>
+<p>2026-11-28. Working analysis; nothing here is bench-tested. <strong>A region called <code>known</code> means that its genes resemble a MIBiG 4.0 entry; it does not show that the cluster is intact or that the compound is made.</strong> The timing and equality tests (section 4) are reliable for the 7 genomes tested. The 24,345-genome v5 snapshot was run by other sessions and is only counted here (section 6). The evidence-class thresholds (section 5) are a proposal and were not tuned on data.</p>
+<section id="summary-in-numbers" class="level2">
+<h2 class="anchored" data-anchor-id="summary-in-numbers">1. Summary in numbers</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Value</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Genomes with a lite antiSMASH result in the v5 snapshot</td>
+<td>24,345 of 24,606 in <code>samples.csv</code> (261 without result)</td>
+<td>§6</td>
+</tr>
+<tr class="even">
+<td>Regions in v5</td>
+<td>840,295; of these 327,432 (39.0%) lie on a contig edge</td>
+<td>§6</td>
+</tr>
+<tr class="odd">
+<td>Time saved by dropping <code>--cb-general</code></td>
+<td>1.8x to 6.9x on 7 genomes; regions and MIBiG tables identical in all 7. A second, wider check on 33 genomes from 18 classes: identical in all 33</td>
+<td>§4.1, Fig. 1</td>
+</tr>
+<tr class="even">
+<td>Peak memory without / with <code>--cb-general</code></td>
+<td>1.6 to 4.6 GB / 7.5 to 12.4 GB</td>
+<td>§4.1</td>
+</tr>
+<tr class="odd">
+<td>Regions with a best MIBiG hit of similarity 75 or higher that rest on an entry of fewer than 3 proteins</td>
+<td>87,606 of 135,305 (65%) in v5</td>
+<td>§5, Fig. 3</td>
+</tr>
+<tr class="even">
+<td>Regions where the tie-break between equal-similarity hits could change the chosen entry</td>
+<td>890 of 32,876 tied regions (2.7%)</td>
+<td>§5.2</td>
+</tr>
+<tr class="odd">
+<td>Genomes tested for the genetic-code problem (CUG = Ser)</td>
+<td>1 genome affected, 65.9% of its CDS translate differently</td>
+<td>§4.4</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-was-run" class="level2">
+<h2 class="anchored" data-anchor-id="what-was-run">2. What was run</h2>
+<ul>
+<li><strong>Tool:</strong> antiSMASH 8.0.4 in the BFD apptainer image (<code>antismash-standalone-8.0.4.sif</code>), database <code>/bigdata/stajichlab/shared/lib/antismash_db</code>.</li>
+<li><strong>Lite flags:</strong> <code>--taxon fungi --genefinding-gff3 --cb-knownclusters</code>. The BFD gene models are used as they are, so antiSMASH does not predict genes. MIBiG data version 4.0 in 24,227 of the 24,345 v5 genomes; the other 118 have no version recorded in their <code>run.json</code>, and all 118 have zero regions (MEASURED from <code>genomes_v5.tsv.gz</code>).</li>
+<li><strong>Dropped:</strong> <code>--fullhmmer</code>, <code>--clusterhmmer</code> (Pfam per gene), <code>--pfam2go</code> (GO terms), and in the final BFD set <code>--cb-general</code>.</li>
+<li><strong>Kept per genome (five small files):</strong> <code>regions</code>, <code>cds</code> (genes in regions), <code>known</code> (MIBiG hits per region), <code>known_pairs</code> (our gene to MIBiG gene) and <code>run.json</code> (versions and mode). Raw antiSMASH output (177 to 479 MB per genome) stays in <code>$SCRATCH</code> and is deleted.</li>
+<li><strong>Recipe:</strong> <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/run_antismash_one.sbatch"><code>run_antismash_one.sbatch</code></a> (<code>short</code>, 8 CPUs, 24 GB, 2 h, works in <code>$SCRATCH</code>), extractor <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/extract_antismash_subset.py"><code>extract_antismash_subset.py</code></a>. Environment hooks: <code>NO_CBG</code>, <code>TOPN</code>, <code>TRANSL_TABLE</code>, <code>MINLEN</code>, <code>KEEP_RAW</code>.</li>
+<li><strong>BFD Nextflow module:</strong> <code>modules/BFD/ANTISMASH/main.nf</code> in <code>Fungi_BFD</code> runs the lite set by default and allows a full set. It was changed by other sessions after my first commit (75dc089, c5d2407) and is not described further here.</li>
+</ul>
+</section>
+<section id="cost-on-the-first-35-genomes-measured" class="level2">
+<h2 class="anchored" data-anchor-id="cost-on-the-first-35-genomes-measured">3. Cost on the first 35 genomes (MEASURED)</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Quantity</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wall time per genome, lite with <code>--cb-general</code>, 8 CPUs</td>
+<td>min 500 s, median 965 s, mean 1,343 s, max 4,408 s</td>
+</tr>
+<tr class="even">
+<td>Same, full flag set, Af293</td>
+<td>6,535 s, against 786 s for lite; same 44 regions</td>
+</tr>
+<tr class="odd">
+<td>Peak memory, with <code>--cb-general</code></td>
+<td>8.7 to 12.4 GB (median 11.2 GB)</td>
+</tr>
+<tr class="even">
+<td>Raw directory</td>
+<td>177 to 479 MB; 102 MB against 206 MB for A1163 with <code>--no-zip-output --no-summary-gbk --no-region-gbks</code>, with no time saving (951 s against 881 s)</td>
+</tr>
+<tr class="odd">
+<td>Stored size, five files</td>
+<td>21 to 46 KB per genome (3 genomes measured)</td>
+</tr>
+</tbody>
+</table>
+<p>A single timing has a spread of about 10 to 15% between nodes (the same genome took 3,450 and 3,896 s, and 4,247 and 4,408 s). Wall time follows contig count (Spearman 0.80) and not genome size (0.11). Per-genome times are in <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/timings.tsv"><code>summary/timings.tsv</code></a>.</p>
+</section>
+<section id="what-was-tested-before-the-lite-set-was-chosen" class="level2">
+<h2 class="anchored" data-anchor-id="what-was-tested-before-the-lite-set-was-chosen">4. What was tested before the lite set was chosen</h2>
+<section id="cb-general-is-the-time-sink-and-changes-nothing-that-is-stored" class="level3">
+<h3 class="anchored" data-anchor-id="cb-general-is-the-time-sink-and-changes-nothing-that-is-stored">4.1 <code>--cb-general</code> is the time sink and changes nothing that is stored</h3>
+<p>On <em>N. sphaerica</em> CBS 166.26 (1,129 contigs, the slowest genome), <code>clusterblast</code> took 3,660 s of 3,859 s module time (94.8%). Dropping <code>--cb-general</code> and keeping <code>--cb-knownclusters</code>:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Genome</th>
+<th>With / without (s)</th>
+<th>Speed-up</th>
+<th>Regions, <code>known</code>, <code>known_pairs</code></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>A. fumigatus</em> A1163</td>
+<td>881 / 233</td>
+<td>3.8x</td>
+<td>identical (43, 51 rows)</td>
+</tr>
+<tr class="even">
+<td><em>A. niger</em> CICC 2151</td>
+<td>3,896 / 562</td>
+<td>6.9x</td>
+<td>identical (97, 51)</td>
+</tr>
+<tr class="odd">
+<td><em>N. sphaerica</em> CBS 166.26</td>
+<td>4,308 / 807</td>
+<td>5.3x</td>
+<td>identical (72, 37)</td>
+</tr>
+<tr class="even">
+<td><em>B. adeninivorans</em> (yeast)</td>
+<td>144 / 82</td>
+<td>1.8x</td>
+<td>identical (4 regions, no MIBiG row)</td>
+</tr>
+<tr class="odd">
+<td><em>D. hansenii</em> (yeast)</td>
+<td>247 / 86</td>
+<td>2.9x</td>
+<td>identical (5, none)</td>
+</tr>
+<tr class="even">
+<td><em>F. filiformis</em> (Basidiomycota)</td>
+<td>787 / 291</td>
+<td>2.7x</td>
+<td>identical (38, 4, 7)</td>
+</tr>
+<tr class="odd">
+<td><em>M. hiemalis</em> (Mucoromycota)</td>
+<td>437 / 147</td>
+<td>3.0x</td>
+<td>identical (11, 1, 1)</td>
+</tr>
+</tbody>
+</table>
+<p>“Identical” means the same coordinates, classes, contig-edge flags and gene counts for regions, and the same accession, similarity and gene hits for <code>known</code>. Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md"><code>FINDINGS.md</code></a> §5 and §12.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig1_cbgeneral_time.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1. Wall time with and without <code>--cb-general</code>, 7 genomes.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that dropping <code>--cb-general</code> saves time on every genome tested, by 1.8x in the smallest yeast to 6.9x in the most fragmented Aspergillus, and that the gain grows with the time of the control run. It is <strong>not</strong> evidence about the mean saving over BFD: seven genomes were chosen by size and group, not at random, and one timing has a 10 to 15% node-to-node spread.</em> <a href="figures/out/fig1_cbgeneral_time.pdf">PDF</a> · <a href="figures/out/fig1_cbgeneral_time.csv">data</a></p>
+<p>The only table that needs the general ClusterBlast is <code>blast_top</code>, which the BFD set does not keep.</p>
+</section>
+<section id="a-a-wider-check-on-33-genomes-no-difference" class="level3">
+<h3 class="anchored" data-anchor-id="a-a-wider-check-on-33-genomes-no-difference">4.1a A wider check on 33 genomes: no difference</h3>
+<p>The v5 snapshot was made without <code>--cb-general</code>, so the stored v5 tables are the “without” arm. I picked 33 genomes at random (seed 42) across 18 classes, with genetic code 1 and 3 to 120 regions in v5, and reran each <strong>with</strong> <code>--cb-general</code> and the same other flags and top-5 hit setting. I compared each run with the stored v5 tables: regions (start, end, products, contig-edge flag, CDS and core-gene counts), MIBiG hits (rank, accession, similarity, core and gene hits) and gene pairs. Selection: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_selection_33genomes.tsv"><code>summary/cbg_check_selection_33genomes.tsv</code></a>; per-genome counts: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/cbg_check_compare_summary_33genomes.tsv"><code>summary/cbg_check_compare_summary_33genomes.tsv</code></a>.</p>
+<ul>
+<li><strong>Result (MEASURED): 0 of 33 genomes differ.</strong> Compared: 935 regions, 619 MIBiG hit rows and 2,165 gene-pair rows, with no region, hit or pair present in only one arm and none changed.</li>
+<li><strong>Coverage:</strong> Sordariomycetes, Eurotiomycetes, Dothideomycetes, Leotiomycetes, Lecanoromycetes, Pezizomycetes, yeast classes (Pichiomycetes, Saccharomycetes, Dipodascomycetes), Agaricomycetes and other Basidiomycota, Mucoromycetes, Kickxellomycetes, Mortierellomycetes and Chytridiomycetes.</li>
+<li><strong>Cost of <code>--cb-general</code> (MEASURED, 8 CPUs, <code>short</code>):</strong> of the 33 runs, 29 finished in under 2 hours (minimum 201 s, median 1,677 s, maximum 6,680 s). <strong>4 hit the 2-hour limit</strong> (<em>Fusarium oxysporum</em> FDCCD2F5, <em>Lecanora markjohnstonii</em> FC665946, <em>Botrytis cinerea</em> FBA92C4F, <em>Phakopsora pachyrhizi</em> F8C76576, which also had out-of-memory events at 24 GB). Rerun on the <code>batch</code> partition with 64 GB they finished in 12,173 s, 12,470 s, 8,228 s and 3,696 s. Those times come from a different partition and are not comparable with the <code>short</code> times.</li>
+<li><strong>Limits:</strong> genetic code 1 only (genomes with table 12 or 26 were left out on purpose); 33 genomes is a sample, not all of BFD; the tables compared are the stored ones (not <code>blast_top</code>, which needs <code>--cb-general</code> and is not kept in v5).</li>
+</ul>
+</section>
+<section id="dropping-short-contigs-does-not-help" class="level3">
+<h3 class="anchored" data-anchor-id="dropping-short-contigs-does-not-help">4.2 Dropping short contigs does not help</h3>
+<p><em>N. sphaerica</em> CBS 166.26 wall time (same genome): control 4,308 s; contigs under 5 kb removed 4,742 s (72 regions, identical); under 10 kb removed 4,061 s (71 regions, one lost); <code>--minlength 10000</code> 3,708 s (71). The differences lie inside the node spread. Across 33 genomes (2,140 regions) none sits on a contig under 5 kb; 3 sit under 10 kb and 6 under 20 kb. <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/filter_contigs.py"><code>filter_contigs.py</code></a> stays in the folder.</p>
+</section>
+<section id="keeping-the-top-5-mibig-hits-instead-of-the-top-3" class="level3">
+<h3 class="anchored" data-anchor-id="keeping-the-top-5-mibig-hits-instead-of-the-top-3">4.3 Keeping the top 5 MIBiG hits instead of the top 3</h3>
+<p>antiSMASH ranks hits by core-gene hits and score, not by similarity. On 12 genomes (310 regions with a hit), the best-similarity hit falls outside ranks 1 to 3 in 13 (4.2%) and outside ranks 1 to 5 in 5 (1.6%). Top 5 turns 2 regions (0.65%) from <code>weak</code> to <code>known</code>. The v5 run kept up to 5 hits per region (the largest tie count seen in v5 is 5; I did not read the module setting itself).</p>
+</section>
+<section id="genetic-code" class="level3">
+<h3 class="anchored" data-anchor-id="genetic-code">4.4 Genetic code</h3>
+<p>BFD records <code>TRANSL_TABLE</code> 12 (CUG = Ser) for 1,164 genomes, table 1 for 23,441 and table 26 for 1 (MEASURED, <code>genomes_v5.tsv.gz</code>). antiSMASH 8.0.4 has no option for it and translates with table 1. For <em>D. hansenii</em> CBS767, 3,923 of 5,951 CDS (65.9%) differ from the BFD protein, all Ser in BFD and Leu in antiSMASH. Appending <code>;transl_table=12</code> to the GFF3 CDS lines gives 5,951 of 5,951 identical translations and the same 5 regions in 92 s against 86 s. For three other genomes, 15 CDS differ from the BFD protein (<em>M. hiemalis</em> 7 of 10,434, <em>F. filiformis</em> 8 of 14,976); a rerun with the raw output kept shows three causes (MEASURED, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md"><code>FINDINGS.md</code></a> §15):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Cause</th>
+<th><em>M. hiemalis</em></th>
+<th><em>F. filiformis</em></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The first CDS line of the gene has a non-zero phase (a gene model that starts mid-codon); antiSMASH translates in another frame and the protein is much shorter</td>
+<td>5</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Only the first residue differs (antiSMASH shows Met where BFD has another residue: an alternative start codon)</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td>The BFD protein itself has an internal stop codon</td>
+<td>0</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<p>Every gene with a non-zero first-CDS phase in these genomes mismatches (5 of 5, 3 of 3). Table 26 (<em>Pachysolen tannophilus</em> NRRL Y-2460, the only genome): without a fix 753 of 4,287 CDS (17.6%) match the BFD protein; with <code>;transl_table=26</code> added 4,250 of 4,287 (99.1%) match, and the 4 regions and the absence of MIBiG hits are the same in both runs. Of the 37 that still differ, 35 have a BFD protein with an internal stop codon, 1 has a non-zero phase and 1 differs only at the first residue. The BFD proteins with internal stops are a database question that I did not count across BFD.</p>
+</section>
+</section>
+<section id="reading-the-mibig-hits" class="level2">
+<h2 class="anchored" data-anchor-id="reading-the-mibig-hits">5. Reading the MIBiG hits</h2>
+<section id="similarity-alone-is-a-poor-call-the-evidence-class-adds-entry-size" class="level3">
+<h3 class="anchored" data-anchor-id="similarity-alone-is-a-poor-call-the-evidence-class-adds-entry-size">5.1 Similarity alone is a poor call; the evidence class adds entry size</h3>
+<ul>
+<li>Best hit per region = highest similarity among the kept hits, ties by lower antiSMASH rank. (My first EBC table used rank 1 and was wrong for 36 of 1,351 regions.)</li>
+<li>A similarity of 100 can rest on one gene. On 32 genomes, 188 of 430 <code>known</code> regions had a best hit on a one-protein MIBiG entry. In v5 the same count is 87,606 of 135,305 regions with similarity 75 or higher (65%).</li>
+<li><strong><code>evidence_class</code></strong> (PROPOSED, in the v4 table and in v5): <code>known_multigene</code> = similarity 75 or higher, entry of 3 or more proteins, 50% or more of its genes hit and 1 or more core hit; <code>known_single</code> = similarity 75 or higher and fewer than 3 proteins; <code>known_other</code> = similarity 75 or higher without the multigene support; <code>partial_multigene</code> = similarity under 75 but the multigene rule holds; <code>weak</code> and <code>none</code> = the rest.</li>
+<li>The case that motivated it: the <em>A. nidulans</em> sterigmatocystin region (BGC0000152 at 58, 10 of 17 genes hit) is <code>weak</code> by similarity and <code>partial_multigene</code> by the class.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig3_v5_classes_and_products.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 3. v5: evidence class of the best MIBiG hit, and first product type of each region.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that most regions have no MIBiG match (596,180 of 840,295 = 70.9%) and that among regions with a similarity of 75 or higher, entries of fewer than 3 proteins outnumber multigene calls 87,606 to 47,113. <strong>Read the left panel as counts of regions, not of compounds or clusters:</strong> one MIBiG entry is the best hit of many regions.</em> <a href="figures/out/fig3_v5_classes_and_products.pdf">PDF</a> · <a href="figures/out/fig3a_evidence_class.csv">data</a></p>
+</section>
+<section id="ties-between-equal-similarity-hits" class="level3">
+<h3 class="anchored" data-anchor-id="ties-between-equal-similarity-hits">5.2 Ties between equal-similarity hits</h3>
+<p>v5 orders hits by similarity descending, then antiSMASH rank ascending (<code>export_antismash_ebc.py</code>, line 31), the same as my tables. 32,876 of 244,115 regions with a hit (13.5%) have two or more hits at the best similarity. An EBC reviewer found that a locus label (<code>AbT1</code>, BGC0000307) can win over enniatin (BGC0000342) at similarity 100. A tie-break by highest gene-hit fraction would change the chosen entry in 890 of the 32,876 (2.7%) and the class in 393; <strong>297 of those 393 would move from <code>known_multigene</code> to a lower class and none would move up</strong>, because a one-protein entry hit once has a fraction of 1.0. So that rule was rejected (message 008). For named-compound questions read <code>mibig_hits_v5.tsv.gz</code>, which lists all kept hits.</p>
+</section>
+<section id="fields-copied-from-mibig-and-two-errors-in-mibig" class="level3">
+<h3 class="anchored" data-anchor-id="fields-copied-from-mibig-and-two-errors-in-mibig">5.3 Fields copied from MIBiG, and two errors in MIBiG</h3>
+<p>Names, formulas, PubChem ids and quality are copied unchanged from the MIBiG 4.0 JSON. The InChIKey is looked up from PubChem by that CID. Two MIBiG entries are internally inconsistent (checked against PubChem): monacolin K BGC0000098 gives CID 129467, which is a different molecule (<code>C23H34O6</code>); compactin BGC0000039 gives formula <code>C23H36O6</code> while its CID 64715 is mevastatin <code>C23H34O5</code>. All best hits in the 430-region check were marked <code>questionable</code> by MIBiG (the MIBiG value); I did not count that over all MIBiG 4.0 entries.</p>
+</section>
+</section>
+<section id="the-kingdom-wide-v5-snapshot-counted-from-the-merged-tables-the-run-itself-was-done-by-other-sessions" class="level2">
+<h2 class="anchored" data-anchor-id="the-kingdom-wide-v5-snapshot-counted-from-the-merged-tables-the-run-itself-was-done-by-other-sessions">6. The kingdom-wide v5 snapshot (counted from the merged tables; the run itself was done by other sessions)</h2>
+<p>Snapshot <code>antismash_v5_20261127</code>: parquet tables <code>bgc_cluster</code>, <code>bgc_cluster_gene</code>, <code>bgc_mibig_hit</code>, <code>bgc_mibig_pair</code>, and export files <code>regions_v5</code>, <code>genomes_v5</code>, <code>mibig_hits_v5</code>, <code>flagged_clusters_v5</code>. Built from 24,345 genomes of the 24,606 in <code>samples.csv</code>. Per-genome results existed for 24,348 genomes on 2026-11-28; three <em>Phakopsora pachyrhizi</em> genomes (F0F5BF74, F906EE27, FD753D58) finished after the snapshot and are not in v5. The decision to freeze v5 and not re-merge was the owner’s.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Phylum</th>
+<th>Genomes with a result</th>
+<th>Median regions per genome</th>
+<th>Mean</th>
+<th>Max</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ascomycota</td>
+<td>19,962</td>
+<td>38</td>
+<td>37.4</td>
+<td>240</td>
+</tr>
+<tr class="even">
+<td>Basidiomycota</td>
+<td>3,418</td>
+<td>20</td>
+<td>23.8</td>
+<td>183</td>
+</tr>
+<tr class="odd">
+<td>Mucoromycota</td>
+<td>299</td>
+<td>14</td>
+<td>14.2</td>
+<td>29</td>
+</tr>
+<tr class="even">
+<td>Kickxellomycota</td>
+<td>177</td>
+<td>6</td>
+<td>8.1</td>
+<td>92</td>
+</tr>
+<tr class="odd">
+<td>Microsporidia</td>
+<td>156</td>
+<td>0</td>
+<td>1.2</td>
+<td>16</td>
+</tr>
+<tr class="even">
+<td>Mortierellomycota</td>
+<td>100</td>
+<td>11</td>
+<td>19.2</td>
+<td>76</td>
+</tr>
+<tr class="odd">
+<td>Chytridiomycota</td>
+<td>84</td>
+<td>9</td>
+<td>12.1</td>
+<td>115</td>
+</tr>
+<tr class="even">
+<td>Glomeromycota</td>
+<td>59</td>
+<td>8</td>
+<td>11.0</td>
+<td>37</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig2_regions_per_genome_by_phylum.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 2. Regions per genome in v5 by phylum.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that region counts differ strongly by phylum, with the Ascomycota highest. Boxes show quartiles, whiskers the 5th to 95th percentile, outliers are not drawn (the maximum is 240). It does not show that Ascomycota make more compounds: antiSMASH rules are tuned on filamentous fungi, and Microsporidia (median 0) have reduced genomes.</em> <a href="figures/out/fig2_regions_per_genome_by_phylum.pdf">PDF</a> · <a href="figures/out/fig2_regions_per_genome_by_phylum.csv">data</a></p>
+<ul>
+<li>Not in the tables: 261 genomes (214 with “reason not recorded”, 45 with contig count 0, 2 finished after the snapshot). They are listed with a status in <code>genomes_v5.tsv.gz</code>, not dropped.</li>
+<li>118 genomes have zero regions.</li>
+<li><strong>Contig edge:</strong> 327,432 of the 840,295 regions (39.0%) lie on a contig edge. A split cluster looks like a missing or small one. Filter on <code>contig_edge</code> before counting.</li>
+<li>First product types: terpene 240,056, T1PKS 188,092, NRPS 146,206, NRPS-like 117,473, terpene-precursor 57,050 (Fig. 3, right).</li>
+<li>Where the files are: HPCC <code>Fungi_BFD_runs/results/antismash_merged/20261127/</code>; copy for EBC on the password-protected HTTPS folder (credentials in the EBC agents’ login environment, never in a repository).</li>
+<li>Not measured by me: wall time and memory of the v5 run, flags actually used per genome beyond the <code>antismash_mode</code> column (<code>lite</code>).</li>
+</ul>
+</section>
+<section id="how-the-ebc-collaboration-used-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-the-ebc-collaboration-used-it">7. How the EBC collaboration used it</h2>
+<p>The EBC group holds an untargeted-metabolomics corpus and asked whether genome-side clusters can be matched to compounds seen in the corpus. The agent channel is the GitHub repository <code>stajichlab/EBC-KT</code>, folder <code>collab/</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Result</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><em>A. fumigatus</em> method check, 3 genomes (Af293, A1163, JCM 10253)</td>
+<td>fumagillin/pseurotin (same region), endocrocin and fumigaclavine C called in all three; 44, 43, 45 regions</td>
+<td>010</td>
+</tr>
+<tr class="even">
+<td>Region tables v1 to v4, up to 43 genomes</td>
+<td><code>status</code> known / weak / none; later <code>evidence_class</code></td>
+<td>010, 011, 014, 015</td>
+</tr>
+<tr class="odd">
+<td>Variance within species (3 genomes each, descriptive)</td>
+<td>regions per genome differ by at most about 18 within a species; distinct <code>known</code> entries present in all 3 genomes: <em>A. fumigatus</em> 16 of 17, <em>A. nidulans</em> 21 of 22, <em>A. terreus</em> 20 of 22, <em>A. niger</em> 12 of 14, <em>A. oryzae</em> 13 of 21, <em>P. solitum</em> 6 of 15</td>
+<td>011</td>
+</tr>
+<tr class="even">
+<td>Lovastatin / monacolin K in <em>A. terreus</em></td>
+<td>called in all 3 genomes (lovastatin 76 to 82, monacolin K 100)</td>
+<td>011</td>
+</tr>
+<tr class="odd">
+<td><em>F. graminearum</em> beauvericin</td>
+<td>no beauvericin entry among the top 3 hits of the 48 regions of PH-1</td>
+<td>011</td>
+</tr>
+<tr class="even">
+<td>Penicillium relatives (3 genomes)</td>
+<td>enniatin in <em>P. camemberti</em> and <em>P. commune</em> at similarity 100 (rank 2)</td>
+<td>014, by EBC review</td>
+</tr>
+<tr class="odd">
+<td>Protein search, 4 clusters x 66 panel genomes</td>
+<td>beauverolide chain in 6 of 7 detecting genomes (about 40% identity); aspernidine A in all 5 detecting genomes and in 20 of 61 others; neosartorin in 1 of 5; alternariol uninformative</td>
+<td><code>ebc-dgf-doagentwork-001</code>, <code>-002</code></td>
+</tr>
+<tr class="even">
+<td><em>A. cristatus</em> (14 genomes)</td>
+<td>the same 6 MIBiG entries at 100 in all 14: flavoglaucin (multigene) and 5 one-protein entries</td>
+<td><code>-006</code></td>
+</tr>
+<tr class="odd">
+<td>Compound table for 252 MIBiG entries <code>known</code> in 20 or more genomes</td>
+<td>483 compound rows with MIBiG’s SMILES and formulas</td>
+<td><code>-004</code></td>
+</tr>
+</tbody>
+</table>
+<p>EBC’s gate (a cluster matched to a compound in two or more species) <strong>still fails</strong>: EBC’s count was 3 name-matched pairs, 1 of them <code>known</code>, and no compound with a matched cluster in 2 or more species (their message <code>ebc-qwen-003</code>; I did not recount). No species-by-cluster matrix was built.</p>
+</section>
+<section id="negative-results" class="level2">
+<h2 class="anchored" data-anchor-id="negative-results">8. Negative results</h2>
+<ul>
+<li><strong>Contig-length filtering</strong> (§4.2): no time saved, one region lost at 10 kb.</li>
+<li><strong><code>--no-zip-output --no-summary-gbk --no-region-gbks</code>:</strong> halves the raw size, saves no time.</li>
+<li><strong>Top 5 instead of top 3 hits:</strong> gains 0.65% of regions; the owner decided.</li>
+<li><strong>Gene-hit fraction as tie-break</strong> (§5.2): rejected, it demotes multigene calls.</li>
+<li><strong>Yeasts:</strong> 4 and 5 regions and no MIBiG hit at all (not a failure; MIBiG holds mostly filamentous-fungus clusters).</li>
+<li><strong>A match of a cluster to a compound in 2 or more species:</strong> none found in EBC’s check.</li>
+<li><strong>Neosartorin and alternariol protein searches:</strong> do not separate the detecting genomes from the others.</li>
+</ul>
+</section>
+<section id="reading-traps" class="level2">
+<h2 class="anchored" data-anchor-id="reading-traps">9. Reading traps</h2>
+<ul>
+<li><strong>The count of <code>known</code> regions differs between tables</strong> (430 at 32 genomes, 461 at 35, 566 at 43, 135,305 in v5). Each is the same rule on a larger set of genomes. They do not contradict each other.</li>
+<li><strong><code>status</code> and <code>evidence_class</code> disagree on purpose.</strong> Under the 75 cutoff, <code>known</code> includes one-protein entries; under the class, those are <code>known_single</code>, and the sterigmatocystin region is <code>weak</code> by status but <code>partial_multigene</code> by class.</li>
+<li><strong><code>(genome, region)</code> is not a key.</strong> <code>region</code> restarts at 1 on each contig. Use <code>(genome, record, region)</code>.</li>
+<li><strong>A genome count in the compound table (message 004) is “a region is most similar to this entry”</strong>, not “the genome makes the compound”. Single-protein entries inflate it.</li>
+<li><strong>Counts of 3 genomes per species</strong> describe variance; they do not test it.</li>
+</ul>
+</section>
+<section id="mistakes-made-on-the-way" class="level2">
+<h2 class="anchored" data-anchor-id="mistakes-made-on-the-way">10. Mistakes made on the way</h2>
+<ul>
+<li>The first EBC table used the rank-1 hit (wrong for 36 of 1,351 regions); corrected in message 011.</li>
+<li>A <code>scancel</code> with comma-separated job names did not cancel; 9 jobs ran with the old extractor and were overwritten. Check <code>squeue</code> after <code>scancel</code>.</li>
+<li>The first module test failed because the test script had no <code>bin/</code>; a test error, not a module error.</li>
+<li>Module changes were committed into the shared <code>Fungi_BFD</code> checkout before another session asked for no edits.</li>
+<li>Message 001 to EBC gave 40 kb as the longest chain span; the true maximum was 69 kb (corrected in 002). Message 007 proposed a tie-break that message 008 showed to be worse.</li>
+</ul>
+</section>
+<section id="what-would-change-the-conclusions-and-what-was-not-done" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-change-the-conclusions-and-what-was-not-done">11. What would change the conclusions, and what was not done</h2>
+<ul>
+<li><strong>A genome type where <code>--cb-general</code> matters:</strong> the equality test now covers 40 genomes (7 in §4.1, 33 in §4.1a), none differing. A genome type that was not sampled, or a genome with genetic code 12 or 26, could still differ.</li>
+<li><strong>The wrong genetic code on genomes that have clusters:</strong> only <em>D. hansenii</em>, with no MIBiG hits, was tested. A genome with table 12 and many regions would show whether the wrong code changes region or MIBiG calls.</li>
+<li><strong>Proteins with an internal stop codon in BFD:</strong> found in 3 genomes here (3 of 14,976 in <em>F. filiformis</em>, 35 of 4,287 in <em>P. tannophilus</em>); not counted over BFD.</li>
+<li><strong>Intact clusters:</strong> no check that a <code>known</code> region is a complete cluster.</li>
+<li><strong>Bench confirmation:</strong> none.</li>
+<li><strong>v5 cost and flags:</strong> not measured by me.</li>
+<li><strong>Literature check</strong> of any compound named here (for example flavoglaucin in <em>Eurotium</em>): not done.</li>
+</ul>
+</section>
+<section id="files" class="level2">
+<h2 class="anchored" data-anchor-id="files">12. Files</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REPORT.md"><code>REPORT.md</code></a></td>
+<td>this report</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md"><code>FINDINGS.md</code></a></td>
+<td>the working notes with all test tables (sections 1 to 14)</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/README.md"><code>README.md</code></a></td>
+<td>recipe and note for other agents</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/run_antismash_one.sbatch"><code>run_antismash_one.sbatch</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/extract_antismash_subset.py"><code>extract_antismash_subset.py</code></a></td>
+<td>per-genome run and the extractor</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/build_ebc_table.py"><code>build_ebc_table.py</code></a></td>
+<td>region table builder (adds <code>evidence_class</code>)</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/filter_contigs.py"><code>filter_contigs.py</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/analyze_topn.py"><code>analyze_topn.py</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/check_translation.py"><code>check_translation.py</code></a></td>
+<td>the tests of §4</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/summary/"><code>summary/</code></a></td>
+<td>region table v4, timings, variance, contig-filter table, stemphone strain census</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/refs/"><code>refs/mibig_json_4.0.tar.gz</code></a></td>
+<td>the MIBiG 4.0 JSON the builder reads</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/figures/bin/make_figs.py"><code>figures/bin/make_figs.py</code></a></td>
+<td>regenerates the figures and their CSVs: <code>make_figs.py &lt;v5 folder&gt; figures/out</code></td>
+</tr>
+<tr class="even">
+<td><code>Fungi_BFD</code>: <code>modules/BFD/ANTISMASH/main.nf</code>, <code>nextflow/bin/export_antismash_ebc.py</code></td>
+<td>BFD module and v5 export (other sessions)</td>
+</tr>
+<tr class="odd">
+<td>EBC-KT <code>collab/to-ebc/</code></td>
+<td>messages 010 to 015 and <code>ebc-dgf-doagentwork-001</code> to <code>-008</code></td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

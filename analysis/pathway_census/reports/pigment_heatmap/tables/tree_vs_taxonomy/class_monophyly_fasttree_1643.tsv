@@ -1,0 +1,71 @@
+CLASS	tips	mrca_clade_tips	foreign_tips	monophyletic	foreign_phyla	foreign_classes_top3
+Agaricomycetes	318	608	290	0	Basidiomycota:107;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1;(no taxonomy):1	Mucoromycetes:36;Tremellomycetes:36;Chytridiomycetes:35
+Sordariomycetes	279	1456	1177	0	Ascomycota:566;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Dothideomycetes:202;Leotiomycetes:89
+Dothideomycetes	202	1456	1254	0	Ascomycota:643;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Sordariomycetes:279;Leotiomycetes:89
+Lecanoromycetes	164	1643	1479	0	Ascomycota:868;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Sordariomycetes:279;Dothideomycetes:202
+Leotiomycetes	89	91	2	0	Ascomycota:2	nan:2
+Eurotiomycetes	70	1456	1386	0	Ascomycota:775;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Sordariomycetes:279;Dothideomycetes:202
+Pichiomycetes	66	66	0	1		
+	44	1475	1431	0	Ascomycota:852;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Glomeromycota:15;Mortierellomycota:14;Kickxellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):4;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1	Agaricomycetes:318;Sordariomycetes:279;Dothideomycetes:202
+Saccharomycetes	42	108	66	0	Ascomycota:66	Pichiomycetes:66
+Mucoromycetes	36	36	0	1		
+Tremellomycetes	36	36	0	1		
+Chytridiomycetes	35	36	1	0	Chytridiomycota:1	Caulochytriomycetes:1
+Pezizomycetes	31	1166	1135	0	Ascomycota:526;Basidiomycota:425;Mucoromycota:40;Chytridiomycota:36;Microsporidia:30;Glomeromycota:15;Kickxellomycota:15;Mortierellomycota:14;Zoopagomycota:8;Blastocladiomycota:6;Entomophthoromycota:5;Neocallimastigomycota:5;(no taxonomy):2;Aphelidiomycota:2;Monoblepharomycota:2;Calcarisporiellomycota:1;Basidiobolomycota:1;Olpidiomycota:1;Rozellomycota:1	Agaricomycetes:318;Sordariomycetes:276;Leotiomycetes:89
+Dipodascomycetes	22	22	0	1		
+Exobasidiomycetes	16	18	2	0	Basidiomycota:2	Moniliellomycetes:1;Agaricomycetes:1
+Ustilaginomycetes	15	17	2	0	Basidiomycota:2	Agaricomycetes:1;Malasseziomycetes:1
+Glomeromycetes	15	15	0	1		
+Mortierellomycetes	14	14	0	1		
+Microbotryomycetes	12	12	0	1		
+Arthoniomycetes	8	8	0	1		
+Zoopagomycetes	8	8	0	1		
+Kickxellomycetes	7	7	0	1		
+Pucciniomycetes	7	7	0	1		
+Lipomycetes	7	7	0	1		
+Orbiliomycetes	6	6	0	1		
+Geoglossomycetes	6	6	0	1		
+Blastocladiomycetes	5	5	0	1		
+Entomophthoromycetes	5	5	0	1		
+Cystobasidiomycetes	5	5	0	1		
+Neocallimastigomycetes	5	5	0	1		
+Lichinomycetes	5	5	0	1		
+Trigonopsidomycetes	4	4	0	1		
+Harpellomycetes	4	4	0	1		
+Agaricostilbomycetes	4	4	0	1		
+Dimargaritomycetes	3	3	0	1		
+Endogonomycetes	3	3	0	1		
+Candelariomycetes	3	3	0	1		
+Taphrinomycetes	3	3	0	1		
+Coniocybomycetes	2	2	0	1		
+Aphelidea	2	2	0	1		
+Dacrymycetes	2	2	0	1		
+Sareomycetes	1	1	0	1		
+Xylonomycetes	1	1	0	1		
+Umbelopsidomycetes	1	1	0	1		
+Calcarisporiellomycetes	1	1	0	1		
+Neolectomycetes	1	1	0	1		
+Laboulbeniomycetes	1	1	0	1		
+Xylobotryomycetes	1	1	0	1		
+Sporopachydermiomycetes	1	1	0	1		
+Alloascoideomycetes	1	1	0	1		
+Saitoellomycetes	1	1	0	1		
+Pneumocystomycetes	1	1	0	1		
+Novakomycetes	1	1	0	1		
+Schizosaccharomycetes	1	1	0	1		
+Basidiobolomycetes	1	1	0	1		
+Caulochytriomycetes	1	1	0	1		
+Classiculomycetes	1	1	0	1		
+Monoblepharidomycetes	1	1	0	1		
+Olpidiomycetes	1	1	0	1		
+Physodermatomycetes	1	1	0	1		
+Hyaloraphidiomycetes	1	1	0	1		
+Tritirachiomycetes	1	1	0	1		
+Peribolosporomycetes	1	1	0	1		
+Atractiellomycetes	1	1	0	1		
+Mixiomycetes	1	1	0	1		
+Spiculogloeomycetes	1	1	0	1		
+Moniliellomycetes	1	1	0	1		
+Malasseziomycetes	1	1	0	1		
+Geminibasidiomycetes	1	1	0	1		
+Wallemiomycetes	1	1	0	1		

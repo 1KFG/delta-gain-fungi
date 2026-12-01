@@ -1,0 +1,23 @@
+---
+title: "antiSMASH on the BFD genomes: a lite run, what it keeps, what it costs, and how the EBC collaboration used it"
+subtitle: "Validation on 43 genomes, the 24,345-genome v5 snapshot, evidence classes for MIBiG hits"
+date: 2026-11-28
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## What this is, what it is not, and where it stops being reliable
+
+This is a working analysis. It describes how antiSMASH 8.0.4 was run in a reduced ("lite") form on BFD genomes, what was tested to justify that choice, and what the output can and cannot say. **A region called `known` means that its genes resemble a MIBiG 4.0 entry. It does not show that the cluster is intact or that the compound is made.** No compound was confirmed at the bench, and no metabolomics match is claimed here.
+
+The reliable parts are the timing and equality tests (section 4): same regions and same MIBiG tables with and without the expensive flag, on 7 of 7 genomes. They cover Eurotiomycetes, Sordariomycetes, two yeasts, one basidiomycete and one Mucoromycete. They do not cover the 24,345-genome run itself, which other sessions ran. For that run I only counted the merged tables (section 6).
+
+The evidence-class rule (section 5) is my proposal. Its thresholds were not tuned on data.
+:::
+The source of truth is
+[`analysis/bgc_subset/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset)
+in the repository; this page renders `REPORT.md` from that directory, so the two cannot drift.
+
+{{< include ../../analysis/bgc_subset/REPORT.md >}}

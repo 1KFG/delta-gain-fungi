@@ -1,0 +1,1051 @@
+CLASS	PHYLUM	step	module	label	n_genomes	n_with	frac	median_copy_with	max_copy	shown	row_order
+Sordariomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	5981	2744	0.4588	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	5981	3	0.0005	1.0000	1	1	1.0000
+Sordariomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	5981	1	0.0002	1.0000	1	1	1.0000
+Sordariomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	5981	4	0.0007	1.0000	1	1	1.0000
+Sordariomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	5981	5890	0.9848	1.0000	5	1	1.0000
+Sordariomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	5981	1110	0.1856	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	5981	0	0.0000		0	1	1.0000
+Sordariomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	5981	10	0.0017	1.0000	1	1	1.0000
+Sordariomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	5981	2541	0.4248	1.0000	5	1	1.0000
+Sordariomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	5981	2187	0.3657	1.0000	4	1	1.0000
+Sordariomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	5981	2889	0.4830	1.0000	3	1	1.0000
+Sordariomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	5981	2477	0.4141	1.0000	5	1	1.0000
+Sordariomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	5981	5953	0.9953	4.0000	23	1	1.0000
+Eurotiomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	3201	42	0.0131	1.0000	1	1	2.0000
+Eurotiomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	3201	49	0.0153	2.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	3201	2478	0.7741	1.0000	4	1	2.0000
+Eurotiomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	3201	2083	0.6507	1.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	3201	271	0.0847	1.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	3201	2271	0.7095	1.0000	3	1	2.0000
+Eurotiomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	3201	3171	0.9906	2.0000	6	1	2.0000
+Eurotiomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	3201	2153	0.6726	1.0000	4	1	2.0000
+Eurotiomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	3201	0	0.0000		0	1	2.0000
+Eurotiomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	3201	1463	0.4570	1.0000	2	1	2.0000
+Eurotiomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	3201	1624	0.5073	1.0000	3	1	2.0000
+Eurotiomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	3201	0	0.0000		0	1	2.0000
+Eurotiomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	3201	1624	0.5073	1.0000	3	1	2.0000
+Eurotiomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	3201	0	0.0000		0	1	2.0000
+Eurotiomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	3201	2817	0.8800	1.0000	7	1	2.0000
+Dothideomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	2724	2691	0.9879	2.0000	5	1	3.0000
+Dothideomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	2724	5	0.0018	1.0000	1	1	3.0000
+Dothideomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	2724	5	0.0018	1.0000	1	1	3.0000
+Dothideomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2724	5	0.0018	1.0000	1	1	3.0000
+Dothideomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2724	2592	0.9515	1.0000	4	1	3.0000
+Dothideomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	2724	30	0.0110	1.0000	2	1	3.0000
+Dothideomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2724	0	0.0000		0	1	3.0000
+Dothideomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	2724	35	0.0128	1.0000	2	1	3.0000
+Dothideomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2724	2660	0.9765	1.0000	7	1	3.0000
+Dothideomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2724	3	0.0011	1.0000	1	1	3.0000
+Dothideomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2724	2638	0.9684	1.0000	3	1	3.0000
+Dothideomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	2724	5	0.0018	1.0000	1	1	3.0000
+Dothideomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2724	2713	0.9960	3.0000	11	1	3.0000
+Lecanoromycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	478	258	0.5397	1.0000	4	1	4.0000
+Lecanoromycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	478	79	0.1653	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	478	271	0.5669	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	478	76	0.1590	1.0000	5	1	4.0000
+Lecanoromycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	478	133	0.2782	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	478	254	0.5314	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	478	0	0.0000		0	1	4.0000
+Lecanoromycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	478	316	0.6611	1.0000	3	1	4.0000
+Lecanoromycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	478	308	0.6444	1.0000	2	1	4.0000
+Lecanoromycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	478	458	0.9582	3.0000	11	1	4.0000
+Leotiomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	429	310	0.7226	1.0000	3	1	5.0000
+Leotiomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	429	241	0.5618	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	429	386	0.8998	1.0000	4	1	5.0000
+Leotiomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	429	30	0.0699	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	429	4	0.0093	1.0000	1	1	5.0000
+Leotiomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	429	297	0.6923	1.0000	2	1	5.0000
+Leotiomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	429	0	0.0000		0	1	5.0000
+Leotiomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	429	346	0.8065	1.0000	3	1	5.0000
+Leotiomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	429	322	0.7506	1.0000	3	1	5.0000
+Leotiomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	429	393	0.9161	4.0000	13	1	5.0000
+Pezizomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	171	165	0.9649	1.0000	2	1	6.0000
+Pezizomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	171	3	0.0175	1.0000	1	1	6.0000
+Pezizomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	171	0	0.0000		0	1	6.0000
+Pezizomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	171	166	0.9708	4.0000	13	1	6.0000
+Orbiliomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	67	66	0.9851	1.0000	2	1	7.0000
+Orbiliomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	67	0	0.0000		0	1	7.0000
+Orbiliomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	67	67	1.0000	12.0000	28	1	7.0000
+Pichiomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2929	2816	0.9614	1.0000	3	1	8.0000
+Pichiomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	2929	0	0.0000		0	1	8.0000
+Pichiomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2929	2	0.0007	1.5000	2	1	8.0000
+Saccharomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2560	286	0.1117	1.0000	2	1	9.0000
+Saccharomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	2560	0	0.0000		0	1	9.0000
+Saccharomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2560	0	0.0000		0	1	9.0000
+Dipodascomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	393	2	0.0051	7.5000	8	1	10.0000
+Dipodascomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	393	365	0.9288	1.0000	2	1	10.0000
+Dipodascomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	393	0	0.0000		0	1	10.0000
+Dipodascomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	393	0	0.0000		0	1	10.0000
+Lipomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	59	56	0.9492	2.0000	2	1	11.0000
+Lipomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	59	0	0.0000		0	1	11.0000
+Lipomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	59	0	0.0000		0	1	11.0000
+Schizosaccharomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	67	0	0.0000		0	1	12.0000
+Schizosaccharomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	67	0	0.0000		0	1	12.0000
+Agaricomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1844	1	0.0005	1.0000	1	1	13.0000
+Agaricomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1844	1	0.0005	1.0000	1	1	13.0000
+Agaricomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1844	0	0.0000		0	1	13.0000
+Agaricomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1844	1454	0.7885	3.0000	23	1	13.0000
+Tremellomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	556	10	0.0180	1.0000	1	1	14.0000
+Tremellomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	556	215	0.3867	2.0000	4	1	14.0000
+Tremellomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	556	0	0.0000		0	1	14.0000
+Tremellomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	556	6	0.0108	1.0000	2	1	14.0000
+Microbotryomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	318	1	0.0031	1.0000	1	1	15.0000
+Microbotryomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	318	0	0.0000		0	1	15.0000
+Microbotryomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	318	1	0.0031	1.0000	1	1	15.0000
+Pucciniomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	116	2	0.0172	1.0000	1	1	16.0000
+Pucciniomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	116	0	0.0000		0	1	16.0000
+Pucciniomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	116	1	0.0086	1.0000	1	1	16.0000
+Cystobasidiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	29	0	0.0000		0	1	17.0000
+Cystobasidiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	29	15	0.5172	1.0000	2	1	17.0000
+Ustilaginomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	133	8	0.0602	1.0000	1	1	18.0000
+Ustilaginomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	133	0	0.0000		0	1	18.0000
+Ustilaginomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	133	0	0.0000		0	1	18.0000
+Exobasidiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	91	0	0.0000		0	1	19.0000
+Exobasidiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	91	10	0.1099	1.0000	1	1	19.0000
+Malasseziomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	82	0	0.0000		0	1	20.0000
+Malasseziomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	82	0	0.0000		0	1	20.0000
+Wallemiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	51	0	0.0000		0	1	21.0000
+Wallemiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	51	0	0.0000		0	1	21.0000
+Mucoromycetes	Mucoromycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	ayg1	DHN: chain shortening	family_present	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	heptaketide_pks	DHN: polyketide synthase	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	hexaketide_pks	DHN: polyketide synthase	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	273	261	0.9560	1.0000	2	1	22.0000
+Mucoromycetes	Mucoromycota	laccase_abr2	DHN: polymerisation oxidases	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	laccase_diphenol	L-DOPA: phenol oxidase	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	mco_abr1	DHN: polymerisation oxidases	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	t3hn_reductase	DHN: reduction and dehydration core	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	thn_synthase	DHN: polyketide synthase	target	273	0	0.0000		0	1	22.0000
+Mucoromycetes	Mucoromycota	tyrosinase	L-DOPA: phenol oxidase	family_present	273	0	0.0000		0	1	22.0000
+Kickxellomycetes	Kickxellomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	ayg1	DHN: chain shortening	family_present	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	heptaketide_pks	DHN: polyketide synthase	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	hexaketide_pks	DHN: polyketide synthase	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	158	119	0.7532	1.0000	2	1	23.0000
+Kickxellomycetes	Kickxellomycota	laccase_abr2	DHN: polymerisation oxidases	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	mco_abr1	DHN: polymerisation oxidases	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	t3hn_reductase	DHN: reduction and dehydration core	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	thn_synthase	DHN: polyketide synthase	target	158	0	0.0000		0	1	23.0000
+Kickxellomycetes	Kickxellomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	158	0	0.0000		0	1	23.0000
+Mortierellomycetes	Mortierellomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	ayg1	DHN: chain shortening	family_present	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	heptaketide_pks	DHN: polyketide synthase	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	hexaketide_pks	DHN: polyketide synthase	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	100	95	0.9500	1.0000	2	1	24.0000
+Mortierellomycetes	Mortierellomycota	laccase_abr2	DHN: polymerisation oxidases	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	mco_abr1	DHN: polymerisation oxidases	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	t3hn_reductase	DHN: reduction and dehydration core	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	thn_synthase	DHN: polyketide synthase	target	100	0	0.0000		0	1	24.0000
+Mortierellomycetes	Mortierellomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	100	23	0.2300	1.0000	3	1	24.0000
+Chytridiomycetes	Chytridiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	ayg1	DHN: chain shortening	family_present	82	1	0.0122	1.0000	1	1	25.0000
+Chytridiomycetes	Chytridiomycota	heptaketide_pks	DHN: polyketide synthase	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	hexaketide_pks	DHN: polyketide synthase	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	82	76	0.9268	1.0000	5	1	25.0000
+Chytridiomycetes	Chytridiomycota	laccase_abr2	DHN: polymerisation oxidases	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	mco_abr1	DHN: polymerisation oxidases	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	thn_synthase	DHN: polyketide synthase	target	82	0	0.0000		0	1	25.0000
+Chytridiomycetes	Chytridiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	82	22	0.2683	2.0000	8	1	25.0000
+Glomeromycetes	Glomeromycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	ayg1	DHN: chain shortening	family_present	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	heptaketide_pks	DHN: polyketide synthase	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	hexaketide_pks	DHN: polyketide synthase	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	59	49	0.8305	1.0000	2	1	26.0000
+Glomeromycetes	Glomeromycota	laccase_abr2	DHN: polymerisation oxidases	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	laccase_diphenol	L-DOPA: phenol oxidase	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	mco_abr1	DHN: polymerisation oxidases	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	t3hn_reductase	DHN: reduction and dehydration core	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	thn_synthase	DHN: polyketide synthase	target	59	0	0.0000		0	1	26.0000
+Glomeromycetes	Glomeromycota	tyrosinase	L-DOPA: phenol oxidase	family_present	59	24	0.4068	2.0000	15	1	26.0000
+Neocallimastigomycetes	Neocallimastigomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	ayg1	DHN: chain shortening	family_present	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	heptaketide_pks	DHN: polyketide synthase	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	hexaketide_pks	DHN: polyketide synthase	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	laccase_abr2	DHN: polymerisation oxidases	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	mco_abr1	DHN: polymerisation oxidases	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	t3hn_reductase	DHN: reduction and dehydration core	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	thn_synthase	DHN: polyketide synthase	target	25	0	0.0000		0	1	27.0000
+Neocallimastigomycetes	Neocallimastigomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	25	0	0.0000		0	1	27.0000
+(no label)	Microsporidia	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	asp_melanin_tyrosinase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	aspulvinone_e_synthase	L-DOPA: Asp-melanin	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	ayg1	DHN: chain shortening	family_present	177	11	0.0621	1.0000	3	0	
+Agaricostilbomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	ayg1	DHN: chain shortening	family_present	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	13	11	0.8462	1.0000	2	0	
+Atractiellomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	ayg1	DHN: chain shortening	family_present	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	ayg1	DHN: chain shortening	family_present	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	4	1	0.2500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	ayg1	DHN: chain shortening	family_present	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	ayg1	DHN: chain shortening	family_present	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	ayg1	DHN: chain shortening	family_present	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	12	12	1.0000	1.0000	2	0	
+Harpellomycetes	Kickxellomycota	ayg1	DHN: chain shortening	family_present	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	10	4	0.4000	1.5000	2	0	
+Mixiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	ayg1	DHN: chain shortening	family_present	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	ayg1	DHN: chain shortening	family_present	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	ayg1	DHN: chain shortening	family_present	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	ayg1	DHN: chain shortening	family_present	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	ayg1	DHN: chain shortening	family_present	11	0	0.0000		0	0	
+(no label)	Microsporidia	heptaketide_pks	DHN: polyketide synthase	target	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	heptaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	heptaketide_pks	DHN: polyketide synthase	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	heptaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	heptaketide_pks	DHN: polyketide synthase	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	heptaketide_pks	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	heptaketide_pks	DHN: polyketide synthase	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	heptaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	heptaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	heptaketide_pks	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	heptaketide_pks	DHN: polyketide synthase	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	heptaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	heptaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	hexaketide_pks	DHN: polyketide synthase	target	177	2	0.0113	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	hexaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	hexaketide_pks	DHN: polyketide synthase	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	hexaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	hexaketide_pks	DHN: polyketide synthase	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	hexaketide_pks	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	hexaketide_pks	DHN: polyketide synthase	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	hexaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	10	1	0.1000	1.0000	1	0	
+Mixiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	hexaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	hexaketide_pks	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	hexaketide_pks	DHN: polyketide synthase	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	hexaketide_pks	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	hexaketide_pks	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	hmga	L-DOPA: tyrosine degradation (family present)	family_present	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	hmga	L-DOPA: tyrosine degradation (family present)	family_present	11	0	0.0000		0	0	
+(no label)	Microsporidia	hppd	L-DOPA: tyrosine degradation (family present)	family_present	177	25	0.1412	1.0000	3	0	
+Agaricostilbomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2	2	1.0000	1.0000	1	0	
+Arthoniomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	13	2	0.1538	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	18	16	0.8889	2.5000	4	0	
+Blastocladiomycetes	Blastocladiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	11	10	0.9091	1.0000	2	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	2.0000	2	0	
+Candelariomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	1.0000	1	0	
+Classiculomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	7	6	0.8571	1.0000	2	0	
+Endogonomycetes	Mucoromycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	5	2	0.4000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	9	8	0.8889	1.5000	4	0	
+Geminibasidiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	1.0000	1	0	
+Geoglossomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	12	12	1.0000	1.0000	2	0	
+Harpellomycetes	Kickxellomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	11	10	0.9091	1.0000	2	0	
+Hyaloraphidiomycetes	Monoblepharomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2	1	0.5000	1.0000	1	0	
+Moniliellomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2	2	1.0000	1.5000	2	0	
+Neolectomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	3	3	1.0000	1.0000	2	0	
+Pneumocystomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	4	4	1.0000	1.0000	1	0	
+Taphrinomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	16	12	0.7500	1.0000	1	0	
+Tritirachiomycetes	Basidiomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	14	14	1.0000	1.0000	1	0	
+Xylobotryomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	hppd	L-DOPA: tyrosine degradation (family present)	family_present	11	9	0.8182	1.0000	4	0	
+(no label)	Microsporidia	laccase_abr2	DHN: polymerisation oxidases	target	177	2	0.0113	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	13	2	0.1538	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	laccase_abr2	DHN: polymerisation oxidases	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	laccase_abr2	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	2	1	0.5000	1.0000	1	0	
+Dacrymycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	laccase_abr2	DHN: polymerisation oxidases	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	laccase_abr2	DHN: polymerisation oxidases	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	laccase_abr2	DHN: polymerisation oxidases	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	laccase_abr2	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	10	3	0.3000	1.0000	2	0	
+Mixiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	laccase_abr2	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	laccase_abr2	DHN: polymerisation oxidases	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	laccase_abr2	DHN: polymerisation oxidases	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	laccase_abr2	DHN: polymerisation oxidases	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	laccase_abr2	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	laccase_diphenol	L-DOPA: phenol oxidase	target	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	laccase_diphenol	L-DOPA: phenol oxidase	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	laccase_diphenol	L-DOPA: phenol oxidase	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	laccase_diphenol	L-DOPA: phenol oxidase	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	laccase_diphenol	L-DOPA: phenol oxidase	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	mco_abr1	DHN: polymerisation oxidases	target	177	0	0.0000		0	0	
+Agaricostilbomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	mco_abr1	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	mco_abr1	DHN: polymerisation oxidases	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	mco_abr1	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	4	1	0.2500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	mco_abr1	DHN: polymerisation oxidases	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	mco_abr1	DHN: polymerisation oxidases	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	mco_abr1	DHN: polymerisation oxidases	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	mco_abr1	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	mco_abr1	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	mco_abr1	DHN: polymerisation oxidases	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	mco_abr1	DHN: polymerisation oxidases	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	mco_abr1	DHN: polymerisation oxidases	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	mco_abr1	DHN: polymerisation oxidases	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	scytalone_dehydratase	DHN: reduction and dehydration core	target	177	12	0.0678	1.0000	2	0	
+Agaricostilbomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	13	10	0.7692	1.0000	2	0	
+Atractiellomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	12	7	0.5833	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	scytalone_dehydratase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	t3hn_reductase	DHN: reduction and dehydration core	target	177	5	0.0282	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	13	4	0.3077	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	t3hn_reductase	DHN: reduction and dehydration core	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Caulochytriomycetes	Chytridiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	t3hn_reductase	DHN: reduction and dehydration core	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	t3hn_reductase	DHN: reduction and dehydration core	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	t3hn_reductase	DHN: reduction and dehydration core	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	12	0	0.0000		0	0	
+Harpellomycetes	Kickxellomycota	t3hn_reductase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	t3hn_reductase	DHN: reduction and dehydration core	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	t3hn_reductase	DHN: reduction and dehydration core	target	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	t3hn_reductase	DHN: reduction and dehydration core	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	t4hn_reductase	DHN: reduction and dehydration core	family_present	177	12	0.0678	1.0000	2	0	
+Agaricostilbomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	13	12	0.9231	1.0000	1	0	
+Atractiellomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	4	1	0.2500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	12	11	0.9167	1.0000	2	0	
+Harpellomycetes	Kickxellomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	1	1.0000	1.0000	1	0	
+Xylonomycetes	Ascomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	t4hn_reductase	DHN: reduction and dehydration core	family_present	11	0	0.0000		0	0	
+(no label)	Microsporidia	thn_synthase	DHN: polyketide synthase	target	177	9	0.0508	1.0000	1	0	
+Agaricostilbomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	thn_synthase	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	13	0	0.0000		0	0	
+Atractiellomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	thn_synthase	DHN: polyketide synthase	target	18	0	0.0000		0	0	
+Blastocladiomycetes	Blastocladiomycota	thn_synthase	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	4	1	0.2500	1.0000	1	0	
+Caulochytriomycetes	Chytridiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Dacrymycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Dimargaritomycetes	Kickxellomycota	thn_synthase	DHN: polyketide synthase	target	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	thn_synthase	DHN: polyketide synthase	target	5	0	0.0000		0	0	
+Entomophthoromycetes	Entomophthoromycota	thn_synthase	DHN: polyketide synthase	target	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	12	1	0.0833	1.0000	1	0	
+Harpellomycetes	Kickxellomycota	thn_synthase	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Lichinomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	10	0	0.0000		0	0	
+Mixiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	thn_synthase	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Novakomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	thn_synthase	DHN: polyketide synthase	target	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Spiculogloeomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	thn_synthase	DHN: polyketide synthase	target	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	0	0.0000		0	0	
+Xylonomycetes	Ascomycota	thn_synthase	DHN: polyketide synthase	target	1	1	1.0000	1.0000	1	0	
+Zoopagomycetes	Zoopagomycota	thn_synthase	DHN: polyketide synthase	target	11	0	0.0000		0	0	
+(no label)	Microsporidia	tyrosinase	L-DOPA: phenol oxidase	family_present	177	30	0.1695	3.0000	10	0	
+Agaricostilbomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	5	0	0.0000		0	0	
+Alloascoideomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	3	0	0.0000		0	0	
+Aphelidea	Aphelidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2	0	0.0000		0	0	
+Arthoniomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	13	13	1.0000	3.0000	8	0	
+Atractiellomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Basidiobolomycetes	Basidiobolomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	18	12	0.6667	1.0000	2	0	
+Blastocladiomycetes	Blastocladiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	11	0	0.0000		0	0	
+Calcarisporiellomycetes	Calcarisporiellomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Candelariomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	4	4	1.0000	3.5000	5	0	
+Caulochytriomycetes	Chytridiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Classiculomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Coniocybomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2	2	1.0000	3.0000	3	0	
+Dacrymycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	4	4	1.0000	1.0000	1	0	
+Dimargaritomycetes	Kickxellomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	7	0	0.0000		0	0	
+Endogonomycetes	Mucoromycota	tyrosinase	L-DOPA: phenol oxidase	family_present	5	1	0.2000	1.0000	1	0	
+Entomophthoromycetes	Entomophthoromycota	tyrosinase	L-DOPA: phenol oxidase	family_present	9	0	0.0000		0	0	
+Geminibasidiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Geoglossomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	12	12	1.0000	5.0000	11	0	
+Harpellomycetes	Kickxellomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	11	0	0.0000		0	0	
+Hyaloraphidiomycetes	Monoblepharomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Laboulbeniomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	1	1.0000	1.0000	1	0	
+Lichinomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	10	10	1.0000	2.5000	5	0	
+Mixiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2	0	0.0000		0	0	
+Moniliellomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Monoblepharidomycetes	Monoblepharomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2	0	0.0000		0	0	
+Neolectomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	1	1.0000	2.0000	2	0	
+Novakomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Olpidiomycetes	Olpidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Peribolosporomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	4	0	0.0000		0	0	
+Physodermatomycetes	Blastocladiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	3	0	0.0000		0	0	
+Pneumocystomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	11	0	0.0000		0	0	
+Saitoellomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	2	0	0.0000		0	0	
+Sareomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	1	1.0000	1.0000	1	0	
+Spiculogloeomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Sporopachydermiomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	4	0	0.0000		0	0	
+Taphrinomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	22	0	0.0000		0	0	
+Trigonopsidomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	16	0	0.0000		0	0	
+Tritirachiomycetes	Basidiomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Umbelopsidomycetes	Mucoromycota	tyrosinase	L-DOPA: phenol oxidase	family_present	14	0	0.0000		0	0	
+Xylobotryomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	1	1.0000	2.0000	2	0	
+Xylonomycetes	Ascomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	1	0	0.0000		0	0	
+Zoopagomycetes	Zoopagomycota	tyrosinase	L-DOPA: phenol oxidase	family_present	11	2	0.1818	1.5000	2	0	
