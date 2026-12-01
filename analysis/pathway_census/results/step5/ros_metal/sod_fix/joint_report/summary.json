@@ -1,0 +1,15 @@
+{
+ "steps": [
+  "ccs1",
+  "sod_cu_only",
+  "sod_cuzn"
+ ],
+ "steps_with_clade": [
+  "ccs1",
+  "sod_cu_only",
+  "sod_cuzn"
+ ],
+ "proteins_target_for_more_than_one_step": 0,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

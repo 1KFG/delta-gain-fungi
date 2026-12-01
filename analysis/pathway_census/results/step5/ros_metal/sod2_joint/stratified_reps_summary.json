@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "sod_cu_only": 638,
+  "ccs1": 154,
+  "sod_cuzn_extra": 22,
+  "sod_cuzn": 3
+ },
+ "allocation": {
+  "sod_cuzn": 3,
+  "sod_cuzn_extra": 22,
+  "ccs1": 137,
+  "sod_cu_only": 137
+ },
+ "max_reps": 300,
+ "selected_ccs1": 137,
+ "selected_sod_cu_only": 137,
+ "selected_sod_cuzn": 3,
+ "selected_sod_cuzn_extra": 22,
+ "representatives_total": 817,
+ "representatives_selected": 299,
+ "clusters": 817,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -1,0 +1,39 @@
+
+Determining smart-gap threshold...
+
+-------------
+| Arguments |
+-------------
+Input file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps2_joint/ref_set.aln.faa (format: fasta)
+Output file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps2_joint/ref_set.trim.afa (format: fasta)
+Gaps threshold: 0.9875
+Trimming mode: smart-gap
+Create complementary output: False
+Create log file: False
+
+
+------------------------
+| Processing Alignment |
+------------------------
+
+  0%|          | 0/851 [00:00<?, ?it/s] 24%|██▎       | 202/851 [00:00<00:00, 2016.94it/s] 47%|████▋     | 404/851 [00:00<00:00, 1994.09it/s] 71%|███████   | 605/851 [00:00<00:00, 2000.61it/s] 95%|█████████▍| 806/851 [00:00<00:00, 2004.26it/s]100%|██████████| 851/851 [00:00<00:00, 2001.38it/s]
+
+
+------------------------
+| Writing output files |
+------------------------
+trimmed alignment: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps2_joint/ref_set.trim.afa
+complement file: False
+log file: False
+
+
+---------------------
+| Output Statistics |
+---------------------
+Number of sites kept: 654
+Number of sites trimmed: 197
+
+Percentage of alignment trimmed: 23.149%
+
+Execution time: 1.088s
+

@@ -1,0 +1,106 @@
+go_id	name	aspect	obsolete	n_reviewed_fungal_uniprot	query	retrieved_on
+GO:0019290	siderophore biosynthetic process	biological_process	false	43	(go:0019290) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0019539	hydroxymate-containing siderophore biosynthetic process	biological_process	false	23	(go:0019539) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0019540	catechol-containing siderophore biosynthetic process	biological_process	false	0	(go:0019540) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0031169	ferrichrome biosynthetic process	biological_process	false	23	(go:0031169) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0031172	ornithine N5-monooxygenase activity	molecular_function	false	13	(go:0031172) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015891	siderophore transport	biological_process	false	9	(go:0015891) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0044718	siderophore transmembrane transport	biological_process	false	0	(go:0044718) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015343	siderophore-iron transmembrane transporter activity	molecular_function	false	12	(go:0015343) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015344	siderophore uptake transmembrane transporter activity	molecular_function	false	1	(go:0015344) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0033214	siderophore-iron import into cell	biological_process	false	24	(go:0033214) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0033215	reductive iron assimilation	biological_process	false	32	(go:0033215) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0000293	ferric-chelate reductase activity	molecular_function	false	34	(go:0000293) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0052851	ferric-chelate reductase (NADPH) activity	molecular_function	false	12	(go:0052851) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0004322	ferroxidase activity	molecular_function	false	18	(go:0004322) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0033573	high-affinity iron permease complex	cellular_component	false	19	(go:0033573) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015092	high-affinity ferric iron transmembrane transporter activity	molecular_function	false	0	(go:0015092) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0061840	high-affinity ferrous iron transmembrane transporter activity	molecular_function	false	3	(go:0061840) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0005381	iron ion transmembrane transporter activity	molecular_function	false	17	(go:0005381) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006826	iron ion transport	biological_process	false	137	(go:0006826) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006879	intracellular iron ion homeostasis	biological_process	false	224	(go:0006879) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0140315	iron ion sequestering activity	molecular_function	false	0	(go:0140315) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1990461	detoxification of iron ion	biological_process	false	1	(go:1990461) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0008199	ferric iron binding	molecular_function	false	11	(go:0008199) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046938	phytochelatin biosynthetic process	biological_process	false	6	(go:0046938) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0016756	glutathione gamma-glutamylcysteinyltransferase activity	molecular_function	false	1	(go:0016756) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071995	phytochelatin import into vacuole	biological_process	false	3	(go:0071995) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0055070	copper ion homeostasis	biological_process	false	41	(go:0055070) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006878	intracellular copper ion homeostasis	biological_process	false	37	(go:0006878) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015677	copper ion import	biological_process	false	23	(go:0015677) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006825	copper ion transport	biological_process	false	46	(go:0006825) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0016531	copper chaperone activity	molecular_function	false	18	(go:0016531) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0016532	superoxide dismutase copper chaperone activity	molecular_function	false	6	(go:0016532) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010273	detoxification of copper ion	biological_process	false	5	(go:0010273) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1990880	cellular detoxification of copper ion	biological_process	false	1	(go:1990880) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006882	intracellular zinc ion homeostasis	biological_process	false	38	(go:0006882) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0005385	zinc ion transmembrane transporter activity	molecular_function	false	15	(go:0005385) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0000006	high-affinity zinc transmembrane transporter activity	molecular_function	false	2	(go:0000006) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0000007	low-affinity zinc ion transmembrane transporter activity	molecular_function	false	1	(go:0000007) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0022883	zinc efflux transmembrane transporter activity	molecular_function	false	0	(go:0022883) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0140486	zinc ion sequestering activity	molecular_function	false	1	(go:0140486) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0140487	metal ion sequestering activity	molecular_function	false	1	(go:0140487) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0030026	intracellular manganese ion homeostasis	biological_process	false	15	(go:0030026) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046686	response to cadmium ion	biological_process	false	51	(go:0046686) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1990170	stress response to cadmium ion	biological_process	false	8	(go:1990170) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071276	cellular response to cadmium ion	biological_process	false	34	(go:0071276) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015691	cadmium ion transport	biological_process	false	6	(go:0015691) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046870	cadmium ion binding	molecular_function	false	3	(go:0046870) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071585	detoxification of cadmium ion	biological_process	false	8	(go:0071585) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0098849	cellular detoxification of cadmium ion	biological_process	false	6	(go:0098849) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0070574	cadmium ion transmembrane transport	biological_process	false	5	(go:0070574) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015086	cadmium ion transmembrane transporter activity	molecular_function	false	4	(go:0015086) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046685	response to arsenic-containing substance	biological_process	false	22	(go:0046685) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071243	cellular response to arsenic-containing substance	biological_process	false	6	(go:0071243) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071722	detoxification of arsenic-containing substance	biological_process	false	0	(go:0071722) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015700	arsenite transport	biological_process	false	5	(go:0015700) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0008490	arsenite secondary active transmembrane transporter activity	molecular_function	false	0	(go:0008490) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015105	arsenite transmembrane transporter activity	molecular_function	false	1	(go:0015105) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0030791	arsenite methyltransferase activity	molecular_function	false	0	(go:0030791) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0030611	arsenate reductase activity	molecular_function	false	1	(go:0030611) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0008794	arsenate reductase (glutaredoxin) activity	molecular_function	false	0	(go:0008794) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1903840	response to arsenite(3-)	biological_process	false	0	(go:1903840) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046689	response to mercury ion	biological_process	false	0	(go:0046689) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071288	cellular response to mercury ion	biological_process	false	0	(go:0071288) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015694	mercury ion transport	biological_process	false	0	(go:0015694) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0050787	detoxification of mercury ion	biological_process	false	0	(go:0050787) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010288	response to lead ion	biological_process	false	0	(go:0010288) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071284	cellular response to lead ion	biological_process	false	0	(go:0071284) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015692	lead ion transport	biological_process	false	0	(go:0015692) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015094	lead ion transmembrane transporter activity	molecular_function	false	0	(go:0015094) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010045	response to nickel cation	biological_process	false	0	(go:0010045) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071289	cellular response to nickel ion	biological_process	false	0	(go:0071289) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015675	nickel cation transport	biological_process	false	2	(go:0015675) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0035444	nickel cation transmembrane transport	biological_process	false	2	(go:0035444) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015099	nickel cation transmembrane transporter activity	molecular_function	false	2	(go:0015099) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0016151	nickel cation binding	molecular_function	false	29	(go:0016151) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0035785	intracellular nickel ion homeostasis	biological_process	false	0	(go:0035785) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006824	cobalt ion transport	biological_process	false	2	(go:0006824) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006877	intracellular cobalt ion homeostasis	biological_process	false	1	(go:0006877) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010299	detoxification of cobalt ion	biological_process	false	0	(go:0010299) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0032025	response to cobalt ion	biological_process	false	1	(go:0032025) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006828	manganese ion transport	biological_process	false	18	(go:0006828) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071421	manganese ion transmembrane transport	biological_process	false	17	(go:0071421) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0055071	manganese ion homeostasis	biological_process	false	15	(go:0055071) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046687	response to chromate	biological_process	false	0	(go:0046687) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071247	cellular response to chromate	biological_process	false	0	(go:0071247) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015703	chromate transport	biological_process	false	0	(go:0015703) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015109	chromate transmembrane transporter activity	molecular_function	false	0	(go:0015109) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010272	response to silver ion	biological_process	false	2	(go:0010272) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071292	cellular response to silver ion	biological_process	false	2	(go:0071292) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0015673	silver ion transport	biological_process	false	0	(go:0015673) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0030001	metal ion transport	biological_process	false	308	(go:0030001) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0000041	transition metal ion transport	biological_process	false	203	(go:0000041) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071248	cellular response to metal ion	biological_process	false	72	(go:0071248) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010038	response to metal ion	biological_process	false	140	(go:0010038) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0097501	stress response to metal ion	biological_process	false	13	(go:0097501) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0016530	metallochaperone activity	molecular_function	false	83	(go:0016530) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0046688	response to copper ion	biological_process	false	23	(go:0046688) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1990169	stress response to copper ion	biological_process	false	6	(go:1990169) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071280	cellular response to copper ion	biological_process	false	15	(go:0071280) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0010043	response to zinc ion	biological_process	false	3	(go:0010043) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:1990359	stress response to zinc ion	biological_process	false	2	(go:1990359) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0071294	cellular response to zinc ion	biological_process	false	1	(go:0071294) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0034224	cellular response to zinc ion starvation	biological_process	false	5	(go:0034224) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0035874	cellular response to copper ion starvation	biological_process	false	0	(go:0035874) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26
+GO:0006799	polyphosphate biosynthetic process	biological_process	false	8	(go:0006799) AND (taxonomy_id:4751) AND (reviewed:true)	2026-11-26

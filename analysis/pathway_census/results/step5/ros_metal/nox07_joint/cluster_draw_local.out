@@ -1,0 +1,7 @@
+248282
+15800
+{"clusters": 15791, "representatives_total": 15791, "representatives_selected": 291, "phyla": 15, "capped": true}
+{"clusters": 4, "representatives_total": 4, "representatives_selected": 4, "phyla": 1, "capped": false}
+{"clusters": 5, "representatives_total": 5, "representatives_selected": 5, "phyla": 1, "capped": false}
+{"clusters": 15800, "representatives_total": 15800, "representatives_selected": 15800, "phyla": 15, "capped": false}
+{"clusters_by_step": {"ferric_reductase": 15791, "nox_b": 5, "nox_a": 4}, "allocation": {"nox_a": 4, "nox_b": 5, "ferric_reductase": 291}, "max_reps": 300, "selected_ferric_reductase": 291, "selected_nox_a": 4, "selected_nox_b": 5, "representatives_total": 15800, "representatives_selected": 300, "clusters": 15800, "capped": true, "rule": "step-stratified water-filling, phylum-stratified inside"}

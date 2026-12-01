@@ -1,0 +1,36 @@
+-------------
+| Arguments |
+-------------
+Input file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nox2_joint/ref_set.aln.faa (format: fasta)
+Output file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nox2_joint/ref_set.trim.afa (format: fasta)
+Gaps threshold: 0.9
+Trimming mode: gappy
+Create complementary output: False
+Create log file: False
+
+
+------------------------
+| Processing Alignment |
+------------------------
+
+  0%|          | 0/2705 [00:00<?, ?it/s]  4%|▎         | 101/2705 [00:00<00:02, 1004.08it/s]  7%|▋         | 202/2705 [00:00<00:02, 1000.88it/s] 11%|█         | 303/2705 [00:00<00:02, 1001.38it/s] 15%|█▍        | 404/2705 [00:00<00:02, 1001.97it/s] 19%|█▊        | 505/2705 [00:00<00:02, 998.44it/s]  22%|██▏       | 605/2705 [00:00<00:02, 996.58it/s] 26%|██▌       | 705/2705 [00:00<00:02, 995.60it/s] 30%|██▉       | 805/2705 [00:00<00:01, 995.44it/s] 33%|███▎      | 905/2705 [00:00<00:01, 993.64it/s] 37%|███▋      | 1005/2705 [00:01<00:01, 993.45it/s] 41%|████      | 1105/2705 [00:01<00:01, 993.77it/s] 45%|████▍     | 1205/2705 [00:01<00:01, 993.31it/s] 48%|████▊     | 1305/2705 [00:01<00:01, 994.17it/s] 52%|█████▏    | 1405/2705 [00:01<00:01, 995.33it/s] 56%|█████▌    | 1505/2705 [00:01<00:01, 994.21it/s] 59%|█████▉    | 1605/2705 [00:01<00:01, 989.68it/s] 63%|██████▎   | 1705/2705 [00:01<00:01, 991.49it/s] 67%|██████▋   | 1806/2705 [00:01<00:00, 995.33it/s] 70%|███████   | 1907/2705 [00:01<00:00, 998.23it/s] 74%|███████▍  | 2007/2705 [00:02<00:00, 997.30it/s] 78%|███████▊  | 2107/2705 [00:02<00:00, 997.11it/s] 82%|████████▏ | 2207/2705 [00:02<00:00, 995.38it/s] 85%|████████▌ | 2307/2705 [00:02<00:00, 992.43it/s] 89%|████████▉ | 2407/2705 [00:02<00:00, 993.14it/s] 93%|█████████▎| 2507/2705 [00:02<00:00, 994.56it/s] 96%|█████████▋| 2607/2705 [00:02<00:00, 995.57it/s]100%|██████████| 2705/2705 [00:02<00:00, 995.29it/s]
+
+
+------------------------
+| Writing output files |
+------------------------
+trimmed alignment: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nox2_joint/ref_set.trim.afa
+complement file: False
+log file: False
+
+
+---------------------
+| Output Statistics |
+---------------------
+Number of sites kept: 956
+Number of sites trimmed: 1749
+
+Percentage of alignment trimmed: 64.658%
+
+Execution time: 3.896s
+

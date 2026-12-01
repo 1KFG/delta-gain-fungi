@@ -1,0 +1,141 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+B0BES1	nox_a	1	G2X9I0	reference	0.3148			
+B0BES1	nox_a	2	Q7RW00	reference	0.3423			
+B0BES1	nox_a	3	Q8J0N4	reference	0.4101			
+B0BES1	nox_a	4	F5BE82F7_012783-T1	representative	1.1770	Allomyces	Blastocladiomycetes	8
+B0BES1	nox_a	5	FAB251FE_004076-T1	representative	1.3239	Actinomortierella	Mortierellomycetes	93
+B0BES1	nox_a	6	FAFA5985_005403-T1	representative	1.3474	Calcarisporiella	Calcarisporiellomycetes	1
+B0BES1	nox_a	7	F8WSD7	reference	1.8339			
+B0BES1	nox_a	8	P04839	decoy	1.8661			
+B0BES1	nox_a	9	FE27A8BE_004262-T1	representative	1.8817	Capillidium	Entomophthoromycetes	2
+B0BES1	nox_a	10	FE5CE77A_003576-T1	representative	1.8841	Cadophora	Leotiomycetes	9466
+F8WSD7	nox_b	1	FE5CE77A_003576-T1	representative	0.2563	Cadophora	Leotiomycetes	9466
+F8WSD7	nox_b	2	G2XIE8	reference	0.3148			
+F8WSD7	nox_b	3	V5IKM9	reference	0.3372			
+F8WSD7	nox_b	4	FE27A8BE_004262-T1	representative	1.0518	Capillidium	Entomophthoromycetes	2
+F8WSD7	nox_b	5	P04839	decoy	1.3337			
+F8WSD7	nox_b	6	FAB251FE_004076-T1	representative	1.5095	Actinomortierella	Mortierellomycetes	93
+F8WSD7	nox_b	7	FAFA5985_005403-T1	representative	1.7248	Calcarisporiella	Calcarisporiellomycetes	1
+F8WSD7	nox_b	8	Q8J0N4	reference	1.7280			
+F8WSD7	nox_b	9	F18CA942_007072-T1	representative	1.7587	Mycoemilia	Kickxellomycetes	1
+F8WSD7	nox_b	10	F5BE82F7_012783-T1	representative	1.8063	Allomyces	Blastocladiomycetes	8
+G2X8Y4	ferric_reductase	1	F92BBB3D_000200-T1	representative	0.5532	Icmadophila	Lecanoromycetes	1
+G2X8Y4	ferric_reductase	2	F636306B_011404-T1	representative	1.0784	Fissurina	Lecanoromycetes	1
+G2X8Y4	ferric_reductase	3	F609FC82_015059-T1	representative	1.1050	Fusarium	Sordariomycetes	2
+G2X8Y4	ferric_reductase	4	FA9E2146_003967-T1	representative	1.3184	Ascosphaera	Eurotiomycetes	1
+G2X8Y4	ferric_reductase	5	F3AF85A9_005419-T1	representative	1.3218	Epichloe	Sordariomycetes	2
+G2X8Y4	ferric_reductase	6	F085996A_000976-T1	representative	2.2528	Verpa	Pezizomycetes	3
+G2X8Y4	ferric_reductase	7	F0B94504_009871-T1	representative	2.2759	Calycina	Leotiomycetes	1
+G2X8Y4	ferric_reductase	8	F3FF0E79_005821-T1	representative	2.3447	Elasticomyces	Dothideomycetes	2
+G2X8Y4	ferric_reductase	9	FDC0B4DB_010214-T1	representative	2.4013	Pseudopithomyces	Dothideomycetes	92
+G2X8Y4	ferric_reductase	10	FBD2A023_010820-T1	representative	2.4684	Epibryon	Eurotiomycetes	1
+G2X9I0	nox_a	1	Q7RW00	reference	0.2119			
+G2X9I0	nox_a	2	B0BES1	reference	0.3148			
+G2X9I0	nox_a	3	Q8J0N4	reference	0.4081			
+G2X9I0	nox_a	4	F5BE82F7_012783-T1	representative	1.1750	Allomyces	Blastocladiomycetes	8
+G2X9I0	nox_a	5	FAB251FE_004076-T1	representative	1.3219	Actinomortierella	Mortierellomycetes	93
+G2X9I0	nox_a	6	FAFA5985_005403-T1	representative	1.3454	Calcarisporiella	Calcarisporiellomycetes	1
+G2X9I0	nox_a	7	F8WSD7	reference	1.8319			
+G2X9I0	nox_a	8	P04839	decoy	1.8640			
+G2X9I0	nox_a	9	FE27A8BE_004262-T1	representative	1.8796	Capillidium	Entomophthoromycetes	2
+G2X9I0	nox_a	10	FE5CE77A_003576-T1	representative	1.8821	Cadophora	Leotiomycetes	9466
+G2XIE8	nox_b	1	V5IKM9	reference	0.1381			
+G2XIE8	nox_b	2	FE5CE77A_003576-T1	representative	0.2171	Cadophora	Leotiomycetes	9466
+G2XIE8	nox_b	3	F8WSD7	reference	0.3148			
+G2XIE8	nox_b	4	FE27A8BE_004262-T1	representative	1.1605	Capillidium	Entomophthoromycetes	2
+G2XIE8	nox_b	5	P04839	decoy	1.4424			
+G2XIE8	nox_b	6	FAB251FE_004076-T1	representative	1.6182	Actinomortierella	Mortierellomycetes	93
+G2XIE8	nox_b	7	FAFA5985_005403-T1	representative	1.8335	Calcarisporiella	Calcarisporiellomycetes	1
+G2XIE8	nox_b	8	Q8J0N4	reference	1.8367			
+G2XIE8	nox_b	9	F18CA942_007072-T1	representative	1.8674	Mycoemilia	Kickxellomycetes	1
+G2XIE8	nox_b	10	F5BE82F7_012783-T1	representative	1.9150	Allomyces	Blastocladiomycetes	8
+P32791	ferric_reductase	1	F4084682_005003-T1	representative	0.7972	Arxiozyma	Saccharomycetes	1
+P32791	ferric_reductase	2	FD4CCC8B_002511-T1	representative	1.8367	Brettanomyces	Pichiomycetes	17
+P32791	ferric_reductase	3	FD3382BA_005502-T1	representative	1.8506	Ogataea	Pichiomycetes	6
+P32791	ferric_reductase	4	F942A5DE_002581-T1	representative	2.0925	Saccharomycopsis	Saccharomycetes	4
+P32791	ferric_reductase	5	FDFF6605_000044-T1	representative	2.1682	Wickerhamiella	Dipodascomycetes	1
+P32791	ferric_reductase	6	F7E9E69C_000840-T1	representative	2.2206	Gabaldonia	Pichiomycetes	1
+P32791	ferric_reductase	7	FF773F46_000289-T1	representative	2.2315	Sugiyamaella	Dipodascomycetes	2
+P32791	ferric_reductase	8	F8679035_004930-T1	representative	2.2914	Zygoascus	Dipodascomycetes	10
+P32791	ferric_reductase	9	FBB78E82_006338-T1	representative	2.3600	Lipomyces	Lipomycetes	1
+P32791	ferric_reductase	10	F8ABD5A0_000834-T1	representative	2.3700	Geotrichum	Dipodascomycetes	7
+P36033	ferric_reductase	1	F79C3C6D_002357-T1	representative	0.0000	Saccharomyces	Saccharomycetes	1
+P36033	ferric_reductase	2	FCDCE9C2_000879-T1	representative	0.2573	Saccharomyces	Saccharomycetes	11
+P36033	ferric_reductase	3	Q08905	reference	0.2573			
+P36033	ferric_reductase	4	FF653874_004240-T1	representative	1.2704	Nakaseomyces	Saccharomycetes	102
+P36033	ferric_reductase	5	FF1E9B6E_003150-T1	representative	1.4044	Kazachstania	Saccharomycetes	12
+P36033	ferric_reductase	6	FBA00915_004760-T1	representative	1.4704	Komagataella	Pichiomycetes	187
+P36033	ferric_reductase	7	FE7BE357_004532-T1	representative	1.5446	Ogataea	Pichiomycetes	1
+P36033	ferric_reductase	8	F6D72B27_001102-T1	representative	1.5491	Ogataea	Pichiomycetes	1
+P36033	ferric_reductase	9	FC25C03A_004979-T1	representative	1.7094	Komagataea	Saccharomycetes	33
+P36033	ferric_reductase	10	FC5AD718_004045-T1	representative	1.7119	Allodekkera	Pichiomycetes	4
+Q04800	ferric_reductase	1	F82204BD_002634-T1	representative	2.7338	Filobasidium	Tremellomycetes	23
+Q04800	ferric_reductase	2	F282FB4B_004301-T1	representative	2.7389	Taphrina	Taphrinomycetes	3
+Q04800	ferric_reductase	3	F6EB82EF_006001-T1	representative	2.7507	Saccharomycotina sp.	Microbotryomycetes	9
+Q04800	ferric_reductase	4	F06956F1_002017-T1	representative	2.7830	Cystofilobasidium	Tremellomycetes	6
+Q04800	ferric_reductase	5	FB166B62_001211-T1	representative	2.8239	Cystofilobasidium	Tremellomycetes	35
+Q04800	ferric_reductase	6	F2010C19_000485-T1	representative	2.8294	Dacryopinax	Dacrymycetes	1
+Q04800	ferric_reductase	7	F91F7618_007516-T1	representative	2.8847	Ceratobasidium	Agaricomycetes	2
+Q04800	ferric_reductase	8	FCDD8027_007212-T1	representative	2.8924	Basidiobolus	Basidiobolomycetes	6
+Q04800	ferric_reductase	9	F2473677_007398-T1	representative	2.9119	Vararia	Agaricomycetes	1
+Q04800	ferric_reductase	10	FE7B1BCA_004881-T1	representative	2.9260	Irpex	Agaricomycetes	1
+Q08905	ferric_reductase	1	FCDCE9C2_000879-T1	representative	0.0000	Saccharomyces	Saccharomycetes	11
+Q08905	ferric_reductase	2	F79C3C6D_002357-T1	representative	0.2573	Saccharomyces	Saccharomycetes	1
+Q08905	ferric_reductase	3	P36033	reference	0.2573			
+Q08905	ferric_reductase	4	FF653874_004240-T1	representative	1.2343	Nakaseomyces	Saccharomycetes	102
+Q08905	ferric_reductase	5	FF1E9B6E_003150-T1	representative	1.3683	Kazachstania	Saccharomycetes	12
+Q08905	ferric_reductase	6	FBA00915_004760-T1	representative	1.4344	Komagataella	Pichiomycetes	187
+Q08905	ferric_reductase	7	FE7BE357_004532-T1	representative	1.5086	Ogataea	Pichiomycetes	1
+Q08905	ferric_reductase	8	F6D72B27_001102-T1	representative	1.5131	Ogataea	Pichiomycetes	1
+Q08905	ferric_reductase	9	FC25C03A_004979-T1	representative	1.6734	Komagataea	Saccharomycetes	33
+Q08905	ferric_reductase	10	FC5AD718_004045-T1	representative	1.6759	Allodekkera	Pichiomycetes	4
+Q4WR75	ferric_reductase	1	FFA18C9F_002790-T1	representative	0.5542	Aspergillus	Eurotiomycetes	1178
+Q4WR75	ferric_reductase	2	F681E50E_000612-T1	representative	0.5617	Aspergillus	Eurotiomycetes	2
+Q4WR75	ferric_reductase	3	F8AF5EE8_009530-T1	representative	1.0373	Aureobasidium	Dothideomycetes	1
+Q4WR75	ferric_reductase	4	F0628B58_004798-T1	representative	1.1629	Pewenomyces	Eurotiomycetes	3
+Q4WR75	ferric_reductase	5	F120F08E_000317-T1	representative	1.1964	Rhizodiscina	Dothideomycetes	1
+Q4WR75	ferric_reductase	6	F1B3E81C_007055-T1	representative	1.2265	Arthroderma	Eurotiomycetes	1
+Q4WR75	ferric_reductase	7	F348B011_005044-T1	representative	1.3106	Barbatosphaeria	Sordariomycetes	1
+Q4WR75	ferric_reductase	8	F9A8F1F2_006186-T1	representative	1.3194	Neofusicoccum	Dothideomycetes	2
+Q4WR75	ferric_reductase	9	FFC0B83C_001587-T1	representative	1.3283	Penicillium	Eurotiomycetes	1
+Q4WR75	ferric_reductase	10	FEFC2956_004887-T1	representative	1.3457	Cladophialophora	Eurotiomycetes	105
+Q5A446	ferric_reductase	1	FD33FD13_002315-T1	representative	0.0998	Candida	Pichiomycetes	1
+Q5A446	ferric_reductase	2	F762BAB8_003906-T1	representative	1.2425	Clavispora	Pichiomycetes	1
+Q5A446	ferric_reductase	3	F52F7FA0_006183-T1	representative	1.2965	Schwanniomyces	Pichiomycetes	1
+Q5A446	ferric_reductase	4	FEC2B29F_000992-T1	representative	1.3085	Candida	Pichiomycetes	3
+Q5A446	ferric_reductase	5	F61F04CF_002628-T1	representative	1.3469	Yamadazyma	Pichiomycetes	1
+Q5A446	ferric_reductase	6	F6E3A753_003969-T1	representative	1.3957	Hemisphaericaspora	Pichiomycetes	3
+Q5A446	ferric_reductase	7	FA854EAA_003244-T1	representative	1.3988	Metschnikowia	Pichiomycetes	53
+Q5A446	ferric_reductase	8	FC95684A_001776-T1	representative	1.4333	Babjeviella	Pichiomycetes	5
+Q5A446	ferric_reductase	9	F877419F_005112-T1	representative	1.4797	Metschnikowia	Pichiomycetes	2
+Q5A446	ferric_reductase	10	F6200912_005448-T1	representative	1.4874	Suhomyces	Pichiomycetes	8
+Q7RW00	nox_a	1	G2X9I0	reference	0.2119			
+Q7RW00	nox_a	2	B0BES1	reference	0.3423			
+Q7RW00	nox_a	3	Q8J0N4	reference	0.4356			
+Q7RW00	nox_a	4	F5BE82F7_012783-T1	representative	1.2025	Allomyces	Blastocladiomycetes	8
+Q7RW00	nox_a	5	FAB251FE_004076-T1	representative	1.3494	Actinomortierella	Mortierellomycetes	93
+Q7RW00	nox_a	6	FAFA5985_005403-T1	representative	1.3729	Calcarisporiella	Calcarisporiellomycetes	1
+Q7RW00	nox_a	7	F8WSD7	reference	1.8594			
+Q7RW00	nox_a	8	P04839	decoy	1.8915			
+Q7RW00	nox_a	9	FE27A8BE_004262-T1	representative	1.9071	Capillidium	Entomophthoromycetes	2
+Q7RW00	nox_a	10	FE5CE77A_003576-T1	representative	1.9096	Cadophora	Leotiomycetes	9466
+Q8J0N4	nox_a	1	G2X9I0	reference	0.4081			
+Q8J0N4	nox_a	2	B0BES1	reference	0.4101			
+Q8J0N4	nox_a	3	Q7RW00	reference	0.4356			
+Q8J0N4	nox_a	4	F5BE82F7_012783-T1	representative	1.0711	Allomyces	Blastocladiomycetes	8
+Q8J0N4	nox_a	5	FAB251FE_004076-T1	representative	1.2181	Actinomortierella	Mortierellomycetes	93
+Q8J0N4	nox_a	6	FAFA5985_005403-T1	representative	1.2415	Calcarisporiella	Calcarisporiellomycetes	1
+Q8J0N4	nox_a	7	F8WSD7	reference	1.7280			
+Q8J0N4	nox_a	8	P04839	decoy	1.7602			
+Q8J0N4	nox_a	9	FE27A8BE_004262-T1	representative	1.7758	Capillidium	Entomophthoromycetes	2
+Q8J0N4	nox_a	10	FE5CE77A_003576-T1	representative	1.7782	Cadophora	Leotiomycetes	9466
+V5IKM9	nox_b	1	G2XIE8	reference	0.1381			
+V5IKM9	nox_b	2	FE5CE77A_003576-T1	representative	0.2395	Cadophora	Leotiomycetes	9466
+V5IKM9	nox_b	3	F8WSD7	reference	0.3372			
+V5IKM9	nox_b	4	FE27A8BE_004262-T1	representative	1.1829	Capillidium	Entomophthoromycetes	2
+V5IKM9	nox_b	5	P04839	decoy	1.4648			
+V5IKM9	nox_b	6	FAB251FE_004076-T1	representative	1.6406	Actinomortierella	Mortierellomycetes	93
+V5IKM9	nox_b	7	FAFA5985_005403-T1	representative	1.8559	Calcarisporiella	Calcarisporiellomycetes	1
+V5IKM9	nox_b	8	Q8J0N4	reference	1.8591			
+V5IKM9	nox_b	9	F18CA942_007072-T1	representative	1.8898	Mycoemilia	Kickxellomycetes	1
+V5IKM9	nox_b	10	F5BE82F7_012783-T1	representative	1.9374	Allomyces	Blastocladiomycetes	8

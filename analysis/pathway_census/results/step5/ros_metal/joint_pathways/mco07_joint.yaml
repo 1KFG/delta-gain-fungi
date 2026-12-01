@@ -1,0 +1,304 @@
+id: mco07_joint
+verified: false
+routes: []
+steps:
+- id: ferroxidase_fet3
+  name: iron transport multicopper oxidase (Fet3 of Saccharomyces cerevisiae, Fio1
+    of Schizosaccharomyces pombe)
+  ec: 1.-.-.-
+  refs:
+  - accession: P38993
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FET3
+    pmid: '14623105'
+    verified: false
+    uniprot_checked: true
+  - accession: P43561
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FET5
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: Q09920
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: fio1
+    pmid: '8995275'
+    verified: false
+    uniprot_checked: true
+  - accession: P78591
+    species: Candida albicans
+    gene_name: FET3
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: E9R598
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: fetC
+    pmid: '15504822'
+    verified: false
+    uniprot_checked: true
+  - accession: Q4PIF8
+    species: Mycosarcoma maydis
+    gene_name: fer1
+    pmid: '17138696'
+    verified: false
+    uniprot_checked: true
+  - accession: I1RMG9
+    species: Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL
+      31084 / PH-1)
+    gene_name: FET3
+    pmid: '20507510'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q4WZB4
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: abr1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: E9RBR0
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: abr2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P06811
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: lacc
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: G2WRK6
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: LAC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P37064
+    species: Cucurbita pepo var. melopepo
+    gene_name: P37064_ascorbate_oxidase_Cpepo
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12737
+    species: Albifimbria verrucaria
+    gene_name: Q12737_bilirubin_oxidase_Averr
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00394
+  - PF07731
+  - PF07732
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'Touches the pigment topic at Abr1. Evidence (UniProt evidence codes
+    of the 7 references; no abstract read unless a PMID is named here): 2 annotation_only,
+    1 assay, 2 function_exp, 2 mutant; 7 of 7 references are fungal. Cut: no cut;
+    place on the multicopper oxidase tree of the melanin census, reused with mco_abr1
+    and laccase_abr2 of pathway melanin_dhn (owner decision, 2026-11-26). The melanin
+    calls may need a rerun on the joint tree for consistency; that is not done here.
+    Tree placement needed: yes. Risks: Multicopper oxidase family (PF00394, PF07731,
+    PF07732) with laccases. Abr1 is Fet3-like and is a reference of melanin_dhn; the
+    two pathways must use one joint tree or the same protein can be called in both.
+    Gene names: FET3 (Saccharomyces cerevisiae); FET5 (Saccharomyces cerevisiae);
+    fio1 (Schizosaccharomyces pombe); FET3 (Candida albicans); fetC (Aspergillus fumigatus);
+    fer1 (Mycosarcoma maydis); FET3 (Gibberella zeae). A gene name is valid only with
+    its organism.'
+- id: laccase_abr2
+  name: laccase of the DHN-melanin cluster, Abr2 type (abr2 of Aspergillus fumigatus)
+  ec: null
+  refs:
+  - accession: E9RBR0
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: abr2
+    pmid: '16988817'
+    verified: true
+  decoys:
+  - accession: P17489
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: yA
+    pmid: '2659435'
+    verified: true
+  - accession: Q55P57
+    species: Cryptococcus deneoformans (strain B-3501A)
+    gene_name: LAC1
+    pmid: null
+    verified: true
+  - accession: P06811
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: lacc
+    pmid: null
+    verified: true
+  - accession: Q70KY3
+    species: Melanocarpus albomyces
+    gene_name: LAC1
+    pmid: null
+    verified: true
+  - accession: P38993
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FET3
+    pmid: null
+    verified: true
+  domains_any:
+  - PF07732
+  - PF00394
+  - PF07731
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions:
+  - CUR:melanin_dhn:dhn_polymerisation
+  lineage_note: Evidence is a colour phenotype only (T1c); the substrate and the order
+    of the two oxidases are not shown. Laccases are a large family with many functions;
+    the nearest characterised relative of Abr2 is the Aspergillus nidulans conidial
+    laccase yA (39% identity, MEASURED 2026-11-21), which acts on the wA pigment and
+    is a decoy. One reference only. Described for the Aspergillus fumigatus cluster;
+    the range in other lineages is not checked, so absence is not a defect.
+- id: mco_abr1
+  name: multicopper oxidase of the DHN-melanin cluster, Abr1 type (abr1 of Aspergillus
+    fumigatus, brnA of Aspergillus niger)
+  ec: null
+  refs:
+  - accession: Q4WZB4
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: abr1
+    pmid: '10515939'
+    verified: true
+  - accession: A2R3T0
+    species: Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513)
+    gene_name: An14g05370
+    pmid: '21277986'
+    verified: true
+  decoys:
+  - accession: P38993
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FET3
+    pmid: null
+    verified: true
+  - accession: P17489
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: yA
+    pmid: '2659435'
+    verified: true
+  - accession: Q55P57
+    species: Cryptococcus deneoformans (strain B-3501A)
+    gene_name: LAC1
+    pmid: null
+    verified: true
+  - accession: P06811
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: lacc
+    pmid: null
+    verified: true
+  domains_any:
+  - PF07732
+  - PF00394
+  - PF07731
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions:
+  - CUR:melanin_dhn:dhn_polymerisation
+  lineage_note: 'Evidence is a colour phenotype only: T1c for BrnA of Aspergillus
+    niger; the Abr1 link is held at T3 because the quoted sentence of PMID 10515939
+    does not name abr1. The substrate and the order of the two oxidases are not shown.
+    Abr1 and BrnA are 43% identical (MEASURED 2026-11-21) and 28 to 31% identical
+    to the iron transport ferroxidase FET3 (decoy); the unreviewed Aspergillus niger
+    entry carries an automatic ferroxidase EC. Described for Aspergillus fumigatus
+    and Aspergillus niger; the range in other lineages is not checked, so absence
+    is not a defect.'
+- id: laccase_diphenol
+  name: laccase, diphenol oxidation only (LAC1 and LAC2 of Cryptococcus)
+  ec: 1.10.3.2
+  refs:
+  - accession: Q55P57
+    species: Cryptococcus deneoformans (strain B-3501A)
+    gene_name: LAC1
+    pmid: '8300520'
+    verified: true
+  - accession: J9VY90
+    species: Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC
+      9487)
+    gene_name: LAC1
+    pmid: '12581355'
+    verified: true
+  - accession: J9VQZ4
+    species: Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC
+      9487)
+    gene_name: LAC2
+    pmid: '24743168'
+    verified: true
+  decoys:
+  - accession: P38993
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FET3
+    pmid: null
+    verified: true
+  - accession: Q0CCX6
+    species: Aspergillus terreus (strain NIH 2624 / FGSC A1156)
+    gene_name: gedJ
+    pmid: '7665560'
+    verified: true
+  - accession: P0DYC3
+    species: Talaromyces sp
+    gene_name: phlC
+    pmid: null
+    verified: true
+  - accession: Q8LPL3
+    species: Arabidopsis thaliana
+    gene_name: AAO
+    pmid: null
+    verified: true
+  - accession: Q4WZB4
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: abr1
+    pmid: null
+    verified: true
+  domains_any:
+  - PF07732
+  - PF00394
+  - PF07731
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions:
+  - CUR:melanin_ldopa:ldopa_oxidation_laccase
+  - CUR:melanin_ldopa:dopamine_oxidation_laccase
+  - CUR:melanin_ldopa:hga_oxidation_laccase
+  lineage_note: 'Tyrosinase and laccase both oxidise L-DOPA to the quinone, and they
+    are not related in sequence. The annotation that separates them: a tyrosinase
+    is EC 1.14.18.1 with RHEA:18117 (L-tyrosine to L-dopaquinone) and RHEA:34287 (L-DOPA
+    to L-dopaquinone), in the type-3 copper family (Pfam PF00264); a laccase is EC
+    1.10.3.2 with the generic reaction RHEA:11276 only, in the multicopper oxidase
+    family (Pfam PF07732, PF00394, PF07731). A laccase does not hydroxylate tyrosine:
+    UniProt states for LAC1 of Cryptococcus (Q55P57, from PMID 8300520) that it does
+    not oxidise monophenols such as tyrosine. exogenous_substrate: true. Cryptococcus
+    neoformans produces melanin only from exogenous substrates and needs diphenolic
+    precursors (PMID 17098915), so the substrate of this step comes from outside and
+    the fungus is not shown to make L-DOPA. The compound that enters the table depends
+    on the substrate supplied: L-DOPA, dopamine (oxidised to decarboxy dopachrome,
+    PMID 8300520) or homogentisic acid (PMID 17098915). The step is not specific to
+    melanin: every laccase (EC 1.10.3.2) has the same generic reaction, so laccases
+    with other roles (lignin laccases, yA of Aspergillus nidulans) are not decoys,
+    and a laccase hit does not show melanin formation. The decoys are multicopper
+    oxidases with another annotated reaction (22 to 29% identical to the references,
+    MEASURED 2026-11-21). LAC1 and LAC2 of Cryptococcus neoformans H99 are 72% identical;
+    LAC1 of serotype D (Cryptococcus deneoformans) and LAC1 of serotype A are 90%
+    identical. Gene names: LAC1 names the diphenol laccase in Cryptococcus and a DHN-melanin
+    cluster oxidase in Verticillium dahliae (G2WRK6). A gene name is valid only with
+    its organism.'

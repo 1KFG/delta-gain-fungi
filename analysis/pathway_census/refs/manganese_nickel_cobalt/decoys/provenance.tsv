@@ -1,0 +1,2 @@
+step_id	accession	species	gene_name	pmid	reason	source_database	retrieved_on	verified	uniprot_checked
+nicot_nic1	P76425	Escherichia coli (strain K12)	rcnA		Not the step function. bacterial nickel / cobalt efflux protein of the same Pfam family (PF03824); opposite direction. UniProt entry: Nickel/cobalt efflux system RcnA; Pfam in the record: PF03824; annotation only: no abstract was read for this entry	UniProtKB/Swiss-Prot (entry v162, sequence v1)	2026-11-26	false	true

@@ -1,0 +1,13 @@
+tree	step	rows	old_target_leaves	new_target_leaves	old_rows_in_target	new_rows_in_target	old_genomes_in_target	new_genomes_in_target	old_boot_target_freq	new_boot_target_freq(NNI100)	old_label	new_label	label_changes
+nox	nox_a	12302	7	10	12302	12302	11919	11919	1.00	1.00	target	target	
+nox	nox_b	8904	6	9	8904	8904	8848	8848	1.00	1.00	target	target	
+nox	ferric_reductase	229497	290		208881		22719		0.20	0.14	family present	family present	
+p1b	cu_atpase_p1b	46534	310	304	46534	46534	22875	22875	1.00	1.00	family present	family present	
+p1b	pca1_cd_atpase	21516	153	106	20458	20458	13234	13234	1.00	1.00	target	target	
+nrps	nrps_ferrichrome_type	24645							0.30	0.15	family present	family present	
+nrps	nrps_fusarinine_type	8845	7	7	8838	8845	8062	8068	1.00	1.00	target	target	
+nrps	nrps_coprinoferrin_type	687	18	15	687	687	674	674	1.00	1.00	target	target	
+mco07	ferroxidase_fet3	35539							0.27	0.14	family present	family present	
+mco07	laccase_abr2	9631	9	5	1154	1151	1128	1125	1.00	1.00	target	target	
+mco07	mco_abr1	1918	37	41	1915	1915	1895	1895	1.00	1.00	target	target	
+mco07	laccase_diphenol	402	4	4	402	402	215	215	1.00	1.00	target	target	

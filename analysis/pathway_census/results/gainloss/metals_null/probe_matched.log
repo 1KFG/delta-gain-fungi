@@ -1,0 +1,24 @@
+Warning message:
+package ‘ape’ was built under R version 4.2.2 
+Warning message:
+package ‘castor’ was built under R version 4.2.2 
+                     step model         r01        r10      root_p1 n_present
+1                    ccs1   ARD 0.024090751 0.40413763 9.998621e-01      1086
+2          pca1_cd_atpase   ARD 0.419402068 1.09847436 4.445503e-02       845
+3    nrps_fusarinine_type   ARD 0.010950961 2.65915157 2.704533e-01       334
+4 nrps_coprinoferrin_type   ARD 0.006900088 2.77150569 2.802028e-01       107
+5            laccase_abr2    ER 0.010410232 0.01041023 2.219912e-08         7
+6                mco_abr1   ARD 0.019899139 4.26550933 4.397997e-01        84
+      AIC_ER    AIC_ARD forced
+1  828.33155  810.84263  FALSE
+2 1390.56346 1349.91015  FALSE
+3  933.08765  693.39833  FALSE
+4  509.71375  289.55588  FALSE
+5   60.84871   62.83734  FALSE
+6  506.81549  313.78935  FALSE
+ccs1 ARD draws: 80  secs: 0.7 
+pca1_cd_atpase ARD draws: 37  secs: 0.7 
+nrps_fusarinine_type ARD draws: 4297  secs: 1.7 
+nrps_coprinoferrin_type ARD draws: 400  secs: 0.5 
+laccase_abr2 ER draws: 4  secs: 0.5 
+mco_abr1 ARD draws: 148  secs: 0.5 

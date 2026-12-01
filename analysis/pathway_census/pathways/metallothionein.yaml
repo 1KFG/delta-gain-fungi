@@ -1,0 +1,104 @@
+# Metallothioneins: the two families with more than one reference that stay HMM steps (the other families are a short-ORF scan list, not steps) (metal topic, candidate gene set, 2026-11-26).
+#
+# Status: DRAFT for the owner's review gate. Pathway-level verified: false.
+# Do not build HMMs and do not run a census against this file before the owner has reviewed the step list.
+#
+# Written by curation_scripts/metal_siderophore/build.py from plan.py and the fetched UniProt records.
+# Do not edit by hand: change plan.py and run build.py again.
+# Reference checks: refs/metallothionein/provenance.tsv, refs/metallothionein/decoys/provenance.tsv, refs/metallothionein/UNVERIFIED.md.
+# Review packet: docs/superpowers/notes/2026-11-26-metal-siderophore-candidate-set.md.
+#
+# Two flags, two meanings:
+# - uniprot_checked: true is a MACHINE RULE. For a ref: (1) the UniProt entry was fetched and is reviewed, (2) the
+#   gene name is a name of the entry, (3) the entry carries an experimental evidence code (ECO:0000269) on its
+#   catalytic activity, disruption phenotype or function text, and (4) the PMID of that evidence exists in PubMed.
+#   For a decoy: the reviewed entry was fetched, the gene name is a name of the entry, and the accession is not a
+#   reference of the same step. No paper was read for this flag.
+# - verified: true means that the paper of the reference was read (here: the abstract, by the curation agent on
+#   2026-11-26; it names the protein and the organism and states an assay or a mutant phenotype, and the entry
+#   cites it). Every other reference and every decoy has verified: false. A decoy pmid is always null.
+#
+# Field notes:
+# - Routes are modules (functional groups), not always chains (accepted by the owner, 2026-11-26). Only some are
+#   reaction chains; each route note says which. A route whose steps are all parked is not written.
+# - Parked and set-aside entries are not in this file (owner decisions, 2026-11-26): see the README.md of each
+#   folder: refs/metallothionein/short_orf_scan/.
+# - species: the organism name of the UniProt entry, copied exactly (Ustilago maydis is 'Mycosarcoma maydis',
+#   Fusarium graminearum is 'Gibberella zeae', Histoplasma capsulatum is 'Ajellomyces capsulatus').
+# - gene_name: a name of the UniProt entry (gene name, synonym, ORF name or ordered locus name). A name of the
+#   form <accession>_<role>_<species code> is a curator label for an entry without any name. A gene name is
+#   valid only together with species.
+# - domains_any: Pfam ids present in every reference of the step (if none is shared: in any reference).
+# - reactions: empty. No kb tables (compounds, reactions, quotes) exist for this topic.
+# - copy_expect, optional, role and every rule in a lineage_note are PROPOSED. No census data exists.
+#   Every step is optional: absence of a metal system is not a defect of a genome.
+# - lineage_note holds, in this order: evidence, cut rule, tree placement, risks, gene names.
+id: metallothionein
+verified: false
+routes:
+  - id: metallothionein_families
+    name: "fungal metallothionein families with more than one reference (UniProt 'metallothionein superfamily', types 8 and 11, and the Cryptococcus family)"
+    step_ids: [mt_type11_yarrowia, mt_cmt_cryptococcus]
+    note: "Not a chain: alternative families. The families are not shown to be homologous to each other, so they are separate steps. Six more families with one reference each are not steps (owner decision, 2026-11-26): see refs/metallothionein/short_orf_scan/README.md."
+steps:
+  - id: mt_type11_yarrowia
+    name: "metallothionein, type 11 family (MTP1 to MTP4 of Yarrowia lipolytica)"
+    ec: null
+    route: metallothionein_families
+    refs:
+      - accession: P41927
+        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+        gene_name: "MTP1"
+        pmid: null
+        verified: false
+        uniprot_checked: false
+      - accession: P41928
+        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+        gene_name: "MTP2"
+        pmid: null
+        verified: false
+        uniprot_checked: false
+      - accession: Q9HFD0
+        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+        gene_name: "MTP3"
+        pmid: null
+        verified: false
+        uniprot_checked: false
+      - accession: Q9HFC9
+        species: "Yarrowia lipolytica (strain CLIB 122 / E 150)"
+        gene_name: "MTP4"
+        pmid: null
+        verified: false
+        uniprot_checked: false
+    domains_any: [PF02066]
+    copy_expect: multi
+    role: auxiliary
+    fused_with: []
+    optional: true
+    reactions: []
+    lineage_note: "Pfam PF02066. Evidence (UniProt evidence codes of the 4 references; no abstract read unless a PMID is named here): 4 annotation_only; 4 of 4 references are fungal. Cut: no cut. Tree placement needed: no. Risks: All four references are one species, so the leave-one-out score is optimistic. 54 to 55 residues. Gene names: MTP1 (Yarrowia lipolytica); MTP2 (Yarrowia lipolytica); MTP3 (Yarrowia lipolytica); MTP4 (Yarrowia lipolytica). A gene name is valid only with its organism."
+
+  - id: mt_cmt_cryptococcus
+    name: "copper metallothioneins of Cryptococcus neoformans (Cmt1 and Cmt2)"
+    ec: null
+    route: metallothionein_families
+    refs:
+      - accession: J9VXB3
+        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
+        gene_name: "CMT1"
+        pmid: "23498952"
+        verified: false
+        uniprot_checked: true
+      - accession: J9VL95
+        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
+        gene_name: "CMT2"
+        pmid: "23498952"
+        verified: false
+        uniprot_checked: true
+    domains_any: []
+    copy_expect: multi
+    role: auxiliary
+    fused_with: []
+    optional: true
+    reactions: []
+    lineage_note: "Long metallothioneins with repeated segments. Evidence (UniProt evidence codes of the 2 references; no abstract read unless a PMID is named here): 2 mutant; 2 of 2 references are fungal. Cut: no cut. Tree placement needed: no. Risks: Both references are one species. 122 and 183 residues of repeated cysteine-rich segments; alignment of repeats is ambiguous. No Pfam family in the records. Gene names: CMT1 (Cryptococcus neoformans); CMT2 (Cryptococcus neoformans). A gene name is valid only with its organism."

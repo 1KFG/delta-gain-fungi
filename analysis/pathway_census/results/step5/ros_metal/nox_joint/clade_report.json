@@ -1,0 +1,113 @@
+{
+ "joint_id": "nox_joint",
+ "n_leaves": 330,
+ "steps": [
+  "ferric_reductase",
+  "nox_a",
+  "nox_b"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [
+  "Q2HXK9",
+  "Q8HZK2",
+  "Q9LMM2",
+  "Q9VQH2"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 14,
+ "n_decoys": 2,
+ "n_named_members": 10,
+ "n_outgroups": 4,
+ "n_representatives_in_tree": 300,
+ "references": {
+  "ferric_reductase": [
+   "G2X8Y4",
+   "P32791",
+   "P36033",
+   "Q04800",
+   "Q08905",
+   "Q4WR75",
+   "Q5A446"
+  ],
+  "nox_a": [
+   "B0BES1",
+   "G2X9I0",
+   "Q7RW00",
+   "Q8J0N4"
+  ],
+  "nox_b": [
+   "F8WSD7",
+   "G2XIE8",
+   "V5IKM9"
+  ]
+ },
+ "decoy_scope": "per_step",
+ "step_decoys": {
+  "ferric_reductase": [
+   "P04839",
+   "Q9FIJ0"
+  ],
+  "nox_a": [],
+  "nox_b": []
+ },
+ "variant_include": {},
+ "per_step": {
+  "ferric_reductase": {
+   "n_references": 7,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 270,
+   "smallest_side_labelled_leaves": [
+    "G2X8Y4",
+    "P32791",
+    "P36033",
+    "Q04800",
+    "Q08905",
+    "Q4WR75",
+    "Q5A446"
+   ],
+   "target_size": 290,
+   "target_references": 7,
+   "target_representatives": 283,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 26,
+   "decoy_side_representatives": 17
+  },
+  "nox_a": {
+   "n_references": 4,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 4,
+   "smallest_side_labelled_leaves": [
+    "B0BES1",
+    "G2X9I0",
+    "Q7RW00",
+    "Q8J0N4"
+   ],
+   "target_size": 7,
+   "target_references": 4,
+   "target_representatives": 3,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 309,
+   "decoy_side_representatives": 297
+  },
+  "nox_b": {
+   "n_references": 3,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 4,
+   "smallest_side_labelled_leaves": [
+    "F8WSD7",
+    "G2XIE8",
+    "V5IKM9"
+   ],
+   "target_size": 6,
+   "target_references": 3,
+   "target_representatives": 2,
+   "target_named_members": 0,
+   "target_decoys": 1,
+   "decoy_side_size": 310,
+   "decoy_side_representatives": 298
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

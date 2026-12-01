@@ -1,0 +1,141 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+A0A248AFK6	nrps_coprinoferrin_type	1	A8NF97	reference	0.7527			
+A0A248AFK6	nrps_coprinoferrin_type	2	F636FDA4_000702-T1	representative	0.7977	Suillus	Agaricomycetes	13
+A0A248AFK6	nrps_coprinoferrin_type	3	F41A6301_003894-T1	representative	0.9446	Astraeus	Agaricomycetes	664
+A0A248AFK6	nrps_coprinoferrin_type	4	FFD05F24_008654-T1	representative	2.2444	Chytridiales sp.	Chytridiomycetes	1
+A0A248AFK6	nrps_coprinoferrin_type	5	F931F230_005900-T1	representative	2.4804	Spizellomyces	Chytridiomycetes	9
+A0A248AFK6	nrps_coprinoferrin_type	6	FB098397_004480-T1	representative	2.5778	Thermochaetoides	Sordariomycetes	872
+A0A248AFK6	nrps_coprinoferrin_type	7	F87402E5_002182-T1	representative	2.6091	Herpomyces	Laboulbeniomycetes	1
+A0A248AFK6	nrps_coprinoferrin_type	8	F64935A0_005336-T1	representative	2.6282	Saitoella	Saitoellomycetes	2
+A0A248AFK6	nrps_coprinoferrin_type	9	F6DCEF1C_017113-T1	representative	2.6305	Basidiobolus	Basidiobolomycetes	3
+A0A248AFK6	nrps_coprinoferrin_type	10	F1D7B4F9_001850-T1	representative	2.6457	Spizellomyces	Chytridiomycetes	2
+A8NF97	nrps_coprinoferrin_type	1	F636FDA4_000702-T1	representative	0.6559	Suillus	Agaricomycetes	13
+A8NF97	nrps_coprinoferrin_type	2	A0A248AFK6	reference	0.7527			
+A8NF97	nrps_coprinoferrin_type	3	F41A6301_003894-T1	representative	0.8028	Astraeus	Agaricomycetes	664
+A8NF97	nrps_coprinoferrin_type	4	FFD05F24_008654-T1	representative	2.1026	Chytridiales sp.	Chytridiomycetes	1
+A8NF97	nrps_coprinoferrin_type	5	F931F230_005900-T1	representative	2.3386	Spizellomyces	Chytridiomycetes	9
+A8NF97	nrps_coprinoferrin_type	6	FB098397_004480-T1	representative	2.4360	Thermochaetoides	Sordariomycetes	872
+A8NF97	nrps_coprinoferrin_type	7	F87402E5_002182-T1	representative	2.4672	Herpomyces	Laboulbeniomycetes	1
+A8NF97	nrps_coprinoferrin_type	8	F64935A0_005336-T1	representative	2.4863	Saitoella	Saitoellomycetes	2
+A8NF97	nrps_coprinoferrin_type	9	F6DCEF1C_017113-T1	representative	2.4887	Basidiobolus	Basidiobolomycetes	3
+A8NF97	nrps_coprinoferrin_type	10	F1D7B4F9_001850-T1	representative	2.5039	Spizellomyces	Chytridiomycetes	2
+I1RIV2	nrps_fusarinine_type	1	F68935D9_012916-T1	representative	0.0232	Fusarium	Sordariomycetes	5
+I1RIV2	nrps_fusarinine_type	2	F6804E1D_008876-T1	representative	0.0942	Fusarium	Sordariomycetes	4
+I1RIV2	nrps_fusarinine_type	3	Q4WF53	reference	0.7067			
+I1RIV2	nrps_fusarinine_type	4	F5457454_011949-T1	representative	0.9309	Astrocystis	Sordariomycetes	8813
+I1RIV2	nrps_fusarinine_type	5	Q5D6D3	reference	1.1062			
+I1RIV2	nrps_fusarinine_type	6	Q09MP4	reference	1.1903			
+I1RIV2	nrps_fusarinine_type	7	S0DLP2	named_member	1.5217			
+I1RIV2	nrps_fusarinine_type	8	FEC576A3_008348-T1	representative	1.6112	Fusarium	Sordariomycetes	18
+I1RIV2	nrps_fusarinine_type	9	A0A144KPJ6	named_member	1.6183			
+I1RIV2	nrps_fusarinine_type	10	Q01886	decoy	1.6411			
+I1RN14	nrps_ferrichrome_type	1	FC4465BE_017000-T1	representative	0.2709	Fusarium	Sordariomycetes	509
+I1RN14	nrps_ferrichrome_type	2	FFAD1117_010194-T1	representative	0.6292	Humicola	Sordariomycetes	9142
+I1RN14	nrps_ferrichrome_type	3	FC371E62_003068-T1	representative	0.6554	Claviceps	Sordariomycetes	7
+I1RN14	nrps_ferrichrome_type	4	FE13762E_016604-T1	representative	1.0030	Aureobasidium	Dothideomycetes	90
+I1RN14	nrps_ferrichrome_type	5	F6720CE4_003797-T1	representative	1.0995	Ascodesmis	Pezizomycetes	306
+I1RN14	nrps_ferrichrome_type	6	Q5D6D7	reference	1.1766			
+I1RN14	nrps_ferrichrome_type	7	FA39FA16_001903-T1	representative	1.4386	Arthonia	Arthoniomycetes	4
+I1RN14	nrps_ferrichrome_type	8	FC7F6D4F_002783-T1	representative	1.7049	Limtongia	Lipomycetes	54
+I1RN14	nrps_ferrichrome_type	9	FEB1268F_002479-T1	representative	1.7188	Tortispora	Trigonopsidomycetes	8
+I1RN14	nrps_ferrichrome_type	10	F0F8C45E_004908-T1	representative	1.8228	Ascobotryozyma	Trigonopsidomycetes	4
+K7NCX6	nrps_ferrichrome_type	1	F9A457F8_000098-T1	representative	0.6443	Beauveria	Sordariomycetes	152
+K7NCX6	nrps_ferrichrome_type	2	FF0B17B2_005387-T1	representative	0.6450	Akanthomyces	Sordariomycetes	4
+K7NCX6	nrps_ferrichrome_type	3	F27DFAFE_006583-T1	representative	1.2915	Plenodomus	Dothideomycetes	799
+K7NCX6	nrps_ferrichrome_type	4	F76A0906_006473-T1	representative	1.2938	Endothia	Sordariomycetes	98
+K7NCX6	nrps_ferrichrome_type	5	FF61A319_001785-T1	representative	1.3860	Purpureocillium	Sordariomycetes	11
+K7NCX6	nrps_ferrichrome_type	6	F051A2A3_002735-T1	representative	1.5630	Phlyctis	Lecanoromycetes	4
+K7NCX6	nrps_ferrichrome_type	7	Q4WR82	reference	1.7496			
+K7NCX6	nrps_ferrichrome_type	8	F258EECB_000258-T1	representative	1.7919	Stictis	Lecanoromycetes	2
+K7NCX6	nrps_ferrichrome_type	9	FA94C438_007177-T1	representative	1.7965	Tricharina	Pezizomycetes	1
+K7NCX6	nrps_ferrichrome_type	10	FE2BADDB_001446-T1	representative	1.8207	Aspergillus	Eurotiomycetes	2140
+O43103	nrps_ferrichrome_type	1	FD92A4A7_002028-T1	representative	0.1286	Tranzscheliella	Ustilaginomycetes	1
+O43103	nrps_ferrichrome_type	2	F6F9F3CD_003848-T1	representative	0.7902	Acaromyces	Exobasidiomycetes	214
+O43103	nrps_ferrichrome_type	3	FE3647AB_003191-T1	representative	1.3195	Malassezia	Malasseziomycetes	70
+O43103	nrps_ferrichrome_type	4	F39057CA_002769-T1	representative	1.7303	Exidia	Agaricomycetes	24
+O43103	nrps_ferrichrome_type	5	FC1F22EB_017622-T1	representative	1.7617	Tympanopsis	Sordariomycetes	195
+O43103	nrps_ferrichrome_type	6	F7D51B39_007484-T1	representative	1.8910	Flavoparmelia	Lecanoromycetes	236
+O43103	nrps_ferrichrome_type	7	FF09EE3B_005226-T1	representative	1.9440	Sphaerulina	Dothideomycetes	18
+O43103	nrps_ferrichrome_type	8	F31724AE_002009-T1	representative	2.0208	Sporisorium	Ustilaginomycetes	2
+O43103	nrps_ferrichrome_type	9	F6EBB999_005411-T1	representative	2.0983	Leucodecton	Lecanoromycetes	13
+O43103	nrps_ferrichrome_type	10	F1D7B4F9_001850-T1	representative	2.1347	Spizellomyces	Chytridiomycetes	2
+Q09MP4	nrps_fusarinine_type	1	Q5D6D3	reference	0.1982			
+Q09MP4	nrps_fusarinine_type	2	F5457454_011949-T1	representative	0.9494	Astrocystis	Sordariomycetes	8813
+Q09MP4	nrps_fusarinine_type	3	Q4WF53	reference	1.1888			
+Q09MP4	nrps_fusarinine_type	4	I1RIV2	reference	1.1903			
+Q09MP4	nrps_fusarinine_type	5	F68935D9_012916-T1	representative	1.2135	Fusarium	Sordariomycetes	5
+Q09MP4	nrps_fusarinine_type	6	F6804E1D_008876-T1	representative	1.2284	Fusarium	Sordariomycetes	4
+Q09MP4	nrps_fusarinine_type	7	S0DLP2	named_member	1.8284			
+Q09MP4	nrps_fusarinine_type	8	FEC576A3_008348-T1	representative	1.9179	Fusarium	Sordariomycetes	18
+Q09MP4	nrps_fusarinine_type	9	A0A144KPJ6	named_member	1.9250			
+Q09MP4	nrps_fusarinine_type	10	Q01886	decoy	1.9479			
+Q4PEM9	nrps_ferrichrome_type	1	F2B55C23_001472-T1	representative	0.4074	Sporisorium	Ustilaginomycetes	44
+Q4PEM9	nrps_ferrichrome_type	2	FD5815E1_003476-T1	representative	0.4139	Sporisorium	Ustilaginomycetes	1
+Q4PEM9	nrps_ferrichrome_type	3	FBF1FC94_002652-T1	representative	0.7872	Violaceomyces	Ustilaginomycetes	39
+Q4PEM9	nrps_ferrichrome_type	4	Q4WR82	reference	1.3550			
+Q4PEM9	nrps_ferrichrome_type	5	FE2BADDB_001446-T1	representative	1.4262	Aspergillus	Eurotiomycetes	2140
+Q4PEM9	nrps_ferrichrome_type	6	F681E50E_002875-T1	representative	1.5119	Aspergillus	Eurotiomycetes	1
+Q4PEM9	nrps_ferrichrome_type	7	F051A2A3_002735-T1	representative	1.6831	Phlyctis	Lecanoromycetes	4
+Q4PEM9	nrps_ferrichrome_type	8	F27DFAFE_006583-T1	representative	1.7087	Plenodomus	Dothideomycetes	799
+Q4PEM9	nrps_ferrichrome_type	9	FA94C438_007177-T1	representative	1.7100	Tricharina	Pezizomycetes	1
+Q4PEM9	nrps_ferrichrome_type	10	F76A0906_006473-T1	representative	1.7110	Endothia	Sordariomycetes	98
+Q4WF53	nrps_fusarinine_type	1	I1RIV2	reference	0.7067			
+Q4WF53	nrps_fusarinine_type	2	F68935D9_012916-T1	representative	0.7299	Fusarium	Sordariomycetes	5
+Q4WF53	nrps_fusarinine_type	3	F6804E1D_008876-T1	representative	0.7448	Fusarium	Sordariomycetes	4
+Q4WF53	nrps_fusarinine_type	4	F5457454_011949-T1	representative	0.9294	Astrocystis	Sordariomycetes	8813
+Q4WF53	nrps_fusarinine_type	5	Q5D6D3	reference	1.1047			
+Q4WF53	nrps_fusarinine_type	6	Q09MP4	reference	1.1888			
+Q4WF53	nrps_fusarinine_type	7	S0DLP2	named_member	1.5202			
+Q4WF53	nrps_fusarinine_type	8	FEC576A3_008348-T1	representative	1.6097	Fusarium	Sordariomycetes	18
+Q4WF53	nrps_fusarinine_type	9	A0A144KPJ6	named_member	1.6168			
+Q4WF53	nrps_fusarinine_type	10	Q01886	decoy	1.6397			
+Q4WR82	nrps_ferrichrome_type	1	FE2BADDB_001446-T1	representative	0.5269	Aspergillus	Eurotiomycetes	2140
+Q4WR82	nrps_ferrichrome_type	2	F681E50E_002875-T1	representative	0.6126	Aspergillus	Eurotiomycetes	1
+Q4WR82	nrps_ferrichrome_type	3	FBF1FC94_002652-T1	representative	1.1416	Violaceomyces	Ustilaginomycetes	39
+Q4WR82	nrps_ferrichrome_type	4	F051A2A3_002735-T1	representative	1.2217	Phlyctis	Lecanoromycetes	4
+Q4WR82	nrps_ferrichrome_type	5	F27DFAFE_006583-T1	representative	1.2473	Plenodomus	Dothideomycetes	799
+Q4WR82	nrps_ferrichrome_type	6	FA94C438_007177-T1	representative	1.2486	Tricharina	Pezizomycetes	1
+Q4WR82	nrps_ferrichrome_type	7	F76A0906_006473-T1	representative	1.2496	Endothia	Sordariomycetes	98
+Q4WR82	nrps_ferrichrome_type	8	FEA7FD46_003729-T1	representative	1.2979	Botrytis	Leotiomycetes	5
+Q4WR82	nrps_ferrichrome_type	9	F310531C_005363-T1	representative	1.3184	Arthrocladium	Eurotiomycetes	82
+Q4WR82	nrps_ferrichrome_type	10	Q4PEM9	reference	1.3550			
+Q52US9	nrps_ferrichrome_type	1	FFDC3E04_023678-T1	representative	0.1446	Neonothopanus	Agaricomycetes	172
+Q52US9	nrps_ferrichrome_type	2	F38509D9_017741-T1	representative	0.3994	Collybiopsis	Agaricomycetes	1
+Q52US9	nrps_ferrichrome_type	3	F051A2A3_002735-T1	representative	1.5314	Phlyctis	Lecanoromycetes	4
+Q52US9	nrps_ferrichrome_type	4	F27DFAFE_006583-T1	representative	1.5570	Plenodomus	Dothideomycetes	799
+Q52US9	nrps_ferrichrome_type	5	F76A0906_006473-T1	representative	1.5593	Endothia	Sordariomycetes	98
+Q52US9	nrps_ferrichrome_type	6	Q4WR82	reference	1.6732			
+Q52US9	nrps_ferrichrome_type	7	FA94C438_007177-T1	representative	1.7201	Tricharina	Pezizomycetes	1
+Q52US9	nrps_ferrichrome_type	8	FE2BADDB_001446-T1	representative	1.7444	Aspergillus	Eurotiomycetes	2140
+Q52US9	nrps_ferrichrome_type	9	F310531C_005363-T1	representative	1.7461	Arthrocladium	Eurotiomycetes	82
+Q52US9	nrps_ferrichrome_type	10	F258EECB_000258-T1	representative	1.7603	Stictis	Lecanoromycetes	2
+Q5D6D3	nrps_fusarinine_type	1	Q09MP4	reference	0.1982			
+Q5D6D3	nrps_fusarinine_type	2	F5457454_011949-T1	representative	0.8653	Astrocystis	Sordariomycetes	8813
+Q5D6D3	nrps_fusarinine_type	3	Q4WF53	reference	1.1047			
+Q5D6D3	nrps_fusarinine_type	4	I1RIV2	reference	1.1062			
+Q5D6D3	nrps_fusarinine_type	5	F68935D9_012916-T1	representative	1.1294	Fusarium	Sordariomycetes	5
+Q5D6D3	nrps_fusarinine_type	6	F6804E1D_008876-T1	representative	1.1443	Fusarium	Sordariomycetes	4
+Q5D6D3	nrps_fusarinine_type	7	S0DLP2	named_member	1.7443			
+Q5D6D3	nrps_fusarinine_type	8	FEC576A3_008348-T1	representative	1.8338	Fusarium	Sordariomycetes	18
+Q5D6D3	nrps_fusarinine_type	9	A0A144KPJ6	named_member	1.8409			
+Q5D6D3	nrps_fusarinine_type	10	Q01886	decoy	1.8638			
+Q5D6D7	nrps_ferrichrome_type	1	FFAD1117_010194-T1	representative	1.1068	Humicola	Sordariomycetes	9142
+Q5D6D7	nrps_ferrichrome_type	2	F6720CE4_003797-T1	representative	1.1249	Ascodesmis	Pezizomycetes	306
+Q5D6D7	nrps_ferrichrome_type	3	FC4465BE_017000-T1	representative	1.1360	Fusarium	Sordariomycetes	509
+Q5D6D7	nrps_ferrichrome_type	4	I1RN14	reference	1.1766			
+Q5D6D7	nrps_ferrichrome_type	5	FE13762E_016604-T1	representative	1.2176	Aureobasidium	Dothideomycetes	90
+Q5D6D7	nrps_ferrichrome_type	6	FC371E62_003068-T1	representative	1.3271	Claviceps	Sordariomycetes	7
+Q5D6D7	nrps_ferrichrome_type	7	FC7F6D4F_002783-T1	representative	1.6214	Limtongia	Lipomycetes	54
+Q5D6D7	nrps_ferrichrome_type	8	FEB1268F_002479-T1	representative	1.6353	Tortispora	Trigonopsidomycetes	8
+Q5D6D7	nrps_ferrichrome_type	9	FA39FA16_001903-T1	representative	1.6533	Arthonia	Arthoniomycetes	4
+Q5D6D7	nrps_ferrichrome_type	10	F0F8C45E_004908-T1	representative	1.7393	Ascobotryozyma	Trigonopsidomycetes	4
+Q9P7T1	nrps_ferrichrome_type	1	F534F167_000996-T1	representative	0.6297	Schizosaccharomyces	Schizosaccharomycetes	66
+Q9P7T1	nrps_ferrichrome_type	2	F3B4A0F0_005630-T1	representative	1.6100	Novakomyces	Novakomycetes	1
+Q9P7T1	nrps_ferrichrome_type	3	F8DCC00A_001679-T1	representative	2.0937	Taphrina	Taphrinomycetes	21
+Q9P7T1	nrps_ferrichrome_type	4	F4173319_001239-T1	representative	2.3204	Neolecta	Neolectomycetes	1
+Q9P7T1	nrps_ferrichrome_type	5	Q5D6D7	reference	2.3986			
+Q9P7T1	nrps_ferrichrome_type	6	FFAD1117_010194-T1	representative	2.4123	Humicola	Sordariomycetes	9142
+Q9P7T1	nrps_ferrichrome_type	7	F931F230_004929-T1	representative	2.4244	Spizellomyces	Chytridiomycetes	22
+Q9P7T1	nrps_ferrichrome_type	8	F6720CE4_003797-T1	representative	2.4304	Ascodesmis	Pezizomycetes	306
+Q9P7T1	nrps_ferrichrome_type	9	FC4465BE_017000-T1	representative	2.4415	Fusarium	Sordariomycetes	509
+Q9P7T1	nrps_ferrichrome_type	10	I1RN14	reference	2.4821			

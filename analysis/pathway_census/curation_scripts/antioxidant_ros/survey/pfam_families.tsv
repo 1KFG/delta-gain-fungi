@@ -1,0 +1,54 @@
+pfam_id	short_name	name	n_reviewed_fungal	n_retrieved	n_reviewed_all	retrieved_on
+PF00080	Sod_Cu	Copper/zinc superoxide dismutase (SODC)	33	33	195	2026-11-26
+PF00081	Sod_Fe_N	Iron/manganese superoxide dismutases, alpha-hairpin domain	12	12	238	2026-11-26
+PF02777	Sod_Fe_C	Iron/manganese superoxide dismutases, C-terminal domain	17	17	242	2026-11-26
+PF09055	Sod_Ni	Nickel-containing superoxide dismutase	0	0	2	2026-11-26
+PF00403	HMA	Heavy-metal-associated domain	14	14	194	2026-11-26
+PF00199	Catalase	Catalase	30	30	155	2026-11-26
+PF06628	Catalase-rel	Catalase-related immune-responsive	19	19	141	2026-11-26
+PF18011	Catalase_C	C-terminal domain found in long catalases	8	8	16	2026-11-26
+PF00141	peroxidase	Peroxidase	67	67	530	2026-11-26
+PF00255	GSHPx	Glutathione peroxidase	6	6	115	2026-11-26
+PF00578	AhpC-TSA	AhpC/TSA family	11	11	210	2026-11-26
+PF10417	1-cysPrx_C	C-terminal domain of 1-Cys peroxiredoxin	7	7	144	2026-11-26
+PF08534	Redoxin	Redoxin	11	11	111	2026-11-26
+PF02195	ParB_N	ParB N-terminal domain	2	2	91	2026-11-26
+PF00085	Thioredoxin	Thioredoxin	39	39	477	2026-11-26
+PF07992	Pyr_redox_2	Pyridine nucleotide-disulphide oxidoreductase	61	61	876	2026-11-26
+PF02852	Pyr_redox_dim	Pyridine nucleotide-disulphide oxidoreductase, dimerisation domain	12	12	281	2026-11-26
+PF00462	Glutaredoxin	Glutaredoxin	17	17	180	2026-11-26
+PF03074	GCS	Glutamate-cysteine ligase	4	4	11	2026-11-26
+PF03917	GSH_synth_ATP	Eukaryotic glutathione synthase, ATP binding domain	2	2	12	2026-11-26
+PF03199	GSH_synthase	Eukaryotic glutathione synthase	2	2	12	2026-11-26
+PF02955	GSH-S_ATP	Prokaryotic glutathione synthetase, ATP-grasp domain	0	0	53	2026-11-26
+PF02951	GSH-S_N	Prokaryotic glutathione synthetase, N-terminal domain	0	0	53	2026-11-26
+PF02798	GST_N	Glutathione S-transferase, N-terminal domain	34	34	300	2026-11-26
+PF00043	GST_C	Glutathione S-transferase, C-terminal domain	43	43	252	2026-11-26
+PF13409	GST_N_2	Glutathione S-transferase, N-terminal domain	17	17	55	2026-11-26
+PF13410	GST_C_2	Glutathione S-transferase, C-terminal domain	5	5	70	2026-11-26
+PF13417	GST_N_3	Glutathione S-transferase, N-terminal domain	1	1	48	2026-11-26
+PF14497	GST_C_3	Glutathione S-transferase, C-terminal domain	1	1	95	2026-11-26
+PF01124	MAPEG	MAPEG family	0	0	37	2026-11-26
+PF01625	PMSR	Peptide methionine sulfoxide reductase	2	2	327	2026-11-26
+PF01641	SelR	SelR domain	2	2	241	2026-11-26
+PF13185	GAF_2	GAF domain	1	1	26	2026-11-26
+PF01590	GAF	GAF domain	3	3	219	2026-11-26
+PF01786	AOX	Alternative oxidase	19	19	36	2026-11-26
+PF00042	Globin	Globin	5	5	1185	2026-11-26
+PF00970	FAD_binding_6	Oxidoreductase FAD-binding domain	75	75	281	2026-11-26
+PF00175	NAD_binding_1	Oxidoreductase NAD-binding domain	118	118	553	2026-11-26
+PF01794	Ferric_reduct	Ferric reductase like transmembrane component	36	36	209	2026-11-26
+PF08022	FAD_binding_8	FAD-binding domain	33	33	86	2026-11-26
+PF08030	NAD_binding_6	Ferric reductase NAD binding domain	35	35	88	2026-11-26
+PF01565	FAD_binding_4	FAD binding domain	108	108	724	2026-11-26
+PF04030	ALO	D-arabinono-1,4-lactone oxidase	9	9	33	2026-11-26
+PF12867	DinB_2	DinB superfamily	3	3	33	2026-11-26
+PF03781	FGE-sulfatase	Sulfatase-modifying factor enzyme 1-like domain	4	4	26	2026-11-26
+PF10017	Methyltransf_33	Histidine-specific methyltransferase, SAM-dependent	20	20	24	2026-11-26
+PF02566	OsmC	OsmC-like protein C-terminal domain	0	0	38	2026-11-26
+PF01126	Heme_oxygenase	Heme oxygenase	1	1	33	2026-11-26
+PF00564	PB1	PB1 domain	2	2	79	2026-11-26
+PF00515	TPR_1	Tetratricopeptide repeat	21	21	255	2026-11-26
+PF13181	TPR_8	Tetratricopeptide repeat	33	33	315	2026-11-26
+PF00248	Aldo_ket_red	Aldo/keto reductase family	89	89	300	2026-11-26
+PF00266	Aminotran_5	Aminotransferase class-V	55	55	831	2026-11-26

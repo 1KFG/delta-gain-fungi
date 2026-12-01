@@ -21,7 +21,7 @@ if [ "${PC_DECOY_SCOPE:-per-step}" = union ]; then SCOPE="--decoy-scope union"; 
   : "${PC_STEP_DECOYS:?set PC_STEP_DECOYS (STEP=FASTA per step) or PC_DECOY_SCOPE=union}"; SCOPE="--decoy-scope per-step --step-decoys $PC_STEP_DECOYS"; fi
 set +e
 /usr/bin/python3.12 $PC_ROOT/bin/step5_joint.py clades $SCOPE --tree $OUT/ref.raxml.bestTree --refs $PC_REFS_STEPS --decoys $PC_DECOYS_FA \
-  ${PC_MEMBERS_FA:+--members-fa $PC_MEMBERS_FA} --reps $OUT/rep_ids.txt --joint-id $PC_STEP --out-dir $OUT
+  ${PC_MEMBERS_FA:+--members-fa $PC_MEMBERS_FA} ${PC_OUTGROUP_FA:+--outgroup $PC_OUTGROUP_FA} --reps $OUT/rep_ids.txt --joint-id $PC_STEP --out-dir $OUT
 rc=$?
 echo "step5_tree_joint done rc=$rc $(date +%T)"
 exit $rc

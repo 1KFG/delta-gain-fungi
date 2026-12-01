@@ -1,0 +1,14 @@
+{
+ "steps": [
+  "nrps_coprinoferrin_type",
+  "nrps_ferrichrome_type",
+  "nrps_fusarinine_type"
+ ],
+ "steps_with_clade": [
+  "nrps_coprinoferrin_type",
+  "nrps_fusarinine_type"
+ ],
+ "proteins_target_for_more_than_one_step": 0,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

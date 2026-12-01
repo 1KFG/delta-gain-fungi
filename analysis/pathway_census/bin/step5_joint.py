@@ -218,16 +218,17 @@ def run_report(out_dir, scores_tsv, genomes_tsv, min_class_genomes=20, n_neighbo
     hit_by_step = {s: {p for p, r in scores.items() if r.get(f"score_{s}")} for s in steps}
     for s in steps:
         if s not in call:
-            rows.append([s, len(hit_by_step[s]), "no clade (references not isolated)", "", "", "", "", ""])
+            rows.append([s, len(hit_by_step[s]), "no clade (references not isolated)", "", "", "", "", "", ""])
             continue
-        c = Counter(call[s][p]["our_clade"] for p in hit_by_step[s])
+        c = Counter(call[s].get(p, {}).get("our_clade", "not_extracted") for p in hit_by_step[s])  # ros_metal run: proteins whose domain was not extracted have no placement
         asg = d / f"assigned.{s}.PROVISIONAL.tsv"
         a = sp.read_tsv(asg) if asg.exists() else []
         ap = {r["protein_id"] for r in a if r["label"] == "assigned"}
         rows.append([s, len(hit_by_step[s]), c.get("target", 0), c.get("decoy", 0) + c.get("outgroup", 0), c.get("unassigned", 0),
-                     len(ap), len({p.split("_")[0] for p in ap}), len({p.split("_")[0] for p in hit_by_step[s]})])
+                     len(ap), len({p.split("_")[0] for p in ap}), len({p.split("_")[0] for p in hit_by_step[s]}), c.get("not_extracted", 0)])
     _write_tsv(rep_dir / "calls_per_step.tsv", ["step", "proteins_with_hit", "target", "other_side", "unassigned",
-                                                 "assigned_proteins(assign_steps)", "genomes_with_assigned", "genomes_with_hit"], rows)
+                                                 "assigned_proteins(assign_steps)", "genomes_with_assigned", "genomes_with_hit",
+                                                 "not_extracted"], rows)
     # 2. hit pattern against the call of the union of proteins
     pat = Counter()
     for p, r in scores.items():

@@ -1,0 +1,3 @@
+# Sensitivity: mco_abr1 without proteins that also hit the Fet3 HMM
+
+Date: 2026-11-29. Made by `bin/sens_mco_abr1_no_fet3.py` from `results/gainloss/metals/calls.tsv`; ASR with `bin/run_gainloss_roots.R --nperm 100 --roots Blastocladiomycota,Chytridiomycota` on `results/gainloss/tree.noMicrosporidia.nwk` (local run, about 1 min). One step (`mco_abr1_no_fet3dual`): 66 present tips, 1,543 absent. ARD: 1 gain, 45 losses, 106 uncertain (Blastocladiomycota root). ER: 27 gains, 8 losses, 13 uncertain. Main run (`../metals`): ARD 1 gain, 44 losses, 116 uncertain; 84 present tips. No null and no co-event test (one step). The owner has not said whether the 254 dual-hit proteins count as MCO-ABR1 type; this folder only measures the effect.

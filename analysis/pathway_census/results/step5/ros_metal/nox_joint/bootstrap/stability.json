@@ -1,0 +1,32 @@
+{
+ "n_bootstrap_trees": 20,
+ "decoy_scope": "per_step",
+ "steps": {
+  "ferric_reductase": {
+   "target_in_best_tree": true,
+   "trees_with_target": 4,
+   "fraction_with_target": 0.2,
+   "median_jaccard_with_best_target": 0.931740614334471,
+   "n_exact_same_target": 0
+  },
+  "nox_a": {
+   "target_in_best_tree": true,
+   "trees_with_target": 20,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 12
+  },
+  "nox_b": {
+   "target_in_best_tree": true,
+   "trees_with_target": 20,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 0.8333333333333334,
+   "n_exact_same_target": 4
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 20,
+  "in_best_tree": null
+ }
+}
