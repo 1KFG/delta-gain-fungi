@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "rad52": 464,
+  "rad59": 216
+ },
+ "allocation": {
+  "rad59": 150,
+  "rad52": 150
+ },
+ "max_reps": 300,
+ "selected_rad52": 150,
+ "selected_rad59": 150,
+ "representatives_total": 680,
+ "representatives_selected": 300,
+ "clusters": 680,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -1,0 +1,44 @@
+name_asked	go_id	quickgo_name	aspect	obsolete	evidence_root	n_reviewed_fungal_uniprot	n_all_fungal_uniprot	retrieved_on
+DNA repair	GO:0006281	DNA repair	biological_process	false	yes	1174	276691	2026-11-26
+DNA damage response	GO:0006974	DNA damage response	biological_process	false	yes	1405	316486	2026-11-26
+cellular response to DNA damage stimulus		NO EXACT NAME IN QUICKGO; suggestions: GO:0006974 DNA damage response | GO:0051716 cellular response to stimulus | GO:0032870 cellular response to hormone stimulus			no			2026-11-26
+base-excision repair	GO:0006284	base-excision repair	biological_process	false	no	110	24298	2026-11-26
+nucleotide-excision repair	GO:0006289	nucleotide-excision repair	biological_process	false	no	183	45070	2026-11-26
+mismatch repair	GO:0006298	mismatch repair	biological_process	false	no	75	23179	2026-11-26
+double-strand break repair	GO:0006302	double-strand break repair	biological_process	false	no	519	99198	2026-11-26
+double-strand break repair via homologous recombination	GO:0000724	double-strand break repair via homologous recombination	biological_process	false	no	362	71800	2026-11-26
+double-strand break repair via nonhomologous end joining	GO:0006303	double-strand break repair via nonhomologous end joining	biological_process	false	no	100	14834	2026-11-26
+recombinational repair	GO:0000725	recombinational repair	biological_process	false	no	391	75467	2026-11-26
+translesion synthesis	GO:0019985	translesion synthesis	biological_process	false	yes	64	11246	2026-11-26
+error-prone translesion synthesis	GO:0042276	error-prone translesion synthesis	biological_process	false	no	40	8669	2026-11-26
+postreplication repair		NO EXACT NAME IN QUICKGO; suggestions: GO:0006301 DNA damage tolerance | GO:0042275 error-free postreplication DNA repair | GO:0042276 error-prone translesion synthesis			no			2026-11-26
+DNA damage tolerance	GO:0006301	DNA damage tolerance	biological_process	false	yes	103	14738	2026-11-26
+photoreactive repair	GO:0000719	photoreactive repair	biological_process	false	no	3	842	2026-11-26
+UV-damage excision repair	GO:0070914	UV-damage excision repair	biological_process	false	no	29	6086	2026-11-26
+DNA alkylation repair	GO:0006307	DNA alkylation repair	biological_process	false	no	6	5602	2026-11-26
+interstrand cross-link repair	GO:0036297	interstrand cross-link repair	biological_process	false	no	87	14557	2026-11-26
+single strand break repair	GO:0000012	single strand break repair	biological_process	false	no	4	1442	2026-11-26
+mitochondrial DNA repair	GO:0043504	mitochondrial DNA repair	biological_process	false	no	20	2929	2026-11-26
+DNA integrity checkpoint signaling	GO:0031570	DNA integrity checkpoint signaling	biological_process	false	yes	220	37044	2026-11-26
+DNA damage checkpoint signaling	GO:0000077	DNA damage checkpoint signaling	biological_process	false	no	141	30091	2026-11-26
+mitotic DNA damage checkpoint signaling	GO:0044773	mitotic DNA damage checkpoint signaling	biological_process	false	no	91	20670	2026-11-26
+DNA replication checkpoint signaling	GO:0000076	DNA replication checkpoint signaling	biological_process	false	no	99	14996	2026-11-26
+signal transduction in response to DNA damage	GO:0042770	signal transduction in response to DNA damage	biological_process	false	no	141	30101	2026-11-26
+double-strand break repair sensing		NO EXACT NAME IN QUICKGO; suggestions: GO:0006302 double-strand break repair | GO:0097551 mitochondrial double-strand break repair | GO:2000779 regulation of double-strand break repair			no			2026-11-26
+cellular response to UV	GO:0034644	cellular response to UV	biological_process	false	yes	36	6342	2026-11-26
+DNA recombination	GO:0006310	DNA recombination	biological_process	false	yes	734	140905	2026-11-26
+damaged DNA binding	GO:0003684	damaged DNA binding	molecular_function	false	yes	77	33043	2026-11-26
+DNA damage sensor activity	GO:0140612	DNA damage sensor activity	molecular_function	false	yes	62	19444	2026-11-26
+mismatched DNA binding	GO:0030983	mismatched DNA binding	molecular_function	false	yes	55	15898	2026-11-26
+DNA N-glycosylase activity	GO:0019104	DNA N-glycosylase activity	molecular_function	false	yes	13	10948	2026-11-26
+DNA-(apurinic or apyrimidinic site) endonuclease activity	GO:0003906	DNA-(apurinic or apyrimidinic site) endonuclease activity	molecular_function	false	yes	11	8922	2026-11-26
+DNA photolyase activity	GO:0003913	DNA photolyase activity	molecular_function	false	yes	8	3027	2026-11-26
+deoxyribodipyrimidine photo-lyase activity	GO:0003904	deoxyribodipyrimidine photo-lyase activity	molecular_function	false	no	8	3024	2026-11-26
+DNA (6-4) photolyase activity	GO:0003914	DNA (6-4) photolyase activity	molecular_function	false	no	0	0	2026-11-26
+methylated-DNA-[protein]-cysteine S-methyltransferase activity	GO:0003908	methylated-DNA-[protein]-cysteine S-methyltransferase activity	molecular_function	false	yes	8	1303	2026-11-26
+DNA helicase activity	GO:0003678	DNA helicase activity	molecular_function	false	yes	191	54873	2026-11-26
+DNA nuclease activity	GO:0004536	DNA nuclease activity	molecular_function	false	yes	256	41288	2026-11-26
+DNA ligase activity	GO:0003909	DNA ligase activity	molecular_function	false	yes	20	6331	2026-11-26
+DNA-directed DNA polymerase activity	GO:0003887	DNA-directed DNA polymerase activity	molecular_function	false	yes	109	41959	2026-11-26
+single-stranded DNA binding	GO:0003697	single-stranded DNA binding	molecular_function	false	yes	221	62503	2026-11-26
+NAD+ poly-ADP-ribosyltransferase activity	GO:0003950	NAD+ poly-ADP-ribosyltransferase activity	molecular_function	false	yes	1	3510	2026-11-26

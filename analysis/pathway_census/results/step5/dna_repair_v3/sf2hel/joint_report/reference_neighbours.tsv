@@ -1,0 +1,131 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+A4RN08	fancm	1	F0E91970_006762-T1	representative	0.5327	Sordariomycetes sp.	Sordariomycetes	7
+A4RN08	fancm	2	FCCAE07A_008140-T1	representative	0.5953	Neurospora	Sordariomycetes	1
+A4RN08	fancm	3	Q7SDF3	reference	0.6151			
+A4RN08	fancm	4	FE79280A_002274-T1	representative	0.6175	Neurospora	Sordariomycetes	1
+A4RN08	fancm	5	F7D66D77_000733-T1	representative	0.6792	Colletotrichum	Sordariomycetes	17
+A4RN08	fancm	6	F6E238BB_007347-T1	representative	0.6853	Colletotrichum	Sordariomycetes	6968
+A4RN08	fancm	7	F964ABF9_004306-T1	representative	0.6949	Leptographium	Sordariomycetes	3
+A4RN08	fancm	8	F442BD88_004575-T1	representative	0.7197	Sporothrix	Sordariomycetes	25
+A4RN08	fancm	9	F8889C77_014260-T1	representative	0.7284	Fusarium	Sordariomycetes	73
+A4RN08	fancm	10	FCBFD919_008783-T1	representative	0.7319	Fusarium	Sordariomycetes	3
+O13768	xpb	1	FE07740F_003199-T1	representative	0.2395	Pneumocystis	Pneumocystomycetes	1
+O13768	xpb	2	F8FD7671_001242-T1	representative	0.4281	Hansenula	Saccharomycetes	2
+O13768	xpb	3	FEC2B29F_004450-T1	representative	0.4700	Candida	Pichiomycetes	1
+O13768	xpb	4	F025D31A_003651-T1	representative	0.5144	Pichia	Pichiomycetes	1
+O13768	xpb	5	Q00578	reference	0.5230			
+O13768	xpb	6	F620E934_001041-T1	representative	0.5503	Saccharomyces	Saccharomycetes	3
+O13768	xpb	7	F0CFFC64_011836-T1	representative	0.5603	Saccharomyces	Saccharomycetes	16
+O13768	xpb	8	F45B9513_000917-T1	representative	0.5608	Saccharomyces	Saccharomycetes	2
+O13768	xpb	9	FAF6265C_000619-T1	representative	0.5629	Hansenula	Saccharomycetes	1
+O13768	xpb	10	F5DAAAF3_014348-T1	representative	0.5964	Moniliella	Moniliellomycetes	3
+P06839	xpd	1	FCA19547_008389-T1	representative	0.2251	Hansenula	Saccharomycetes	8
+P06839	xpd	2	P26659	reference	0.5584			
+P06839	xpd	3	F42A0E61_000896-T1	representative	0.7315	Hortiboletus	Agaricomycetes	20278
+P06839	xpd	4	Q9UT23	reference	5.7000			
+P06839	xpd	5	F602A758_002910-T1	representative	5.7518	Schizosaccharomyces	Schizosaccharomycetes	67
+P06839	xpd	6	F1168AC6_003547-T1	representative	5.9547	Taphrina	Taphrinomycetes	16
+P06839	xpd	7	FFFB015E_005827-T1	representative	6.0067	Orbilia	Orbiliomycetes	66
+P06839	xpd	8	F64935A0_004791-T1	representative	6.0270	Saitoella	Saitoellomycetes	1
+P06839	xpd	9	F6365D46_005391-T1	representative	6.0320	Saitoella	Saitoellomycetes	1
+P06839	xpd	10	F4173319_000071-T1	representative	6.0820	Neolecta	Neolectomycetes	1
+P26659	xpd	1	F42A0E61_000896-T1	representative	0.5502	Hortiboletus	Agaricomycetes	20278
+P26659	xpd	2	P06839	reference	0.5584			
+P26659	xpd	3	FCA19547_008389-T1	representative	0.5652	Hansenula	Saccharomycetes	8
+P26659	xpd	4	Q9UT23	reference	5.5187			
+P26659	xpd	5	F602A758_002910-T1	representative	5.5704	Schizosaccharomyces	Schizosaccharomycetes	67
+P26659	xpd	6	F1168AC6_003547-T1	representative	5.7734	Taphrina	Taphrinomycetes	16
+P26659	xpd	7	FFFB015E_005827-T1	representative	5.8254	Orbilia	Orbiliomycetes	66
+P26659	xpd	8	F64935A0_004791-T1	representative	5.8457	Saitoella	Saitoellomycetes	1
+P26659	xpd	9	F6365D46_005391-T1	representative	5.8507	Saitoella	Saitoellomycetes	1
+P26659	xpd	10	F4173319_000071-T1	representative	5.9007	Neolecta	Neolectomycetes	1
+P35187	blm	1	F5CF5BE9_004238-T1	representative	0.0038	Saccharomyces	Saccharomycetes	3
+P35187	blm	2	FF2448FF_000309-T1	representative	0.1050	Saccharomycetaceae sp.	Saccharomycetes	2
+P35187	blm	3	FDB8D0B0_006783-T1	representative	0.1301	Saccharomyces	Saccharomycetes	1
+P35187	blm	4	F11BFBB5_000789-T1	representative	0.5610	Lachancea	Saccharomycetes	6
+P35187	blm	5	F24B6665_002639-T1	representative	1.1693	Lizanozyma	Pichiomycetes	1
+P35187	blm	6	FBDAC906_005898-T1	representative	1.2406	Metschnikowia	Pichiomycetes	1
+P35187	blm	7	F181BEB9_004156-T1	representative	1.5866	Nakaseomyces	Saccharomycetes	85
+P35187	blm	8	Q09811	reference	1.8889			
+P35187	blm	9	FEA93016_025410-T1	representative	1.9143	Hemileia	Pucciniomycetes	1
+P35187	blm	10	Q9P8H3	reference	1.9486			
+P40562	fancm	1	F5CF5BE9_001531-T1	representative	0.0000	Saccharomyces	Saccharomycetes	10
+P40562	fancm	2	FCDCE9C2_002902-T1	representative	0.0104	Saccharomyces	Saccharomycetes	1475
+P40562	fancm	3	F88F43D9_001902-T1	representative	0.4987	Zygotorulaspora	Saccharomycetes	739
+P40562	fancm	4	FB28E80A_004761-T1	representative	0.5249	Maudiozyma	Saccharomycetes	42
+P40562	fancm	5	FC8A2777_009528-T1	representative	0.5827	Kazachstania	Saccharomycetes	14
+P40562	fancm	6	F5DD4DFB_003905-T1	representative	0.8027	Saccharomycodes	Saccharomycetes	25
+P40562	fancm	7	F6417CA7_001402-T1	representative	0.8569	Gotozyma	Saccharomycetes	42
+P40562	fancm	8	F2E85336_005748-T1	representative	1.3010	Debaryomyces	Pichiomycetes	192
+P40562	fancm	9	F5E5BCCF_004478-T1	representative	1.3067	Pichia	Pichiomycetes	102
+P40562	fancm	10	F8A282C4_001080-T1	representative	1.3096	Ogataea	Pichiomycetes	133
+Q00578	xpb	1	F620E934_001041-T1	representative	0.0466	Saccharomyces	Saccharomycetes	3
+Q00578	xpb	2	F0CFFC64_011836-T1	representative	0.0566	Saccharomyces	Saccharomycetes	16
+Q00578	xpb	3	F45B9513_000917-T1	representative	0.0571	Saccharomyces	Saccharomycetes	2
+Q00578	xpb	4	F014419F_005075-T1	representative	0.0893	Saccharomyces	Saccharomycetes	1
+Q00578	xpb	5	FC6F3E5B_000870-T1	representative	0.1463	Saccharomyces	Saccharomycetes	1
+Q00578	xpb	6	FF60AB96_000739-T1	representative	0.1463	Saccharomyces	Saccharomycetes	1
+Q00578	xpb	7	F23F94E7_000932-T1	representative	0.1666	Saccharomyces	Saccharomycetes	1
+Q00578	xpb	8	F8FD7671_001242-T1	representative	0.2520	Hansenula	Saccharomycetes	2
+Q00578	xpb	9	FAD4EDE5_001034-T1	representative	0.2546	Nakaseomyces	Saccharomycetes	2
+Q00578	xpb	10	F39920D3_002961-T1	representative	0.2658	Nakaseomyces	Saccharomycetes	5
+Q09811	blm	1	FEA93016_025410-T1	representative	1.2339	Hemileia	Pucciniomycetes	1
+Q09811	blm	2	FE3D736F_007067-T1	representative	1.4385	Melampsora	Pucciniomycetes	1
+Q09811	blm	3	Q9P8H3	reference	1.5247			
+Q09811	blm	4	F83F2AF0_017077-T1	representative	1.7511	Erythrobasidium	Cystobasidiomycetes	2
+Q09811	blm	5	F11BFBB5_000789-T1	representative	1.7870	Lachancea	Saccharomycetes	6
+Q09811	blm	6	F181BEB9_004156-T1	representative	1.8239	Nakaseomyces	Saccharomycetes	85
+Q09811	blm	7	Q7SDG4	reference	1.8399			
+Q09811	blm	8	F24B6665_002639-T1	representative	1.8458	Lizanozyma	Pichiomycetes	1
+Q09811	blm	9	P35187	reference	1.8889			
+Q09811	blm	10	F5CF5BE9_004238-T1	representative	1.8926	Saccharomyces	Saccharomycetes	3
+Q7SDF3	fancm	1	FE79280A_002274-T1	representative	0.0243	Neurospora	Sordariomycetes	1
+Q7SDF3	fancm	2	FCCAE07A_008140-T1	representative	0.0402	Neurospora	Sordariomycetes	1
+Q7SDF3	fancm	3	F0E91970_006762-T1	representative	0.4518	Sordariomycetes sp.	Sordariomycetes	7
+Q7SDF3	fancm	4	A4RN08	reference	0.6151			
+Q7SDF3	fancm	5	F7D66D77_000733-T1	representative	0.6738	Colletotrichum	Sordariomycetes	17
+Q7SDF3	fancm	6	F6E238BB_007347-T1	representative	0.6798	Colletotrichum	Sordariomycetes	6968
+Q7SDF3	fancm	7	F8889C77_014260-T1	representative	0.7229	Fusarium	Sordariomycetes	73
+Q7SDF3	fancm	8	FCBFD919_008783-T1	representative	0.7264	Fusarium	Sordariomycetes	3
+Q7SDF3	fancm	9	FCBFD919_012982-T1	representative	0.7573	Fusarium	Sordariomycetes	10
+Q7SDF3	fancm	10	F1B5F3CC_006085-T1	representative	0.7705	Verticillium	Sordariomycetes	1
+Q7SDG4	blm	1	Q9P8H3	reference	1.4823			
+Q7SDG4	blm	2	Q09811	reference	1.8399			
+Q7SDG4	blm	3	FEA93016_025410-T1	representative	1.8653	Hemileia	Pucciniomycetes	1
+Q7SDG4	blm	4	FE3D736F_007067-T1	representative	2.0698	Melampsora	Pucciniomycetes	1
+Q7SDG4	blm	5	F83F2AF0_017077-T1	representative	2.1260	Erythrobasidium	Cystobasidiomycetes	2
+Q7SDG4	blm	6	F11BFBB5_000789-T1	representative	2.1620	Lachancea	Saccharomycetes	6
+Q7SDG4	blm	7	F181BEB9_004156-T1	representative	2.1988	Nakaseomyces	Saccharomycetes	85
+Q7SDG4	blm	8	F24B6665_002639-T1	representative	2.2208	Lizanozyma	Pichiomycetes	1
+Q7SDG4	blm	9	P35187	reference	2.2638			
+Q7SDG4	blm	10	F5CF5BE9_004238-T1	representative	2.2676	Saccharomyces	Saccharomycetes	3
+Q9HE09	fancm	1	F4F3D201_001438-T1	representative	0.0081	Schizosaccharomyces	Schizosaccharomycetes	63
+Q9HE09	fancm	2	F860C58B_004429-T1	representative	1.1026	Schizosaccharomyces	Schizosaccharomycetes	4
+Q9HE09	fancm	3	Q9UT23	reference	2.0698			
+Q9HE09	fancm	4	F602A758_002910-T1	representative	2.1215	Schizosaccharomyces	Schizosaccharomycetes	67
+Q9HE09	fancm	5	F1168AC6_003547-T1	representative	2.3245	Taphrina	Taphrinomycetes	16
+Q9HE09	fancm	6	FFFB015E_005827-T1	representative	2.3765	Orbilia	Orbiliomycetes	66
+Q9HE09	fancm	7	F64935A0_004791-T1	representative	2.3968	Saitoella	Saitoellomycetes	1
+Q9HE09	fancm	8	F6365D46_005391-T1	representative	2.4018	Saitoella	Saitoellomycetes	1
+Q9HE09	fancm	9	F4173319_000071-T1	representative	2.4518	Neolecta	Neolectomycetes	1
+Q9HE09	fancm	10	F1AD082B_000346-T1	representative	2.4556	Protomyces	Taphrinomycetes	6
+Q9P8H3	blm	1	Q7SDG4	reference	1.4823			
+Q9P8H3	blm	2	Q09811	reference	1.5247			
+Q9P8H3	blm	3	FEA93016_025410-T1	representative	1.5501	Hemileia	Pucciniomycetes	1
+Q9P8H3	blm	4	FE3D736F_007067-T1	representative	1.7547	Melampsora	Pucciniomycetes	1
+Q9P8H3	blm	5	F83F2AF0_017077-T1	representative	1.8108	Erythrobasidium	Cystobasidiomycetes	2
+Q9P8H3	blm	6	F11BFBB5_000789-T1	representative	1.8468	Lachancea	Saccharomycetes	6
+Q9P8H3	blm	7	F181BEB9_004156-T1	representative	1.8836	Nakaseomyces	Saccharomycetes	85
+Q9P8H3	blm	8	F24B6665_002639-T1	representative	1.9056	Lizanozyma	Pichiomycetes	1
+Q9P8H3	blm	9	P35187	reference	1.9486			
+Q9P8H3	blm	10	F5CF5BE9_004238-T1	representative	1.9524	Saccharomyces	Saccharomycetes	3
+Q9UT23	fancm	1	F602A758_002910-T1	representative	0.4496	Schizosaccharomyces	Schizosaccharomycetes	67
+Q9UT23	fancm	2	F1168AC6_003547-T1	representative	1.6876	Taphrina	Taphrinomycetes	16
+Q9UT23	fancm	3	FFFB015E_005827-T1	representative	1.7397	Orbilia	Orbiliomycetes	66
+Q9UT23	fancm	4	F64935A0_004791-T1	representative	1.7600	Saitoella	Saitoellomycetes	1
+Q9UT23	fancm	5	F6365D46_005391-T1	representative	1.7650	Saitoella	Saitoellomycetes	1
+Q9UT23	fancm	6	F4173319_000071-T1	representative	1.8150	Neolecta	Neolectomycetes	1
+Q9UT23	fancm	7	F1AD082B_000346-T1	representative	1.8188	Protomyces	Taphrinomycetes	6
+Q9UT23	fancm	8	F2215118_010119-T1	representative	1.8429	Maublancomyces	Pezizomycetes	4
+Q9UT23	fancm	9	F0BF4707_001165-T1	representative	1.8484	Sporendonema	Eurotiomycetes	1
+Q9UT23	fancm	10	FF9F0E74_007182-T1	representative	1.8510	Morchella	Pezizomycetes	148

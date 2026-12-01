@@ -1,0 +1,9 @@
+step	n_refs	refs_not_found_by_own_hmm	ref_min	ref_max	proposed_min_score	n_decoys_at_or_above	max_decoy_score	n_other_step_refs_at_or_above	loo_n	loo_not_found	loo_min
+polh	2	0	1071.3	1101.8	1071.3	2	1101.8	0	2	0	105.2
+polk	2	0	499.3	1844.7	499.3	3	1844.7	0	2	0	157.4
+rad18	4	0	518.0	727.8	518.0	0	19.5	0	4	0	212.4
+rad5	4	0	1702.1	1799.9	1702.1	1	1702.1	0	4	0	668.2
+rad6	5	0	308.1	329.8	308.1	0	135.3	0	5	0	275.1
+rev1	2	0	1804.4	1897.3	1804.4	2	1897.3	0	2	0	226.7
+rev3	3	0	1891.6	2930.9	1891.6	0	327.7	0	3	0	958.3
+rev7	2	0	378.6	455.9	378.6	0	50.5	0	2	0	22.5

@@ -1,0 +1,13 @@
+hmm_hits	target_of	proteins
+xpf	xpf	22568
+ercc1	ercc1	21543
+mus81	mus81	14408
+ercc1	no_target	133
+ercc1	mus81	51
+xpf	mus81	40
+xpf	no_target	33
+ercc1	xpf	21
+mus81	no_target	19
+xpf	ercc1	5
+mus81	ercc1	2
+mus81	xpf	2

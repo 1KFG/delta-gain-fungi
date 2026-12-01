@@ -1,0 +1,9 @@
+hmm	protein	entry	best_score	best_cov	n_domains_ge_min	union_cov	pass_best	pass_union
+xpc	sp|P14736|RAD4_YEAST	sp|P14736|RAD4_YEAST	863.1	0.998	1	0.998	True	True
+xpc	sp|Q06665|RAD34_YEAST	sp|Q06665|RAD34_YEAST	869.9	1.0	1	1.0	True	True
+xpc	sp|Q10445|RHP41_SCHPO	sp|Q10445|RHP41_SCHPO	857.7	0.92	1	0.92	True	True
+xpc	sp|P87235|RHP42_SCHPO	sp|P87235|RHP42_SCHPO	943.9	0.982	1	0.982	True	True
+xpc	sp|Q01831|XPC_HUMAN	sp|Q01831|XPC_HUMAN	186.9	0.549	1	0.549	True	True
+xpc	sp|P51612|XPC_MOUSE	sp|P51612|XPC_MOUSE	190.7	0.558	2	0.732	True	True
+xpc	sp|Q24595|XPC_DROME	sp|Q24595|XPC_DROME	221.0	0.55	1	0.55	True	True
+xpc	sp|Q8W489|RAD4_ARATH	sp|Q8W489|RAD4_ARATH	170.3	0.7	2	0.857	True	True

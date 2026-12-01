@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "rad55": 1125,
+  "rad57": 277,
+  "rad51": 31,
+  "dmc1": 35
+ },
+ "allocation": {
+  "rad51": 31,
+  "dmc1": 35,
+  "rad57": 167,
+  "rad55": 167
+ },
+ "max_reps": 400,
+ "selected_dmc1": 35,
+ "selected_rad51": 31,
+ "selected_rad55": 167,
+ "selected_rad57": 167,
+ "representatives_total": 1468,
+ "representatives_selected": 400,
+ "clusters": 1468,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

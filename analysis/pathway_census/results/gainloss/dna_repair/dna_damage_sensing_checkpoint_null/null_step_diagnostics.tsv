@@ -1,0 +1,7 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+stationary_match0.1	dun1	2000	107	106.861	97	116	0.5915	1	2.83	1	6	1	0.1235	0	1	1	1.4485	0	0.0315	0	441.2655
+stationary_match0.1	atm	2000	1420	1388.6135	1285.975	1483	0.325	16	12.713	1	32	66	68.116	50	86	3	2.2755	2	14.442	0	2.584
+stationary_match0.1	atr	2000	1388	1321.5995	1253.975	1416	0.095	8	10.497	2	24	89	94.3305	75	113	4	1.8565	8	20.277	0	6.4285
+stationary	dun1	2000	107	833.044	0	1609	0.529	1	0.94	0	4	1	1.0465	0	5	1	0.2485	0	0.2825	0.1305	1
+stationary	atm	2000	1420	1085.18	390.975	1465	0.13	16	46.098	3	126.025	66	50.9	8	82	3	10.067	2	10.9545	0	1
+stationary	atr	2000	1388	806.5025	239	1356.025	0.009	8	52.9895	6	104	89	53.0515	4	104	4	11.5985	8	11.7145	0	1

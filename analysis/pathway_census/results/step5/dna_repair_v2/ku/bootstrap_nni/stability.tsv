@@ -1,0 +1,6 @@
+step	measure	trees	of	fraction
+ku70	default rule target exists	50	50	1.0000
+ku70	target leaf set equals the best-tree target	3	50	0.0600
+ku80	default rule target exists	50	50	1.0000
+ku80	target leaf set equals the best-tree target	0	50	0.0000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

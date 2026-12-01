@@ -1,0 +1,130 @@
+id: rad52
+verified: false
+routes: []
+steps:
+- id: rad52
+  name: 'Rad52 (Rad52 of Saccharomyces cerevisiae, Rad22 of Schizosaccharomyces pombe,
+    Mus-11 of Neurospora crassa, RadC of Aspergillus nidulans) [S. cerevisiae: RAD52;
+    S. pombe: rad22; human: RAD52]'
+  ec: null
+  refs:
+  - accession: P06778
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD52
+    pmid: '15205482'
+    verified: false
+    uniprot_checked: true
+  - accession: P36592
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad22
+    pmid: '17208257'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9HGI2
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-11
+    pmid: '11129042'
+    verified: false
+    uniprot_checked: false
+  - accession: Q96UP6
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: radC
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  - accession: Q8NK72
+    species: Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958)
+    gene_name: RHM52
+    pmid: '15846337'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q12223
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD59
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O42905
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rti1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF04098
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Rad51 mediator and strand annealing. UniProt function text of P06778 (RAD52,
+    Saccharomyces cerevisiae), quoted: "Involved in DNA double-strand break (DSB)
+    repair and recombination. Promotes the annealing of complementary single-stranded
+    DNA and by stimulation of the RAD51 recombinase" EVIDENCE (GO evidence codes of
+    the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): P06778 RAD52 (Saccharomyces cerevisiae) level A; P36592 rad22
+    (Schizosaccharomyces pombe) level A; Q9HGI2 mus-11 (Neurospora crassa) level C;
+    Q96UP6 radC (Aspergillus nidulans) level C; Q8NK72 RHM52 (Pyricularia oryzae)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF04098; per reference: P06778 PF04098 (471 aa); P36592 PF04098 (469 aa); Q9HGI2
+    PF04098 (600 aa); Q96UP6 PF04098 (582 aa); Q8NK72 PF04098 (555 aa). CUT (PROPOSED):
+    conserved N-terminal Rad52 domain, variable C-terminus; HMM on the N-terminal
+    domain. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: Rad59 and Rti1 (Rad22B of S. pombe) share the Rad52 N-terminal domain: tree
+    needed. Whether Rti1 is closer to Rad52 or to Rad59 is not checked. CLASS: repair.
+    PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD52 (Saccharomyces cerevisiae);
+    rad22 (Schizosaccharomyces pombe); mus-11 (Neurospora crassa); radC (Aspergillus
+    nidulans); RHM52 (Pyricularia oryzae). A gene name is valid only with its organism.'
+- id: rad59
+  name: 'Rad52 paralog Rad59 [S. cerevisiae: RAD59]'
+  ec: null
+  refs:
+  - accession: Q12223
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD59
+    pmid: '11238918'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P06778
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD52
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P36592
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad22
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O42905
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rti1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF04098
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Strand annealing. A candidate lineage-specific paralog. UniProt function
+    text of Q12223 (RAD59, Saccharomyces cerevisiae), quoted: "Involved in the repair
+    of double-strand breaks in DNA during vegetative growth via recombination and
+    single-strand annealing. Anneals complementary single-stranded DNA" EVIDENCE (GO
+    evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was read;
+    levels A-D are defined in the file header): Q12223 RAD59 (Saccharomyces cerevisiae)
+    level B. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF04098; per reference: Q12223 PF04098 (238 aa). CUT (PROPOSED): Rad52 N-terminal-like
+    domain only. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: SINGLE-REFERENCE STEP. The single-reference target rule of 2026-11-23 applies.
+    CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD59 (Saccharomyces
+    cerevisiae). A gene name is valid only with its organism.'

@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "rev1": 405,
+  "polh": 402,
+  "polk": 145
+ },
+ "allocation": {
+  "polk": 100,
+  "polh": 100,
+  "rev1": 100
+ },
+ "max_reps": 300,
+ "selected_polh": 100,
+ "selected_polk": 100,
+ "selected_rev1": 100,
+ "representatives_total": 952,
+ "representatives_selected": 300,
+ "clusters": 952,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

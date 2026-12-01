@@ -1,0 +1,41 @@
+{
+ "joint_id": "polx",
+ "n_leaves": 304,
+ "steps": [
+  "polx"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [
+  "P04053",
+  "P06746"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 2,
+ "n_decoys": 2,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 300,
+ "references": {
+  "polx": [
+   "P25615",
+   "Q09693"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "polx": {
+   "n_references": 2,
+   "refs_isolated": false,
+   "smallest_side_with_refs_size": 252,
+   "smallest_side_labelled_leaves": [
+    "P04053",
+    "P06746",
+    "P25615",
+    "Q09693"
+   ]
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

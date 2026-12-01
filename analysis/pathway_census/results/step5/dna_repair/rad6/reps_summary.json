@@ -1,0 +1,15 @@
+{
+ "clusters_by_step": {
+  "rad6": 2
+ },
+ "allocation": {
+  "rad6": 2
+ },
+ "max_reps": 300,
+ "selected_rad6": 2,
+ "representatives_total": 2,
+ "representatives_selected": 2,
+ "clusters": 2,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

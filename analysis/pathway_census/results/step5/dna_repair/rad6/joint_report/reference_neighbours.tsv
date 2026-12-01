@@ -1,0 +1,51 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+P06104	rad6	1	F75FF17E_005136-T1	representative	0.3031	Kurtzmaniella	Pichiomycetes	15015
+P06104	rad6	2	P52493	reference	0.3821			
+P06104	rad6	3	Q96UP5	reference	0.4126			
+P06104	rad6	4	P23566	reference	0.5037			
+P06104	rad6	5	FFEDF26F_009775-T1	representative	0.7425	Strobilomyces	Agaricomycetes	7699
+P06104	rad6	6	P0CS16	reference	0.9007			
+P06104	rad6	7	P15731	decoy	2.1911			
+P06104	rad6	8	P14682	decoy	2.2950			
+P06104	rad6	9	P21734	decoy	2.8922			
+P06104	rad6	10	P52490	decoy	2.9289			
+P0CS16	rad6	1	FFEDF26F_009775-T1	representative	0.4672	Strobilomyces	Agaricomycetes	7699
+P0CS16	rad6	2	P23566	reference	0.5520			
+P0CS16	rad6	3	P52493	reference	0.6736			
+P0CS16	rad6	4	Q96UP5	reference	0.7040			
+P0CS16	rad6	5	F75FF17E_005136-T1	representative	0.7751	Kurtzmaniella	Pichiomycetes	15015
+P0CS16	rad6	6	P06104	reference	0.9007			
+P0CS16	rad6	7	P15731	decoy	2.5531			
+P0CS16	rad6	8	P14682	decoy	2.6571			
+P0CS16	rad6	9	P21734	decoy	3.2543			
+P0CS16	rad6	10	P52490	decoy	3.2910			
+P23566	rad6	1	P52493	reference	0.2765			
+P23566	rad6	2	Q96UP5	reference	0.3070			
+P23566	rad6	3	F75FF17E_005136-T1	representative	0.3780	Kurtzmaniella	Pichiomycetes	15015
+P23566	rad6	4	FFEDF26F_009775-T1	representative	0.3938	Strobilomyces	Agaricomycetes	7699
+P23566	rad6	5	P06104	reference	0.5037			
+P23566	rad6	6	P0CS16	reference	0.5520			
+P23566	rad6	7	P15731	decoy	2.1561			
+P23566	rad6	8	P14682	decoy	2.2600			
+P23566	rad6	9	P21734	decoy	2.8572			
+P23566	rad6	10	P52490	decoy	2.8939			
+P52493	rad6	1	Q96UP5	reference	0.0809			
+P52493	rad6	2	F75FF17E_005136-T1	representative	0.2565	Kurtzmaniella	Pichiomycetes	15015
+P52493	rad6	3	P23566	reference	0.2765			
+P52493	rad6	4	P06104	reference	0.3821			
+P52493	rad6	5	FFEDF26F_009775-T1	representative	0.5154	Strobilomyces	Agaricomycetes	7699
+P52493	rad6	6	P0CS16	reference	0.6736			
+P52493	rad6	7	P15731	decoy	2.0346			
+P52493	rad6	8	P14682	decoy	2.1385			
+P52493	rad6	9	P21734	decoy	2.7357			
+P52493	rad6	10	P52490	decoy	2.7724			
+Q96UP5	rad6	1	P52493	reference	0.0809			
+Q96UP5	rad6	2	F75FF17E_005136-T1	representative	0.2870	Kurtzmaniella	Pichiomycetes	15015
+Q96UP5	rad6	3	P23566	reference	0.3070			
+Q96UP5	rad6	4	P06104	reference	0.4126			
+Q96UP5	rad6	5	FFEDF26F_009775-T1	representative	0.5459	Strobilomyces	Agaricomycetes	7699
+Q96UP5	rad6	6	P0CS16	reference	0.7040			
+Q96UP5	rad6	7	P15731	decoy	2.0650			
+Q96UP5	rad6	8	P14682	decoy	2.1690			
+Q96UP5	rad6	9	P21734	decoy	2.7662			
+Q96UP5	rad6	10	P52490	decoy	2.8028			

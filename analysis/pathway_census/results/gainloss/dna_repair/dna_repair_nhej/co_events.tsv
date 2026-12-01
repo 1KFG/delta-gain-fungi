@@ -1,0 +1,9 @@
+root	step_a	step_b	event_a	event_b	model_a	model_b	n_events_a	n_events_b	n_eligible_b	observed	expected	perm_mean	p	q
+Blastocladiomycota	ku70	ku80	gain	gain	ARD	ER	0	1	58	0	NA	NA	NA	NA
+Blastocladiomycota	ku70	ku80	loss	loss	ARD	ER	49	57	3148	15	0.832909783989835	0.8371	9.99900009999e-05	0.0001999800019998
+Blastocladiomycota	ku70	ku80	gain	loss	ARD	ER	0	57	3148	0	NA	NA	NA	NA
+Blastocladiomycota	ku70	ku80	loss	gain	ARD	ER	49	1	58	0	0.0344827586206897	0.0357	1	1
+Chytridiomycota	ku70	ku80	gain	gain	ARD	ER	0	1	58	0	NA	NA	NA	NA
+Chytridiomycota	ku70	ku80	loss	loss	ARD	ER	49	57	3148	15	0.832909783989835	0.8313	9.99900009999e-05	0.0001999800019998
+Chytridiomycota	ku70	ku80	gain	loss	ARD	ER	0	57	3148	0	NA	NA	NA	NA
+Chytridiomycota	ku70	ku80	loss	gain	ARD	ER	49	1	58	0	0.0344827586206897	0.0357	1	1

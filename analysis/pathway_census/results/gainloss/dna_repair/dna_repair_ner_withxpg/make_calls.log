@@ -1,0 +1,7 @@
+step=csb source=placed n_reps=1654 n_present=954 n_absent=696 n_NA=4 n_call_genomes_not_in_reps=15671 n_rep_calls_but_NA=0
+step=rad16_ggr source=placed n_reps=1654 n_present=1564 n_absent=86 n_NA=4 n_call_genomes_not_in_reps=21215 n_rep_calls_but_NA=0
+step=xpb source=placed n_reps=1654 n_present=1636 n_absent=14 n_NA=4 n_call_genomes_not_in_reps=21425 n_rep_calls_but_NA=0
+step=xpd source=placed n_reps=1654 n_present=1122 n_absent=528 n_NA=4 n_call_genomes_not_in_reps=18129 n_rep_calls_but_NA=0
+step=xpg source=placed n_reps=1654 n_present=1561 n_absent=89 n_NA=4 n_call_genomes_not_in_reps=21012 n_rep_calls_but_NA=0
+step=ercc1 source=placed n_reps=1654 n_present=1518 n_absent=132 n_NA=4 n_call_genomes_not_in_reps=19520 n_rep_calls_but_NA=0
+step=xpf source=placed n_reps=1654 n_present=1475 n_absent=175 n_NA=4 n_call_genomes_not_in_reps=20120 n_rep_calls_but_NA=0

@@ -1,0 +1,4 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+dun1	placed	1654	108	1542	4	5245	0
+atm	placed	1654	1429	221	4	20064	0
+atr	placed	1654	1397	253	4	19781	0

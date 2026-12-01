@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+ercc1	default rule target exists	49	50	0.9800
+ercc1	target leaf set equals the best-tree target	0	50	0.0000
+mus81	default rule target exists	49	50	0.9800
+mus81	target leaf set equals the best-tree target	0	50	0.0000
+xpf	default rule target exists	47	50	0.9400
+xpf	target leaf set equals the best-tree target	0	50	0.0000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

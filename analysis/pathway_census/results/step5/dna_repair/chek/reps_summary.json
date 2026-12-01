@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "chek2": 1503,
+  "chek1": 212,
+  "dun1": 143
+ },
+ "allocation": {
+  "dun1": 100,
+  "chek1": 100,
+  "chek2": 100
+ },
+ "max_reps": 300,
+ "selected_chek1": 100,
+ "selected_chek2": 100,
+ "selected_dun1": 100,
+ "representatives_total": 1858,
+ "representatives_selected": 300,
+ "clusters": 1858,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

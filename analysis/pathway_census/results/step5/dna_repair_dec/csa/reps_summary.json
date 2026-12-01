@@ -1,0 +1,15 @@
+{
+ "clusters_by_step": {
+  "csa": 633
+ },
+ "allocation": {
+  "csa": 300
+ },
+ "max_reps": 300,
+ "selected_csa": 300,
+ "representatives_total": 633,
+ "representatives_selected": 300,
+ "clusters": 633,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -1,0 +1,308 @@
+id: reca
+verified: false
+routes: []
+steps:
+- id: rad51
+  name: 'Rad51 recombinase (Rad51 of Saccharomyces cerevisiae, Rhp51 of Schizosaccharomyces
+    pombe, Mei-3 of Neurospora crassa, UvsC of Aspergillus nidulans) [S. cerevisiae:
+    RAD51; S. pombe: rhp51; human: RAD51]'
+  ec: null
+  refs:
+  - accession: P25454
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD51
+    pmid: '20371520'
+    verified: false
+    uniprot_checked: true
+  - accession: P36601
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad51
+    pmid: '15899844'
+    verified: false
+    uniprot_checked: true
+  - accession: Q99133
+    species: Mycosarcoma maydis
+    gene_name: RAD51
+    pmid: '9071580'
+    verified: false
+    uniprot_checked: false
+  - accession: Q1K929
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mei-3
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: P78579
+    species: Aspergillus nidulans
+    gene_name: uvsC
+    pmid: '9202381'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P25453
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DMC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O42634
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: dmc1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P38953
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD55
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25301
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD57
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74331
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rlp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P0A7G6
+    species: Escherichia coli (strain K12)
+    gene_name: recA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF08423
+  - PF14520
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Strand exchange in mitotic and meiotic recombination. UniProt function
+    text of P25454 (RAD51, Saccharomyces cerevisiae), quoted: "Homologous DNA recombinase
+    that catalyzes strand exchange, a key step in DNA repair through homologous recombination
+    (HR) (PubMed:14562106, PubMed:1581961, PubMed:20371520, PubMed:7634335, PubMed:8066464).
+    Binds to single-stranded DNA (ssDNA) in an ..." EVIDENCE (GO evidence codes of
+    the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): P25454 RAD51 (Saccharomyces cerevisiae) level A; P36601 rad51
+    (Schizosaccharomyces pombe) level A; Q99133 RAD51 (Mycosarcoma maydis) level C;
+    Q1K929 mei-3 (Neurospora crassa, unreviewed) level C; P78579 uvsC (Aspergillus
+    nidulans, unreviewed) level C. DOMAINS (Pfam ids of the UniProt entries): common
+    to all references: PF08423, PF14520; per reference: P25454 PF08423,PF14520 (400
+    aa); P36601 PF08423,PF14520 (365 aa); Q99133 PF08423,PF14520 (339 aa); Q1K929
+    PF08423,PF14520 (353 aa); P78579 PF08423,PF14520 (348 aa). CUT (PROPOSED): N-terminal
+    helix-hairpin-helix domain and the RecA-like ATPase core; the core is shared by
+    the whole RecA family. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: RecA family: Rad51, Dmc1, Rad55, Rad57 and further paralogs (Rlp1,
+    Rdl1 of S. pombe). One joint tree for rad51, dmc1, rad55 and rad57. CLASS: repair.
+    PROTECTANT LINK (PROPOSED): none proposed. Gene names: RAD51 (Saccharomyces cerevisiae);
+    rad51 (Schizosaccharomyces pombe); RAD51 (Mycosarcoma maydis); mei-3 (Neurospora
+    crassa); uvsC (Aspergillus nidulans). A gene name is valid only with its organism.'
+- id: dmc1
+  name: 'Dmc1 meiotic recombinase [S. cerevisiae: DMC1; S. pombe: dmc1; human: DMC1]'
+  ec: null
+  refs:
+  - accession: P25453
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DMC1
+    pmid: '22955832'
+    verified: false
+    uniprot_checked: true
+  - accession: O42634
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: dmc1
+    pmid: '15899844'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P25454
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD51
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P36601
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad51
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q99133
+    species: Mycosarcoma maydis
+    gene_name: RAD51
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25301
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD57
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF08423
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Meiosis-specific. A candidate loss step: loss of Dmc1 is reported in several
+    fungal lineages (curator''s memory; no PMID verified in this pass). UniProt function
+    text of P25453 (DMC1, Saccharomyces cerevisiae), quoted: "Homologous DNA recombinase
+    that catalyzes strand exchange during meiotic recombination (PubMed:11551925,
+    PubMed:15620352, PubMed:22955832, PubMed:23769192, PubMed:9335591). Specifically
+    required for meiotic recombination, facilitating the search and repair ..." EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P25453 DMC1 (Saccharomyces cerevisiae)
+    level A; O42634 dmc1 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF08423; per reference: P25453
+    PF08423,PF14520 (334 aa); O42634 PF08423 (332 aa). CUT (PROPOSED): as rad51. No
+    reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys
+    is needed for a step call (paralog-rich or promiscuous family). RISK: As rad51.
+    Dmc1 and Rad51 are close paralogs. CLASS: repair. PROTECTANT LINK (PROPOSED):
+    none proposed. Gene names: DMC1 (Saccharomyces cerevisiae); dmc1 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'
+- id: rad55
+  name: 'Rad51 paralog Rad55 (Rhp55 of Schizosaccharomyces pombe) [S. cerevisiae:
+    RAD55; S. pombe: rhp55]'
+  ec: null
+  refs:
+  - accession: P38953
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD55
+    pmid: '9679065'
+    verified: false
+    uniprot_checked: true
+  - accession: O14129
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp55
+    pmid: '12628934'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P25454
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD51
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25301
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD57
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25453
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DMC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74331
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rlp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O13800
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rdl1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any: []
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Rad51 mediator, with Rad57. UniProt function text of P38953 (RAD55, Saccharomyces
+    cerevisiae), quoted: "Required for radiation resistance and meiotic viability
+    and presumably acts in recombination and recombinational DNA repair pathways"
+    EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper
+    was read; levels A-D are defined in the file header): P38953 RAD55 (Saccharomyces
+    cerevisiae) level B; O14129 rhp55 (Schizosaccharomyces pombe) level B. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: none; per reference:
+    P38953 PF06745 (406 aa); O14129 none (350 aa). CUT (PROPOSED): RecA-like core
+    only. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with
+    the decoys is needed for a step call (paralog-rich or promiscuous family). RISK:
+    As rad51. Rad51 paralogs diverge fast; an HMM of two references may miss orthologs.
+    Rlp1 and Rdl1 of S. pombe (XRCC2-like and RAD51D-like, UniProt names) are named
+    leaves, not steps. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene
+    names: RAD55 (Saccharomyces cerevisiae); rhp55 (Schizosaccharomyces pombe). A
+    gene name is valid only with its organism.'
+- id: rad57
+  name: 'Rad51 paralog Rad57 (Rhp57 of Schizosaccharomyces pombe) [S. cerevisiae:
+    RAD57; S. pombe: rhp57]'
+  ec: null
+  refs:
+  - accession: P25301
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD57
+    pmid: '9679065'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UUL2
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp57
+    pmid: '10747044'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P25454
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD51
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P38953
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD55
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25453
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DMC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74331
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rlp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O13800
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rdl1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF08423
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Rad51 mediator, with Rad55. UniProt function text of P25301 (RAD57, Saccharomyces
+    cerevisiae), quoted: "Participates in the repair of X-ray-induced damage to DNA
+    and in meiosis. It may act in part by stabilizing a repair complex of other RAD
+    genes" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): P25301 RAD57 (Saccharomyces
+    cerevisiae) level B; Q9UUL2 rhp57 (Schizosaccharomyces pombe) level B. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF08423; per reference:
+    P25301 PF08423 (460 aa); Q9UUL2 PF08423 (354 aa). CUT (PROPOSED): RecA-like core
+    only. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with
+    the decoys is needed for a step call (paralog-rich or promiscuous family). RISK:
+    As rad55. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names:
+    RAD57 (Saccharomyces cerevisiae); rhp57 (Schizosaccharomyces pombe). A gene name
+    is valid only with its organism.'

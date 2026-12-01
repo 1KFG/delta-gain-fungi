@@ -1,0 +1,5 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+asr_match0.1	ku70	2000	1532	1473.7215	1387	1545	0.075	0	0.024	0	0	49	48.506	36	61	0	0.0085	8	12.3045	0	1.8845
+asr_match0.1	ku80	2000	1518	1451.234	1372	1523	0.047	1	3.0845	0	10	57	55.5535	42	69	0	0.6215	7	13.464	0	2.092
+stationary	ku70	2000	1532	0	0	0	0	0	0	0	0	49	0	0	0	0	0	8	0	1	1
+stationary	ku80	2000	1518	801.114	101	1509.05	0.0145	1	30.056	0	66	57	29.559	0	66	0	7.4865	7	7.2785	0	1

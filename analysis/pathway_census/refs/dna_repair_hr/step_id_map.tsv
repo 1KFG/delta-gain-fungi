@@ -1,0 +1,19 @@
+old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
+mre11	mre11	MRE11	rad32	MRE11	active
+rad50	rad50	RAD50	rad50	RAD50	active
+xrs2	nbs1	XRS2	nbs1	NBN (NBS1)	parked
+sae2	ctip	SAE2	ctp1	RBBP8 (CtIP)	parked
+rad51	rad51	RAD51	rhp51	RAD51	active
+dmc1	dmc1	DMC1	dmc1	DMC1	active
+rad55	rad55	RAD55	rhp55		active
+rad57	rad57	RAD57	rhp57		active
+rad52	rad52	RAD52	rad22	RAD52	active
+rad59	rad59	RAD59			active
+brh2	brca2			BRCA2	parked
+rad54	rad54	RAD54	rhp54	RAD54L	active
+rdh54	rdh54	RDH54	rdh54		active
+sgs1	blm	SGS1	rqh1	BLM	active
+mph1	fancm	MPH1	fml1; fml2	FANCM	active
+srs2	srs2	SRS2	srs2		active
+fbh1	fbh1		fbh1	FBH1	active
+mus81	mus81	MUS81	mus81	MUS81	active

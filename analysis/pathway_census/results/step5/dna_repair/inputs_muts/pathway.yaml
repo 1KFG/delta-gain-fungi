@@ -1,0 +1,333 @@
+id: muts
+verified: false
+routes: []
+steps:
+- id: msh2
+  name: 'MutS homolog Msh2 [S. cerevisiae: MSH2; S. pombe: msh2; human: MSH2]'
+  ec: null
+  refs:
+  - accession: P25847
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH2
+    pmid: '1334021'
+    verified: false
+    uniprot_checked: true
+  - accession: O74773
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: msh2
+    pmid: '9858548'
+    verified: false
+    uniprot_checked: true
+  - accession: O13396
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: msh-2
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q03834
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH6
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25336
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25846
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40965
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12175
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00488
+  - PF01624
+  - PF05188
+  - PF05190
+  - PF05192
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: mismatch recognition (Msh2-Msh6 and Msh2-Msh3). Loss of
+    MSH2 gives a mutator phenotype (see the hypermutator section of the review note).
+    UniProt function text of P25847 (MSH2, Saccharomyces cerevisiae), quoted: "Component
+    of the post-replicative DNA mismatch repair system (MMR). Forms two different
+    heterodimers: MutS alpha (MSH2-MSH6 heterodimer) and MutS beta (MSH2-MSH3 heterodimer),
+    which bind to DNA mismatches thereby initiating DNA repair. MSH2 seems to act
+    as ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): P25847 MSH2 (Saccharomyces
+    cerevisiae) level B; O74773 msh2 (Schizosaccharomyces pombe) level B; O13396 msh-2
+    (Neurospora crassa) level C. DOMAINS (Pfam ids of the UniProt entries): common
+    to all references: PF00488, PF01624, PF05188, PF05190, PF05192; per reference:
+    P25847 PF00488,PF01624,PF05188,PF05190,PF05192 (964 aa); O74773 PF00488,PF01624,PF05188,PF05190,PF05192
+    (982 aa); O13396 PF00488,PF01624,PF05188,PF05190,PF05192 (937 aa). CUT (PROPOSED):
+    MutS domains I to V; all are shared by the family; HMM on the full protein, call
+    by tree. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: MutS family with six paralogs in Saccharomyces cerevisiae (Msh1 to Msh6).
+    Msh4 and Msh5 are meiotic crossover proteins, not repair: they are decoys and
+    named leaves. CLASS: recognition. PROTECTANT LINK (PROPOSED): none proposed. Gene
+    names: MSH2 (Saccharomyces cerevisiae); msh2 (Schizosaccharomyces pombe); msh-2
+    (Neurospora crassa). A gene name is valid only with its organism.'
+- id: msh3
+  name: 'MutS homolog Msh3 [S. cerevisiae: MSH3; S. pombe: msh3; human: MSH3]'
+  ec: null
+  refs:
+  - accession: P25336
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH3
+    pmid: '8805366'
+    verified: false
+    uniprot_checked: true
+  - accession: P26359
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: msh3
+    pmid: '11333218'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SD11
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: msh-3
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CO92
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: MSH3
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  - accession: Q4P6I8
+    species: Mycosarcoma maydis
+    gene_name: MSH3
+    pmid: '17080091'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P25847
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q03834
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH6
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25846
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40965
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12175
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00488
+  - PF01624
+  - PF05188
+  - PF05190
+  - PF05192
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: recognition of insertion-deletion loops. UniProt function
+    text of P25336 (MSH3, Saccharomyces cerevisiae), quoted: "Component of the post-replicative
+    DNA mismatch repair system (MMR). Heterodimerizes with MSH2 to form MutS beta,
+    which binds to DNA mismatches thereby initiating DNA repair. MSH3 provides substrate-binding
+    and substrate specificity to the complex. When ..." EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): P25336 MSH3 (Saccharomyces cerevisiae) level A; P26359
+    msh3 (Schizosaccharomyces pombe) level B; Q7SD11 msh-3 (Neurospora crassa) level
+    C; P0CO92 MSH3 (Cryptococcus deneoformans) level C; Q4P6I8 MSH3 (Mycosarcoma maydis)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00488, PF01624, PF05188, PF05190, PF05192; per reference: P25336 PF00488,PF01624,PF05188,PF05190,PF05192
+    (1018 aa); P26359 PF00488,PF01624,PF05188,PF05190,PF05192 (993 aa); Q7SD11 PF00488,PF01624,PF05188,PF05190,PF05192
+    (1145 aa); P0CO92 PF00488,PF01624,PF05188,PF05190,PF05192 (1191 aa); Q4P6I8 PF00488,PF01624,PF05188,PF05190,PF05192
+    (1154 aa). CUT (PROPOSED): as msh2. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: As msh2. Many reviewed fungal MSH3 entries are annotation
+    by similarity. CLASS: recognition. PROTECTANT LINK (PROPOSED): none proposed.
+    Gene names: MSH3 (Saccharomyces cerevisiae); msh3 (Schizosaccharomyces pombe);
+    msh-3 (Neurospora crassa); MSH3 (Cryptococcus deneoformans); MSH3 (Mycosarcoma
+    maydis). A gene name is valid only with its organism.'
+- id: msh6
+  name: 'MutS homolog Msh6 [S. cerevisiae: MSH6; S. pombe: msh6; human: MSH6]'
+  ec: null
+  refs:
+  - accession: Q03834
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH6
+    pmid: '16702432'
+    verified: false
+    uniprot_checked: true
+  - accession: O74502
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: msh6
+    pmid: '11333218'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P25847
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25336
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25846
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40965
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12175
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00488
+  - PF01624
+  - PF05188
+  - PF05190
+  - PF05192
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: mismatch recognition (base-base mismatches). UniProt function
+    text of Q03834 (MSH6, Saccharomyces cerevisiae), quoted: "Component of the post-replicative
+    DNA mismatch repair system (MMR). Heterodimerizes with MSH2 to form MutS alpha,
+    which binds to DNA mismatches thereby initiating DNA repair. MSH6 provides substrate-binding
+    and substrate specificity to the complex. When ..." EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): Q03834 MSH6 (Saccharomyces cerevisiae) level B; O74502
+    msh6 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of the UniProt entries):
+    common to all references: PF00488, PF01624, PF05188, PF05190, PF05192; per reference:
+    Q03834 PF00488,PF01624,PF05188,PF05190,PF05192 (1242 aa); O74502 PF00488,PF01624,PF05188,PF05190,PF05192
+    (1254 aa). CUT (PROPOSED): as msh2, plus an N-terminal extension. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: As msh2. CLASS: recognition.
+    PROTECTANT LINK (PROPOSED): none proposed. Gene names: MSH6 (Saccharomyces cerevisiae);
+    msh6 (Schizosaccharomyces pombe). A gene name is valid only with its organism.'
+- id: msh1
+  name: 'mitochondrial MutS homolog Msh1 [S. cerevisiae: MSH1; S. pombe: msh1]'
+  ec: null
+  refs:
+  - accession: P25846
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH1
+    pmid: '7961998'
+    verified: false
+    uniprot_checked: true
+  - accession: O13921
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: msh1
+    pmid: '11859360'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P25847
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q03834
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH6
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P25336
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P40965
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12175
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MSH5
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00488
+  - PF01624
+  - PF05188
+  - PF05192
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Mitochondrial genome maintenance. Listed with a possible oxidative link
+    because mitochondrial DNA is exposed to respiratory ROS (PROPOSED, not tested).
+    UniProt function text of P25846 (MSH1, Saccharomyces cerevisiae), quoted: "Important
+    for mitochondrial DNA (mtDNA) stability and repair. Recognizes and binds to base-base
+    and small insertion-deletion mismatches in mtDNA. ATP binding and hydrolysis is
+    crucial for function. Binding to a mismatched base pair attenuates ATP ..." EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P25846 MSH1 (Saccharomyces cerevisiae)
+    level A; O13921 msh1 (Schizosaccharomyces pombe) level C. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF00488, PF01624, PF05188, PF05192;
+    per reference: P25846 PF00488,PF01624,PF05188,PF05192 (959 aa); O13921 PF00488,PF01624,PF05188,PF05192
+    (941 aa). CUT (PROPOSED): as msh2. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: As msh2. CLASS: recognition. PROTECTANT LINK (PROPOSED):
+    ox. Gene names: MSH1 (Saccharomyces cerevisiae); msh1 (Schizosaccharomyces pombe).
+    A gene name is valid only with its organism.'

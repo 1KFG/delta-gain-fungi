@@ -1,0 +1,5 @@
+step	proteins_with_hit	target	other_side	unassigned	assigned_proteins(assign_steps)	genomes_with_assigned	genomes_with_hit	not_extracted
+dmc1	10899	10836	51	6	10836	10381	10439	6
+rad51	20065	18502	31	1527	18502	18056	19561	5
+rad55	29243	18196	11030	3	18196	17188	19040	14
+rad57	16624	16585	33	1	16585	16152	16189	5

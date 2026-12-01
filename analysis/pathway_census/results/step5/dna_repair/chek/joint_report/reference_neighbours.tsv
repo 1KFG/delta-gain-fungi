@@ -1,0 +1,71 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+P0C198	chek1	1	FCFBA5A3_001718-T1	representative	0.1872	Ustanciosporium	Ustilaginomycetes	134
+P0C198	chek1	2	F2948AFF_000430-T1	representative	0.7000	Ceraceosorus	Exobasidiomycetes	2
+P0C198	chek1	3	FAB2FA7C_001963-T1	representative	0.7563	Quambalaria	Exobasidiomycetes	66
+P0C198	chek1	4	FCC35C4A_008069-T1	representative	0.8374	Tilletia	Exobasidiomycetes	2
+P0C198	chek1	5	FFA06BC4_005874-T1	representative	1.1850	Naganishia	Tremellomycetes	1
+P0C198	chek1	6	FF836252_001767-T1	representative	1.2158	Leccinum	Agaricomycetes	445
+P0C198	chek1	7	FA1C6A97_008942-T1	representative	1.2460	Cryptococcus	Tremellomycetes	3
+P0C198	chek1	8	FFB3C0EB_001695-T1	representative	1.3395	Cryptococcus	Tremellomycetes	5
+P0C198	chek1	9	F5DAAAF3_010086-T1	representative	1.3987	Moniliella	Moniliellomycetes	2
+P0C198	chek1	10	F36687D7_002166-T1	representative	1.4651	Mixia	Mixiomycetes	53
+P22216	chek2	1	FE09D8D3_000338-T1	representative	0.4747	Williopsis	Saccharomycetes	1
+P22216	chek2	2	FE0884B1_003835-T1	representative	0.7648	Pichia	Pichiomycetes	69
+P22216	chek2	3	FBC91FA0_002910-T1	representative	1.2734	Ascobotryozyma	Trigonopsidomycetes	4
+P22216	chek2	4	Q09170	reference	1.5626			
+P22216	chek2	5	FF139C2A_003459-T1	representative	1.6332	Tortispora	Trigonopsidomycetes	8
+P22216	chek2	6	FC82CE09_012185-T1	representative	1.9411	Ascobolus	Pezizomycetes	1
+P22216	chek2	7	FAFA5985_000489-T1	representative	2.0670	Calcarisporiella	Calcarisporiellomycetes	1
+P22216	chek2	8	F079BEAC_013080-T1	representative	2.2763	Neocallimastix	Neocallimastigomycetes	11
+P22216	chek2	9	FEA0CA66_003893-T1	representative	2.2871	Pseudosagedia	Lecanoromycetes	3
+P22216	chek2	10	F80EF3AC_004426-T1	representative	2.3312	Geranomyces	Chytridiomycetes	91
+P34208	chek1	1	F860C58B_008499-T1	representative	0.5118	Schizosaccharomyces	Schizosaccharomycetes	67
+P34208	chek1	2	F0371FFB_000746-T1	representative	1.2559	Pneumocystis	Pneumocystomycetes	5
+P34208	chek1	3	F64935A0_005320-T1	representative	1.3007	Saitoella	Saitoellomycetes	2
+P34208	chek1	4	F3B4A0F0_003185-T1	representative	1.5100	Novakomyces	Novakomycetes	1
+P34208	chek1	5	F4F61C42_010010-T1	representative	1.6298	Peziza	Pezizomycetes	2
+P34208	chek1	6	F755CFF7_007976-T1	representative	1.6984	Hyalorbilia	Orbiliomycetes	6
+P34208	chek1	7	F70E3386_001805-T1	representative	1.7222	Histoplasma	Eurotiomycetes	37
+P34208	chek1	8	F5FD6588_000934-T1	representative	1.7466	Alloascoidea	Alloascoideomycetes	1
+P34208	chek1	9	F5995BAE_007099-T1	representative	1.7497	Arthrobotrys	Orbiliomycetes	60
+P34208	chek1	10	FE36A266_003085-T1	representative	1.7532	Madurella	Sordariomycetes	7
+P38147	chek1	1	F4CE38C7_001991-T1	representative	0.0096	Saccharomyces	Saccharomycetes	2
+P38147	chek1	2	FF2448FF_000204-T1	representative	0.0956	Saccharomycetaceae sp.	Saccharomycetes	10
+P38147	chek1	3	FC695E99_001323-T1	representative	0.4360	Naumovozyma	Saccharomycetes	2089
+P38147	chek1	4	FED90F15_003650-T1	representative	0.8489	Maudiozyma	Saccharomycetes	2
+P38147	chek1	5	FA4C208E_003264-T1	representative	0.9437	Lachancea	Saccharomycetes	7
+P38147	chek1	6	F804300C_003132-T1	representative	0.9722	Kluyveromyces	Saccharomycetes	1
+P38147	chek1	7	F821D4B9_004087-T1	representative	1.5373	Hanseniaspora	Saccharomycetes	1
+P38147	chek1	8	F94C01F7_005586-T1	representative	1.6446	Petasospora	Saccharomycetes	52
+P38147	chek1	9	F608BBCE_005125-T1	representative	1.6819	Komagataea	Saccharomycetes	88
+P38147	chek1	10	FC1B7ED3_003639-T1	representative	1.7100	Barnettozyma	Saccharomycetes	12
+P39009	dun1	1	F4CE38C7_002102-T1	representative	0.0000	Saccharomyces	Saccharomycetes	2
+P39009	dun1	2	F89A7A17_003768-T1	representative	0.0000	Saccharomyces	Saccharomycetes	1
+P39009	dun1	3	FDC4DB9C_006152-T1	representative	0.0402	Saccharomyces	Saccharomycetes	4
+P39009	dun1	4	F1B62785_001558-T1	representative	0.0436	Saccharomyces	Saccharomycetes	7
+P39009	dun1	5	F39664BC_004009-T1	representative	0.0550	Saccharomyces	Saccharomycetes	6
+P39009	dun1	6	F3E97B08_005224-T1	representative	0.1429	Saccharomyces	Saccharomycetes	1
+P39009	dun1	7	F85BD62F_002910-T1	representative	0.3730	Kluyveromyces	Saccharomycetes	2361
+P39009	dun1	8	FF2448FF_010189-T1	representative	0.3730	Saccharomycetaceae sp.	Saccharomycetes	3
+P39009	dun1	9	F90D01D6_004020-T1	representative	0.8295	Debaryomyces	Pichiomycetes	10
+P39009	dun1	10	FAFA631C_000936-T1	representative	0.8427	Scheffersomyces	Pichiomycetes	2558
+Q09170	chek2	1	FE09D8D3_000338-T1	representative	1.4445	Williopsis	Saccharomycetes	1
+Q09170	chek2	2	FBC91FA0_002910-T1	representative	1.4952	Ascobotryozyma	Trigonopsidomycetes	4
+Q09170	chek2	3	FE0884B1_003835-T1	representative	1.5326	Pichia	Pichiomycetes	69
+Q09170	chek2	4	P22216	reference	1.5626			
+Q09170	chek2	5	FC82CE09_012185-T1	representative	1.8101	Ascobolus	Pezizomycetes	1
+Q09170	chek2	6	FF139C2A_003459-T1	representative	1.8550	Tortispora	Trigonopsidomycetes	8
+Q09170	chek2	7	FAFA5985_000489-T1	representative	1.9360	Calcarisporiella	Calcarisporiellomycetes	1
+Q09170	chek2	8	F079BEAC_013080-T1	representative	2.1454	Neocallimastix	Neocallimastigomycetes	11
+Q09170	chek2	9	FEA0CA66_003893-T1	representative	2.1562	Pseudosagedia	Lecanoromycetes	3
+Q09170	chek2	10	F80EF3AC_004426-T1	representative	2.2002	Geranomyces	Chytridiomycetes	91
+Q7SEK0	chek2	1	F541F25C_000514-T1	representative	0.7418	Piscidiscina	Pezizomycetes	2
+Q7SEK0	chek2	2	F9F282A2_012561-T1	representative	0.7984	Neofusicoccum	Dothideomycetes	22
+Q7SEK0	chek2	3	F866DC54_001431-T1	representative	1.3187	Sporopachydermia	Sporopachydermiomycetes	1
+Q7SEK0	chek2	4	FDB7D721_001436-T1	representative	1.3877	Millerago	Saccharomycetes	154
+Q7SEK0	chek2	5	F8E71BEC_011177-T1	representative	1.4705	Entomortierella	Mortierellomycetes	88
+Q7SEK0	chek2	6	F85BD62F_002910-T1	representative	1.5299	Kluyveromyces	Saccharomycetes	2361
+Q7SEK0	chek2	7	FF2448FF_010189-T1	representative	1.5299	Saccharomycetaceae sp.	Saccharomycetes	3
+Q7SEK0	chek2	8	P39009	reference	1.5596			
+Q7SEK0	chek2	9	F4CE38C7_002102-T1	representative	1.5596	Saccharomyces	Saccharomycetes	2
+Q7SEK0	chek2	10	F89A7A17_003768-T1	representative	1.5596	Saccharomyces	Saccharomycetes	1

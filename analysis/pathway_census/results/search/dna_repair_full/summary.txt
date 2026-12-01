@@ -1,0 +1,124 @@
+searched files {'searched.chunk00000.tsv': 1000, 'searched.chunk00001.tsv': 1000, 'searched.chunk00002.tsv': 1000, 'searched.chunk00003.tsv': 1000, 'searched.chunk00004.tsv': 1000, 'searched.chunk00005.tsv': 1000, 'searched.chunk00006.tsv': 1000, 'searched.chunk00007.tsv': 1000, 'searched.chunk00008.tsv': 1000, 'searched.chunk00009.tsv': 1000, 'searched.chunk00010.tsv': 1000, 'searched.chunk00011.tsv': 1000, 'searched.chunk00012.tsv': 1000, 'searched.chunk00013.tsv': 1000, 'searched.chunk00014.tsv': 1000, 'searched.chunk00015.tsv': 1000, 'searched.chunk00016.tsv': 1000, 'searched.chunk00017.tsv': 1000, 'searched.chunk00018.tsv': 1000, 'searched.chunk00019.tsv': 1000, 'searched.chunk00020.tsv': 1000, 'searched.chunk00021.tsv': 1000, 'searched.chunk00022.tsv': 1000, 'searched.chunk00023.tsv': 376}
+unique genomes searched 23376 duplicates 0
+status {'searched': 23376}
+expected (has_proteins) genomes 23376 missing 0 extra 0
+proteins searched 244453517
+bad id prefixes before the alias: 44668 proteins in 6 genomes {'F8B45790': (5806, 5806), 'F3547434': (4968, 4968), 'FE750E90': (5021, 5021), 'FE41F6C9': (17618, 17618), 'FF465DA3': (4391, 4391), 'F6D07108': (6864, 6864)}
+bad id prefixes after the alias (genomes not in the alias table): 0 proteins in 0 genomes {}
+total rows 1834738 unique proteins 1696293 genomes with >=1 candidate 23300
+candidate rows whose prefix maps to no genome of the table after the alias: 0 {}
+dna_repair_ber rows 222394 unique proteins 222366 genomes 23154
+dna_repair_ner rows 267812 unique proteins 267808 genomes 23228
+dna_repair_uv_direct rows 98621 unique proteins 88106 genomes 21898
+dna_repair_mmr rows 230326 unique proteins 179755 genomes 23125
+dna_repair_hr rows 291796 unique proteins 238490 genomes 23213
+dna_repair_nhej rows 104967 unique proteins 104967 genomes 22725
+dna_repair_tls rows 187832 unique proteins 187832 genomes 23123
+dna_damage_sensing_checkpoint rows 430990 unique proteins 407041 genomes 23168
+chek2            rows   135406 prot   135406 genomes  23065 share 0.9867 floor 220.5 median 251.8 max 937.4 proj 130672 ratio 1.04 nearly_every_genome
+mlh3             rows    55482 prot    55482 genomes  22823 share 0.9763 floor 83.5 median 102.4 max 1316.1 proj 54232 ratio 1.02 nearly_every_genome
+dun1             rows    48424 prot    48424 genomes  22487 share 0.962 floor 155.1 median 183.0 max 1238.7 proj 46518 ratio 1.04 nearly_every_genome
+rev7             rows    43722 prot    43722 genomes  22695 share 0.9709 floor 22.5 median 45.7 max 456.1 proj 43713 ratio 1.0 search_hit_only;nearly_every_genome
+csa              rows    43210 prot    43210 genomes  20834 share 0.8913 floor 46.6 median 60.2 max 1011.5 proj 42194 ratio 1.02 search_hit_only
+xpc              rows    40100 prot    40100 genomes  22893 share 0.9793 floor 98.5 median 385.0 max 943.9 proj 40557 ratio 0.99 nearly_every_genome
+rdh54            rows    38256 prot    38256 genomes  22379 share 0.9573 floor 366.5 median 492.2 max 1937.9 proj 39856 ratio 0.96 nearly_every_genome
+polx             rows    37443 prot    37443 genomes  19964 share 0.854 floor 25.0 median 106.6 max 1123.0 proj 36350 ratio 1.03 search_hit_only
+rad55            rows    29243 prot    29243 genomes  19040 share 0.8145 floor 16.1 median 29.5 max 791.5 proj 28168 ratio 1.04 search_hit_only
+tdp1             rows    27735 prot    27735 genomes  20120 share 0.8607 floor 30.2 median 141.2 max 1035.4 proj 26298 ratio 1.05 search_hit_only
+exo1             rows    24354 prot    24354 genomes  22124 share 0.9464 floor 264.9 median 378.5 max 1430.7 proj 25129 ratio 0.97 
+nthl1            rows    23925 prot    23925 genomes  21514 share 0.9203 floor 202.4 median 348.5 max 631.3 proj 25363 ratio 0.94 
+pms2             rows    23790 prot    23790 genomes  22547 share 0.9645 floor 205.5 median 407.4 max 1760.2 proj 24194 ratio 0.98 nearly_every_genome
+polh             rows    23783 prot    23783 genomes  22177 share 0.9487 floor 105.2 median 331.0 max 1237.3 proj 24545 ratio 0.97 
+msh3             rows    23594 prot    23594 genomes  22167 share 0.9483 floor 533.9 median 1240.8 max 1726.6 proj 23844 ratio 0.99 
+rad1             rows    23473 prot    23473 genomes  22644 share 0.9687 floor 18.3 median 135.8 max 542.1 proj 23960 ratio 0.98 search_hit_only;nearly_every_genome
+xpg              rows    23408 prot    23408 genomes  22580 share 0.9659 floor 248.8 median 446.6 max 2159.7 proj 23259 ratio 1.01 nearly_every_genome
+msh2             rows    23313 prot    23313 genomes  22594 share 0.9665 floor 581.8 median 1462.3 max 1755.0 proj 23727 ratio 0.98 nearly_every_genome
+cry_dash         rows    23295 prot    23295 genomes  14276 share 0.6107 floor 123.7 median 177.2 max 1299.1 proj 24662 ratio 0.94 
+fen1             rows    22938 prot    22938 genomes  22287 share 0.9534 floor 488.7 median 653.1 max 719.9 proj 23259 ratio 0.99 nearly_every_genome
+timeless         rows    22931 prot    22931 genomes  22211 share 0.9502 floor 123.1 median 493.4 max 2477.2 proj 21973 ratio 1.04 nearly_every_genome
+ku70             rows    22776 prot    22776 genomes  22100 share 0.9454 floor 165.5 median 749.1 max 1047.3 proj 22207 ratio 1.03 
+xpa              rows    22723 prot    22723 genomes  22112 share 0.9459 floor 159.7 median 247.0 max 768.1 proj 22324 ratio 1.02 
+rad6             rows    22714 prot    22714 genomes  21876 share 0.9358 floor 275.1 median 323.9 max 330.4 proj 24779 ratio 0.92 
+fancm            rows    22700 prot    22700 genomes  21991 share 0.9408 floor 457.7 median 969.7 max 1552.1 proj 22207 ratio 1.02 
+rad17            rows    22697 prot    22697 genomes  21932 share 0.9382 floor 49.8 median 112.3 max 1139.9 proj 22675 ratio 1.0 search_hit_only
+xpf              rows    22646 prot    22646 genomes  21920 share 0.9377 floor 396.5 median 1238.0 max 1713.3 proj 22558 ratio 1.0 
+rev1             rows    22638 prot    22638 genomes  22002 share 0.9412 floor 226.7 median 388.5 max 1897.3 proj 22441 ratio 1.01 
+ku80             rows    22597 prot    22597 genomes  21751 share 0.9305 floor 100.2 median 795.9 max 1161.5 proj 22792 ratio 0.99 
+mlh1             rows    22571 prot    22571 genomes  21959 share 0.9394 floor 337.9 median 519.6 max 1548.6 proj 22908 ratio 0.99 
+rad23            rows    22487 prot    22487 genomes  21850 share 0.9347 floor 158.7 median 280.5 max 780.1 proj 21740 ratio 1.03 
+tipin            rows    22442 prot    22442 genomes  21743 share 0.9301 floor 37.0 median 87.3 max 664.8 proj 21389 ratio 1.05 search_hit_only
+rad54            rows    22420 prot    22420 genomes  21919 share 0.9377 floor 929.3 median 1306.2 max 1667.4 proj 22675 ratio 0.99 
+lig1             rows    22369 prot    22369 genomes  21806 share 0.9328 floor 727.0 median 879.3 max 1582.9 proj 22558 ratio 0.99 
+rad52            rows    22321 prot    22321 genomes  21565 share 0.9225 floor 242.4 median 435.8 max 837.6 proj 22441 ratio 0.99 
+atm              rows    22243 prot    22243 genomes  21493 share 0.9194 floor 627.9 median 1933.9 max 4093.5 proj 22558 ratio 0.99 
+mre11            rows    22179 prot    22179 genomes  21618 share 0.9248 floor 612.1 median 889.4 max 1200.5 proj 21857 ratio 1.01 
+lig4             rows    22151 prot    22151 genomes  21547 share 0.9218 floor 482.7 median 1013.6 max 1471.5 proj 21389 ratio 1.04 
+apex2            rows    22122 prot    22122 genomes  21423 share 0.9165 floor 120.6 median 268.1 max 1028.7 proj 23142 ratio 0.96 
+rad50            rows    22064 prot    22064 genomes  21577 share 0.923 floor 689.1 median 1075.3 max 2204.7 proj 21973 ratio 1.0 
+topbp1           rows    21845 prot    21845 genomes  20853 share 0.8921 floor 31.3 median 87.2 max 1491.7 proj 21973 ratio 0.99 search_hit_only
+alka             rows    21829 prot    21829 genomes  20939 share 0.8957 floor 47.4 median 142.4 max 397.2 proj 21272 ratio 1.03 search_hit_only
+atr              rows    21771 prot    21771 genomes  21178 share 0.906 floor 887.7 median 2144.0 max 3705.9 proj 22090 ratio 0.99 
+ercc1            rows    21748 prot    21748 genomes  21078 share 0.9017 floor 78.8 median 320.5 max 521.4 proj 21973 ratio 0.99 
+ung              rows    21635 prot    21635 genomes  20795 share 0.8896 floor 277.7 median 367.8 max 745.5 proj 20922 ratio 1.03 
+rev3             rows    21621 prot    21621 genomes  21130 share 0.9039 floor 958.3 median 1880.1 max 2900.0 proj 21506 ratio 1.01 
+msh6             rows    21599 prot    21599 genomes  21095 share 0.9024 floor 890.8 median 1257.0 max 2521.2 proj 21740 ratio 0.99 
+srs2             rows    21359 prot    21359 genomes  20619 share 0.8821 floor 223.7 median 340.3 max 2379.9 proj 22441 ratio 0.95 
+rad5             rows    21237 prot    21237 genomes  20711 share 0.886 floor 668.2 median 1288.6 max 1799.9 proj 21740 ratio 0.98 
+endo4            rows    20726 prot    20726 genomes  20206 share 0.8644 floor 316.7 median 396.0 max 751.9 proj 20688 ratio 1.0 
+rfx              rows    20509 prot    20509 genomes  19875 share 0.8502 floor 140.2 median 321.9 max 1347.6 proj 20103 ratio 1.02 
+chek1            rows    20335 prot    20335 genomes  19689 share 0.8423 floor 251.9 median 446.6 max 877.1 proj 20922 ratio 0.97 
+ogg1             rows    20312 prot    20312 genomes  19771 share 0.8458 floor 173.3 median 287.1 max 768.1 proj 18467 ratio 1.1 
+xpd              rows    20286 prot    20286 genomes  19872 share 0.8501 floor 1275.9 median 1452.7 max 1728.0 proj 19753 ratio 1.03 
+rpa1             rows    20102 prot    20102 genomes  19525 share 0.8353 floor 428.9 median 643.2 max 1246.6 proj 19051 ratio 1.06 
+rad51            rows    20065 prot    20065 genomes  19561 share 0.8368 floor 605.6 median 685.1 max 711.2 proj 20454 ratio 0.98 
+cpd_photolyase   rows    19846 prot    19846 genomes  16613 share 0.7107 floor 390.4 median 836.2 max 1151.8 proj 18935 ratio 1.05 
+msh1             rows    19023 prot    19023 genomes  18594 share 0.7954 floor 517.6 median 772.9 max 1906.6 proj 18584 ratio 1.02 
+csb              rows    18346 prot    18346 genomes  17931 share 0.7671 floor 868.6 median 1021.5 max 2233.0 proj 18701 ratio 0.98 
+rad7_ggr         rows    17400 prot    17400 genomes  16915 share 0.7236 floor 160.3 median 224.7 max 1078.0 proj 17883 ratio 0.97 
+polk             rows    16767 prot    16767 genomes  16228 share 0.6942 floor 157.4 median 249.2 max 499.3 proj 15662 ratio 1.07 
+rad57            rows    16624 prot    16624 genomes  16189 share 0.6925 floor 128.3 median 171.4 max 939.7 proj 15779 ratio 1.05 
+mlh2             rows    16600 prot    16600 genomes  12656 share 0.5414 floor 71.2 median 78.7 max 1661.9 proj 16714 ratio 0.99 
+rad59            rows    16267 prot    16267 genomes  15517 share 0.6638 floor 31.3 median 37.0 max 568.2 proj 16714 ratio 0.97 search_hit_only
+tdg              rows    15618 prot    15618 genomes  14802 share 0.6332 floor 92.4 median 117.9 max 591.2 proj 14493 ratio 1.08 
+rad18            rows    15350 prot    15350 genomes  15022 share 0.6426 floor 212.4 median 356.7 max 727.8 proj 15428 ratio 0.99 
+uvde             rows    14990 prot    14990 genomes  14314 share 0.6123 floor 354.2 median 719.7 max 1376.5 proj 14142 ratio 1.06 
+ddb1             rows    14442 prot    14442 genomes  13804 share 0.5905 floor 206.0 median 345.9 max 1991.6 proj 12974 ratio 1.11 
+mus81            rows    14431 prot    14431 genomes  14139 share 0.6049 floor 299.9 median 422.1 max 1000.1 proj 14727 ratio 0.98 
+parp             rows    14370 prot    14370 genomes  12874 share 0.5507 floor 368.5 median 741.1 max 1178.7 proj 13091 ratio 1.1 
+atl              rows    14170 prot    14170 genomes  13822 share 0.5913 floor 63.9 median 98.6 max 221.3 proj 14493 ratio 0.98 
+fbh1             rows    12865 prot    12865 genomes  12074 share 0.5165 floor 20.5 median 24.9 max 2133.2 proj 12974 ratio 0.99 search_hit_only
+alkb             rows    11516 prot    11516 genomes  11044 share 0.4725 floor 74.6 median 108.9 max 157.4 proj 11104 ratio 1.04 
+dmc1             rows    10899 prot    10899 genomes  10439 share 0.4466 floor 455.0 median 544.3 max 707.1 proj 10636 ratio 1.02 
+photolyase_64    rows    10617 prot    10617 genomes  10334 share 0.4421 floor 276.3 median 946.3 max 1282.1 proj 10285 ratio 1.03 
+rad16_ggr        rows     9173 prot     9173 genomes   8848 share 0.3785 floor 935.9 median 1220.8 max 1831.7 proj 11220 ratio 0.82 
+xpb              rows     6285 prot     6285 genomes   6066 share 0.2595 floor 1280.8 median 1517.9 max 1885.4 proj 7714 ratio 0.81 
+mgmt             rows     4187 prot     4187 genomes   4032 share 0.1725 floor 78.1 median 132.2 max 247.9 proj 4558 ratio 0.92 
+mutyh            rows     3162 prot     3162 genomes   3059 share 0.1309 floor 251.2 median 307.9 max 920.7 proj 2221 ratio 1.42 
+blm              rows      103 prot      103 genomes    103 share 0.0044 floor 733.4 median 760.7 max 1831.6 proj 351 ratio 0.29 
+mpg              rows       23 prot       23 genomes     18 share 0.0008 floor 180.1 median 347.3 max 422.5 proj 0 ratio  
+proteins by number of steps hit {1: 1565125, 2: 123891, 3: 7277}
+step pairs sharing proteins (top 25) [('chek2', 'dun1', 23948), ('rad54', 'rdh54', 22176), ('mlh1', 'mlh3', 22078), ('mlh3', 'pms2', 18315), ('rad52', 'rad59', 11515), ('fbh1', 'srs2', 11020), ('cpd_photolyase', 'cry_dash', 10373), ('mlh2', 'mlh3', 8319), ('mlh2', 'pms2', 7610), ('rad55', 'rad57', 4770), ('dmc1', 'rad55', 3825), ('msh3', 'msh6', 1006), ('mlh1', 'mlh2', 519), ('cry_dash', 'photolyase_64', 141), ('msh6', 'rad17', 29), ('endo4', 'fen1', 28), ('ddb1', 'rad18', 9), ('chek1', 'rad50', 6), ('chek1', 'mre11', 4), ('apex2', 'topbp1', 4), ('atr', 'lig1', 3), ('mutyh', 'polk', 3), ('msh1', 'rev7', 2), ('csa', 'xpb', 2), ('tdp1', 'xpa', 1)]
+job {'chunk': 'chunk00000', 'genomes': 1000, 'proteins': 10449059, 'candidate_rows': 77804, 'total_seconds': '4732.4', 'stage_seconds': '158.8', 'hmmsearch_seconds': 4572.6}
+job {'chunk': 'chunk00001', 'genomes': 1000, 'proteins': 10369172, 'candidate_rows': 77932, 'total_seconds': '4765.4', 'stage_seconds': '151.3', 'hmmsearch_seconds': 4613.5}
+job {'chunk': 'chunk00002', 'genomes': 1000, 'proteins': 10275445, 'candidate_rows': 78123, 'total_seconds': '4835.4', 'stage_seconds': '150.4', 'hmmsearch_seconds': 4684.8}
+job {'chunk': 'chunk00003', 'genomes': 1000, 'proteins': 10656066, 'candidate_rows': 79489, 'total_seconds': '4851.7', 'stage_seconds': '158.0', 'hmmsearch_seconds': 4693.2}
+job {'chunk': 'chunk00004', 'genomes': 1000, 'proteins': 10728035, 'candidate_rows': 79335, 'total_seconds': '5099.4', 'stage_seconds': '167.7', 'hmmsearch_seconds': 4931.0}
+job {'chunk': 'chunk00005', 'genomes': 1000, 'proteins': 10517496, 'candidate_rows': 77920, 'total_seconds': '4812.3', 'stage_seconds': '164.9', 'hmmsearch_seconds': 4646.8}
+job {'chunk': 'chunk00006', 'genomes': 1000, 'proteins': 10517129, 'candidate_rows': 78554, 'total_seconds': '4927.8', 'stage_seconds': '173.6', 'hmmsearch_seconds': 4752.7}
+job {'chunk': 'chunk00007', 'genomes': 1000, 'proteins': 10179716, 'candidate_rows': 78581, 'total_seconds': '4687.2', 'stage_seconds': '171.2', 'hmmsearch_seconds': 4514.3}
+job {'chunk': 'chunk00008', 'genomes': 1000, 'proteins': 10512089, 'candidate_rows': 78468, 'total_seconds': '4872.7', 'stage_seconds': '177.9', 'hmmsearch_seconds': 4693.9}
+job {'chunk': 'chunk00009', 'genomes': 1000, 'proteins': 10592231, 'candidate_rows': 78435, 'total_seconds': '4806.0', 'stage_seconds': '163.4', 'hmmsearch_seconds': 4641.9}
+job {'chunk': 'chunk00010', 'genomes': 1000, 'proteins': 10535296, 'candidate_rows': 79103, 'total_seconds': '4914.5', 'stage_seconds': '172.1', 'hmmsearch_seconds': 4741.7}
+job {'chunk': 'chunk00011', 'genomes': 1000, 'proteins': 10350716, 'candidate_rows': 78254, 'total_seconds': '4936.0', 'stage_seconds': '171.8', 'hmmsearch_seconds': 4762.6}
+job {'chunk': 'chunk00012', 'genomes': 1000, 'proteins': 10254345, 'candidate_rows': 78963, 'total_seconds': '5002.5', 'stage_seconds': '256.5', 'hmmsearch_seconds': 4745.8}
+job {'chunk': 'chunk00013', 'genomes': 1000, 'proteins': 10646333, 'candidate_rows': 78445, 'total_seconds': '5122.4', 'stage_seconds': '262.0', 'hmmsearch_seconds': 4859.8}
+job {'chunk': 'chunk00014', 'genomes': 1000, 'proteins': 10401770, 'candidate_rows': 77233, 'total_seconds': '4782.4', 'stage_seconds': '248.6', 'hmmsearch_seconds': 4532.8}
+job {'chunk': 'chunk00015', 'genomes': 1000, 'proteins': 10212820, 'candidate_rows': 78595, 'total_seconds': '4816.0', 'stage_seconds': '253.1', 'hmmsearch_seconds': 4562.0}
+job {'chunk': 'chunk00016', 'genomes': 1000, 'proteins': 10444973, 'candidate_rows': 78875, 'total_seconds': '4976.9', 'stage_seconds': '291.9', 'hmmsearch_seconds': 4684.7}
+job {'chunk': 'chunk00017', 'genomes': 1000, 'proteins': 10279583, 'candidate_rows': 78209, 'total_seconds': '5123.2', 'stage_seconds': '296.5', 'hmmsearch_seconds': 4825.7}
+job {'chunk': 'chunk00018', 'genomes': 1000, 'proteins': 10428785, 'candidate_rows': 77900, 'total_seconds': '4967.4', 'stage_seconds': '214.0', 'hmmsearch_seconds': 4753.0}
+job {'chunk': 'chunk00019', 'genomes': 1000, 'proteins': 10777176, 'candidate_rows': 79091, 'total_seconds': '5050.2', 'stage_seconds': '227.7', 'hmmsearch_seconds': 4822.3}
+job {'chunk': 'chunk00020', 'genomes': 1000, 'proteins': 10560852, 'candidate_rows': 78700, 'total_seconds': '4825.4', 'stage_seconds': '213.2', 'hmmsearch_seconds': 4611.5}
+job {'chunk': 'chunk00021', 'genomes': 1000, 'proteins': 10458089, 'candidate_rows': 79231, 'total_seconds': '5009.2', 'stage_seconds': '171.5', 'hmmsearch_seconds': 4837.5}
+job {'chunk': 'chunk00022', 'genomes': 1000, 'proteins': 10481698, 'candidate_rows': 78332, 'total_seconds': '4740.2', 'stage_seconds': '213.4', 'hmmsearch_seconds': 4526.7}
+job {'chunk': 'chunk00023', 'genomes': 376, 'proteins': 3824643, 'candidate_rows': 29166, 'total_seconds': '1864.3', 'stage_seconds': '81.6', 'hmmsearch_seconds': 1782.3}

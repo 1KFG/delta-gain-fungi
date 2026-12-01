@@ -1,0 +1,21 @@
+old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
+rfa1	rpa1	RFA1	ssb1	RPA1	active
+clamp_rad9	rad9	DDC1	rad9	RAD9A	parked
+clamp_rad1	rad1	RAD17	rad1	RAD1	active
+clamp_hus1	hus1	MEC3	hus1	HUS1	parked
+rad24	rad17	RAD24	rad17	RAD17	active
+dpb11	topbp1	DPB11	rad4 (cut5)	TOPBP1	active
+mec1	atr	MEC1	rad3	ATR	active
+ddc2	atrip	DDC2 (LCD1)	rad26	ATRIP	parked
+tel1	atm	TEL1	tel1	ATM	active
+rad9	tp53bp1	RAD9	crb2	TP53BP1	parked
+mrc1	clspn	MRC1	mrc1	CLSPN	parked
+rad53	chek2	RAD53	cds1	CHEK2	active
+dun1	dun1	DUN1			active
+chk1	chek1	CHK1	chk1	CHEK1	active
+rfx1	rfx	RFX1 (CRT1)	sak1		active
+tof1	timeless	TOF1	swi1	TIMELESS	active
+csm3	tipin	CSM3	swi3	TIPIN	active
+parp	parp			PARP1	active
+ddb1	ddb1		ddb1	DDB1	active
+ddb2	ddb2			DDB2	parked

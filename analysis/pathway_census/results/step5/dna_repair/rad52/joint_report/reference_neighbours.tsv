@@ -1,0 +1,61 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+P06778	rad52	1	FAD4EDE5_002796-T1	representative	0.2802	Nakaseomyces	Saccharomycetes	2
+P06778	rad52	2	F5B23079_002513-T1	representative	0.2983	Grigorovia	Saccharomycetes	4
+P06778	rad52	3	FAFA5985_008783-T1	representative	1.9811	Calcarisporiella	Calcarisporiellomycetes	1
+P06778	rad52	4	FEBF3DD9_001159-T1	representative	2.0229	Absidia	Mucoromycetes	1
+P06778	rad52	5	F49993C4_006848-T1	representative	2.0465	Choanephora	Mucoromycetes	17
+P06778	rad52	6	FB622717_004791-T1	representative	2.0623	Lichtheimia	Mucoromycetes	7
+P06778	rad52	7	F8F22A7D_009229-T1	representative	2.0868	Westerdykella	Dothideomycetes	9
+P06778	rad52	8	F5C9B3FE_013212-T1	representative	2.1097	Glomus	Glomeromycetes	16
+P06778	rad52	9	F6B95D21_009626-T1	representative	2.1277	Mucor	Mucoromycetes	57
+P06778	rad52	10	F45AB14C_001950-T1	representative	2.1395	Neoaidaea	Lipomycetes	5
+P36592	rad52	1	F860C58B_008151-T1	representative	0.6700	Schizosaccharomyces	Schizosaccharomycetes	63
+P36592	rad52	2	FE881A18_000429-T1	representative	1.3102	Pneumocystis	Pneumocystomycetes	8
+P36592	rad52	3	F8F22A7D_009229-T1	representative	1.4318	Westerdykella	Dothideomycetes	9
+P36592	rad52	4	F39081DB_003385-T1	representative	1.5429	Mycocalicium	Eurotiomycetes	1
+P36592	rad52	5	F4883A63_001568-T1	representative	1.5643	Terfezia	Pezizomycetes	6
+P36592	rad52	6	FDF89977_004689-T1	representative	1.6460	Piccolia	(no label)	1
+P36592	rad52	7	F45AB14C_001950-T1	representative	1.6505	Neoaidaea	Lipomycetes	5
+P36592	rad52	8	Q96UP6	reference	1.6619			
+P36592	rad52	9	F89DCF30_002113-T1	representative	1.6771	Opegrapha	Arthoniomycetes	1
+P36592	rad52	10	F2549BC5_008531-T1	representative	1.6824	Ramichloridium	Dothideomycetes	6
+Q12223	rad59	1	F54F6730_000800-T1	representative	0.0140	Saccharomyces	Saccharomycetes	228
+Q12223	rad59	2	F4834242_000787-T1	representative	0.0404	Saccharomyces	Saccharomycetes	1
+Q12223	rad59	3	FA86B300_003270-T1	representative	0.1005	Saccharomyces	Saccharomycetes	1863
+Q12223	rad59	4	FF60AB96_000995-T1	representative	0.1120	Saccharomyces	Saccharomycetes	1
+Q12223	rad59	5	F25DDE8D_000853-T1	representative	1.1539	Oligophagozyma	Saccharomycetes	3
+Q12223	rad59	6	F4B223C1_001868-T1	representative	1.2272	Arxiozyma	Saccharomycetes	2
+Q12223	rad59	7	F39920D3_001853-T1	representative	1.3247	Nakaseomyces	Saccharomycetes	1
+Q12223	rad59	8	F9983EFE_000937-T1	representative	1.3460	Kluyveromyces	Saccharomycetes	17
+Q12223	rad59	9	F1A3C74A_002384-T1	representative	1.3803	Saccharomycetaceae sp.	Saccharomycetes	17
+Q12223	rad59	10	F05E9BF3_000668-T1	representative	1.3856	Tetrapisispora	Saccharomycetes	10
+Q8NK72	rad52	1	Q9HGI2	reference	0.4157			
+Q8NK72	rad52	2	F378BE93_000846-T1	representative	0.6416	Bretziella	Sordariomycetes	37
+Q8NK72	rad52	3	F1D1A9C3_008561-T1	representative	0.7225	Fusarium	Sordariomycetes	6
+Q8NK72	rad52	4	F98F7434_009828-T1	representative	0.7374	Beauveria	Sordariomycetes	59
+Q8NK72	rad52	5	F39081DB_003385-T1	representative	0.7558	Mycocalicium	Eurotiomycetes	1
+Q8NK72	rad52	6	FAD82866_005483-T1	representative	0.8181	Fusarium	Sordariomycetes	3
+Q8NK72	rad52	7	FD209798_007531-T1	representative	0.9276	Penicillium	Eurotiomycetes	43
+Q8NK72	rad52	8	Q96UP6	reference	0.9333			
+Q8NK72	rad52	9	F89DCF30_002113-T1	representative	1.0367	Opegrapha	Arthoniomycetes	1
+Q8NK72	rad52	10	F636306B_010828-T1	representative	1.0409	Fissurina	Lecanoromycetes	10
+Q96UP6	rad52	1	F39081DB_003385-T1	representative	0.7533	Mycocalicium	Eurotiomycetes	1
+Q96UP6	rad52	2	FDD2F24A_003588-T1	representative	0.8835	Aspergillus	Eurotiomycetes	4
+Q96UP6	rad52	3	Q8NK72	reference	0.9333			
+Q96UP6	rad52	4	Q9HGI2	reference	0.9626			
+Q96UP6	rad52	5	F75F82C2_001743-T1	representative	0.9635	Hypocenomyce	Lecanoromycetes	2
+Q96UP6	rad52	6	FD209798_007531-T1	representative	0.9731	Penicillium	Eurotiomycetes	43
+Q96UP6	rad52	7	F89DCF30_002113-T1	representative	0.9757	Opegrapha	Arthoniomycetes	1
+Q96UP6	rad52	8	F2549BC5_008531-T1	representative	0.9810	Ramichloridium	Dothideomycetes	6
+Q96UP6	rad52	9	F1D1A9C3_008561-T1	representative	0.9919	Fusarium	Sordariomycetes	6
+Q96UP6	rad52	10	FDF89977_004689-T1	representative	0.9932	Piccolia	(no label)	1
+Q9HGI2	rad52	1	Q8NK72	reference	0.4157			
+Q9HGI2	rad52	2	F378BE93_000846-T1	representative	0.6709	Bretziella	Sordariomycetes	37
+Q9HGI2	rad52	3	F1D1A9C3_008561-T1	representative	0.7518	Fusarium	Sordariomycetes	6
+Q9HGI2	rad52	4	F98F7434_009828-T1	representative	0.7667	Beauveria	Sordariomycetes	59
+Q9HGI2	rad52	5	F39081DB_003385-T1	representative	0.7851	Mycocalicium	Eurotiomycetes	1
+Q9HGI2	rad52	6	FAD82866_005483-T1	representative	0.8473	Fusarium	Sordariomycetes	3
+Q9HGI2	rad52	7	FD209798_007531-T1	representative	0.9569	Penicillium	Eurotiomycetes	43
+Q9HGI2	rad52	8	Q96UP6	reference	0.9626			
+Q9HGI2	rad52	9	F89DCF30_002113-T1	representative	1.0660	Opegrapha	Arthoniomycetes	1
+Q9HGI2	rad52	10	F636306B_010828-T1	representative	1.0702	Fissurina	Lecanoromycetes	10

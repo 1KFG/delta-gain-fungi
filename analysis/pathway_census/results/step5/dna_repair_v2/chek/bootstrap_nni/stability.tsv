@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+chek1	default rule target exists	50	50	1.0000
+chek1	target leaf set equals the best-tree target	0	50	0.0000
+chek2	default rule target exists	0	50	0.0000
+chek2	target leaf set equals the best-tree target	0	50	0.0000
+dun1	default rule target exists	50	50	1.0000
+dun1	target leaf set equals the best-tree target	27	50	0.5400
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

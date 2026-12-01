@@ -110,11 +110,11 @@ def run_clades(tree, step_refs_fa, decoys_fa, members_fa, outgroup_fa, reps_ids,
             step_decoys.setdefault(k, set())
     targets = define_joint_targets(sides, step_refs, decoys, outgroups, members, include, step_decoys)
     rooting = outgroups if outgroups else decoys if decoys else members
-    (out_dir / "ref.rooted.nwk").write_text(sp._reroot(upo, top, rooting) + "\n")
+    (out_dir / "ref.rooted.nwk").write_text((sp._reroot(upo, top, rooting) if rooting else upo.to_newick(top)) + "\n")  # no labelled non-reference leaf: tree left unrooted (dna_repair placement, no outgroup)
     rep = {"joint_id": joint_id, "n_leaves": len(leaves), "steps": sorted(step_refs),
            "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
            "rooting_leaves": sorted(rooting),
-           "rooting_source": "outgroup file" if outgroups else "decoys" if decoys else "named members",
+           "rooting_source": "outgroup file" if outgroups else "decoys" if decoys else "named members" if members else "none (unrooted)",
            "n_references": len(refs), "n_decoys": len(decoys), "n_named_members": len(members), "n_outgroups": len(outgroups),
            "n_representatives_in_tree": len(reps & leaves),
            "references": {s: sorted(v) for s, v in step_refs.items()},

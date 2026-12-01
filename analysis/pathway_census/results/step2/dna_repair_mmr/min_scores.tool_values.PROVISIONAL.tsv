@@ -1,0 +1,10 @@
+step	min_score	basis	n_refs	rule_min_score
+exo1	264.9	lowest leave-one-out score	2	264.9
+mlh1	337.9	lowest leave-one-out score	2	337.9
+mlh2	1661.9	highest decoy score (single reference, floor)	1	1661.9
+mlh3	83.5	lowest leave-one-out score	2	83.5
+msh1	517.6	lowest leave-one-out score	2	517.6
+msh2	581.8	lowest leave-one-out score	3	581.8
+msh3	533.9	lowest leave-one-out score	5	533.9
+msh6	890.8	lowest leave-one-out score	2	890.8
+pms2	205.5	lowest leave-one-out score	2	205.5

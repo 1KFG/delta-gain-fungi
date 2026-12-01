@@ -1,0 +1,9 @@
+module	variant	rows	rows_with_null	q_lt_0.05_all	q_lt_0.05_internal	co_loss_all	co_gain_all
+dna_damage_sensing_checkpoint	stationary_match0.1	12	12	1	0	1	0
+dna_repair_ber	stationary_match0.1	112	112	18	0	18	0
+dna_repair_hr	stationary_match0.1	60	60	0	0	0	0
+dna_repair_mmr	stationary_match0.1	144	144	19	0	19	0
+dna_repair_ner	stationary_match0.1	60	60	7	0	6	1
+dna_repair_nhej	asr_match0.1	4	4	1	1	1	0
+dna_repair_tls	asr_match0.1	40	40	5	0	4	1
+dna_repair_uv_direct	stationary_match0.1	40	40	0	0	0	0

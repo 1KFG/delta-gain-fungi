@@ -1,0 +1,19 @@
+tree	steps	note
+mutl	mlh1,mlh2,mlh3,pms2	MutL family (GHKL + MutL C-term). PILOT. Priority: mlh3, mlh2
+muts	msh2,msh3,msh6,msh1	MutS family
+reca	rad51,dmc1,rad55,rad57	RecA family
+rad52	rad52,rad59	Rad52 N-terminal domain. Priority: rad59
+snf2	rad54,rdh54,rad16_ggr,rad5,csb	SNF2 ATPase/helicase. Priority: rdh54
+uvrd	srs2,fbh1	UvrD-like helicase. Priority: fbh1
+sf2hel	blm,xpb,xpd,fancm	SF2 helicases
+photolyase	cpd_photolyase,photolyase_64,cry_dash	photolyase/cryptochrome family. Priority: cry_dash
+xpg_nuc	fen1,xpg,exo1	XPG-N/XPG-I nucleases
+ercc4	xpf,mus81,ercc1	ERCC4/XPF family and its Rad10/ERCC1 partner
+hhgpd	nthl1,ogg1,mutyh,alka	HhH-GPD glycosylases
+udg	ung,tdg	uracil-DNA glycosylase superfamily
+ligase	lig1,lig4	ATP-dependent DNA ligases
+ku	ku70,ku80	Ku70/Ku80 core
+yfam	rev1,polh,polk	Y-family polymerases
+chek	chek2,dun1,chek1	CAMK kinase domain (FHA kinases). Priority: dun1
+pikk	atr,atm	PIKK kinase domain
+mgmt_atl	mgmt,atl	alkyltransferase-like fold (PF01035)

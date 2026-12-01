@@ -1,0 +1,66 @@
+{
+ "joint_id": "udg",
+ "n_leaves": 304,
+ "steps": [
+  "tdg",
+  "ung"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [],
+ "rooting_source": "none (unrooted)",
+ "n_references": 4,
+ "n_decoys": 0,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 300,
+ "references": {
+  "tdg": [
+   "O59825",
+   "Q13569"
+  ],
+  "ung": [
+   "O74834",
+   "P12887"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "tdg": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 226,
+   "smallest_side_labelled_leaves": [
+    "O59825",
+    "O74834",
+    "P12887",
+    "Q13569"
+   ],
+   "target_size": 270,
+   "target_references": 2,
+   "target_representatives": 268,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 34,
+   "decoy_side_representatives": 32
+  },
+  "ung": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 34,
+   "smallest_side_labelled_leaves": [
+    "O74834",
+    "P12887"
+   ],
+   "target_size": 52,
+   "target_references": 2,
+   "target_representatives": 50,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 252,
+   "decoy_side_representatives": 250
+  }
+ },
+ "target_pairs_sharing_a_leaf": 1
+}

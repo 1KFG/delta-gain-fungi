@@ -1,0 +1,6 @@
+hmm_hits	target_of	proteins
+ku70	ku70	22726
+ku80	ku80	22576
+ku70	ku70+ku80	50
+ku80	ku70+ku80	20
+ku80	ku70	1

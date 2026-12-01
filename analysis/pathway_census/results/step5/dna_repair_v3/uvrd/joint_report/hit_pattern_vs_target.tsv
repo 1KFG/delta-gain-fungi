@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+fbh1+srs2	srs2	10933
+srs2	srs2	10310
+fbh1	fbh1+srs2	1666
+fbh1	srs2	117
+fbh1+srs2	fbh1+srs2	87
+fbh1	fbh1	62
+srs2	fbh1+srs2	29

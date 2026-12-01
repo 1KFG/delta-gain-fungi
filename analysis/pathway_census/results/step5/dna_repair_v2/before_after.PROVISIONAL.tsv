@@ -1,0 +1,55 @@
+tree	step	rows	rows_in_target_old	rows_in_target_new	exclusive_old	exclusive_new	not_extracted_old	not_extracted_new	genomes_with_target_protein_old	genomes_with_target_protein_new	label_old	label_new	flag_old	flag_new	label_changed	in_target_share_old	in_target_share_new
+mutl	mlh1	22571	22485	22571	22485	22571	10	0	21885	21959	target	target	False	False		99.6%	100.0%
+mutl	mlh2	16600	8121	8127	8121	8127	12	0	7941	7947	target	target	False	False		48.9%	49.0%
+mutl	mlh3	55482	12368	12373	12368	12373	49	0	12011	12029	target	target	False	False		22.3%	22.3%
+mutl	pms2	23790	23685	23789	23685	23789	16	0	22462	22547	target	target	False	False		99.6%	100.0%
+muts	msh1	19023	18975	19023	18975	19023	11	0	18547	18594	target	target	False	False		99.7%	100.0%
+muts	msh2	23313	23261	23313	23261	23313	11	0	22545	22594	target	target	True	True		99.8%	100.0%
+muts	msh3	23594	22485	22562	22485	22562	21	0	21981	22053	target	target	False	False		95.3%	95.6%
+muts	msh6	21599	21533	21599	21533	21599	13	0	21036	21095	target	target	False	False		99.7%	100.0%
+reca	dmc1	10899	10836	10881	10836	10881	6	0	10381	10421	target	target	False	False		99.4%	99.8%
+reca	rad51	20065	18502	18538	18502	18538	5	0	18056	18092	target	target	False	False		92.2%	92.4%
+reca	rad55	29243	18196	18203	18196	18203	14	0	17188	17196	target	target	False	False		62.2%	62.2%
+reca	rad57	16624	16585	16624	16585	16624	5	0	16152	16189	target	target	False	False		99.8%	100.0%
+rad52	rad52	22321	22313	22321	19237	19277	8	0	21558	21565	family present	family present	False	False		100.0%	100.0%
+rad52	rad59	16267	7199	7191	0	0	6	0	6835	6827	family present	family present	False	False		44.3%	44.2%
+snf2	csb	18346	18310	18346	18310	18346	9	0	17898	17931	target	target	False	False		99.8%	100.0%
+snf2	rad16_ggr	23658	23568	23651	23568	23651	30	0	22699	22779	target	target	False	False		99.6%	100.0%
+snf2	rad5	21237	21165	21237	21165	21237	13	0	20643	20711	target	target	False	False		99.7%	100.0%
+snf2	rad54	22420	22331	22420	22331	22420	20	0	21834	21919	target	target	False	False		99.6%	100.0%
+snf2	rdh54	38256	15912	15934	15912	15934	29	0	15403	15424	target	target	False	False		41.6%	41.7%
+uvrd	fbh1	12865	1921	1929	0	0	6	0	1756	1764	family present	family present	False	False		14.9%	15.0%
+uvrd	srs2	21359	21352	21359	20969	20991	7	0	20612	20619	family present	family present	False	False		100.0%	100.0%
+sf2hel	blm	103	100	100	100	100	0	0	100	100	target	target	False	False		97.1%	97.1%
+sf2hel	fancm	22700	22633	22700	22633	22700	10	0	21928	21991	target	target	False	False		99.7%	100.0%
+sf2hel	xpb	26654	26548	26653	26548	26653	17	0	22999	23061	target	target	False	False		99.6%	100.0%
+sf2hel	xpd	20286	18366	18412	18366	18412	6	0	18012	18058	target	target	True	True		90.5%	90.8%
+photolyase	cpd_photolyase	19846	19834	19846	19834	19846	2	0	16602	16613	target	target	False	False		99.9%	100.0%
+photolyase	cry_dash	23295	11774	11792	11774	11792	4	0	10981	10999	target	target	False	False		50.5%	50.6%
+photolyase	photolyase_64	10617	10579	10617	10579	10617	2	0	10296	10334	target	target	False	False		99.6%	100.0%
+xpg_nuc	exo1	24354	24332	24353	24332	24353	9	0	22104	22124	target	target	False	False		99.9%	100.0%
+xpg_nuc	fen1	22938	20645	20708	20645	20708	6	0	20128	20190	target	target	False	False		90.0%	90.3%
+xpg_nuc	xpg	23408	23273	23349	23273	23349	63	0	22455	22524	target	target	False	False		99.4%	99.7%
+ercc4	ercc1	21748	21543	21627	21543	21627	5	0	20880	20960	target	target	False	False		99.1%	99.4%
+ercc4	mus81	14431	14408	14431	14408	14431	11	0	14116	14139	target	target	False	False		99.8%	100.0%
+ercc4	xpf	22646	22568	22646	22568	22646	18	0	21847	21920	target	target	False	False		99.7%	100.0%
+hhgpd	alka	21829	21757	21829	21757	21829	11	0	20872	20939	target	target	False	False		99.7%	100.0%
+hhgpd	mutyh	3162	3130	3162	3130	3162	3	0	3031	3059	target	target	False	False		99.0%	100.0%
+hhgpd	nthl1	23925	23843	23925	23843	23925	23	0	21439	21514	target	target	False	False		99.7%	100.0%
+hhgpd	ogg1	20312	20243	20312	20243	20312	15	0	19709	19771	target	target	False	False		99.7%	100.0%
+udg	tdg	15618	15611	15618	15607	15618	6	0	14795	14802	target	target	False	False		100.0%	100.0%
+udg	ung	21635	21576	21635	19868	19900	13	0	20742	20795	target	target	False	False		99.7%	100.0%
+ligase	lig1	22369	22288	22369	22286	22369	16	0	21729	21806	target	target	False	False		99.6%	100.0%
+ligase	lig4	22151	22143	22151	21679	21669	8	0	21539	21547	family present	family present	False	False		100.0%	100.0%
+ku	ku70	22776	22741	22776	22681	22726	7	0	22068	22100	target	target	False	False		99.8%	100.0%
+ku	ku80	22597	22550	22596	22507	22576	10	0	21709	21750	target	target	False	False		99.8%	100.0%
+yfam	polh	23783	23727	23783	23727	23783	7	0	22127	22177	target	target	False	False		99.8%	100.0%
+yfam	polk	16767	16692	16767	16692	16767	2	0	16157	16228	target	target	False	False		99.6%	100.0%
+yfam	rev1	22638	22566	22638	22566	22638	26	0	21935	22002	target	target	False	False		99.7%	100.0%
+chek	chek1	20335	20327	20335	20327	20335	6	0	19681	19689	target	target	False	False		100.0%	100.0%
+chek	chek2	135406	no clade (references not isolated)	no clade (references not isolated)							family present	family present	False	False			
+chek	dun1	48424	5549	5555	5549	5555	67	0	5328	5334	target	target	False	False		11.5%	11.5%
+pikk	atm	22243	22218	22243	22027	22059	24	0	21468	21493	target	target	False	False		99.9%	100.0%
+pikk	atr	21771	21727	21771	18813	18842	29	0	21135	21178	target	target	False	False		99.8%	100.0%
+mgmt_atl	atl	14170	14146	14170	96	96	2	0	13806	13822	family present	family present	False	False		99.8%	100.0%
+mgmt_atl	mgmt	4187	4184	4187	4161	4164	3	0	4029	4032	family present	family present	False	False		99.9%	100.0%

@@ -1,0 +1,190 @@
+id: yfam
+verified: false
+routes: []
+steps:
+- id: rev1
+  name: 'Rev1 (Y-family deoxycytidyl transferase) [S. cerevisiae: REV1; S. pombe:
+    rev1; human: REV1]'
+  ec: null
+  refs:
+  - accession: P12689
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: REV1
+    pmid: '8751446'
+    verified: false
+    uniprot_checked: true
+  - accession: O94623
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rev1
+    pmid: '20453833'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q04049
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD30
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74944
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mug40
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UBT6
+    species: Homo sapiens
+    gene_name: POLK
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00817
+  - PF11799
+  - PF16589
+  - PF21999
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Scaffold and dCMP transferase for mutagenic bypass. UniProt function text
+    of P12689 (REV1, Saccharomyces cerevisiae), quoted: "Involved in the translesion
+    DNA synthesis (TLS) branch of the DNA damage tolerance (DDT) pathway, that bypasses
+    replication-blocking lesions without removing them; can play both a catalytic
+    role as a deoxycytidyl transferase and a non-catalytic role as a ..." EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P12689 REV1 (Saccharomyces cerevisiae)
+    level A; O94623 rev1 (Schizosaccharomyces pombe) level B. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF00817, PF11799, PF16589, PF21999;
+    per reference: P12689 PF00817,PF11799,PF16589,PF21999 (985 aa); O94623 PF00817,PF11799,PF16589,PF16727,PF21999
+    (935 aa). CUT (PROPOSED): N-terminal BRCT domain, Y-family polymerase core (catalytic
+    domain plus little-finger domain) and C-terminal interaction domain; the core
+    is shared by the Y family. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: Y-family polymerases (Rev1, Pol eta, Pol kappa): one joint tree
+    for rev1, polh and polk. CLASS: repair. PROTECTANT LINK (PROPOSED): uv. Gene names:
+    REV1 (Saccharomyces cerevisiae); rev1 (Schizosaccharomyces pombe). A gene name
+    is valid only with its organism.'
+- id: polh
+  name: 'DNA polymerase eta (Rad30 of Saccharomyces cerevisiae; N-terminal part of
+    Eso1 of Schizosaccharomyces pombe) [S. cerevisiae: RAD30; S. pombe: eso1 (N-terminal
+    part); human: POLH]'
+  ec: 2.7.7.7
+  refs:
+  - accession: Q04049
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD30
+    pmid: '10601233'
+    verified: false
+    uniprot_checked: true
+  - accession: O42917
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: eso1
+    pmid: '20404181'
+    verified: false
+    uniprot_checked: true
+    region:
+    - 1
+    - 567
+  decoys:
+  - accession: P12689
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: REV1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74944
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mug40
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P43605
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: ECO1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00817
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Error-free bypass of UV cyclobutane dimers. KEY STEP for the pigment comparison.
+    UniProt function text of Q04049 (RAD30, Saccharomyces cerevisiae), quoted: "DNA
+    polymerase specifically involved in DNA repair. Plays an important role in translesion
+    synthesis, where the normal high fidelity DNA polymerases cannot proceed and DNA
+    synthesis stalls. Plays an important role in the repair of UV-induced pyrimidine
+    ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): Q04049 RAD30 (Saccharomyces
+    cerevisiae) level A; O42917 eso1 (Schizosaccharomyces pombe) level B. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF00817; per reference:
+    Q04049 PF00817,PF11799 (632 aa); O42917 PF00817,PF13878,PF13880,PF18439,PF21704
+    (872 aa). CUT (PROPOSED): FUSION CASE. Eso1 of S. pombe is a fusion of polymerase
+    eta (N-terminal) and the Eco1-type cohesin acetyltransferase (C-terminal), by
+    its UniProt name ''N-acetyltransferase eso1 (ECO1 homolog)''. The Eso1 reference
+    is cut to residues 1-567 (PROPOSED, from a Pfam 38.2 domain search); the step
+    FASTA holds the cut record and refs/dna_repair_tls/full_length/polh.faa holds
+    the full sequences. No reference is cut in this pass. PLACEMENT (PROPOSED): tree
+    placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: The cut point is PROPOSED from Pfam domain envelopes, not from
+    a structure or a paper. Eco1 of S. cerevisiae stays as a decoy to show that the
+    cut record does not hit Eco1 acetyltransferases. CLASS: repair. PROTECTANT LINK
+    (PROPOSED): uv. Gene names: RAD30 (Saccharomyces cerevisiae); eso1 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'
+- id: polk
+  name: 'DNA polymerase kappa, DinB family (Mug40 of Schizosaccharomyces pombe) [S.
+    pombe: mug40; human: POLK]'
+  ec: 2.7.7.7
+  refs:
+  - accession: O74944
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mug40
+    pmid: '12514100'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UBT6
+    species: Homo sapiens
+    gene_name: POLK
+    pmid: '11024016'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q04049
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD30
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P12689
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: REV1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00817
+  - PF11799
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Saccharomyces cerevisiae has no reviewed DinB-family entry (discover.py).
+    A candidate loss step. UniProt function text of O74944 (mug40, Schizosaccharomyces
+    pombe), quoted: "DNA polymerase specifically involved in DNA repair. Plays an
+    important role in translesion synthesis, where the normal high-fidelity DNA polymerases
+    cannot proceed and DNA synthesis stalls. Has a role in meiosis" EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): O74944 mug40 (Schizosaccharomyces pombe)
+    level B; Q9UBT6 POLK (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF00817, PF11799; per reference:
+    O74944 PF00817,PF11799 (547 aa); Q9UBT6 PF00817,PF11798,PF11799 (870 aa). CUT
+    (PROPOSED): Y-family polymerase core. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: One fungal reference; the second is human. CLASS:
+    repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: mug40 (Schizosaccharomyces
+    pombe); POLK (Homo sapiens). A gene name is valid only with its organism.'

@@ -1,0 +1,46 @@
+phylum	subphylum	class	n_genomes	reason
+Ascomycota	Pezizomycotina	Arthoniomycetes	13	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Candelariomycetes	4	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Coniocybomycetes	2	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Geoglossomycetes	12	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Laboulbeniomycetes	1	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Lichinomycetes	10	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Sareomycetes	1	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Xylobotryomycetes	1	fewer than 25 genomes
+Ascomycota	Pezizomycotina	Xylonomycetes	1	fewer than 25 genomes
+Ascomycota	Saccharomycotina	Alloascoideomycetes	3	fewer than 25 genomes
+Ascomycota	Saccharomycotina	Sporopachydermiomycetes	4	fewer than 25 genomes
+Ascomycota	Saccharomycotina	Trigonopsidomycetes	16	fewer than 25 genomes
+Ascomycota	Taphrinomycotina	Neolectomycetes	1	fewer than 25 genomes
+Ascomycota	Taphrinomycotina	Novakomycetes	1	fewer than 25 genomes
+Ascomycota	Taphrinomycotina	Pneumocystomycetes	11	fewer than 25 genomes
+Ascomycota	Taphrinomycotina	Saitoellomycetes	2	fewer than 25 genomes
+Ascomycota	Taphrinomycotina	Taphrinomycetes	22	fewer than 25 genomes
+Basidiomycota	Agaricomycotina	Dacrymycetes	4	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Agaricostilbomycetes	5	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Atractiellomycetes	1	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Classiculomycetes	1	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Mixiomycetes	2	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Spiculogloeomycetes	1	fewer than 25 genomes
+Basidiomycota	Pucciniomycotina	Tritirachiomycetes	1	fewer than 25 genomes
+Basidiomycota	Ustilaginomycotina	Moniliellomycetes	1	fewer than 25 genomes
+Basidiomycota	Ustilaginomycotina	Peribolosporomycetes	4	fewer than 25 genomes
+Basidiomycota	Wallemiomycotina	Geminibasidiomycetes	1	fewer than 25 genomes
+Mucoromycota	Mucoromycotina	Endogonomycetes	5	fewer than 25 genomes
+Mucoromycota	Mucoromycotina	Umbelopsidomycetes	14	fewer than 25 genomes
+Zoopagomycota	Zoopagomycotina	Zoopagomycetes	11	fewer than 25 genomes
+Chytridiomycota	Chytridiomycotina	Caulochytriomycetes	1	fewer than 25 genomes
+Blastocladiomycota		Blastocladiomycetes	11	fewer than 25 genomes
+Blastocladiomycota		Physodermatomycetes	3	fewer than 25 genomes
+Aphelidiomycota		Aphelidea	2	fewer than 25 genomes
+Basidiobolomycota		Basidiobolomycetes	18	fewer than 25 genomes
+Calcarisporiellomycota	Calcarisporiellomycotina	Calcarisporiellomycetes	1	fewer than 25 genomes
+Entomophthoromycota	Entomophthoromycotina	Entomophthoromycetes	9	fewer than 25 genomes
+Kickxellomycota	Kickxellomycotina	Dimargaritomycetes	7	fewer than 25 genomes
+Kickxellomycota	Kickxellomycotina	Harpellomycetes	11	fewer than 25 genomes
+Monoblepharomycota		Hyaloraphidiomycetes	1	fewer than 25 genomes
+Monoblepharomycota		Monoblepharidomycetes	2	fewer than 25 genomes
+Olpidiomycota	Olpidiomycotina	Olpidiomycetes	1	fewer than 25 genomes
+		(no label)	177	no class label; hidden from the tables, counted here
+		(shown classes)	22976	27 classes with >= 25 genomes
+		(all searched genomes)	23376	denominator

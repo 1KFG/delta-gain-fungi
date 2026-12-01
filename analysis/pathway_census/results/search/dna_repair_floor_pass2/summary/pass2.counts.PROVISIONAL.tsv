@@ -1,0 +1,11 @@
+step	level	floor	rows	proteins	genomes	share	median	max_rows_one_genome
+blm	old_floor	733.4	103	103	103	0.0044	760.7	1.0
+blm	proposed_floor	34.3	147686	147686	23286	0.9961	39.4	127.0
+blm	pass1_file	733.4	103	103	103	0.0044		
+xpb	old_floor	1280.8	6285	6285	6066	0.2595	1517.9	3.0
+xpb	proposed_floor	0.0	29620	29620	23109	0.9886	1166.25	91.0
+xpb	pass1_file	1280.8	6285	6285	6066	0.2595		
+rad16_ggr	old_floor	935.9	9173	9173	8848	0.3785	1220.8	3.0
+rad16_ggr	proposed_floor	157.9	56670	56670	23092	0.9879	182.0	33.0
+rad16_ggr	sibling_ref_floor_175.5	175.5	34693	34693	22967	0.9825	882.7	28.0
+rad16_ggr	pass1_file	935.9	9173	9173	8848	0.3785		

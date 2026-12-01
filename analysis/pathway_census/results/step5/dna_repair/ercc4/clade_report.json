@@ -1,0 +1,93 @@
+{
+ "joint_id": "ercc4",
+ "n_leaves": 310,
+ "steps": [
+  "ercc1",
+  "mus81",
+  "xpf"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [],
+ "rooting_source": "none (unrooted)",
+ "n_references": 10,
+ "n_decoys": 0,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 300,
+ "references": {
+  "ercc1": [
+   "P06838",
+   "Q06182",
+   "Q7S6F7"
+  ],
+  "mus81": [
+   "P87231",
+   "Q04149",
+   "Q5B8L2",
+   "Q7SD49"
+  ],
+  "xpf": [
+   "P06777",
+   "P36617",
+   "Q7RW07"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "ercc1": {
+   "n_references": 3,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 79,
+   "smallest_side_labelled_leaves": [
+    "P06838",
+    "Q06182",
+    "Q7S6F7"
+   ],
+   "target_size": 84,
+   "target_references": 3,
+   "target_representatives": 81,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 226,
+   "decoy_side_representatives": 219
+  },
+  "mus81": {
+   "n_references": 4,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 92,
+   "smallest_side_labelled_leaves": [
+    "P87231",
+    "Q04149",
+    "Q5B8L2",
+    "Q7SD49"
+   ],
+   "target_size": 140,
+   "target_references": 4,
+   "target_representatives": 136,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 170,
+   "decoy_side_representatives": 164
+  },
+  "xpf": {
+   "n_references": 3,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 48,
+   "smallest_side_labelled_leaves": [
+    "P06777",
+    "P36617",
+    "Q7RW07"
+   ],
+   "target_size": 86,
+   "target_references": 3,
+   "target_representatives": 83,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 224,
+   "decoy_side_representatives": 217
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

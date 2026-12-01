@@ -1,0 +1,10 @@
+step	measure	trees	of	fraction
+blm	default rule target exists	50	50	1.0000
+blm	target leaf set equals the best-tree target	0	50	0.0000
+fancm	default rule target exists	50	50	1.0000
+fancm	target leaf set equals the best-tree target	0	50	0.0000
+xpb	default rule target exists	50	50	1.0000
+xpb	target leaf set equals the best-tree target	0	50	0.0000
+xpd	default rule target exists	50	50	1.0000
+xpd	target leaf set equals the best-tree target	0	50	0.0000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000
