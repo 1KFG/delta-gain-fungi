@@ -18,13 +18,13 @@ author: "Stajich Lab (curation agent, branch pathway-census-dnarepair)"
 
 Cause (from `2026-11-27-extraction-failures-check.md`, read only): the search read the protein files in `proteins_path` of the chunk manifest (`genome_annotation/*/predict_results/`). The extraction read `seqdb/proteins/`. The two differ for 135 genomes.
 
-Change in this branch (`bin/step5_place.py`, `slurm/extract_only.sbatch`):
+Change in this branch (`bin/step5_place.py`, `slurm/extract_only.sbatch`). **Update 2026-11-30:** this branch first used `extract --searched <searched.chunk*.tsv> --alias <aliases>` and the cause `hit_end_beyond_protein_length`. After the merge of main (PR #34) it uses `extract --proteins-manifest <chunk_manifest.size1000.tsv.zst> --aliases <prefix_aliases.6rows.tsv>` (`PC_MANIFEST`, `PC_ALIASES` in `extract_only.sbatch`) and the cause `hit_end_exceeds_protein_length`. The manifest lists the same 23,376 paths as the `searched.chunk*.tsv` files (0 differences, checked 2026-11-30). The test is now `tests/test_step5_extract_manifest.py`. The text below keeps the original wording:
 
-- `extract --searched <searched.chunk*.tsv ...> --alias <prefix_aliases.6rows.tsv>` builds a map prefix to `proteins_path` from the files the search wrote (23,376 genomes; all paths exist; the full search and the floor pass 2 list the same path for every genome, 0 differences). The 6 alias prefixes use the path of their locustag.
+- (original) `extract --searched <searched.chunk*.tsv ...> --alias <prefix_aliases.6rows.tsv>` builds a map prefix to `proteins_path` from the files the search wrote (23,376 genomes; all paths exist; the full search and the floor pass 2 list the same path for every genome, 0 differences). The 6 alias prefixes use the path of their locustag.
 - Each protein is read by streaming the file the search scored.
 - Failures are logged by cause: `protein_file_missing`, `no_protein_file_listed_for_prefix`, `id_not_in_protein_file`, `hit_end_beyond_protein_length:<hit end>><length>`, `bad_coordinates`.
 - The check "hit end at most the protein length" is a failure cause, not a clamp.
-- Test: `tests/test_step5_extract_searched.py` (map, alias, 4 failure causes, 2 successes). With `tests/test_step5_place.py`: 56 passed, 1 skipped.
+- Test (original, removed): `tests/test_step5_extract_searched.py` (map, alias, 4 failure causes, 2 successes). With `tests/test_step5_place.py`: 56 passed, 1 skipped.
 
 ## 2. Re-extraction and re-placement (MEASURED)
 
