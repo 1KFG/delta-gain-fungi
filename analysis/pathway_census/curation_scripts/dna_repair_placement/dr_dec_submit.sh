@@ -1,4 +1,5 @@
 #!/bin/bash
+# RECORD: run with the old extract_only.sbatch interface (PC_SEARCHED, PC_ALIAS). After the merge of main (PR #34) that interface is PC_MANIFEST + PC_ALIASES (extract --proteins-manifest/--aliases); to re-run, build a chunk manifest (locustag, proteins_path) from the searched.chunk*.tsv files and set PC_MANIFEST.
 # Submit extraction (from the search protein files) and prepare for one decoy tree of dr_dec (run from analysis/pathway_census; DR_RESDIR=dna_repair_dec DR_TREES=trees3.tsv).
 T=$1; N=$PWD/results/step5/dna_repair_dec; D=$PWD/curation_scripts/dna_repair_placement
 SEARCHED=$(ls $PWD/results/search/dna_repair_full/searched.chunk*.tsv | tr '\n' ' ')

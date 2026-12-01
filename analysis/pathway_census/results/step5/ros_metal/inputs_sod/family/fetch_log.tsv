@@ -1,0 +1,3 @@
+pfam	set	query	date	n_table	n_fasta	same_accessions	lengths_equal
+PF00080	fungal	reviewed:true AND xref:pfam-PF00080 AND taxonomy_id:4751	2026-11-27	33	33	True	True
+PF00080	other	reviewed:true AND xref:pfam-PF00080 AND NOT taxonomy_id:4751	2026-11-27	162	162	True	True

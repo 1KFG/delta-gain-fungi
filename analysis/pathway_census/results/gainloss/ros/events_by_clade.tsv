@@ -1,0 +1,102 @@
+step	event	edge_kind	label	n_edges	n_tips_below	mean_top_frac
+nox_a	gain	tip	Agaricomycetes	1	1	
+nox_a	loss	tip	Lecanoromycetes	21	21	
+nox_a	loss	tip	Dothideomycetes	16	16	
+nox_a	loss	tip	Sordariomycetes	9	9	
+nox_a	loss	tip	Eurotiomycetes	7	7	
+nox_a	loss	tip	Leotiomycetes	4	4	
+nox_a	loss	tip	unlabelled	3	3	
+nox_a	loss	tip	Laboulbeniomycetes	1	1	
+nox_a	loss	tip	Pezizomycetes	1	1	
+nox_a	loss	internal	Dothideomycetes	2	8	1.0
+nox_a	loss	internal	Lecanoromycetes	2	17	1.0
+nox_a	loss	internal	Arthoniomycetes	1	8	1.0
+nox_a	loss	internal	Eurotiomycetes	1	2	1.0
+nox_a	loss	internal	Leotiomycetes	1	6	1.0
+nox_b	gain	tip	Agaricomycetes	1	1	
+nox_b	gain	tip	Lecanoromycetes	1	1	
+nox_b	gain	internal	Sordariomycetes	1	881	0.317
+nox_b	loss	tip	Eurotiomycetes	13	13	
+nox_b	loss	tip	Lecanoromycetes	11	11	
+nox_b	loss	tip	Sordariomycetes	9	9	
+nox_b	loss	tip	Pezizomycetes	5	5	
+nox_b	loss	tip	Leotiomycetes	3	3	
+nox_b	loss	tip	unlabelled	3	3	
+nox_b	loss	tip	Dothideomycetes	2	2	
+nox_b	loss	tip	Orbiliomycetes	1	1	
+nox_b	loss	internal	Eurotiomycetes	4	33	0.904
+nox_b	loss	internal	Lecanoromycetes	4	93	1.0
+nox_b	loss	internal	Dothideomycetes	1	62	1.0
+nox_b	loss	internal	Lichinomycetes	1	5	1.0
+nox_b	loss	internal	Pezizomycetes	1	2	1.0
+sod_cu_only	gain	tip	Chytridiomycetes	3	3	
+sod_cu_only	gain	tip	Agaricomycetes	1	1	
+sod_cu_only	gain	tip	Dipodascomycetes	1	1	
+sod_cu_only	gain	tip	Microbotryomycetes	1	1	
+sod_cu_only	gain	tip	Saccharomycetes	1	1	
+sod_cu_only	gain	tip	Tremellomycetes	1	1	
+sod_cu_only	loss	tip	Lecanoromycetes	10	10	
+sod_cu_only	loss	tip	Sordariomycetes	7	7	
+sod_cu_only	loss	tip	Leotiomycetes	4	4	
+sod_cu_only	loss	tip	Dothideomycetes	3	3	
+sod_cu_only	loss	tip	Eurotiomycetes	3	3	
+sod_cu_only	loss	tip	Agaricostilbomycetes	2	2	
+sod_cu_only	loss	tip	Glomeromycetes	2	2	
+sod_cu_only	loss	tip	unlabelled	2	2	
+sod_cu_only	loss	tip	Agaricomycetes	1	1	
+sod_cu_only	loss	tip	Candelariomycetes	1	1	
+sod_cu_only	loss	tip	Dipodascomycetes	1	1	
+sod_cu_only	loss	tip	Harpellomycetes	1	1	
+sod_cu_only	loss	tip	Kickxellomycetes	1	1	
+sod_cu_only	loss	tip	Lichinomycetes	1	1	
+sod_cu_only	loss	tip	Olpidiomycetes	1	1	
+sod_cu_only	loss	tip	Pezizomycetes	1	1	
+sod_cu_only	loss	tip	Pneumocystomycetes	1	1	
+sod_cu_only	loss	tip	Schizosaccharomycetes	1	1	
+sod_cu_only	loss	tip	Spiculogloeomycetes	1	1	
+sod_cu_only	loss	tip	Sporopachydermiomycetes	1	1	
+sod_cu_only	loss	tip	Taphrinomycetes	1	1	
+sod_cu_only	loss	tip	Zoopagomycetes	1	1	
+sod_cu_only	loss	internal	Arthoniomycetes	1	3	1.0
+sod_cu_only	loss	internal	Chytridiomycetes	1	43	0.814
+sod_cu_only	loss	internal	Exobasidiomycetes	1	35	0.457
+sod_cu_only	loss	internal	Lipomycetes	1	4	1.0
+sod_cu_only	loss	internal	Mucoromycetes	1	40	0.9
+sod_cuzn	loss	tip	Agaricomycetes	32	32	
+sod_cuzn	loss	tip	Lecanoromycetes	25	25	
+sod_cuzn	loss	tip	Sordariomycetes	4	4	
+sod_cuzn	loss	tip	Glomeromycetes	3	3	
+sod_cuzn	loss	tip	Blastocladiomycetes	2	2	
+sod_cuzn	loss	tip	Dothideomycetes	2	2	
+sod_cuzn	loss	tip	Eurotiomycetes	2	2	
+sod_cuzn	loss	tip	Kickxellomycetes	2	2	
+sod_cuzn	loss	tip	Mortierellomycetes	2	2	
+sod_cuzn	loss	tip	Aphelidea	1	1	
+sod_cuzn	loss	tip	Calcarisporiellomycetes	1	1	
+sod_cuzn	loss	tip	Chytridiomycetes	1	1	
+sod_cuzn	loss	tip	Cystobasidiomycetes	1	1	
+sod_cuzn	loss	tip	Endogonomycetes	1	1	
+sod_cuzn	loss	tip	Leotiomycetes	1	1	
+sod_cuzn	loss	tip	Lichinomycetes	1	1	
+sod_cuzn	loss	tip	Neolectomycetes	1	1	
+sod_cuzn	loss	tip	Novakomycetes	1	1	
+sod_cuzn	loss	tip	Olpidiomycetes	1	1	
+sod_cuzn	loss	tip	Pezizomycetes	1	1	
+sod_cuzn	loss	tip	Physodermatomycetes	1	1	
+sod_cuzn	loss	tip	Pneumocystomycetes	1	1	
+sod_cuzn	loss	tip	Taphrinomycetes	1	1	
+sod_cuzn	loss	tip	Zoopagomycetes	1	1	
+sod_cuzn	loss	tip	unlabelled	1	1	
+sod_cuzn	loss	internal	Agaricomycetes	8	32	1.0
+sod_cuzn	loss	internal	Agaricostilbomycetes	1	4	1.0
+sod_cuzn	loss	internal	Chytridiomycetes	1	10	1.0
+sod_cuzn	loss	internal	Entomophthoromycetes	1	5	1.0
+sod_cuzn	loss	internal	Exobasidiomycetes	1	35	0.457
+sod_cuzn	loss	internal	Geminibasidiomycetes	1	2	0.5
+sod_cuzn	loss	internal	Geoglossomycetes	1	4	1.0
+sod_cuzn	loss	internal	Lecanoromycetes	1	2	1.0
+sod_cuzn	loss	internal	Leotiomycetes	1	7	1.0
+sod_cuzn	loss	internal	Microbotryomycetes	1	12	1.0
+sod_cuzn	loss	internal	Neocallimastigomycetes	1	5	1.0
+sod_cuzn	loss	internal	Pucciniomycetes	1	7	1.0
+sod_cuzn	loss	internal	Tremellomycetes	1	6	1.0

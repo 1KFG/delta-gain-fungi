@@ -1,0 +1,21 @@
+tree	step	rows_with_hit	old_placed	old_in_target	old_genomes_in_target	new_placed	new_in_target	new_genomes_in_target
+sod_joint	sod_cuzn	19846	19838	19783	18867	19846	19814	18898
+sod_joint	sod_cu_only	24216	24211	24182	16475	24216	24189	16478
+sod_joint	ccs1	19984	19979	19941	19407	19984	19984	19444
+#EXTRA	sod_joint	reps=306	reps_with_different_sequence=28	reps_missing_in_new=6	reps_missing_in_old=6	domains_old=64028	domains_new=64046	domains_different_sequence=104	extracted_only_in_new=18	extracted_only_in_old=0	failures_old=18	failures_new=0	by_cause_new={}
+nox_joint	nox_a	12302	12301	12276	11893	12302	12302	11919
+nox_joint	nox_b	8904	8901	8879	8823	8904	8904	8848
+nox_joint	ferric_reductase	229497	229353	208800	22710	229497	208881	22719
+#EXTRA	nox_joint	reps=304	reps_with_different_sequence=63	reps_missing_in_new=4	reps_missing_in_old=4	domains_old=248134	domains_new=248282	domains_different_sequence=466	extracted_only_in_new=148	extracted_only_in_old=0	failures_old=148	failures_new=0	by_cause_new={}
+p1b_joint	cu_atpase_p1b	46534	46485	46485	22862	46534	46534	22875
+p1b_joint	pca1_cd_atpase	21516	21490	20423	13219	21516	20458	13234
+#EXTRA	p1b_joint	reps=306	reps_with_different_sequence=66	reps_missing_in_new=6	reps_missing_in_old=6	domains_old=66881	domains_new=66944	domains_different_sequence=170	extracted_only_in_new=63	extracted_only_in_old=0	failures_old=63	failures_new=0	by_cause_new={}
+nrps_joint	nrps_ferrichrome_type	24645	no clade			no clade		
+nrps_joint	nrps_fusarinine_type	8845	8838	8815	8039	8845	8838	8062
+nrps_joint	nrps_coprinoferrin_type	687	685	677	664	687	687	674
+#EXTRA	nrps_joint	reps=185	reps_with_different_sequence=53	reps_missing_in_new=3	reps_missing_in_old=3	domains_old=34161	domains_new=34177	domains_different_sequence=59	extracted_only_in_new=16	extracted_only_in_old=0	failures_old=16	failures_new=0	by_cause_new={}
+mco07_joint	ferroxidase_fet3	35539	no clade			no clade		
+mco07_joint	laccase_abr2	9631	9631	1154	1128	9616	1154	1128
+mco07_joint	mco_abr1	1918	1918	1915	1895	1918	1915	1895
+mco07_joint	laccase_diphenol	402	402	402	215	402	402	215
+#EXTRA	mco07_joint	reps=300	reps_with_different_sequence=13	reps_missing_in_new=0	reps_missing_in_old=0	domains_old=47219	domains_new=47217	domains_different_sequence=100	extracted_only_in_new=13	extracted_only_in_old=15	failures_old=13	failures_new=15	by_cause_new={'hit_end_exceeds_protein_length': 12, 'id_not_in_protein_file': 3}

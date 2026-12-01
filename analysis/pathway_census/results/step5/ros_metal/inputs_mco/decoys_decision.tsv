@@ -1,0 +1,10 @@
+decoy	cut_with_hmm	result
+P06811	ferroxidase_fet3	kept; best score 252.0
+G2WRK6	ferroxidase_fet3	kept; best score 552.4
+P37064	laccase_diphenol	kept; best score 159.4
+Q12737		fails the screen on every HMM
+P17489	laccase_abr2	kept; best score 464.3
+Q70KY3	laccase_diphenol	kept; best score 133.4
+Q0CCX6	mco_abr1	kept; best score 170.3
+P0DYC3	laccase_abr2	kept; best score 517.7
+Q8LPL3		fails the screen on every HMM

@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+ccs1	default rule target exists	18	20	0.9000
+ccs1	target leaf set equals the best-tree target	2	20	0.1000
+sod_cu_only	default rule target exists	18	20	0.9000
+sod_cu_only	target leaf set equals the best-tree target	14	20	0.7000
+sod_cuzn	default rule target exists	12	20	0.6000
+sod_cuzn	target leaf set equals the best-tree target	2	20	0.1000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	20	0.0000

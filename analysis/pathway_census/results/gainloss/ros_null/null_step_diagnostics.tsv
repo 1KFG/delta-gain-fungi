@@ -1,0 +1,5 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+stationary_match0.1	sod_cuzn	2000	1381	1335.0975	1249	1436	0.2255	0	9.609	1.975	23	110	85.5325	66	104	0	1.8585	20	19.124	0	4.9215
+stationary_match0.1	sod_cu_only	2000	1026	1029.491	929	1123	0.542	8	8.604	2	18	52	70.94	46.975	93	0	2.041	5	18.3015	0	20.7245
+stationary_match0.1	nox_a	2000	745	738.765	673	814	0.439	1	2.249	0	6	69	86.442	54	122	0	0.8695	7	22.5865	0	226.171
+stationary_match0.1	nox_b	2000	619	621.862	561	678	0.5435	3	3.2875	0	7	58	75.7095	51	111	1	1.2	11	20.3685	0	206.24

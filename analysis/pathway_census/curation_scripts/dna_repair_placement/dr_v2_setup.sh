@@ -1,4 +1,5 @@
 #!/bin/bash
+# RECORD: run with the old extract_only.sbatch interface (PC_SEARCHED, PC_ALIAS). After the merge of main (PR #34) that interface is PC_MANIFEST + PC_ALIASES (extract --proteins-manifest/--aliases); to re-run, build a chunk manifest (locustag, proteins_path) from the searched.chunk*.tsv files and set PC_MANIFEST.
 # Re-extract (from the protein files the search used) and re-place the 18 DNA repair trees on their EXISTING tree files (no tree rebuild).
 # Old results stay in results/step5/dna_repair/ (record). New results: results/step5/dna_repair_v2/<tree>. Run from analysis/pathway_census.
 OLD=$PWD/results/step5/dna_repair; NEW=$PWD/results/step5/dna_repair_v2; mkdir -p $NEW $PWD/logs_dr

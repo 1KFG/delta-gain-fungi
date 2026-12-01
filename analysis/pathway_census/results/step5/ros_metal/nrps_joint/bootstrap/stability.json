@@ -1,0 +1,32 @@
+{
+ "n_bootstrap_trees": 20,
+ "decoy_scope": "per_step",
+ "steps": {
+  "nrps_coprinoferrin_type": {
+   "target_in_best_tree": true,
+   "trees_with_target": 20,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 0.4444444444444444,
+   "n_exact_same_target": 0
+  },
+  "nrps_ferrichrome_type": {
+   "target_in_best_tree": false,
+   "trees_with_target": 5,
+   "fraction_with_target": 0.25,
+   "median_jaccard_with_best_target": null,
+   "n_exact_same_target": 0
+  },
+  "nrps_fusarinine_type": {
+   "target_in_best_tree": true,
+   "trees_with_target": 20,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 17
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 20,
+  "in_best_tree": null
+ }
+}

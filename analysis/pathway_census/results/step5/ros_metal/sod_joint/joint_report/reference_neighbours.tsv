@@ -1,0 +1,151 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+D4B5D4	sod_cu_only	1	F8FF7229_007755-T1	representative	0.2111	Trichophyton	Eurotiomycetes	4
+D4B5D4	sod_cu_only	2	F9DD1BDF_000362-T1	representative	0.9792	Microsporum	Eurotiomycetes	1
+D4B5D4	sod_cu_only	3	FD68B63E_003142-T1	representative	1.1564	Aeminium	Dothideomycetes	2
+D4B5D4	sod_cu_only	4	F394651F_001661-T1	representative	1.3935	Aplosporella	Dothideomycetes	2
+D4B5D4	sod_cu_only	5	F0C21537_005973-T1	representative	1.4908	Xanthoria	Lecanoromycetes	4
+D4B5D4	sod_cu_only	6	F4ED2AAB_008751-T1	representative	1.4946	Cytospora	Sordariomycetes	640
+D4B5D4	sod_cu_only	7	F828346D_001211-T1	representative	1.5682	Vezdaea	(no label)	3
+D4B5D4	sod_cu_only	8	FBDC46B0_012841-T1	representative	1.6116	Aureobasidium	Dothideomycetes	1
+D4B5D4	sod_cu_only	9	FCB63870_005117-T1	representative	1.6182	Raffaelea	Sordariomycetes	215
+D4B5D4	sod_cu_only	10	FD0A4DB6_008329-T1	representative	1.6342	Sinodiscula	Sordariomycetes	1
+J9VLJ9	sod_cuzn	1	P07509	reference	0.6387			
+J9VLJ9	sod_cuzn	2	O73872	tree_outgroup	0.7456			
+J9VLJ9	sod_cuzn	3	Q9Y8D9	reference	0.7512			
+J9VLJ9	sod_cuzn	4	P00445	reference	0.8135			
+J9VLJ9	sod_cuzn	5	O59924	reference	0.8240			
+J9VLJ9	sod_cuzn	6	FBB47CC7_002875-T1	representative	0.8340	Metschnikowia	Pichiomycetes	12665
+J9VLJ9	sod_cuzn	7	P28758	reference	0.8674			
+J9VLJ9	sod_cuzn	8	P34697	tree_outgroup	0.9620			
+J9VLJ9	sod_cuzn	9	P41973	tree_outgroup	0.9839			
+J9VLJ9	sod_cuzn	10	A2XGP6	tree_outgroup	1.0645			
+O59924	sod_cuzn	1	FBB47CC7_002875-T1	representative	0.3731	Metschnikowia	Pichiomycetes	12665
+O59924	sod_cuzn	2	Q9Y8D9	reference	0.4045			
+O59924	sod_cuzn	3	P07509	reference	0.5142			
+O59924	sod_cuzn	4	P00445	reference	0.7267			
+O59924	sod_cuzn	5	P28758	reference	0.7429			
+O59924	sod_cuzn	6	J9VLJ9	reference	0.8240			
+O59924	sod_cuzn	7	O73872	tree_outgroup	0.9779			
+O59924	sod_cuzn	8	P34697	tree_outgroup	1.1943			
+O59924	sod_cuzn	9	P41973	tree_outgroup	1.2161			
+O59924	sod_cuzn	10	A2XGP6	tree_outgroup	1.2967			
+P00445	sod_cuzn	1	P07509	reference	0.5414			
+P00445	sod_cuzn	2	Q9Y8D9	reference	0.6538			
+P00445	sod_cuzn	3	O59924	reference	0.7267			
+P00445	sod_cuzn	4	FBB47CC7_002875-T1	representative	0.7367	Metschnikowia	Pichiomycetes	12665
+P00445	sod_cuzn	5	P28758	reference	0.7701			
+P00445	sod_cuzn	6	J9VLJ9	reference	0.8135			
+P00445	sod_cuzn	7	O73872	tree_outgroup	0.9673			
+P00445	sod_cuzn	8	P34697	tree_outgroup	1.1837			
+P00445	sod_cuzn	9	P41973	tree_outgroup	1.2056			
+P00445	sod_cuzn	10	A2XGP6	tree_outgroup	1.2862			
+P07509	sod_cuzn	1	Q9Y8D9	reference	0.4413			
+P07509	sod_cuzn	2	P28758	reference	0.4477			
+P07509	sod_cuzn	3	O59924	reference	0.5142			
+P07509	sod_cuzn	4	FBB47CC7_002875-T1	representative	0.5242	Metschnikowia	Pichiomycetes	12665
+P07509	sod_cuzn	5	P00445	reference	0.5414			
+P07509	sod_cuzn	6	J9VLJ9	reference	0.6387			
+P07509	sod_cuzn	7	O73872	tree_outgroup	0.7925			
+P07509	sod_cuzn	8	P34697	tree_outgroup	1.0089			
+P07509	sod_cuzn	9	P41973	tree_outgroup	1.0308			
+P07509	sod_cuzn	10	A2XGP6	tree_outgroup	1.1114			
+P28758	sod_cuzn	1	P07509	reference	0.4477			
+P28758	sod_cuzn	2	Q9Y8D9	reference	0.6700			
+P28758	sod_cuzn	3	O59924	reference	0.7429			
+P28758	sod_cuzn	4	FBB47CC7_002875-T1	representative	0.7529	Metschnikowia	Pichiomycetes	12665
+P28758	sod_cuzn	5	P00445	reference	0.7701			
+P28758	sod_cuzn	6	J9VLJ9	reference	0.8674			
+P28758	sod_cuzn	7	O73872	tree_outgroup	1.0212			
+P28758	sod_cuzn	8	P34697	tree_outgroup	1.2376			
+P28758	sod_cuzn	9	P41973	tree_outgroup	1.2595			
+P28758	sod_cuzn	10	A2XGP6	tree_outgroup	1.3401			
+P40202	ccs1	1	FE62015E_002359-T1	representative	0.0041	Saccharomyces	Saccharomycetes	7
+P40202	ccs1	2	F014419F_001951-T1	representative	0.0096	Saccharomyces	Saccharomycetes	13
+P40202	ccs1	3	F574C352_003699-T1	representative	0.1118	Saccharomyces	Saccharomycetes	5
+P40202	ccs1	4	F10CE8A8_005166-T1	representative	0.1604	Saccharomyces	Saccharomycetes	1
+P40202	ccs1	5	Q6FU61	reference	0.3416			
+P40202	ccs1	6	FB1B8CD5_003287-T1	representative	1.0257	Ogataea	Pichiomycetes	1
+P40202	ccs1	7	F942A5DE_003195-T1	representative	1.1883	Saccharomycopsis	Saccharomycetes	2910
+P40202	ccs1	8	Q6BZU2	reference	1.1954			
+P40202	ccs1	9	F899FC63_004055-T1	representative	1.2465	Blastobotrys	Dipodascomycetes	229
+P40202	ccs1	10	Q4X1K0	reference	1.2700			
+Q10357	ccs1	1	F0B48BD3_011095-T1	representative	1.8892	Batrachochytrium	Chytridiomycetes	1
+Q10357	ccs1	2	Q4X1K0	reference	2.0099			
+Q10357	ccs1	3	FC3BFB7A_005292-T1	representative	2.0661	Verticillium	Sordariomycetes	1
+Q10357	ccs1	4	F4FD0401_002571-T1	representative	2.0787	Tieghemiomyces	Dimargaritomycetes	6
+Q10357	ccs1	5	FCB4F507_004401-T1	representative	2.0827	Lichtheimia	Mucoromycetes	1
+Q10357	ccs1	6	F0E22FF2_004562-T1	representative	2.1220	Cryptococcus	Tremellomycetes	33
+Q10357	ccs1	7	FB1B8CD5_003287-T1	representative	2.1274	Ogataea	Pichiomycetes	1
+Q10357	ccs1	8	F2010C19_006191-T1	representative	2.1286	Dacryopinax	Dacrymycetes	4
+Q10357	ccs1	9	F3DEA9E7_007944-T1	representative	2.1312	Rhizophlyctis	Chytridiomycetes	1
+Q10357	ccs1	10	F3253B6A_001032-T1	representative	2.1335	Synchytrium	Chytridiomycetes	1
+Q4X1K0	ccs1	1	FC3BFB7A_005292-T1	representative	0.4800	Verticillium	Sordariomycetes	1
+Q4X1K0	ccs1	2	FF5AA886_006605-T1	representative	0.5846	Tuber	Pezizomycetes	5745
+Q4X1K0	ccs1	3	FFF3FDAD_003905-T1	representative	0.5901	Paracoccidioides	Eurotiomycetes	1
+Q4X1K0	ccs1	4	F86FBC68_004834-T1	representative	0.7226	Pseudoverpa	Pezizomycetes	1
+Q4X1K0	ccs1	5	FCBB921D_012585-T1	representative	0.7788	Cercospora	Dothideomycetes	1
+Q4X1K0	ccs1	6	F2A7E855_005481-T1	representative	0.7921	Colletotrichum	Sordariomycetes	2
+Q4X1K0	ccs1	7	F2437EBA_002498-T1	representative	0.9615	Dibaeis	Lecanoromycetes	3
+Q4X1K0	ccs1	8	F7B48F19_006222-T1	representative	1.0340	Thelotrema	Lecanoromycetes	3
+Q4X1K0	ccs1	9	F33D92CE_007333-T1	representative	1.0998	Zymoseptoria	Dothideomycetes	69
+Q4X1K0	ccs1	10	F30091C6_002613-T1	representative	1.1333	Peltigera	Lecanoromycetes	219
+Q5ACV9	sod_cu_only	1	F260B1D9_002978-T1	representative	0.0093	Candida	Pichiomycetes	2
+Q5ACV9	sod_cu_only	2	FDE7DB14_003786-T1	representative	0.7378	Suhomyces	Pichiomycetes	159
+Q5ACV9	sod_cu_only	3	F5813624_003649-T1	representative	0.9225	Sungouiella	Pichiomycetes	1
+Q5ACV9	sod_cu_only	4	FCEF4D4D_003985-T1	representative	1.2949	Ogataea	Pichiomycetes	173
+Q5ACV9	sod_cu_only	5	FDC35167_004794-T1	representative	1.4103	Wenyingozyma	Pichiomycetes	2
+Q5ACV9	sod_cu_only	6	F27A911C_001415-T1	representative	1.4779	Saccharomycopsis	Saccharomycetes	4
+Q5ACV9	sod_cu_only	7	F0951F52_002853-T1	representative	1.4836	Wenyingozyma	Pichiomycetes	4
+Q5ACV9	sod_cu_only	8	FBEAF399_004930-T1	representative	1.5055	Brettanomyces	Pichiomycetes	1
+Q5ACV9	sod_cu_only	9	F4F73B26_004327-T1	representative	1.5169	Metschnikowia	Pichiomycetes	25
+Q5ACV9	sod_cu_only	10	F2571278_003256-T1	representative	1.5509	Komagataella	Pichiomycetes	185
+Q5AD05	sod_cu_only	1	Q5AD07	reference	0.3733			
+Q5AD05	sod_cu_only	2	FB7188C6_001741-T1	representative	0.4658	Candida	Pichiomycetes	1
+Q5AD05	sod_cu_only	3	FFF0820F_002528-T1	representative	0.8767	Lodderomyces	Pichiomycetes	1
+Q5AD05	sod_cu_only	4	F28BBB82_002501-T1	representative	0.9694	Wickerhamia	Pichiomycetes	302
+Q5AD05	sod_cu_only	5	F9DCC968_001282-T1	representative	1.1192	Debaryomyces	Pichiomycetes	1422
+Q5AD05	sod_cu_only	6	FE8C9CDC_003983-T1	representative	1.2493	Debaryomyces	Pichiomycetes	1
+Q5AD05	sod_cu_only	7	F6479CBC_002559-T1	representative	1.2676	Clavispora	Pichiomycetes	7
+Q5AD05	sod_cu_only	8	F9A88319_001126-T1	representative	1.3100	Meyerozyma	Pichiomycetes	1
+Q5AD05	sod_cu_only	9	F41CC066_011324-T1	representative	1.3797	Zygosaccharomyces	Saccharomycetes	191
+Q5AD05	sod_cu_only	10	F6E76228_002213-T1	representative	1.4046	Kodamaea	Pichiomycetes	30
+Q5AD07	sod_cu_only	1	Q5AD05	reference	0.3733			
+Q5AD07	sod_cu_only	2	FB7188C6_001741-T1	representative	0.5718	Candida	Pichiomycetes	1
+Q5AD07	sod_cu_only	3	FFF0820F_002528-T1	representative	0.9827	Lodderomyces	Pichiomycetes	1
+Q5AD07	sod_cu_only	4	F28BBB82_002501-T1	representative	1.0754	Wickerhamia	Pichiomycetes	302
+Q5AD07	sod_cu_only	5	F9DCC968_001282-T1	representative	1.2252	Debaryomyces	Pichiomycetes	1422
+Q5AD07	sod_cu_only	6	FE8C9CDC_003983-T1	representative	1.3553	Debaryomyces	Pichiomycetes	1
+Q5AD07	sod_cu_only	7	F6479CBC_002559-T1	representative	1.3736	Clavispora	Pichiomycetes	7
+Q5AD07	sod_cu_only	8	F9A88319_001126-T1	representative	1.4161	Meyerozyma	Pichiomycetes	1
+Q5AD07	sod_cu_only	9	F41CC066_011324-T1	representative	1.4857	Zygosaccharomyces	Saccharomycetes	191
+Q5AD07	sod_cu_only	10	F6E76228_002213-T1	representative	1.5106	Kodamaea	Pichiomycetes	30
+Q6BZU2	ccs1	1	F899FC63_004055-T1	representative	0.7056	Blastobotrys	Dipodascomycetes	229
+Q6BZU2	ccs1	2	F35E4094_008041-T1	representative	0.8318	Geotrichum	Dipodascomycetes	1
+Q6BZU2	ccs1	3	FB1B8CD5_003287-T1	representative	0.9205	Ogataea	Pichiomycetes	1
+Q6BZU2	ccs1	4	F942A5DE_003195-T1	representative	0.9469	Saccharomycopsis	Saccharomycetes	2910
+Q6BZU2	ccs1	5	F85DF490_014133-T1	representative	0.9814	Magnusiomyces	Dipodascomycetes	1
+Q6BZU2	ccs1	6	FBDCC1D2_001082-T1	representative	1.0118	Diutina	Pichiomycetes	1
+Q6BZU2	ccs1	7	FE62015E_002359-T1	representative	1.1913	Saccharomyces	Saccharomycetes	7
+Q6BZU2	ccs1	8	P40202	reference	1.1954			
+Q6BZU2	ccs1	9	F014419F_001951-T1	representative	1.1968	Saccharomyces	Saccharomycetes	13
+Q6BZU2	ccs1	10	F76EB0FB_001622-T1	representative	1.2281	Pichia	Pichiomycetes	94
+Q6FU61	ccs1	1	FE62015E_002359-T1	representative	0.3375	Saccharomyces	Saccharomycetes	7
+Q6FU61	ccs1	2	P40202	reference	0.3416			
+Q6FU61	ccs1	3	F014419F_001951-T1	representative	0.3430	Saccharomyces	Saccharomycetes	13
+Q6FU61	ccs1	4	F574C352_003699-T1	representative	0.4452	Saccharomyces	Saccharomycetes	5
+Q6FU61	ccs1	5	F10CE8A8_005166-T1	representative	0.4748	Saccharomyces	Saccharomycetes	1
+Q6FU61	ccs1	6	FB1B8CD5_003287-T1	representative	1.1162	Ogataea	Pichiomycetes	1
+Q6FU61	ccs1	7	F942A5DE_003195-T1	representative	1.2787	Saccharomycopsis	Saccharomycetes	2910
+Q6FU61	ccs1	8	Q6BZU2	reference	1.2859			
+Q6FU61	ccs1	9	F899FC63_004055-T1	representative	1.3370	Blastobotrys	Dipodascomycetes	229
+Q6FU61	ccs1	10	Q4X1K0	reference	1.3605			
+Q9Y8D9	sod_cuzn	1	O59924	reference	0.4045			
+Q9Y8D9	sod_cuzn	2	FBB47CC7_002875-T1	representative	0.4144	Metschnikowia	Pichiomycetes	12665
+Q9Y8D9	sod_cuzn	3	P07509	reference	0.4413			
+Q9Y8D9	sod_cuzn	4	P00445	reference	0.6538			
+Q9Y8D9	sod_cuzn	5	P28758	reference	0.6700			
+Q9Y8D9	sod_cuzn	6	J9VLJ9	reference	0.7512			
+Q9Y8D9	sod_cuzn	7	O73872	tree_outgroup	0.9050			
+Q9Y8D9	sod_cuzn	8	P34697	tree_outgroup	1.1214			
+Q9Y8D9	sod_cuzn	9	P41973	tree_outgroup	1.1432			
+Q9Y8D9	sod_cuzn	10	A2XGP6	tree_outgroup	1.2238			

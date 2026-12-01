@@ -605,3 +605,80 @@ def test_run_subclade_report_end_to_end(tmp_path):
     by = {r["class"]: r for r in s5.read_tsv(tmp_path / "nearest_labelled_by_class.tsv")}
     assert by["K"]["n_representatives"] == "1"
     assert s5.read_tsv(tmp_path / "subclade_counts.tsv")[0]["n_candidates_called"] == "1"
+
+
+# ---- batch run with per-job failure catching ----
+
+def test_run_jobs_continues_after_exception_and_exit_and_records_each(tmp_path):
+    done = []
+
+    def ok(name):
+        return lambda: done.append(name)
+
+    def boom():
+        raise ValueError("bad tree\twith tab")
+
+    def exit3():
+        raise SystemExit(3)
+
+    jobs = [("s1", "clades", ok("s1")), ("s2", "placements", boom), ("s3", "clades", exit3),
+            ("s4", "summarize", lambda: (_ for _ in ()).throw(SystemExit(0))), ("s5", "summarize", ok("s5"))]
+    out = tmp_path / "fail.tsv"
+    failures = s5.run_jobs(jobs, out, log=io_null())
+    assert done == ["s1", "s5"]
+    assert [(f["step"], f["stage"]) for f in failures] == [("s2", "placements"), ("s3", "clades")]
+    assert failures[0]["error"] == "ValueError: bad tree with tab"
+    assert failures[1]["error"] == "exit status 3"
+    rows = list(csv.DictReader(open(out), delimiter="\t"))
+    assert rows == failures
+
+
+def io_null():
+    import io
+    return io.StringIO()
+
+
+def test_run_jobs_no_failure_writes_header_only(tmp_path):
+    out = tmp_path / "fail.tsv"
+    assert s5.run_jobs([("s1", "x", lambda: None)], out) == []
+    assert out.read_text() == "step\tstage\terror\n"
+
+
+def test_batch_cli_runs_all_jobs_and_exits_nonzero_on_failure(tmp_path):
+    good = tmp_path / "good"
+    good.mkdir()
+    ok_out, bad_out = good / "SUMMARY.tsv", tmp_path / "missing_dir" / "SUMMARY.tsv"
+    jobs = tmp_path / "jobs.tsv"
+    write_tsv(jobs, ["step", "stage", "args"], [
+        ["bad_step", "summarize", f"summarize --out-dir {good} --out {bad_out}"],
+        ["good_step", "summarize", f"summarize --out-dir {good} --out {ok_out}"],
+        ["argerr_step", "extract", "extract --step only_this"]])
+    fail = tmp_path / "failures.tsv"
+    r = subprocess.run(["/usr/bin/python3.12", str(ROOT / "bin" / "step5_place.py"), "batch",
+                        "--jobs", str(jobs), "--failures", str(fail)], capture_output=True, text=True)
+    assert r.returncode == 1
+    assert ok_out.exists()  # the job after the failing one still ran
+    rows = list(csv.DictReader(open(fail), delimiter="\t"))
+    assert [(x["step"], x["stage"]) for x in rows] == [("bad_step", "summarize"), ("argerr_step", "extract")]
+    assert rows[0]["error"].startswith("FileNotFoundError")
+    assert rows[1]["error"] == "exit status 2"
+    assert "FAILED step=bad_step stage=summarize" in r.stderr
+
+
+def test_batch_cli_exit_zero_when_all_jobs_pass(tmp_path):
+    jobs = tmp_path / "jobs.tsv"
+    write_tsv(jobs, ["step", "stage", "args"],
+              [["g", "summarize", f"summarize --out-dir {tmp_path} --out {tmp_path / 'S.tsv'}"]])
+    r = subprocess.run(["/usr/bin/python3.12", str(ROOT / "bin" / "step5_place.py"), "batch", "--jobs", str(jobs),
+                        "--failures", str(tmp_path / "f.tsv")], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr
+
+
+def test_read_jobs_rejects_stage_mismatch_and_nested_batch(tmp_path):
+    jobs = tmp_path / "jobs.tsv"
+    write_tsv(jobs, ["step", "stage", "args"], [["a", "clades", "placements --step a"]])
+    with pytest.raises(ValueError, match="step a"):
+        s5.read_jobs(jobs)
+    write_tsv(jobs, ["step", "stage", "args"], [["a", "batch", "batch --jobs x --failures y"]])
+    with pytest.raises(ValueError, match="cannot start a batch"):
+        s5.read_jobs(jobs)

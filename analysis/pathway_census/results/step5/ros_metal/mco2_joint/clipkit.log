@@ -1,0 +1,36 @@
+-------------
+| Arguments |
+-------------
+Input file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/mco2_joint/ref_set.aln.faa (format: fasta)
+Output file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/mco2_joint/ref_set.trim.afa (format: fasta)
+Gaps threshold: 0.9
+Trimming mode: gappy
+Create complementary output: False
+Create log file: False
+
+
+------------------------
+| Processing Alignment |
+------------------------
+
+  0%|          | 0/1903 [00:00<?, ?it/s]  5%|▌         | 99/1903 [00:00<00:01, 987.17it/s] 10%|█         | 198/1903 [00:00<00:01, 984.81it/s] 16%|█▌        | 297/1903 [00:00<00:01, 984.69it/s] 21%|██        | 396/1903 [00:00<00:01, 980.92it/s] 26%|██▌       | 495/1903 [00:00<00:01, 979.85it/s] 31%|███       | 593/1903 [00:00<00:01, 978.08it/s] 36%|███▋      | 691/1903 [00:00<00:01, 976.98it/s] 41%|████▏     | 789/1903 [00:00<00:01, 977.02it/s] 47%|████▋     | 887/1903 [00:00<00:01, 977.15it/s] 52%|█████▏    | 985/1903 [00:01<00:00, 977.17it/s] 57%|█████▋    | 1084/1903 [00:01<00:00, 978.58it/s] 62%|██████▏   | 1182/1903 [00:01<00:00, 978.64it/s] 67%|██████▋   | 1280/1903 [00:01<00:00, 978.47it/s] 72%|███████▏  | 1379/1903 [00:01<00:00, 979.27it/s] 78%|███████▊  | 1477/1903 [00:01<00:00, 978.39it/s] 83%|████████▎ | 1575/1903 [00:01<00:00, 977.43it/s] 88%|████████▊ | 1673/1903 [00:01<00:00, 974.65it/s] 93%|█████████▎| 1771/1903 [00:01<00:00, 976.02it/s] 98%|█████████▊| 1869/1903 [00:01<00:00, 976.60it/s]100%|██████████| 1903/1903 [00:01<00:00, 978.15it/s]
+
+
+------------------------
+| Writing output files |
+------------------------
+trimmed alignment: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/mco2_joint/ref_set.trim.afa
+complement file: False
+log file: False
+
+
+---------------------
+| Output Statistics |
+---------------------
+Number of sites kept: 822
+Number of sites trimmed: 1081
+
+Percentage of alignment trimmed: 56.805%
+
+Execution time: 2.638s
+

@@ -1,0 +1,18 @@
+---
+title: "Biosynthetic gene clusters in the BFD genomes: overview"
+subtitle: "What the project does with biosynthetic gene clusters, how the pieces fit, and where to read each"
+date: 2026-11-30
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 2
+---
+
+::: {.callout-note}
+## What this section is, and where it stops being reliable
+
+A group of working analyses on antiSMASH regions in the BFD genomes. Nothing is bench-tested. **A region called `known` means similarity to a MIBiG entry, not an intact cluster or a made compound**, and "no MIBiG hit" does not mean novel. The overview below links the reports in workflow order; each report states its own limits.
+
+The source of truth is [`analysis/bgc_subset/BGC_OVERVIEW.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md) in the repository; this page renders that file, so the two cannot drift.
+:::
+
+{{< include ../../analysis/bgc_subset/BGC_OVERVIEW.md >}}

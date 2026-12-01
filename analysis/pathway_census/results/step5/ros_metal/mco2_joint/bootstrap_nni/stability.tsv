@@ -1,0 +1,10 @@
+step	measure	trees	of	fraction
+ferroxidase_fet3	default rule target exists	14	100	0.1400
+ferroxidase_fet3	target leaf set equals the best-tree target	0	100	0.0000
+laccase_abr2	default rule target exists	100	100	1.0000
+laccase_abr2	target leaf set equals the best-tree target	45	100	0.4500
+laccase_diphenol	default rule target exists	100	100	1.0000
+laccase_diphenol	target leaf set equals the best-tree target	88	100	0.8800
+mco_abr1	default rule target exists	100	100	1.0000
+mco_abr1	target leaf set equals the best-tree target	36	100	0.3600
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	100	0.0000

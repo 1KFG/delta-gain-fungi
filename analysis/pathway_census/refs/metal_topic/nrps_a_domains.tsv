@@ -1,0 +1,32 @@
+step_id	accession	gene_name	length	n_a_domains	a_domain_index	ali_from	ali_to	domain_score	domain_ievalue	is_cut_domain	cut_from	cut_to	cut_length
+nrps_ferrichrome_type	Q4WR82	NRPS2	4763	3	1	273	667	195.0	1.3e-60	true	253	687	435
+nrps_ferrichrome_type	Q4WR82	NRPS2	4763	3	2	1435	1795	170.2	4.4e-53	false			
+nrps_ferrichrome_type	Q4WR82	NRPS2	4763	3	3	2556	2918	190.3	3.5e-59	false			
+nrps_ferrichrome_type	O43103	SID2	4114	3	1	249	620	217.7	1.7e-67	true	229	640	412
+nrps_ferrichrome_type	O43103	SID2	4114	3	2	1421	1759	208.3	1.2e-64	false			
+nrps_ferrichrome_type	O43103	SID2	4114	3	3	2497	2837	169.5	7e-53	false			
+nrps_ferrichrome_type	Q9P7T1	sib1	4924	3	1	239	569	172.1	1.2e-53	true	219	589	371
+nrps_ferrichrome_type	Q9P7T1	sib1	4924	3	2	1756	1883	42.3	3.1e-14	false			
+nrps_ferrichrome_type	Q9P7T1	sib1	4924	3	3	2727	3075	227.6	1.7e-70	false			
+nrps_ferrichrome_type	I1RN14	NPS2	4841	3	1	27	382	203.3	3.8e-63	true	7	402	396
+nrps_ferrichrome_type	I1RN14	NPS2	4841	3	2	1072	1416	207.9	1.6e-64	false			
+nrps_ferrichrome_type	I1RN14	NPS2	4841	3	3	2695	3042	212.9	4.6e-66	false			
+nrps_ferrichrome_type	Q5D6D7	NPS2	5386	4	1	44	395	176.3	6.3e-55	true	24	415	392
+nrps_ferrichrome_type	Q5D6D7	NPS2	5386	4	2	1089	1435	218.8	7.4e-68	false			
+nrps_ferrichrome_type	Q5D6D7	NPS2	5386	4	3	2166	2505	193.8	2.9e-60	false			
+nrps_ferrichrome_type	Q5D6D7	NPS2	5386	4	4	3202	3555	219.1	6e-68	false			
+nrps_ferrichrome_type	Q4PEM9	fer3	4830	3	1	198	573	166.6	5.3e-52	true	178	593	416
+nrps_ferrichrome_type	Q4PEM9	fer3	4830	3	2	1358	1734	179.6	6.1e-56	false			
+nrps_ferrichrome_type	Q4PEM9	fer3	4830	3	3	2572	2929	193.9	2.9e-60	false			
+nrps_ferrichrome_type	Q52US9	fso1	4547	3	1	200	568	173.5	4.3e-54	true	180	588	409
+nrps_ferrichrome_type	Q52US9	fso1	4547	3	2	1295	1647	174.2	2.7e-54	false			
+nrps_ferrichrome_type	Q52US9	fso1	4547	3	3	2390	2737	71.1	5.7e-23	false			
+nrps_ferrichrome_type	K7NCX6	sidN	4690	3	1	238	606	182.4	8.9e-57	true	218	626	409
+nrps_ferrichrome_type	K7NCX6	sidN	4690	3	2	1349	1712	210.5	2.5e-65	false			
+nrps_ferrichrome_type	K7NCX6	sidN	4690	3	3	2463	2825	162.9	7e-51	false			
+nrps_fusarinine_type	Q4WF53	NRPS4	2083	1	1	232	573	191.2	1.8e-59	true	212	593	382
+nrps_fusarinine_type	Q5D6D3	NPS6	1761	1	1	63	407	177.9	2.1e-55	true	43	427	385
+nrps_fusarinine_type	I1RIV2	NPS6	2071	1	1	228	570	202.0	9.8e-63	true	208	590	383
+nrps_fusarinine_type	Q09MP4	NPS6	1460	1	1	62	403	184.3	2.3e-57	true	42	423	382
+nrps_coprinoferrin_type	A8NF97	cpf1	2410	1	1	237	598	237.6	1.5e-73	true	217	618	402
+nrps_coprinoferrin_type	A0A248AFK6	NPS2	2464	1	1	282	620	238.9	6.1e-74	true	262	640	379

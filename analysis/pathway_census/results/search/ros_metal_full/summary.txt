@@ -1,0 +1,125 @@
+searched files {'searched.chunk00000.tsv': 2000, 'searched.chunk00001.tsv': 2000, 'searched.chunk00002.tsv': 2000, 'searched.chunk00003.tsv': 2000, 'searched.chunk00004.tsv': 2000, 'searched.chunk00005.tsv': 2000, 'searched.chunk00006.tsv': 2000, 'searched.chunk00007.tsv': 2000, 'searched.chunk00008.tsv': 2000, 'searched.chunk00009.tsv': 2000, 'searched.chunk00010.tsv': 2000, 'searched.chunk00011.tsv': 1376}
+unique genomes searched 23376 duplicates 0
+status {'searched': 23376}
+expected (has_proteins) genomes 23376 missing 0 extra 0
+proteins searched 244453517 bad id prefixes (raw, vs locustag) 44668
+bad prefixes in the aliased genomes 44668 (equals all their proteins: True ) bad prefixes in other genomes 0 genomes 0
+aliased genomes (proteins): {'F6D07108': 6864, 'F8B45790': 5806, 'FE41F6C9': 17618, 'FE750E90': 5021, 'FF465DA3': 4391, 'F3547434': 4968}
+candidate prefixes not in table or alias: {}
+score column used: score ; header: ['protein_id', 'hmm_name', 'score', 'evalue', 'ali_from', 'ali_to', 'hmm_from', 'hmm_to', 'step_id']
+steps in candidates not in the table: []
+total rows 2397371 unique proteins 2365831 genomes with >=1 candidate 23333
+antioxidant_ros steps 30 rows 1104417 unique proteins 1076912 genomes 23331
+copper steps 4 rows 164581 unique proteins 164577 genomes 23093
+heavy_metal_detox steps 6 rows 332135 unique proteins 332135 genomes 23117
+manganese_nickel_cobalt steps 2 rows 44769 unique proteins 44769 genomes 21376
+metallothionein steps 2 rows 535 unique proteins 535 genomes 264
+siderophore_iron steps 16 rows 619738 unique proteins 619539 genomes 23144
+zinc steps 4 rows 131196 unique proteins 131196 genomes 23038
+antioxidant_ros          gst_family                   floor     20.9 rows  349003 prot  349003 genomes  23194 (99.2%) max 352.0 proj 330303.0
+siderophore_iron         ferric_reductase             floor    118.9 rows  229497 prot  229497 genomes  23034 (98.5%) max 1024.9 proj 226397.0
+heavy_metal_detox        ycf1_abcc                    floor    436.3 rows  217257 prot  217257 genomes  23097 (98.8%) max 2480.9 proj 210501.0
+siderophore_iron         sit_transporter              floor    406.8 rows  146171 prot  146171 genomes  21278 (91.0%) max 874.7 proj 138620.0
+antioxidant_ros          grx_monothiol                floor     22.2 rows  105006 prot  105006 genomes  23245 (99.4%) max 262.1 proj 105543.0
+zinc                     zip_zrt_uptake               floor    132.0 rows   82460 prot   82460 genomes  22913 (98.0%) max 613.5 proj 80063.0
+copper                   ctr_transporter              floor     46.0 rows   78608 prot   78608 genomes  22874 (97.9%) max 314.5 proj 77491.0
+antioxidant_ros          trx                          floor    100.8 rows   68097 prot   68097 genomes  22777 (97.4%) max 169.6 proj 65803.0
+heavy_metal_detox        hmt1_abcb                    floor    520.3 rows   61581 prot   61581 genomes  22207 (95.0%) max 1635.8 proj 61128.0
+antioxidant_ros          prx5                         floor    108.6 rows   47516 prot   47516 genomes  22422 (95.9%) max 271.4 proj 42544.0
+copper                   cu_atpase_p1b                floor    496.5 rows   46534 prot   46534 genomes  22875 (97.9%) max 1789.9 proj 46051.0
+siderophore_iron         iron_permease_ftr1           floor    236.4 rows   42970 prot   42970 genomes  21916 (93.8%) max 611.0 proj 44064.0
+antioxidant_ros          cat_small                    floor    519.0 rows   41731 prot   41731 genomes  20888 (89.4%) max 910.9 proj 39038.0
+siderophore_iron         ferroxidase_fet3             floor    601.3 rows   35539 prot   35539 genomes  20672 (88.4%) max 1041.6 proj 36467.0
+antioxidant_ros          sod_mn                       floor    292.1 rows   34968 prot   34968 genomes  21674 (92.7%) max 375.4 proj 35064.0
+siderophore_iron         vit_ccc1                     floor     32.6 rows   34135 prot   34135 genomes  21273 (91.0%) max 485.4 proj 32726.0
+antioxidant_ros          gpx                          floor    112.0 rows   32144 prot   32144 genomes  22494 (96.2%) max 295.4 proj 33895.0
+antioxidant_ros          prx_1cys                     floor    283.5 rows   31941 prot   31941 genomes  21589 (92.4%) max 562.5 proj 31441.0
+manganese_nickel_cobalt  nramp_smf                    floor    591.5 rows   29265 prot   29265 genomes  16821 (72.0%) max 938.1 proj 30856.0
+antioxidant_ros          yhb1                         floor    313.6 rows   27377 prot   27377 genomes  17298 (74.0%) max 652.7 proj 25714.0
+antioxidant_ros          grx_dithiol                  floor    110.2 rows   25627 prot   25627 genomes  21401 (91.6%) max 166.6 proj 26649.0
+heavy_metal_detox        acr3_arsenite_efflux         floor    102.4 rows   25056 prot   25056 genomes  19568 (83.7%) max 590.6 proj 25129.0
+siderophore_iron         sidh_mevalonyl_coa_hydratase floor    264.5 rows   24891 prot   24891 genomes  12792 (54.7%) max 566.5 proj 21740.0
+siderophore_iron         nrps_ferrichrome_type        floor    282.9 rows   24645 prot   24645 genomes  13388 (57.3%) max 569.9 proj 22441.0
+antioxidant_ros          msra                         floor    129.9 rows   24271 prot   24271 genomes  22206 (95.0%) max 375.2 proj 23376.0
+antioxidant_ros          sod_cu_only                  floor     66.9 rows   24216 prot   24216 genomes  16481 (70.5%) max 389.7 proj 24194.0
+antioxidant_ros          ccp                          floor    406.2 rows   23777 prot   23777 genomes  21588 (92.4%) max 636.2 proj 24194.0
+antioxidant_ros          aox                          floor    237.8 rows   23209 prot   23209 genomes  19404 (83.0%) max 581.2 proj 21740.0
+antioxidant_ros          gsh1                         floor    622.4 rows   22773 prot   22773 genomes  22022 (94.2%) max 1151.8 proj 22908.0
+antioxidant_ros          msrb                         floor    115.0 rows   22133 prot   22133 genomes  21303 (91.1%) max 357.0 proj 22675.0
+antioxidant_ros          gsh2                         floor    322.2 rows   21941 prot   21941 genomes  21327 (91.2%) max 981.9 proj 22675.0
+zinc                     zng1                         floor    247.6 rows   21921 prot   21921 genomes  21330 (91.2%) max 677.1 proj 21155.0
+antioxidant_ros          alo1                         floor    313.7 rows   21556 prot   21556 genomes  20699 (88.5%) max 797.9 proj 21740.0
+heavy_metal_detox        pca1_cd_atpase               floor    296.9 rows   21516 prot   21516 genomes  13959 (59.7%) max 2921.3 proj 20922.0
+antioxidant_ros          trr                          floor    552.1 rows   21190 prot   21190 genomes  18837 (80.6%) max 656.5 proj 22090.0
+siderophore_iron         n5_transacylase_sidf         floor    211.8 rows   20805 prot   20805 genomes  13072 (55.9%) max 772.8 proj 20688.0
+copper                   ccs1                         floor     84.5 rows   19984 prot   19984 genomes  19444 (83.2%) max 397.9 proj 19051.0
+antioxidant_ros          sod_cuzn                     floor    242.7 rows   19846 prot   19846 genomes  18930 (81.0%) max 300.7 proj 20805.0
+copper                   atx1                         floor     75.6 rows   19455 prot   19455 genomes  18434 (78.9%) max 140.6 proj 19285.0
+antioxidant_ros          egt1                         floor    388.4 rows   18866 prot   18866 genomes  15624 (66.8%) max 1585.7 proj 17181.0
+antioxidant_ros          glr                          floor    685.0 rows   16303 prot   16303 genomes  15576 (66.6%) max 891.9 proj 16480.0
+manganese_nickel_cobalt  nicot_nic1                   floor    142.8 rows   15504 prot   15504 genomes  15006 (64.2%) max 998.9 proj 13441.0
+siderophore_iron         orn_n5_monooxygenase         floor    316.7 rows   15318 prot   15318 genomes  14660 (62.7%) max 730.6 proj 13792.0
+antioxidant_ros          katg                         floor   1184.5 rows   14978 prot   14978 genomes  10985 (47.0%) max 1515.1 proj 14376.0
+zinc                     cdf_zrc1                     floor    283.6 rows   14929 prot   14929 genomes  12491 (53.4%) max 836.1 proj 16714.0
+siderophore_iron         n5_acetyltransferase_sidl    floor    227.6 rows   12863 prot   12863 genomes  12598 (53.9%) max 1096.2 proj 11454.0
+antioxidant_ros          cat_large_l1                 floor   1180.7 rows   12347 prot   12347 genomes  11677 (50.0%) max 1642.7 proj 12389.0
+antioxidant_ros          nox_a                        floor   1035.7 rows   12302 prot   12302 genomes  11919 (51.0%) max 1222.2 proj 10753.0
+zinc                     pra1_zincophore              floor    282.8 rows   11886 prot   11886 genomes  11670 (49.9%) max 628.1 proj 10987.0
+siderophore_iron         sidi_mevalonyl_coa_ligase    floor    789.6 rows   10910 prot   10910 genomes  10739 (45.9%) max 1256.5 proj 9467.0
+antioxidant_ros          prx_typical_2cys             floor    306.2 rows   10595 prot   10595 genomes   8436 (36.1%) max 408.1 proj 13091.0
+antioxidant_ros          nox_b                        floor   1022.1 rows    8904 prot    8904 genomes   8848 (37.9%) max 1298.6 proj 8766.0
+siderophore_iron         nrps_fusarinine_type         floor    546.8 rows    8845 prot    8845 genomes   8068 (34.5%) max 750.9 proj 8065.0
+antioxidant_ros          cat_large_l2                 floor   1150.0 rows    8253 prot    8253 genomes   8046 (34.4%) max 1512.1 proj 8298.0
+siderophore_iron         fet4_low_affinity            floor    260.3 rows    7912 prot    7912 genomes   6318 (27.0%) max 1160.5 proj 7597.0
+antioxidant_ros          prx_q                        floor    143.2 rows    7394 prot    7394 genomes   7084 (30.3%) max 427.5 proj 8766.0
+antioxidant_ros          srx                          floor     86.3 rows    6153 prot    6153 genomes   5956 (25.5%) max 243.5 proj 8415.0
+heavy_metal_detox        arr2_arsenate_reductase      floor     35.8 rows    5418 prot    5418 genomes   4954 (21.2%) max 305.9 proj 6195.0
+siderophore_iron         nis_rhizoferrin_synthetase   floor    151.0 rows    3788 prot    3788 genomes   2683 (11.5%) max 1544.1 proj 2805.0
+heavy_metal_detox        phytochelatin_synthase       floor    280.9 rows    1307 prot    1307 genomes   1087 (4.7%) max 636.8 proj 701.0
+siderophore_iron         ferritin                     floor    205.1 rows     762 prot     762 genomes    432 (1.8%) max 319.3 proj 0.0
+siderophore_iron         nrps_coprinoferrin_type      floor    497.1 rows     687 prot     687 genomes    674 (2.9%) max 839.1 proj 468.0
+metallothionein          mt_cmt_cryptococcus          floor    162.2 rows     446 prot     446 genomes    206 (0.9%) max 344.9 proj 234.0
+metallothionein          mt_type11_yarrowia           floor     91.3 rows      89 prot      89 genomes     58 (0.2%) max 113.5 proj 0.0
+proteins by number of steps hit {1: 2334292, 2: 31538, 3: 1}
+top step combinations on one protein (>=2 steps):
+   25613 ('grx_dithiol', 'grx_monothiol')
+   2421 ('ferric_reductase', 'nox_b')
+   1871 ('grx_monothiol', 'trx')
+   1106 ('cu_atpase_p1b', 'pca1_cd_atpase')
+   165 ('ctr_transporter', 'ferric_reductase')
+   44 ('nrps_ferrichrome_type', 'orn_n5_monooxygenase')
+   33 ('n5_transacylase_sidf', 'orn_n5_monooxygenase')
+   25 ('ferric_reductase', 'sit_transporter')
+   25 ('n5_transacylase_sidf', 'nrps_fusarinine_type')
+   23 ('gst_family', 'hmt1_abcb')
+   20 ('ferric_reductase', 'iron_permease_ftr1')
+   15 ('ferric_reductase', 'ycf1_abcc')
+   11 ('sit_transporter', 'ycf1_abcc')
+   9 ('gst_family', 'ycf1_abcc')
+   9 ('n5_transacylase_sidf', 'sidi_mevalonyl_coa_ligase')
+   9 ('nrps_fusarinine_type', 'sidh_mevalonyl_coa_hydratase')
+   7 ('grx_monothiol', 'prx5')
+   7 ('ferric_reductase', 'gst_family')
+   7 ('glr', 'sit_transporter')
+   7 ('msra', 'zip_zrt_uptake')
+   7 ('ctr_transporter', 'ycf1_abcc')
+   6 ('n5_transacylase_sidf', 'sidh_mevalonyl_coa_hydratase')
+   6 ('acr3_arsenite_efflux', 'gst_family')
+   6 ('n5_transacylase_sidf', 'nrps_ferrichrome_type')
+   5 ('grx_monothiol', 'gst_family')
+   5 ('n5_transacylase_sidf', 'sit_transporter')
+   5 ('n5_transacylase_sidf', 'ycf1_abcc')
+   5 ('ycf1_abcc', 'zip_zrt_uptake')
+   4 ('gst_family', 'vit_ccc1')
+   4 ('ferric_reductase', 'ferroxidase_fet3')
+   4 ('ferric_reductase', 'nis_rhizoferrin_synthetase')
+   4 ('ctr_transporter', 'cu_atpase_p1b')
+   4 ('gst_family', 'zip_zrt_uptake')
+   3 ('aox', 'gst_family')
+   3 ('cu_atpase_p1b', 'ycf1_abcc')
+   3 ('gpx', 'nis_rhizoferrin_synthetase')
+   3 ('ferroxidase_fet3', 'iron_permease_ftr1')
+   2 ('alo1', 'ferric_reductase')
+   2 ('aox', 'ycf1_abcc')
+   2 ('trx', 'ycf1_abcc')
+CHECK PASS

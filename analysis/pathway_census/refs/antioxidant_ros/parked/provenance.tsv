@@ -1,0 +1,23 @@
+step_id	accession	species	gene_name	region	pmid	source_database	retrieved_on	verified	uniprot_checked
+ccs	P40202	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	CCS1		18948262	UniProtKB/Swiss-Prot (entry v215, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+ccs	Q10357	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	ccs1		15107426	UniProtKB/Swiss-Prot (entry v147, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+ccs	Q4X1K0	Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)	ccsA		34468270	UniProtKB/Swiss-Prot (entry v109, sequence v2); PubMed (cited by the entry)	2026-11-26	false	true
+ccs	Q6BZU2	Yarrowia lipolytica (strain CLIB 122 / E 150)	CCS1		15229592	UniProtKB/Swiss-Prot (entry v116, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+ccs	Q6FU61	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	CCS1		15229592	UniProtKB/Swiss-Prot (entry v121, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+ccs	Q75DD6	Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)	CCS1		15001715	UniProtKB/Swiss-Prot (entry v123, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+sod_mn_cyto	A0A1D8PQH5	Candida albicans (strain SC5314 / ATCC MYA-2876)	SOD3		15123810	UniProtKB/TrEMBL (entry v43, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+gst_omega	P48239	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTO1		16709151	UniProtKB/Swiss-Prot (entry v161, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_omega	P36156	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	ECM4		16709151	UniProtKB/Swiss-Prot (entry v179, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_omega	Q04806	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTO3		16709151	UniProtKB/Swiss-Prot (entry v161, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_omega	O94524	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	gst4		11859360	UniProtKB/Swiss-Prot (entry v151, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
+gst_ure2	P23202	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	URE2		19321443	UniProtKB/Swiss-Prot (entry v221, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_ure2	Q8NJR5	Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138)	URE2		12177423	UniProtKB/Swiss-Prot (entry v115, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
+gst_ure2	Q8NJR2	Eremothecium gossypii (strain ATCC 10895 / CBS 109.51 / FGSC 9923 / NRRL Y-1056)	URE2		12177423	UniProtKB/Swiss-Prot (entry v120, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+gst_ure2	Q96WL3	Candida albicans (strain SC5314 / ATCC MYA-2876)	URE2		12177423	UniProtKB/Swiss-Prot (entry v111, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+gst_gtt1	P40582	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT1		9792709	UniProtKB/Swiss-Prot (entry v182, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+gst_gtt2	Q12390	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	GTT2		9792709	UniProtKB/Swiss-Prot (entry v178, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+frmsr	P36088	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	YKL069W		19049972	UniProtKB/Swiss-Prot (entry v181, sequence v1); PubMed (cited by the entry)	2026-11-26	false	true
+noxr	A0JC82	Epichloe festucae	noxR		17041146	UniProtKB/TrEMBL (entry v64, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+noxr	B0BER8	Botrytis cinerea	noxR		18624644	UniProtKB/TrEMBL (entry v72, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false
+noxr	Q7SBV8	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	nor-1		12712197	UniProtKB/TrEMBL (entry v110, sequence v2); PubMed (cited by the entry)	2026-11-26	false	false
+noxr	J7H6V8	Alternaria alternata	NoxR		23527595	UniProtKB/TrEMBL (entry v39, sequence v1); PubMed (cited by the entry)	2026-11-26	false	false

@@ -10,6 +10,7 @@ Subcommands (the step id is always an argument):
   make-refset  write the reference-alignment FASTA (refs, decoys, members, outgroups, representatives)
   make-labels  table of labelled leaves (references and named members) with their taxonomic class
   subclade-report  candidates per lineage subclade and nearest labelled leaf of each representative
+  batch        run many of the commands above from a job table; a failing job is recorded and the others run
 Named members (role named_member) are tree leaves only: never references, decoys or cutoff input.
 
 The clade rule and the tree code are reused from analysis/enzymes_UPO (imported, not edited):
@@ -27,8 +28,10 @@ import importlib.util
 import io
 import json
 import random
+import shlex
 import subprocess
 import sys
+import traceback
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -136,45 +139,42 @@ def fetch_tag(seqdb, tag, ids):
     return dict(read_fasta_text(r.stdout)), ""
 
 
-def load_proteins_map(searched_files, alias_tsv=None):
-    """prefix -> proteins_path from the `searched.chunk*.tsv` files of the search (columns locustag, proteins_path). These are the files the
-    search scored. alias_tsv (columns locustag, alias_prefix) adds the protein id prefix of re-annotated genomes (same path as the locustag)."""
-    m = {}
-    for f in searched_files:
-        with open(f) as fh:
-            for ln in fh:
-                if ln.startswith("#") or ln.startswith("locustag"):
-                    continue
-                x = ln.rstrip("\n").split("\t")
-                m[x[0]] = x[1]
-    if alias_tsv:
-        for r in read_tsv(alias_tsv):
+def load_path_map(manifest, aliases=None):
+    """locustag (and alias prefix) -> proteins_path of the chunk manifest: the file the search read.
+    manifest: TSV (plain or .zst) with columns locustag, proteins_path. aliases: prefix_aliases TSV (locustag, alias_prefix):
+    the ids of a re-annotated genome carry the alias prefix, the manifest lists the new locustag."""
+    m = {r["locustag"]: r["proteins_path"] for r in read_tsv(manifest)}
+    if aliases:
+        for r in read_tsv(aliases):
             if r["locustag"] in m:
                 m[r["alias_prefix"]] = m[r["locustag"]]
     return m
 
 
-def fetch_ids_from_file(path, ids):
-    """Stream one protein FASTA (plain or .gz) and return {id: seq} for the wanted ids; error string '' or a cause."""
-    path = Path(path)
-    if not path.exists():
+def fetch_tag_file(path, ids):
+    """Read a (b)gzip protein FASTA sequentially and keep the wanted ids; stop when all are found.
+    Returns (dict id->seq, error string or '')."""
+    if not Path(path).exists():
         return {}, "protein_file_missing"
-    want = set(ids)
-    out, name, buf = {}, None, []
+    want, got, name, buf = set(ids), {}, None, []
     with open_text(path) as fh:
-        for ln in fh:
-            if ln.startswith(">"):
+        for line in fh:
+            if line.startswith(">"):
                 if name in want:
-                    out[name] = "".join(buf)
-                name, buf = ln[1:].split()[0], []
+                    got[name] = "".join(buf)
+                    if len(got) == len(want):
+                        return got, ""
+                name, buf = line[1:].split()[0], []
             else:
-                buf.append(ln.strip())
-        if name in want:
-            out[name] = "".join(buf)
-    return out, ""
+                buf.append(line.strip())
+    if name in want:
+        got[name] = "".join(buf)
+    return got, ""
 
 
-def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16, proteins_map=None):
+def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD_DEFAULT, workers=16, path_map=None):
+    """path_map (from load_path_map): read each protein from the file the search used instead of seqdb (owner decision 2026-11-27).
+    With path_map a hit end beyond the protein length is a failure (`hit_end_exceeds_protein_length`), not a silent clamp."""
     rows = []
     for p in cand_paths:
         rows.extend(read_tsv(p))
@@ -182,14 +182,14 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
     by_tag = defaultdict(list)
     for r in sel:
         by_tag[locustag_of(r["protein_id"])].append(r)
-    def _fetch(t):
-        ids = [r["protein_id"] for r in by_tag[t]]
-        if proteins_map is None:
-            return fetch_tag(seqdb, t, ids)
-        if t not in proteins_map:
-            return {}, "no_protein_file_listed_for_prefix"
-        return fetch_ids_from_file(proteins_map[t], ids)
     with ThreadPoolExecutor(workers) as ex:
+        def _fetch(t):
+            ids = [r["protein_id"] for r in by_tag[t]]
+            if path_map is None:
+                return fetch_tag(seqdb, t, ids)
+            if t not in path_map:
+                return {}, "genome_not_in_manifest"
+            return fetch_tag_file(path_map[t], ids)
         res = dict(zip(by_tag, ex.map(_fetch, by_tag)))
     n_ok, fails = 0, []
     with open(out_fasta, "w") as fa, open(out_coords, "w", newline="") as fc:
@@ -203,8 +203,8 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
                 if err or pid not in seqs:
                     fails.append((pid, err or "id_not_in_protein_file"))
                     continue
-                if proteins_map is not None and int(r["ali_to"]) > len(seqs[pid]):
-                    fails.append((pid, f"hit_end_beyond_protein_length:{r['ali_to']}>{len(seqs[pid])}"))
+                if path_map is not None and int(r["ali_to"]) > len(seqs[pid]):
+                    fails.append((pid, f"hit_end_exceeds_protein_length:{r['ali_to']}>{len(seqs[pid])}"))
                     continue
                 try:
                     s, e, sub = cut_domain(seqs[pid], int(r["ali_from"]), int(r["ali_to"]), pad)
@@ -218,8 +218,10 @@ def extract(cand_paths, step_id, seqdb, out_fasta, out_coords, out_fail, pad=PAD
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["protein_id", "reason"])
         w.writerows(fails)
+    causes = Counter(f[1].split(":")[0] for f in fails)
     return {"rows_in_step": len(sel), "duplicate_rows_dropped": n_dup, "genomes": len(by_tag),
-            "domains_extracted": n_ok, "failures": len(fails)}
+            "domains_extracted": n_ok, "failures": len(fails), "failures_by_cause": dict(causes),
+            "source": "search protein files (manifest)" if path_map is not None else "seqdb"}
 
 
 # ---------- representatives ----------
@@ -751,6 +753,57 @@ def run_summarize(out_dir, assigned_tsv, summary_path):
     return len(items)
 
 
+# ---------- batch run with per-job failure catching ----------
+
+FAILURE_COLUMNS = ["step", "stage", "error"]
+
+
+def run_jobs(jobs, failures_path=None, log=sys.stderr):
+    """Run jobs one after the other. A failing job does not stop the others.
+
+    jobs: iterable of (step, stage, callable). A job fails when it raises an Exception or ends with
+    SystemExit and a non-zero code (a stage such as `clades` exits 3 when the references do not form
+    a clade). Returns the list of failures: dicts with step, stage, error. When failures_path is given
+    the failures are written there as a TSV (header only when there is none).
+    """
+    failures = []
+    for step, stage, job in jobs:
+        try:
+            job()
+        except SystemExit as e:
+            if e.code not in (0, None):
+                failures.append(dict(step=step, stage=stage, error=f"exit status {e.code}"))
+        except Exception as e:  # noqa: BLE001 - one failing step must not stop the others
+            msg = f"{type(e).__name__}: {e}".replace("\t", " ").replace("\n", " ")
+            failures.append(dict(step=step, stage=stage, error=msg))
+            print(traceback.format_exc(), file=log)
+    if failures_path:
+        _write_dicts(failures_path, failures, FAILURE_COLUMNS)
+    return failures
+
+
+def read_jobs(jobs_tsv):
+    """Job table: TSV with columns step, stage, args. `args` is the argument string of one step5_place
+    command, for example `placements --assign a.tsv --step s --out p.tsv --out-detail d.tsv`.
+    The first word of `args` is the command and must equal `stage`."""
+    rows = read_tsv(jobs_tsv)
+    out = []
+    for r in rows:
+        argv = shlex.split(r["args"])
+        if not argv or argv[0] != r["stage"]:
+            raise ValueError(f"job for step {r['step']}: args must start with the stage {r['stage']!r}")
+        if argv[0] == "batch":
+            raise ValueError(f"job for step {r['step']}: a batch job cannot start a batch")
+        out.append((r["step"], r["stage"], argv))
+    return out
+
+
+def run_batch(jobs_tsv, failures_path):
+    """Run the job table. Returns the failures list; the CLI exits non-zero when it is not empty."""
+    jobs = [(step, stage, (lambda argv=argv: main(argv))) for step, stage, argv in read_jobs(jobs_tsv)]
+    return run_jobs(jobs, failures_path)
+
+
 # ---------- CLI ----------
 
 def main(argv=None):
@@ -762,8 +815,8 @@ def main(argv=None):
     e.add_argument("--seqdb", type=Path, required=True)
     e.add_argument("--pad", type=int, default=PAD_DEFAULT)
     e.add_argument("--workers", type=int, default=16)
-    e.add_argument("--searched", nargs="*", default=[], help="searched.chunk*.tsv of the search: read each protein from the file the search scored (proteins_path) instead of seqdb")
-    e.add_argument("--alias", help="prefix alias table (locustag, alias_prefix) for genomes whose protein ids carry another prefix")
+    e.add_argument("--proteins-manifest", help="chunk manifest TSV (locustag, proteins_path): read proteins from the file the search used")
+    e.add_argument("--aliases", help="prefix_aliases.tsv, for re-annotated genomes (with --proteins-manifest)")
     e.add_argument("--out-fasta", required=True)
     e.add_argument("--out-coords", required=True)
     e.add_argument("--out-fail", required=True)
@@ -817,15 +870,18 @@ def main(argv=None):
     sr.add_argument("--detail", required=True)
     sr.add_argument("--clusters")
     sr.add_argument("--out-dir", required=True)
+    bt = sub.add_parser("batch", help="run the commands of a job table (step, stage, args); failures do not stop the rest")
+    bt.add_argument("--jobs", required=True)
+    bt.add_argument("--failures", required=True, help="TSV written with step, stage, error of each failed job")
     m = sub.add_parser("summarize")
     m.add_argument("--out-dir", required=True)
     m.add_argument("--assigned")
     m.add_argument("--out", required=True)
     a = ap.parse_args(argv)
     if a.cmd == "extract":
-        pm = load_proteins_map(a.searched, a.alias) if a.searched else None
+        pm = load_path_map(a.proteins_manifest, a.aliases) if a.proteins_manifest else None
         r = extract(a.candidates, a.step, a.seqdb, a.out_fasta, a.out_coords, a.out_fail,
-                    a.pad, a.workers, proteins_map=pm)
+                    a.pad, a.workers, path_map=pm)
         Path(a.out_json).write_text(json.dumps(r, indent=1) + "\n")
     elif a.cmd == "select-reps":
         r = select_reps(a.clusters, a.genomes, a.max_reps, a.seed, a.out_ids, a.out_report)
@@ -846,6 +902,13 @@ def main(argv=None):
         r = make_labels(a.refs, a.ref_classes, a.members, a.provenance, a.step, a.out)
     elif a.cmd == "subclade-report":
         r = run_subclade_report(a.tree, a.clade_members, a.labels, a.detail, a.clusters, a.out_dir)
+    elif a.cmd == "batch":
+        failed = run_batch(a.jobs, a.failures)
+        n = len(read_jobs(a.jobs))
+        print(json.dumps({"jobs": n, "failed": len(failed)}), file=sys.stderr)
+        for f in failed:
+            print(f"FAILED step={f['step']} stage={f['stage']}: {f['error']}", file=sys.stderr)
+        sys.exit(1 if failed else 0)
     else:
         r = run_summarize(a.out_dir, a.assigned, a.out)
     print(json.dumps(r), file=sys.stderr)

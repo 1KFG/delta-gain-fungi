@@ -1,0 +1,7 @@
+role	accession	organism	gene	name	length	ec	best_score	best_cov	union_cov	fungal
+tree_outgroup	Q9ZM69	Helicobacter pylori (strain J99 / ATCC 700824) (Campylobacter pylori J99)	copA jhp_0353	Copper-transporting ATPase (EC 7.2.2.9)	745	7.2.2.9	496.1	0.635	0.688	False
+tree_outgroup	P9WPT8	Mycobacterium tuberculosis (strain CDC 1551 / Oshkosh)	ctpB MT0112	Cation-transporting P-type ATPase B (EC 7.2.2.-)	752	7.2.2.-	464.4	0.591	0.651	False
+tree_outgroup	P58414	Listeria monocytogenes serovar 1/2a (strain ATCC BAA-679 / EGD-e)	cadA lmo1100	Probable cadmium-transporting ATPase (EC 7.2.2.21) (Cadmium-efflux ATPase)	707	7.2.2.21	371.6	0.502	0.548	False
+tree_outgroup	A3BF39	Oryza sativa subsp. japonica (Rice)	HMA2 Os06g0700700 LOC_Os06g48720 OsJ_22530	Cadmium/zinc-transporting ATPase HMA2 (EC 7.2.2.12) (EC 7.2.2.21) (Protein HEAVY METAL ATPASE 2) (OsHMA2)	1067	7.2.2.12; 7.2.2.21	334.0	0.531	0.6	False
+tree_outgroup	O32219	Bacillus subtilis (strain 168)	cadA yvgW BSU33490	Cadmium, zinc and cobalt-transporting ATPase (EC 7.2.2.12) (EC 7.2.2.21)	702	7.2.2.12; 7.2.2.21	306.7	0.504	0.504	False
+tree_outgroup	C3LF99	Bacillus anthracis (strain CDC 684 / NRRL 3495)	kdpB BAMEG_3818	Potassium-transporting ATPase ATP-binding subunit (EC 7.2.2.6) (ATP phosphohydrolase [potassium-transporting] B chain) (Potassium-binding and translocating subunit B) (Potassium-translocating ATPase B chain)	697	7.2.2.6	187.1	0.515	0.515	False

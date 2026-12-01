@@ -1,0 +1,6 @@
+hmm_hits	target_of	proteins
+cu_atpase_p1b	cu_atpase_p1b	45424
+pca1_cd_atpase	cu_atpase_p1b+pca1_cd_atpase	20410
+cu_atpase_p1b+pca1_cd_atpase	cu_atpase_p1b	1058
+cu_atpase_p1b+pca1_cd_atpase	cu_atpase_p1b+pca1_cd_atpase	48
+cu_atpase_p1b	cu_atpase_p1b+pca1_cd_atpase	4

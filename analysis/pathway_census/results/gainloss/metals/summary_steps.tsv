@@ -1,0 +1,7 @@
+step	n_tips	present	absent	prevalence	AIC_ER	AIC_ARD	model_lower_AIC	delta_AIC_ARD_minus_ER	rate_01	rate_10	gains	losses	uncertain	gains_tip	gains_internal	losses_tip	losses_internal	parsimony_gains_late	parsimony_gains_early	gains_ER	losses_ER	uncertain_ER	gains_ARD	losses_ARD	uncertain_ARD
+ccs1	1609	1086	523	0.675	828.3	810.8	ARD	-17.5	0.024	0.4035	1	96	26	1	0	76	20	13	23	14	78	30	1	96	26
+pca1_cd_atpase	1609	845	764	0.5252	1390.6	1349.9	ARD	-40.7	0.4194	1.0985	44	96	197	41	3	86	10	92	101	60	77	189	44	96	197
+nrps_fusarinine_type	1609	334	1275	0.2076	933.1	693.4	ARD	-239.7	0.011	2.6592	0	107	130	0	0	91	16	92	60	42	20	134	0	107	130
+nrps_coprinoferrin_type	1609	107	1502	0.0665	509.7	289.6	ARD	-220.2	0.0069	2.7715	0	32	93	0	0	27	5	17	18	10	26	30	0	32	93
+laccase_abr2	1609	7	1602	0.0044	60.8	62.8	ER	2.0	0.0104	0.0104	4	0	0	2	2	0	0	4	4	4	0	0	4	0	0
+mco_abr1	1609	66	1543	0.041	432.9	274.0	ARD	-158.9	0.02	4.8678	1	45	106	1	0	38	7	31	28	27	8	13	1	45	106

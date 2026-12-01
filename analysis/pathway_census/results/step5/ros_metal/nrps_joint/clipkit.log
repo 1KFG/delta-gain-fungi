@@ -1,0 +1,39 @@
+
+Determining smart-gap threshold...
+
+-------------
+| Arguments |
+-------------
+Input file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps_joint/ref_set.aln.faa (format: fasta)
+Output file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps_joint/ref_set.trim.afa (format: fasta)
+Gaps threshold: 0.9814
+Trimming mode: smart-gap
+Create complementary output: False
+Create log file: False
+
+
+------------------------
+| Processing Alignment |
+------------------------
+
+  0%|          | 0/1722 [00:00<?, ?it/s]  7%|▋         | 122/1722 [00:00<00:01, 1217.75it/s] 14%|█▍        | 248/1722 [00:00<00:01, 1235.28it/s] 22%|██▏       | 372/1722 [00:00<00:01, 1186.62it/s] 29%|██▊       | 491/1722 [00:00<00:01, 1168.38it/s] 37%|███▋      | 638/1722 [00:00<00:00, 1272.83it/s] 45%|████▍     | 770/1722 [00:00<00:00, 1285.39it/s] 52%|█████▏    | 899/1722 [00:00<00:00, 1270.25it/s] 60%|█████▉    | 1027/1722 [00:00<00:00, 1238.21it/s] 67%|██████▋   | 1152/1722 [00:00<00:00, 1178.03it/s] 74%|███████▍  | 1280/1722 [00:01<00:00, 1206.36it/s] 82%|████████▏ | 1407/1722 [00:01<00:00, 1220.93it/s] 89%|████████▉ | 1530/1722 [00:01<00:00, 1199.53it/s] 96%|█████████▋| 1659/1722 [00:01<00:00, 1221.47it/s]100%|██████████| 1722/1722 [00:01<00:00, 1224.18it/s]
+
+
+------------------------
+| Writing output files |
+------------------------
+trimmed alignment: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_rm_place/analysis/pathway_census/results/step5/ros_metal/nrps_joint/ref_set.trim.afa
+complement file: False
+log file: False
+
+
+---------------------
+| Output Statistics |
+---------------------
+Number of sites kept: 1121
+Number of sites trimmed: 601
+
+Percentage of alignment trimmed: 34.901%
+
+Execution time: 3.357s
+

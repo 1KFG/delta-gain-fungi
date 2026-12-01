@@ -1,0 +1,34 @@
+class	genome	species	regions_with	regions_v5	regions_only_with	regions_only_v5	regions_changed	known_with	known_v5	known_only_with	known_only_v5	known_changed	pairs_with	pairs_v5	pairs_only_with	pairs_only_v5	pairs_changed
+Sordariomycetes	FDCCD2F5	Fusarium oxysporum	65	65	0	0	0	38	38	0	0	0	100	100	0	0	0
+Sordariomycetes	F24449B1	Cordyceps javanica	48	48	0	0	0	26	26	0	0	0	75	75	0	0	0
+Sordariomycetes	F07E812F	Scedosporium aurantiacum	30	30	0	0	0	32	32	0	0	0	134	134	0	0	0
+Sordariomycetes	F5F21687	Fusarium aethiopicum	51	51	0	0	0	44	44	0	0	0	192	192	0	0	0
+Eurotiomycetes	F4DDC563	Paecilomyces lignorum	37	37	0	0	0	18	18	0	0	0	45	45	0	0	0
+Eurotiomycetes	F448FB7F	Aspergillus fumigatus	47	47	0	0	0	67	67	0	0	0	281	281	0	0	0
+Eurotiomycetes	F29D0BA1	Aspergillus latus	107	107	0	0	0	171	171	0	0	0	713	713	0	0	0
+Pichiomycetes	F33C69A0	Candidozyma auris	6	6	0	0	0	2	2	0	0	0	4	4	0	0	0
+Pichiomycetes	F2BD2994	Candidozyma auris	5	5	0	0	0	2	2	0	0	0	4	4	0	0	0
+Dothideomycetes	FDC3F3F3	Venturia pyrina	33	33	0	0	0	19	19	0	0	0	27	27	0	0	0
+Dothideomycetes	F9CE439B	Macrophomina phaseolina	91	91	0	0	0	76	76	0	0	0	294	294	0	0	0
+Dothideomycetes	F0D13473	Aureobasidium pullulans	26	26	0	0	0	10	10	0	0	0	20	20	0	0	0
+Saccharomycetes	F0D0FF3D	Saccharomyces cerevisiae	5	5	0	0	0	0	0	0	0	0	0	0	0	0	0
+Saccharomycetes	F26CF372	Hansenula silvicultrix	4	4	0	0	0	0	0	0	0	0	0	0	0	0	0
+Agaricomycetes	F3D2E994	Gliophorus irrigatus	16	16	0	0	0	2	2	0	0	0	2	2	0	0	0
+Agaricomycetes	F411BBB7	Gymnopilus junonius	50	50	0	0	0	5	5	0	0	0	6	6	0	0	0
+Agaricomycetes	F8A60E32	Buchwaldoboletus xylophilus	10	10	0	0	0	2	2	0	0	0	2	2	0	0	0
+Agaricomycetes	FA439F37	Sparassis minoensis	25	25	0	0	0	3	3	0	0	0	3	3	0	0	0
+Tremellomycetes	F0BD1E9B	Cryptococcus deuterogattii	5	5	0	0	0	1	1	0	0	0	1	1	0	0	0
+Tremellomycetes	F5840BDC	Cryptococcus neoformans	3	3	0	0	0	0	0	0	0	0	0	0	0	0	0
+Lecanoromycetes	FC665946	Lecanora markjohnstonii	75	75	0	0	0	48	48	0	0	0	141	141	0	0	0
+Leotiomycetes	FBA92C4F	Botrytis cinerea	58	58	0	0	0	21	21	0	0	0	40	40	0	0	0
+Leotiomycetes	FCD9FAE5	Sclerotinia sclerotiorum	40	40	0	0	0	14	14	0	0	0	22	22	0	0	0
+Dipodascomycetes	FAB0BB51	Blastobotrys aristatus	5	5	0	0	0	1	1	0	0	0	2	2	0	0	0
+Microbotryomycetes	F9A13FDA	Microbotryum lychnidis-dioicae	6	6	0	0	0	1	1	0	0	0	1	1	0	0	0
+Mucoromycetes	F6490C3D	Mucor circinelloides	14	14	0	0	0	1	1	0	0	0	1	1	0	0	0
+Mucoromycetes	FC6ED2CC	Mucor mucedo	15	15	0	0	0	1	1	0	0	0	1	1	0	0	0
+Kickxellomycetes	FFBB50EB	Coemansia sp. S155-1	7	7	0	0	0	1	1	0	0	0	1	1	0	0	0
+Pucciniomycetes	F8C76576	Phakopsora pachyrhizi	11	11	0	0	0	1	1	0	0	0	1	1	0	0	0
+Ustilaginomycetes	F02DEB49	Moesziomyces antarcticus	12	12	0	0	0	4	4	0	0	0	27	27	0	0	0
+Mortierellomycetes	FFD065D5	Linnemannia exigua	6	6	0	0	0	1	1	0	0	0	1	1	0	0	0
+Chytridiomycetes	F3DEA9E7	Rhizophlyctis rosea	9	9	0	0	0	1	1	0	0	0	1	1	0	0	0
+Pezizomycetes	FA9871E7	Morchella steppicola	13	13	0	0	0	6	6	0	0	0	23	23	0	0	0

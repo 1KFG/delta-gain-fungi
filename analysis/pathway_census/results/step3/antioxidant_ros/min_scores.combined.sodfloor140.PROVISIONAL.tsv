@@ -1,0 +1,31 @@
+step	min_score	basis	n_refs	rule_min_score
+alo1	313.7	lowest leave-one-out score	4	313.7
+aox	237.8	lowest leave-one-out score	7	237.8
+cat_large_l1	1180.7	lowest leave-one-out score	3	1180.7
+cat_large_l2	1150.0	lowest leave-one-out score	5	1150.0
+cat_small	519.0	lowest leave-one-out score	8	519.0
+ccp	406.2	lowest leave-one-out score	7	406.2
+egt1	388.4	lowest leave-one-out score	4	388.4
+glr	685.0	lowest leave-one-out score	5	685.0
+gpx	112.0	lowest leave-one-out score	6	112.0
+grx_dithiol	110.2	lowest leave-one-out score	5	110.2
+grx_monothiol	22.2	lowest leave-one-out score	8	22.2
+gsh1	622.4	lowest leave-one-out score	4	622.4
+gsh2	322.2	lowest leave-one-out score	2	322.2
+gst_family	20.9	lowest leave-one-out score	13	20.9
+katg	1184.5	lowest leave-one-out score	7	1184.5
+msra	129.9	lowest leave-one-out score	2	129.9
+msrb	115.0	lowest leave-one-out score	2	115.0
+nox_a	1035.7	lowest leave-one-out score	4	1035.7
+nox_b	1022.1	lowest leave-one-out score	3	1022.1
+prx5	108.6	lowest leave-one-out score	7	108.6
+prx_1cys	283.5	lowest leave-one-out score	2	283.5
+prx_q	143.2	lowest leave-one-out score	2	143.2
+prx_typical_2cys	306.2	lowest leave-one-out score	5	306.2
+sod_cu_only	66.9	lowest leave-one-out score	4	66.9
+sod_cuzn	140	owner override 2026-11-27 (floor decoy check; extra hits on sod2 tree)	6	242.7
+sod_mn	292.1	lowest leave-one-out score	6	292.1
+srx	86.3	lowest leave-one-out score	2	86.3
+trr	552.1	lowest leave-one-out score	7	552.1
+trx	100.8	lowest leave-one-out score	8	100.8
+yhb1	313.6	lowest leave-one-out score	5	313.6

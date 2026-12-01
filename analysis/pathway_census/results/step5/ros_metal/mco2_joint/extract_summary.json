@@ -1,0 +1,12 @@
+{
+ "rows_in_step": 47232,
+ "duplicate_rows_dropped": 0,
+ "genomes": 21062,
+ "domains_extracted": 47217,
+ "failures": 15,
+ "failures_by_cause": {
+  "hit_end_exceeds_protein_length": 12,
+  "id_not_in_protein_file": 3
+ },
+ "source": "search protein files (manifest)"
+}

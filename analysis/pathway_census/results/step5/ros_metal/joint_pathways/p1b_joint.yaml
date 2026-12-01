@@ -1,0 +1,128 @@
+id: p1b_joint
+verified: false
+routes: []
+steps:
+- id: cu_atpase_p1b
+  name: copper-transporting P1B-type ATPase (Ccc2 of Saccharomyces cerevisiae, CrpA
+    of Aspergillus fumigatus)
+  ec: 7.2.2.8
+  refs:
+  - accession: P38995
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CCC2
+    pmid: '7708696'
+    verified: false
+    uniprot_checked: true
+  - accession: O59666
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: ccc2
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: Q4WQF3
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: ctpA
+    pmid: '24123270'
+    verified: false
+    uniprot_checked: true
+  - accession: Q4WYE4
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: crpA
+    pmid: '28467895'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P38360
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PCA1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P13586
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P05030
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMA1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P13587
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: ENA1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00122
+  - PF00403
+  - PF00702
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'Named leaves for subtypes: Ccc2-type and CrpA-type. Evidence (UniProt
+    evidence codes of the 4 references; no abstract read unless a PMID is named here):
+    1 annotation_only, 3 mutant; 4 of 4 references are fungal. Cut: PROPOSED: no cut;
+    call from the ATPase core on the joint P1B-type ATPase tree with pca1_cd_atpase
+    of pathway heavy_metal_detox (joint tree accepted by the owner, 2026-11-26). The
+    N-terminal heavy-metal-associated domains (PF00403) also hit Atx1 and Ccs1.. Tree
+    placement needed: yes. Risks: P-type ATPase superfamily. Two functional types
+    are expected in one step: Golgi delivery (Ccc2, CtpA) and copper export for resistance
+    (CrpA). Whether they are separate clades is not known. The Candida albicans resistance
+    ATPase CRP1 has unreviewed entries only (A0A1D8PEI4, Q9UVL6) and is not a reference.
+    Gene names: CCC2 (Saccharomyces cerevisiae); ccc2 (Schizosaccharomyces pombe);
+    ctpA (Aspergillus fumigatus); crpA (Aspergillus fumigatus). A gene name is valid
+    only with its organism.'
+- id: pca1_cd_atpase
+  name: cadmium-exporting P1B-type ATPase (Pca1 of Saccharomyces cerevisiae)
+  ec: 7.2.2.21
+  refs:
+  - accession: P38360
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PCA1
+    pmid: '10743563'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P38995
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CCC2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q4WYE4
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: crpA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P13586
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PMR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00122
+  - PF00702
+  - PF24534
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'One tree with cu_atpase_p1b is needed, or one protein can be called
+    in both. Evidence (UniProt evidence codes of the 1 references; no abstract read
+    unless a PMID is named here): 1 assay; 1 of 1 references are fungal. Cut: PROPOSED:
+    no cut; call from the ATPase core on the joint P1B-type ATPase tree with cu_atpase_p1b
+    of pathway copper (joint tree accepted by the owner, 2026-11-26).. Tree placement
+    needed: yes. Risks: Single-reference step inside the P1B-type ATPases. Metal specificity
+    cannot be read from a family hit. The target is a tree region bounded by the copper
+    ATPases. Gene names: PCA1 (Saccharomyces cerevisiae). A gene name is valid only
+    with its organism.'

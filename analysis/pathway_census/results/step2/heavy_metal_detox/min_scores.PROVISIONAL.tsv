@@ -1,0 +1,7 @@
+step	min_score	basis	n_refs	rule_min_score
+acr3_arsenite_efflux	102.4	lowest leave-one-out score	3	102.4
+arr2_arsenate_reductase	35.8	highest decoy score (single reference, floor)	1	35.8
+hmt1_abcb	520.3	lowest leave-one-out score	2	520.3
+pca1_cd_atpase	296.9	highest decoy score (single reference, floor)	1	296.9
+phytochelatin_synthase	280.9	lowest leave-one-out score	4	280.9
+ycf1_abcc	436.3	lowest leave-one-out score	4	436.3
