@@ -1,0 +1,401 @@
+{
+ "classes_7b": {
+  "n_classes": 25,
+  "species_in_7b": 7181,
+  "species_total": 7387,
+  "source": "tables_relabel/four_class_by_class.tsv, rows with n_species >= 20"
+ },
+ "dhn_only_classes": {
+  "rows": [
+   [
+    "Sordariomycetes",
+    853,
+    1613
+   ],
+   [
+    "Eurotiomycetes",
+    511,
+    742
+   ],
+   [
+    "Dothideomycetes",
+    15,
+    611
+   ],
+   [
+    "Lecanoromycetes",
+    278,
+    406
+   ],
+   [
+    "Leotiomycetes",
+    191,
+    236
+   ],
+   [
+    "(no label)",
+    6,
+    122
+   ]
+  ],
+  "n_zero": 19,
+  "source": "tables_relabel/four_class_by_class.tsv species_DHN_only (headline D_pks / L_route)"
+ },
+ "ldopa_only_classes": {
+  "rows": [
+   [
+    "Eurotiomycetes",
+    11,
+    742
+   ],
+   [
+    "Tremellomycetes",
+    9,
+    220
+   ]
+  ],
+  "n_zero": 23,
+  "source": "tables_relabel/four_class_by_class.tsv species_LDOPA_only"
+ },
+ "both_headline": {
+  "species_both_in_7b": 0,
+  "genomes_both_in_7b": 0,
+  "species_both_orders": 0,
+  "genomes_both_orders": 0,
+  "source": "tables_relabel/four_class_by_class.tsv, four_class_by_order.tsv (all rows)"
+ },
+ "both_wide_classes": {
+  "rows": [
+   [
+    "Eurotiomycetes",
+    15,
+    742
+   ]
+  ],
+  "source": "tables_relabel/four_class_by_class.D_any.L_any.tsv species_both (wide rule, 7b classes)"
+ },
+ "neither_all_classes": {
+  "n": 18,
+  "top5": [
+   [
+    "Agaricomycetes",
+    1171
+   ],
+   [
+    "Pichiomycetes",
+    666
+   ],
+   [
+    "Saccharomycetes",
+    366
+   ],
+   [
+    "Dipodascomycetes",
+    210
+   ],
+   [
+    "Kickxellomycetes",
+    141
+   ]
+  ],
+  "source": "tables_relabel/four_class_by_class.tsv, classes with species_neither == n_species"
+ },
+ "basidiomycota": {
+  "n_species": 1655,
+  "n_genomes": 3242,
+  "sp_ldopa_only": 9,
+  "sp_dhn_only": 0,
+  "sp_both": 0,
+  "pks_placed_genomes": {
+   "thn_synthase": 0,
+   "hexaketide_pks": 0,
+   "heptaketide_pks": 0
+  },
+  "source": "tables_relabel/four_class_by_phylum.tsv, step_presence_by_phylum.tsv"
+ },
+ "dominant_7d": {
+  "groups_at_90": {
+   "DHN only/class": [],
+   "L-DOPA only/class": [],
+   "both/class": [],
+   "DHN only/order": [
+    [
+     "Xylariales",
+     161,
+     163
+    ],
+    [
+     "Sordariales",
+     157,
+     160
+    ],
+    [
+     "Glomerellales",
+     146,
+     149
+    ],
+    [
+     "Microascales",
+     81,
+     84
+    ],
+    [
+     "Ophiostomatales",
+     78,
+     81
+    ],
+    [
+     "Chaetothyriales",
+     78,
+     80
+    ],
+    [
+     "Diaporthales",
+     79,
+     79
+    ],
+    [
+     "Amphisphaeriales",
+     66,
+     67
+    ]
+   ],
+   "L-DOPA only/order": [],
+   "both/order": []
+  },
+  "largest_dhn_only_share": {
+   "class": [
+    "Leotiomycetes",
+    191,
+    236,
+    80.9
+   ],
+   "order": [
+    "Diaporthales",
+    79,
+    79,
+    100.0
+   ]
+  },
+  "source": "tables_relabel/four_class_by_class.tsv (n_species >= 20), four_class_by_order.tsv (n_species >= 50), no-label rows left out"
+ },
+ "alias": {
+  "rows": [
+   {
+    "locustag": "F6D07108",
+    "alias_prefix": "FAD1592B",
+    "species": "Sugiyamaella casensis",
+    "searched_n_proteins": 6864,
+    "searched_n_bad_id_prefix": 6864,
+    "current_file_ids": 6864,
+    "current_file_prefix": [
+     "FAD1592B"
+    ],
+    "seqdb_ids": 6867,
+    "seqdb_prefix": [
+     "F6D07108"
+    ],
+    "file_mtime_in_alias_table": "2026-11-24T10:07:37"
+   },
+   {
+    "locustag": "F8B45790",
+    "alias_prefix": "F7CB232C",
+    "species": "Blastobotrys sasensis",
+    "searched_n_proteins": 5806,
+    "searched_n_bad_id_prefix": 5806,
+    "current_file_ids": 5806,
+    "current_file_prefix": [
+     "F7CB232C"
+    ],
+    "seqdb_ids": 5805,
+    "seqdb_prefix": [
+     "F8B45790"
+    ],
+    "file_mtime_in_alias_table": "2026-11-24T09:46:16"
+   },
+   {
+    "locustag": "FE41F6C9",
+    "alias_prefix": "FB9275E9",
+    "species": "Fusarium oxysporum",
+    "searched_n_proteins": 17618,
+    "searched_n_bad_id_prefix": 17618,
+    "current_file_ids": 17618,
+    "current_file_prefix": [
+     "FB9275E9"
+    ],
+    "seqdb_ids": 16929,
+    "seqdb_prefix": [
+     "FE41F6C9"
+    ],
+    "file_mtime_in_alias_table": "2026-11-24T10:03:41"
+   },
+   {
+    "locustag": "FE750E90",
+    "alias_prefix": "F317F9F5",
+    "species": "Arxiozyma pintolopesii",
+    "searched_n_proteins": 5021,
+    "searched_n_bad_id_prefix": 5021,
+    "current_file_ids": 5021,
+    "current_file_prefix": [
+     "F317F9F5"
+    ],
+    "seqdb_ids": 5034,
+    "seqdb_prefix": [
+     "FE750E90"
+    ],
+    "file_mtime_in_alias_table": "2026-11-23T22:27:41"
+   },
+   {
+    "locustag": "FF465DA3",
+    "alias_prefix": "F629B7B9",
+    "species": "Saccharomyces cerevisiae",
+    "searched_n_proteins": 4391,
+    "searched_n_bad_id_prefix": 4391,
+    "current_file_ids": 4391,
+    "current_file_prefix": [
+     "F629B7B9"
+    ],
+    "seqdb_ids": 5549,
+    "seqdb_prefix": [
+     "FF465DA3"
+    ],
+    "file_mtime_in_alias_table": "2026-11-24T09:39:56"
+   },
+   {
+    "locustag": "F3547434",
+    "alias_prefix": "F201F649",
+    "species": "Arxiozyma pintolopesii",
+    "searched_n_proteins": 4967,
+    "searched_n_bad_id_prefix": 0,
+    "current_file_ids": 4968,
+    "current_file_prefix": [
+     "F201F649"
+    ],
+    "seqdb_ids": 4967,
+    "seqdb_prefix": [
+     "F3547434"
+    ],
+    "file_mtime_in_alias_table": "2026-11-26T01:48:32"
+   }
+  ],
+  "n_alias_rows": 6,
+  "bad_prefix_genomes": [
+   "F6D07108",
+   "F8B45790",
+   "FE41F6C9",
+   "FE750E90",
+   "FF465DA3"
+  ],
+  "bad_prefix_proteins": 39700,
+  "summary_txt_bad_id_prefixes": 39700,
+  "current_files_ids_of_bad_prefix_genomes": 39700,
+  "searched_with_table_prefix": [
+   [
+    "F3547434",
+    4967
+   ]
+  ],
+  "searched_proteins_six": 44667,
+  "current_files_ids_six": 44668,
+  "search_summary_mtime": "2026-11-24T20:14:54.368227720",
+  "source": "searched.chunk*.tsv n_proteins and n_bad_id_prefix; summary.txt 'bad id prefixes'; headers of proteins_path files of prefix_aliases.tsv; seqdb/proteins/<sha1(locustag)[:2]>/<locustag>.proteins.fa.gz"
+ },
+ "alias_hit_rows": {
+  "all_steps_total": 13,
+  "by_genome": {
+   "F8B45790": 1,
+   "FE41F6C9": 11,
+   "F6D07108": 1
+  },
+  "melanin_by_step": {
+   "hppd": 3,
+   "ayg1": 1,
+   "tyrosinase": 5
+  },
+  "melanin_total": 9,
+  "genomes_with_melanin_hit_row": [
+   "F6D07108",
+   "F8B45790",
+   "FE41F6C9"
+  ],
+  "source": "candidates.chunk*.PROVISIONAL.tsv.zst rows whose protein id prefix is an alias prefix"
+ },
+ "not_placed": {
+  "by_step": {
+   "ayg1": 1,
+   "hppd": 5,
+   "tyrosinase": 5
+  },
+  "total": 11,
+  "source": "step5 other_steps_summary*.tsv: candidates - call_target - call_decoy - call_other - call_unassigned of the runs of Table 2"
+ },
+ "route_gap": {
+  "rows": [
+   {
+    "route": "pks_thn",
+    "steps_without_t3hn": "thn_synthase,scytalone_dehydratase",
+    "genomes_with_those_steps": 2713,
+    "of_which_with_t3hn_reductase": 1968
+   },
+   {
+    "route": "pks_hexaketide",
+    "steps_without_t3hn": "hexaketide_pks,scytalone_dehydratase",
+    "genomes_with_those_steps": 559,
+    "of_which_with_t3hn_reductase": 1
+   },
+   {
+    "route": "pks_heptaketide",
+    "steps_without_t3hn": "heptaketide_pks,scytalone_dehydratase",
+    "genomes_with_those_steps": 1219,
+    "of_which_with_t3hn_reductase": 0
+   }
+  ],
+  "t3hn_genomes": 2199,
+  "t3hn_sordariomycetes": 2187,
+  "d_route_genomes": 1968,
+  "old_rule_counts": {
+   "pks_thn_old_thn_t4hn_scytalone": 2593,
+   "pks_hexaketide_old_hex_ayg1_t4hn_scytalone": 491
+  },
+  "source": "genome_calls.relabel.tsv (build_genome_calls.py + relabel_rules.py); route_gap_placed.tsv"
+ },
+ "overlaps": {
+  "tyr_and_abr2": 3205,
+  "tyr_and_ld": 0,
+  "ld_and_abr2": 0,
+  "L_route": 250,
+  "L_route_with_tyrosinase_family": 14439,
+  "source": "genome_calls.relabel.tsv"
+ },
+ "dothideomycetes": {
+  "genomes": 2724,
+  "thn_hit_row": 2550,
+  "any_pks_hit_row": 2558,
+  "thn_placed": 5,
+  "any_pks_placed": 15,
+  "source": "genome_calls.relabel.tsv, CLASS == Dothideomycetes"
+ },
+ "roles": {
+  "placed": [
+   "thn_synthase",
+   "hexaketide_pks",
+   "heptaketide_pks",
+   "t3hn_reductase",
+   "scytalone_dehydratase",
+   "laccase_abr2",
+   "mco_abr1",
+   "laccase_diphenol",
+   "aspulvinone_e_synthase",
+   "asp_melanin_tyrosinase"
+  ],
+  "family_present": [
+   "ayg1",
+   "t4hn_reductase",
+   "tyrosinase",
+   "hppd",
+   "hmga"
+  ],
+  "strict_route_placed_steps": 3,
+  "source": "reports/melanin/bin/steps.tsv; relabel_rules.py ROUTES (3 steps per route)"
+ }
+}

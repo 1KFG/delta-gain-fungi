@@ -1,0 +1,28 @@
+set	step	proteins_in_target	in_target_of_other_step	exclusive	exclusive_share	top_overlaps
+carotenoid	ggpp_synthase	31243	0	31243	1.000	
+carotenoid	phytoene_synthase_v2	10815	9389	1426	0.132	lycopene_cyclase_v2:9372;phytoene_desaturase:198
+carotenoid	phytoene_desaturase	9760	198	9562	0.980	phytoene_synthase_v2:198;lycopene_cyclase_v2:181
+carotenoid	lycopene_cyclase_v2	9492	9372	120	0.013	phytoene_synthase_v2:9372;phytoene_desaturase:181
+carotenoid	cart	5303	0	5303	1.000	
+carotenoid	cars_v2	331	319	12	0.036	tsp3_v2:319
+carotenoid	tsp3_v2	319	319	0	0.000	cars_v2:319
+carotenoid	acaa	495	0	495	1.000	
+carotenoid	tsp2	829	0	829	1.000	
+carotenoid	tdh_id80	882	0	882	1.000	
+melanin_dhn	thn_synthase	3163	0	3163	1.000	
+melanin_dhn	hexaketide_pks	609	1	608	0.998	ayg1:1
+melanin_dhn	heptaketide_pks	2123	0	2123	1.000	
+melanin_dhn	ayg1	11835	2	11833	1.000	t4hn_reductase:1;hexaketide_pks:1
+melanin_dhn	t4hn_reductase	8457	1	8456	1.000	ayg1:1
+melanin_dhn	t3hn_reductase	2236	0	2236	1.000	
+melanin_dhn	scytalone_dehydratase_v2_allplace	8050	0	8050	1.000	
+melanin_dhn	laccase_abr2	3809	4	3805	0.999	mco_abr1:4
+melanin_dhn	mco_abr1	1918	4	1914	0.998	laccase_abr2:4
+melanin_ldopa	tyrosinase_v2_allplace	50447	0	50447	1.000	
+melanin_ldopa	laccase_diphenol_v2_allplace	402	0	402	1.000	
+melanin_ldopa	hppd_v2	20083	0	20083	1.000	
+melanin_ldopa	hmga	2313	0	2313	1.000	
+melanin_ldopa	aspulvinone_e_synthase	83	0	83	1.000	
+melanin_ldopa	asp_melanin_tyrosinase	42	0	42	1.000	
+mycosporine	ddgs_allplace	8864	0	8864	1.000	
+mycosporine	omt_v2	11730	0	11730	1.000	

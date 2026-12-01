@@ -1,0 +1,237 @@
+searched genomes 23376; in species table 23376
+thn_synthase             assigned rows   3163 genomes   3124 not in searched 0
+hexaketide_pks           assigned rows    609 genomes    600 not in searched 0
+heptaketide_pks          assigned rows   2123 genomes   2091 not in searched 0
+ayg1                     assigned rows  11835 genomes   8525 not in searched 0
+t4hn_reductase           assigned rows   8457 genomes   7852 not in searched 0
+t3hn_reductase           assigned rows   2236 genomes   2199 not in searched 0
+scytalone_dehydratase    assigned rows   8050 genomes   7408 not in searched 0
+laccase_abr2             assigned rows   3809 genomes   3411 not in searched 0
+mco_abr1                 assigned rows   1664 genomes   1647 not in searched 0
+tyrosinase               assigned rows  50447 genomes  14219 not in searched 0
+laccase_diphenol         assigned rows    402 genomes    215 not in searched 0
+aspulvinone_e_synthase   assigned rows     83 genomes     49 not in searched 0
+asp_melanin_tyrosinase   assigned rows     42 genomes     42 not in searched 0
+hppd                     assigned rows  20083 genomes  16830 not in searched 0
+hmga                     assigned rows   2313 genomes   2280 not in searched 0
+wrote /scratch/jstajich/32501967/melanin_manual.8u1bB5/genome_calls.tsv: 24363 genomes, 23376 searched
+placed-call genomes not in species table: {'thn_synthase': 0, 'hexaketide_pks': 0, 'heptaketide_pks': 0, 'ayg1': 0, 't4hn_reductase': 0, 't3hn_reductase': 0, 'scytalone_dehydratase': 0, 'laccase_abr2': 0, 'mco_abr1': 0, 'tyrosinase': 0, 'laccase_diphenol': 0, 'aspulvinone_e_synthase': 0, 'asp_melanin_tyrosinase': 0, 'hppd': 0, 'hmga': 0}
+{'D_any': 10161, 'D_pks': 5523, 'route_pks_thn': 1968, 'route_pks_hexaketide': 1, 'route_pks_heptaketide': 0, 'D_route': 1968, 'D_route_ox': 82, 'L_any': 271, 'L_dopa': 215, 'L_tyr': 14219, 'L_route': 250, 'L_nontyr': 250} searched 23376
+wrote /scratch/jstajich/32501967/melanin_manual.8u1bB5/numbers.json and /scratch/jstajich/32501967/melanin_manual.8u1bB5/route_gap_placed.tsv
+wrote /scratch/jstajich/32501967/melanin_manual.8u1bB5/melanin.manual.pairs.json: 27 pairs, 26 stale phrases
+set: melanin-manual   target: /scratch/jstajich/32501967/melanin_manual.8u1bB5/REPORT.md   mode: dry run
+pairs: 27 total; replacements made: 27; skipped by design (asserted once): 0; optional pairs absent: 0 []
+diff: 16 hunks, 27 lines added, 27 lines removed (old file 551 lines, new file 551 lines)
+---- unified diff ----
+--- a/REPORT.md
++++ b/REPORT.md
+@@ -20,7 +20,7 @@
+ 1. **The search covers every genome with proteins.** 18 HMMs (15 are melanin steps) ran on 244,451,875 proteins in 23,376 genomes with no missing or duplicate genome. Of the 15 melanin steps, 12 are placed on a tree and 3 are PKS steps placed on one joint tree, and none is left as a search-hit step (section 3). By the stability rule 10 of the 15 are `target` and 5 are `family present` (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`; section 4.1).
+ 2. **Step presence differs by clade.** `thn_synthase` is placed in 3,124 of 23,376 genomes (13.4 %), `heptaketide_pks` in 2,091 (8.9 %), `hexaketide_pks` in 600 (2.6 %). A protein in the `tyrosinase` target region (family present, not a placed call) is in 14,219 genomes (60.8 %): Ascomycota 12,643 of 19,203 and Basidiomycota 1,491 of 3,242. Placed PKS calls are almost all in Ascomycota (section 5).
+ 3. **The per-species comparison.** Under the placed-step rules (`D_pks`, `L_route`), of 7,387 species: DHN only 1,858, L-DOPA only 20, both 0, neither 5,509. At genome level (23,376): 5,523, 250, 0, 17,603 (section 6). The earlier headline (133, 2,933, 1,725, 2,596 species; 316, 9,232, 5,207, 8,621 genomes) counted the `tyrosinase` family as a placed L-DOPA step. With the tyrosinase-family hit counted as family-level evidence, the counts are unchanged by the Fet3 ruling (`tables_mco_only/sensitivity_four_class.tsv`).
+-4. **The result depends on the rule.** The strict yaml-route rule (placed steps only: the PKS step, `scytalone_dehydratase`, `t3hn_reductase`) gives DHN only 703, L-DOPA only 20, both 0, neither 6,664 species. The wide rule (any placed step) gives 2,967, 19, 15, 4,386. The strict rule is small outside route (a) because almost no genome has all placed steps of the hexaketide or heptaketide route: 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed and none has a placed `t3hn_reductase`; for the hexaketide route 559 genomes and 1 (section 6.3).
++4. **The result depends on the rule.** The strict yaml-route rule (placed steps only: the PKS step, `scytalone_dehydratase`, `t3hn_reductase`) gives DHN only 703, L-DOPA only 20, both 0, neither 6,664 species. The wide rule (any placed step) gives 2,967, 19, 15, 4,386. The strict rule is small outside route (a) because almost no genome has all placed steps of the hexaketide or heptaketide route: 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed and none has a placed `t3hn_reductase`; for the hexaketide route 559 genomes and 1 (section 6.2).
+ 5. **The L-DOPA side has no tyrosinase left.** `tyrosinase` is family present (1,007 of 1,010 tree leaves in the target), so `L_route` counts only `laccase_diphenol` (215 genomes) and genomes with both Asp-melanin steps (35 more): 250 genomes (section 6.3). With the tyrosinase family counted, 14,439 genomes were positive.
+ 6. **The heptaketide PKS step has no target under the union decoy rule.** Alb1, AlbA and wA cannot be separated in the tree (separated in 2 of 100 NNI bootstrap trees and 0 of 2 standard trees). The headline uses the per-step rule (the Alb1/AlbA/wA clade, target of 22 leaves, 2,123 of 2,200 candidate proteins in 2,091 genomes). The wA placement is unresolved (section 4.2).
+ 
+@@ -76,8 +76,8 @@
+ 
+ - 18 HMMs (3 pathways), one combined cutoff table, 6 chunks of 4,000 genomes (the last has 3,376). The union of the searched lists is 23,376 genomes, 0 duplicates, 0 missing and 0 extra against `has_proteins` in `genomes.tsv.zst`. 244,451,875 proteins were searched (MEASURED, `summary.txt`).
+ - Rows: DHN 62,329 rows in 53,024 proteins; L-DOPA 75,909 rows in 75,909 proteins. Genomes with at least one hit row: DHN 11,254, L-DOPA 19,073 (prefix counts; MEASURED).
+-- **The 5 re-annotated genomes.** 39,700 proteins in 5 genomes have an id prefix that is not the locus tag of the genome table (F8B45790, FE750E90, FE41F6C9, FF465DA3, F6D07108; new prefixes F7CB232C, F317F9F5, FB9275E9, F629B7B9, FAD1592B). These genomes were re-annotated from new assembly versions and got new locus tags. The search covered all their proteins. Our copy maps the new prefixes to the old table rows with `analysis/pathway_census/prefix_aliases.tsv`; 13 of 13 unmapped hit rows map (11 to FE41F6C9, 1 to F8B45790, 1 to F6D07108). BUSCO and N50 in those rows describe the OLD assembly, and for FF465DA3 the new assembly has another accession. The BFD owner decides the real fix; this report does not change BFD files. Details: `docs/superpowers/notes/2026-11-24-genome-prefix-mismatch.md`.
+-- Rows lost in placement (MEASURED, step 5 note, section 6): 11 melanin hit rows were not placed because the protein file for the new prefix is missing or the coordinates no longer match (`ayg1` 1, `hppd` 5, `tyrosinase` 5). The 5 genomes have no placed call for any step (Table 8, section 6.4).
++- **The 6 re-annotated genomes (`prefix_aliases.tsv`, 6 rows).** Five genomes were searched from protein files whose ids have a prefix that is not the locus tag of the genome table: 39,700 proteins (5,021 + 5,806 + 17,618 + 4,391 + 6,864; `n_bad_id_prefix` in `searched.chunk*.tsv`; `bad id prefixes 39,700` in `summary.txt`) in FE750E90, F8B45790, FE41F6C9, FF465DA3 and F6D07108 (new prefixes F7CB232C, F317F9F5, FB9275E9, F629B7B9, FAD1592B). The headers of the current protein files of these five genomes give the same 39,700 proteins. These genomes were re-annotated from new assembly versions and got new locus tags. The search covered all their proteins. The sixth alias row, F3547434 (*Arxiozyma pintolopesii*, alias prefix F201F649), was searched under its table locus tag with 4,967 proteins (`n_bad_id_prefix` 0; the seqdb file has 4,967 ids with prefix F3547434). Its file in `genome_annotation/` was rewritten on 2026-11-26, after the search (summary written 2026-11-24), and now has 4,968 ids with prefix F201F649. So the search read 44,667 proteins in the six genomes, and the current six files hold 44,668. It is UNVERIFIED whether the 4,967 and 4,968 proteins of F3547434 are the same annotation. Our copy maps the new prefixes to the old table rows with `analysis/pathway_census/prefix_aliases.tsv`; 13 of 13 unmapped hit rows map (11 to FE41F6C9, 1 to F8B45790, 1 to F6D07108). BUSCO and N50 in those rows describe the OLD assembly, and for FF465DA3 the new assembly has another accession. The BFD owner decides the real fix; this report does not change BFD files. Details: `docs/superpowers/notes/2026-11-24-genome-prefix-mismatch.md`.
++- Rows lost in placement (MEASURED; counts of candidates minus placed rows in the runs of Table 2): 11 melanin hit rows were not placed (`ayg1` 1, `hppd` 5, `tyrosinase` 5). 9 of them carry an alias prefix of a re-annotated genome (`ayg1` 1, `hppd` 3, `tyrosinase` 5; candidates files of the full search), and the protein file for the new prefix is missing for placement. The cause of the other 2 `hppd` rows was not checked (UNVERIFIED). The 6 genomes have no placed call for any step (Table 8, section 6.4).
+ - A pathway is not "present" because of a hit. Many step HMMs are broad families: 84 % of genomes have a hit row for some step of the three pathways (19,645 of 23,376; including mycosporine steps).
+ 
+ ## 4. Placement per step (step 5)
+@@ -102,8 +102,8 @@
+ | `laccase_diphenol` | `laccase_diphenol_v2_allplace` | 402 | 402 | 0 | 0 | 215 | 23,376 |
+ | `aspulvinone_e_synthase` | `aspulvinone_e_synthase` | 168 | 83 | 85 | 0 | 49 | 23,376 |
+ | `asp_melanin_tyrosinase` | `asp_melanin_tyrosinase` | 2,471 | 42 | 2,429 | 0 | 42 | 23,376 |
+-| `hppd` | `hppd_v2` | 20,103 | 20,083 | 1 | 14 | 16,830 | 23,376 |
+-| `hmga` | `hmga` | 2,313 | 2,313 | 0 | 0 | 2,280 | 23,376 |
++| `hppd` | `hppd_v2` (family present) | 20,103 | 20,083 | 1 | 14 | 16,830 | 23,376 |
++| `hmga` | `hmga` (family present) | 2,313 | 2,313 | 0 | 0 | 2,280 | 23,376 |
+ <!-- END placement -->
+ 
+ Table 2. Calls per step. MEASURED: PKS rows from `pks_joint_id0.8/joint_report/calls_per_step.tsv`; other rows from `other_steps_summary.tsv`, `.v2.tsv` and `.allplace.tsv`. The `aspulvinone_e_synthase` row is the main run (identity 0.95, 38 representatives); the `_id50_allplace` run is a diagnostic with 2 representatives and is not used. The candidate column is rows at the cutoff; 5 `tyrosinase` and 5 `hppd` rows were not placed (section 3).
+@@ -165,17 +165,17 @@
+ | all searched genomes | 23,376 | 3,124 (13.4) | 600 (2.6) | 2,091 (8.9) | 8,525 (36.5) | 7,852 (33.6) | 2,199 (9.4) | 7,408 (31.7) | 3,411 (14.6) | 1,647 (7.0) | 14,219 (60.8) | 215 (0.9) | 49 (0.2) | 42 (0.2) | 16,830 (72.0) | 2,280 (9.8) |
+ <!-- END phylum_steps -->
+ 
+-Table 3. Genomes with a placed call, by phylum (phyla with 50 or more genomes). Each cell is the count and the percent of the genomes in the row. MEASURED (`tables/step_presence_by_phylum.tsv`). The 8 phyla listed have 23,289 of the 23,376 searched genomes; the other 87 genomes are in smaller phyla or have no phylum label.
++Table 3. Genomes with a placed call, by phylum (phyla with 50 or more genomes). Each cell is the count and the percent of the genomes in the row. MEASURED (`tables_relabel/step_presence_by_phylum.tsv`). The 8 phyla listed have 23,289 of the 23,376 searched genomes; the other 87 genomes are in smaller phyla or have no phylum label.
+ 
+ ![Figure 1. Step presence by class.](figures/out/fig1_step_presence_by_class.png)
+ 
+-*Percent of searched genomes (23,376; class size in brackets, classes with 25 or more genomes) with a placed call. Blue panels are the 7 placed DHN steps and the 3 placed L-DOPA steps. The grey panel holds the 5 family present steps (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`); its numbers are the share of genomes with a protein in the step's target region, and they are not placed calls. `mco_abr1` is drawn without the 254 proteins that also hit the Fet3 HMM (1,647 genomes, 7.0%). This figure is evidence for where each placed step has a call, not for pathway presence: a blank cell is "no placed call", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a PKS hit row and 5 have a placed call. Classes with no label (177 genomes) are drawn as "(no label)". [PDF](figures/out/fig1_step_presence_by_class.pdf)*
+-
+-Counts behind the figure, as genome counts per class, are in `tables/step_presence_by_class.tsv`.
++*Percent of searched genomes (23,376; class size in brackets, classes with 25 or more genomes) with a placed call. Blue panels are the 7 placed DHN steps and the 3 placed L-DOPA steps. The grey panel holds the 5 family present steps (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`); its numbers are the share of genomes with a protein in the step's target region, and they are not placed calls. `mco_abr1` is drawn without the 254 proteins that also hit the Fet3 HMM (1,647 genomes, 7.0%). This figure is evidence for where each placed step has a call, not for pathway presence: a blank cell is "no placed call", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a `thn_synthase` hit row and 5 have a placed `thn_synthase` call (2,558 have a hit row for any of the three PKS HMMs and 15 have a placed call for any of the three PKS steps). Classes with no label (177 genomes) are drawn as "(no label)". [PDF](figures/out/fig1_step_presence_by_class.pdf)*
++
++Counts behind the figure, as genome counts per class, are in `tables_relabel/step_presence_by_class.tsv`.
+ 
+ ## 6. DHN melanin and L-DOPA melanin per species
+ 
+-Owner request of 2026-11-25. This section reports counts of species and genomes in four classes: DHN only, L-DOPA only, both, neither. It makes no claim about pigment production. All counts are MEASURED from `tables/`, and all rules are PROPOSED.
++Owner request of 2026-11-25. This section reports counts of species and genomes in four classes: DHN only, L-DOPA only, both, neither. It makes no claim about pigment production. All counts are MEASURED from `tables_relabel/`, and all rules are PROPOSED.
+ 
+ ### 6.1 The unit: species from the BFD taxonomy
+ 
+@@ -203,7 +203,7 @@
+ | Species with most genomes | Saccharomyces cerevisiae 1,260; Candidozyma auris 951; Fusarium oxysporum 811; Pyricularia oryzae 494; Macrophomina phaseolina 466 |
+ <!-- END collapse -->
+ 
+-Table 4. Genomes per species and genomes not assessed. MEASURED (`tables/species_collapse.tsv`, `species_most_genomes.tsv`).
++Table 4. Genomes per species and genomes not assessed. MEASURED (`tables_relabel/species_collapse.tsv`, `species_most_genomes.tsv`).
+ 
+ **Reading trap: genome counts and species counts differ by design.** 233 species have 10 or more searched genomes and hold 12,677 of the 23,376 genomes. *Saccharomyces cerevisiae* alone has 1,260 genomes. Genome-level counts weigh heavily sequenced species; species-level counts weigh each species once. The two tables below give both. Neither is an estimate of how common a pathway is among fungi.
+ 
+@@ -230,11 +230,11 @@
+ | `route_pks_heptaketide` | all placed steps of yaml route pks_heptaketide (heptaketide_pks, scytalone_dehydratase, t3hn_reductase) | 0 of 23,376 (0.0 %) |
+ <!-- END rules -->
+ 
+-Table 5. Presence rules and the number of searched genomes positive for each. PROPOSED rules, MEASURED counts (`tables/rule_counts.tsv`). Definitions from the yaml routes of section 2: `D_route` uses the step lists of routes `pks_thn`, `pks_hexaketide`, `pks_heptaketide` (the `scytalone_dehydratase` step is listed twice in the yaml and counted once). `D_pks` is the "any DHN PKS" column: the three PKS genome counts sum to 5,815 and the union is 5,523 genomes (`tables/pks_union.tsv`). The `L_route` rule is "complete route" for the L-DOPA yaml: one step for `tyrosinase_dopa` and `laccase_exogenous`, two for `asp_melanin`.
++Table 5. Presence rules and the number of searched genomes positive for each. PROPOSED rules, MEASURED counts (`tables_relabel/rule_counts.tsv`). Definitions from the yaml routes of section 2: `D_route` uses the step lists of routes `pks_thn`, `pks_hexaketide`, `pks_heptaketide` (the `scytalone_dehydratase` step is listed twice in the yaml and counted once). `D_pks` is the "any DHN PKS" column: the three PKS genome counts sum to 5,815 and the union is 5,523 genomes (`tables_relabel/pks_union.tsv`). The `L_route` rule is "complete route" for the L-DOPA yaml: one step for `tyrosinase_dopa` and `laccase_exogenous`, two for `asp_melanin`.
+ 
+ **Headline rules (PROPOSED): `D_pks` and `L_route`.** Reason: every yaml DHN route starts with a PKS step, so a genome with no placed PKS is not counted as DHN. The strict rule `D_route` is shown beside it, because it needs all placed enzyme steps of one route. **I chose the headline after seeing that `D_route` is nearly empty outside route (a)** (Table 5: 1,968 genomes for `pks_thn`, 1 for the hexaketide route and 0 for the heptaketide route). That choice is made with hindsight, and the strict result stays in the tables. The headline pair stays `D_pks` and `L_route` (owner decision 2026-11-30). `L_route` has 250 genomes and rests on `laccase_diphenol` (215 genomes) and the two Asp-melanin steps (35 more); it has no `tyrosinase`, which is family present. A contrast with the tyrosinase family counted is in `reports/melanin/tables_mco_only/`.
+ 
+-Why `D_route` is small (MEASURED, `genome_calls.mcoonly.tsv`; the earlier counts are in `tables/route_gap_t3hn.tsv`): 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 559 and 1. For route (a), 2,713 genomes have `thn_synthase` and `scytalone_dehydratase`, and 1,968 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.
++Why `D_route` is small (MEASURED, `route_gap_placed.tsv` in `docs/superpowers/notes/2026-11-30-melanin-manual-pairs/` of `wt_notes`, from the per-genome table of `build_genome_calls.py` and `relabel_rules.py`; `tables_relabel/route_gap_t3hn.tsv` is a copy of the earlier table that required `t4hn_reductase` and `ayg1` and is not used): 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 559 and 1. For route (a), 2,713 genomes have `thn_synthase` and `scytalone_dehydratase`, and 1,968 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.
+ 
+ ### 6.3 Four classes: species and genomes
+ 
+@@ -267,7 +267,7 @@
+ | `D_hit_any` / `L_hit_any` | genomes | 23,376 | 218 | 3,638 | 11,036 | 8,484 |
+ <!-- END sensitivity -->
+ 
+-Table 6. DHN only, L-DOPA only, both and neither, for six rule pairs and four units. MEASURED (`tables/sensitivity_four_class.tsv`). Each row sums to its `n`. The first block is the headline.
++Table 6. DHN only, L-DOPA only, both and neither, for six rule pairs and four units. MEASURED (`tables_relabel/sensitivity_four_class.tsv`). Each row sums to its `n`. The first block is the headline.
+ 
+ ![Figure 3. The four classes under each rule pair.](figures/out/fig3_rule_sensitivity.png)
+ 
+@@ -282,7 +282,7 @@
+ 
+ #### By clade
+ 
+-Species counts use the headline rules and the `any` collapse. Genome counts use the same rules per genome. Groups with fewer than 20 species (class) or 100 species (order) are in `tables/four_class_by_*.tsv` and not here.
++Species counts use the headline rules and the `any` collapse. Genome counts use the same rules per genome. Groups with fewer than 20 species (class) or 100 species (order) are in `tables_relabel/four_class_by_*.tsv` and not here.
+ 
+ <!-- BEGIN four_phylum -->
+ | Phylum | Genomes | Species | Sp. DHN only | Sp. L-DOPA only | Sp. both | Sp. neither | Gen. DHN only | Gen. L-DOPA only | Gen. both | Gen. neither |
+@@ -308,7 +308,7 @@
+ | Rozellomycota | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 |
+ <!-- END four_phylum -->
+ 
+-Table 7a. Four classes by phylum, headline rules. MEASURED (`tables/four_class_by_phylum.tsv`). "Sp." = species; "Gen." = genomes.
++Table 7a. Four classes by phylum, headline rules. MEASURED (`tables_relabel/four_class_by_phylum.tsv`). "Sp." = species; "Gen." = genomes.
+ 
+ <!-- BEGIN four_class -->
+ | Class | Phylum | Genomes | Species | Sp. DHN only | Sp. L-DOPA only | Sp. both | Sp. neither | Gen. DHN only | Gen. L-DOPA only | Gen. both | Gen. neither |
+@@ -340,7 +340,7 @@
+ | Malasseziomycetes | Basidiomycota | 82 | 22 | 0 | 0 | 0 | 22 | 0 | 0 | 0 | 82 |
+ <!-- END four_class -->
+ 
+-Table 7b. Four classes by class (25 classes with 20 or more species; 7,181 of 7,387 species). The class "(no label)" collects genomes with no class label and mixes phyla. MEASURED (`tables/four_class_by_class.tsv`). The same table for the wide and strict rules is in `tables/four_class_by_class.D_any.L_any.tsv` and `.D_route.L_route.tsv`.
++Table 7b. Four classes by class (25 classes with 20 or more species; 7,181 of 7,387 species). The class "(no label)" collects genomes with no class label and mixes phyla. MEASURED (`tables_relabel/four_class_by_class.tsv`). The same table for the wide and strict rules is in `tables_relabel/four_class_by_class.D_any.L_any.tsv` and `.D_route.L_route.tsv`.
+ 
+ <!-- BEGIN four_order -->
+ | Order | Phylum | Genomes | Species | Sp. DHN only | Sp. L-DOPA only | Sp. both | Sp. neither | Gen. DHN only | Gen. L-DOPA only | Gen. both | Gen. neither |
+@@ -368,7 +368,7 @@
+ | Mucorales | Mucoromycota | 273 | 106 | 0 | 0 | 0 | 106 | 0 | 0 | 0 | 273 |
+ <!-- END four_order -->
+ 
+-Table 7c. Four classes by order (orders with 100 or more species). The order "(no label)" mixes classes and phyla. MEASURED (`tables/four_class_by_order.tsv`; 35 orders with 50 or more species are in figure 2).
++Table 7c. Four classes by order (orders with 100 or more species). The order "(no label)" mixes classes and phyla. MEASURED (`tables_relabel/four_class_by_order.tsv`; 35 orders with 50 or more species are in figure 2).
+ 
+ <!-- BEGIN dominant -->
+ | Class | Rank | Groups with 90 % or more of their species in the class (species in the class of species in the group) |
+@@ -383,7 +383,7 @@
+ | neither | order | Hypocreales (743 of 756); Serinales (475 of 475); Agaricales (440 of 440); Boletales (409 of 409); Pleosporales (272 of 277); Dipodascales (210 of 210); Saccharomycetales (181 of 181); Pichiales (173 of 173); Kickxellales (141 of 141); Phaffomycetales (128 of 128); Pezizales (121 of 121); Polyporales (118 of 118); Mycosphaerellales (102 of 107); Mucorales (106 of 106); Tremellales (85 of 94); Onygenales (78 of 78); Russulales (76 of 76); Trichosporonales (70 of 70); Mortierellales (55 of 55); Cladosporiales (54 of 55); Botryosphaeriales (49 of 50); Ustilaginales (50 of 50) |
+ <!-- END dominant -->
+ 
+-Table 7d. Groups in which 90 % or more of the species fall in one class (classes with 20 or more species, orders with 50 or more; groups with no label left out). MEASURED, computed from Tables 7b and 7c. No group reaches 90 % in "DHN only" or, among classes, in "both". The largest "DHN only" share is Eurotiales, 15.2 % of species (86 of 564), and among classes Eurotiomycetes, 11.6 % (86 of 742).
++Table 7d. Groups in which 90 % or more of the species fall in one class (classes with 20 or more species, orders with 50 or more; groups with no label left out). MEASURED (block `dominant` of `make_report_tables.py`, from `tables_relabel/four_class_by_class.tsv` and `four_class_by_order.tsv`; orders with 50 or more species are used here, Table 7c shows 100 or more). No class reaches 90 % in "DHN only", "L-DOPA only" or "both", and no order reaches it in "L-DOPA only" or "both". 8 orders reach 90 % in "DHN only": Xylariales (161 of 163); Sordariales (157 of 160); Glomerellales (146 of 149); Microascales (81 of 84); Ophiostomatales (78 of 81); Chaetothyriales (78 of 80); Diaporthales (79 of 79); Amphisphaeriales (66 of 67). The largest "DHN only" share among classes is Leotiomycetes, 80.9 % of species (191 of 236); among orders it is Diaporthales, 100.0 % (79 of 79).
+ 
+ ![Figure 2. Four classes per species, by class and by order.](figures/out/fig2_four_class_by_clade.png)
+ 
+@@ -391,10 +391,10 @@
+ 
+ Counts that stand out (MEASURED; counts only, no biological reading):
+ 
+-- Under the headline rules, DHN only is positive in Eurotiomycetes (86 species), Leotiomycetes (26), Lecanoromycetes (16), Sordariomycetes (3) and Dothideomycetes (1) among the classes of Table 7b, and is 0 in every other class listed there.
+-- "Both" is positive in Sordariomycetes (850 of 1,613 species), Eurotiomycetes (425 of 742), Lecanoromycetes (262 of 406), Leotiomycetes (165 of 236) and Dothideomycetes (14 of 611).
+-- "Neither" is 100 % or nearly so in Pichiomycetes (664 of 666), Saccharomycetes (366 of 366), Dipodascomycetes (210 of 210), Mucoromycetes (106 of 106) and Kickxellomycetes (141 of 141).
+-- Basidiomycota: 960 of 1,655 species are L-DOPA only and 0 are DHN-positive (no Basidiomycota genome has a placed PKS call, Table 3).
++- Under the headline rules, DHN only is positive in 6 of the 25 classes of Table 7b: Sordariomycetes (853 of 1,613 species), Eurotiomycetes (511 of 742), Dothideomycetes (15 of 611), Lecanoromycetes (278 of 406), Leotiomycetes (191 of 236), the class "(no label)" (6 of 122). It is 0 in the other 19 classes. This counts species; the class "(no label)" mixes phyla.
++- "L-DOPA only" is positive in Eurotiomycetes (11 of 742 species) and Tremellomycetes (9 of 220 species), and is 0 in the other 23 classes of Table 7b. "Both" is 0 species and 0 genomes in every class and every order under the headline rules (0 and 0 in the classes of Table 7b). Under the wide rule (`D_any` / `L_any`, `tables_relabel/four_class_by_class.D_any.L_any.tsv`) "both" is positive in Eurotiomycetes (15 of 742 species) and 0 in every other class of Table 7b.
++- "Neither" holds every species of 18 of the 25 classes of Table 7b. The five largest are Agaricomycetes (1,171 of 1,171), Pichiomycetes (666 of 666), Saccharomycetes (366 of 366), Dipodascomycetes (210 of 210), Kickxellomycetes (141 of 141). Classes with 90 % or more in "neither" are listed in Table 7d.
++- Basidiomycota: 9 of 1,655 species are L-DOPA only and 0 are DHN only (Table 7a). No Basidiomycota genome has a placed PKS call (0 of 3,242 genomes for `thn_synthase`, `hexaketide_pks` and `heptaketide_pks`; Table 3).
+ 
+ ### 6.4 The six re-annotated genomes
+ 
+@@ -409,11 +409,11 @@
+ | F6D07108 | Sugiyamaella casensis | Dipodascomycetes | none | 0 | 0 |
+ <!-- END reannot -->
+ 
+-Table 8. The six genomes whose protein ids changed prefix. MEASURED (`tables_relabel/reannotated_5_genomes.tsv`, 6 rows). The sixth genome, F3547434 (*Arxiozyma pintolopesii*, alias prefix F201F649), has no placed call and no hit row (`reannotated_5_hit_rows.tsv`, all 0). No step has a placed call. Among the melanin steps, FE41F6C9 (*Fusarium oxysporum*) has hit rows for `ayg1`, `tyrosinase` and `hppd`, and F8B45790 and F6D07108 have a hit row for `hppd` (`tables/reannotated_5_hit_rows.tsv`). These proteins were not placed (the protein file for the new prefix is missing), so no placed call exists. FE750E90 and FF465DA3 have no melanin hit row. *Fusarium oxysporum* has 811 searched genomes, so the species call does not depend on this genome.
++Table 8. The six genomes whose protein ids changed prefix. MEASURED (`tables_relabel/reannotated_5_genomes.tsv`, 6 rows). The sixth genome, F3547434 (*Arxiozyma pintolopesii*, alias prefix F201F649), has no placed call and no hit row (`reannotated_5_hit_rows.tsv`, all 0). No step has a placed call. Among the melanin steps, FE41F6C9 (*Fusarium oxysporum*) has hit rows for `ayg1`, `tyrosinase` and `hppd`, and F8B45790 and F6D07108 have a hit row for `hppd` (`tables_relabel/reannotated_5_hit_rows.tsv`). These proteins were not placed (the protein file for the new prefix is missing), so no placed call exists. FE750E90 and FF465DA3 have no melanin hit row. *Fusarium oxysporum* has 811 searched genomes, so the species call does not depend on this genome.
+ 
+ ### 6.5 What this comparison does not show
+ 
+-- It does not show pigment production or that a pathway is intact. A placed call is "a protein in a tree region". The strict route rule needs 4 or 5 steps placed; the headline needs one PKS placed.
++- It does not show pigment production or that a pathway is intact. A placed call is "a protein in a tree region". The strict route rule needs 3 steps placed (one PKS step, `scytalone_dehydratase` and `t3hn_reductase`); the headline needs one PKS placed.
+ - `tyrosinase` is family present and is not counted. L-DOPA only = 20 species under the headline rule.
+ - It does not show absence. "Neither" is "no placed call under the PROPOSED rule" in genomes that were searched. The cutoffs are PROVISIONAL, and the targets are bounded by labelled leaves.
+ - Gain and loss for this comparison is in the separate gain and loss job (section 7).
+@@ -490,7 +490,7 @@
+ 
+ Decisions 2 to 4, 6 to 12 of 2026-11-25 are summarised from the notes' list; the notes give the owner's decisions without verbatim quotes.
+ 
+-**Open (not decided).** (1) Step definition for `heptaketide_pks` by reaction or by pathway role. (2) BFD data fix for the five re-annotated genomes (the BFD owner's call). (3) The identity rule for clustering (lowest identity giving at least 100 clusters) is a choice of the step-5 agent. (4) Merge of PR #22 (the owner). (5) PKS outgroup definition (separate investigation).
++**Open (not decided).** (1) Step definition for `heptaketide_pks` by reaction or by pathway role. (2) BFD data fix for the 6 re-annotated genomes (the BFD owner's call). (3) The identity rule for clustering (lowest identity giving at least 100 clusters) is a choice of the step-5 agent. (4) Merge of PR #22 (the owner). (5) PKS outgroup definition (separate investigation).
+ 
+ ## 9. Negative and unresolved results
+ 
+@@ -539,7 +539,7 @@
+ | Item | File |
+ |---|---|
+ | Per-genome calls and rules | `reports/melanin/bin/build_genome_calls.py`, `reports/melanin/bin/steps.tsv` |
+-| Summary tables | `reports/melanin/bin/summarise_calls.py` -> `reports/melanin/tables/*.tsv` |
++| Summary tables | `reports/melanin/bin/relabel_rules.py` (rule columns from placed steps) then `reports/melanin/bin/summarise_calls.py` -> `reports/melanin/tables_relabel/*.tsv` (current). `reports/melanin/tables/` holds the earlier tables (before the stability-rule labels); `tables_mco_only/` holds the earlier rules with the Fet3 filter |
+ | Generated tables of this file | `reports/melanin/bin/make_report_tables.py` (fills the blocks between `<!-- BEGIN ... -->` markers) |
+ | Figures | `reports/melanin/figures/bin/fig_melanin.py` -> `reports/melanin/figures/out/` |
+ | One command | `reports/melanin/bin/run_tables.sh` (set `OUT` to a scratch folder) |
+---- end of diff ----
+
+stale phrase check on the new text:
+  OK    0 (allowed 0) '960 of 1,655'
+  OK    0 (allowed 0) 'No group reaches 90'
+  OK    0 (allowed 0) 'no group reaches 90'
+  OK    0 (allowed 0) '86 of 564'
+  OK    0 (allowed 0) '(664 of 666)'
+  OK    0 (allowed 0) '850 of 1,613'
+  OK    0 (allowed 0) '425 of 742'
+  OK    0 (allowed 0) '39,700 proteins in 5 genomes'
+  OK    0 (allowed 0) 'The 5 genomes have no placed call'
+  OK    0 (allowed 0) 'The 5 re-annotated genomes.**'
+  OK    0 (allowed 0) 'five re-annotated genomes'
+  OK    0 (allowed 0) '4 or 5 steps placed'
+  OK    0 (allowed 0) '2,550 genomes have a PKS hit row'
+  OK    0 (allowed 0) '1,214'
+  OK    0 (allowed 0) '2,593'
+  OK    0 (allowed 0) '1,892'
+  OK    0 (allowed 0) ' 491 '
+  OK    1 (allowed 1) '(section 6.3).' at lines [24]  [item 5 of section 1 cites 6.3 for L_route 250 (right: 6.3 shows it)]
+  OK    0 (allowed 0) '`tables/'
+  OK    0 (allowed 0) 'tables/step_presence'
+  OK    0 (allowed 0) 'tables/four_class'
+  OK    0 (allowed 0) 'tables/sensitivity'
+  OK    0 (allowed 0) 'tables/rule_counts'
+  OK    1 (allowed 1) 'the 5 above and 45 more' at lines [525]  [section 10: not recomputed (UNVERIFIED); may need 6 above and 44 more, or no change]
+  OK    1 (allowed 1) 'any of the 9 DHN steps (not placed)' at lines [221]  [D_hit_any definition (search-hit level; 9 DHN HMMs are searched): right as written]
+  OK    1 (allowed 1) 'read as "family present"' at lines [476]  [decision-table row of 2026-11-24 for hmga: historical owner wording]
+stale phrases over their allowed count: 0
+dry run: nothing written (use --write)
+engine exit code 0 (0 ok, 2 an old string did not occur once, 3 a stale phrase over its limit). Work folder: /scratch/jstajich/32501967/melanin_manual.8u1bB5
