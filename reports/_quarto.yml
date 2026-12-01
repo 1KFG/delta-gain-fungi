@@ -34,6 +34,10 @@ website:
         text: "Pathways and corpus"
       - href: pathway_carotenoid/index.qmd
         text: "Carotenoid genes"
+      - href: pathway_melanin/index.qmd
+        text: "Melanin genes"
+      - href: pathway_mycosporine/index.qmd
+        text: "Mycosporine genes"
       - href: antismash_lite/index.qmd
         text: "antiSMASH"
       - href: antismash_regions/index.qmd

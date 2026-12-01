@@ -1,0 +1,97 @@
+rank	accession	annotation_score	organism	length	best_ks_score	best_ksc_score	n_ks_hits	decision
+1	A0A1R3RGK0	5.0	Aspergillus carbonarius (strain ITEM 5010)	2541	204.5	121.1	1	TAKEN
+2	A2R6H1	5.0	Aspergillus niger (strain ATCC MYA-4892 / CBS 513.88 / FGSC A1513)	2550	201.8	116.3	1	TAKEN
+3	A0A017SEX7	4.0	Aspergillus ruber (strain CBS 135680)	2403	210.6	118.2	1	TAKEN
+4	A0A098D8A0	4.0	Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	2352	243.3	123.0	1	TAKEN
+5	A0A0A2JW91	4.0	Penicillium expansum (Blue mold rot fungus)	2363	253.6	97.8	1	TAKEN
+6	A0A0C1E3C9	4.0	Aspergillus ustus	2367	252.8	115.7	1	not_needed
+7	A0A0C6E0I7	4.0	Neocamarosporium betae (Beet black rot fungus) (Pleospora betae)	2904	234.4	109.1	1	not_needed
+8	A0A0S6XH49	4.0	Dothideomycetidae sp. (strain 11243) (Fungal sp. (strain No.11243))	2625	243.9	113.6	1	not_needed
+9	A0A172QE52	4.0	Aureobasidium melanogenum (Aureobasidium pullulans var. melanogenum)	2190	222.5	127.7	1	not_needed
+10	A0A179H0J7	4.0	Purpureocillium lilacinum (Paecilomyces lilacinus)	2332	227.7	117.3	1	not_needed
+11	A0A194VR61	4.0	Cytospora mali (Apple Valsa canker fungus) (Valsa mali)	2991	237.4	118.0	1	not_needed
+12	A0A194WAB9	4.0	Cytospora mali (Apple Valsa canker fungus) (Valsa mali)	2584	240.0	120.1	1	not_needed
+13	A0A1L7U3D7	4.0	Fusarium mangiferae (Mango malformation disease fungus)	2474	136.9	119.5	1	not_needed
+14	A0A1L9WQM9	4.0	Aspergillus aculeatus (strain ATCC 16872 / CBS 172.66 / WB 5094)	2429	259.6	107.9	1	not_needed
+15	A0A1V6NYI6	4.0	Penicillium polonicum	2566	243.0	102.8	1	not_needed
+16	A0A1V6PAF7	4.0	Penicillium decumbens	2910	249.3	103.9	1	not_needed
+17	A0A1W5T1T1	4.0	Penicillium oxalicum	2527	231.4	142.9	1	not_needed
+18	A0A345BJN0	4.0	Cochliobolus lunatus (Filamentous fungus) (Curvularia lunata)	2555	184.2	99.1	1	not_needed
+19	A0A3G1DJF3	4.0	Phoma sp. (strain ATCC 20986 / MF5453)	2561	184.4	98.0	1	not_needed
+20	A0A3G1DJH7	4.0	Phoma sp. (strain ATCC 20986 / MF5453)	2605	221.7	118.3	1	not_needed
+21	A0A3G9GQ29	4.0	Talaromyces verruculosus (Penicillium verruculosum)	2592	224.4	122.4	1	not_needed
+22	A0A4P8DJV2	4.0	Cryptosporiopsis sp. (strain 8999)	2406	216.0	78.3	1	not_needed
+23	A0A6S5ZY48	4.0	Fusarium sp	2510	228.4	110.3	1	not_needed
+24	A0A8E5HPN3	4.0	Ustilaginoidea virens (Rice false smut fungus) (Villosiclava virens)	2413	228.2	136.0	1	not_needed
+25	B0XZV6	4.0	Aspergillus fumigatus (strain CBS 144.89 / FGSC A1163 / CEA10) (Neosartorya fumigata)	2514	215.5	111.2	1	not_needed
+26	B6HNK3	4.0	Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) (Penicillium chrysogenum)	2581	236.1	131.6	1	not_needed
+27	B8MKY6	4.0	Talaromyces stipitatus (strain ATCC 10500 / CBS 375.48 / QM 6759 / NRRL 1006) (Penicillium stipitatum)	2570	224.5	132.8	1	not_needed
+28	C8VJR7	4.0	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	2458	238.6	130.2	1	not_needed
+29	D9N1A1	4.0	Alternaria alternata (Alternaria rot fungus) (Torula alternata)	2457	245.7	107.7	1	not_needed
+30	E5A7D9	4.0	Leptosphaeria maculans (strain JN3 / isolate v23.1.3 / race Av1-4-5-6-7-8) (Blackleg fungus) (Phoma lingam)	2569	224.4	119.1	1	not_needed
+31	E5AE40	4.0	Leptosphaeria maculans (strain JN3 / isolate v23.1.3 / race Av1-4-5-6-7-8) (Blackleg fungus) (Phoma lingam)	2543	221.7	109.5	1	not_needed
+32	G0R6S8	4.0	Trichoderma reesei (strain QM6a) (Filamentous fungus) (Hypocrea jecorina)	2567	230.3	131.7	1	not_needed
+33	G3J453	4.0	Cordyceps militaris (strain CM01) (Caterpillar fungus)	2525	242.4	121.5	1	not_needed
+34	G4N296	4.0	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) (Rice blast fungus) (Magnaporthe oryzae)	2571	235.7	125.2	1	not_needed
+35	G4NEB1	4.0	Pyricularia oryzae (strain 70-15 / ATCC MYA-4617 / FGSC 8958) (Rice blast fungus) (Magnaporthe oryzae)	2758	66.9	125.0	2	not_needed
+36	G9N4B2	4.0	Hypocrea virens (strain Gv29-8 / FGSC 10586) (Gliocladium virens) (Trichoderma virens)	2381	202.6	126.3	1	not_needed
+37	I1RLA7	4.0	Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	2563	221.8	116.1	1	not_needed
+38	I1RVD8	4.0	Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	2554	235.6	127.7	1	not_needed
+39	K3VA96	4.0	Fusarium pseudograminearum (strain CS3096) (Wheat and barley crown-rot fungus)	2564	252.1	131.7	1	not_needed
+40	P9WEV0	4.0	Aspergillus terreus	2521	216.6	104.9	1	not_needed
+41	Q0CF75	4.0	Aspergillus terreus (strain NIH 2624 / FGSC A1156)	2611	129.1	139.8	2	not_needed
+42	Q0CS88	4.0	Aspergillus terreus (strain NIH 2624 / FGSC A1156)	2620	162.9	113.9	1	not_needed
+43	Q0UK48	4.0	Parastagonospora nodorum (strain SN15 / ATCC MYA-4574 / FGSC 10173) (Glume blotch fungus) (Phaeosphaeria nodorum)	2851	243.8	34.7	1	not_needed
+44	Q5BA83	4.0	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	2534	241.4	122.1	1	not_needed
+45	Q7SHI6	4.0	Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	2382	229.6	129.7	1	not_needed
+46	R4WH05	4.0	Alternaria alternata (Alternaria rot fungus) (Torula alternata)	2513	211.3	104.5	1	not_needed
+47	S0EMV0	4.0	Gibberella fujikuroi (strain CBS 195.34 / IMI 58289 / NRRL A-6831) (Bakanae and foot rot disease fungus) (Fusarium fujikuroi)	2543	219.8	115.8	1	not_needed
+48	S3D9F1	4.0	Glarea lozoyensis (strain ATCC 20868 / MF5171)	2531	206.8	121.8	1	not_needed
+49	W7LKX1	4.0	Gibberella moniliformis (strain M3125 / FGSC 7600) (Maize ear and stalk rot fungus) (Fusarium verticillioides)	2586	203.9	116.6	1	not_needed
+50	A0A068ABB7	3.0	Penicillium brefeldianum (Eupenicillium brefeldianum)	2373	200.9	116.0	1	not_needed
+51	A0A084API3	3.0	Stachybotrys chartarum (strain CBS 109288 / IBT 7711) (Toxic black mold) (Stilbospora chartarum)	2383	233.9	125.7	1	not_needed
+52	A0A084GDT6	3.0	Scedosporium apiospermum (Pseudallescheria apiosperma)	2490	223.7	135.6	1	not_needed
+53	A0A084R1H6	3.0	Stachybotrys chlorohalonatus (strain IBT 40285)	2435	191.8	98.7	1	not_needed
+54	A0A0L1JG62	3.0	Aspergillus nomiae NRRL (strain ATCC 15546 / NRRL 13137 / CBS 260.88 / M93)	2506	224.0	116.6	1	not_needed
+55	A0A0M4L8I7	3.0	Calcarisporium arbuscula (Dendryphion arbuscula)	2497	219.3	102.1	1	not_needed
+56	A0A0N7D4P6	3.0	Alternaria cinerariae	2389	230.9	122.6	1	not_needed
+57	A0A0U5GK88	3.0	Aspergillus calidoustus	2531	259.4	126.6	1	not_needed
+58	A0A0Y0M151	3.0	Cladosporium cladosporioides	2368	257.6	122.2	1	not_needed
+59	A0A162P542	3.0	Colletotrichum incanum (Soybean anthracnose fungus)	2420	176.2	119.3	1	not_needed
+60	A0A179H2I8	3.0	Purpureocillium lilacinum (Paecilomyces lilacinus)	2507	127.0	115.8	2	not_needed
+61	A0A1B4XBH3	3.0	Sordaria araneosa (Pleurage araneosa)	3084	235.7	127.4	1	not_needed
+62	A0A1U8QN18	3.0	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	2510	234.0	51.9	1	not_needed
+63	A0A345BJP0	3.0	Cochliobolus lunatus (Filamentous fungus) (Curvularia lunata)	2528	177.0	115.9	1	not_needed
+64	A0A348HAX6	3.0	Fungal sp. (strain ATCC 74256)	2572	222.5	128.7	1	not_needed
+65	A0A384XH94	3.0	Strobilurus tenacellus	2824	165.0	78.1	1	not_needed
+66	A0A3G9H990	3.0	Alternaria alternata (Alternaria rot fungus) (Torula alternata)	2624	200.6	120.7	1	not_needed
+67	A0A443HK66	3.0	Paecilomyces variotii (Byssochlamys spectabilis)	2193	196.8	116.3	1	not_needed
+68	A0A455LLX1	3.0	Arthrinium sp	2466	219.7	117.7	1	not_needed
+69	A0A455M2Y3	3.0	Nectria sp	2371	211.9	105.1	1	not_needed
+70	A0A481WR96	3.0	Penicillium crustosum (Blue mold fungus)	2346	172.7	126.9	1	not_needed
+71	A0A5C1RDA3	3.0	Ascochyta fabae (Leaf and pod spot disease fungus) (Didymella fabae)	1886	253.5	115.3	1	not_needed
+72	A0A7R7WPZ6	3.0	Aspergillus kawachii (White koji mold) (Aspergillus awamori var. kawachi)	2397	193.9	112.5	1	not_needed
+73	A0A8B0M9Z0	3.0	Amphichorda felina (Entomopathogenic fungus) (Beauveria felina)	2544	243.3	127.0	1	not_needed
+74	A0A9P5GG56	3.0	Penicillium crustosum (Blue mold fungus)	2472	190.8	107.9	1	not_needed
+75	B6H999	3.0	Penicillium rubens (strain ATCC 28089 / DSM 1075 / NRRL 1951 / Wisconsin 54-1255) (Penicillium chrysogenum)	2464	207.0	107.3	1	not_needed
+76	D7UQ44	3.0	Alternaria solani	2641	225.9	116.5	1	not_needed
+77	G3JUI8	3.0	Cordyceps militaris (strain CM01) (Caterpillar fungus)	2465	234.6	105.8	1	not_needed
+78	G3XMD1	3.0	Aspergillus niger (strain ATCC 1015 / CBS 113.46 / FGSC A1144 / LSHB Ac4 / NCTC 3858a / NRRL 328 / USDA 3528.7)	2533	245.7	125.5	1	not_needed
+79	L7X8J4	3.0	Aspergillus terreus	2387	232.2	118.3	1	not_needed
+80	P0CU84	3.0	Arthrinium phaeospermum (Gymnosporium phaeospermum)	2466	199.7	118.1	1	not_needed
+81	P0DUK1	3.0	Penicillium soppii	2528	207.8	111.2	1	not_needed
+82	P0DUT7	3.0	Metarhizium anisopliae (Entomophthora anisopliae)	3068	232.9	110.4	1	not_needed
+83	P0DXV7	3.0	Aspergillus sclerotiorum	2568	226.4	113.2	1	not_needed
+84	P0DXV8	3.0	Pyrenophora dematioidea (Helminthosporium dematioideum)	2542	224.8	113.5	1	not_needed
+85	P0DYL1	3.0	Sarocladium attenuatum (Sheath rot disease fungus)	2511	205.6	118.9	1	not_needed
+86	P9WEH6	3.0	Aspergillus luteorubrus	3206	249.6	119.2	1	not_needed
+87	P9WET4	3.0	Preussia isomera (Coprophilous fungus) (Honoratia pisana)	2524	221.0	109.0	1	not_needed
+88	P9WET8	3.0	Preussia isomera (Coprophilous fungus) (Honoratia pisana)	2388	223.5	127.7	1	not_needed
+89	Q0C9L7	3.0	Aspergillus terreus (strain NIH 2624 / FGSC A1156)	2438	108.1	109.2	2	not_needed
+90	Q50LG3	3.0	Alternaria alternata (Alternaria rot fungus) (Torula alternata)	3005	159.8	132.3	1	not_needed
+91	Q5AY39	3.0	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	2568	178.2	135.1	1	not_needed
+92	Q5BBP5	3.0	Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	2544	226.5	127.0	1	not_needed
+93	Q5KTM9	3.0	Alternaria solani	2551	237.9	123.6	1	not_needed
+94	Q86ZD9	3.0	Phoma sp. (strain C2932)	2603	219.9	121.2	1	not_needed
+95	W6QDA2	3.0	Penicillium roqueforti (strain FM164)	2130	21.5	126.4	1	not_needed
+96	W6QN79	3.0	Penicillium roqueforti (strain FM164)	2355	231.3	125.4	1	not_needed
