@@ -18,9 +18,23 @@ Commands, from `analysis/pathway_census`: `sbatch candidate_search/laccase/step2
 - Score by group (`tables/hits_by_class_score.tsv`): of the Agaricomycetes hits 13,689 score 600 or more. Of the Sordariomycetes, Dothideomycetes and Eurotiomycetes hits (51,379), all score below 500 and 50,999 score below 400.
 - The cutoff is low (set by one divergent reference), so the hit set is broad. It includes other multicopper oxidases (Fet3-type, ascorbate-oxidase-like) and ascomycete laccases. It is the candidate set for tree placement (step 5). It is not a laccase count.
 
+## Step 5 (MEASURED; `step5/inputs.sbatch`, `step5/prepare.sbatch`, `step5/submit.sh`; jobs 32638796, 32638800, 32640953)
+- Tree inputs: 4 of 6 decoys pass the alignability screen (P00450 ceruloplasmin and P0DYC3 phlC do not), 10 named non-target members (Fet3-type and cluster oxidases) and 6 outgroups (ascorbate oxidases and ascomycete laccases; excluded EC 1.10.3.2 so no laccase of the same enzyme is a non-target leaf).
+- Domains: 83,059 of 83,059 cut from the search protein files (chunk manifest), 0 failures. Clustering at 50% identity and 80% coverage gives 290 clusters (137 Basidiomycota, 97 Ascomycota, 56 in seven smaller phyla), all used as representatives (no cap). The tree set has 323 sequences. RAxML-NG LG+G4, 2 parsimony starts.
+- First clade call (`clade_report.13refs_one_group.json`): the 13 references do not form a clade free of decoys, exit code 3. The 10 Agaricomycete references form a 94-leaf clade with no decoy, outgroup or named leaf inside; the 3 *Cryptococcus* references form a separate 5-leaf clade. The two are not sisters in this rooting. The rooting is weak: the 6 outgroups are not monophyletic (their common ancestor has 174 leaves).
+- Decision made here (PROPOSED, not yet an owner decision): the target is defined by the 10 Agaricomycete references, and the *Cryptococcus* LAC1 and LAC2 are labelled non-target leaves, because `laccase_diphenol` already covers them. Run by hand: `bin/step5_multi_ref_clades.py` with `tables`-independent inputs `refs_agaricomycetes10.faa` and `members_plus_cryptococcus.faa` (largest-side rule). Target 109 of 323 leaves (10 references and 99 representatives); the smallest side is 94.
+- Placement (`slurm/step5_place_parallel.sbatch`, 15 min, epa-ng with `--filter-acc-lwr 0.999 --filter-max 10000`): of 83,059 candidates, 18,725 target, 56,636 other side (labelled `decoy`), 7,383 unassigned, 315 outgroup side. No long-pendant flag.
+- Target by class (`tables/step5_placement_by_class.tsv`): Agaricomycetes 18,679 proteins in 1,654 of 1,844 genomes (89.7%); Mortierellomycetes 21 (14 genomes); Chytridiomycetes 19 (12 genomes); Tremellomycetes 1; Sordariomycetes, Dothideomycetes, Eurotiomycetes, Leotiomycetes and Pichiomycetes 0. In total 18,725 proteins in 1,683 of 23,376 genomes.
+- In Agaricomycetes the candidate score separates the calls: target median 677 (343.4 to 874.6), non-target median 424.5 (343.4 to 511.6).
+- Overlap with other steps: 0 of 18,725 target proteins are in the target of any of 33 placement folders of the other melanin steps (including `laccase_abr2` 3,809, `mco_abr1` 1,918 and `laccase_diphenol`).
+
+## Stability rule (owner rule of 2026-11-28) for this step
+(a) target holds at most 90% of the leaves: yes, 109 of 323 (33.7%). (c) at least 50% of the step's proteins exclusive: yes, 100% against the other melanin steps. (b) the target region exists in at least 80% of bootstrap trees: NOT RUN. No label is given here until (b) is run.
+
 ## Not done
-- Step 5 (tree placement with decoys), the stability label, and any per-class heatmap.
-- Reading of the hits by function. No hit is tied to melanin.
+- The bootstrap for term (b); a heatmap; gain and loss; any link to melanin. A hit is a laccase-family hit, not a melanin call.
+- A better root. The tree is rooted on a non-monophyletic outgroup set. A rooting on the ascorbate oxidases alone, or an unrooted check, was not tried.
+- The small early-diverging target calls (Mortierellomycetes, Chytridiomycetes) were not examined.
 
 ## Files
 `bfd_pfam_survey.py`, `bfd_pfam_survey.sbatch`, `step2.sbatch`, `tables/` (Pfam survey tables, `ref_review.tsv`, `hits_by_class_score.tsv`). Not committed (git-ignored `results/`): HMM, step 2 scores, the candidate tables.

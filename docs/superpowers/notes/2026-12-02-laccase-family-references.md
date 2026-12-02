@@ -55,6 +55,6 @@ Decoys (6, other multicopper oxidases or other-lineage laccases): P38993 (Fet3),
 
 HMM from the 13 references. Leave-one-out scores: 343.4 (P56193 held out) to 828.6; the other 12 are at 588.6 or more. Full-HMM scores of the references 698.4 to 867.2. The owner rule (lowest leave-one-out) gives `min_score` 343.4 with 13 references. The highest decoy score is 336.2, so 0 decoys score at or above the cutoff, with a margin of 7.2 bits. Files: `results/step2/melanin_laccase/` (git-ignored).
 
-## Step 4
+## Step 4 and step 5
 
-Search of the 23,376 genomes with the six-chunk manifest, jobs 32637892 to 32637897 (see the run record in `candidate_search/laccase/README.md` for results).
+Run record, results and limits: `analysis/pathway_census/candidate_search/laccase/README.md`. In short: 83,059 candidates in 18,880 genomes; after tree placement 18,725 are in the target (Agaricomycetes: 18,679 proteins in 1,654 of 1,844 genomes), 0 in the Sordariomycetes, Dothideomycetes and Eurotiomycetes; the 13 references split into an Agaricomycete clade and a *Cryptococcus* clade that are not sisters, so the target is defined by the 10 Agaricomycete references (PROPOSED); the bootstrap term of the stability rule was not run.

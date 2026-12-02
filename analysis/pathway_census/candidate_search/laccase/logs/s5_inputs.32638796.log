@@ -1,0 +1,8 @@
+186 proteins x 1 HMMs -> results/step5/laccase_inputs/screen/family_screen.tsv
+kept 4 of 6 decoys (min score 10.0, min coverage 0.5)
+laccase_agaricomycotina: eligible 35, excluded 99, named 10, outgroups 6
+cut 4 of 4 to the domain; 0 kept whole
+cut 10 of 10 to the domain; 0 kept whole
+cut 6 of 6 to the domain; 0 kept whole
+decoys 4 members 10 outgroups 6
+floor 343.4
