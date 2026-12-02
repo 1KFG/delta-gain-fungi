@@ -38,3 +38,8 @@ Commands, from `analysis/pathway_census`: `sbatch candidate_search/laccase/step2
 
 ## Files
 `bfd_pfam_survey.py`, `bfd_pfam_survey.sbatch`, `step2.sbatch`, `tables/` (Pfam survey tables, `ref_review.tsv`, `hits_by_class_score.tsv`). Not committed (git-ignored `results/`): HMM, step 2 scores, the candidate tables.
+
+## Term (b), root check and heatmap (2026-12-02, MEASURED)
+- Bootstrap: 100 NNI replicates on the stored alignment (job 32643086, 20 tasks of 5, raxml-ng 2.0.4, LG+G4, seeds 4001-4020, about 600 s per replicate; see `*.time` in `results/step5/pigment_term_b/laccase_agaricomycotina/bootstrap_nni/`), scored with `curation_scripts/pigment_term_b/term_b.py` (rule `largest_free` reproduces the stored 109-leaf target). A target region exists in 100 of 100 trees (term b passes). The exact 109-leaf set appears in 74 of 100; median Jaccard 1.0, minimum 0.893. Table: `tables/term_b.json`. With (a) 33.7% and (c) 100% (no overlap with other steps), all three terms of the stability rule pass; the step can carry the label `target` for the family-level step. It is still not a melanin call.
+- Root: the 3 plant ascorbate oxidases form a 4-leaf clade; the other 3 "outgroups" are ascomycete MCOs inside the ingroup (MRCA of all 6 = 174 leaves). Rooted on the plant clade, the 10 Agaricomycete references form a 94-leaf clade, the 3 Cryptococcus references a separate 5-leaf clade, and the MRCA of all 13 has 316 of 323 leaves. So the split of the references does not depend on the root. `step5/root_check.py`, `tables/ref.rooted_AAO.nwk`. The stored tree was not rebuilt.
+- Heatmap by order: `fig_laccase_heatmap.py`, `figures/laccase_heatmap_by_order.*`, `tables/heatmap_by_order.tsv`.
