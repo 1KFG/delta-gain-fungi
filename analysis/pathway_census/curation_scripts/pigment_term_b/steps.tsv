@@ -1,4 +1,4 @@
-group	step	source
+group	step	source_at_run
 phytoene_synthase_v2	phytoene_synthase_v2	/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_realdata/analysis/pathway_census/results/step5/carotenoid/phytoene_synthase_v2
 phytoene_desaturase	phytoene_desaturase	/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_realdata/analysis/pathway_census/results/step5/carotenoid/phytoene_desaturase
 lycopene_cyclase_v2	lycopene_cyclase_v2	/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_realdata/analysis/pathway_census/results/step5/carotenoid/lycopene_cyclase_v2
