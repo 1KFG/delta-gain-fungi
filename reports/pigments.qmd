@@ -1,6 +1,6 @@
 ---
 title: "Fungal pigments: carotenoid, melanin and mycosporine pathways"
-subtitle: "What the curated knowledge bases hold, how strong the evidence is, and why no census has been run yet"
+subtitle: "What the curated knowledge bases hold, how strong the evidence is, and where the census results are"
 date: 2026-11-21
 date-modified: today
 author: "Stajich Lab"
@@ -8,14 +8,14 @@ toc-depth: 3
 ---
 
 ::: {.callout-important}
-## Update of 2026-11-22: what has changed since this chapter was written
+## Update of 2026-12-02: what has changed since this chapter was written
 
-The body below is unchanged. It describes the state of 2026-11-21. Four things have changed:
+The chapter was written on 2026-11-21, before any census run. It was audited on 2026-12-02. Sections 2 and 5 and the tier tables of section 3 are unchanged. Four things have changed:
 
-- **Two owner decisions were made at the review gate.** The strict reading of the evidence rule is accepted (the tables already used it, so no tier changed). A written rule for references whose UniProt entry has no gene name is accepted. All other decisions in this chapter (compound identifiers, the TyrP tier, the mycosporine items, the carotenoid items after DC1) are still open, and the current tables stand.
-- **A carotenoid search has been run.** 14 step HMMs were searched against 23,376 of the 24,363 BFD genomes (244,451,335 proteins), which returned 238,898 candidate rows. This is a search, not a census: a row is a protein scored against a step HMM, not a called gene. Tree placement was run for one step, `phytoene_synthase`, as a pilot, and it did not separate the candidates into subgroups. The results are on the page [Carotenoid biosynthesis genes in 23,376 BFD fungal genomes](pathway_carotenoid/index.html).
-- **Where this chapter says "no census has been run" and "no gene counts", that is still true.** No step call, copy matrix or phylum summary exists for any pathway.
-- **Melanin (DHN and L-DOPA) and mycosporine pathways: nothing has been run on BFD.** Their curated tables are as described below.
+- **The search and tree placement have been run for all three pathway groups** on 23,376 searched BFD genomes. The results are in three reports: [carotenoid](pathway_carotenoid/index.html), [DHN and L-DOPA melanin](pathway_melanin/index.html) and [mycosporine](pathway_mycosporine/index.html). Section 3 of this chapter summarises each. All results are `PROVISIONAL`, no hit is a called pathway gene, and nothing was tested at the bench.
+- **Owner decisions of 2026-11-22:** the strict reading of the evidence rule is accepted (the tables already used it, so no tier changed), and a written rule for references whose UniProt entry has no gene name is accepted. The mycosporine decisions and the carotenoid items after DC1 were deferred.
+- **The earlier mycosporine candidate search** (DIAMOND against the 5,000-genome database of the earlier project) was cancelled on its first run and finished on its second (section 3.5).
+- **Where this chapter says "no census has been run" or "no gene counts", that is no longer true for the three reports above.** It is still true that no step call is a verified gene call.
 :::
 
 {{< include ../analysis/pathway_census/PIGMENTS.md >}}
