@@ -1,0 +1,31 @@
+{
+ "step_id": "cars",
+ "n_leaves": 131,
+ "target_rule": "largest side with the reference and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "Q9BYV7",
+  "Q9HAY6",
+  "Q9I993",
+  "Q9JJS6"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 1,
+ "n_decoys": 0,
+ "n_outgroups": 4,
+ "n_named_members": 3,
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 4,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 4
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 13,
+ "target_refs": 1,
+ "target_representatives": 12,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 111,
+ "decoy_representatives": 111
+}

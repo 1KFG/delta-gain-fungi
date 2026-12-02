@@ -1,0 +1,27 @@
+{
+ "group": "ddgs_stored",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "ddgs_stored": {
+   "leaves": 156,
+   "refs": 3,
+   "decoys": 6,
+   "outgroups": 6,
+   "named_members": 10,
+   "stored_target": 133,
+   "rule": "largest_free",
+   "best_target": 133,
+   "target_share_of_leaves": 0.8526,
+   "trees_with_target": 98,
+   "trees_exact_target": 3,
+   "term_b_fraction": 0.03,
+   "median_jaccard_trees_with_target": 0.9851,
+   "median_jaccard_missing_as_0": 0.9851,
+   "jaccard_min": 0.9776,
+   "n_jaccard_ge_0.9": 98
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "step_id": "t4hn_reductase",
+ "n_leaves": 281,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "A0A097ZPC9",
+  "A0A1B2CTA9",
+  "A0A7T8F1N2",
+  "H9XP47",
+  "P0DY78",
+  "P50941",
+  "P57432",
+  "Q49117",
+  "Q92EU6",
+  "Q99LB2"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 5,
+ "n_decoys": 4,
+ "n_outgroups": 10,
+ "n_named_members": 12,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 192,
+ "decoys_share_side_without_refs": true,
+ "outgroups_monophyletic": false,
+ "outgroup_mrca_size": 11,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 10,
+  "decoy": 1
+ },
+ "decoys_inside_outgroup_mrca": 1,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 89,
+ "decoy_mrca_roles": {
+  "representative": 63,
+  "tree_outgroup": 10,
+  "named_member": 12,
+  "decoy": 4
+ },
+ "target_size": 192,
+ "target_refs": 5,
+ "target_representatives": 187,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 67,
+ "decoy_representatives": 63
+}

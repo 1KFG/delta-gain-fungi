@@ -1,0 +1,42 @@
+{
+ "step_id": "aspulvinone_e_synthase",
+ "n_leaves": 55,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "G2Q9A5",
+  "P40806",
+  "P9WQ47",
+  "Q7TVK7",
+  "Q8J0L6"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 1,
+ "n_decoys": 3,
+ "n_outgroups": 5,
+ "n_named_members": 8,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 1,
+ "decoys_share_side_without_refs": true,
+ "outgroups_monophyletic": false,
+ "outgroup_mrca_size": 7,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 5,
+  "named_member": 2
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 37,
+ "decoy_mrca_roles": {
+  "decoy": 3,
+  "representative": 21,
+  "named_member": 8,
+  "tree_outgroup": 5
+ },
+ "target_size": 18,
+ "target_refs": 1,
+ "target_representatives": 17,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 24,
+ "decoy_representatives": 21
+}

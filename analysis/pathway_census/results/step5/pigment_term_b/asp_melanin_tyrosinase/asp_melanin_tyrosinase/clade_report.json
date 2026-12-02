@@ -1,0 +1,34 @@
+{
+ "step_id": "asp_melanin_tyrosinase",
+ "n_leaves": 112,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "A0A8J9R8H5",
+  "Q2UNF9",
+  "Q5AUW8",
+  "Q5BGU9"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 1,
+ "n_decoys": 4,
+ "n_outgroups": 0,
+ "n_named_members": 2,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 1,
+ "decoys_share_side_without_refs": true,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 89,
+ "decoy_mrca_roles": {
+  "representative": 82,
+  "decoy": 4,
+  "named_member": 2,
+  "reference": 1
+ },
+ "target_size": 5,
+ "target_refs": 1,
+ "target_representatives": 4,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 105,
+ "decoy_representatives": 101
+}

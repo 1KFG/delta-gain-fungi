@@ -1,0 +1,27 @@
+{
+ "group": "mco_abr1",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "mco_abr1": {
+   "leaves": 124,
+   "refs": 2,
+   "decoys": 2,
+   "outgroups": 6,
+   "named_members": 10,
+   "stored_target": 106,
+   "rule": "largest_free",
+   "best_target": 106,
+   "target_share_of_leaves": 0.8548,
+   "trees_with_target": 100,
+   "trees_exact_target": 98,
+   "term_b_fraction": 0.98,
+   "median_jaccard_trees_with_target": 1.0,
+   "median_jaccard_missing_as_0": 1.0,
+   "jaccard_min": 0.6792,
+   "n_jaccard_ge_0.9": 98
+  }
+ }
+}

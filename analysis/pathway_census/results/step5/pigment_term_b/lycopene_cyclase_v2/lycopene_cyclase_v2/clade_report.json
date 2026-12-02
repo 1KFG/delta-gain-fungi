@@ -1,0 +1,49 @@
+{
+ "step_id": "lycopene_cyclase",
+ "n_leaves": 66,
+ "rooting_leaves": [
+  "Q9HNE5"
+ ],
+ "rooting_source": "outgroup file",
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 1,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 1
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 52,
+ "target_refs": 5,
+ "target_representatives": 34,
+ "target_named_members": 13,
+ "named_members_outside_target": [],
+ "decoy_size": 13,
+ "decoy_representatives": 13,
+ "subclades": {
+  "Dothideomycetes": {
+   "size": 3,
+   "labelled": 3,
+   "representatives": 0
+  },
+  "Eurotiomycetes": {
+   "size": 7,
+   "labelled": 4,
+   "representatives": 3
+  },
+  "Mucoromycetes": {
+   "size": 4,
+   "labelled": 3,
+   "representatives": 1
+  },
+  "Ustilaginomycetes": {
+   "size": 2,
+   "labelled": 2,
+   "representatives": 0
+  }
+ },
+ "classes_without_subclade": [
+  "Sordariomycetes",
+  "Tremellomycetes"
+ ]
+}

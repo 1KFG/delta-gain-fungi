@@ -1,0 +1,61 @@
+{
+ "step_id": "phytoene_synthase",
+ "n_leaves": 220,
+ "rooting_leaves": [
+  "P21683",
+  "P37269",
+  "P37271",
+  "P37272",
+  "P37294",
+  "P54975",
+  "Q2FV59"
+ ],
+ "rooting_source": "outgroup file",
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": true,
+ "outgroups_monophyletic": false,
+ "outgroup_mrca_size": 11,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 7,
+  "decoy": 4
+ },
+ "decoys_inside_outgroup_mrca": 4,
+ "decoys_monophyletic": true,
+ "decoy_mrca_size": 4,
+ "decoy_mrca_roles": {
+  "decoy": 4
+ },
+ "target_size": 185,
+ "target_refs": 5,
+ "target_representatives": 167,
+ "target_named_members": 13,
+ "named_members_outside_target": [],
+ "decoy_size": 28,
+ "decoy_representatives": 24,
+ "subclades": {
+  "Dothideomycetes": {
+   "size": 3,
+   "labelled": 3,
+   "representatives": 0
+  },
+  "Eurotiomycetes": {
+   "size": 34,
+   "labelled": 4,
+   "representatives": 30
+  },
+  "Mucoromycetes": {
+   "size": 10,
+   "labelled": 3,
+   "representatives": 7
+  },
+  "Ustilaginomycetes": {
+   "size": 4,
+   "labelled": 2,
+   "representatives": 2
+  }
+ },
+ "classes_without_subclade": [
+  "Sordariomycetes",
+  "Tremellomycetes"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "step_id": "cart",
+ "n_leaves": 27,
+ "rooting_leaves": [
+  "Q16518",
+  "Q28175",
+  "Q9HAY6",
+  "Q9I993",
+  "Q9JJS6"
+ ],
+ "rooting_source": "outgroup file",
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 5,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 5
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 22,
+ "target_refs": 2,
+ "target_representatives": 20,
+ "decoy_size": 0,
+ "decoy_representatives": 0
+}

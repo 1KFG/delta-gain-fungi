@@ -1,0 +1,29 @@
+{
+ "step_id": "tsp3",
+ "n_leaves": 116,
+ "target_rule": "largest side with the reference and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "Q9I993",
+  "Q9JJS6"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 1,
+ "n_decoys": 0,
+ "n_outgroups": 2,
+ "n_named_members": 3,
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 2,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 2
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 10,
+ "target_refs": 1,
+ "target_representatives": 9,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 101,
+ "decoy_representatives": 101
+}

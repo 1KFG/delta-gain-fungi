@@ -1,0 +1,31 @@
+{
+ "step_id": "tdh",
+ "n_leaves": 266,
+ "target_rule": "largest side with the reference and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "P14065",
+  "P38715",
+  "Q12458"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 1,
+ "n_decoys": 3,
+ "n_outgroups": 0,
+ "n_named_members": 0,
+ "refs_form_clade_free_of_decoys": true,
+ "decoys_share_side_without_refs": true,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 95,
+ "decoy_mrca_roles": {
+  "representative": 91,
+  "decoy": 3,
+  "reference": 1
+ },
+ "target_size": 75,
+ "target_refs": 1,
+ "target_representatives": 74,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 191,
+ "decoy_representatives": 188
+}

@@ -1,0 +1,28 @@
+{
+ "group": "phytoene_synthase_v2",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps",
+  "bs_2.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "phytoene_synthase_v2": {
+   "leaves": 220,
+   "refs": 5,
+   "decoys": 4,
+   "outgroups": 7,
+   "named_members": 13,
+   "stored_target": 185,
+   "rule": "smallest",
+   "best_target": 185,
+   "target_share_of_leaves": 0.8409,
+   "trees_with_target": 74,
+   "trees_exact_target": 37,
+   "term_b_fraction": 0.37,
+   "median_jaccard_trees_with_target": 0.9973,
+   "median_jaccard_missing_as_0": 0.9624,
+   "jaccard_min": 0.7512,
+   "n_jaccard_ge_0.9": 54
+  }
+ }
+}

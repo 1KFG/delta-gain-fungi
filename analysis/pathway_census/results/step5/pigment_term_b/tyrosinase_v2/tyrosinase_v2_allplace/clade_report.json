@@ -1,0 +1,31 @@
+{
+ "step_id": "tyrosinase",
+ "n_leaves": 1010,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "P14679",
+  "P55033",
+  "Q9BDE0"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 7,
+ "n_decoys": 0,
+ "n_outgroups": 3,
+ "n_named_members": 0,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 892,
+ "decoys_share_side_without_refs": false,
+ "outgroups_monophyletic": true,
+ "outgroup_mrca_size": 3,
+ "outgroup_mrca_roles": {
+  "tree_outgroup": 3
+ },
+ "decoys_inside_outgroup_mrca": 0,
+ "target_size": 1007,
+ "target_refs": 7,
+ "target_representatives": 1000,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 0,
+ "decoy_representatives": 0
+}

@@ -1,0 +1,27 @@
+{
+ "group": "cart",
+ "bootstrap_files": [
+  "bs_1.raxml.bootstraps"
+ ],
+ "bootstrap_trees": 100,
+ "steps": {
+  "cart": {
+   "leaves": 27,
+   "refs": 2,
+   "decoys": 0,
+   "outgroups": 5,
+   "named_members": 0,
+   "stored_target": 22,
+   "rule": "smallest",
+   "best_target": 22,
+   "target_share_of_leaves": 0.8148,
+   "trees_with_target": 100,
+   "trees_exact_target": 54,
+   "term_b_fraction": 0.54,
+   "median_jaccard_trees_with_target": 1.0,
+   "median_jaccard_missing_as_0": 1.0,
+   "jaccard_min": 0.3636,
+   "n_jaccard_ge_0.9": 68
+  }
+ }
+}

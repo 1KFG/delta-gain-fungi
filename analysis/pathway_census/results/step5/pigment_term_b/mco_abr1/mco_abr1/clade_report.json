@@ -1,0 +1,43 @@
+{
+ "step_id": "mco_abr1",
+ "n_leaves": 124,
+ "target_rule": "largest side with all references and no labelled leaf of another kind",
+ "rooting_leaves": [
+  "D0VWU3",
+  "O80434",
+  "Q03966",
+  "Q12719",
+  "Q40588",
+  "S8FGV1"
+ ],
+ "rooting_source": "outgroup file",
+ "n_references": 2,
+ "n_decoys": 2,
+ "n_outgroups": 6,
+ "n_named_members": 10,
+ "refs_form_clade_free_of_decoys": true,
+ "smallest_target_size": 26,
+ "decoys_share_side_without_refs": true,
+ "outgroups_monophyletic": false,
+ "outgroup_mrca_size": 8,
+ "outgroup_mrca_roles": {
+  "decoy": 1,
+  "tree_outgroup": 6,
+  "named_member": 1
+ },
+ "decoys_inside_outgroup_mrca": 1,
+ "decoys_monophyletic": false,
+ "decoy_mrca_size": 16,
+ "decoy_mrca_roles": {
+  "tree_outgroup": 6,
+  "named_member": 8,
+  "decoy": 2
+ },
+ "target_size": 106,
+ "target_refs": 2,
+ "target_representatives": 104,
+ "target_named_members": 0,
+ "target_is_reference_only": false,
+ "decoy_size": 2,
+ "decoy_representatives": 0
+}
