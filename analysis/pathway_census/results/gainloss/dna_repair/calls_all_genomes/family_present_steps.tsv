@@ -1,0 +1,36 @@
+step	module	tree	label	reason	hmm_hit_genomes	hmm_hit_share_of_searched	treatment
+rad52	dna_repair_hr	rad52	family present	family present (target > 90% of leaves)	21565	92.3%	rebuilt tree with sibling references
+rad59	dna_repair_hr	rad52	family present	family present (D: target overlaps the target of a sibling step)	15517	66.4%	rebuilt tree with sibling references
+rdh54	dna_repair_hr	snf2	family present	family present (unstable target)	22379	95.7%	rebuilt tree with sibling references; 100 NNI replicates
+fbh1	dna_repair_hr	uvrd	family present	family present (D: target overlaps the target of a sibling step)	12074	51.7%	rebuilt tree with sibling references
+srs2	dna_repair_hr	uvrd	family present	family present (target > 90% of leaves)	20619	88.2%	rebuilt tree with sibling references
+fancm	dna_repair_hr	sf2hel	family present	family present (unstable target)	21991	94.1%	rebuilt tree with sibling references; 100 NNI replicates
+lig4	dna_repair_nhej	ligase	family present	family present (target > 90% of leaves)	21547	92.2%	rebuilt tree with sibling references
+chek1	dna_damage_sensing_checkpoint	chek	family present	family present (unstable target)	19689	84.2%	rebuilt tree with sibling references; 100 NNI replicates
+chek2	dna_damage_sensing_checkpoint	chek	family present	family present (no target)	23065	98.7%	rebuilt tree with sibling references; 100 NNI replicates
+ddb1	dna_damage_sensing_checkpoint	ddb1	family present	family present (target > 90% of leaves)	13804	59.1%	tree with new UniProt decoys
+csa	dna_repair_ner	csa	family present	family present (unstable target)	20834	89.1%	tree with new UniProt decoys
+alkb	dna_repair_uv_direct	alkb	family present	no clade: references not isolated from the 3 new decoys (smallest side 40 of 59 leaves)	11044	47.2%	tree with new UniProt decoys
+parp	dna_damage_sensing_checkpoint	parp	family present	no clade: references not isolated from the 3 new decoys (smallest side 104 of 118 leaves)	12874	55.1%	tree with new UniProt decoys
+polx	dna_repair_nhej	polx	family present	no clade: references not isolated from the 2 curated decoys	19964	85.4%	tree with 2 curated decoys
+apex2	dna_repair_ber		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	21423	91.6%	no tree
+endo4	dna_repair_ber		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	20206	86.4%	no tree
+tdp1	dna_repair_ber		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	20120	86.1%	no tree
+mpg	dna_repair_ber		family present	HMM hit only; no curated decoy; new UniProt decoy search gave fewer than 2 alignable non-step decoys	18	0.1%	no tree
+uvde	dna_repair_uv_direct		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	14314	61.2%	no tree
+rev7	dna_repair_tls		family present	HMM hit only; 1 of 1 curated decoys alignable (need 2); new UniProt decoy search gave fewer than 2 alignable non-step decoys	22695	97.1%	no tree
+rad18	dna_repair_tls		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	15022	64.3%	no tree
+rev3	dna_repair_tls		family present	HMM hit only; 1 of 3 curated decoys alignable (need 2); new UniProt decoy search gave fewer than 2 alignable non-step decoys	21130	90.4%	no tree
+rad1	dna_damage_sensing_checkpoint		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	22644	96.9%	no tree
+rad17	dna_damage_sensing_checkpoint		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	21932	93.8%	no tree
+rpa1	dna_damage_sensing_checkpoint		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	19525	83.5%	no tree
+topbp1	dna_damage_sensing_checkpoint		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	20853	89.2%	no tree
+rfx	dna_damage_sensing_checkpoint		family present	HMM hit only; no curated decoy; new UniProt decoy search gave fewer than 2 alignable non-step decoys	19875	85.0%	no tree
+timeless	dna_damage_sensing_checkpoint		family present	HMM hit only; no curated decoy; new UniProt decoy search gave fewer than 2 alignable non-step decoys	22211	95.0%	no tree
+tipin	dna_damage_sensing_checkpoint		family present	HMM hit only; no curated decoy; new UniProt decoy search gave fewer than 2 alignable non-step decoys	21743	93.0%	no tree
+xpc	dna_repair_ner		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	22893	97.9%	no tree
+rad23	dna_repair_ner		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	21850	93.5%	no tree
+xpa	dna_repair_ner		family present	HMM hit only; no curated decoy; new UniProt decoy search gave fewer than 2 alignable non-step decoys	22112	94.6%	no tree
+rad7_ggr	dna_repair_ner		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	16915	72.4%	no tree
+mre11	dna_repair_hr		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	21618	92.5%	no tree
+rad50	dna_repair_hr		family present	no usable decoys under the accepted rule (>=10 bits, >=0.5 HMM coverage, min 2)	21577	92.3%	no tree

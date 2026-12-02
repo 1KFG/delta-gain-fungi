@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "mco_abr1": 3,
+  "laccase_abr2": 31,
+  "ferroxidase_fet3": 132,
+  "laccase_diphenol": 1
+ },
+ "allocation": {
+  "laccase_diphenol": 1,
+  "mco_abr1": 3,
+  "laccase_abr2": 31,
+  "ferroxidase_fet3": 132
+ },
+ "max_reps": 300,
+ "selected_ferroxidase_fet3": 132,
+ "selected_laccase_abr2": 31,
+ "selected_laccase_diphenol": 1,
+ "selected_mco_abr1": 3,
+ "representatives_total": 167,
+ "representatives_selected": 167,
+ "clusters": 167,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -157,6 +157,29 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link active" href="../pathway_carotenoid/index.html" aria-current="page"> 
 <span class="menu-text">Carotenoid genes</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="../bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../pathway_melanin/index.html"> 
 <span class="menu-text">Melanin genes</span></a>
@@ -234,7 +257,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 26, 2026</p>
+      <p class="date-modified">December 1, 2026</p>
     </div>
   </div>
     
@@ -261,6 +284,7 @@ What this is, and where it stops being reliable
 <li>Nothing was tested at the bench. No BFD gene is shown to make a carotenoid.</li>
 <li>A “candidate row” is one protein scored against one step HMM. One protein can give rows for more than one step. The number of distinct proteins was not counted.</li>
 <li>Seven of the 14 step HMMs rest on one reference sequence. Their cutoffs are floors set by decoys, not by held-out references.</li>
+<li><strong>Re-check of 2026-11-28 and re-run of 2026-11-30 (MEASURED, PROVISIONAL; the text of sections 1, 6f, 6g, 6h and 9 follows the re-run; Figures 9, 10, 11, 13b and 15 were redrawn from the five-step v2 run on 2026-11-30, and Figures 7, 8 and 14 were not).</strong> The first step-5 domains were cut from <code>seqdb/proteins</code>, but the searches read the <code>genome_annotation</code> protein files. We cut the domains again from the search files, re-searched the 58 genomes whose file changed after the search began, and placed again on the existing trees. For <code>ggpp_synthase</code>, 61 of 52,479 domains (0.12%) had another sequence, and the genomes with a protein in the target went from 21,933 to 21,958 of 23,376. This is a net change: 31 genome ids are new and 6 ids are missing from the new file (MEASURED, <code>ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv</code> against <code>wt_realdata</code> <code>ggpp_synthase/assigned.PROVISIONAL.tsv</code>). The 6 missing ids (F3547434, F6D07108, F8B45790, FE41F6C9, FE750E90, FF465DA3) are the 6 locustags that are in <code>results/search/carotenoid_full</code> and not in <code>results/search/ggpp_floor150_v2</code>; 6 other locustags are the other way round. Whether each pair is one renamed genome was not tested (UNVERIFIED). The 6 new ids are not in <code>species.parquet</code>, so they have no class. The epa-ng setting (<code>--filter-acc-lwr 0.999 --filter-max 10000</code>) alone added 10 genomes and lost none (21,933 to 21,943, old domains). The re-cut domains then added 21 genome ids and removed 6 (21,943 to 21,958). Net change since the first run: +25 genomes, from 31 added ids and 6 missing ids. We also rebuilt the <code>ggpp_synthase</code> tree with the correct leaves (50 NNI replicates, old tree kept). On the rebuilt tree the target grows from 190 to 339 leaves, 32 of 75 anchor leaves change clade, and the target clade of the best tree appears in 0 of 50 bootstrap trees (median Jaccard 0.47). We then tested a larger tree (725 leaves, identity 0.6, 100 NNI replicates) and ran 100 replicates on the old tree (old tree: 375 leaves, target 190). The exact leaf set of the target clade of the best tree appears in 0 of 100 trees for the old tree, 0 of 50 for the rebuilt tree and 0 of 100 for the larger tree (median Jaccard 0.70, 0.47 and 0.60). A target region exists in 100 of 100 bootstrap trees for the old tree (target 50.7% of the leaves) and 100 of 100 for the larger tree (owner ruling, 2026-11-29; not recomputed here). On the rebuilt tree the target holds 90.4% of the leaves and the median Jaccard is 0.47 (flag). Pruning the 80 leaves that switch most often does not change the exact-leaf-set result. The stability rule (owner ruling, 2026-11-29, final): label a step “target” only if (a) the target holds at most 90% of the tree’s leaves, (b) a target region exists in at least 80% of the bootstrap trees (not the exact leaf set), and (c) at least 50% of the step’s proteins in the target are not in the target of another step. A median Jaccard of the leaf set below 0.5 is a separate flag and does not remove the label “target”. The carotenoid steps stay “target” under this rule. Owner exceptions: <code>phytoene_synthase_v2</code> keeps “target” although (b) is 74 of 100; the <code>phytoene_synthase</code> and <code>lycopene_cyclase</code> pair and <code>cars</code> and <code>tsp3</code> keep “target” regardless of (c). <strong>Owner decision, 2026-11-29: <code>ggpp_synthase</code> is “target” again on the old tree</strong> (target 50.7% of the leaves; target region in 100 of 100 bootstrap trees; median Jaccard 0.70), and it returns to the gain and loss analysis (sections 6g and 6h). The rebuilt 50-replicate tree fails (a) (90.4%) and carries the Jaccard flag (0.47). The <code>omt_v2</code> trees are not covered here (melanin report). The heatmaps (section 6d) use the placement of 2026-11-23 (21,933 genomes) and were not redrawn. The gain and loss analysis (sections 6g and 6h) was re-run with the current placement files (<code>ggpp_synthase</code>: old-tree re-placement, 21,958 genomes; the four other steps: epa-ng 0.999/10000) in <code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/</code>. Figures 9, 10, 11, 13b and 15 were redrawn from the five-step v2 run (<code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/</code> and its <code>_null</code> folder). Figure 13 is the file <code>fig13b_null_co_events_prevalence_matched</code>. The as-specified null (<code>fig13_null_co_events</code>) was not re-run and shows the run of 2026-11-23. Figures 7, 8 and 14 were not redrawn. In the clade-by-step heatmaps (<code>reports/pigment_heatmap</code>), a dagger marks a blue step whose target holds at least 95% of the step’s placed candidate proteins (owner rule, 2026-11-30; counted on the tree call): <code>phytoene_synthase</code> (10,815 of 10,863), <code>lycopene_cyclase</code> (9,492 of 9,530), <code>phytoene_desaturase</code> (9,760 of 9,760) and <code>cart</code> (5,303 of 5,303). <code>ggpp_synthase</code> has no dagger (67.0% of its placed candidates, old tree), and the single-reference steps keep their own double dagger. Details: <code>docs/superpowers/notes/2026-11-28-pigment-research-rebuild-epa999.md</code>. The earlier placements of the other steps used the epa-ng default of 7 placements; the new epa-ng setting changed 7 of 42 earlier trees across the pigment reports and lost no genome in any of them (MEASURED, <code>docs/superpowers/notes/2026-11-28-epa999-summary-all.tsv</code>). The 6 genome ids missing from the new <code>ggpp_synthase</code> file come from the re-cut domains, not from the epa-ng setting. Of the carotenoid trees, only <code>ggpp_synthase</code> (21,933 to 21,943 genomes with the old domains) and <code>acaa</code> (one query moved from unassigned to decoy; 284 genomes before and after) changed from the epa-ng setting.</li>
 <li><strong>Owner decisions of 2026-11-23, all PROVISIONAL</strong> (the owner wrote “yes follow your recommendations”; the list is in <code>docs/superpowers/notes/2026-11-22-owner-decisions.md</code>, section 2026-11-23). (1) The one-reference target rule is accepted as provisional (section 6f-2). (2) <code>crtr</code> is shown as “family present” and is dropped from the step list. (3) <code>carx</code> stays as a search-hit step and is flagged as not placeable. (4) <code>cars</code> and <code>tsp3</code> stay as two steps, and they are one protein set. (5) <code>tdh</code> uses the identity-0.8 run, with its caveat. (6) The floors of the single-reference steps are provisional and not validated.</li>
 </ul>
 </div>
@@ -276,7 +300,7 @@ What this is, and where it stops being reliable
 <li><strong>The candidates of <code>phytoene_synthase</code> are not squalene synthase.</strong> All 191 representatives score higher against the 5 synthase references than against a panel of 15 reviewed fungal squalene synthases (smallest margin 37.8 bits, median 128.1 bits).</li>
 <li><strong>The <code>ggpp_synthase</code> cutoff under-calls known GGPP synthases.</strong> 13 of the 39 reviewed fungal entries named geranylgeranyl pyrophosphate synthase score below it (26 of 39 found, 67%), including budding-yeast BTS1 (section 6e). The heatmaps now use placement of hits of 150 bits or more in the GGPP synthase clade instead (section 6f).</li>
 <li><strong>Single-reference steps: a new target rule gives a placement for five of them, and the assigned genomes are 92.8 to 96.6% Mucoromycetes.</strong> With one reference, the default target (smallest clade with the reference) is the reference leaf alone. The new rule takes the largest clade with the reference and no decoy, outgroup or named leaf (PROPOSED). It assigns 218 to 882 proteins per step in 263 to 292 genomes (section 6f-2). <code>carx</code> and <code>crtr</code> were not placed (section 6f-2).</li>
-<li><strong>A fifth step, <code>ggpp_synthase</code>, shares no gains or losses with the other steps beyond chance.</strong> It is present in 1,540 of 1,609 tips with data (96%), with 0 gains and 60 losses. Its co-loss with the three core steps (3 to 4 branches, all tip edges) has p 0.44 to 0.68 against a prevalence-matched null. The core result is unchanged: 62 to 69 shared losses against a null mean of 8 to 10 (section 6h).</li>
+<li><strong>A fifth step, <code>ggpp_synthase</code>, shares no gains or losses with the other steps beyond chance.</strong> It is present in 1,542 of 1,609 tips with data (96%), with 0 gains and 58 losses. Its co-loss with the three core steps (3 to 4 branches, all tip edges) has p 0.41 to 0.70 against a prevalence-matched null. The core result is unchanged: 62 to 69 shared losses against a null mean of 8 to 10 (section 6h).</li>
 <li><strong>Three of the 14 steps have no placement:</strong> <code>carx</code>, <code>crtr</code> and <code>ylo1</code>. The copy-number and phylum summaries (steps 6 to 8) wait for the placements to be reviewed.</li>
 </ul>
 </section>
@@ -768,6 +792,13 @@ What this is, and where it stops being reliable
 </figure>
 </div>
 <p><em>Orders of Pezizomycotina with at least 40 genomes (13,113 genomes in 26 groups). The panels and the placed columns are the same as in Figure 7. <strong>The figure shows that the core steps are not spread evenly within the subphylum; it does not show gains or losses, because it has no tree.</strong> The five single-reference columns (<code>cars</code>, <code>tsp3</code>, <code>acaa</code>, <code>tsp2</code>, <code>tdh</code>) are blank or “&lt;0.5” in every order; the “&lt;0.5” is one genome in Eurotiales (2,480 genomes). <a href="figures/out/fig8_presence_by_order_pezizomycotina.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig_clade_step_heatmap_class.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 16. Clade-by-step heatmap: percent of searched genomes with a call for each of 13 carotenoid steps, by class, in taxonomy order.</figcaption>
+</figure>
+</div>
+<p><em>Percent of searched genomes with a call, for each carotenoid step, by class. Denominators: 23,376 searched genomes; 27 classes with at least 25 searched genomes are shown (22,976 genomes); 43 smaller groups with 400 genomes are not shown, and 177 of those have no class label. 987 genomes in the taxonomy table were not searched and are in no denominator. Rows follow phylum, subphylum and genome count. The column groups (precursor, core C40 route, neurosporaxanthin and so on) follow the module draft <code>pathway_modules.DRAFT.tsv</code>, which is a DRAFT. <code>carx</code> is not drawn. <strong>Blue</strong> is a placed call: at least one protein in the target clade of the step’s tree; the dot is the median copy number among genomes with the step. <strong>A dagger (†)</strong> marks a blue step whose target holds at least 95% of its placed candidate proteins: <code>phytoene_synthase</code> (10,815 of 10,863; 99.6%), <code>lycopene_cyclase</code> (9,492 of 9,530; 99.6%), <code>phytoene_desaturase</code> (9,760 of 9,760) and <code>cart</code> (5,303 of 5,303); the call is close to an HMM hit. <code>ggpp_synthase</code> (67.0%) has no dagger. <strong>A double dagger (‡)</strong> marks the five single-reference steps (<code>cars</code>, <code>acaa</code>, <code>tsp3</code>, <code>tsp2</code>, <code>tdh</code>): the target is a clade bounded by a few labelled leaves, not an ortholog set (section 6f-2); <code>cars</code> and <code>tsp3</code> are one protein set. In Mucoromycetes (273 genomes) the five columns read 99, 99, 99, 93 and 100%. Leaf-set flag: the <code>ggpp_synthase</code> flag (low Jaccard) applies to the rebuilt tree; the column uses the old-tree placement (21,958 genomes). <strong>Grey with hatching</strong> (<code>ylo1</code>, <code>crtr</code>, <code>astaxanthin_synthase</code>) is a search hit at the cutoff or floor named in the figure, not a placed call; <code>crtr</code> reads 95 to 100% in most classes (a family hit), and the <code>ylo1</code> percent depends on its cutoff (see the footnote in the figure). The <code>ggpp_synthase</code> column differs from Figure 7, which was not redrawn and uses a file with 21,933 genomes; 6 class cells differ by 2 to 9 genomes (MEASURED, 2026-11-28 check; the other 12 steps match in 324 of 324 cells). <strong>This figure is evidence for which classes carry each placed step or family hit, with the legend marks above. It is not evidence that a genome makes a carotenoid: the steps are not combined here, the targets are bounded by labelled leaves, and a blank cell is “no placed call”.</strong> <a href="figures/out/fig_clade_step_heatmap_class.pdf">PDF</a></em></p>
 <p>What the figures show (MEASURED counts of genomes with a call; descriptive only):</p>
 <ul>
 <li><strong>Classes.</strong> <code>phytoene_synthase</code> / <code>phytoene_desaturase</code> / <code>lycopene_cyclase</code> have calls in 99 / 95 / 96% of Dothideomycetes (2,724 genomes), 43 / 37 / 32% of Eurotiomycetes (3,201), 67 / 66 / 64% of Sordariomycetes (5,981), 100 / 89 / 95% of Mucoromycetes (273), and 99 / 50 / 98% of Ustilaginomycetes (133). They have calls in 2 / 1 / 1% of Agaricomycetes (1,844) and in fewer than 0.5% of Saccharomycetes (2,560), Pichiomycetes (2,929) and Schizosaccharomycetes (67).</li>
@@ -961,7 +992,7 @@ What this is, and where it stops being reliable
 <p><em>First 1,000 genomes of the search (<code>results/audit/ggpp_eval/sweep_current/</code>). Of the 39 named entries, the current HMM scores 26 at or above 369.3 bits, 28 at or above 300 and 38 at or above 200; the wider HMM, leave-one-out, scores 29 at or above 369.3 and 38 at or above 300. One entry, fission-yeast O59703, is the miss in both (22.6 and 43.3 bits).</em></p>
 <ul>
 <li><strong>A lower cutoff recovers the yeasts.</strong> At 150 bits the current HMM gives a call in 94.5% of Saccharomycetes and 85.5% of Pichiomycetes genomes, against 2.7% and 0.0% at 369.3. The calls per genome rise too (genomes with 3 or more calls: 75 to 277), as expected where a family has several members or terpene synthases carry a prenyltransferase domain; what the extra calls are was not tested.</li>
-<li><strong>Specificity at 150 bits is not safe by score alone (corrected, see the placement test below).</strong> I first wrote that the current HMM looked safe to about 150 bits because the 4 decoys score at most 37.1 and only 71 hits lie between 100 and 150 bits in 1,000 genomes. The placement of all 52,479 candidates at 150 bits shows otherwise: 15,444 (29%) fall in the farnesyl synthase clade, with a median score of 243 bits.</li>
+<li><strong>Specificity at 150 bits is not safe by score alone (corrected, see the placement test below).</strong> I first wrote that the current HMM looked safe to about 150 bits because the 4 decoys score at most 37.1 and only 71 hits lie between 100 and 150 bits in 1,000 genomes. The placement of all 52,479 candidates at 150 bits shows otherwise: 15,430 (29%) fall in the farnesyl synthase clade, with a median score of 243 bits.</li>
 <li><strong>The wider HMM brings the farnesyl pyrophosphate synthases closer.</strong> The three farnesyl pyrophosphate synthases rise from at most 37.1 to between 117.5 and 126.6 bits under the wider HMM (the hexaprenyl one to 50.1), and below about 130 bits it floods: the number of hits between 100 and 120 bits is 725, and the genomes with exactly 2 calls rise from 175 (at 150 bits) to 442 (at 100). Its lowest leave-one-out score (excluding O59703) is 314.8, and it improves Pichiomycetes only slightly (13% at 314.8). It also scores fission-yeast O59703 (a GGPP synthase in UniProt) below that species’ own farnesyl pyrophosphate synthase decoy, so O59703 should not be trusted as a positive.</li>
 <li><strong>An E-value cutoff gives no advantage.</strong> In the 1,000-genome search the median i-Evalue is 4.7e-50 for hits of 150 to 200 bits, 1.2e-64 at 200 to 250 and 2e-124 at 369 to 450. The E-value depends on the size of the searched set (the full BFD is about 23 times larger), so a bit-score cutoff is the portable one; “i-Evalue at most 1e-49” in this 1,000-genome search is about 150 bits.</li>
 <li><strong>Reading trap: “share of genomes with a call” assumes GGPP synthase is near-universal.</strong> That assumption is UNVERIFIED (budding-yeast BTS1 is not essential, for example). It is a sensitivity check, not a count of real genes.</li>
@@ -973,7 +1004,7 @@ What this is, and where it stops being reliable
 <figcaption>Figure 15. Share of genomes with a GGPP synthase call: hits at the rule cutoff, hits at 150 bits, and proteins placed in the GGPP synthase clade.</figcaption>
 </figure>
 </div>
-<p><em>Classes with at least 150 genomes, all 23,376 searched genomes. <strong>The figure shows that placing the 150-bit candidates in the GGPP synthase clade keeps almost every genome that has a 150-bit hit (21,933 of 22,102), and that both recover the yeasts that the rule cutoff misses; it does not show that every placed protein is a GGPP synthase, because the target clade is defined by only two references and the tree is a single run.</strong> <a href="figures/out/fig15_ggpp_placed_vs_hits.pdf">PDF</a></em></p>
+<p><em>Classes with at least 150 genomes, all 23,376 searched genomes: 22,102 (94.5%) have a hit of 150 bits or more and 21,958 (93.9%) have a protein placed in the clade. The placement file is the old-tree re-placement of 2026-11-28 (<code>results/step5/pigment_v2/ggpp_synthase/oldtree/</code>); the rule-cutoff bars (369.3 bits) are recounted from the 150-bit search and equal the earlier figure for every class. The class <code>(no label)</code> has 183 genomes, 6 of them the new locustags of the 6 genome ids missing from the new file. <strong>The figure shows that placing the 150-bit candidates in the GGPP synthase clade keeps almost every genome that has a 150-bit hit (21,958 of 22,102, 99.3%; every placed genome has a 150-bit hit), and that both recover the yeasts that the rule cutoff misses; it does not show that every placed protein is a GGPP synthase, because the target clade is defined by only two references and the tree is a single run.</strong> <a href="figures/out/fig15_ggpp_placed_vs_hits.pdf">PDF</a></em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -994,10 +1025,10 @@ What this is, and where it stops being reliable
 <td>All</td>
 <td style="text-align: right;">15,919 (68.1%)</td>
 <td style="text-align: right;">22,102 (94.5%)</td>
-<td style="text-align: right;">21,933 (93.8%)</td>
+<td style="text-align: right;">21,958 (93.9%)</td>
 </tr>
 <tr class="even">
-<td>Saccharomycetes (2,560)</td>
+<td>Saccharomycetes (2,557)</td>
 <td style="text-align: right;">3.4%</td>
 <td style="text-align: right;">96.7%</td>
 <td style="text-align: right;">93.8%</td>
@@ -1006,7 +1037,7 @@ What this is, and where it stops being reliable
 <td>Pichiomycetes (2,929)</td>
 <td style="text-align: right;">0.4%</td>
 <td style="text-align: right;">82.5%</td>
-<td style="text-align: right;">82.4%</td>
+<td style="text-align: right;">82.5%</td>
 </tr>
 <tr class="even">
 <td>Ustilaginomycetes (133)</td>
@@ -1018,7 +1049,7 @@ What this is, and where it stops being reliable
 <td>Agaricomycetes (1,844)</td>
 <td style="text-align: right;">67.1%</td>
 <td style="text-align: right;">91.3%</td>
-<td style="text-align: right;">91.1%</td>
+<td style="text-align: right;">91.3%</td>
 </tr>
 </tbody>
 </table>
@@ -1040,47 +1071,47 @@ What this is, and where it stops being reliable
 <tbody>
 <tr class="odd">
 <td>150 to 200</td>
-<td style="text-align: right;">1,979</td>
-<td style="text-align: right;">2,558</td>
-<td style="text-align: right;">907</td>
+<td style="text-align: right;">1,982</td>
+<td style="text-align: right;">2,556</td>
+<td style="text-align: right;">906</td>
 </tr>
 <tr class="even">
 <td>200 to 250</td>
-<td style="text-align: right;">1,577</td>
-<td style="text-align: right;">7,234</td>
-<td style="text-align: right;">1,419</td>
+<td style="text-align: right;">1,581</td>
+<td style="text-align: right;">7,236</td>
+<td style="text-align: right;">1,413</td>
 </tr>
 <tr class="odd">
 <td>250 to 300</td>
-<td style="text-align: right;">2,746</td>
+<td style="text-align: right;">2,748</td>
 <td style="text-align: right;">5,617</td>
-<td style="text-align: right;">3,413</td>
+<td style="text-align: right;">3,411</td>
 </tr>
 <tr class="even">
 <td>300 to 369.3</td>
-<td style="text-align: right;">2,060</td>
+<td style="text-align: right;">2,065</td>
 <td style="text-align: right;">17</td>
-<td style="text-align: right;">28</td>
+<td style="text-align: right;">23</td>
 </tr>
 <tr class="odd">
 <td>369.3 to 450</td>
-<td style="text-align: right;">7,966</td>
-<td style="text-align: right;">5</td>
+<td style="text-align: right;">7,971</td>
 <td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
 <td>450 or more</td>
-<td style="text-align: right;">14,915</td>
-<td style="text-align: right;">13</td>
-<td style="text-align: right;">22</td>
+<td style="text-align: right;">14,949</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
 </tr>
 </tbody>
 </table>
 <p><em>Source: <code>results/audit/ggpp_eval/placed_vs_hits/</code> (<code>bin/placed_vs_hits_by_class.py</code>). “Farnesyl side” means placed with the 10 farnesyl synthase decoys.</em></p>
 <ul>
-<li><strong>Score alone separates only at 300 bits and above.</strong> From 300 bits up, 98 to 100% of candidates are in the target clade. Between 150 and 300 bits only 15 to 36% are (6,302 of 28,094 in the band); the rest are on the farnesyl side (15,409) or unassigned (5,739). A lower cutoff without placement would call the farnesyl-side proteins too.</li>
-<li><strong>Placement removes few genomes.</strong> 169 genomes have a 150-bit hit and no protein in the clade (74 Saccharomycetes, 40 Sordariomycetes, 11 Lecanoromycetes, 9 Mucoromycetes). Most genomes with a farnesyl-side hit also have a target protein (6,679 of 6,818).</li>
-<li><strong>What the farnesyl-side proteins are is not known.</strong> 14,659 of the 15,444 (95%) come from Sordariomycetes, Eurotiomycetes and Dothideomycetes. The tree places them with the farnesyl synthase decoys; they may be farnesyl-type enzymes more diverged than the decoys, or another prenyl diphosphate synthase.</li>
+<li><strong>Score alone separates only at 300 bits and above.</strong> From 300 bits up, 98 to 100% of candidates are in the target clade. Between 150 and 300 bits only 15 to 36% are (6,311 of 27,450 in the band); the rest are on the farnesyl side (15,409) or unassigned (5,730). The old total “28,094” was wrong: the three bands of the old table add to 27,450 (6,302 + 15,409 + 5,739). A lower cutoff without placement would call the farnesyl-side proteins too.</li>
+<li><strong>Placement removes few genomes.</strong> 144 genomes have a 150-bit hit and no protein in the clade (74 Saccharomycetes, 38 Sordariomycetes, 11 Lecanoromycetes, 8 Dipodascomycetes, 5 Eurotiomycetes, 8 in other classes). Most genomes with a farnesyl-side hit also have a target protein (6,678 of 6,807).</li>
+<li><strong>What the farnesyl-side proteins are is not known.</strong> 14,657 of the 15,430 (95%) come from Sordariomycetes, Eurotiomycetes and Dothideomycetes. The tree places them with the farnesyl synthase decoys; they may be farnesyl-type enzymes more diverged than the decoys, or another prenyl diphosphate synthase.</li>
 <li><strong>Genomes still without a call at 150 bits:</strong> 1,274, mostly Pichiomycetes (513), Agaricomycetes (161), unlabelled (139), Saccharomycetes (85), Schizosaccharomycetes (67, where the GGPP synthase scores 22.6 bits), Sordariomycetes (57), Wallemiomycetes (50) and Kickxellomycetes (24).</li>
 <li><strong>Recommendation (PROPOSED): call <code>ggpp_synthase</code> by placement in the GGPP synthase clade for hits of 150 bits or more, in place of the 369.3-bit hit.</strong> The owner accepted it on 2026-11-23: the heatmaps (section 6d) and the gain/loss analysis (sections 6g and 6h) use it, and the step table in section 2 still shows the rule cutoff. The target clade excludes 5 named pathway-dedicated GGPP synthases, so the call is conservative for those.</li>
 </ul>
@@ -1312,7 +1343,7 @@ What this is, and where it stops being reliable
 </section>
 <section id="g.-are-the-steps-gained-and-lost-together-a-first-pass-on-the-genus-tree" class="level3">
 <h3 class="anchored" data-anchor-id="g.-are-the-steps-gained-and-lost-together-a-first-pass-on-the-genus-tree">6g. Are the steps gained and lost together? A first pass on the genus tree</h3>
-<p>One genome per genus. The 30 Microsporidia tips are dropped (owner decision, 2026-11-23: all 30 are absent for all four steps, and their long branches make the root of the tree unreliable), which leaves 1,613 tips of the phyling genus tree, 1,609 with data (4 have no searched genome and are NA). Each of the five placed steps is a present or absent call per genus representative: the four carotenoid steps and <code>ggpp_synthase</code>, called by placement of hits of 150 bits or more in the GGPP synthase clade (section 6f). Ancestral states were reconstructed per step with a Mk model (castor), and a branch counts as a gain or loss only when both ends have probability 0.8 or more. Each step is reported under its better model by AIC (ARD for four steps, ER for <code>ggpp_synthase</code>). <code>ylo1</code> and the family-level steps are left out, because their calls are not placed (section 6e). The five-step record is <code>results/gainloss/carotenoid_noMicro_blasto_5steps/RUN.md</code>; the four-step folder <code>carotenoid_noMicro_blasto/</code> is unchanged. No BUSCO filter is applied (section 6h).</p>
+<p>One genome per genus. The 30 Microsporidia tips are dropped (owner decision, 2026-11-23: all 30 are absent for all four steps, and their long branches make the root of the tree unreliable), which leaves 1,613 tips of the phyling genus tree, 1,609 with data (4 have no searched genome and are NA). Each of the five placed steps is a present or absent call per genus representative: the four carotenoid steps and <code>ggpp_synthase</code>, called by placement of hits of 150 bits or more in the GGPP synthase clade (section 6f). Ancestral states were reconstructed per step with a Mk model (castor), and a branch counts as a gain or loss only when both ends have probability 0.8 or more. Each step is reported under its better model by AIC (ARD for four steps, ER for <code>ggpp_synthase</code>). <code>ylo1</code> and the family-level steps are left out, because their calls are not placed (section 6e). The five-step record is <code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/RUN.md</code> (the run of 2026-11-23, <code>carotenoid_noMicro_blasto_5steps/</code>, is unchanged); the four-step folder <code>carotenoid_noMicro_blasto/</code> is unchanged. No BUSCO filter is applied (section 6h).</p>
 <p><strong>Tree and root (PROPOSED, with the owner’s choice of root).</strong> The FastTree concatenation tree (branch lengths in substitutions per site) is used, rooted on Blastocladiomycota (6 tips: <em>Sorochytrium</em>, <em>Catenaria</em>, <em>Allomyces</em>, <em>Blastocladiella</em>, <em>Coelomomyces</em>, <em>Paraphysoderma</em>; they form one clade with nothing else inside). The Opisthosporidia split used in the earlier run held 30 Microsporidia, 2 Aphelidiomycota and 1 Rozellomycota (<em>Paramicrosporidium</em>); there is no <em>Rozella</em> or <em>Sanchytrium</em> tip, so after dropping Microsporidia it holds 3 tips and no longer supports a root. A second root on Chytridiomycota (36 tips) gives identical gains, losses and co-event counts. The ASTRAL consensus tree is rooted but has coalescent-unit branch lengths and lower support (70.9% of nodes at 0.8 or more, against 93.9%); the two trees differ by an unrooted Robinson-Foulds distance of 1,008 of 3,280, and the Mk likelihood is higher on FastTree for all four carotenoid steps (the ASTRAL comparison was not repeated with <code>ggpp_synthase</code>).</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1320,14 +1351,14 @@ What this is, and where it stops being reliable
 <figcaption>Figure 9. Presence of five steps on the genus tree.</figcaption>
 </figure>
 </div>
-<p><em>Rings from inside: <code>phytoene_synthase</code>, <code>phytoene_desaturase</code>, <code>lycopene_cyclase</code>, <code>cart</code>, <code>ggpp_synthase</code> (placed, hits of 150 bits or more); blue is present, grey absent, orange no data. Microsporidia are excluded and the tree is rooted on Blastocladiomycota. Clades are labelled by the largest clade of at least 90% purity for each class or phylum. <strong>The figure shows that presence is clustered by clade, that the first three rings agree closely, and that the fifth ring is nearly all present with absent tips mostly single or in Pichiomycetes and Agaricomycetes; it does not show where the steps were gained or lost, because branch lengths are not drawn and one genome stands for each genus.</strong> <a href="figures/out/fig9_tree_presence.pdf">PDF</a></em></p>
+<p><em>Rings from inside: <code>phytoene_synthase</code>, <code>phytoene_desaturase</code>, <code>lycopene_cyclase</code>, <code>cart</code>, <code>ggpp_synthase</code> (placed, hits of 150 bits or more); blue is present, grey absent, orange no data (4 of the 1,613 tips). Microsporidia (30 tips) are excluded and the tree is rooted on Blastocladiomycota. Present / absent tips of the 1,609 tips with data: 737 / 872, 687 / 922, 683 / 926, 217 / 1,392 and 1,542 / 67. Clades are labelled by the largest clade of at least 90% purity for each class or phylum. <strong>The figure shows that presence is clustered by clade; that the first three rings agree at most tips (all three equal at 1,470 of 1,609 tips; pairs equal at 1,519, 1,541 and 1,489 of 1,609); and that the fifth ring is present in 1,542 of 1,609 tips (96%), with 67 absent tips, of which 22 are in Agaricomycetes (of 318) and 16 in Pichiomycetes (of 66); it does not show where the steps were gained or lost, because branch lengths are not drawn and one genome stands for each genus.</strong> <a href="figures/out/fig9_tree_presence.pdf">PDF</a></em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/out/fig10_gain_loss_counts.png" class="img-fluid figure-img"></p>
 <figcaption>Figure 10. Gains, losses and uncertain branches per step.</figcaption>
 </figure>
 </div>
-<p><em>Counts of branches under the all-rates-different model (ARD) and the equal-rates model (ER); “[lower AIC]” marks the better model of each step (ARD for the four carotenoid steps, ER for <code>ggpp_synthase</code> by 0.4 AIC units). Diamonds are gains in one parsimony reconstruction under two tie rules. <strong>The figure shows that the gain count depends on the method (for <code>phytoene_synthase</code>, 13 under ARD against a parsimony range several times higher), while the loss count is stable under ARD; it does not give one true number of gains. For <code>ggpp_synthase</code> the figure shows 0 gains and 60 losses under both models, which is what a step present in 96% of tips gives.</strong> <a href="figures/out/fig10_gain_loss_counts.pdf">PDF</a></em></p>
+<p><em>Counts of branches under the all-rates-different model (ARD) and the equal-rates model (ER); “[lower AIC]” marks the better model of each step (ARD for the four carotenoid steps, ER for <code>ggpp_synthase</code> by 0.5 AIC units; the four carotenoid steps differ by 53 to 154 AIC units). Diamonds are gains in one parsimony reconstruction under two tie rules. <strong>The figure shows that the counts depend on the method. For <code>phytoene_synthase</code> the gains are 13 under ARD, 32 under ER and 42 to 52 in the parsimony reconstructions, and the losses are 85 under ARD and 47 under ER (ARD against ER for the other three steps: losses 117 / 63, 103 / 57 and 39 / 22). It does not give one true number of gains or losses. For <code>ggpp_synthase</code> the figure shows 0 gains and 58 losses under both models (parsimony: 0 to 1 gain), with 1,542 of 1,609 tips present; a step present in 96% of tips leaves little room for gains.</strong> <a href="figures/out/fig10_gain_loss_counts.pdf">PDF</a></em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 11%">
@@ -1388,21 +1419,21 @@ What this is, and where it stops being reliable
 </tr>
 <tr class="odd">
 <td><code>ggpp_synthase</code> (ER)</td>
-<td style="text-align: right;">1,540 / 69</td>
+<td style="text-align: right;">1,542 / 67</td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">60</td>
+<td style="text-align: right;">58</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0 / 0</td>
-<td style="text-align: right;">57 / 3</td>
+<td style="text-align: right;">55 / 3</td>
 </tr>
 </tbody>
 </table>
-<p><em>Better model by AIC per step (ARD for four steps, ER for <code>ggpp_synthase</code>), 0.8 rule, Blastocladiomycota root, 1,609 tips with data (<code>results/gainloss/carotenoid_noMicro_blasto_5steps/gainloss_counts.tsv</code>). ARD is better than ER for the four carotenoid steps by 53 to 154 AIC units. For <code>ggpp_synthase</code>, ER is better by 0.4 AIC units, so the two models are not distinguished, and both give 0 gains and 60 losses. The ARD gain rate of <code>ggpp_synthase</code> is 0 (at the boundary), and the loss rate is 0.164 under ARD and 0.167 under ER. The four carotenoid rows equal the four-step run.</em></p>
-<p><strong><code>ggpp_synthase</code> is present in 1,540 of 1,609 tips (96%), so it carries little information on gains.</strong> Of 1,608 internal nodes, 1,599 are called present, 9 absent and 0 uncertain, and the root is called present (probability 0.9998). The 60 loss branches are 57 tip edges and 3 internal edges. The 3 internal edges are clades with every tip absent: 7 Pichiomycetes, 2 Pichiomycetes and 3 Agaricomycetes (<code>ggpp_synthase_absent_blocks.tsv</code>). Parsimony gives 60 changes and 0 or 1 gain. <strong>An absent call is not a loss.</strong> A missing placed hit can be a loss, a cutoff problem or a divergent protein (the fission-yeast GGPP synthase scores 22.6 bits on the HMM, section 6e).</p>
+<p><em>Better model by AIC per step (ARD for four steps, ER for <code>ggpp_synthase</code>), 0.8 rule, Blastocladiomycota root, 1,609 tips with data (<code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/gainloss_counts.tsv</code>). ARD is better than ER for the four carotenoid steps by 53 to 154 AIC units. For <code>ggpp_synthase</code>, ER is better by 0.5 AIC units, so the two models are not distinguished, and both give 0 gains and 58 losses. The ARD gain rate of <code>ggpp_synthase</code> is 0 (4e-8, at the boundary), and the loss rate is 0.158 under ARD and 0.158 under ER. The four carotenoid rows equal the four-step run and the earlier five-step run in every integer column.</em></p>
+<p><strong><code>ggpp_synthase</code> is present in 1,542 of 1,609 tips (96%), so it carries little information on gains.</strong> Of 1,608 internal nodes, 1,599 are called present, 9 absent and 0 uncertain, and the root is called present (probability 0.9998). The 58 loss branches are 55 tip edges and 3 internal edges. The 3 internal edges are clades with every tip absent: 7 Pichiomycetes, 2 Pichiomycetes and 3 Agaricomycetes (<code>ggpp_synthase_absent_blocks.tsv</code>). Parsimony gives 58 changes and 0 or 1 gain. <strong>An absent call is not a loss.</strong> A missing placed hit can be a loss, a cutoff problem or a divergent protein (the fission-yeast GGPP synthase scores 22.6 bits on the HMM, section 6e).</p>
 <ul>
-<li><strong>Absent tips by class (genus tips, <code>ggpp_synthase_absent_by_class.tsv</code>):</strong> 69 of 1,609. Agaricomycetes 23 of 318, Pichiomycetes 16 of 66 (24%), Lecanoromycetes 4 of 164, Chytridiomycetes 3 of 35. 57 of the 69 are single tips surrounded by present tips.</li>
-<li><strong>Absent genomes by class (all 23,376 searched genomes, <code>ggpp_synthase_absent_by_class_all_genomes.tsv</code>):</strong> 1,443 genomes have no placed protein. Pichiomycetes 516 of 2,929 (17.6%), Agaricomycetes 165 of 1,844 (8.9%), Saccharomycetes 159 of 2,560 (6.2%), no class label 140 of 177 (79%). <strong>Two whole lineages are absent: Schizosaccharomycetes 67 of 67 and Wallemiomycetes 50 of 51 genomes.</strong> These may be a cutoff or divergence effect and not a loss (UNVERIFIED; the same cause as for fission yeast was not tested).</li>
-<li><strong>Reading trap: 1,443 here and 1,274 in section 6f are both correct.</strong> 1,274 genomes have no hit at 150 bits. 169 more have a candidate but no protein placed in the GGPP synthase clade. 1,274 + 169 = 1,443.</li>
+<li><strong>Absent tips by class (genus tips, <code>ggpp_synthase_absent_by_class.tsv</code>):</strong> 67 of 1,609. Agaricomycetes 22 of 318, Pichiomycetes 16 of 66 (24%), Lecanoromycetes 4 of 164, Chytridiomycetes 3 of 35. 55 of the 67 are single tips surrounded by present tips.</li>
+<li><strong>Absent genomes by class (all 23,376 searched genomes, <code>ggpp_synthase_absent_by_class_all_genomes.tsv</code>):</strong> 1,418 genomes have no placed protein. Pichiomycetes 513 of 2,929 (17.5%), Agaricomycetes 161 of 1,844 (8.7%), Saccharomycetes 159 of 2,557 (6.2%), no class label 140 of 183 (77%; 6 of the 183 are the new locustags of the 6 swapped genomes, see the top callout). <strong>Two whole lineages are absent: Schizosaccharomycetes 67 of 67 and Wallemiomycetes 50 of 51 genomes.</strong> These may be a cutoff or divergence effect and not a loss (UNVERIFIED; the same cause as for fission yeast was not tested).</li>
+<li><strong>Reading trap: 1,418 here and 1,274 in section 6f are both correct.</strong> 1,274 genomes have no hit at 150 bits. 144 more have a candidate but no protein placed in the GGPP synthase clade. 1,274 + 144 = 1,418.</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1410,7 +1441,7 @@ What this is, and where it stops being reliable
 <figcaption>Figure 11. Events on the same branch for each pair of steps.</figcaption>
 </figure>
 </div>
-<p><em>Observed branches with an event in both steps, the count expected if one step’s events were drawn at random among eligible branches, and the BH q value over 40 tests (10 pairs by 4 event types). <strong>The figure shows that gains and losses of the three core steps fall on the same branches far more often than a random draw predicts, and that <code>ggpp_synthase</code> does not (co-loss q 0.28 to 1.0, no co-gain because it has no gain); it does not show that the null is right, because the draw ignores tree structure and the q values of the core pairs sit at the permutation floor (0.0005). Section 6h uses a tree-aware null.</strong> <a href="figures/out/fig11_co_events.pdf">PDF</a></em></p>
+<p><em>Observed branches with an event in both steps, the count expected if one step’s events were drawn at random among eligible branches, and the BH q value over 40 tests (10 pairs by 4 event types). <strong>The figure shows that gains and losses of the three core steps fall on the same branches far more often than a random draw predicts (co-gain 9, 9 and 8 branches against 0.08 to 0.12 expected; co-loss 62, 68 and 69 against 5.0, 4.6 and 6.8; q &lt; 0.001 in all six), and that <code>ggpp_synthase</code> does not (co-loss 4, 3, 3 and 0 branches with synthase, desaturase, cyclase and <code>cart</code>, against 1.5, 2.1, 1.9 and 0.7 expected; q 0.254, 0.785, 0.758 and 1.0; no co-gain because it has no gain); the <code>cart</code> pairs have co-loss 3, 6 and 3 (q 0.785, 0.068, 0.785) and no co-gain; it does not show that the null is right, because the draw ignores tree structure and the q values of the core pairs sit at the permutation floor (0.0005). Section 6h uses a tree-aware null.</strong> <a href="figures/out/fig11_co_events.pdf">PDF</a></em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 27%">
@@ -1458,17 +1489,17 @@ What this is, and where it stops being reliable
 <tr class="odd">
 <td>synthase and <code>ggpp_synthase</code></td>
 <td style="text-align: right;">0 (no gain in <code>ggpp_synthase</code>)</td>
-<td style="text-align: right;">4 (q 0.28)</td>
+<td style="text-align: right;">4 (q 0.25)</td>
 </tr>
 <tr class="even">
 <td>desaturase and <code>ggpp_synthase</code></td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">4 (q 0.46)</td>
+<td style="text-align: right;">3 (q 0.79)</td>
 </tr>
 <tr class="odd">
 <td>cyclase and <code>ggpp_synthase</code></td>
 <td style="text-align: right;">0</td>
-<td style="text-align: right;">3 (q 0.75)</td>
+<td style="text-align: right;">3 (q 0.76)</td>
 </tr>
 <tr class="even">
 <td><code>cart</code> and <code>ggpp_synthase</code></td>
@@ -1477,24 +1508,24 @@ What this is, and where it stops being reliable
 </tr>
 </tbody>
 </table>
-<p>What the counts say (descriptive): of the 13 <code>phytoene_synthase</code> gains, 9 fall on branches that also gain desaturase and 9 on branches that also gain cyclase; of its 85 losses, 62 fall on branches that also lose desaturase and 68 on branches that also lose cyclase. <code>cart</code> shows no co-gain and only weak co-loss with desaturase. The <code>ggpp_synthase</code> co-losses are 3 to 4 branches, all tip edges (single genome tips in Lecanoromycetes, Pezizomycetes, Pneumocystomycetes, Agaricomycetes and Sordariomycetes), which is what missing data in single genomes would give.</p>
+<p>What the counts say (descriptive): of the 13 <code>phytoene_synthase</code> gains, 9 fall on branches that also gain desaturase and 9 on branches that also gain cyclase; of its 85 losses, 62 fall on branches that also lose desaturase and 68 on branches that also lose cyclase. <code>cart</code> shows no co-gain and only weak co-loss with desaturase. The <code>ggpp_synthase</code> co-losses are 3 to 4 branches, all tip edges (single genome tips in Lecanoromycetes, Pezizomycetes, Pneumocystomycetes and Agaricomycetes), which is what missing data in single genomes would give.</p>
 <p>Reading traps and limits:</p>
 <ul>
 <li><strong>Reading trap: synthase and cyclase are one gene in most fungi,</strong> so their shared events count once. The synthase and desaturase pair is the informative one among the three.</li>
 <li><strong>Most events are on tip edges.</strong> For <code>phytoene_synthase</code>, 11 of 13 gains and 65 of 85 losses sit on tip edges, as do 49 of the 62 synthase and desaturase co-losses. One genus representative stands for the genus, so a missed gene or an incomplete assembly can look like a loss. No completeness filter is applied in the main results (section 6h).</li>
 <li><strong>A shared miss can have a common technical cause.</strong> A divergent copy that falls below the cutoffs of several steps in one lineage gives co-loss without a biological loss. The sensitivity audit (section 6e) covers only some steps.</li>
-<li><strong>The tree-blind permutation null in Figure 11 is too permissive;</strong> the tree-aware null is in section 6h. The Pagel tests (likelihood ratio 352 to 537 for the three core pairs, p from 8e-75 to 8e-115; 832 to 1,207 s per pair) only show that two clustered traits are associated; any two traits that follow clade structure can give a small p.&nbsp;No error rates were simulated, and no multiple-test correction was applied. Pagel was not re-run for the <code>cart</code> pairs on this tree. <strong>One Pagel test was run for <code>ggpp_synthase</code>: <code>phytoene_synthase</code> and <code>ggpp_synthase</code>, 1,609 tips, likelihood ratio 21.4 (4 df), p 2.6e-4 (AIC independent 1366.2, dependent 1352.8; 618 s; <code>pagel/pagel.phytoene_synthase__ggpp_synthase.tsv</code>).</strong> It is not read as a link. With <code>ggpp_synthase</code> present in 96% of tips the dependent model has little to fit, and presence follows clade structure, so a small p is expected for any clustered trait (UNVERIFIED). The test of shared events is the one in section 6h (p 0.44).</li>
+<li><strong>The tree-blind permutation null in Figure 11 is too permissive;</strong> the tree-aware null is in section 6h. The Pagel tests (likelihood ratio 352 to 537 for the three core pairs, p from 8e-75 to 8e-115; 832 to 1,207 s per pair) only show that two clustered traits are associated; any two traits that follow clade structure can give a small p.&nbsp;No error rates were simulated, and no multiple-test correction was applied. Pagel was not re-run for the <code>cart</code> pairs on this tree. <strong>One Pagel test was run for <code>ggpp_synthase</code> on the calls of 2026-11-23 (1,540 present tips; the calls now differ at 2 tips and the test was not repeated, owner decision 2026-11-30): <code>phytoene_synthase</code> and <code>ggpp_synthase</code>, 1,609 tips, likelihood ratio 21.4 (4 df), p 2.6e-4 (AIC independent 1366.2, dependent 1352.8; 618 s; <code>pagel/pagel.phytoene_synthase__ggpp_synthase.tsv</code>).</strong> It is not read as a link. With <code>ggpp_synthase</code> present in 96% of tips the dependent model has little to fit, and presence follows clade structure, so a small p is expected for any clustered trait (UNVERIFIED). The test of shared events is the one in section 6h (p 0.41, matched null, <code>null_summary.tsv</code>: 0.4143; this is the v2 run, not the Pagel run).</li>
 <li><strong>The two small-tree steps are weak filters.</strong> Switching <code>phytoene_desaturase</code> and <code>cart</code> between search hits and placed calls moves 10 and 11 genomes (from present to absent) in the earlier run and changes counts by a few branches. That does not show that either is correct.</li>
 <li><strong>Marginal probabilities were computed by our own code.</strong> castor’s <code>reroot=TRUE</code> marginals returned 0 for every node on a toy tree under the ARD model. The own two-pass code matches castor under ER to 1.7e-05 (unit test).</li>
 </ul>
 </section>
 <section id="h.-do-the-shared-losses-exceed-chance-on-this-tree-simulation-null-root-and-dropped-tips-busco-and-a-second-tree" class="level3">
 <h3 class="anchored" data-anchor-id="h.-do-the-shared-losses-exceed-chance-on-this-tree-simulation-null-root-and-dropped-tips-busco-and-a-second-tree">6h. Do the shared losses exceed chance on this tree? Simulation null, root and dropped tips, BUSCO and a second tree</h3>
-<p>Checks on the result in section 6g. The full records are <code>results/gainloss/carotenoid_noMicro_blasto_5steps/RUN.md</code> (new primary, five steps), <code>results/gainloss/carotenoid_noMicro_blasto_5steps_null/</code> (simulation null) and <code>results/gainloss/RUN_followup.md</code> (BUSCO and ASTRAL runs, made on the earlier primary with four steps).</p>
+<p>Checks on the result in section 6g. The full records are <code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/RUN.md</code> (new primary, five steps, current placement files), <code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2_null/</code> (simulation null) and <code>results/gainloss/RUN_followup.md</code> (BUSCO and ASTRAL runs, made on the earlier primary with four steps).</p>
 <p><strong>A tree-aware simulation null (new primary: Microsporidia dropped, Blastocladiomycota root).</strong> Each step is simulated independently on the same tree, 2,000 replicates; each replicate is refitted, reconstructed and called with the same 0.8 rule, and co-events are counted on all edges and on internal edges only. Internal-edge events cannot come from an incomplete assembly. <strong>The null is model-aware (a change from the four-step null, which used ARD for every step): each step is simulated and refitted under its own AIC-best model, ARD for the four carotenoid steps and ER for <code>ggpp_synthase</code>.</strong> The reason is that the ARD gain rate of <code>ggpp_synthase</code> is 0, so an ARD simulation cannot produce a gain (<code>sim_params.tsv</code>). The four carotenoid steps keep ARD, and the null means for the core pairs equal the four-step run to within 0.1.</p>
 <ul>
-<li><strong>Reading trap: the null as first specified is wrong for these data.</strong> With a stationary root the simulated steps have a mean of 28 to 179 present tips for the four carotenoid steps and 786 for <code>ggpp_synthase</code>, against 217 to 737 and 1,540 observed. Gains are about twice the observed number for the carotenoid steps (25 against 13 for <code>phytoene_synthase</code>), while their losses are far below it. Such a null can hardly produce a co-loss, so its p values sit at the floor for a reason unrelated to the pair (<code>fig13_null_co_events</code>).</li>
-<li><strong>A prevalence-matched null is the main reading (PROPOSED).</strong> Same rates, but each replicate is drawn until its present-tip count is within 10% of the observed count. It reproduces the gains and the present-tip counts of the four carotenoid steps (215 to 730 against 217 to 737) and overshoots their losses. It matches prevalence, not clade structure. <strong>For <code>ggpp_synthase</code> the window allows at most 1,609 present tips, so the matched null’s present-tip mean is 1,464 against 1,540 observed</strong> (2.7 gains and 53 losses against 0 and 60 observed; <code>null_step_diagnostics.tsv</code>). The <code>ggpp_synthase</code> null is therefore not a close match of the observation.</li>
+<li><strong>Reading trap: the null as first specified is wrong for these data.</strong> With a stationary root the simulated steps have a mean of 28 to 179 present tips for the four carotenoid steps and 786 for <code>ggpp_synthase</code>, against 217 to 737 and 1,542 observed. (The as-specified null was not re-run on the 1,542-present calls; these means are from the run of 2026-11-23 and are not expected to move by more than a few tips, UNVERIFIED.) Gains are about twice the observed number for the carotenoid steps (25 against 13 for <code>phytoene_synthase</code>), while their losses are far below it. Such a null can hardly produce a co-loss, so its p values sit at the floor for a reason unrelated to the pair (<code>fig13_null_co_events</code>). That image shows the run of 2026-11-23 (1,540 present tips and 60 losses for <code>ggpp_synthase</code>) and was not redrawn.</li>
+<li><strong>A prevalence-matched null is the main reading (PROPOSED).</strong> Same rates, but each replicate is drawn until its present-tip count is within 10% of the observed count. It reproduces the gains and the present-tip counts of the four carotenoid steps (215 to 730 against 217 to 737) and overshoots their losses. It matches prevalence, not clade structure. <strong>For <code>ggpp_synthase</code> the window allows at most 1,609 present tips, so the matched null’s present-tip mean is 1,470 against 1,542 observed</strong> (2.5 gains and 51 losses against 0 and 58 observed; <code>null_step_diagnostics.tsv</code>). The <code>ggpp_synthase</code> null is therefore not a close match of the observation.</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1502,7 +1533,7 @@ What this is, and where it stops being reliable
 <figcaption>Figure 13. Observed co-events against the prevalence-matched simulation null.</figcaption>
 </figure>
 </div>
-<p><em>Blue bars are the null (2,000 replicates), the orange line is the observed count, for all edges and for internal edges only, for the 10 pairs of five steps. Microsporidia are excluded and the root is Blastocladiomycota. <strong>The figure shows that the shared losses of the three core steps lie far outside the null on all edges and on internal edges, while the <code>cart</code> and <code>ggpp_synthase</code> pairs lie inside it; it does not show that the steps are functionally linked, and the <code>phytoene_synthase</code> and <code>lycopene_cyclase</code> row is not a meaningful test because the two are one fused gene.</strong> The null does not model missing data or a shared technical cause. <a href="figures/out/fig13b_null_co_events_prevalence_matched.pdf">PDF</a></em></p>
+<p><em>Blue bars are the null (2,000 replicates), the orange line is the observed count, for all edges and for internal edges only, for the 10 pairs of five steps. Microsporidia are excluded and the root is Blastocladiomycota. The null is matched to the observed prevalence of each step (+-10%); p 0.0005 is the floor of 2,000 replicates. <strong>The figure shows that the shared losses of the three core steps lie far outside the null on all edges (62, 68 and 69 branches against null means of 8.8, 8.2 and 9.7, upper limits 18, 17 and 19) and on internal edges (13, 16 and 13 against 1.2, 1.1 and 1.3, upper limit 4; p 0.0005), that the co-gains do too (9, 9 and 8 against 0.17 to 0.19, p 0.0005; internal 2, 1 and 1 branches, p 0.0015, 0.044 and 0.033), and that the <code>cart</code> pairs (co-loss p 0.23 to 0.50) and <code>ggpp_synthase</code> pairs (co-loss 4, 3, 3 and 0 branches, p 0.41, 0.70, 0.66 and 1.0) lie inside it; it does not show that the steps are functionally linked, and the <code>phytoene_synthase</code> and <code>lycopene_cyclase</code> row is not a meaningful test because the two are one fused gene.</strong> The null does not model missing data or a shared technical cause. For <code>ggpp_synthase</code> the null has a mean of 1,470 present tips against 1,542 observed (in 1% of replicates the null has 1,542 or more present tips), so its null is less prevalent than the data. <a href="figures/out/fig13b_null_co_events_prevalence_matched.pdf">PDF</a></em></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -1522,7 +1553,7 @@ What this is, and where it stops being reliable
 <tr class="odd">
 <td>synthase and desaturase, co-loss</td>
 <td style="text-align: right;">62 (13)</td>
-<td style="text-align: right;">8.7 (1.2)</td>
+<td style="text-align: right;">8.8 (1.2)</td>
 <td style="text-align: right;">0.0005</td>
 </tr>
 <tr class="even">
@@ -1534,7 +1565,7 @@ What this is, and where it stops being reliable
 <tr class="odd">
 <td>desaturase and cyclase, co-loss</td>
 <td style="text-align: right;">69 (13)</td>
-<td style="text-align: right;">9.6 (1.3)</td>
+<td style="text-align: right;">9.7 (1.3)</td>
 <td style="text-align: right;">0.0005</td>
 </tr>
 <tr class="even">
@@ -1546,19 +1577,19 @@ What this is, and where it stops being reliable
 <tr class="odd">
 <td>synthase and cyclase, co-gain (fused gene)</td>
 <td style="text-align: right;">9 (1)</td>
-<td style="text-align: right;">0.20 (0.05)</td>
-<td style="text-align: right;">0.0005 (internal 0.045, q 0.30)</td>
+<td style="text-align: right;">0.19 (0.05)</td>
+<td style="text-align: right;">0.0005 (internal 0.044, q 0.29)</td>
 </tr>
 <tr class="even">
 <td>desaturase and cyclase, co-gain</td>
 <td style="text-align: right;">8 (1)</td>
 <td style="text-align: right;">0.17 (0.03)</td>
-<td style="text-align: right;">0.0005 (internal 0.033, q 0.27)</td>
+<td style="text-align: right;">0.0005 (internal 0.033, q 0.26)</td>
 </tr>
 <tr class="odd">
 <td><code>cart</code> pairs, co-loss</td>
 <td style="text-align: right;">3 to 6 (0)</td>
-<td style="text-align: right;">2.6 to 3.4 (0.35 to 0.47)</td>
+<td style="text-align: right;">2.6 to 3.3 (0.35 to 0.46)</td>
 <td style="text-align: right;">0.23 to 0.50</td>
 </tr>
 <tr class="even">
@@ -1569,14 +1600,14 @@ What this is, and where it stops being reliable
 </tr>
 <tr class="odd">
 <td><code>ggpp_synthase</code> with synthase, desaturase, cyclase, co-loss</td>
-<td style="text-align: right;">4, 4, 3 (0)</td>
-<td style="text-align: right;">3.5, 4.0, 3.8 (0.39, 0.45, 0.42)</td>
-<td style="text-align: right;">0.44, 0.55, 0.68</td>
+<td style="text-align: right;">4, 3, 3 (0)</td>
+<td style="text-align: right;">3.3, 3.8, 3.6 (0.38, 0.43, 0.40)</td>
+<td style="text-align: right;">0.41, 0.70, 0.66</td>
 </tr>
 <tr class="even">
 <td><code>ggpp_synthase</code> with <code>cart</code>, co-loss</td>
 <td style="text-align: right;">0 (0)</td>
-<td style="text-align: right;">1.65 (0.19)</td>
+<td style="text-align: right;">1.60 (0.19)</td>
 <td style="text-align: right;">1.0</td>
 </tr>
 <tr class="odd">
@@ -1587,12 +1618,12 @@ What this is, and where it stops being reliable
 </tr>
 </tbody>
 </table>
-<p><em>N = 2,000, so the smallest possible p is 0.0005 (<code>results/gainloss/carotenoid_noMicro_blasto_5steps_null/null_summary.tsv</code>, variant <code>stationary_match0.1</code>). The q values are those of the file. The upper limit of the null’s 95% interval is 17 to 19 for the core co-loss on all edges and 4 on internal edges, and 8 to 9 for the <code>ggpp_synthase</code> co-loss with the core steps. <code>ggpp_synthase</code> has no gain, so a co-gain with it cannot be tested.</em></p>
+<p><em>N = 2,000, so the smallest possible p is 0.0005 (<code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2_null/null_summary.tsv</code>, variant <code>stationary_match0.1</code>). The q values are those of the file. The upper limit of the null’s 95% interval is 17 to 19 for the core co-loss on all edges and 4 on internal edges, and 8 to 9 for the <code>ggpp_synthase</code> co-loss with the core steps (unchanged). <code>ggpp_synthase</code> has no gain, so a co-gain with it cannot be tested.</em></p>
 <ul>
 <li><strong>Core co-loss is more than chance on this tree.</strong> 62 to 69 observed branches against a null mean of 8 to 10, and 13 to 16 internal-edge branches against about 1.1 to 1.3.</li>
-<li><strong>Core co-gain on all edges also exceeds the null</strong> (8 to 9 branches against about 0.2), but only 1 to 2 of them are on internal edges. The 2 internal branches for synthase and desaturase are beyond chance; the single internal branch for each cyclase pair is within chance after correction (q 0.27 to 0.30). That is weak evidence.</li>
+<li><strong>Core co-gain on all edges also exceeds the null</strong> (8 to 9 branches against about 0.2), but only 1 to 2 of them are on internal edges. The 2 internal branches for synthase and desaturase are beyond chance; the single internal branch for each cyclase pair is within chance after correction (q 0.26 to 0.29). That is weak evidence.</li>
 <li><strong><code>cart</code> is within chance.</strong> Its co-loss p is 0.23 to 0.50 and it has no co-gain. It is not called co-lost with the other steps. The as-specified (stationary) null gave <code>cart</code> co-loss p of 0.0035 to 0.0095, which the matched null does not support.</li>
-<li><strong><code>ggpp_synthase</code> shares no events with the other steps beyond chance.</strong> It has 0 gains and 60 losses (section 6g). Its co-loss with synthase, desaturase and cyclase is 4, 4 and 3 branches against a matched-null mean of 3.5, 4.0 and 3.8 (p 0.44, 0.55, 0.68), and 0 with <code>cart</code> against 1.65 (p 1.0). Every shared branch is a tip edge, and 0 internal-edge co-losses are observed in any pair. The as-specified null gives p 0.028 to 0.048 (q 0.098 to 0.15) for the three core pairs, and that null is misspecified for this step (786 present tips against 1,540 observed). <strong>The result adds nothing to the co-event pattern. It does not show that <code>ggpp_synthase</code> is retained independently of the other steps, because 57 of its 60 losses are single tip edges, which may be missing data (section 6g).</strong></li>
+<li><strong><code>ggpp_synthase</code> shares no events with the other steps beyond chance.</strong> It has 0 gains and 58 losses (section 6g). Its co-loss with synthase, desaturase and cyclase is 4, 3 and 3 branches against a matched-null mean of 3.3, 3.8 and 3.6 (p 0.41, 0.70, 0.66), and 0 with <code>cart</code> against 1.60 (p 1.0). Every shared branch is a tip edge, and 0 internal-edge co-losses are observed in any pair. The as-specified null of 2026-11-23 (not re-run on the current calls) gave p 0.028 to 0.048 (q 0.098 to 0.15) for the three core pairs, and that null is misspecified for this step (786 present tips against 1,542 observed in the current calls and 1,540 in the calls of 2026-11-23, on which that null was run). <strong>The result adds nothing to the co-event pattern. It does not show that <code>ggpp_synthase</code> is retained independently of the other steps, because 55 of its 58 losses are single tip edges, which may be missing data (section 6g).</strong></li>
 <li><strong>What this does not establish.</strong> It does not show a functional link; a shared technical cause (a divergent copy falling below several cutoffs in one lineage) would also give co-loss; the simulation also leaves out missing data. The Pagel results are in section 6g and have the clade-clustering limit stated there.</li>
 <li><strong>The root of the simulation is open.</strong> A stationary root was used; a root drawn from the reconstruction (N = 100, earlier primary, smallest p 0.0099) gave the same pattern.</li>
 </ul>
@@ -1839,7 +1870,7 @@ What this is, and where it stops being reliable
 </tr>
 <tr class="even">
 <td>Five-step gain/loss</td>
-<td><code>results/gainloss/carotenoid_noMicro_blasto_5steps/</code> (<code>RUN.md</code>, <code>gainloss_counts.tsv</code>, <code>co_events.tsv</code>, <code>ggpp_synthase_absent_*.tsv</code>, <code>pagel/</code>), null <code>results/gainloss/carotenoid_noMicro_blasto_5steps_null/</code>; code <code>bin/gainloss_null_models.R</code>, <code>bin/run_null_sim_models.R</code>, <code>bin/summarise_null_models.R</code>, <code>bin/ggpp_absence_analysis.R</code>, <code>slurm/gainloss_null_models.sbatch</code>, <code>tests/test_gainloss_null_models.py</code>; figures 9, 10, 11, 13 and 13b are made by the <code>fig{9,10,11,13}_*_5steps.R</code> scripts in <code>reports/carotenoid/figures/bin/</code></td>
+<td><code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2/</code> (<code>RUN.md</code>, <code>gainloss_counts.tsv</code>, <code>co_events.tsv</code>, <code>ggpp_synthase_absent_*.tsv</code>, <code>compare_vs_5steps.*</code>; no Pagel), null <code>results/gainloss/carotenoid_noMicro_blasto_5steps_v2_null/</code> (run of 2026-11-23: <code>carotenoid_noMicro_blasto_5steps/</code> with <code>pagel/</code>, null <code>..._5steps_null/</code>); code <code>bin/gainloss_null_models.R</code>, <code>bin/run_null_sim_models.R</code>, <code>bin/summarise_null_models.R</code>, <code>bin/ggpp_absence_analysis.R</code>, <code>slurm/gainloss_null_models.sbatch</code>, <code>tests/test_gainloss_null_models.py</code>; figures 9, 10, 11, 13 and 13b are made by the <code>fig{9,10,11,13}_*_5steps.R</code> scripts in <code>reports/carotenoid/figures/bin/</code></td>
 </tr>
 <tr class="odd">
 <td>Single-reference placement</td>
@@ -1916,10 +1947,10 @@ What this is, and where it stops being reliable
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="va">S</span><span class="op">=</span>/bigdata/stajichlab/shared/projects/BFD/Fungi_BFD_runs/tables/species.parquet</span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="va">COMMON</span><span class="op">=</span><span class="st">"--genomes </span><span class="va">$R</span><span class="st">/genomes.tsv.zst --species </span><span class="va">$S</span><span class="st"> --search-dir </span><span class="va">$R</span><span class="st">/search/carotenoid_full </span><span class="dt">\</span></span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="st">  --min-scores </span><span class="va">$R</span><span class="st">/step2/carotenoid/min_scores.exploratory25.PROVISIONAL.tsv </span><span class="dt">\</span></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed ggpp_synthase=</span><span class="va">$R</span><span class="st">/step5/carotenoid/ggpp_synthase/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed phytoene_synthase=</span><span class="va">$R</span><span class="st">/step5/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed lycopene_cyclase=</span><span class="va">$R</span><span class="st">/step5/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed phytoene_desaturase=</span><span class="va">$R</span><span class="st">/step5/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed ggpp_synthase=</span><span class="va">$R</span><span class="st">/step5/pigment_v2/ggpp_synthase/oldtree/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed phytoene_synthase=</span><span class="va">$R</span><span class="st">/step5/epa999/carotenoid/phytoene_synthase_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed lycopene_cyclase=</span><span class="va">$R</span><span class="st">/step5/epa999/carotenoid/lycopene_cyclase_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed phytoene_desaturase=</span><span class="va">$R</span><span class="st">/step5/epa999/carotenoid/phytoene_desaturase/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
 <span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed cart=</span><span class="va">$R</span><span class="st">/step5/carotenoid/cart/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
 <span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed cars=</span><span class="va">$R</span><span class="st">/step5/carotenoid/cars_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>
 <span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a><span class="st">  --placed tsp3=</span><span class="va">$R</span><span class="st">/step5/carotenoid/tsp3_v2/assigned.PROVISIONAL.tsv </span><span class="dt">\</span></span>

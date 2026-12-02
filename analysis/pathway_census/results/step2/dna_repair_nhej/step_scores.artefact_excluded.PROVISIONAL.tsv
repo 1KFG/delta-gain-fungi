@@ -1,0 +1,5 @@
+step	n_refs	refs_not_found_by_own_hmm	ref_min	ref_max	proposed_min_score	n_decoys_at_or_above	max_decoy_score	n_other_step_refs_at_or_above	loo_n	loo_not_found	loo_min
+ku70	5	0	697.1	1047.3	697.1	2	896.2	0	5	0	165.5
+ku80	4	0	800.1	1162.5	800.1	2	1120.7	0	4	0	100.2
+lig4	5	0	1201.1	1471.5	1201.1	0	228.4	0	5	0	482.7
+polx	2	0	697.6	1122.8	697.6	0	101.6	0	2	0	25.0

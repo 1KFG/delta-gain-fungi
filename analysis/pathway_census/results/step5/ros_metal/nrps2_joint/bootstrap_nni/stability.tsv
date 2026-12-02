@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+nrps_coprinoferrin_type	default rule target exists	100	100	1.0000
+nrps_coprinoferrin_type	target leaf set equals the best-tree target	10	100	0.1000
+nrps_ferrichrome_type	default rule target exists	15	100	0.1500
+nrps_ferrichrome_type	target leaf set equals the best-tree target	0	100	0.0000
+nrps_fusarinine_type	default rule target exists	100	100	1.0000
+nrps_fusarinine_type	target leaf set equals the best-tree target	93	100	0.9300
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	100	0.0000

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import csv
 import re
+import subprocess
 from pathlib import Path
 
 import pandas as pd
@@ -29,6 +30,21 @@ RUN = {"ayg1": ("v1", "ayg1"), "t4hn_reductase": ("v1", "t4hn_reductase"), "t3hn
        "mco_abr1": ("v1", "mco_abr1"), "tyrosinase": ("allplace", "tyrosinase_v2_allplace"),
        "laccase_diphenol": ("allplace", "laccase_diphenol_v2_allplace"), "aspulvinone_e_synthase": ("v1", "aspulvinone_e_synthase"),
        "asp_melanin_tyrosinase": ("v1", "asp_melanin_tyrosinase"), "hppd": ("v2", "hppd_v2"), "hmga": ("v1", "hmga")}
+
+
+# Definition cells of Table 5 under the stability-rule labels (owner rulings of 2026-11-29 and 2026-11-30). They replace the
+# definitions in rule_counts.tsv, which summarise_calls.py writes from build_genome_calls.RULES (the pre-relabel wording).
+RULE_DEF = {
+    "D_any": "any placed call in any of the 7 placed DHN steps",
+    "D_route": "all placed steps of at least one yaml PKS route (strict; `t4hn_reductase` and `ayg1` not required)",
+    "L_any": "any placed call in laccase_diphenol, aspulvinone_e_synthase or asp_melanin_tyrosinase",
+    "L_dopa": "laccase_diphenol placed",
+    "L_tyr": "tyrosinase family present (target region hit; contrast only, not placed)",
+    "L_route": "complete route: laccase_diphenol, or both Asp-melanin steps (headline; equals `L_nontyr` now)",
+    "route_pks_thn": "all placed steps of yaml route pks_thn (thn_synthase, scytalone_dehydratase, t3hn_reductase)",
+    "route_pks_hexaketide": "all placed steps of yaml route pks_hexaketide (hexaketide_pks, scytalone_dehydratase, t3hn_reductase)",
+    "route_pks_heptaketide": "all placed steps of yaml route pks_heptaketide (heptaketide_pks, scytalone_dehydratase, t3hn_reductase)",
+}
 
 
 def n(x):
@@ -77,7 +93,27 @@ def steps_table(a):
               ["---", "---", "---", "---:", "---:", "---", "---:", "---:"])
 
 
+def step_roles(a):
+    """step -> role ('placed' or 'family_present') from steps.tsv, the file that build_genome_calls.py reads."""
+    return {r["step"]: r["role"] for r in read_tsv(a.steps)}
+
+
+def mco_filtered_counts(a):
+    """Target proteins of mco_abr1 after the Fet3 dual-hit removal, and the number removed (None if the files are absent)."""
+    f = Path(a.mco_assigned)
+    if not f.exists():
+        return None
+    txt = subprocess.run(["zstd", "-dc", str(f)], check=True, capture_output=True, text=True).stdout
+    rows = [l.split("\t") for l in txt.splitlines() if l and not l.startswith("#")]
+    head, body = rows[0], rows[1:]
+    kept = sum(1 for r in body if r[head.index("label")] == "assigned")
+    removed = len(read_tsv(f.with_name("mco_abr1_fet3_dual_removed.tsv"))) if f.with_name("mco_abr1_fet3_dual_removed.tsv").exists() else None
+    return kept, removed
+
+
 def placement_table(a):
+    roles = step_roles(a)
+    steps_n = pd.read_csv(Path(a.tables) / "step_genome_counts.tsv", sep="\t").set_index("step")
     files = {"v1": a.summary_v1, "v2": a.summary_v2, "allplace": a.summary_allplace}
     summ = {k: {r["run"]: r for r in read_tsv(v)} for k, v in files.items()}
     pks = {r["step"]: r for r in read_tsv(a.pks_calls)}
@@ -91,8 +127,15 @@ def placement_table(a):
         key, run = RUN[s]
         r = summ[key][run]
         other = int(r["call_decoy"]) + int(r["call_other"])
-        rows.append([f"`{s}`", f"`{run}`", n(r["candidates"]), n(r["call_target"]), n(other), n(r["call_unassigned"]),
-                     n(r["genomes_assigned"]), "23,376"])
+        label, target, genomes = f"`{run}`", int(r["call_target"]), int(r["genomes_assigned"])
+        mco = mco_filtered_counts(a) if s == "mco_abr1" else None
+        if mco:  # the placed set is the Fet3-filtered file, not the unfiltered v1 run
+            kept, removed = mco
+            assert removed is not None and int(r["call_target"]) - removed == kept, "mco_abr1: v1 target - removed != filtered target"
+            label, target, genomes = f"`{run}`, without the {removed} Fet3 dual-hit proteins", kept, int(steps_n.loc[s, "genomes_placed_call"])
+        if roles[s] == "family_present":
+            label += " (family present)"
+        rows.append([f"`{s}`", label, n(r["candidates"]), n(target), n(other), n(r["call_unassigned"]), n(genomes), "23,376"])
     return md(rows, ["Step", "Run used", "Candidate proteins", "Target", "Other side", "Unassigned", "Genomes with a placed call",
                      "Genomes searched"], ["---", "---", "---:", "---:", "---:", "---:", "---:", "---:"])
 
@@ -141,7 +184,7 @@ def sensitivity(a):
 
 def rules(a):
     r = pd.read_csv(Path(a.tables) / "rule_counts.tsv", sep="\t")
-    rows = [[f"`{x.rule}`", x.definition, f"{n(x.genomes_positive)} of {n(x.genomes_searched)} ({pct(x.genomes_positive, x.genomes_searched)} %)"]
+    rows = [[f"`{x.rule}`", RULE_DEF.get(x.rule, x.definition), f"{n(x.genomes_positive)} of {n(x.genomes_searched)} ({pct(x.genomes_positive, x.genomes_searched)} %)"]
             for x in r.itertuples()]
     return md(rows, ["Rule", "Definition", "Genomes positive"], ["---", "---", "---:"])
 
@@ -213,6 +256,9 @@ def main(argv=None):
     ap.add_argument("--summary-v2", required=True)
     ap.add_argument("--summary-allplace", required=True)
     ap.add_argument("--pks-calls", required=True)
+    ap.add_argument("--steps", default=str(Path(__file__).with_name("steps.tsv")), help="steps.tsv (roles placed / family_present)")
+    ap.add_argument("--mco-assigned", default="results/copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst",
+                    help="Fet3-filtered assigned file of mco_abr1 (relative to the working directory, analysis/pathway_census)")
     ap.add_argument("--min-phylum", type=int, default=50)
     a = ap.parse_args(argv)
     text = Path(a.report).read_text()

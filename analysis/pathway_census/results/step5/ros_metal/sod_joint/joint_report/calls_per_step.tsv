@@ -1,0 +1,4 @@
+step	proteins_with_hit	target	other_side	unassigned	assigned_proteins(assign_steps)	genomes_with_assigned	genomes_with_hit	not_extracted
+ccs1	19984	19553	38	388	19553	19033	19444	5
+sod_cu_only	24216	24182	2	27	24182	16475	16481	5
+sod_cuzn	19846	19774	26	38	19774	18858	18930	8

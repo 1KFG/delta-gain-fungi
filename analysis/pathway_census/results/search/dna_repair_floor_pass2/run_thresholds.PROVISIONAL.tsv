@@ -1,0 +1,4 @@
+step	min_score	basis
+blm	20	pass2 run threshold (PROPOSED, below best non-family decoy 34.3)
+xpb	0	pass2 run threshold (PROPOSED; hmmsearch -E 10 is the only limit)
+rad16_ggr	100	pass2 run threshold (PROPOSED, below best-decoy 157.9)

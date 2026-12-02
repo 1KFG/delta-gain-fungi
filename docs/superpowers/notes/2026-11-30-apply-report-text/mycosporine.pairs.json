@@ -1,0 +1,85 @@
+{
+ "set": "mycosporine",
+ "meta": {
+  "target_default": "/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/reports/mycosporine/REPORT.md"
+ },
+ "pairs": [
+  {
+   "section": "Top callout bullet 4 (omt), added sentences",
+   "old": "**It is not a set of tested mycosporine O-methyltransferases** (owner decision 5 of 2026-11-25).",
+   "new": "**It is not a set of tested mycosporine O-methyltransferases** (owner decision 5 of 2026-11-25). Owner ruling 2026-11-29: `omt` is labelled `target` again (single-reference placement, old omt_v2 tree; percent values from that tree). Leaf-set flag: on the rebuilt 50-leaf tree the target leaf set is not stable (median Jaccard 0.09; 0.93 on the old tree). In the clade-by-step heatmap `omt` carries the single-reference mark (double dagger) and no dagger: its target holds 11,730 of 14,433 placed candidates (81.3%; dagger rule of 2026-11-30, at least 95%).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "myc001"
+  },
+  {
+   "section": "Top callout bullet 5 (ddgs), added sentence",
+   "old": "It does not separate DDGS from other members of the family.",
+   "new": "It does not separate DDGS from other members of the family. The `ddgs` target holds 133 of 156 tree leaves (85.3%) and the region exists in 98 of 100 bootstrap trees (old tree; 50 of 50 on the rebuilt tree), so it is `target` by the rule. It has a dagger in the clade-by-step heatmap: the target holds 8,864 of 8,865 placed candidates (at least 95%; dagger rule of 2026-11-30).",
+   "source": "relabel 4.6 + dagger-rule 2, 5",
+   "action": "apply",
+   "id": "myc002"
+  },
+  {
+   "section": "Section 8 callout bullet 1, added sentence",
+   "old": "`atp_grasp_ligase` is a search-hit step and is not modelled.",
+   "new": "`atp_grasp_ligase` is a search-hit step and is not modelled. `omt` is `target` by owner ruling of 2026-11-29 (old omt_v2 tree) with a leaf-set flag on the rebuilt tree (median Jaccard 0.09).",
+   "source": "relabel 4.7 (the sentence is placed after the last sentence of the bullet; the note says 'one added sentence')",
+   "action": "apply",
+   "id": "myc003"
+  },
+  {
+   "section": "wt_pigment copy only: re-check bullet, stability rule and omt decision (stale after the owner ruling of 2026-11-29)",
+   "old": "The stability rule (owner ruling, 2026-11-28; the exclusivity term was not tested on these two steps): label a step \"target\" only if the target holds at most 90% of the tree's leaves, the target clade of the best tree appears in at least 80% of bootstrap trees, and at least 50% of the step's proteins are exclusive to the step (not also in the target of another step). The second term fails on all three `omt_v2` trees. **Owner decision, 2026-11-28: read `omt` as \"family present\", not as a placed call.** Another seed or a larger tree might pass; this was not tested.",
+   "new": "The stability rule (owner ruling, 2026-11-29, final): label a step \"target\" only if (a) the target holds at most 90% of the tree's leaves, (b) a target region exists in at least 80% of the bootstrap trees (not the exact leaf set), and (c) at least 50% of the step's proteins in the target are not in the target of another step. A median Jaccard of the leaf set below 0.5 is a separate flag and does not remove the label \"target\". **Owner ruling 2026-11-29: `omt` is read as `target` again (single-reference placement, old omt_v2 tree), with a leaf-set flag on the rebuilt tree (median Jaccard 0.09; 0.93 on the old tree).**",
+   "source": "wording derived from the restore note and relabel 4.6; NOT written in a note as one block, needs owner check",
+   "action": "optional",
+   "id": "myc004"
+  },
+  {
+   "section": "wt_pigment copy only: re-check bullet header",
+   "old": "**Re-check of 2026-11-28 (MEASURED, PROVISIONAL; not yet applied to the sections below).**",
+   "new": "**Re-check of 2026-11-28 (MEASURED, PROVISIONAL).**",
+   "source": "derived",
+   "action": "optional",
+   "id": "myc005"
+  }
+ ],
+ "stale": [
+  {
+   "phrase": "read `omt` as \"family present\"",
+   "max": 0,
+   "note": "reversed 2026-11-29"
+  },
+  {
+   "phrase": "Owner decision, 2026-11-28",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "the exclusivity term was not tested on these two steps",
+   "max": 0,
+   "note": "old rule wording"
+  },
+  {
+   "phrase": "Another seed or a larger tree might pass",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "Until a larger tree is tested",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "queries lie in the target",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "not yet applied to the sections below",
+   "max": 0,
+   "note": "wt_pigment copy header"
+  }
+ ]
+}

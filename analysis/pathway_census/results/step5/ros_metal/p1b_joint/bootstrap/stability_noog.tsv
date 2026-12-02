@@ -1,0 +1,6 @@
+step	measure	trees	of	fraction
+cu_atpase_p1b	default rule target exists	20	20	1.0000
+cu_atpase_p1b	target leaf set equals the best-tree target	20	20	1.0000
+pca1_cd_atpase	default rule target exists	20	20	1.0000
+pca1_cd_atpase	target leaf set equals the best-tree target	0	20	0.0000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	20	0.0000

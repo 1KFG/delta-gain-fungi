@@ -1,0 +1,133 @@
+{
+ "joint_id": "snf2",
+ "n_leaves": 458,
+ "steps": [
+  "csb",
+  "rad16_ggr",
+  "rad5",
+  "rad54",
+  "rdh54"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [],
+ "rooting_source": "none (unrooted)",
+ "n_references": 13,
+ "n_decoys": 0,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 445,
+ "references": {
+  "csb": [
+   "P40352",
+   "Q9UR24"
+  ],
+  "rad16_ggr": [
+   "P31244",
+   "P79051"
+  ],
+  "rad54": [
+   "P32863",
+   "P41410",
+   "Q7RVS3"
+  ],
+  "rad5": [
+   "P0CQ66",
+   "P32849",
+   "P36607",
+   "Q7S1P9"
+  ],
+  "rdh54": [
+   "P38086",
+   "Q09772"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "csb": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 26,
+   "smallest_side_labelled_leaves": [
+    "P40352",
+    "Q9UR24"
+   ],
+   "target_size": 32,
+   "target_references": 2,
+   "target_representatives": 30,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 426,
+   "decoy_side_representatives": 415
+  },
+  "rad16_ggr": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 75,
+   "smallest_side_labelled_leaves": [
+    "P31244",
+    "P79051"
+   ],
+   "target_size": 140,
+   "target_references": 2,
+   "target_representatives": 138,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 318,
+   "decoy_side_representatives": 307
+  },
+  "rad5": {
+   "n_references": 4,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 149,
+   "smallest_side_labelled_leaves": [
+    "P0CQ66",
+    "P32849",
+    "P36607",
+    "Q7S1P9"
+   ],
+   "target_size": 149,
+   "target_references": 4,
+   "target_representatives": 145,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 309,
+   "decoy_side_representatives": 300
+  },
+  "rad54": {
+   "n_references": 3,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 10,
+   "smallest_side_labelled_leaves": [
+    "P32863",
+    "P41410",
+    "Q7RVS3"
+   ],
+   "target_size": 15,
+   "target_references": 3,
+   "target_representatives": 12,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 443,
+   "decoy_side_representatives": 433
+  },
+  "rdh54": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 101,
+   "smallest_side_labelled_leaves": [
+    "P38086",
+    "Q09772"
+   ],
+   "target_size": 122,
+   "target_references": 2,
+   "target_representatives": 120,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 336,
+   "decoy_side_representatives": 325
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

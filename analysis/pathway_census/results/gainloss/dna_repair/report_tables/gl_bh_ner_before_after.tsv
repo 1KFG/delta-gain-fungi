@@ -1,0 +1,3 @@
+set	variant	rows	rows_with_null	q_lt_0.05_all	q_lt_0.05_internal	co_loss_all	co_gain_all
+ner with xpg (before)	stationary_match0.1	84	84	11	0	10	1
+ner without xpg (after)	stationary_match0.1	60	60	7	0	6	1

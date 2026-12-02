@@ -1,0 +1,5 @@
+step	proteins_with_hit	target	other_side	unassigned	assigned_proteins(assign_steps)	genomes_with_assigned	genomes_with_hit	not_extracted
+blm	103	101	0	2	101	101	103	0
+fancm	22700	22698	1	1	22698	21989	21991	0
+xpb	26654	26653	1	0	26653	23061	23061	0
+xpd	20286	19646	142	498	19646	19251	19872	0

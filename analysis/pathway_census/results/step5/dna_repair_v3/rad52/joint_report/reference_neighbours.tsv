@@ -1,0 +1,61 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+P06778	rad52	1	F4C03AA1_002539-T1	representative	0.3295	Vanderwaltozyma	Saccharomycetes	865
+P06778	rad52	2	FAD4EDE5_002796-T1	representative	0.3810	Nakaseomyces	Saccharomycetes	2
+P06778	rad52	3	FB0EEE97_007116-T1	representative	2.1874	Pseudogymnoascus	Leotiomycetes	533
+P06778	rad52	4	F3B19FD7_008559-T1	representative	2.2291	Cladochytrium	Chytridiomycetes	1
+P06778	rad52	5	F71D2AD7_007577-T1	representative	2.2298	Ambispora	Glomeromycetes	2
+P06778	rad52	6	FE717782_002193-T1	representative	2.2430	Jimgerdemannia	Endogonomycetes	1
+P06778	rad52	7	FEB63BBA_006523-T1	representative	2.2456	Schaereria	Lecanoromycetes	707
+P06778	rad52	8	P36592	reference	2.2807			
+P06778	rad52	9	F6EBB999_007444-T1	representative	2.2837	Leucodecton	Lecanoromycetes	9
+P06778	rad52	10	F797C73E_002077-T1	representative	2.2856	Zygophlyctis	Chytridiomycetes	1
+P36592	rad52	1	F602A758_000602-T1	representative	0.5215	Schizosaccharomyces	Schizosaccharomycetes	4
+P36592	rad52	2	FB0EEE97_007116-T1	representative	1.6850	Pseudogymnoascus	Leotiomycetes	533
+P36592	rad52	3	FDBB44A1_003262-T1	representative	1.6983	Sporopachydermia	Sporopachydermiomycetes	2
+P36592	rad52	4	FEB63BBA_006523-T1	representative	1.7433	Schaereria	Lecanoromycetes	707
+P36592	rad52	5	F6EBB999_007444-T1	representative	1.7813	Leucodecton	Lecanoromycetes	9
+P36592	rad52	6	F25738B3_004104-T1	representative	1.7938	Sclerophora	Coniocybomycetes	2
+P36592	rad52	7	F55E13B7_001545-T1	representative	1.7974	Kuraishia	Pichiomycetes	2
+P36592	rad52	8	F6D72B27_001390-T1	representative	1.8095	Ogataea	Pichiomycetes	2
+P36592	rad52	9	Q8NK72	reference	1.8217			
+P36592	rad52	10	F6E8FB49_009853-T1	representative	1.8319	Dothideomycetes sp.	Dothideomycetes	1
+Q12223	rad59	1	F54F6730_000800-T1	representative	0.0091	Saccharomyces	Saccharomycetes	229
+Q12223	rad59	2	F4834242_000787-T1	representative	0.0679	Saccharomyces	Saccharomycetes	1
+Q12223	rad59	3	FF60AB96_000995-T1	representative	0.1736	Saccharomyces	Saccharomycetes	1
+Q12223	rad59	4	F3D9B187_002711-T1	representative	0.1885	Saccharomyces	Saccharomycetes	16
+Q12223	rad59	5	F5F251C9_000615-T1	representative	0.4718	Saccharomyces	Saccharomycetes	1
+Q12223	rad59	6	FEB414AC_003467-T1	representative	1.1042	Nakaseomyces	Saccharomycetes	1
+Q12223	rad59	7	F88F43D9_003642-T1	representative	1.4553	Zygotorulaspora	Saccharomycetes	1
+Q12223	rad59	8	F25DDE8D_000853-T1	representative	1.5069	Oligophagozyma	Saccharomycetes	3
+Q12223	rad59	9	F4B223C1_001868-T1	representative	1.6046	Arxiozyma	Saccharomycetes	2
+Q12223	rad59	10	F1A3C74A_002384-T1	representative	1.7439	Saccharomycetaceae sp.	Saccharomycetes	17
+Q8NK72	rad52	1	Q9HGI2	reference	0.6188			
+Q8NK72	rad52	2	F7B004C4_004430-T1	representative	0.7060	Podospora	Sordariomycetes	23
+Q8NK72	rad52	3	FB0EEE97_007116-T1	representative	0.7746	Pseudogymnoascus	Leotiomycetes	533
+Q8NK72	rad52	4	F378BE93_000846-T1	representative	0.8637	Bretziella	Sordariomycetes	37
+Q8NK72	rad52	5	F6EBB999_007444-T1	representative	0.9568	Leucodecton	Lecanoromycetes	9
+Q8NK72	rad52	6	FA54F5CF_004060-T1	representative	0.9617	Ophiostoma	Sordariomycetes	4
+Q8NK72	rad52	7	FEB63BBA_006523-T1	representative	0.9811	Schaereria	Lecanoromycetes	707
+Q8NK72	rad52	8	F6E8FB49_009853-T1	representative	1.0697	Dothideomycetes sp.	Dothideomycetes	1
+Q8NK72	rad52	9	F0628B58_006095-T1	representative	1.1013	Pewenomyces	Eurotiomycetes	6
+Q8NK72	rad52	10	Q96UP6	reference	1.1053			
+Q96UP6	rad52	1	FD209798_007531-T1	representative	0.7254	Penicillium	Eurotiomycetes	43
+Q96UP6	rad52	2	FEB63BBA_006523-T1	representative	0.9286	Schaereria	Lecanoromycetes	707
+Q96UP6	rad52	3	FB0EEE97_007116-T1	representative	0.9686	Pseudogymnoascus	Leotiomycetes	533
+Q96UP6	rad52	4	F6E8FB49_009853-T1	representative	1.0172	Dothideomycetes sp.	Dothideomycetes	1
+Q96UP6	rad52	5	F0628B58_006095-T1	representative	1.0489	Pewenomyces	Eurotiomycetes	6
+Q96UP6	rad52	6	F6EBB999_007444-T1	representative	1.0649	Leucodecton	Lecanoromycetes	9
+Q96UP6	rad52	7	F084D539_004777-T1	representative	1.0769	Trypethelium	Dothideomycetes	16
+Q96UP6	rad52	8	FDA30E3C_015470-T1	representative	1.0896	Aureobasidium	Dothideomycetes	29
+Q96UP6	rad52	9	Q8NK72	reference	1.1053			
+Q96UP6	rad52	10	Q9HGI2	reference	1.1155			
+Q9HGI2	rad52	1	F7B004C4_004430-T1	representative	0.5701	Podospora	Sordariomycetes	23
+Q9HGI2	rad52	2	Q8NK72	reference	0.6188			
+Q9HGI2	rad52	3	FA54F5CF_004060-T1	representative	0.7421	Ophiostoma	Sordariomycetes	4
+Q9HGI2	rad52	4	FB0EEE97_007116-T1	representative	0.7848	Pseudogymnoascus	Leotiomycetes	533
+Q9HGI2	rad52	5	F378BE93_000846-T1	representative	0.8739	Bretziella	Sordariomycetes	37
+Q9HGI2	rad52	6	F6EBB999_007444-T1	representative	0.9670	Leucodecton	Lecanoromycetes	9
+Q9HGI2	rad52	7	FEB63BBA_006523-T1	representative	0.9913	Schaereria	Lecanoromycetes	707
+Q9HGI2	rad52	8	F6E8FB49_009853-T1	representative	1.0799	Dothideomycetes sp.	Dothideomycetes	1
+Q9HGI2	rad52	9	F0628B58_006095-T1	representative	1.1115	Pewenomyces	Eurotiomycetes	6
+Q9HGI2	rad52	10	Q96UP6	reference	1.1155			

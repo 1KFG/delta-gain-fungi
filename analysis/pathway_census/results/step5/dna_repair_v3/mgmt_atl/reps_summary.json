@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "atl": 62,
+  "mgmt": 140
+ },
+ "allocation": {
+  "atl": 62,
+  "mgmt": 140
+ },
+ "max_reps": 300,
+ "selected_atl": 62,
+ "selected_mgmt": 140,
+ "representatives_total": 202,
+ "representatives_selected": 202,
+ "clusters": 202,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -1,0 +1,121 @@
+id: uvrd
+verified: false
+routes: []
+steps:
+- id: srs2
+  name: 'Srs2 helicase (UvrD family) [S. cerevisiae: SRS2; S. pombe: srs2]'
+  ec: 5.6.2.4
+  refs:
+  - accession: P12954
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SRS2
+    pmid: '8419328'
+    verified: false
+    uniprot_checked: true
+  - accession: Q10213
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: srs2
+    pmid: '11452021'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q9USU3
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: fbh1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12039
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HMI1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P03018
+    species: Escherichia coli (strain K12)
+    gene_name: uvrD
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00580
+  - PF13361
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Removes Rad51 from single-stranded DNA. UniProt function text of P12954
+    (SRS2, Saccharomyces cerevisiae), quoted: "ATP-dependent DNA helicase involved
+    in DNA repair at least for UV-induced lesions. The polarity of the helicase activity
+    was determined to be 3'' to 5''" EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P12954 SRS2 (Saccharomyces cerevisiae) level A; Q10213 srs2 (Schizosaccharomyces
+    pombe) level B. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00580, PF13361; per reference: P12954 PF00580,PF13361 (1174 aa); Q10213 PF00580,PF13361
+    (887 aa). CUT (PROPOSED): UvrD-like helicase core (two Pfam domains); variable
+    C-terminus. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement
+    with the decoys is needed for a step call (paralog-rich or promiscuous family).
+    RISK: UvrD family: Srs2, Fbh1 and the mitochondrial Hmi1 share the core. CLASS:
+    repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: SRS2 (Saccharomyces
+    cerevisiae); srs2 (Schizosaccharomyces pombe). A gene name is valid only with
+    its organism.'
+- id: fbh1
+  name: 'F-box DNA helicase Fbh1 (UvrD family, Schizosaccharomyces pombe) [S. pombe:
+    fbh1; human: FBH1]'
+  ec: 5.6.2.4
+  refs:
+  - accession: Q9USU3
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: fbh1
+    pmid: '25165823'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P12954
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: SRS2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q10213
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: srs2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q12039
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: HMI1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P03018
+    species: Escherichia coli (strain K12)
+    gene_name: uvrD
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00580
+  - PF13361
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Saccharomyces cerevisiae has no reviewed Fbh1 (discover.py). A candidate
+    loss step. UniProt function text of Q9USU3 (fbh1, Schizosaccharomyces pombe),
+    quoted: "Involved in ATP-dependent DNA-unwinding in a 3'' to 5'' direction, and
+    ATP-ase activities stimulated by the single-stranded DNA-binding protein ssb1.
+    Essential for viability and normal growth of stationary phase cells and in the
+    absence of either srs2 or ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    Q9USU3 fbh1 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF00580, PF13361; per reference: Q9USU3 PF00580,PF13361
+    (878 aa). CUT (PROPOSED): N-terminal F-box and UvrD-like helicase core. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: SINGLE-REFERENCE STEP.
+    Gene-name trap: fbh1 is also a hydrophobin of Pleurotus ostreatus (MEASURED, discover.py).
+    CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene names: fbh1 (Schizosaccharomyces
+    pombe). A gene name is valid only with its organism.'

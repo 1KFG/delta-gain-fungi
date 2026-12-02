@@ -1,0 +1,157 @@
+id: ligase
+verified: false
+routes: []
+steps:
+- id: lig1
+  name: 'DNA ligase I (Cdc9 of Saccharomyces cerevisiae, Cdc17 of Schizosaccharomyces
+    pombe) [S. cerevisiae: CDC9; S. pombe: cdc17; human: LIG1]'
+  ec: 6.5.1.1
+  refs:
+  - accession: P04819
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CDC9
+    pmid: '1445910'
+    verified: false
+    uniprot_checked: true
+  - accession: P12000
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: cdc17
+    pmid: '469945'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q08387
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DNL4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O74833
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: lig4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P49916
+    species: Homo sapiens
+    gene_name: LIG3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q01159
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CEG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01068
+  - PF04675
+  - PF04679
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Gene-name trap: CDC17 of Saccharomyces cerevisiae is DNA polymerase alpha,
+    and CDC9 is a synonym of LIG4 in Candida albicans (MEASURED, discover.py). UniProt
+    function text of P04819 (CDC9, Saccharomyces cerevisiae), quoted: "DNA ligase
+    that seals nicks in double-stranded DNA during DNA replication, DNA recombination
+    and DNA repair. The mitochondrial form is required for mitochondrial DNA maintenance
+    but is non-essential while the nuclear form is essential for cell viability" EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P04819 CDC9 (Saccharomyces cerevisiae)
+    level A; P12000 cdc17 (Schizosaccharomyces pombe) level A. DOMAINS (Pfam ids of
+    the UniProt entries): common to all references: PF01068, PF04675, PF04679; per
+    reference: P04819 PF01068,PF04675,PF04679 (755 aa); P12000 PF01068,PF04675,PF04679
+    (768 aa). CUT (PROPOSED): DNA-binding, adenylation and OB-fold domains; the adenylation
+    domain is shared with ligase IV and ligase III. No reference is cut in this pass.
+    PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call
+    (paralog-rich or promiscuous family). RISK: ATP-dependent DNA ligase family: ligase
+    I, III and IV subfamilies. Likely present in every genome (replication enzyme).
+    Human LIG3 is a named leaf to detect ligase III-type genes. CLASS: repair. PROTECTANT
+    LINK (PROPOSED): none proposed. Gene names: CDC9 (Saccharomyces cerevisiae); cdc17
+    (Schizosaccharomyces pombe). A gene name is valid only with its organism.'
+- id: lig4
+  name: 'DNA ligase IV (Dnl4 of Saccharomyces cerevisiae, Lig4 of Schizosaccharomyces
+    pombe, Mus-53 of Neurospora crassa) [S. cerevisiae: DNL4; S. pombe: lig4; human:
+    LIG4]'
+  ec: 6.5.1.1
+  refs:
+  - accession: Q08387
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: DNL4
+    pmid: '9242411'
+    verified: false
+    uniprot_checked: true
+  - accession: O74833
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: lig4
+    pmid: '24847916'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SB49
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-53
+    pmid: '17003123'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CN08
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: LIG4
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  - accession: A8N936
+    species: Coprinopsis cinerea (strain Okayama-7 / 130 / ATCC MYA-4618 / FGSC 9003)
+    gene_name: LIG4
+    pmid: '20547848'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P04819
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CDC9
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P12000
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: cdc17
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P49916
+    species: Homo sapiens
+    gene_name: LIG3
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01068
+  - PF04675
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Ligation step of NHEJ. UniProt function text of Q08387 (DNL4, Saccharomyces
+    cerevisiae), quoted: "DNA ligase involved in DNA non-homologous end joining (NHEJ);
+    required for double-strand break (DSB) repair" EVIDENCE (GO evidence codes of
+    the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): Q08387 DNL4 (Saccharomyces cerevisiae) level A; O74833 lig4
+    (Schizosaccharomyces pombe) level B; Q7SB49 mus-53 (Neurospora crassa) level C;
+    P0CN08 LIG4 (Cryptococcus deneoformans) level C; A8N936 LIG4 (Coprinopsis cinerea)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF01068, PF04675; per reference: Q08387 PF00533,PF01068,PF04675,PF16589 (944 aa);
+    O74833 PF01068,PF04675,PF04679 (913 aa); Q7SB49 PF01068,PF04675,PF04679,PF16589
+    (1050 aa); P0CN08 PF01068,PF04675,PF04679,PF16589 (1079 aa); A8N936 PF00533,PF01068,PF04675,PF04679
+    (1025 aa). CUT (PROPOSED): DNA-binding, adenylation and OB-fold domains plus two
+    C-terminal BRCT domains; the BRCT pair separates ligase IV from ligase I. No reference
+    is cut in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed
+    for a step call (paralog-rich or promiscuous family). RISK: ATP-dependent ligase
+    family (see lig1). CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene
+    names: DNL4 (Saccharomyces cerevisiae); lig4 (Schizosaccharomyces pombe); mus-53
+    (Neurospora crassa); LIG4 (Cryptococcus deneoformans); LIG4 (Coprinopsis cinerea).
+    A gene name is valid only with its organism.'

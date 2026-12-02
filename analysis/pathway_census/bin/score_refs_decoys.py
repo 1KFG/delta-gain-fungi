@@ -8,6 +8,10 @@ every reference and every decoy of the pathway. It reports, per step:
   - a leave-one-out score for each own reference when the step has two or more references
     (the HMM is rebuilt without that reference, then the held-out reference is scored).
 A step with one reference has no leave-one-out result. That is reported, not hidden.
+A target is never counted as a decoy of a step when its accession is an own reference of that step
+(the same protein listed as a decoy or reference of another step). Column own_refs_listed_as_decoy
+counts these skipped targets. Before this rule max_decoy_score of a single-reference step could be the
+score of its own reference.
 
 Nothing here is a biological finding. Scores are bit scores of the best domain per target.
 """
@@ -43,6 +47,34 @@ def best_per_target(domtbl: pd.DataFrame) -> dict[str, float]:
     if domtbl.empty:
         return {}
     return domtbl.groupby("protein_id").score.max().to_dict()
+
+
+def floor_stats(sc, meta, step, own_accs, min_score):
+    """Decoy statistics of one step, with the own references of the step excluded.
+
+    sc: {target id: best score}. meta: {target id: (kind, step, accession)}. own_accs: accessions of the
+    own references of `step`. A target is skipped when it is an own reference record (kind ref, same step)
+    OR when its accession is an own reference accession. The second case is the artefact: a protein that is
+    a reference of this step and also a decoy (or a reference) of another step is the same protein, so
+    its score is the own score, not a decoy score.
+    Returns (max_decoy_score, rows_at_or_above_min, n_decoys_at_or_above, n_other_refs_at_or_above,
+    n_skipped_own_accession_targets). The last value counts targets skipped by accession only.
+    """
+    max_dec, rows, n_dec, n_oth, n_skip = None, [], 0, 0, 0
+    for t, v in sc.items():
+        k, s, acc = meta[t]
+        if k == "ref" and s == step:
+            continue
+        if acc in own_accs:
+            n_skip += 1
+            continue
+        if k == "decoy" and (max_dec is None or v > max_dec):
+            max_dec = v
+        if min_score is not None and v >= min_score:
+            rows.append(dict(step=step, target_kind=k, target_step=s, accession=acc, score=v))
+            n_dec += k == "decoy"
+            n_oth += k == "ref"
+    return max_dec, rows, n_dec, n_oth, n_skip
 
 
 def main() -> int:
@@ -89,18 +121,9 @@ def main() -> int:
         n_refs = len(own)
         missing = sum(v is None for v in own.values())
         min_score = min(own_scores) if own_scores and missing == 0 else None
-        n_dec = n_oth = 0
-        max_dec = None
-        for t, v in sc.items():
-            k, s, acc = meta[t]
-            if k == "ref" and s == step:
-                continue
-            if k == "decoy" and (max_dec is None or v > max_dec):
-                max_dec = v
-            if min_score is not None and v >= min_score:
-                above.append(dict(step=step, target_kind=k, target_step=s, accession=acc, score=v))
-                n_dec += k == "decoy"
-                n_oth += k == "ref"
+        own_accs = {meta[t][2] for t in own}
+        max_dec, above_rows, n_dec, n_oth, n_own_skipped = floor_stats(sc, meta, step, own_accs, min_score)
+        above.extend(above_rows)
         # leave-one-out
         loo_scores = []
         if n_refs >= 2:
@@ -128,6 +151,7 @@ def main() -> int:
             proposed_min_score=min_score,
             n_decoys_at_or_above=n_dec, max_decoy_score=max_dec,
             n_other_step_refs_at_or_above=n_oth,
+            own_refs_listed_as_decoy=n_own_skipped,
             loo_n=len(loo_scores), loo_not_found=len(loo_scores) - len(loo_found),
             loo_min=min(loo_found) if loo_found else None))
 

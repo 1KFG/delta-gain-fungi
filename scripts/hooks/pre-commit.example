@@ -1,0 +1,7 @@
+#!/bin/bash
+# Run the repository checks that exist in the working tree of this commit. Warn only.
+top=$(git rev-parse --show-toplevel) || exit 0
+if [ -x "$top/scripts/hooks/check_large_text.sh" ]; then
+  "$top/scripts/hooks/check_large_text.sh"
+fi
+exit 0

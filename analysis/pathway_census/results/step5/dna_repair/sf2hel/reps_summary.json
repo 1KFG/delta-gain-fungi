@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "xpb": 366,
+  "fancm": 247,
+  "blm": 10,
+  "xpd": 56
+ },
+ "allocation": {
+  "blm": 10,
+  "xpd": 56,
+  "fancm": 167,
+  "xpb": 167
+ },
+ "max_reps": 400,
+ "selected_blm": 10,
+ "selected_fancm": 167,
+ "selected_xpb": 167,
+ "selected_xpd": 56,
+ "representatives_total": 679,
+ "representatives_selected": 400,
+ "clusters": 679,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

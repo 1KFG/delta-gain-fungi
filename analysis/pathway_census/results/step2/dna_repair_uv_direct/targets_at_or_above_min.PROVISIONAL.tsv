@@ -1,0 +1,16 @@
+step	target_kind	target_step	accession	score
+atl	decoy	mgmt	Q9UTN9	221.3
+atl	decoy	mgmt	P0AFP2	250.8
+cpd_photolyase	decoy	cry_dash	P05066	897.5
+cpd_photolyase	decoy	cry_dash	P27526	1098.4
+cpd_photolyase	decoy	photolyase_64	P05066	897.5
+cpd_photolyase	decoy	photolyase_64	P27526	1098.4
+cry_dash	decoy	cpd_photolyase	Q7SI68	1231.8
+cry_dash	decoy	cpd_photolyase	Q84KJ5	724.9
+cry_dash	decoy	photolyase_64	Q7SI68	1231.8
+mgmt	decoy	atl	P26188	247.9
+mgmt	decoy	atl	P0AFH0	217.3
+mgmt	decoy	atl	P16455	250.7
+photolyase_64	decoy	cpd_photolyase	E9F0S1	1258.0
+photolyase_64	decoy	cpd_photolyase	J4WK53	1282.1
+photolyase_64	decoy	cry_dash	E9F0S1	1258.0

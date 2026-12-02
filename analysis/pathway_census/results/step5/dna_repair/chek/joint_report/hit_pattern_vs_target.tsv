@@ -1,0 +1,11 @@
+hmm_hits	target_of	proteins
+chek2	no_target	63228
+chek2	chek1	48230
+dun1	no_target	24120
+chek1	chek1	20327
+chek2+dun1	no_target	18489
+chek2+dun1	dun1	5306
+dun1	dun1	243
+chek2+dun1	chek1	153
+dun1	chek1	113
+chek1	no_target	8

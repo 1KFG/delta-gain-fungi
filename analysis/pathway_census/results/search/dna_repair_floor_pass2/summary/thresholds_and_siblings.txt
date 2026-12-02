@@ -1,0 +1,39 @@
+step	floor	rows	genomes	share	rows_per_genome(max)	sibling overlap (proteins, pass 1 sets)
+blm	20	333105	23326	0.9979	14.28(277)	fancm=9, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	34.3	147686	23286	0.9961	6.34(127)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	50	34086	9699	0.4149	3.51(80)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	75	15034	5261	0.2251	2.86(61)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	100	6815	3440	0.1472	1.98(55)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	157.9	2533	1852	0.0792	1.37(12)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	175.5	2199	1681	0.0719	1.31(7)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	250	1269	1050	0.0449	1.21(4)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	400	562	544	0.0233	1.03(2)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	500	250	244	0.0104	1.02(2)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+blm	733.4	103	103	0.0044	1.00(1)	fancm=0, srs2=0, fbh1=0, xpd=0, rad5=0
+xpb	0	29620	23109	0.9886	1.28(91)	xpd=0, xpf=0, rad16_ggr=117, csb=45, rad54=91, rdh54=225, rad5=0, xpc=0
+xpb	100	26654	23061	0.9865	1.16(75)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	250	26095	22989	0.9834	1.14(17)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	400	25731	22911	0.9801	1.12(6)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	500	25309	22857	0.9778	1.11(6)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	733.4	24840	22655	0.9692	1.10(5)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	936	24206	22197	0.9496	1.09(4)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+xpb	1280.8	6285	6066	0.2595	1.04(3)	xpd=0, xpf=0, rad16_ggr=0, csb=0, rad54=0, rdh54=0, rad5=0, xpc=0
+rad16_ggr	100	144617	23186	0.9919	6.24(55)	xpc=0, rad7_ggr=0, rad5=19960, csb=6, rad54=0, rdh54=1414, xpb=0, xpd=0
+rad16_ggr	157.9	56670	23092	0.9879	2.45(33)	xpc=0, rad7_ggr=0, rad5=14664, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	175.5	34693	22967	0.9825	1.51(28)	xpc=0, rad7_ggr=0, rad5=6401, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	250	23658	22780	0.9745	1.04(4)	xpc=0, rad7_ggr=0, rad5=7, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	400	23377	22647	0.9688	1.03(4)	xpc=0, rad7_ggr=0, rad5=0, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	500	23200	22515	0.9632	1.03(4)	xpc=0, rad7_ggr=0, rad5=0, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	733.4	22497	21912	0.9374	1.03(4)	xpc=0, rad7_ggr=0, rad5=0, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+rad16_ggr	935.9	9173	8848	0.3785	1.04(3)	xpc=0, rad7_ggr=0, rad5=0, csb=0, rad54=0, rdh54=0, xpb=0, xpd=0
+
+blm rows below old floor: 333002 genomes: 23326 genomes with a hit only below old floor: 23223
+xpb rows below old floor: 23335 genomes: 17459 genomes with a hit only below old floor: 17043
+rad16_ggr rows below old floor: 135444 genomes: 23176 genomes with a hit only below old floor: 14338
+
+xpb vs rdh54 shared rows 225 score min/median/max on xpb HMM [7.0, 13.1, 17.4]
+xpb vs rad16_ggr shared rows 117 score min/median/max on xpb HMM [8.4, 18.9, 25.8]
+xpb vs rad54 shared rows 91 score min/median/max on xpb HMM [12.2, 14.0, 16.1]
+xpb vs csb shared rows 45 score min/median/max on xpb HMM [7.1, 25.8, 27.0]
+rad16_ggr vs rad5 shared rows 19960 score min/median/max on rad16_ggr HMM [100.0, 166.1, 296.1]
+rad16_ggr vs xpb shared rows 0 score min/median/max on rad16_ggr HMM [nan, nan, nan]

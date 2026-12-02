@@ -1,0 +1,8 @@
+step	measure	trees	of	fraction
+ferric_reductase	default rule target exists	16	100	0.1600
+ferric_reductase	target leaf set equals the best-tree target	0	100	0.0000
+nox_a	default rule target exists	100	100	1.0000
+nox_a	target leaf set equals the best-tree target	43	100	0.4300
+nox_b	default rule target exists	100	100	1.0000
+nox_b	target leaf set equals the best-tree target	60	100	0.6000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	100	0.0000

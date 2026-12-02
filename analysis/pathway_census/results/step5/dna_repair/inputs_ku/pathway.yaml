@@ -1,0 +1,154 @@
+id: ku
+verified: false
+routes: []
+steps:
+- id: ku70
+  name: 'Ku70 (Yku70 of Saccharomyces cerevisiae, Pku70 of Schizosaccharomyces pombe,
+    Mus-51 of Neurospora crassa) [S. cerevisiae: YKU70; S. pombe: pku70; human: XRCC6
+    (Ku70)]'
+  ec: 3.6.4.12
+  refs:
+  - accession: P32807
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: YKU70
+    pmid: '11016833'
+    verified: false
+    uniprot_checked: true
+  - accession: O94395
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pku70
+    pmid: '11226171'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SA95
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-51
+    pmid: '15299145'
+    verified: false
+    uniprot_checked: false
+  - accession: Q5AVC7
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: ku70
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CO50
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: KU70
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q04437
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: YKU80
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9HGM8
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pku80
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF02735
+  - PF03730
+  - PF03731
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: Ku binds double-strand break ends first. Assigned to NHEJ
+    as its repair pathway. UniProt function text of P32807 (YKU70, Saccharomyces cerevisiae),
+    quoted: "Single-stranded DNA-dependent ATP-dependent helicase. Involved in non-homologous
+    end joining (NHEJ) DNA double strand break repair. DNA-binding is sequence-independent
+    but has a high affinity to nicks in double-stranded DNA and to the ends of duplex
+    DNA. ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): P32807 YKU70 (Saccharomyces
+    cerevisiae) level B; O94395 pku70 (Schizosaccharomyces pombe) level B; Q7SA95
+    mus-51 (Neurospora crassa) level C; Q5AVC7 ku70 (Aspergillus nidulans) level C;
+    P0CO50 KU70 (Cryptococcus deneoformans) level C. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF02735, PF03730, PF03731; per reference:
+    P32807 PF02735,PF03730,PF03731 (602 aa); O94395 PF02037,PF02735,PF03730,PF03731
+    (607 aa); Q7SA95 PF02037,PF02735,PF03730,PF03731 (645 aa); Q5AVC7 PF02037,PF02735,PF03730,PF03731
+    (629 aa); P0CO50 PF02735,PF03730,PF03731 (751 aa). CUT (PROPOSED): von Willebrand
+    A-like domain, Ku beta-barrel core and C-terminal arm; the core is shared with
+    Ku80. No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with
+    the decoys is needed for a step call (paralog-rich or promiscuous family). RISK:
+    Ku70 and Ku80 are paralogs: one joint tree. CLASS: recognition. PROTECTANT LINK
+    (PROPOSED): none proposed. Gene names: YKU70 (Saccharomyces cerevisiae); pku70
+    (Schizosaccharomyces pombe); mus-51 (Neurospora crassa); ku70 (Aspergillus nidulans);
+    KU70 (Cryptococcus deneoformans). A gene name is valid only with its organism.'
+- id: ku80
+  name: 'Ku80 (Yku80 of Saccharomyces cerevisiae, Pku80 of Schizosaccharomyces pombe,
+    Mus-52 of Neurospora crassa) [S. cerevisiae: YKU80; S. pombe: pku80; human: XRCC5
+    (Ku80)]'
+  ec: 3.6.4.12
+  refs:
+  - accession: Q04437
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: YKU80
+    pmid: '11016833'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9HGM8
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pku80
+    pmid: '12424244'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7RX73
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-52
+    pmid: '15299145'
+    verified: false
+    uniprot_checked: false
+  - accession: Q5B4H8
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: ku80
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P32807
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: YKU70
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: O94395
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: pku70
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF02735
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS: with Ku70. UniProt function text of Q04437 (YKU80, Saccharomyces
+    cerevisiae), quoted: "Single-stranded DNA-dependent ATP-dependent helicase. Involved
+    in non-homologous end joining (NHEJ) DNA double strand break repair. DNA-binding
+    is sequence-independent but has a high affinity to nicks in double-stranded DNA
+    and to the ends of duplex DNA. ..." EVIDENCE (GO evidence codes of the UniProt
+    entries, retrieved 2026-11-26; no paper was read; levels A-D are defined in the
+    file header): Q04437 YKU80 (Saccharomyces cerevisiae) level B; Q9HGM8 pku80 (Schizosaccharomyces
+    pombe) level B; Q7RX73 mus-52 (Neurospora crassa) level C; Q5B4H8 ku80 (Aspergillus
+    nidulans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF02735; per reference: Q04437 PF02735,PF03731 (629 aa); Q9HGM8 PF02735,PF08785
+    (695 aa); Q7RX73 PF02735,PF03731,PF08785 (725 aa); Q5B4H8 PF02735,PF03731,PF08785
+    (725 aa). CUT (PROPOSED): as ku70. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: As ku70. CLASS: recognition. PROTECTANT LINK (PROPOSED):
+    none proposed. Gene names: YKU80 (Saccharomyces cerevisiae); pku80 (Schizosaccharomyces
+    pombe); mus-52 (Neurospora crassa); ku80 (Aspergillus nidulans). A gene name is
+    valid only with its organism.'

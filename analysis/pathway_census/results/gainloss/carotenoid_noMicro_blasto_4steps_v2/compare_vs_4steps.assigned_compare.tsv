@@ -1,0 +1,5 @@
+step	tree	rows_old	rows_new	rows_only_old	rows_only_new	label_diff	step_id_diff	fusion_diff	support_diff	max_abs_support_diff	assigned_rows_old	assigned_rows_new	genomes_old	genomes_new	genomes_only_old	genomes_only_new
+phytoene_synthase	phytoene_synthase_v2	10863	10863	0	0	0	0	0	2227	0.32899999999999996	10815	10815	10003	10003	0	0
+phytoene_desaturase	phytoene_desaturase	9784	9784	0	0	0	0	0	979	0.016000000000000014	9760	9760	9473	9473	0	0
+lycopene_cyclase	lycopene_cyclase_v2	9530	9530	0	0	0	0	0	1659	0.06000000000000005	9492	9492	9277	9277	0	0
+cart	cart	5533	5533	0	0	0	0	0	280	0.020000000000000018	5303	5303	4610	4610	0	0

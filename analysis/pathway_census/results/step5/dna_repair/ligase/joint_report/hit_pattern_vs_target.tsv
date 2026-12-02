@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+lig1	lig1	22286
+lig4	lig4	21679
+lig4	lig1+lig4	464
+lig1	lig4	65
+lig1	no_target	16
+lig4	no_target	8
+lig1	lig1+lig4	2

@@ -1,0 +1,41 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+A2QUI2	heptaketide_pks	1	F220B693_006041-T1	representative	0.1577	Aspergillus	Eurotiomycetes	195
+A2QUI2	heptaketide_pks	2	F6F12D8E_004267-T1	representative	0.1999	Aspergillus	Eurotiomycetes	540
+A2QUI2	heptaketide_pks	3	F5C1E7AD_002977-T1	representative	0.2832	Aspergillus	Eurotiomycetes	23
+A2QUI2	heptaketide_pks	4	F5821478_002573-T1	representative	0.3481	Aspergillus	Eurotiomycetes	2
+A2QUI2	heptaketide_pks	5	FF848B96_007037-T1	representative	0.3508	Aspergillus	Eurotiomycetes	2
+A2QUI2	heptaketide_pks	6	Q03149	decoy	0.3532			
+A2QUI2	heptaketide_pks	7	F009EA01_006797-T1	representative	0.3700	Aspergillus	Eurotiomycetes	233
+A2QUI2	heptaketide_pks	8	FEA88614_003413-T1	representative	0.3871	Aspergillus	Eurotiomycetes	3
+A2QUI2	heptaketide_pks	9	Q4WZA8	reference	0.3871			
+A2QUI2	heptaketide_pks	10	F4858CCA_004693-T1	representative	0.3908	Aspergillus	Eurotiomycetes	445
+P79068	thn_synthase	1	FB68E2EB_010119-T1	representative	0.0623	Colletotrichum	Sordariomycetes	4
+P79068	thn_synthase	2	F0DD6423_001317-T1	representative	0.0679	Colletotrichum	Sordariomycetes	418
+P79068	thn_synthase	3	F2A7E855_002094-T1	representative	0.1260	Colletotrichum	Sordariomycetes	4
+P79068	thn_synthase	4	F48FF4E0_000757-T1	representative	0.1353	Colletotrichum	Sordariomycetes	1
+P79068	thn_synthase	5	FA91DCCD_007362-T1	representative	0.1915	Verticillium	Sordariomycetes	116
+P79068	thn_synthase	6	F178DE30_009772-T1	representative	0.1915	Verticillium	Sordariomycetes	2
+P79068	thn_synthase	7	F1A49648_015266-T1	representative	0.1915	Verticillium	Sordariomycetes	7
+P79068	thn_synthase	8	FA8BAD3C_007578-T1	representative	0.1915	Verticillium	Sordariomycetes	2
+P79068	thn_synthase	9	FAA99EC1_010821-T1	representative	0.1997	Verticillium	Sordariomycetes	4
+P79068	thn_synthase	10	FF244F67_006473-T1	representative	0.2467	Pleurotheciella	Sordariomycetes	1
+Q4WZA8	heptaketide_pks	1	FEA88614_003413-T1	representative	0.0000	Aspergillus	Eurotiomycetes	3
+Q4WZA8	heptaketide_pks	2	F4858CCA_004693-T1	representative	0.0349	Aspergillus	Eurotiomycetes	445
+Q4WZA8	heptaketide_pks	3	F6F12D8E_004267-T1	representative	0.2987	Aspergillus	Eurotiomycetes	540
+Q4WZA8	heptaketide_pks	4	F5821478_002573-T1	representative	0.3764	Aspergillus	Eurotiomycetes	2
+Q4WZA8	heptaketide_pks	5	FF848B96_007037-T1	representative	0.3791	Aspergillus	Eurotiomycetes	2
+Q4WZA8	heptaketide_pks	6	Q03149	decoy	0.3814			
+Q4WZA8	heptaketide_pks	7	A2QUI2	reference	0.3871			
+Q4WZA8	heptaketide_pks	8	F009EA01_006797-T1	representative	0.3982	Aspergillus	Eurotiomycetes	233
+Q4WZA8	heptaketide_pks	9	F220B693_006041-T1	representative	0.4077	Aspergillus	Eurotiomycetes	195
+Q4WZA8	heptaketide_pks	10	FF87C5BA_006374-T1	representative	0.4205	Aspergillus	Eurotiomycetes	3
+Q9Y7A7	hexaketide_pks	1	FB376A6A_000385-T1	representative	0.0043	Exophiala	Eurotiomycetes	3
+Q9Y7A7	hexaketide_pks	2	FF5F397B_013028-T1	representative	0.0727	Hypoxylon	Sordariomycetes	1
+Q9Y7A7	hexaketide_pks	3	F9FC864F_000612-T1	representative	0.1198	Phialophora	Eurotiomycetes	183
+Q9Y7A7	hexaketide_pks	4	F27D7B79_009998-T1	representative	0.2100	Cyphellophora	Eurotiomycetes	4
+Q9Y7A7	hexaketide_pks	5	FDFA1A9D_006875-T1	representative	0.2580	Muellerella	Eurotiomycetes	1
+Q9Y7A7	hexaketide_pks	6	FAD219BA_001905-T1	representative	0.2693	Neophaeococcomyces	Eurotiomycetes	24
+Q9Y7A7	hexaketide_pks	7	FBD2A023_009273-T1	representative	0.3129	Epibryon	Eurotiomycetes	7
+Q9Y7A7	hexaketide_pks	8	FFE09323_001758-T1	representative	0.5940	Botryolepraria	Lecanoromycetes	8
+Q9Y7A7	hexaketide_pks	9	FD3C2FB7_008325-T1	representative	0.6361	Pyrenula	Eurotiomycetes	1
+Q9Y7A7	hexaketide_pks	10	F665ECE5_004365-T1	representative	0.6719	Pyrenula	Eurotiomycetes	2

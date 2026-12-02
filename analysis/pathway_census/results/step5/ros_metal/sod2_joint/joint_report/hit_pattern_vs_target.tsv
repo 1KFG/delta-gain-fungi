@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+sod_cu_only	sod_cu_only	24209
+sod_cuzn	sod_cuzn	22046
+ccs1	ccs1	19984
+sod_cuzn	no_target	666
+sod_cu_only	ccs1	3
+sod_cu_only	no_target	3
+sod_cu_only+sod_cuzn	sod_cuzn	1

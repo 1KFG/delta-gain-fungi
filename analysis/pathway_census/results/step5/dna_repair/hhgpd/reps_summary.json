@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "nthl1": 221,
+  "alka": 366,
+  "ogg1": 163,
+  "mutyh": 120
+ },
+ "allocation": {
+  "mutyh": 100,
+  "ogg1": 100,
+  "nthl1": 100,
+  "alka": 100
+ },
+ "max_reps": 400,
+ "selected_alka": 100,
+ "selected_mutyh": 100,
+ "selected_nthl1": 100,
+ "selected_ogg1": 100,
+ "representatives_total": 870,
+ "representatives_selected": 400,
+ "clusters": 870,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

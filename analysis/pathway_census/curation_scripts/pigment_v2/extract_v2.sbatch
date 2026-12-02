@@ -1,4 +1,5 @@
 #!/bin/bash
+# RECORD: run with the older extract interface (--searched, --alias, --newer-than; seqdb fallback for genomes rewritten after the search). After the merge of main (PR #34) extract reads the protein file the search used via --proteins-manifest/--aliases (PC_MANIFEST, PC_ALIASES; see results/manifests/chunk_manifest.size1000.tsv.zst); --newer-than was not carried over. Re-running this script needs that change.
 # Extract the domains of one step from the MERGED candidate set (re-searched genomes replaced), reading each protein from the file named in searched.chunk*.tsv (the current file; no seqdb fallback, no --newer-than).
 # Also writes candidates_step.tsv (rows of the step). Env: PC_ROOT PC_STEP PC_SEARCH (results/search/<name>) PC_OUT. 2026-11-28.
 #SBATCH -p intel

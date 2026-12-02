@@ -1,0 +1,82 @@
+step	module	label
+mlh1	dna_repair_mmr	target
+mlh2	dna_repair_mmr	target
+mlh3	dna_repair_mmr	target
+pms2	dna_repair_mmr	target
+msh1	dna_repair_mmr	target
+msh2	dna_repair_mmr	target
+msh3	dna_repair_mmr	target
+msh6	dna_repair_mmr	target
+dmc1	dna_repair_hr	target
+rad51	dna_repair_hr	target
+rad55	dna_repair_hr	target
+rad57	dna_repair_hr	target
+rad52	dna_repair_hr	family present
+rad59	dna_repair_hr	family present
+csb	dna_repair_ner	target
+rad16_ggr	dna_repair_ner	target
+rad5	dna_repair_tls	target
+rad54	dna_repair_hr	target
+rdh54	dna_repair_hr	family present
+fbh1	dna_repair_hr	family present
+srs2	dna_repair_hr	family present
+blm	dna_repair_hr	target
+fancm	dna_repair_hr	family present
+xpb	dna_repair_ner	target
+xpd	dna_repair_ner	target
+cpd_photolyase	dna_repair_uv_direct	target
+cry_dash	dna_repair_uv_direct	target
+photolyase_64	dna_repair_uv_direct	target
+exo1	dna_repair_mmr	target
+fen1	dna_repair_ber	target
+xpg	dna_repair_ner	target
+ercc1	dna_repair_ner	target
+mus81	dna_repair_hr	target
+xpf	dna_repair_ner	target
+alka	dna_repair_ber	target
+mutyh	dna_repair_ber	target
+nthl1	dna_repair_ber	target
+ogg1	dna_repair_ber	target
+tdg	dna_repair_ber	target
+ung	dna_repair_ber	target
+lig1	dna_repair_ber	target
+lig4	dna_repair_nhej	family present
+ku70	dna_repair_nhej	target
+ku80	dna_repair_nhej	target
+polh	dna_repair_tls	target
+polk	dna_repair_tls	target
+rev1	dna_repair_tls	target
+chek1	dna_damage_sensing_checkpoint	family present
+chek2	dna_damage_sensing_checkpoint	family present
+dun1	dna_damage_sensing_checkpoint	target
+atm	dna_damage_sensing_checkpoint	target
+atr	dna_damage_sensing_checkpoint	target
+atl	dna_repair_uv_direct	target
+mgmt	dna_repair_uv_direct	target
+ddb1	dna_damage_sensing_checkpoint	family present
+csa	dna_repair_ner	family present
+alkb	dna_repair_uv_direct	family present
+parp	dna_damage_sensing_checkpoint	family present
+rad6	dna_repair_tls	target
+polx	dna_repair_nhej	family present
+apex2	dna_repair_ber	family present
+endo4	dna_repair_ber	family present
+tdp1	dna_repair_ber	family present
+mpg	dna_repair_ber	family present
+uvde	dna_repair_uv_direct	family present
+rev7	dna_repair_tls	family present
+rad18	dna_repair_tls	family present
+rev3	dna_repair_tls	family present
+rad1	dna_damage_sensing_checkpoint	family present
+rad17	dna_damage_sensing_checkpoint	family present
+rpa1	dna_damage_sensing_checkpoint	family present
+topbp1	dna_damage_sensing_checkpoint	family present
+rfx	dna_damage_sensing_checkpoint	family present
+timeless	dna_damage_sensing_checkpoint	family present
+tipin	dna_damage_sensing_checkpoint	family present
+xpc	dna_repair_ner	family present
+rad23	dna_repair_ner	family present
+xpa	dna_repair_ner	family present
+rad7_ggr	dna_repair_ner	family present
+mre11	dna_repair_hr	family present
+rad50	dna_repair_hr	family present

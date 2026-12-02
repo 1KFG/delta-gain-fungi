@@ -1,0 +1,57 @@
+Loading R/4.2.0
+  Loading requirement: java/21.0.7 texlive/20220403 pandoc/2.17.1.1
+    workspace/scratch
+Warning message:
+package ‘ape’ was built under R version 4.2.2 
+absent tips: 67  in blocks of size >= 2: 12  singletons: 55  blocks (size>=2): 3 
+ block_size         top_class n_top_class             classes
+          7     Pichiomycetes           7     Pichiomycetes:7
+          3    Agaricomycetes           3    Agaricomycetes:3
+          2     Pichiomycetes           2     Pichiomycetes:2
+          1   Lecanoromycetes           1   Lecanoromycetes:1
+          1   Lecanoromycetes           1   Lecanoromycetes:1
+          1   Lecanoromycetes           1   Lecanoromycetes:1
+          1   Lecanoromycetes           1   Lecanoromycetes:1
+          1    Eurotiomycetes           1    Eurotiomycetes:1
+          1    Eurotiomycetes           1    Eurotiomycetes:1
+          1     Leotiomycetes           1     Leotiomycetes:1
+          1   Sordariomycetes           1   Sordariomycetes:1
+          1 Exobasidiomycetes           1 Exobasidiomycetes:1
+          1    Agaricomycetes           1    Agaricomycetes:1
+          1    Agaricomycetes           1    Agaricomycetes:1
+          1    Agaricomycetes           1    Agaricomycetes:1
+                  class n_tips n_absent frac_absent
+         Agaricomycetes    318       22       0.069
+          Pichiomycetes     66       16       0.242
+        Lecanoromycetes    164        4       0.024
+       Chytridiomycetes     35        3       0.086
+         Eurotiomycetes     70        2       0.029
+        Saccharomycetes     42        2       0.048
+       Dipodascomycetes     22        2       0.091
+         Zoopagomycetes      8        2       0.250
+        Sordariomycetes    279        1       0.004
+          Leotiomycetes     89        1       0.011
+          Pezizomycetes     31        1       0.032
+      Exobasidiomycetes     16        1       0.062
+             (no class)     14        1       0.071
+    Blastocladiomycetes      5        1       0.200
+ Neocallimastigomycetes      5        1       0.200
+    Caulochytriomycetes      1        1       1.000
+  Monoblepharidomycetes      1        1       1.000
+        Neolectomycetes      1        1       1.000
+         Olpidiomycetes      1        1       1.000
+     Pneumocystomycetes      1        1       1.000
+  Schizosaccharomycetes      1        1       1.000
+        Wallemiomycetes      1        1       1.000
+                step internal_nodes called_present called_absent uncertain
+   phytoene_synthase           1608            818           760        30
+ phytoene_desaturase           1608            800           784        24
+    lycopene_cyclase           1608            776           802        30
+                cart           1608            253          1349         6
+       ggpp_synthase           1608           1599             9         0
+
+internal      tip 
+       3       55 
+
+ Pichiomycetes Agaricomycetes 
+             2              1 

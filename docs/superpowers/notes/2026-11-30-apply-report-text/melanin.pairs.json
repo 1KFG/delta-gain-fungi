@@ -1,0 +1,601 @@
+{
+ "set": "melanin",
+ "meta": {
+  "target_default": "/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/reports/melanin/REPORT.md",
+  "regen_blocks": true
+ },
+ "pairs": [
+  {
+   "section": "Top callout bullet 2",
+   "old": "- A `target` call means that a protein sits in a tree region bounded by the labelled leaves put in that step's tree (references, decoys, named members, outgroups). The call depends on which leaves were chosen. It is not an ortholog call. For `ayg1`, `mco_abr1`, `hmga`, `laccase_diphenol`, `tyrosinase` and `hppd` the target holds almost every candidate, so the call carries little or no information beyond \"the HMM hit\".",
+   "new": "- A `target` call means that a protein sits in a tree region bounded by the labelled leaves put in that step's tree (references, decoys, named members, outgroups). The call depends on which leaves were chosen. It is not an ortholog call. A step is labelled `target` only if three terms hold (owner rule of 2026-11-28, applied 2026-11-29): the target holds at most 90% of the tree leaves, the target region exists in at least 80% of the bootstrap trees, and at least 50% of the step's proteins are not in the target of another step. Five steps are labelled **family present** and are not placed calls: `t4hn_reductase` (target region in 48 of 100 bootstrap trees), `ayg1` (target holds 267 of 283 leaves, 94.4%), `tyrosinase` (1,007 of 1,010 leaves, 99.7%), `hppd` (662 of 667) and `hmga` (75 of 76). `mco_abr1` and `laccase_diphenol` stay `target` by owner ruling. In the clade-by-step heatmaps a dagger marks a blue step whose target holds at least 95% of its placed candidate proteins (owner rule, 2026-11-30; counted on the tree call, before the Fet3 filter): `heptaketide_pks`, `t3hn_reductase`, `mco_abr1` and `laccase_diphenol`. For these the call is close to an HMM hit. `scytalone_dehydratase` (93.8%) has no dagger. `laccase_abr2` is `target` with a leaf-set flag: the region exists in 100 of 100 bootstrap trees, but the median Jaccard of its leaf set with the target is 0.317 (flag below 0.5).",
+   "source": "relabel 4.1 + dagger-rule 5 (dagger sentence replaces 'dagger in the heatmap' for mco_abr1 and laccase_diphenol only)",
+   "action": "apply",
+   "id": "mel001"
+  },
+  {
+   "section": "Top callout bullet 3",
+   "old": "- The tyrosinase and hppd trees have only 3 and 4 labelled leaves outside the target. \"Tyrosinase placed\" and \"hppd placed\" read as \"family present\".",
+   "new": "- The tyrosinase and hppd trees have only 3 and 4 labelled leaves outside the target. Both are labelled family present.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel002"
+  },
+  {
+   "section": "Top callout bullet 4 (PKS), added sentence",
+   "old": "There is no outgroup in the PKS tree.",
+   "new": "There is no outgroup in the PKS tree. The target region of `thn_synthase`, `hexaketide_pks` and `heptaketide_pks` exists in 88, 99 and 81 of 100 NNI bootstrap trees (full-length tree).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel003"
+  },
+  {
+   "section": "Top callout bullet 6",
+   "old": "- The per-species comparison (section 6) uses placed-step calls only. Its presence rules are PROPOSED. A different reasonable rule moves the counts by thousands of species (section 6.3). The comparison reports counts only.",
+   "new": "- The per-species comparison (section 6) uses placed-step calls only. `t4hn_reductase`, `ayg1` and `tyrosinase` are no longer placed steps, so the rules and counts of section 6 changed (section 6.2). The L-DOPA side has no tyrosinase left: 250 genomes are positive (`laccase_diphenol` 215 genomes and 35 more with both Asp-melanin steps). A different reasonable rule moves the counts by thousands of species. The comparison reports counts only.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel004"
+  },
+  {
+   "section": "Top callout bullet 7",
+   "old": "- Gain and loss (section 7) cover the placed steps only. Co-loss of `t4hn_reductase` with four other DHN steps exceeds the matched null, with q floor 0.036 at N = 2,000. Model choice (ARD against ER) changes gain counts strongly.",
+   "new": "- Gain and loss (section 7) cover 7 placed DHN steps. `t4hn_reductase` and `ayg1` are family present and are not modelled, so the co-loss results that involved `t4hn_reductase` (5 of 144 tests at q below 0.05 before) no longer exist. Matched-null result of the 7-step run: 0 of 84 tests with q below 0.05 (smallest q 0.866). `mco_abr1` is counted without the 254 proteins that also hit the Fet3 HMM (owner ruling 2026-11-29). Model choice (ARD against ER) changes gain counts strongly.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel005"
+  },
+  {
+   "section": "Section 1 item 1",
+   "old": "Of the 15 melanin steps, 12 are placed on a tree, 3 are PKS steps placed on one joint tree, and none is left as a search-hit step (section 3).",
+   "new": "Of the 15 melanin steps, 12 are placed on a tree and 3 are PKS steps placed on one joint tree, and none is left as a search-hit step (section 3). By the stability rule 10 of the 15 are `target` and 5 are `family present` (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`; section 4.1).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel006"
+  },
+  {
+   "section": "Section 1 item 2",
+   "old": "2. **Step presence differs by clade.** Placed `tyrosinase` calls are in 14,219 of 23,376 genomes (60.8 %), `thn_synthase` in 3,124 (13.4 %), `heptaketide_pks` in 2,091 (8.9 %), `hexaketide_pks` in 600 (2.6 %). Placed PKS calls are almost all in Ascomycota; placed tyrosinase calls are in Ascomycota (12,643 of 19,203) and Basidiomycota (1,491 of 3,242) (section 5).",
+   "new": "2. **Step presence differs by clade.** `thn_synthase` is placed in 3,124 of 23,376 genomes (13.4 %), `heptaketide_pks` in 2,091 (8.9 %), `hexaketide_pks` in 600 (2.6 %). A protein in the `tyrosinase` target region (family present, not a placed call) is in 14,219 genomes (60.8 %): Ascomycota 12,643 of 19,203 and Basidiomycota 1,491 of 3,242. Placed PKS calls are almost all in Ascomycota (section 5).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel007"
+  },
+  {
+   "section": "Section 1 item 3",
+   "old": "3. **The headline per-species comparison.** Under the PROPOSED headline rules (`D_pks`, `L_route`), of 7,387 species: DHN only 133, L-DOPA only 2,933, both 1,725, neither 2,596. At genome level (23,376): 316, 9,232, 5,207, 8,621 (section 6).",
+   "new": "3. **The per-species comparison.** Under the placed-step rules (`D_pks`, `L_route`), of 7,387 species: DHN only 1,858, L-DOPA only 20, both 0, neither 5,509. At genome level (23,376): 5,523, 250, 0, 17,603 (section 6). The earlier headline (133, 2,933, 1,725, 2,596 species; 316, 9,232, 5,207, 8,621 genomes) counted the `tyrosinase` family as a placed L-DOPA step. With the tyrosinase-family hit counted as family-level evidence, the counts are unchanged by the Fet3 ruling (`tables_mco_only/sensitivity_four_class.tsv`).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel008"
+  },
+  {
+   "section": "Section 1 item 4",
+   "old": "4. **The result depends on the rule.** The strict yaml-route rule gives DHN only 2, L-DOPA only 3,969, both 689, neither 2,727 species. The wide rule (any placed step) gives 162, 1,714, 2,949, 2,562. The strict rule is small because no genome has all placed steps of the hexaketide or heptaketide route: 1,214 genomes have `heptaketide_pks`, `ayg1`, `t4hn_reductase` and `scytalone_dehydratase` placed and none of them has a placed `t3hn_reductase` (section 6.3).",
+   "new": "4. **The result depends on the rule.** The strict yaml-route rule (placed steps only: the PKS step, `scytalone_dehydratase`, `t3hn_reductase`) gives DHN only 703, L-DOPA only 20, both 0, neither 6,664 species. The wide rule (any placed step) gives 2,967, 19, 15, 4,386. The strict rule is small outside route (a) because almost no genome has all placed steps of the hexaketide or heptaketide route: 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed and none has a placed `t3hn_reductase`; for the hexaketide route 559 genomes and 1 (section 6.3).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel009"
+  },
+  {
+   "section": "Section 1 item 5",
+   "old": "5. **The L-DOPA side is dominated by the tyrosinase family.** `L_route` is positive in 14,439 genomes, of which 14,219 have placed `tyrosinase`. Without the tyrosinase family only 250 genomes are positive (`laccase_diphenol` 215 genomes, and 35 more genomes with both Asp-melanin steps; section 6.3).",
+   "new": "5. **The L-DOPA side has no tyrosinase left.** `tyrosinase` is family present (1,007 of 1,010 tree leaves in the target), so `L_route` counts only `laccase_diphenol` (215 genomes) and genomes with both Asp-melanin steps (35 more): 250 genomes (section 6.3). With the tyrosinase family counted, 14,439 genomes were positive.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel010"
+  },
+  {
+   "section": "Section 4.1 Table 2 row mco_abr1 (inside the generated 'placement' block)",
+   "old": "| `mco_abr1` | `mco_abr1` | 1,918 | 1,918 | 0 | 0 | 1,897 | 23,376 |",
+   "new": "| `mco_abr1` | `mco_abr1`, without the 254 Fet3 dual-hit proteins | 1,918 | 1,664 | 0 | 0 | 1,647 | 23,376 |",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel011"
+  },
+  {
+   "section": "Section 4.1 Table 2 row ayg1 label",
+   "old": "| `ayg1` | `ayg1` | 11,836 |",
+   "new": "| `ayg1` | `ayg1` (family present) | 11,836 |",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel012"
+  },
+  {
+   "section": "Section 4.1 Table 2 row t4hn_reductase label",
+   "old": "| `t4hn_reductase` | `t4hn_reductase` | 10,010 |",
+   "new": "| `t4hn_reductase` | `t4hn_reductase` (family present) | 10,010 |",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel013"
+  },
+  {
+   "section": "Section 4.1 Table 2 row tyrosinase label",
+   "old": "| `tyrosinase` | `tyrosinase_v2_allplace` | 50,452 |",
+   "new": "| `tyrosinase` | `tyrosinase_v2_allplace` (family present) | 50,452 |",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel014"
+  },
+  {
+   "section": "Section 4.1 Table 2 labels paragraph",
+   "old": "Reading traps for Table 2:\n",
+   "new": "Table 2 labels. `target`: `thn_synthase`, `hexaketide_pks`, `heptaketide_pks`, `t3hn_reductase`, `scytalone_dehydratase`, `laccase_abr2` (leaf-set flag), `mco_abr1`, `laccase_diphenol`, `aspulvinone_e_synthase`, `asp_melanin_tyrosinase`. `family present`: `t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`. Source of the three terms: `term_b_table.tsv` (`wt_bootstrap`) and the exclusivity note of 2026-11-29 (`wt_notes`).\n\nReading traps for Table 2:\n",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel015"
+  },
+  {
+   "section": "Section 4.1 trap 1 (+ two new traps)",
+   "old": "- **A large target is not a result.** `tyrosinase`: target 1,007 of 1,010 leaves (3 vertebrate outgroups outside); 50,447 of the 50,452 candidate rows are target (5 rows were not placed). `hppd_v2`: target 662 of 667 leaves. `ayg1` 11,835 of 11,835, `mco_abr1` 1,918 of 1,918, `hmga` 2,313 of 2,313 (one archaeal outgroup). In these steps the target says \"near the references in a tree with few neighbours\".",
+   "new": "- **A large target is not a result.** `tyrosinase`: target 1,007 of 1,010 leaves (99.7%; 3 vertebrate outgroups outside); 50,447 of the 50,452 candidate rows are target (5 rows were not placed). `hppd_v2`: 662 of 667 leaves (99.3%). `ayg1`: 267 of 283 leaves (94.4%) and 11,835 of 11,836 candidates. `hmga`: 75 of 76 leaves (98.7%; one archaeal outgroup). These five are labelled family present (term (a): at most 90% of the leaves). `mco_abr1` (106 of 124 leaves, 85.5%; 1,918 of 1,918 candidates in the target) and `laccase_diphenol` (70 of 87 leaves, 80.5%; 402 of 402) pass term (a) and stay `target`; in these two the target still holds nearly all candidates, so the call is close to an HMM hit. The same holds for `t3hn_reductase` (2,236 of 2,236 placed) and `heptaketide_pks` (2,123 of 2,130 placed): the dagger rule of 2026-11-30 marks all four (target holds at least 95% of the placed candidates). For `mco_abr1` 254 of the 1,918 proteins also hit the Fet3 HMM and are removed (owner ruling 2026-11-29): 1,664 remain. In these steps the target says \"near the references in a tree with few neighbours\".\n- **`t4hn_reductase` is family present although 8,457 of 10,010 candidates are target.** The target region (192 of 281 leaves) exists in 48 of 100 bootstrap trees (the rule needs 80). Its median Jaccard with the target is 0.946 where the region exists and 0.0 if a tree without the region counts as 0. The step is not modelled in section 7.\n- **`laccase_abr2` carries a leaf-set flag.** The target region (82 of 267 leaves) exists in 100 of 100 bootstrap trees, but only 29 of them have exactly the same leaf set, and the median Jaccard is 0.317. The target label is kept (owner ruling). Read its counts as 'a region near the references', not as a fixed set of leaves.",
+   "source": "relabel 4.3 + dagger-rule 3 (t3hn_reductase and heptaketide_pks daggers added to the sentence). Two new trap bullets are inserted directly after trap 1.",
+   "action": "apply",
+   "id": "mel016"
+  },
+  {
+   "section": "Section 4.2 support sentence, added",
+   "old": "The node that joins the four references of the three steps: FBP 66, TBE 0.965.",
+   "new": "The node that joins the four references of the three steps: FBP 66, TBE 0.965. The target region exists in 88, 99 and 81 of 100 NNI bootstrap trees for `thn_synthase`, `hexaketide_pks` and `heptaketide_pks`. For `heptaketide_pks` this is 1 tree above the 80 line.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel017"
+  },
+  {
+   "section": "Section 4.3 overlap bullet, added",
+   "old": "`laccase_abr2` and `mco_abr1` share the same 4 proteins in 3 genomes.",
+   "new": "`laccase_abr2` and `mco_abr1` share the same 4 proteins in 3 genomes. None of the 254 removed proteins is among them (checked).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel018"
+  },
+  {
+   "section": "Section 5 first paragraph (extension: sixth alias row)",
+   "old": "with the 5 re-annotated genomes mapped through the alias file",
+   "new": "with the 6 re-annotated genomes mapped through the alias file",
+   "source": "addendum section 4 (extension, not listed there)",
+   "action": "apply",
+   "id": "mel019"
+  },
+  {
+   "section": "Figure 1 caption",
+   "old": "*Percent of searched genomes with a placed call, by class (classes with 25 or more genomes; class size in brackets). Blue panels are placed steps. The grey panel is family present, not a placed step. This figure is evidence for where each step has placed calls, not for pathway presence: a blank cell is \"no placed call\", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a PKS hit row and 5 have a placed call. Classes with no label (177 genomes) are drawn as \"(no label)\". [PDF](figures/out/fig1_step_presence_by_class.pdf)*",
+   "new": "*Percent of searched genomes (23,376; class size in brackets, classes with 25 or more genomes) with a placed call. Blue panels are the 7 placed DHN steps and the 3 placed L-DOPA steps. The grey panel holds the 5 family present steps (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`); its numbers are the share of genomes with a protein in the step's target region, and they are not placed calls. `mco_abr1` is drawn without the 254 proteins that also hit the Fet3 HMM (1,647 genomes, 7.0%). This figure is evidence for where each placed step has a call, not for pathway presence: a blank cell is \"no placed call\", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a PKS hit row and 5 have a placed call. Classes with no label (177 genomes) are drawn as \"(no label)\". [PDF](figures/out/fig1_step_presence_by_class.pdf)*",
+   "source": "figures-addendum section 2",
+   "action": "apply",
+   "id": "mel020"
+  },
+  {
+   "section": "Section 6.2 first paragraph",
+   "old": "Rules are built from placed-step calls only. No step in either pathway is a search-hit-only step (`atp_grasp_ligase` is mycosporine). `hppd` and `hmga` are family present and are not counted. The PKS steps count by reaction, with the \"any DHN PKS\" column. A search-hit level rule is shown once, as a contrast, and is not a placed call.",
+   "new": "Rules are built from placed-step calls only. Placed steps are the 7 DHN steps `thn_synthase`, `hexaketide_pks`, `heptaketide_pks`, `t3hn_reductase`, `scytalone_dehydratase`, `laccase_abr2`, `mco_abr1` and the 3 L-DOPA steps `laccase_diphenol`, `aspulvinone_e_synthase`, `asp_melanin_tyrosinase`. `t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd` and `hmga` are family present and are not counted. The yaml routes are applied without the family-present steps. The PKS steps count by reaction, with the \"any DHN PKS\" column. A search-hit level rule is shown once, as a contrast, and is not a placed call. `mco_abr1` is counted without the 254 Fet3 dual-hit proteins.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel021"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "any placed call in any of the 9 DHN steps",
+   "new": "any placed call in any of the 7 placed DHN steps",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel022"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `D_route` | all placed steps of at least one yaml PKS route (strict) |",
+   "new": "| `D_route` | all placed steps of at least one yaml PKS route (strict; `t4hn_reductase` and `ayg1` not required) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel023"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "any placed call in tyrosinase, laccase_diphenol, aspulvinone_e_synthase or asp_melanin_tyrosinase",
+   "new": "any placed call in laccase_diphenol, aspulvinone_e_synthase or asp_melanin_tyrosinase",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel024"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `L_dopa` | tyrosinase or laccase_diphenol placed (the two routes that oxidise L-tyrosine or L-DOPA or diphenols) |",
+   "new": "| `L_dopa` | laccase_diphenol placed |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel025"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `L_tyr` | tyrosinase placed |",
+   "new": "| `L_tyr` | tyrosinase family present (target region hit; contrast only, not placed) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel026"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `L_route` | complete route: tyrosinase, or laccase_diphenol, or both Asp-melanin steps (headline) |",
+   "new": "| `L_route` | complete route: laccase_diphenol, or both Asp-melanin steps (headline; equals `L_nontyr` now) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel027"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `route_pks_thn` | all placed steps of yaml route pks_thn |",
+   "new": "| `route_pks_thn` | all placed steps of yaml route pks_thn (thn_synthase, scytalone_dehydratase, t3hn_reductase) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel028"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `route_pks_hexaketide` | all placed steps of yaml route pks_hexaketide |",
+   "new": "| `route_pks_hexaketide` | all placed steps of yaml route pks_hexaketide (hexaketide_pks, scytalone_dehydratase, t3hn_reductase) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel029"
+  },
+  {
+   "section": "Section 6.2 Table 5 definition cell (generated block; run the block generator first)",
+   "old": "| `route_pks_heptaketide` | all placed steps of yaml route pks_heptaketide |",
+   "new": "| `route_pks_heptaketide` | all placed steps of yaml route pks_heptaketide (heptaketide_pks, scytalone_dehydratase, t3hn_reductase) |",
+   "source": "relabel 4.4 Table 5 (definitions only; numbers come from make_report_tables.py)",
+   "action": "apply",
+   "id": "mel030"
+  },
+  {
+   "section": "Section 6.2 headline paragraph: counts",
+   "old": "(Table 5: 1,892 genomes for `pks_thn`, 0 for the hexaketide and heptaketide routes). That choice is made with hindsight, and the strict result stays in the tables.",
+   "new": "(Table 5: 1,968 genomes for `pks_thn`, 1 for the hexaketide route and 0 for the heptaketide route). That choice is made with hindsight, and the strict result stays in the tables. The headline pair stays `D_pks` and `L_route` (owner decision 2026-11-30). `L_route` has 250 genomes and rests on `laccase_diphenol` (215 genomes) and the two Asp-melanin steps (35 more); it has no `tyrosinase`, which is family present. A contrast with the tyrosinase family counted is in `reports/melanin/tables_mco_only/`.",
+   "source": "relabel 4.4 + addendum 3 (caveat next to the headline)",
+   "action": "apply",
+   "id": "mel031"
+  },
+  {
+   "section": "Section 6.2 'Why D_route is small'",
+   "old": "Why `D_route` is small (MEASURED, `tables/route_gap_t3hn.tsv`): 1,214 genomes have `heptaketide_pks`, `ayg1`, `t4hn_reductase` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 491 and 0. For route (a), 2,593 genomes have `thn_synthase`, `t4hn_reductase` and `scytalone_dehydratase`, and 1,892 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.",
+   "new": "Why `D_route` is small (MEASURED, `genome_calls.mcoonly.tsv`; the earlier counts are in `tables/route_gap_t3hn.tsv`): 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 559 and 1. For route (a), 2,713 genomes have `thn_synthase` and `scytalone_dehydratase`, and 1,968 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.",
+   "source": "relabel 4.4 (the metadata prefix is added by this script; UNVERIFIED: 491 and 2,593 of the old text were not re-derived)",
+   "action": "apply",
+   "id": "mel032"
+  },
+  {
+   "section": "Figure 3 caption",
+   "old": "*Species level (any genome positive) and genome level for each rule pair. This figure is evidence that the split between the four classes depends on the rule, not that any rule is right. Read the wide rule (any placed step) and the headline against the strict route: the strict rule moves 1,036 species from \"both\" to \"L-DOPA only\" because it needs `t3hn_reductase`. The `D_pks / L_nontyr` pair shows how much of the L-DOPA column is the tyrosinase family: without it, \"L-DOPA only\" is 20 species and \"both\" is 0. [PDF](figures/out/fig3_rule_sensitivity.pdf)*",
+   "new": "*Species level (any genome positive; 7,387 species) and genome level (23,376 searched genomes) for five rule pairs. The pair `D_pks / L_nontyr` is not drawn: it equals the headline pair now. This figure is evidence that the split between the four classes depends on the rule, not that any rule is right. Read the wide rule (any placed step) and the headline against the strict route: the strict rule moves DHN only from 1,858 to 703 species because it needs `scytalone_dehydratase` and `t3hn_reductase` placed. The L-DOPA side is 20 species (headline, strict, strict with oxidase) or 19 (wide), and \"both\" is 0 except under the wide rule (15). L-DOPA is positive in 250 genomes, and this rests on `laccase_diphenol` (215 genomes) and the two Asp-melanin steps (35 more); `tyrosinase` is family present and is not counted. The search-hit rows are a contrast (3,124 species \"both\") and not placed calls. [PDF](figures/out/fig3_rule_sensitivity.pdf)*",
+   "source": "figures-addendum section 2",
+   "action": "apply",
+   "id": "mel033"
+  },
+  {
+   "section": "Section 6.3 bullet: collapse rule",
+   "old": "- **Collapse rule.** Under the headline, `any` and `all` differ by 17 species in DHN only (133 and 150), by 68 in both (1,725 and 1,657) and by 55 in neither (2,596 and 2,651). 5,545 of the 7,387 species have one searched genome, so the collapse matters for 1,842 species.",
+   "new": "- **Collapse rule.** Under the headline, `any` and `all` differ by 51 species in DHN only (1,858 and 1,807), by 3 in L-DOPA only (20 and 17), by 0 in both and by 54 in neither (5,509 and 5,563). 5,545 of the 7,387 species have one searched genome, so the collapse matters for 1,842 species.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel034"
+  },
+  {
+   "section": "Section 6.3 bullet: pathway rule",
+   "old": "- **Pathway rule.** \"Both\" ranges from 0 (`D_pks / L_nontyr`) through 689 (strict route) and 1,725 (headline) to 2,949 species (wide rule). \"DHN only\" ranges from 2 to 1,858 species.",
+   "new": "- **Pathway rule.** \"Both\" is 0 under the headline, the strict route and `D_route_ox`, and 15 under the wide rule. \"DHN only\" ranges from 28 (`D_route_ox`) to 2,967 species (wide rule).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel035"
+  },
+  {
+   "section": "Section 6.3 bullet: search-hit level",
+   "old": "- **Search-hit level versus placed level.** The wide placed rule and the search-hit rule differ by 175 species in \"both\" (2,949 and 3,124) and by 56 in \"L-DOPA only\" (1,714 and 1,610). Placement changes the species classes by a small amount under the wide rule. This is a count comparison; it does not show that the placed calls are right.",
+   "new": "- **Search-hit level versus placed level.** The wide placed rule and the search-hit rule now differ by 3,109 species in \"both\" (15 and 3,124) and by 1,591 in \"L-DOPA only\" (19 and 1,610). The difference is the tyrosinase family and `t4hn_reductase` and `ayg1`, which are hits here and not placed calls. This is a count comparison; it does not show that the placed calls are right.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel036"
+  },
+  {
+   "section": "Section 6.3 bullet: re-annotated genomes (5 becomes 6)",
+   "old": "- **The 5 re-annotated genomes.** Dropping them changes the headline genome counts from 316 / 9,232 / 5,207 / 8,621 to 316 / 9,232 / 5,207 / 8,616 (n 23,371) and the species counts from 2,596 to 2,594 neither (n 7,385; two species, *Blastobotrys sasensis* and *Sugiyamaella casensis*, have only a re-annotated genome). They have no placed call (Table 8), so they fall into \"neither\" under every placed rule.",
+   "new": "- **The 6 re-annotated genomes.** Dropping them changes the headline genome counts from 5,523 / 250 / 0 / 17,603 to 5,523 / 250 / 0 / 17,597 (n 23,370) and the species counts from 5,509 to 5,507 neither (n 7,385; two species, *Blastobotrys sasensis* and *Sugiyamaella casensis*, have only a re-annotated genome). They have no placed call (Table 8), so they fall into \"neither\" under every placed rule.",
+   "source": "relabel 4.4 + addendum 4 (the old 'n 23,371' is now 23,370: sixth alias row F3547434)",
+   "action": "apply",
+   "id": "mel037"
+  },
+  {
+   "section": "Figure 2 caption (last two sentences)",
+   "old": "Read it with Figure 3: under the strict route rule the blue and green segments change, and under the wide rule they grow.",
+   "new": "Read it with Figure 3: under the strict route rule the blue segments shrink, and under the wide rule they grow. The green segment (\"both\") is empty under the headline rules (0 species and 0 genomes).",
+   "source": "figures-addendum section 2",
+   "action": "apply",
+   "id": "mel038"
+  },
+  {
+   "section": "Section 6.4 heading",
+   "old": "### 6.4 The five re-annotated genomes",
+   "new": "### 6.4 The six re-annotated genomes",
+   "source": "addendum 4",
+   "action": "apply",
+   "id": "mel039"
+  },
+  {
+   "section": "Section 6.4 Table 8 caption: five to six, file name, sixth genome",
+   "old": "Table 8. The five genomes whose protein ids changed prefix. MEASURED (`tables/reannotated_5_genomes.tsv`).",
+   "new": "Table 8. The six genomes whose protein ids changed prefix. MEASURED (`tables_relabel/reannotated_5_genomes.tsv`, 6 rows). The sixth genome, F3547434 (*Arxiozyma pintolopesii*, alias prefix F201F649), has no placed call and no hit row (`reannotated_5_hit_rows.tsv`, all 0).",
+   "source": "addendum 4 (the file name keeps '5' in its name; the sentence on F3547434 is derived from addendum 4)",
+   "action": "apply",
+   "id": "mel040"
+  },
+  {
+   "section": "Section 6.5 bullet",
+   "old": "- It does not separate tyrosinase from other members of the tyrosinase family (section 4.1). L-DOPA only = 2,933 species is mostly \"tyrosinase family placed\".",
+   "new": "- `tyrosinase` is family present and is not counted. L-DOPA only = 20 species under the headline rule.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel041"
+  },
+  {
+   "section": "Section 7 callout bullet 1",
+   "old": "- Only placed steps are modelled. `hppd` is \"family present\" and is excluded. Three L-DOPA steps are not modelled, because fewer than 5 genus tips have them present (`laccase_diphenol` 1, `asp_melanin_tyrosinase` 0, `aspulvinone_e_synthase` 0). The 5-tip rule is PROPOSED.",
+   "new": "- Only placed steps are modelled. `t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd` and `hmga` are \"family present\" and are excluded. The three remaining L-DOPA steps are not modelled, because fewer than 5 genus tips have them present (`laccase_diphenol` 1, `asp_melanin_tyrosinase` 0, `aspulvinone_e_synthase` 0). So only the DHN set is modelled. The 5-tip rule is PROPOSED.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel042"
+  },
+  {
+   "section": "Section 7 callout bullet 2",
+   "old": "- The `ayg1`, `mco_abr1`, `tyrosinase` and `hmga` calls are close to search hits: placed target equals nearly all candidates. For those steps a \"loss\" is an absent call.",
+   "new": "- The `mco_abr1` call is close to a search hit: the placed target holds all 1,918 candidates before the Fet3 removal and 1,664 after it. For this step a \"loss\" is an absent call. `mco_abr1` is modelled without the 254 proteins that also hit the Fet3 HMM (owner ruling 2026-11-29; record file in `results/gainloss/melanin_dhn_v2/`). `laccase_abr2` carries a leaf-set flag (median Jaccard 0.317).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel043"
+  },
+  {
+   "section": "Section 7 callout bullet 4",
+   "old": "- `hmga` was modelled before the owner set it to \"family present\" (decision 15). Its row is in the results folder. It is not interpreted here.",
+   "new": "- `hmga` and `tyrosinase` were modelled before they were set to \"family present\" (`results/gainloss/melanin_ldopa/`). Those rows are not interpreted here.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel044"
+  },
+  {
+   "section": "Section 7 callout bullet 5: ARD beat ER",
+   "old": "ARD beat ER for all 13 modelled steps",
+   "new": "ARD beat ER for all 7 modelled steps",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel045"
+  },
+  {
+   "section": "Section 7 DHN table: remove ayg1 and t4hn_reductase rows",
+   "old": "| `ayg1` | 14 | 66 | 27 |\n| `t4hn_reductase` | 4 | 76 | 27 |\n",
+   "new": "",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel046"
+  },
+  {
+   "section": "Section 7 DHN table: mco_abr1 row",
+   "old": "| `mco_abr1` | 1 | 44 | 116 |",
+   "new": "| `mco_abr1` | 1 | 45 | 106 |",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel047"
+  },
+  {
+   "section": "Section 7 co-event paragraph",
+   "old": "**Five of 72 co-event tests have q below 0.05 against the prevalence-matched null.** Co-loss of `t4hn_reductase` with `thn_synthase` is 17 against a null mean of 3.10, with `ayg1` 20 against 6.01, with `laccase_abr2` 9 against 1.26 and with `mco_abr1` 17 against 2.72. Co-gain of `t4hn_reductase` with `scytalone_dehydratase` is 4 against 0.11. The BH q is over 144 tests. With N = 2,000 the q cannot go below 0.036 for two tests at the p floor.",
+   "new": "**No co-event test has q below 0.05 against the prevalence-matched null (0 of 84; smallest q 0.866).** The five earlier results all involved `t4hn_reductase`, which is not modelled now (family present, target region in 48 of 100 bootstrap trees); they are not results of this set. The BH q is over 84 tests. Co-loss of `hexaketide_pks` with `mco_abr1` is 8 branches against a null mean of 1.91 (q 0.866) and of `laccase_abr2` with `mco_abr1` 5 against 0.92 (q 0.866); neither is significant. Under the tree-blind permutation test (10,000 permutations, BH q over 84 tests) four pairs have q below 0.05: co-loss of `thn_synthase` with `t3hn_reductase` (4 branches, q 0.0026) and with `scytalone_dehydratase` (13, q 0.0026), co-loss of `hexaketide_pks` with `scytalone_dehydratase` (7, q 0.0051) and co-gain of `scytalone_dehydratase` with `mco_abr1` (1, q 0.047). None of them has q below 0.05 under the matched null (q 1.000, 0.866, 0.866 and 0.233). The permutation test ignores the tree-aware null; read the matched null.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel048"
+  },
+  {
+   "section": "Section 7 any-PKS paragraph",
+   "old": "\"Any DHN PKS\" is present in 402 of 1,609 tips (7 gains, 41 losses). Its co-loss with `t4hn_reductase` is 21 against 3.85 (q 0.014), and with `ayg1` 17 against 3.24 (q 0.025), over 84 tests. `heptaketide_pks` (9 present tips) shares no event. Pagel: 36 of 36 pairs ran, 29 with p below 0.05, 3 fits did not converge. These are not read as shared events.",
+   "new": "\"Any DHN PKS\" is present in 402 of 1,609 tips (7 gains, 41 losses; unchanged). The two co-losses it had (with `t4hn_reductase` and `ayg1`) are gone with those steps. Matched null over 40 tests: 0 with q below 0.05 (smallest q 0.107). Permutation test (40 tests): co-loss with `scytalone_dehydratase` 15 (q 0.0032), `laccase_abr2` 6 (q 0.0032), `mco_abr1` 6 (q 0.010), `t3hn_reductase` 4 (q 0.030). `heptaketide_pks` (9 present tips) shares no event (no test of the 7-step matched null has q below 0.05). Pagel was not run (owner decision 2026-11-30).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel049"
+  },
+  {
+   "section": "Section 7 counts figure link",
+   "old": "figures/out/gl_melanin_dhn_counts.png)",
+   "new": "figures/out/gl_melanin_dhn_v2_counts.png)",
+   "source": "relabel 4.5 figure captions",
+   "action": "apply",
+   "id": "mel050"
+  },
+  {
+   "section": "Section 7 co-event figure (link and caption)",
+   "old": "![DHN co-events against the prevalence-matched null. This figure is evidence that co-loss involving `t4hn_reductase` exceeds the null. It is not evidence of a mechanism.](figures/out/gl_melanin_dhn_coevents_null_matched.png)",
+   "new": "![DHN co-events against the prevalence-matched null. This figure is evidence that no pair of the 7 placed steps exceeds the null after BH correction (0 of 84 tests with q below 0.05). It is not evidence of a mechanism.](figures/out/gl_melanin_dhn_v2_coevents_null_matched.png)",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel051"
+  },
+  {
+   "section": "Section 7 L-DOPA paragraph",
+   "old": "`tyrosinase` is present in 1,146 tips (14 gains, 47 losses, 68 uncertain). Only one step is modelled as a pigment step, so no co-event test is possible for L-DOPA. A species comparison with the tyrosinase-free column is in section 6.",
+   "new": "No L-DOPA step is modelled: `tyrosinase` is family present, and the three placed L-DOPA steps have 1, 0 and 0 present genus tips (fewer than 5). The earlier tyrosinase run (1,146 present tips, 14 gains, 47 losses, 68 uncertain) is kept in `results/gainloss/melanin_ldopa/` and is not interpreted. The species comparison for L-DOPA is in section 6.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel052"
+  },
+  {
+   "section": "Section 7 negative results bullet 1",
+   "old": "- No heptaketide co-event. Three DHN Pagel fits did not converge (reason UNVERIFIED).",
+   "new": "- No heptaketide co-event and no matched-null co-event (0 of 84). Pagel was not run for the 7-step set (owner decision 2026-11-30).",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel053"
+  },
+  {
+   "section": "Section 7 negative results bullet 3",
+   "old": "- Not done: a larger N for the DHN null (the owner has not decided; a rerun at N = 20,000 would remove the q floor), a BUSCO check of the co-loss tips, why `t4hn_reductase` carries the signal, the effect of PKS sampling on these counts.",
+   "new": "- The co-loss signal of `t4hn_reductase` is gone as a result for this report (the step is family present). The BUSCO check of 2026-11-29 (`2026-11-29-t4hn-busco-check.md`) found that its co-loss with thn_synthase, ayg1 and mco_abr1 survives a BUSCO 90 filter and that with laccase_abr2 does not (matched null, N = 2,000); that result belongs to the family-present step and is not repeated here. Not done: a larger N for the DHN null; the effect of PKS sampling on these counts.",
+   "source": "2026-11-29-melanin-myco-relabel.md",
+   "action": "apply",
+   "id": "mel054"
+  },
+  {
+   "section": "Section 9 bullet: strict route rule (hexaketide route now 1 genome)",
+   "old": "- **The strict route rule finds 0 genomes for the hexaketide and heptaketide routes** (section 6.2).",
+   "new": "- **The strict route rule finds 1 genome for the hexaketide route and 0 for the heptaketide route** (section 6.2).",
+   "source": "derived from relabel 4.4 Table 5 (route_pks_hexaketide 1, route_pks_heptaketide 0); not listed as a sentence in the notes",
+   "action": "apply",
+   "id": "mel055"
+  }
+ ],
+ "stale": [
+  {
+   "phrase": "read as \"family present\"",
+   "max": 1,
+   "note": "one allowed: historical decision row 2026-11-24 for hmga in section 8"
+  },
+  {
+   "phrase": "Tyrosinase placed",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "For `ayg1`, `mco_abr1`, `hmga`, `laccase_diphenol`, `tyrosinase` and `hppd` the target holds almost every candidate",
+   "max": 0,
+   "note": "old bullet 2"
+  },
+  {
+   "phrase": "5 re-annotated genomes",
+   "max": 1,
+   "note": "one allowed: section 3 bullet 'The 5 re-annotated genomes. 39,700 proteins in 5 genomes' (needs recount, manual item)"
+  },
+  {
+   "phrase": "five re-annotated genomes",
+   "max": 1,
+   "note": "one allowed: section 8 open decision (2), historical owner wording"
+  },
+  {
+   "phrase": "The five genomes",
+   "max": 0,
+   "note": "Table 8 caption"
+  },
+  {
+   "phrase": "The 5 re-annotated genomes.**",
+   "max": 1,
+   "note": "one allowed: section 3 bullet (manual)"
+  },
+  {
+   "phrase": "(n 23,371)",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "Five of 72",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "q floor 0.036",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "13 modelled steps",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "2,933 species",
+   "max": 1,
+   "note": "one allowed: the 'earlier headline' sentence in section 1 item 3"
+  },
+  {
+   "phrase": "9,232",
+   "max": 1,
+   "note": "one allowed: same sentence"
+  },
+  {
+   "phrase": "dominated by the tyrosinase family",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "gl_melanin_dhn_counts.png",
+   "max": 0,
+   "note": "old figure link"
+  },
+  {
+   "phrase": "gl_melanin_dhn_coevents_null_matched.png",
+   "max": 0,
+   "note": "old figure link"
+  },
+  {
+   "phrase": "any of the 9 DHN steps (not placed)",
+   "max": 1,
+   "note": "one allowed: D_hit_any definition (search-hit level, 9 DHN steps searched)"
+  },
+  {
+   "phrase": "any placed call in any of the 9 DHN steps",
+   "max": 0,
+   "note": "Table 5 definition"
+  },
+  {
+   "phrase": "1,897 (9.9)",
+   "max": 0,
+   "note": "generated block not regenerated? run the block generator first"
+  },
+  {
+   "phrase": "1,897 (8.1)",
+   "max": 0,
+   "note": "same"
+  },
+  {
+   "phrase": "(mapped through the alias file) | 5 |",
+   "max": 0,
+   "note": "generated block 'collapse' not regenerated"
+  },
+  {
+   "phrase": "10,992 of 23,376",
+   "max": 0,
+   "note": "generated block 'rules' not regenerated"
+  },
+  {
+   "phrase": "14,439 of 23,376",
+   "max": 0,
+   "note": "same"
+  },
+  {
+   "phrase": "| `mco_abr1` | 1 | 44 | 116 |",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "co-loss involving `t4hn_reductase` exceeds the null",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "L-DOPA only = 2,933",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "finds 0 genomes for the hexaketide",
+   "max": 0,
+   "note": ""
+  },
+  {
+   "phrase": "queries lie in the target",
+   "max": 0,
+   "note": "old term (c) wording"
+  },
+  {
+   "phrase": "(dagger in the heatmap)",
+   "max": 0,
+   "note": "old dagger wording"
+  },
+  {
+   "phrase": "Until a larger tree is tested",
+   "max": 0,
+   "note": ""
+  }
+ ]
+}

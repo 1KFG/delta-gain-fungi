@@ -1,0 +1,6 @@
+{"step": "laccase_abr2", "candidate_rows": 9631, "candidate_proteins": 9631, "placements": 9631, "queries_missing_from_assign": 0}
+laccase_abr2: 9631 candidate proteins = 9631 placements + 0 extraction failures
+{"step": "mco_abr1", "candidate_rows": 1918, "candidate_proteins": 1918, "placements": 1918, "queries_missing_from_assign": 0}
+mco_abr1: 1918 candidate proteins = 1918 placements + 0 extraction failures
+{"step": "laccase_diphenol", "candidate_rows": 402, "candidate_proteins": 402, "placements": 402, "queries_missing_from_assign": 0}
+laccase_diphenol: 402 candidate proteins = 402 placements + 0 extraction failures

@@ -1,0 +1,14 @@
+{
+ "chunks": 24,
+ "rows": 1869592,
+ "steps": 81,
+ "rows_dropped_pass1": {
+  "rad16_ggr": 9173,
+  "xpb": 6285
+ },
+ "rows_added_pass2": {
+  "xpb": 26654,
+  "rad16_ggr": 23658
+ },
+ "rows_below_floor_skipped": 123925
+}

@@ -1,0 +1,15 @@
+{
+ "clusters_by_step": {
+  "ddb1": 242
+ },
+ "allocation": {
+  "ddb1": 242
+ },
+ "max_reps": 300,
+ "selected_ddb1": 242,
+ "representatives_total": 242,
+ "representatives_selected": 242,
+ "clusters": 242,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

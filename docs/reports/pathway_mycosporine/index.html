@@ -157,6 +157,29 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <a class="nav-link" href="../pathway_carotenoid/index.html"> 
 <span class="menu-text">Carotenoid genes</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="../bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="../pathway_melanin/index.html"> 
 <span class="menu-text">Melanin genes</span></a>
@@ -242,7 +265,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 26, 2026</p>
+      <p class="date-modified">December 1, 2026</p>
     </div>
   </div>
     
@@ -267,8 +290,8 @@ What this is, and where it stops being reliable
 <li>This is a <strong>working analysis of search hits and tree placements, not a gene census and not a map of mycosporine producers</strong>. Steps 1 to 5 of the census plan are done for three steps: <code>ddgs</code>, <code>omt</code> and <code>atp_grasp_ligase</code>. The other two steps of the pathway file, <code>mg_glucosyltransferase</code> and <code>glutamicol_formation</code>, have no known gene and no reference. They were not searched (section 2). So no genome in this report can be called a producer of any mycosporine. The main fungal compound, mycosporine-glutaminol-glucoside, needs the glucosylation step, and that step cannot be searched.</li>
 <li>Every output is stamped <code>PROVISIONAL</code>. The pathway file has <code>verified: false</code>. <strong>No step has a verified fungal reference</strong>: 6 of the 8 references are not verified, and the verified two are cyanobacterial (<code>refs/mycosporine/UNVERIFIED.md</code>).</li>
 <li>Nothing was tested at the bench. The only fungal genes with an assay are the three genes of one cluster in <em>Phaffia rhodozyma</em> UCD 67-385 (PMID 36983003, abstract and full text read by the curator).</li>
-<li>Only one step has a tree placement that separates anything: <code>omt</code>, and only as a <strong>single-reference placement</strong>. The step has 2 references. The placement used the <em>Phaffia</em> OMT alone as the target and put the <em>Nostoc</em> MysB in the tree as a named leaf. The target is a region of a tree, bounded by 3 decoys and 6 outgroups. <strong>It is not a set of tested mycosporine O-methyltransferases</strong> (owner decision 5 of 2026-11-25).</li>
-<li><code>ddgs</code> is placed, but 8,864 of 8,865 candidates fall in the target. The placement shows that the candidates lie near the references. It does not separate DDGS from other members of the family.</li>
+<li>Only one step has a tree placement that separates anything: <code>omt</code>, and only as a <strong>single-reference placement</strong>. The step has 2 references. The placement used the <em>Phaffia</em> OMT alone as the target and put the <em>Nostoc</em> MysB in the tree as a named leaf. The target is a region of a tree, bounded by 3 decoys and 6 outgroups. <strong>It is not a set of tested mycosporine O-methyltransferases</strong> (owner decision 5 of 2026-11-25). Owner ruling 2026-11-29: <code>omt</code> is labelled <code>target</code> again (single-reference placement, old omt_v2 tree; percent values from that tree). Leaf-set flag: on the rebuilt 50-leaf tree the target leaf set is not stable (median Jaccard 0.09; 0.93 on the old tree). In the clade-by-step heatmap <code>omt</code> carries the single-reference mark (double dagger) and no dagger: its target holds 11,730 of 14,433 placed candidates (81.3%; dagger rule of 2026-11-30, at least 95%).</li>
+<li><code>ddgs</code> is placed, but 8,864 of 8,865 candidates fall in the target. The placement shows that the candidates lie near the references. It does not separate DDGS from other members of the family. The <code>ddgs</code> target holds 133 of 156 tree leaves (85.3%) and the region exists in 98 of 100 bootstrap trees (old tree; 50 of 50 on the rebuilt tree), so it is <code>target</code> by the rule. It has a dagger in the clade-by-step heatmap: the target holds 8,864 of 8,865 placed candidates (at least 95%; dagger rule of 2026-11-30).</li>
 <li><code>atp_grasp_ligase</code> is not placed. No alignable non-target sequence exists (section 5d). Its call is a search hit.</li>
 <li>Counts are genomes with at least one protein that passes the cutoff or the placement. A genome with no call may have an incomplete assembly or a diverged gene. Absence is not shown.</li>
 <li>Labels: MEASURED is read from a file named in the text. PROPOSED is a choice or an estimate. UNVERIFIED is not checked.</li>
@@ -962,6 +985,13 @@ What this is, and where it stops being reliable
 </figure>
 </div>
 <p><em>Each cell is the percent of the searched genomes of the class (the number is in the row label, the phylum in brackets). The first two columns (blue) are placed calls: <code>ddgs</code> in the target of <code>ddgs_allplace</code> and <code>omt</code> in the target of the single-reference <code>omt_v2</code>. The last three columns (grey) are search hits at the cutoffs used. 30 classes with at least 25 genomes are shown (23,148 of 23,376 genomes, 99.0%); the other 228 genomes are in smaller classes (<code>figures/out/presence_by_class.tsv</code>). <strong>The figure is evidence that the three step families are present in many Ascomycota and some Basidiomycota classes and absent from yeast and early-diverging classes. It does not show that the genomes make mycosporines</strong>, and the blue <code>omt</code> column depends on the single-reference target: Pichiomycetes have an <code>omt</code> hit in 29% of genomes and a target call in under 0.5%. Rows with a missing class label are split by phylum. <a href="figures/out/fig_presence_by_class.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig_clade_step_heatmap_class.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 6. Clade-by-step heatmap: percent of searched genomes with a call for the three mycosporine steps, by class.</figcaption>
+</figure>
+</div>
+<p><em>Percent of searched genomes with a call for <code>ddgs</code>, <code>omt</code> and <code>atp_grasp_ligase</code>, by class. Denominators: 23,376 searched genomes; 27 classes with at least 25 searched genomes are shown (22,976 genomes); 43 smaller groups with 400 genomes are not shown, and 177 of those have no class label. 987 genomes in the taxonomy table were not searched and are in no denominator. Rows follow phylum, subphylum and genome count. The column groups (“core scaffold”, “side-chain ligation”) follow the module draft <code>pathway_modules.DRAFT.tsv</code>, which is a DRAFT. <strong>Blue</strong> is a placed call: at least one protein in the target of the step’s tree; the dot is the median copy number among genomes with the step (1 in all 14 classes with a <code>ddgs</code> call). <code>ddgs</code> carries a dagger (†): the target holds 8,864 of 8,865 placed candidate proteins (99.99%; rule: at least 95%), so the call is close to an HMM hit. <code>omt</code> carries a double dagger (‡): the target is a tree region of the single-reference <code>omt_v2</code> tree, not an ortholog set; it holds 11,730 of 14,433 placed candidates (81.3%) and has no dagger. Leaf-set flag: on the rebuilt 50-leaf tree the <code>omt</code> target leaf set is not stable (median Jaccard 0.09; old tree 0.93). <strong>Grey with hatching</strong> (<code>atp_grasp_ligase</code>) is the share of genomes with at least one HMM hit at the cutoff; it has no placement. The 81 cells (27 classes by 3 steps) equal <code>figures/out/presence_by_class.tsv</code> (0 mismatches). Figure 5 shows 30 classes (23,148 genomes) because it splits the rows with a missing class label by phylum; this figure shows the 27 classes with a label. <strong>This figure is evidence for which classes carry each step family or hit. It does not show that a genome makes a mycosporine: the steps are not combined here, the <code>omt</code> call depends on the single-reference target (section 5c), and a blank cell is “no placed call”.</strong> <a href="figures/out/fig_clade_step_heatmap_class.pdf">PDF</a></em></p>
 <p>What the table and figure show (counts of genomes; descriptive only):</p>
 <ul>
 <li><strong>Ascomycota.</strong> <code>ddgs</code> is placed in 93% of Dothideomycetes (2,539 of 2,724), 87% of Lecanoromycetes (416 of 478), 79% of Pezizomycetes (135 of 171), 78% of Leotiomycetes (336 of 429) and 74% of Sordariomycetes (4,454 of 5,981). It is placed in 12% of Eurotiomycetes (372 of 3,201). It is not placed in Pichiomycetes (2,929), Saccharomycetes (2,560), Dipodascomycetes (393), Schizosaccharomycetes (67) or Lipomycetes (59).</li>
@@ -1099,7 +1129,7 @@ Limits of this section
 </div>
 <div class="callout-body-container callout-body">
 <ul>
-<li>Only <code>ddgs</code> and <code>omt</code> are modelled. <code>ddgs</code> is placed, but 8,864 of 8,865 candidates are in the target, so its call is close to a search hit. The <code>omt</code> target is one tree region from one reference, not a tested enzyme. <code>atp_grasp_ligase</code> is a search-hit step and is not modelled.</li>
+<li>Only <code>ddgs</code> and <code>omt</code> are modelled. <code>ddgs</code> is placed, but 8,864 of 8,865 candidates are in the target, so its call is close to a search hit. The <code>omt</code> target is one tree region from one reference, not a tested enzyme. <code>atp_grasp_ligase</code> is a search-hit step and is not modelled. <code>omt</code> is <code>target</code> by owner ruling of 2026-11-29 (old omt_v2 tree) with a leaf-set flag on the rebuilt tree (median Jaccard 0.09).</li>
 <li>1,609 genus tips with data. No completeness filter. All calls are PROVISIONAL.</li>
 <li>Method as in the carotenoid report, sections 6g and 6h (genus FastTree rooted on Blastocladiomycota, Microsporidia dropped, ER and ARD by AIC, 0.8 rule, prevalence-matched simulation null with N = 2,000, no BUSCO filter). Commands and job ids: <code>results/gainloss/mycosporine/RUN.md</code>. Full note: <code>docs/superpowers/notes/2026-11-25-gainloss-melanin-myco.md</code>.</li>
 </ul>

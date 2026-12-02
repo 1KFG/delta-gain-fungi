@@ -1,0 +1,10 @@
+hmm	protein	entry	best_score	best_cov	n_domains_ge_min	union_cov	pass_best	pass_union
+ferric_reductase	P04839	CY24B_HUMAN	108.6	0.421	2	0.48	False	False
+ferric_reductase	Q9FIJ0	RBOHD_ARATH	109.0	0.504	1	0.504	True	True
+ferric_reductase	P53109		97.6	0.479	1	0.479	False	False
+nox_a	P04839	CY24B_HUMAN	274.6	0.785	2	0.971	True	True
+nox_a	Q9FIJ0	RBOHD_ARATH	188.1	0.975	1	0.975	True	True
+nox_a	P53109				0		False	False
+nox_b	P04839	CY24B_HUMAN	307.0	0.722	2	0.923	True	True
+nox_b	Q9FIJ0	RBOHD_ARATH	245.0	0.932	1	0.932	True	True
+nox_b	P53109				0		False	False

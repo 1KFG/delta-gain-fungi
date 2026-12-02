@@ -1,0 +1,6 @@
+node	n_leaves	labelled_leaves	fbp	tbe
+target.mlh1	107	P38920,Q9P7W6	88.0	0.998868
+target.mlh2	107	Q07980	6.0	0.87717
+target.mlh3	92	Q12083,Q9UHC1	28.0	0.885275
+target.pms2	101	P14242,P54280	36.0	0.9408
+all_references	367	P14242,P38920,P54280,Q07980,Q12083,Q9P7W6,Q9UHC1	2.0	0.596923

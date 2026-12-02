@@ -1,0 +1,95 @@
+id: rad6
+verified: false
+routes: []
+steps:
+- id: rad6
+  name: 'Rad6/Ubc2 ubiquitin-conjugating enzyme (Rhp6 of Schizosaccharomyces pombe,
+    Mus-8 of Neurospora crassa, UvsJ of Aspergillus nidulans) [S. cerevisiae: RAD6;
+    S. pombe: rhp6; human: UBE2A; UBE2B]'
+  ec: 2.3.2.23
+  refs:
+  - accession: P06104
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD6
+    pmid: '23390378'
+    verified: false
+    uniprot_checked: true
+  - accession: P23566
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rhp6
+    pmid: '2184030'
+    verified: false
+    uniprot_checked: false
+  - accession: P52493
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-8
+    pmid: '8753651'
+    verified: false
+    uniprot_checked: false
+  - accession: Q96UP5
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: uvsJ
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  - accession: P0CS16
+    species: Cryptococcus deneoformans (strain JEC21 / ATCC MYA-565)
+    gene_name: UBC2
+    pmid: '15653466'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P15731
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: UBC4
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P52490
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: UBC13
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P14682
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: CDC34
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P21734
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: UBC1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00179
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): E2 for PCNA monoubiquitination, with Rad18. Rad6 also has roles outside
+    DNA repair (histone H2B ubiquitination, N-end rule). UniProt function text of
+    P06104 (RAD6, Saccharomyces cerevisiae), quoted: "E2 ubiquitin-conjugating enzyme
+    that accepts ubiquitin from the ubiquitin-activating enzyme E1 and transfers it
+    to a E3 ubiquitin-protein ligase (PubMed:10880451, PubMed:12226657, PubMed:1651502,
+    PubMed:2157209, PubMed:3306404, PubMed:34789879, ..." EVIDENCE (GO evidence codes
+    of the UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are
+    defined in the file header): P06104 RAD6 (Saccharomyces cerevisiae) level B; P23566
+    rhp6 (Schizosaccharomyces pombe) level C; P52493 mus-8 (Neurospora crassa) level
+    C; Q96UP5 uvsJ (Aspergillus nidulans) level C; P0CS16 UBC2 (Cryptococcus deneoformans)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00179; per reference: P06104 PF00179 (172 aa); P23566 PF00179 (151 aa); P52493
+    PF00179 (151 aa); Q96UP5 PF00179 (151 aa); P0CS16 PF00179 (169 aa). CUT (PROPOSED):
+    single UBC domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: LIKELY ''FAMILY PRESENT'' unless the tree separates the Ubc2 clade
+    from the other E2 enzymes (about 150 residues, very conserved fold). Likely present
+    in every genome. CLASS: repair. PROTECTANT LINK (PROPOSED): none proposed. Gene
+    names: RAD6 (Saccharomyces cerevisiae); rhp6 (Schizosaccharomyces pombe); mus-8
+    (Neurospora crassa); uvsJ (Aspergillus nidulans); UBC2 (Cryptococcus deneoformans).
+    A gene name is valid only with its organism.'

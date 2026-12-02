@@ -1,0 +1,68 @@
+{
+ "steps": [
+  "nox_a",
+  "nox_b",
+  "ferric_reductase"
+ ],
+ "joint_id": "nox_joint",
+ "rows_per_step": {
+  "nox_a": 12302,
+  "nox_b": 8904,
+  "ferric_reductase": 229497
+ },
+ "proteins_union": 248282,
+ "proteins_by_n_steps_hit": {
+  "1": 245861,
+  "2": 2421
+ },
+ "per_chunk": {
+  "candidates.chunk00000.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21140,
+   "rows_union": 20929
+  },
+  "candidates.chunk00001.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21875,
+   "rows_union": 21691
+  },
+  "candidates.chunk00002.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21738,
+   "rows_union": 21513
+  },
+  "candidates.chunk00003.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21204,
+   "rows_union": 20985
+  },
+  "candidates.chunk00004.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21489,
+   "rows_union": 21280
+  },
+  "candidates.chunk00005.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21680,
+   "rows_union": 21472
+  },
+  "candidates.chunk00006.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21482,
+   "rows_union": 21269
+  },
+  "candidates.chunk00007.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21059,
+   "rows_union": 20866
+  },
+  "candidates.chunk00008.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21038,
+   "rows_union": 20843
+  },
+  "candidates.chunk00009.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21426,
+   "rows_union": 21214
+  },
+  "candidates.chunk00010.PROVISIONAL.tsv.zst": {
+   "rows_steps": 21634,
+   "rows_union": 21427
+  },
+  "candidates.chunk00011.PROVISIONAL.tsv.zst": {
+   "rows_steps": 14938,
+   "rows_union": 14793
+  }
+ }
+}

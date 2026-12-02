@@ -1,0 +1,8 @@
+role	accession	organism	gene	name	length	ec	best_score	best_cov	union_cov	fungal
+named_member	Q12548	Aspergillus japonicus	sodC	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	120	1.15.1.1	142.3	0.669	0.669	True
+tree_outgroup	O73872	Danio rerio (Zebrafish) (Brachydanio rerio)	sod1 cuzn	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1) (EC 1.8.-.-) (Hydrogen sulfide oxidase)	154	1.15.1.1; 1.8.-.-	225.7	0.987	0.987	False
+tree_outgroup	P34697	Caenorhabditis elegans	sod-1 C15F1.7	Superoxide dismutase [Cu-Zn] (SOD-1) (EC 1.15.1.1)	180	1.15.1.1	205.4	0.981	0.981	False
+tree_outgroup	P41973	Drosophila willistoni (Fruit fly)	Sod1 Sod GK20556	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1) (Superoxide dismutase 1)	153	1.15.1.1	200.4	0.994	0.994	False
+tree_outgroup	A2XGP6	Oryza sativa subsp. indica (Rice)	SODCC1 SODCC.1 OsI_011239	Superoxide dismutase [Cu-Zn] 1 (EC 1.15.1.1)	152	1.15.1.1	187.2	0.987	0.987	False
+tree_outgroup	Q9RU48	Deinococcus radiodurans (strain ATCC 13939 / DSM 20539 / JCM 16871 / CCUG 27074 / LMG 4051 / NBRC 15346 / NCIMB 9279 / VKM B-1422 / R1)	sodC DR_1546	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	182	1.15.1.1	51.6	0.909	0.909	False
+tree_outgroup	Q9CBI6	Mycobacterium leprae (strain TN)	sodC ML1925	Superoxide dismutase [Cu-Zn] (EC 1.15.1.1)	240	1.15.1.1	16.6	0.883	0.883	False

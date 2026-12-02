@@ -1,0 +1,15 @@
+tree	step	trees_with_target_50	fraction_50	added_50_with_target	trees_with_target_100	fraction_100	label_50	label_100	label_change	median_jaccard_50	median_jaccard_100	tbe_50	tbe_100	reason_100
+snf2	csb	50/50	1.00	50/50	100/100	1.00	target	target	same	1.00	1.00	1.0	1.0	target
+snf2	rad16_ggr	50/50	1.00	47/50	97/100	0.97	target	target	same	0.99	0.99	0.976835	0.957914	target
+snf2	rad5	48/50	0.96	48/50	96/100	0.96	target	target	same	1.00	1.00	0.986486	0.978649	target
+snf2	rad54	50/50	1.00	50/50	100/100	1.00	target	target	same	0.94	0.94	0.988571	0.99	target
+snf2	rdh54	32/50	0.64	28/50	60/100	0.60	family present	family present	same	1.00	1.00	0.930413	0.919587	family present (unstable target)
+sf2hel	blm	50/50	1.00	50/50	100/100	1.00	target	target	same	1.00	1.00	0.998462	0.999231	target
+sf2hel	fancm	38/50	0.76	36/50	74/100	0.74	family present	family present	same	0.99	0.99	0.958511	0.960426	family present (unstable target)
+sf2hel	xpb	50/50	1.00	50/50	100/100	1.00	target	target	same	0.99	0.99	0.977659	0.982634	target
+sf2hel	xpd	50/50	1.00	50/50	100/100	1.00	target	target	same	1.00	1.00	1.0	1.0	target
+chek	chek1	38/50	0.76	38/50	76/100	0.76	family present	family present	same	0.87	0.87	0.919605	0.920987	family present (unstable target)
+chek	chek2	25/50	0.50	27/50	52/100	0.52	family present	family present	same					family present (no target)
+chek	dun1	50/50	1.00	50/50	100/100	1.00	target	target	same	0.25	0.25	0.61037	0.581481	target (leaf set unstable: median Jaccard < 0.5)
+mgmt_atl	atl	50/50	1.00	50/50	100/100	1.00	target	target	same	0.79	0.78	0.80225	0.802125	target
+mgmt_atl	mgmt	50/50	1.00	50/50	100/100	1.00	target	target	same	0.90	0.92	0.934828	0.93431	target

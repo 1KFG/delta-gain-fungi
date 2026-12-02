@@ -1,0 +1,6 @@
+step	measure	trees	of	fraction
+atm	default rule target exists	49	50	0.9800
+atm	target leaf set equals the best-tree target	4	50	0.0800
+atr	default rule target exists	49	50	0.9800
+atr	target leaf set equals the best-tree target	10	50	0.2000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

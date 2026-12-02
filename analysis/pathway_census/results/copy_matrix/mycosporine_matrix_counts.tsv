@@ -1,0 +1,4 @@
+step	source	rows_total	rows_assigned	rows_dropped_unknown_prefix	genomes_with_call
+ddgs	step5/mycosporine/ddgs_allplace/assigned.PROVISIONAL.tsv	8866	8864	0	8760
+omt	step5/mycosporine/omt_v2/assigned.PROVISIONAL.tsv	14441	11730	0	10446
+atp_grasp_ligase	hits	9167	0	0	8859

@@ -1,0 +1,14 @@
+{
+ "steps": [
+  "ferric_reductase",
+  "nox_a",
+  "nox_b"
+ ],
+ "steps_with_clade": [
+  "nox_a",
+  "nox_b"
+ ],
+ "proteins_target_for_more_than_one_step": 0,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

@@ -1,0 +1,4 @@
+{"step": "nox_a", "candidate_rows": 12302, "candidate_proteins": 12302, "placements": 12302, "queries_missing_from_assign": 0}
+nox_a: 12302 candidate proteins = 12302 placements + 0 extraction failures
+{"step": "nox_b", "candidate_rows": 8904, "candidate_proteins": 8904, "placements": 8904, "queries_missing_from_assign": 0}
+nox_b: 8904 candidate proteins = 8904 placements + 0 extraction failures

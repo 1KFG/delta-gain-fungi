@@ -1,0 +1,188 @@
+id: ercc4
+verified: false
+routes: []
+steps:
+- id: xpf
+  name: 'XPF nuclease (Rad1 of Saccharomyces cerevisiae, Rad16 of Schizosaccharomyces
+    pombe, Mus-38 of Neurospora crassa) [S. cerevisiae: RAD1; S. pombe: rad16; human:
+    ERCC4 (XPF)]'
+  ec: null
+  refs:
+  - accession: P06777
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD1
+    pmid: '8253764'
+    verified: false
+    uniprot_checked: true
+  - accession: P36617
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad16
+    pmid: '25203555'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7RW07
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-38
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q04149
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MUS81
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P87231
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mus81
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF02732
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): 5'' incision in NER, with Rad10. Also acts in single-strand annealing.
+    UniProt function text of P06777 (RAD1, Saccharomyces cerevisiae), quoted: "Involved
+    in nucleotide excision repair of DNA damaged with UV light, bulky adducts, or
+    cross-linking agents. Along with RAD10 forms an endonuclease that specifically
+    degrades single-stranded DNA" EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P06777 RAD1 (Saccharomyces cerevisiae) level A; P36617 rad16 (Schizosaccharomyces
+    pombe) level A; Q7RW07 mus-38 (Neurospora crassa, unreviewed) level C. DOMAINS
+    (Pfam ids of the UniProt entries): common to all references: PF02732; per reference:
+    P06777 PF02732 (1100 aa); P36617 PF02732 (877 aa); Q7RW07 PF02732 (960 aa). CUT
+    (PROPOSED): N-terminal helicase-like domain and the C-terminal ERCC4 nuclease
+    domain; the ERCC4 domain is shared with Mus81. No reference is cut in this pass.
+    PLACEMENT (PROPOSED): tree placement with the decoys is needed for a step call
+    (paralog-rich or promiscuous family). RISK: ERCC4 nuclease family (XPF, Mus81).
+    Gene-name trap: rad1 of Schizosaccharomyces pombe is a 9-1-1 clamp subunit, and
+    rad16 of S. pombe is XPF while RAD16 of S. cerevisiae is a SNF2 ATPase. CLASS:
+    repair. PROTECTANT LINK (PROPOSED): uv. Gene names: RAD1 (Saccharomyces cerevisiae);
+    rad16 (Schizosaccharomyces pombe); mus-38 (Neurospora crassa). A gene name is
+    valid only with its organism.'
+- id: mus81
+  name: 'Mus81 nuclease (ERCC4 family) [S. cerevisiae: MUS81; S. pombe: mus81; human:
+    MUS81]'
+  ec: null
+  refs:
+  - accession: Q04149
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MUS81
+    pmid: '18691964'
+    verified: false
+    uniprot_checked: true
+  - accession: P87231
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mus81
+    pmid: '11719193'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SD49
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-81
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: Q5B8L2
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: mus81
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: P06777
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P36617
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: rad16
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF02732
+  - PF14716
+  - PF21136
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Cuts recombination and replication intermediates. Its partner Mms4/Eme1
+    is not a step (poorly conserved). UniProt function text of Q04149 (MUS81, Saccharomyces
+    cerevisiae), quoted: "Interacts with MMS4 to form a DNA structure-specific endonuclease
+    with substrate preference for branched DNA structures with a 5''-end at the branch
+    nick. Typical substrates include 3''-flap structures, D-loops, replication forks
+    with regressed leading ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    Q04149 MUS81 (Saccharomyces cerevisiae) level B; P87231 mus81 (Schizosaccharomyces
+    pombe) level A; Q7SD49 mus-81 (Neurospora crassa) level C; Q5B8L2 mus81 (Aspergillus
+    nidulans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF02732, PF14716, PF21136; per reference: Q04149 PF02732,PF14716,PF21136,PF21292
+    (632 aa); P87231 PF02732,PF14716,PF21136,PF21292 (608 aa); Q7SD49 PF02732,PF14716,PF21136
+    (645 aa); Q5B8L2 PF02732,PF14716,PF21136 (677 aa). CUT (PROPOSED): ERCC4 nuclease
+    domain plus winged-helix and HhH domains. No reference is cut in this pass. PLACEMENT
+    (PROPOSED): tree placement with the decoys is needed for a step call (paralog-rich
+    or promiscuous family). RISK: ERCC4 family with XPF (step xpf). CLASS: repair.
+    PROTECTANT LINK (PROPOSED): none proposed. Gene names: MUS81 (Saccharomyces cerevisiae);
+    mus81 (Schizosaccharomyces pombe); mus-81 (Neurospora crassa); mus81 (Aspergillus
+    nidulans). A gene name is valid only with its organism.'
+- id: ercc1
+  name: 'ERCC1 family protein (Rad10 of Saccharomyces cerevisiae, Swi10 of Schizosaccharomyces
+    pombe, Mus-44 of Neurospora crassa) [S. cerevisiae: RAD10; S. pombe: swi10; human:
+    ERCC1]'
+  ec: null
+  refs:
+  - accession: P06838
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: RAD10
+    pmid: '1741062'
+    verified: false
+    uniprot_checked: true
+  - accession: Q06182
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: swi10
+    pmid: '11057444'
+    verified: false
+    uniprot_checked: true
+  - accession: Q7S6F7
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: mus-44
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys: []
+  domains_any:
+  - PF03834
+  copy_expect: single
+  role: auxiliary
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Non-catalytic partner of the XPF nuclease. UniProt function text of P06838
+    (RAD10, Saccharomyces cerevisiae), quoted: "Involved in nucleotide excision repair
+    of DNA damaged with UV light, bulky adducts, or cross-linking agents. Along with
+    RAD1 forms an endonuclease that specifically degrades single-stranded DNA" EVIDENCE
+    (GO evidence codes of the UniProt entries, retrieved 2026-11-26; no paper was
+    read; levels A-D are defined in the file header): P06838 RAD10 (Saccharomyces
+    cerevisiae) level A; Q06182 swi10 (Schizosaccharomyces pombe) level B; Q7S6F7
+    mus-44 (Neurospora crassa, unreviewed) level C. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF03834; per reference: P06838 PF03834 (210
+    aa); Q06182 PF03834,PF14520 (252 aa); Q7S6F7 PF03834 (405 aa). CUT (PROPOSED):
+    single Rad10 domain; no cut. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    a search hit above the floor is PROPOSED as the call; a tree with the decoys is
+    still advised. RISK: No decoy. Short protein. CLASS: repair. PROTECTANT LINK (PROPOSED):
+    uv. Gene names: RAD10 (Saccharomyces cerevisiae); swi10 (Schizosaccharomyces pombe);
+    mus-44 (Neurospora crassa). A gene name is valid only with its organism.'

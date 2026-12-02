@@ -1,0 +1,8 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+dmc1	placed	1654	644	1006	4	8969	0
+rad51	placed	1654	1036	614	4	15344	0
+rad55	placed	1654	1213	437	4	16157	0
+rad57	placed	1654	976	674	4	15213	0
+rad54	placed	1654	1467	183	4	20452	0
+blm	placed	1654	2	1648	4	99	0
+mus81	placed	1654	720	930	4	13005	0

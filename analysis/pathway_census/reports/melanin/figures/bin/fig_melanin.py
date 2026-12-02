@@ -24,10 +24,10 @@ GREY_RAMP = LinearSegmentedColormap.from_list("grey", ["#f3f2ef", "#c9c8c2", "#8
 # four classes: blue, orange, aqua from the report palette, grey for neither
 CLASS_COL = {"DHN_only": "#2a78d6", "LDOPA_only": "#eb6834", "both": "#1baf7a", "neither": "#c9c8c2"}
 CLASS_LAB = {"DHN_only": "DHN only", "LDOPA_only": "L-DOPA only", "both": "both", "neither": "neither"}
-DHN = ["thn_synthase", "hexaketide_pks", "heptaketide_pks", "ayg1", "t4hn_reductase", "t3hn_reductase",
-       "scytalone_dehydratase", "laccase_abr2", "mco_abr1"]
-LDOPA = ["tyrosinase", "laccase_diphenol", "aspulvinone_e_synthase", "asp_melanin_tyrosinase"]
-FAM = ["hppd", "hmga"]
+# Stability rule (owner rulings 2026-11-28 and 2026-11-29): placed steps only in the blue panels.
+DHN = ["thn_synthase", "hexaketide_pks", "heptaketide_pks", "t3hn_reductase", "scytalone_dehydratase", "laccase_abr2", "mco_abr1"]
+LDOPA = ["laccase_diphenol", "aspulvinone_e_synthase", "asp_melanin_tyrosinase"]
+FAM = ["t4hn_reductase", "ayg1", "tyrosinase", "hppd", "hmga"]
 ANY_COLS = ["D_pks", "L_route"]
 
 
@@ -53,7 +53,7 @@ def fig1(step_by_class, out_dir, min_n):
     d["order_key"] = d.PHYLUM.map(d.groupby("PHYLUM").n_genomes.sum())
     d = d.sort_values(["order_key", "PHYLUM", "n_genomes"], ascending=[False, True, False])
     groups = [("DHN steps (placed)", DHN, BLUE_RAMP), ("L-DOPA-pathway steps (placed)", LDOPA, BLUE_RAMP),
-              ("family present, not a placed step", FAM, GREY_RAMP)]
+              ("family present, not a placed call", FAM, GREY_RAMP)]
     ratios = [len(g[1]) for g in groups]
     fig, axes = plt.subplots(1, 3, figsize=(1.0 + 0.62 * sum(ratios) + 3.0, 0.3 * len(d) + 2.2),
                              gridspec_kw={"width_ratios": ratios, "wspace": 0.05}, facecolor=SURFACE)
@@ -111,11 +111,11 @@ def fig2(by_class, by_order, out_dir, min_class, min_order):
 
 def fig3(sens, out_dir):
     note = {"D_pks|L_route": "headline: any DHN PKS | L-DOPA route", "D_any|L_any": "wide: any placed step | any placed step",
-            "D_route|L_route": "strict: complete yaml PKS route | L-DOPA route", "D_pks|L_nontyr": "any DHN PKS | L-DOPA without tyrosinase",
-            "D_route_ox|L_route": "strict route + oxidase | L-DOPA route", "D_hit_any|L_hit_any": "search-hit level (not placed)"}
+            "D_route|L_route": "strict: complete yaml PKS route | L-DOPA route", "D_route_ox|L_route": "strict route + oxidase | L-DOPA route", "D_hit_any|L_hit_any": "search-hit level (not placed)"}
     sens = sens.copy()
     sens["pair"] = sens.DHN_rule + "|" + sens.LDOPA_rule
-    pairs = list(dict.fromkeys(sens.pair))
+    # D_pks|L_nontyr equals the headline pair now (L_route has no tyrosinase), so it is not drawn twice.
+    pairs = [p for p in dict.fromkeys(sens.pair) if p != "D_pks|L_nontyr"]
     rows = [(p, lvl) for p in pairs for lvl in ("species_any", "genome")]
     fig, ax = plt.subplots(figsize=(9.5, 0.3 * len(rows) + 1.6), facecolor=SURFACE)
     for y, (p, lvl) in enumerate(rows):

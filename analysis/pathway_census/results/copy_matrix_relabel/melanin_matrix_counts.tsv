@@ -1,0 +1,16 @@
+step	source	rows_total	rows_assigned	rows_dropped_unknown_prefix	genomes_with_call
+thn_synthase	step5/melanin_dhn/pks_joint_id0.8/assigned.thn_synthase.PROVISIONAL.tsv	7286	3163	0	3124
+hexaketide_pks	step5/melanin_dhn/pks_joint_id0.8/assigned.hexaketide_pks.PROVISIONAL.tsv	8604	609	0	600
+heptaketide_pks	step5/melanin_dhn/pks_joint_id0.8/assigned.heptaketide_pks.PROVISIONAL.tsv	2200	2123	0	2091
+ayg1	step5/melanin_dhn/ayg1/assigned.PROVISIONAL.tsv	11836	11835	0	8525
+t4hn_reductase	step5/melanin_dhn/t4hn_reductase/assigned.PROVISIONAL.tsv	10010	8457	0	7852
+t3hn_reductase	step5/melanin_dhn/t3hn_reductase/assigned.PROVISIONAL.tsv	2240	2236	0	2199
+scytalone_dehydratase	step5/melanin_dhn/scytalone_dehydratase_v2_allplace/assigned.PROVISIONAL.tsv	8604	8050	0	7408
+laccase_abr2	step5/melanin_dhn/laccase_abr2/assigned.PROVISIONAL.tsv	9631	3809	0	3411
+mco_abr1	copy_matrix_relabel/mco_abr1_no_fet3dual.assigned.tsv.zst	1664	1664	0	1647
+tyrosinase	step5/melanin_ldopa/tyrosinase_v2_allplace/assigned.PROVISIONAL.tsv	50452	50447	0	14219
+laccase_diphenol	step5/melanin_ldopa/laccase_diphenol_v2_allplace/assigned.PROVISIONAL.tsv	402	402	0	215
+aspulvinone_e_synthase	step5/melanin_ldopa/aspulvinone_e_synthase/assigned.PROVISIONAL.tsv	168	83	0	49
+asp_melanin_tyrosinase	step5/melanin_ldopa/asp_melanin_tyrosinase/assigned.PROVISIONAL.tsv	2471	42	0	42
+hppd	step5/melanin_ldopa/hppd_v2/assigned.PROVISIONAL.tsv	20103	20083	0	16830
+hmga	step5/melanin_ldopa/hmga/assigned.PROVISIONAL.tsv	2313	2313	0	2280

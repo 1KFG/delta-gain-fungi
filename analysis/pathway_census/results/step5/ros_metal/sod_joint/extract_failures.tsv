@@ -1,0 +1,19 @@
+protein_id	reason
+F75533D7_005413-T1	bad_coordinates:alignment 11-178 is outside a protein of length 0
+F75533D7_005826-T1	id_not_in_protein_file
+F75533D7_005828-T1	id_not_in_protein_file
+F75533D7_003427-T1	id_not_in_protein_file
+F75533D7_001302-T1	id_not_in_protein_file
+F75533D7_002616-T1	id_not_in_protein_file
+FD02D873_009315-T1	bad_coordinates:alignment 1-154 is outside a protein of length 0
+FD02D873_003439-T1	id_not_in_protein_file
+F7CB232C_004629-T1	protein_file_missing
+F7CB232C_003677-T1	protein_file_missing
+F201F649_003940-T1	protein_file_missing
+F317F9F5_003178-T1	protein_file_missing
+FB9275E9_015183-T1	protein_file_missing
+FB9275E9_003726-T1	protein_file_missing
+FB9275E9_010314-T1	protein_file_missing
+F629B7B9_002172-T1	protein_file_missing
+FAD1592B_002531-T1	protein_file_missing
+FAD1592B_004358-T1	protein_file_missing

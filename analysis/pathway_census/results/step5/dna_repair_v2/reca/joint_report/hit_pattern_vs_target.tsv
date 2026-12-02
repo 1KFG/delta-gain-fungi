@@ -1,0 +1,12 @@
+hmm_hits	target_of	proteins
+rad51	rad51	18538
+rad55	rad55	18203
+rad57	rad57	11854
+dmc1	dmc1	7056
+rad55+rad57	rad57	4770
+dmc1+rad55	dmc1	3825
+rad55	rad57	2093
+rad51	no_target	1527
+rad55	no_target	271
+rad55	dmc1	81
+dmc1	no_target	18

@@ -1,0 +1,21 @@
+step_id	kind	accession	species	gene_name	pmid	source_database	retrieved_on	verified	uniprot_checked	fungal	length	evidence_level	protein_name
+rad9	reference	Q08949	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	DDC1	12604797	UniProtKB/Swiss-Prot (entry v166, sequence v1)	2026-11-26	false	true	true	612	B	DNA damage checkpoint protein 1
+rad9	reference	P26306	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	rad9	12032307	UniProtKB/Swiss-Prot (entry v153, sequence v1)	2026-11-26	false	false	true	426	B	DNA repair protein rad9
+rad9	decoy	P15873	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	POL30		UniProtKB/Swiss-Prot (entry v225, sequence v1)	2026-11-26	false	true	true	258		DNA sliding clamp PCNA
+rad9	decoy	Q03392	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	pcn1		UniProtKB/Swiss-Prot (entry v182, sequence v1)	2026-11-26	false	true	true	260		DNA sliding clamp PCNA
+hus1	reference	Q02574	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	MEC3	12604797	UniProtKB/Swiss-Prot (entry v178, sequence v3)	2026-11-26	false	true	true	474	B	DNA damage checkpoint control protein MEC3
+hus1	reference	P78955	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	hus1	12032307	UniProtKB/Swiss-Prot (entry v151, sequence v1)	2026-11-26	false	false	true	287	B	Checkpoint protein hus1
+hus1	decoy	P15873	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	POL30		UniProtKB/Swiss-Prot (entry v225, sequence v1)	2026-11-26	false	true	true	258		DNA sliding clamp PCNA
+hus1	decoy	Q03392	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	pcn1		UniProtKB/Swiss-Prot (entry v182, sequence v1)	2026-11-26	false	true	true	260		DNA sliding clamp PCNA
+atrip	reference	Q04377	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	LCD1	11983176	UniProtKB/Swiss-Prot (entry v180, sequence v1)	2026-11-26	false	false	true	747	A	DNA damage checkpoint protein LCD1
+atrip	reference	P36632	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	rad26	12032307	UniProtKB/Swiss-Prot (entry v137, sequence v2)	2026-11-26	false	false	true	614	B	DNA repair protein rad26
+atrip	reference	Q9UV54	Aspergillus nidulans	uvsD		UniProtKB/TrEMBL (unreviewed) (entry v71, sequence v1)	2026-11-26	false	false	true	778	D	Putative rad26 homolog uvsD
+tp53bp1	reference	P14737	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	RAD9	9564050	UniProtKB/Swiss-Prot (entry v213, sequence v2)	2026-11-26	false	true	true	1309	B	DNA repair protein RAD9
+tp53bp1	reference	P87074	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	crb2	18676809	UniProtKB/Swiss-Prot (entry v164, sequence v1)	2026-11-26	false	false	true	778	B	DNA repair protein crb2
+tp53bp1	decoy	P38850	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	RTT107		UniProtKB/Swiss-Prot (entry v191, sequence v1)	2026-11-26	false	true	true	1070		Regulator of Ty1 transposition protein 107
+tp53bp1	decoy	Q10337	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	brc1		UniProtKB/Swiss-Prot (entry v152, sequence v2)	2026-11-26	false	true	true	849		BRCT-containing protein 1
+clspn	reference	P25588	Saccharomyces cerevisiae (strain ATCC 204508 / S288c)	MRC1	11331602	UniProtKB/Swiss-Prot (entry v189, sequence v3)	2026-11-26	false	false	true	1096	B	Mediator of replication checkpoint protein 1
+clspn	reference	Q9P7T4	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	mrc1	19037101	UniProtKB/Swiss-Prot (entry v134, sequence v1)	2026-11-26	false	false	true	1019	B	Mediator of replication checkpoint protein 1
+ddb2	reference	Q92466	Homo sapiens	DDB2	19109893	UniProtKB/Swiss-Prot (entry v229, sequence v1)	2026-11-26	false	false	false	427	B	DNA damage-binding protein 2
+ddb2	decoy	Q10990	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	cdt2		UniProtKB/Swiss-Prot (entry v159, sequence v1)	2026-11-26	false	true	true	490		Cell division cycle protein cdt2
+ddb2	decoy	Q9USR0	Schizosaccharomyces pombe (strain 972 / ATCC 24843)	ckn1		UniProtKB/Swiss-Prot (entry v140, sequence v1)	2026-11-26	false	true	true	404		DNA excision repair protein ckn1

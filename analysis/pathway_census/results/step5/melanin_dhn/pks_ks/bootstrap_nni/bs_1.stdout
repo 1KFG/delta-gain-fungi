@@ -1,0 +1,106 @@
+
+RAxML-NG v. 2.0.4 released on 28.10.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: Intel(R) Xeon(R) CPU E5-2683 v4 @ 2.10GHz, 32 cores, 503 GB RAM (allocated: 1 physical cores)
+
+RAxML-NG was called at 29-Nov-2026 14:51:14 as follows:
+
+raxml-ng --bootstrap --msa /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/ref_set.trim.afa --model LG+G4 --prefix /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/bootstrap_nni/bs_1 --bs-trees 25 --opt-topology nni --seed 1001 --threads 1 --redo
+
+Analysis options:
+  run mode: Bootstrapping (NNI round) (Felsenstein Bootstrap)
+  start tree(s): 
+  bootstrap replicates: parsimony (25)
+  random seed: 1001
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), NONE/sequential
+
+WARNING: Running in REDO mode: existing checkpoints are ignored, and all result files will be overwritten!
+
+[00:00:00] Reading alignment from file: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/ref_set.trim.afa
+[00:00:00] Loaded alignment with 559 taxa and 497 sites
+
+WARNING: Sequences Q4WZA8 and FEA88614_003413-T1 are exactly identical!
+WARNING: Sequences F9XMW3 and F54A7E8F_002130-T1 are exactly identical!
+WARNING: Sequences FA8BAD3C_007578-T1 and FA91DCCD_007362-T1 are exactly identical!
+WARNING: Duplicate sequences found: 3
+
+NOTE: Duplicate sequences were kept for the tree search.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/bootstrap_nni/bs_1.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 493 patterns
+
+Partition 0: noname
+Model: LG+G4m
+Alignment sites / patterns: 497 / 493
+Gaps: 15.95 %
+Invariant sites: 5.43 %
+
+
+[00:00:00] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:04] Predicted difficulty: 0.60
+
+NOTE: Binary MSA file created: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/bootstrap_nni/bs_1.raxml.rba
+
+Parallelization scheme: 1 worker(s) x 1 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:04] Data distribution: max. partitions/sites/weight per thread: 1 / 493 / 39440
+[00:00:04] Data distribution: max. searches per worker: 25
+[00:00:04] Starting bootstrapping analysis with 25 replicates.
+
+[00:00:53] Bootstrap tree #1, logLikelihood: -113852.653957
+[00:01:29] Bootstrap tree #2, logLikelihood: -111611.860572
+[00:02:17] Bootstrap tree #3, logLikelihood: -117458.254463
+[00:03:06] Bootstrap tree #4, logLikelihood: -117038.347454
+[00:03:58] Bootstrap tree #5, logLikelihood: -120379.688803
+[00:04:42] Bootstrap tree #6, logLikelihood: -119133.904784
+[00:05:23] Bootstrap tree #7, logLikelihood: -110187.690752
+[00:05:56] Bootstrap tree #8, logLikelihood: -108031.958822
+[00:06:41] Bootstrap tree #9, logLikelihood: -113806.748098
+[00:07:18] Bootstrap tree #10, logLikelihood: -107757.116198
+[00:08:02] Bootstrap tree #11, logLikelihood: -103522.777466
+[00:08:39] Bootstrap tree #12, logLikelihood: -109698.584320
+[00:09:20] Bootstrap tree #13, logLikelihood: -126701.602452
+[00:09:56] Bootstrap tree #14, logLikelihood: -107520.004741
+[00:10:27] Bootstrap tree #15, logLikelihood: -108291.346536
+[00:11:12] Bootstrap tree #16, logLikelihood: -120523.452870
+[00:11:57] Bootstrap tree #17, logLikelihood: -105655.794746
+[00:12:38] Bootstrap tree #18, logLikelihood: -119280.433029
+[00:13:14] Bootstrap tree #19, logLikelihood: -111728.484179
+[00:13:54] Bootstrap tree #20, logLikelihood: -113319.969250
+[00:14:38] Bootstrap tree #21, logLikelihood: -104188.712942
+[00:15:17] Bootstrap tree #22, logLikelihood: -104666.653228
+[00:16:02] Bootstrap tree #23, logLikelihood: -116400.177883
+[00:16:34] Bootstrap tree #24, logLikelihood: -110280.490848
+[00:17:19] Bootstrap tree #25, logLikelihood: -107655.566074
+
+Bootstrap trees saved to: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/bootstrap_nni/bs_1.raxml.bootstraps
+
+Execution log saved to: /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_melanin/analysis/pathway_census/results/step5/melanin_dhn/pks_ks/bootstrap_nni/bs_1.raxml.log
+
+Analysis started: 29-Nov-2026 14:51:14 / finished: 29-Nov-2026 15:08:33
+
+Elapsed time: 1039.273 seconds
+
+Consumed energy: 52.627 Wh
+

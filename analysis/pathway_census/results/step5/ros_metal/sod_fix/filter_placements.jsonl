@@ -1,0 +1,6 @@
+{"step": "sod_cuzn", "candidate_rows": 19846, "candidate_proteins": 19846, "placements": 19846, "queries_missing_from_assign": 0}
+sod_cuzn: 19846 candidate proteins = 19846 placements + 0 extraction failures
+{"step": "sod_cu_only", "candidate_rows": 24216, "candidate_proteins": 24216, "placements": 24216, "queries_missing_from_assign": 0}
+sod_cu_only: 24216 candidate proteins = 24216 placements + 0 extraction failures
+{"step": "ccs1", "candidate_rows": 19984, "candidate_proteins": 19984, "placements": 19984, "queries_missing_from_assign": 0}
+ccs1: 19984 candidate proteins = 19984 placements + 0 extraction failures

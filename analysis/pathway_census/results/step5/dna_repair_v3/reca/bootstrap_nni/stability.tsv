@@ -1,0 +1,10 @@
+step	measure	trees	of	fraction
+dmc1	default rule target exists	48	50	0.9600
+dmc1	target leaf set equals the best-tree target	47	50	0.9400
+rad51	default rule target exists	50	50	1.0000
+rad51	target leaf set equals the best-tree target	49	50	0.9800
+rad55	default rule target exists	47	50	0.9400
+rad55	target leaf set equals the best-tree target	0	50	0.0000
+rad57	default rule target exists	40	50	0.8000
+rad57	target leaf set equals the best-tree target	0	50	0.0000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

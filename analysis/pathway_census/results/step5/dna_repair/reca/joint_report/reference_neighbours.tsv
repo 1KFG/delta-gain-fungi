@@ -1,0 +1,111 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+O14129	rad55	1	FCDAA264_001464-T1	representative	2.6143	Grifola	Agaricomycetes	1
+O14129	rad55	2	FD343C0D_004429-T1	representative	2.7439	Trigonosporomyces	Microbotryomycetes	1
+O14129	rad55	3	F7C1580B_004009-T1	representative	2.8410	Chrysothrix	Arthoniomycetes	1
+O14129	rad55	4	FC6B0312_003367-T1	representative	2.8547	Taphrina	Taphrinomycetes	1
+O14129	rad55	5	FCBB52DE_003952-T1	representative	2.8726	Crinitomyces	Dipodascomycetes	1
+O14129	rad55	6	FD2EE5F5_003253-T1	representative	2.8986	Clitopilus	Agaricomycetes	1
+O14129	rad55	7	F17273F8_001480-T1	representative	2.9534	Protomyces	Taphrinomycetes	3
+O14129	rad55	8	FB4AF4F2_001983-T1	representative	2.9650	Spencermartinsiella	Dipodascomycetes	4
+O14129	rad55	9	FE119F1F_003660-T1	representative	2.9929	Coprinus	Agaricomycetes	18
+O14129	rad55	10	F12A8562_009381-T1	representative	2.9955	Rhizopus	Mucoromycetes	1
+O42634	dmc1	1	P25453	reference	0.5111			
+O42634	dmc1	2	F1867407_003596-T1	representative	0.6376	Amblyosporidae sp.	(no label)	10855
+O42634	dmc1	3	FA016F9F_006273-T1	representative	0.7037	Rachicladosporium	Dothideomycetes	9
+O42634	dmc1	4	P25454	reference	0.9546			
+O42634	dmc1	5	P36601	reference	0.9899			
+O42634	dmc1	6	P78579	reference	1.0802			
+O42634	dmc1	7	Q99133	reference	1.1183			
+O42634	dmc1	8	Q1K929	reference	1.1259			
+O42634	dmc1	9	F43056C2_000378-T1	representative	1.2155	Pyricularia	Sordariomycetes	20029
+O42634	dmc1	10	F87CA122_009768-T1	representative	1.8222	Mucor	Mucoromycetes	5
+P25301	rad57	1	FA1C393D_000223-T1	representative	0.0000	Saccharomyces	Saccharomycetes	3
+P25301	rad57	2	F4CE38C7_002167-T1	representative	0.0000	Saccharomyces	Saccharomycetes	1
+P25301	rad57	3	FC4F48FF_000847-T1	representative	0.0150	Saccharomyces	Saccharomycetes	2
+P25301	rad57	4	F009C6B0_001083-T1	representative	0.1695	Saccharomyces	Saccharomycetes	1
+P25301	rad57	5	FCB7C4F8_000247-T1	representative	0.5070	Kazachstania	Saccharomycetes	2159
+P25301	rad57	6	F39920D3_000724-T1	representative	0.6117	Nakaseomyces	Saccharomycetes	1
+P25301	rad57	7	FAD4EDE5_000435-T1	representative	0.6695	Nakaseomyces	Saccharomycetes	1
+P25301	rad57	8	FC169706_001400-T1	representative	0.7736	Kluyveromyces	Saccharomycetes	24
+P25301	rad57	9	F3AA8017_002057-T1	representative	0.7782	Kluyveromyces	Saccharomycetes	1
+P25301	rad57	10	FD723F1E_004579-T1	representative	0.9250	Henningerozyma	Saccharomycetes	2
+P25453	dmc1	1	O42634	reference	0.5111			
+P25453	dmc1	2	F1867407_003596-T1	representative	0.6962	Amblyosporidae sp.	(no label)	10855
+P25453	dmc1	3	FA016F9F_006273-T1	representative	0.8967	Rachicladosporium	Dothideomycetes	9
+P25453	dmc1	4	P25454	reference	1.0132			
+P25453	dmc1	5	P36601	reference	1.0486			
+P25453	dmc1	6	P78579	reference	1.1389			
+P25453	dmc1	7	Q99133	reference	1.1770			
+P25453	dmc1	8	Q1K929	reference	1.1846			
+P25453	dmc1	9	F43056C2_000378-T1	representative	1.2742	Pyricularia	Sordariomycetes	20029
+P25453	dmc1	10	F87CA122_009768-T1	representative	1.8809	Mucor	Mucoromycetes	5
+P25454	rad51	1	P36601	reference	0.3328			
+P25454	rad51	2	P78579	reference	0.4232			
+P25454	rad51	3	Q99133	reference	0.4612			
+P25454	rad51	4	Q1K929	reference	0.4688			
+P25454	rad51	5	F43056C2_000378-T1	representative	0.5584	Pyricularia	Sordariomycetes	20029
+P25454	rad51	6	F1867407_003596-T1	representative	0.8519	Amblyosporidae sp.	(no label)	10855
+P25454	rad51	7	O42634	reference	0.9546			
+P25454	rad51	8	P25453	reference	1.0132			
+P25454	rad51	9	FA016F9F_006273-T1	representative	1.3402	Rachicladosporium	Dothideomycetes	9
+P25454	rad51	10	F87CA122_009768-T1	representative	1.7559	Mucor	Mucoromycetes	5
+P36601	rad51	1	P78579	reference	0.2488			
+P36601	rad51	2	Q99133	reference	0.2869			
+P36601	rad51	3	Q1K929	reference	0.2945			
+P36601	rad51	4	P25454	reference	0.3328			
+P36601	rad51	5	F43056C2_000378-T1	representative	0.3841	Pyricularia	Sordariomycetes	20029
+P36601	rad51	6	F1867407_003596-T1	representative	0.8873	Amblyosporidae sp.	(no label)	10855
+P36601	rad51	7	O42634	reference	0.9899			
+P36601	rad51	8	P25453	reference	1.0486			
+P36601	rad51	9	FA016F9F_006273-T1	representative	1.3756	Rachicladosporium	Dothideomycetes	9
+P36601	rad51	10	F87CA122_009768-T1	representative	1.7912	Mucor	Mucoromycetes	5
+P38953	rad55	1	F901F56F_001840-T1	representative	0.0203	Saccharomyces	Saccharomycetes	1
+P38953	rad55	2	FCDCE9C2_004297-T1	representative	0.0978	Saccharomyces	Saccharomycetes	1
+P38953	rad55	3	F9E20838_006222-T1	representative	0.6297	Torulaspora	Saccharomycetes	19
+P38953	rad55	4	FB1D5375_002323-T1	representative	0.8706	Torulaspora	Saccharomycetes	71
+P38953	rad55	5	FD4CCCB8_001519-T1	representative	0.9093	Kazachstania	Saccharomycetes	29
+P38953	rad55	6	F5C53A39_003289-T1	representative	0.9915	Nakaseomyces	Saccharomycetes	1
+P38953	rad55	7	FD723F1E_002529-T1	representative	1.0182	Henningerozyma	Saccharomycetes	2
+P38953	rad55	8	F531291F_000944-T1	representative	1.0210	Maudiozyma	Saccharomycetes	1
+P38953	rad55	9	FC6F3E5B_000985-T1	representative	1.2006	Saccharomyces	Saccharomycetes	1
+P38953	rad55	10	F9870978_002896-T1	representative	1.2184	Kluyveromyces	Saccharomycetes	2
+P78579	rad51	1	Q1K929	reference	0.0988			
+P78579	rad51	2	F43056C2_000378-T1	representative	0.1884	Pyricularia	Sordariomycetes	20029
+P78579	rad51	3	P36601	reference	0.2488			
+P78579	rad51	4	Q99133	reference	0.3010			
+P78579	rad51	5	P25454	reference	0.4232			
+P78579	rad51	6	F1867407_003596-T1	representative	0.9776	Amblyosporidae sp.	(no label)	10855
+P78579	rad51	7	O42634	reference	1.0802			
+P78579	rad51	8	P25453	reference	1.1389			
+P78579	rad51	9	FA016F9F_006273-T1	representative	1.4659	Rachicladosporium	Dothideomycetes	9
+P78579	rad51	10	F87CA122_009768-T1	representative	1.8815	Mucor	Mucoromycetes	5
+Q1K929	rad51	1	P78579	reference	0.0988			
+Q1K929	rad51	2	F43056C2_000378-T1	representative	0.1224	Pyricularia	Sordariomycetes	20029
+Q1K929	rad51	3	P36601	reference	0.2945			
+Q1K929	rad51	4	Q99133	reference	0.3467			
+Q1K929	rad51	5	P25454	reference	0.4688			
+Q1K929	rad51	6	F1867407_003596-T1	representative	1.0232	Amblyosporidae sp.	(no label)	10855
+Q1K929	rad51	7	O42634	reference	1.1259			
+Q1K929	rad51	8	P25453	reference	1.1846			
+Q1K929	rad51	9	FA016F9F_006273-T1	representative	1.5115	Rachicladosporium	Dothideomycetes	9
+Q1K929	rad51	10	F87CA122_009768-T1	representative	1.9272	Mucor	Mucoromycetes	5
+Q99133	rad51	1	P36601	reference	0.2869			
+Q99133	rad51	2	P78579	reference	0.3010			
+Q99133	rad51	3	Q1K929	reference	0.3467			
+Q99133	rad51	4	F43056C2_000378-T1	representative	0.4363	Pyricularia	Sordariomycetes	20029
+Q99133	rad51	5	P25454	reference	0.4612			
+Q99133	rad51	6	F1867407_003596-T1	representative	1.0156	Amblyosporidae sp.	(no label)	10855
+Q99133	rad51	7	O42634	reference	1.1183			
+Q99133	rad51	8	P25453	reference	1.1770			
+Q99133	rad51	9	FA016F9F_006273-T1	representative	1.5039	Rachicladosporium	Dothideomycetes	9
+Q99133	rad51	10	F87CA122_009768-T1	representative	1.9196	Mucor	Mucoromycetes	5
+Q9UUL2	rad57	1	F0862C49_000706-T1	representative	0.6234	Schizosaccharomyces	Schizosaccharomycetes	67
+Q9UUL2	rad57	2	FE701F89_002110-T1	representative	1.3049	Taphrina	Taphrinomycetes	21
+Q9UUL2	rad57	3	F4173319_001101-T1	representative	1.3735	Neolecta	Neolectomycetes	1
+Q9UUL2	rad57	4	FAD3C0EC_002513-T1	representative	1.4856	Savitreella	Taphrinomycetes	1
+Q9UUL2	rad57	5	FB78945D_003102-T1	representative	1.5128	Terfezia	Pezizomycetes	6
+Q9UUL2	rad57	6	FA317975_006932-T1	representative	1.5584	Hydnotrya	Pezizomycetes	1
+Q9UUL2	rad57	7	FE042A26_003369-T1	representative	1.5715	Babjevia	Lipomycetes	1
+Q9UUL2	rad57	8	F3990BF3_003446-T1	representative	1.6124	Pseudodiscina	Pezizomycetes	12
+Q9UUL2	rad57	9	F207BA59_003883-T1	representative	1.6326	Epibryon	Eurotiomycetes	1
+Q9UUL2	rad57	10	F024C7AC_006957-T1	representative	1.6972	Cladonia	Lecanoromycetes	1

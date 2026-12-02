@@ -1,0 +1,232 @@
+id: nox_joint
+verified: false
+routes: []
+steps:
+- id: nox_a
+  name: NADPH oxidase NoxA (Nox1; gp91phox-like)
+  ec: 1.6.3.-
+  refs:
+  - accession: G2X9I0
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: NOXA
+    pmid: '33582843'
+    verified: false
+    uniprot_checked: true
+  - accession: Q8J0N4
+    species: Aspergillus nidulans
+    gene_name: noxA
+    pmid: '14622412'
+    verified: false
+    uniprot_checked: false
+  - accession: B0BES1
+    species: Botrytis cinerea
+    gene_name: noxA
+    pmid: '18624644'
+    verified: false
+    uniprot_checked: false
+  - accession: Q7RW00
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: nox-1
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: G2XIE8
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: NOXB
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32791
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FRE1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q04800
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: frp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q5A446
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: CFL1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53109
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: AIM14
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01794
+  - PF08022
+  - PF08030
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'Observable: presence or absence (PMID 17560148: Nox genes are absent
+    from hemiascomycete yeasts, unicellular Basidiomycetes and Zygomycetes in the
+    genomes of 2007). Placement: Tree placement is needed: the ferric reductases share
+    all three Pfam domains and are multi-copy in most fungi (35 reviewed fungal entries
+    with PF08030; 2 are NADPH oxidases by name). One NOX/FRE tree for nox_a and nox_b
+    is PROPOSED. Cut: one chain (transmembrane ferric-reductase domain, FAD-binding,
+    NAD-binding), 550 to 555 residues; no cut. Risk: 3 of 4 references are unreviewed
+    entries; all 4 are Pezizomycotina. NoxC (EF-hand type, PMID 17560148) has no usable
+    reference: no UniProt entry with a paper was found by gene name (noxC, NOX3).
+    The ferric reductase decoys belong to the sibling metal topic.'
+- id: nox_b
+  name: NADPH oxidase NoxB (Nox2; gp91phox-like)
+  ec: 1.6.3.-
+  refs:
+  - accession: G2XIE8
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: NOXB
+    pmid: '27463643'
+    verified: false
+    uniprot_checked: true
+  - accession: V5IKM9
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: nox-2
+    pmid: '12712197'
+    verified: false
+    uniprot_checked: false
+  - accession: F8WSD7
+    species: Alternaria alternata
+    gene_name: noxB
+    pmid: '23279187'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: G2X9I0
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: NOXA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P32791
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FRE1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q04800
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: frp1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53109
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: AIM14
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01794
+  - PF08022
+  - PF08030
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'Observable: presence or absence. Placement: Tree placement is needed
+    (joint NOX/FRE tree, see nox_a). Cut: no cut. Risk: 2 of 3 references are unreviewed
+    entries; all are Pezizomycotina.'
+- id: ferric_reductase
+  name: ferric / cupric reductase (Fre1 of Saccharomyces cerevisiae, Frp1 of Schizosaccharomyces
+    pombe)
+  ec: 1.16.1.9
+  refs:
+  - accession: P32791
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FRE1
+    pmid: '1431884'
+    verified: false
+    uniprot_checked: true
+  - accession: P36033
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FRE2
+    pmid: '9153234'
+    verified: false
+    uniprot_checked: true
+  - accession: Q08905
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: FRE3
+    pmid: '11120744'
+    verified: false
+    uniprot_checked: true
+  - accession: Q04800
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: frp1
+    pmid: null
+    verified: false
+    uniprot_checked: false
+  - accession: Q4WR75
+    species: Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100
+      / Af293)
+    gene_name: freB
+    pmid: '21840411'
+    verified: false
+    uniprot_checked: true
+  - accession: Q5A446
+    species: Candida albicans (strain SC5314 / ATCC MYA-2876)
+    gene_name: CFL1
+    pmid: '25130162'
+    verified: false
+    uniprot_checked: true
+  - accession: G2X8Y4
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: FREB
+    pmid: '29177887'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: G2X9I0
+    species: Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137)
+    gene_name: NOXA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P04839
+    species: Homo sapiens
+    gene_name: CYBB
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q9FIJ0
+    species: Arabidopsis thaliana
+    gene_name: RBOHD
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53109
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: AIM14
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF01794
+  - PF08030
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'ROS boundary: NADPH oxidases (NoxA, NoxB) belong to the ROS topic
+    and are decoys here. Evidence (UniProt evidence codes of the 7 references; no
+    abstract read unless a PMID is named here): 1 annotation_only, 1 assay, 2 function_exp,
+    3 mutant; 7 of 7 references are fungal. Cut: no cut. Tree placement needed: yes.
+    Risks: Same family as the NADPH oxidases (PF08022, PF01794, PF08030). Placement
+    must put the Nox proteins outside the target. Fre proteins also reduce copper,
+    so the step is shared with the copper file and is defined here only. Gene names:
+    FRE1 (Saccharomyces cerevisiae); FRE2 (Saccharomyces cerevisiae); FRE3 (Saccharomyces
+    cerevisiae); frp1 (Schizosaccharomyces pombe); freB (Aspergillus fumigatus); CFL1
+    (Candida albicans); FREB (Verticillium dahliae). A gene name is valid only with
+    its organism.'

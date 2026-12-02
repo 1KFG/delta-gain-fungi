@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+ferric_reductase	ferric_reductase	208881
+ferric_reductase	no_target	14156
+nox_a	nox_a	12302
+nox_b	nox_b	6483
+ferric_reductase	nox_b	3444
+ferric_reductase+nox_b	nox_b	2421
+ferric_reductase	nox_a	595

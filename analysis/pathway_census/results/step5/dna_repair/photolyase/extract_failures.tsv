@@ -1,0 +1,8 @@
+protein_id	reason
+FDC6FB16_010641-T1	bad_coordinates:alignment 4-334 is outside a protein of length 0
+FDC6FB16_002390-T1	id_not_in_protein_file
+FDC6FB16_009211-T1	id_not_in_protein_file
+FDC6FB16_008972-T1	id_not_in_protein_file
+FB9275E9_015851-T1	protein_file_missing
+FB9275E9_004245-T1	protein_file_missing
+FB9275E9_013037-T1	protein_file_missing

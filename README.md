@@ -55,3 +55,14 @@ cd reports && quarto render
 
 `/bigdata/stajichlab/shared/projects/BFD/Ideas/protein_novelty_esm2_plan.md`
 — the living plan (shared with DeltaGain; not duplicated here).
+
+## Large text file warning (pre-commit)
+
+`scripts/hooks/check_large_text.sh` lists staged text files over 5 MB (tsv, csv, fasta, fa, gff3,
+vcf, txt, log, json) that are not already compressed (.gz, .zst, .bz2, .xz). It prints a message
+that tells you to compress with `zstd -T0`. It only warns. It always exits 0 and never blocks a commit.
+
+The shared repository has a `pre-commit` hook in `.git/hooks/` that runs this script from the
+working tree of the commit, when the script exists there. The hooks directory is shared by all
+worktrees. To install the hook in another clone, copy `scripts/hooks/pre-commit.example`
+to `.git/hooks/pre-commit` and make it executable.

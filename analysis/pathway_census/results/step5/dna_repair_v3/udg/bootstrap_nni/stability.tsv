@@ -1,0 +1,6 @@
+step	measure	trees	of	fraction
+tdg	default rule target exists	50	50	1.0000
+tdg	target leaf set equals the best-tree target	1	50	0.0200
+ung	default rule target exists	50	50	1.0000
+ung	target leaf set equals the best-tree target	12	50	0.2400
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

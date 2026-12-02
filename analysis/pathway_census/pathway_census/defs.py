@@ -19,6 +19,9 @@ class Ref:
     verified: bool
     gene_name: str | None = None
     region: tuple[int, int] | None = None  # 1-based inclusive, inside the sequence
+    # Machine rule passed (the pathway's build script states the rule). It is NOT `verified`:
+    # `verified` means a person read the paper for this reference. Optional, default False.
+    uniprot_checked: bool = False
 
 
 @dataclass
@@ -124,7 +127,8 @@ def _fasta_lengths(path: Path) -> dict[str, int]:
 
 
 def _load_ref(d: dict, where: str) -> Ref:
-    _check_keys(d, {"accession", "species", "pmid", "verified", "gene_name", "region"}, where)
+    _check_keys(d, {"accession", "species", "pmid", "verified", "gene_name", "region",
+                    "uniprot_checked"}, where)
     return Ref(
         accession=_str_or_none(d.get("accession")),
         species=str(d.get("species", "")),
@@ -132,6 +136,7 @@ def _load_ref(d: dict, where: str) -> Ref:
         verified=_bool(d, "verified", False, where),
         gene_name=_str_or_none(d.get("gene_name")),
         region=_load_region(d, where),
+        uniprot_checked=_bool(d, "uniprot_checked", False, where),
     )
 
 

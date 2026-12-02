@@ -1,0 +1,14 @@
+step	pathway	tree	label	basis	status
+ferric_reductase	siderophore_iron	nox_joint	family present	target is 290 of 330 leaves; rule gives a target in 4 of 20 bootstrap trees (owner decision 2026-11-27)	PROVISIONAL
+cu_atpase_p1b	copper	p1b_joint	family present	no target with outgroups; without outgroups the target is 310 of 311 leaves; 3 of 20 (with) and 20 of 20 (without) bootstrap trees give a target (owner decision 2026-11-27)	PROVISIONAL
+nrps_ferrichrome_type	siderophore_iron	nrps_joint	family present	references not isolated with or without outgroups; target in 5 of 20 (with) and 6 of 20 (without) bootstrap trees (owner decision 2026-11-27)	PROVISIONAL
+sod_cuzn	antioxidant_ros	sod_joint	tree region (10 leaves, no outgroup)	target exists in 12 of 20 bootstrap trees; leaf set unstable	PROVISIONAL
+sod_cu_only	antioxidant_ros	sod_joint	family present (249 of 322 leaves)	block holds 245 representatives	PROVISIONAL
+ccs1	copper	sod_joint	tree region (60 leaves)	target in 18 of 20 bootstrap trees	PROVISIONAL
+nox_a	antioxidant_ros	nox_joint	tree region (kept; owner decision 2026-11-27)	20 of 20	PROVISIONAL
+nox_b	antioxidant_ros	nox_joint	tree region (kept; owner decision 2026-11-27)	20 of 20	PROVISIONAL
+pca1_cd_atpase	heavy_metal_detox	p1b_joint	tree region (kept; owner decision 2026-11-27)	leaf set differs in 20 of 20 replicates	PROVISIONAL
+nrps_fusarinine_type	siderophore_iron	nrps_joint	tree region (7 leaves)	20 of 20; same set 17 of 20	PROVISIONAL
+nrps_coprinoferrin_type	siderophore_iron	nrps_joint	tree region (18 leaves, no outgroup)	20 of 20; leaf set differs	PROVISIONAL
+ferroxidase_fet3	siderophore_iron	mco_joint	family present	references not isolated; 2/100 (0.5 tree) and 27/100 (0.7 tree) NNI bootstrap trees give a target; the Fet3 hits near ABR1 (444 at 0.5; 262 at 0.7) are NOT counted as MCO-ABR1 type (owner decision 2026-11-27)	PROVISIONAL
+laccase_abr2	melanin_dhn	mco_joint / mco07_joint	tree region (kept; owner decision 2026-11-27)	target holds 21.0% of hits (0.5 tree) and 12.0% (0.7 tree)	PROVISIONAL
