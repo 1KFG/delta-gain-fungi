@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Stajich Lab">
+<meta name="dcterms.date" content="2026-12-02">
+
+<title>Circadian-clock and light-sensing proteins in Arthrobotrys and other Orbiliomycetes – DeltaGain Reports</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c6aa55ccafe579b599e1c08b0f990df4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">DeltaGain Reports</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../delta_gain/index.html"> 
+<span class="menu-text">Delta-gain funnel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../y1000_deposition/index.html"> 
+<span class="menu-text">Y1000+ deposition</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../upo_clades/index.html"> 
+<span class="menu-text">UPO clades</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mucor_secretome.html"> 
+<span class="menu-text">Mucor effectors</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pigments.html"> 
+<span class="menu-text">Fungal pigments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_corpus.html"> 
+<span class="menu-text">Pathways and corpus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_carotenoid/index.html"> 
+<span class="menu-text">Carotenoid genes</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="../bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_validated/index.html">
+ <span class="dropdown-text">Validated-cluster protein search</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_melanin/index.html"> 
+<span class="menu-text">Melanin genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_mycosporine/index.html"> 
+<span class="menu-text">Mycosporine genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../clock_light/index.html" aria-current="page"> 
+<span class="menu-text">Clock and light genes</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-question-and-the-data" id="toc-the-question-and-the-data" class="nav-link active" data-scroll-target="#the-question-and-the-data">1. The question and the data</a></li>
+  <li><a href="#what-was-run" id="toc-what-was-run" class="nav-link" data-scroll-target="#what-was-run">2. What was run</a></li>
+  <li><a href="#result-1-the-domain-level-picture-pfam" id="toc-result-1-the-domain-level-picture-pfam" class="nav-link" data-scroll-target="#result-1-the-domain-level-picture-pfam">3. Result 1: the domain-level picture (Pfam)</a></li>
+  <li><a href="#result-2-best-hits-to-the-n.-crassa-proteins" id="toc-result-2-best-hits-to-the-n.-crassa-proteins" class="nav-link" data-scroll-target="#result-2-best-hits-to-the-n.-crassa-proteins">4. Result 2: best hits to the <em>N. crassa</em> proteins</a></li>
+  <li><a href="#result-3-the-difference-between-species" id="toc-result-3-the-difference-between-species" class="nav-link" data-scroll-target="#result-3-the-difference-between-species">5. Result 3: the difference between species</a></li>
+  <li><a href="#negative-results-and-limits" id="toc-negative-results-and-limits" class="nav-link" data-scroll-target="#negative-results-and-limits">6. Negative results and limits</a></li>
+  <li><a href="#reading-traps" id="toc-reading-traps" class="nav-link" data-scroll-target="#reading-traps">7. Reading traps</a></li>
+  <li><a href="#what-would-change-this-and-what-was-not-done" id="toc-what-would-change-this-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</a></li>
+  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">9. Files</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Circadian-clock and light-sensing proteins in Arthrobotrys and other Orbiliomycetes</h1>
+<p class="subtitle lead">FRQ, white-collar, phytochrome, cryptochrome/photolyase, VVD and opsin homologs in 17 BFD Arthrobotrys genomes</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Stajich Lab </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 2, 2026</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 2, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this is, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>A descriptive search, not a test, and nothing is bench-tested. <strong>It shows that homologs are present, not that they are orthologs or that the clock runs or the fungus senses light.</strong> FRQ is poorly conserved, so the FRQ hits (25 to 30% identity) are domain-level evidence. One difference between species is clear: in the four <em>A. flagrans</em> genomes (and in <em>A. pseudoclavata</em>) the phytochromes match at low coverage and class I photolyase is not found. The cause was not examined.</p>
+<p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/clock_light_orbiliales/REPORT.md"><code>analysis/clock_light_orbiliales/REPORT.md</code></a>; this page renders it, so the two cannot drift.</p>
+</div>
+</div>
+<p><strong>Whether the FRQ clock protein and the white-collar, phytochrome, cryptochrome/photolyase, VVD and opsin light-sensing proteins are present in the same way in the 17 BFD <em>Arthrobotrys</em> genomes, judged by Pfam domains and by best hits to <em>Neurospora crassa</em> proteins.</strong></p>
+<p>2026-12-02. Working analysis; nothing is bench-tested. <strong>This shows that homologs are present, not that they are orthologs or that the clock runs or the fungus senses light.</strong> FRQ is poorly conserved, so the FRQ hits (25 to 30% identity) are domain-level evidence. One difference between species is clear: in the four <em>A. flagrans</em> genomes (and in <em>A. pseudoclavata</em>) the phytochromes match at low coverage and class I photolyase is not found.</p>
+<section id="the-question-and-the-data" class="level2">
+<h2 class="anchored" data-anchor-id="the-question-and-the-data">1. The question and the data</h2>
+<p>BFD has 17 <em>Arthrobotrys</em> genomes from 9 species (order Orbiliales; the nematode-trapping fungi). I compared them with the other 50 genomes of the class Orbiliomycetes in BFD (genera <em>Orbilia</em> 28, <em>Dactylellina</em> 10, <em>Hyalorbilia</em> 6, <em>Drechslerella</em> 5, <em>Dactylella</em> 1) and with three controls, 3 genomes each: <em>Neurospora crassa</em> (has the machinery), <em>Aspergillus nidulans</em> (has white-collar-type and phytochrome genes but no FRQ) and <em>Saccharomyces cerevisiae</em> (none of the white-collar or clock proteins). The controls were picked as the first listed genomes of each species in the BFD sample sheet (<em>N. crassa</em> had 6 genomes, <em>A. nidulans</em> 40, <em>S. cerevisiae</em> 1,312).</p>
+</section>
+<section id="what-was-run" class="level2">
+<h2 class="anchored" data-anchor-id="what-was-run">2. What was run</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>References</td>
+<td>10 <em>N. crassa</em> proteins fetched from UniProt (accession in brackets): FRQ [P19970], FRH [Q1K502], WC-1 [Q01371], WC-2 [P78714], VVD [Q1K5Y8], PHY-1 [Q7S6K1], PHY-2 [Q7S5Q3], cryptochrome-DASH [Q7SI68], photolyase PHR [P27526], opsin NOP-1 [Q9UW81]</td>
+</tr>
+<tr class="even">
+<td>Protein search</td>
+<td>DIAMOND blastp <code>--sensitive</code>, e-value 1e-5, best hit per genome and reference; a hit counts when it covers 30% or more of the reference (SLURM 32645730, 55 s)</td>
+</tr>
+<tr class="odd">
+<td>Domains</td>
+<td>the Pfam hmmscan results of the BFD run (e-value 1e-5): FRQ PF09421; GATA zinc finger PF00320 with a PAS domain (PF00989, PF08447, PF13426, PF08448, PF13188) in the same protein; photolyase FAD domain PF00875; opsin PF01036; phytochrome-like = (PHY PF00360 or GAF PF01590, PF13185) together with a histidine kinase domain (HisKA PF00512 or HATPase PF02518)</td>
+</tr>
+</tbody>
+</table>
+<p>Code: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/clock_light_orbiliales"><code>analysis/clock_light_orbiliales/</code></a>.</p>
+</section>
+<section id="result-1-the-domain-level-picture-pfam" class="level2">
+<h2 class="anchored" data-anchor-id="result-1-the-domain-level-picture-pfam">3. Result 1: the domain-level picture (Pfam)</h2>
+<p>Copies of proteins with the domains, per genome (minimum to maximum, genomes with none in brackets):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Machinery</th>
+<th><em>Arthrobotrys</em> (n=17)</th>
+<th>Other Orbiliomycetes (n=50)</th>
+<th><em>N. crassa</em> (n=3)</th>
+<th><em>A. nidulans</em> (n=3)</th>
+<th><em>S. cerevisiae</em> (n=3)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FRQ domain protein</td>
+<td>1 to 2 (0)</td>
+<td>1 to 4 (0)</td>
+<td>1</td>
+<td>0 (3)</td>
+<td>0 (3)</td>
+</tr>
+<tr class="even">
+<td>GATA zinc finger plus PAS</td>
+<td>1 to 2 (0)</td>
+<td>1 to 2 (0)</td>
+<td>1 to 2</td>
+<td>2</td>
+<td>0 (3)</td>
+</tr>
+<tr class="odd">
+<td>Photolyase FAD domain</td>
+<td>1 to 3 (0)</td>
+<td>1 to 3 (0)</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Opsin domain</td>
+<td>1 (0)</td>
+<td>1 to 2 (0)</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>Phytochrome-like histidine kinase</td>
+<td>1 to 3 (0)</td>
+<td>2 to 4 (0)</td>
+<td>4</td>
+<td>6</td>
+<td>0 (3)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>All 17 <em>Arthrobotrys</em> genomes carry every one of these</strong>, and the copy numbers lie inside the range of the other Orbiliomycetes. 16 have one FRQ-domain protein and one has two.</li>
+<li>The controls behave as expected: FRQ-domain proteins are found in <em>N. crassa</em> and not in <em>A. nidulans</em> or the yeast; the yeast has no white-collar-type or phytochrome-like protein.</li>
+<li><strong>All four <em>A. musiformis</em> genomes have one GATA-plus-PAS protein where the other species have two.</strong> The protein search finds both a WC-1 and a WC-2 hit in every genome (below), so this may be a missing domain annotation and not a lost gene; I did not examine it.</li>
+</ul>
+</section>
+<section id="result-2-best-hits-to-the-n.-crassa-proteins" class="level2">
+<h2 class="anchored" data-anchor-id="result-2-best-hits-to-the-n.-crassa-proteins">4. Result 2: best hits to the <em>N. crassa</em> proteins</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig8_clock_light_identity.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 8. Identity of the best hit to each N. crassa protein, per Arthrobotrys genome and as group medians.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that all ten proteins have a homolog in every Arthrobotrys genome except photolyase in the four A. flagrans genomes, and that the identities are close to those of the other Orbiliomycetes. <strong>The asterisk marks a best hit that covers less than half of the N. crassa protein</strong>: a low-coverage hit is a partial match, not a full-length homolog. White cells have no hit that covers 30% of the reference. FRH is the Mtr4-type helicase, which the yeast also has, and the cryptochrome-DASH and opsin hits in the yeast are other members of their families; neither is a clock or light signal on its own.</em> <a href="figures/out/fig8_clock_light_identity.pdf">PDF</a> · <a href="figures/out/fig8_clock_light_identity.csv">data</a></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Protein</th>
+<th><em>Arthrobotrys</em>, identity (min to median to max)</th>
+<th>Other Orbiliomycetes (median)</th>
+<th>Genomes with a hit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>FRQ</td>
+<td>25 to 28 to 30%</td>
+<td>29%</td>
+<td>17 of 17; 50 of 50</td>
+</tr>
+<tr class="even">
+<td>FRH</td>
+<td>62 to 62 to 64%</td>
+<td>63%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="odd">
+<td>WC-1</td>
+<td>53 to 54 to 55%</td>
+<td>54%</td>
+<td>17 of 17; 49 of 50</td>
+</tr>
+<tr class="even">
+<td>WC-2</td>
+<td>46 to 52 to 54%</td>
+<td>54%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="odd">
+<td>VVD</td>
+<td>41 to 44 to 45%</td>
+<td>44%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="even">
+<td>PHY-1</td>
+<td>44 to 55 to 56%</td>
+<td>55%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="odd">
+<td>PHY-2</td>
+<td>30 to 36 to 37%</td>
+<td>36%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="even">
+<td>Cryptochrome-DASH</td>
+<td>29 to 43 to 44%</td>
+<td>42%</td>
+<td>17 of 17</td>
+</tr>
+<tr class="odd">
+<td>Photolyase PHR</td>
+<td>47 to 52 to 53%</td>
+<td>52%</td>
+<td><strong>13 of 17</strong>; 50 of 50</td>
+</tr>
+<tr class="even">
+<td>Opsin NOP-1</td>
+<td>38 to 40 to 46%</td>
+<td>40%</td>
+<td>17 of 17</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="result-3-the-difference-between-species" class="level2">
+<h2 class="anchored" data-anchor-id="result-3-the-difference-between-species">5. Result 3: the difference between species</h2>
+<ul>
+<li><strong>Photolyase PHR has no hit (30% coverage) in any of the four <em>A. flagrans</em> genomes</strong> (CBS 565.50, CBS H-5679, CIM1, RPAN-10); in <em>A. pseudoclavata</em> it has a hit that covers only 31% of the reference. In the other 12 genomes and in all 50 other Orbiliomycetes it is present at 50 to 53%.</li>
+<li><strong>The phytochromes PHY-1 and PHY-2 match with low coverage in the same genomes</strong> (coverage 37 and 38%, against about 98% and 92% in the others): the four <em>A. flagrans</em> genomes and <em>A. pseudoclavata</em>. This agrees with the Pfam result: these five genomes have 1 phytochrome-like protein where most others have 2 or 3 (<em>A. megalospora</em> also has 1).</li>
+<li><strong>Entomopaga’s cryptochrome-DASH hit is partial</strong> (29% identity, 35% coverage), the only such case outside this group.</li>
+<li>All four <em>A. flagrans</em> genomes show the same pattern, but they are four strains of one species and may be near-identical, so they should be counted as one observation, not four. The cause (a gene loss, a split gene model or a gene not predicted) was not examined.</li>
+</ul>
+</section>
+<section id="negative-results-and-limits" class="level2">
+<h2 class="anchored" data-anchor-id="negative-results-and-limits">6. Negative results and limits</h2>
+<ul>
+<li><strong>FRQ is only domain-level:</strong> 25 to 30% identity with 55 to 81% coverage. It is nearly the same in the other Orbiliomycetes (25 to 36%) and absent in <em>A. nidulans</em>, which is the expected pattern, but identity this low cannot separate an FRQ ortholog from a related protein.</li>
+<li><strong>“Phytochrome-like” is a crude count.</strong> It counts any GAF or PHY protein with a histidine kinase domain, so it also includes other hybrid kinases. <em>N. crassa</em> has two phytochromes and 4 such proteins; <em>A. nidulans</em> has 6.</li>
+<li><strong>WC-1 and WC-2 are paralogs of other GATA factors.</strong> A hit at 46 to 55% identity covering half of the reference shows a related protein; it does not exclude that the best hit is a paralog.</li>
+<li><strong>VVD is a small LOV protein (186 aa)</strong>; other LOV proteins would also match at 41 to 45%.</li>
+</ul>
+</section>
+<section id="reading-traps" class="level2">
+<h2 class="anchored" data-anchor-id="reading-traps">7. Reading traps</h2>
+<ul>
+<li><strong>Identity and coverage are separate.</strong> A 45% hit with 37% coverage (the <em>A. flagrans</em> PHY-1) is a worse result than a 45% hit with 98% coverage.</li>
+<li><strong>The Pfam count and the protein search measure different things.</strong> The Pfam count says how many proteins carry a domain; the protein search gives the best match to one reference. They agree here except for the <em>A. musiformis</em> white-collar-type count.</li>
+<li><strong>Controls first:</strong> the yeast hits for FRH, cryptochrome, photolyase and opsin are not clock or light signals; only the absent FRQ, WC-1, WC-2, VVD and phytochrome hits in the yeast are informative.</li>
+</ul>
+</section>
+<section id="what-would-change-this-and-what-was-not-done" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</h2>
+<ul>
+<li><strong>A tree of FRQ, WC-1 and WC-2 homologs</strong> with the <em>N. crassa</em> and Sordariomycete sequences would show whether the <em>Arthrobotrys</em> proteins are orthologs; not done.</li>
+<li><strong>Checking the gene models</strong> in the four <em>A. flagrans</em> genomes (a search of the assembly for a photolyase and for the missing phytochrome regions with a protein-to-genome aligner, and their assembly quality) would show whether the signal is a loss or an annotation gap; not done.</li>
+<li><strong>The rest of the clock</strong> (casein kinases, FWD-1, PRD-4) and further photoreceptors (other LOV proteins, ENVOY, a full phytochrome domain check) were not assessed.</li>
+<li><strong>No expression or phenotype data</strong> (circadian rhythms, light responses) were examined.</li>
+</ul>
+</section>
+<section id="files" class="level2">
+<h2 class="anchored" data-anchor-id="files">9. Files</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>results/per_genome.tsv</code></td>
+<td>per genome: best hit (identity%/coverage) for each of the 10 references and the Pfam copy numbers</td>
+</tr>
+<tr class="even">
+<td><code>results/subjects.tsv</code></td>
+<td>the 76 genomes (group, LOCUSTAG, file, species, strain)</td>
+</tr>
+<tr class="odd">
+<td><code>refs_ncrassa.faa</code></td>
+<td>the 10 reference proteins</td>
+</tr>
+<tr class="even">
+<td><code>run.sh</code>, <code>analyze.py</code>, <code>make_figs_clock.py</code></td>
+<td>the search, the tables and the figure (paths are HPCC paths)</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

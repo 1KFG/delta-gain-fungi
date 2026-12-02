@@ -106,6 +106,17 @@ Search, tree placement and gain and loss for three mycosporine steps (`ddgs`, `o
 
 Source: [`analysis/pathway_census/reports/mycosporine/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine)
 
+### [Circadian-clock and light-sensing proteins in *Arthrobotrys* and other Orbiliomycetes](clock_light/index.html)
+
+Whether FRQ, the white-collar proteins, phytochromes, cryptochrome/photolyase, VVD and opsin are present
+in the same way in the 17 BFD *Arthrobotrys* genomes, by Pfam domains and by best hits to *Neurospora crassa*
+proteins, against 50 other Orbiliomycetes and three controls. All 17 genomes carry every one, with copy numbers
+inside the range of the relatives; the one clear difference is that the four *A. flagrans* genomes (and
+*A. pseudoclavata*) match the phytochromes at low coverage and lack class I photolyase. **Homologs, not
+orthologs; FRQ is domain-level evidence only (25 to 30 % identity).**
+
+Source: [`analysis/clock_light_orbiliales/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/clock_light_orbiliales/REPORT.md)
+
 ### [Biosynthetic gene clusters in the BFD genomes: overview](bgc/index.html)
 
 The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic
