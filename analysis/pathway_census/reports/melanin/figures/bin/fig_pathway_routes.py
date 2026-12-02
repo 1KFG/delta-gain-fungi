@@ -151,8 +151,8 @@ def render(dot_source, out_dir, name):
 
 
 SPECS = {
-    "dhn": (DHN_NODES, DHN_EDGES, "kb/melanin_dhn", "DHN melanin: three PKS routes meet at T4HN, then one reduction and dehydration chain", "fig5a_pathway_dhn"),
-    "ldopa": (LDOPA_NODES, LDOPA_EDGES, "kb/melanin_ldopa", "L-DOPA and related melanins: tyrosinase, exogenous-substrate laccase, pyomelanin and Asp-melanin routes", "fig5b_pathway_ldopa"),
+    "dhn": (DHN_NODES, DHN_EDGES, "kb/melanin_dhn", "DHN melanin: three PKS routes meet at T4HN, then one reduction and dehydration chain", "fig1_pathway_dhn"),
+    "ldopa": (LDOPA_NODES, LDOPA_EDGES, "kb/melanin_ldopa", "L-DOPA and related melanins: tyrosinase, exogenous-substrate laccase, pyomelanin and Asp-melanin routes", "fig2_pathway_ldopa"),
 }
 
 
