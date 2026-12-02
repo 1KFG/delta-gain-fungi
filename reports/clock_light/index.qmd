@@ -1,0 +1,18 @@
+---
+title: "Circadian-clock and light-sensing proteins in Arthrobotrys and other Orbiliomycetes"
+subtitle: "FRQ, white-collar, phytochrome, cryptochrome/photolyase, VVD and opsin homologs in 17 BFD Arthrobotrys genomes"
+date: 2026-12-02
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## What this is, and where it stops being reliable
+
+A descriptive search, not a test, and nothing is bench-tested. **It shows that homologs are present, not that they are orthologs or that the clock runs or the fungus senses light.** FRQ is poorly conserved, so the FRQ hits (25 to 30% identity) are domain-level evidence. One difference between species is clear: in the four *A. flagrans* genomes (and in *A. pseudoclavata*) the phytochromes match at low coverage and class I photolyase is not found. The cause was not examined.
+
+The source of truth is [`analysis/clock_light_orbiliales/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/clock_light_orbiliales/REPORT.md); this page renders it, so the two cannot drift.
+:::
+
+{{< include ../../analysis/clock_light_orbiliales/REPORT.md >}}
