@@ -1,0 +1,7 @@
+step	tree	rows	target_leaves	tree_leaves	rows_in_target	genomes_in_target	boot_trees_with_target	median_jaccard	exclusive_share	rule_label
+nox_a	nox2_joint	12302	10	326	12302	11919	1.00	1.00	1.000	target
+nox_a	nox07_joint	12302	14	326	12302	11919	1.00	0.93	1.000	target
+nox_b	nox2_joint	8904	9	326	8904	8848	1.00	0.90	0.728	target
+nox_b	nox07_joint	8904	12	326	8904	8848	1.00	1.00	0.728	target
+ferric_reductase	nox2_joint	229497		326			0.14		0.989	family present
+ferric_reductase	nox07_joint	229497		326			0.16		0.989	family present

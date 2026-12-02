@@ -1,0 +1,7 @@
+brca2 side check (2026-11-26, login node, hmmer 3.4; NOT a tool output, no min_score follows from it)
+best-domain bit scores
+full step HMM (results/hmms/dna_repair_hr/brca2.PROVISIONAL.hmm): P51587 7763.1; Q8NJ74 430.0
+leave-one-out by hand, hmmbuild --amino on the single remaining sequence (no mafft):
+  held out P51587 (human BRCA2), HMM from Q8NJ74 alone: 129.3
+  held out Q8NJ74 (Brh2), HMM from P51587 alone: 124.2
+commands: hmmbuild --amino -n NAME out.hmm one_sequence.faa ; hmmsearch --noali -E 10 --domtblout x.dom out.hmm held_out.faa

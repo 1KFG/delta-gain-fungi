@@ -1,0 +1,15 @@
+{
+ "clusters_by_step": {
+  "parp": 112
+ },
+ "allocation": {
+  "parp": 112
+ },
+ "max_reps": 300,
+ "selected_parp": 112,
+ "representatives_total": 112,
+ "representatives_selected": 112,
+ "clusters": 112,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

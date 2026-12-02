@@ -1,0 +1,9 @@
+step	target_kind	target_step	accession	score
+ku70	decoy	ku80	P32807	697.1
+ku70	decoy	ku80	O94395	896.2
+ku80	decoy	ku70	Q04437	800.1
+ku80	decoy	ku70	Q9HGM8	1120.7
+xlf	decoy	xrcc4	Q06148	523.3
+xlf	decoy	xrcc4	Q9P7J2	355.2
+xrcc4	decoy	xlf	P53150	842.1
+xrcc4	decoy	xlf	Q92361	311.4

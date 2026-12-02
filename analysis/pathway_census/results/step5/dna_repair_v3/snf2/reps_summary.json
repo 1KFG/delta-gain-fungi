@@ -1,0 +1,27 @@
+{
+ "clusters_by_step": {
+  "rdh54": 123,
+  "rad5": 145,
+  "csb": 30,
+  "rad16_ggr": 138,
+  "rad54": 9
+ },
+ "allocation": {
+  "rad54": 9,
+  "csb": 30,
+  "rdh54": 123,
+  "rad16_ggr": 138,
+  "rad5": 145
+ },
+ "max_reps": 500,
+ "selected_csb": 30,
+ "selected_rad16_ggr": 138,
+ "selected_rad5": 145,
+ "selected_rad54": 9,
+ "selected_rdh54": 123,
+ "representatives_total": 445,
+ "representatives_selected": 445,
+ "clusters": 445,
+ "capped": false,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

@@ -1,0 +1,9 @@
+hmm_hits	target_of	proteins
+msh2	msh2	23313
+msh3	msh3	22562
+msh6	msh6	20591
+msh1	msh1	19023
+msh3+msh6	msh6	1005
+msh3	msh6	26
+msh6	no_target	2
+msh3+msh6	no_target	1

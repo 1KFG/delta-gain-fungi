@@ -1,0 +1,4 @@
+step_a	step_b	size_a	size_b	shared_leaves
+ccs1	sod_cu_only	59	249	0
+ccs1	sod_cuzn	59	7	0
+sod_cu_only	sod_cuzn	249	7	0

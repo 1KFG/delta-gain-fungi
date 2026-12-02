@@ -1,0 +1,82 @@
+step	tree	label	flag_unstable_leaf_set	reason	treatment	note
+mlh1	mutl	target	False	target	tree with sibling references	
+mlh2	mutl	target	False	target	tree with sibling references	
+mlh3	mutl	target	False	target	tree with sibling references	
+pms2	mutl	target	False	target	tree with sibling references	
+msh1	muts	target	False	target	tree with sibling references	
+msh2	muts	target	True	target (leaf set unstable: median Jaccard < 0.5)	tree with sibling references	target label kept; leaf set unstable between replicates (median Jaccard < 0.5)
+msh3	muts	target	False	target	tree with sibling references	
+msh6	muts	target	False	target	tree with sibling references	
+dmc1	reca	target	False	target	tree with sibling references	
+rad51	reca	target	False	target	tree with sibling references	
+rad55	reca	target	False	target	tree with sibling references	
+rad57	reca	target	False	target	tree with sibling references	
+rad52	rad52	family present	False	family present (target > 90% of leaves)	tree with sibling references	
+rad59	rad52	family present	False	family present (D: target overlaps the target of a sibling step)	tree with sibling references	would need a second reference to separate from the sibling step (owner 2026-11-27)
+csb	snf2	target	False	target	tree with sibling references	
+rad16_ggr	snf2	target	False	target	tree with sibling references	
+rad5	snf2	target	False	target	tree with sibling references	
+rad54	snf2	target	False	target	tree with sibling references	
+rdh54	snf2	target	False	target	tree with sibling references	
+fbh1	uvrd	family present	False	family present (D: target overlaps the target of a sibling step)	tree with sibling references	would need a second reference to separate from the sibling step (owner 2026-11-27)
+srs2	uvrd	family present	False	family present (target > 90% of leaves)	tree with sibling references	
+blm	sf2hel	target	False	target	tree with sibling references	
+fancm	sf2hel	target	False	target	tree with sibling references	
+xpb	sf2hel	target	False	target	tree with sibling references	
+xpd	sf2hel	target	True	target (leaf set unstable: median Jaccard < 0.5)	tree with sibling references	target label kept; leaf set unstable between replicates (median Jaccard < 0.5)
+cpd_photolyase	photolyase	target	False	target	tree with sibling references	
+cry_dash	photolyase	target	False	target	tree with sibling references	
+photolyase_64	photolyase	target	False	target	tree with sibling references	
+exo1	xpg_nuc	target	False	target	tree with sibling references	
+fen1	xpg_nuc	target	False	target	tree with sibling references	
+xpg	xpg_nuc	target	False	target	tree with sibling references	
+ercc1	ercc4	target	False	target	tree with sibling references	
+mus81	ercc4	target	False	target	tree with sibling references	
+xpf	ercc4	target	False	target	tree with sibling references	
+alka	hhgpd	target	False	target	tree with sibling references	
+mutyh	hhgpd	target	False	target	tree with sibling references	
+nthl1	hhgpd	target	False	target	tree with sibling references	
+ogg1	hhgpd	target	False	target	tree with sibling references	
+tdg	udg	target	False	target	tree with sibling references	
+ung	udg	target	False	target	tree with sibling references	
+lig1	ligase	target	False	target	tree with sibling references	
+lig4	ligase	family present	False	family present (target > 90% of leaves)	tree with sibling references	
+ku70	ku	target	False	target	tree with sibling references	
+ku80	ku	target	False	target	tree with sibling references	
+polh	yfam	target	False	target	tree with sibling references	
+polk	yfam	target	False	target	tree with sibling references	
+rev1	yfam	target	False	target	tree with sibling references	
+chek1	chek	target	False	target	tree with sibling references	
+chek2	chek	family present	False	family present (no target)	tree with sibling references	
+dun1	chek	target	False	target	tree with sibling references	
+atm	pikk	target	False	target	tree with sibling references	
+atr	pikk	target	False	target	tree with sibling references	
+atl	mgmt_atl	family present	False	family present (D: target overlaps the target of a sibling step)	tree with sibling references	would need a second reference to separate from the sibling step (owner 2026-11-27)
+mgmt	mgmt_atl	family present	False	family present (target > 90% of leaves)	tree with sibling references	
+rad6	rad6	target	False	target exists in 50/50 replicates; 7 of 11 leaves; 4 curated decoys bound it	tree with 4 curated decoys	tree has 2 representatives (2 clusters at 0.5 identity); weak sampling
+polx	polx	family present	False	no clade: references not isolated from the 2 decoys (smallest side 252 of 304 leaves)	tree with 2 curated decoys	
+apex2		family present	False	HMM hit only; 0 of 4 curated decoys alignable (need 2)	no tree	
+endo4		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+tdp1		family present	False	HMM hit only; 0 of 1 curated decoys alignable (need 2)	no tree	
+mpg		family present	False	HMM hit only; no curated decoy	no tree	
+alkb		family present	False	HMM hit only; 0 of 5 curated decoys alignable (need 2)	no tree	
+uvde		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+rev7		family present	False	HMM hit only; 1 of 1 curated decoys alignable (need 2)	no tree	
+rad18		family present	False	HMM hit only; 0 of 1 curated decoys alignable (need 2)	no tree	
+rev3		family present	False	HMM hit only; 1 of 3 curated decoys alignable (need 2)	no tree	
+rad1		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+rad17		family present	False	HMM hit only; 0 of 4 curated decoys alignable (need 2)	no tree	
+rpa1		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+topbp1		family present	False	HMM hit only; 0 of 3 curated decoys alignable (need 2)	no tree	
+rfx		family present	False	HMM hit only; no curated decoy	no tree	
+timeless		family present	False	HMM hit only; no curated decoy	no tree	
+tipin		family present	False	HMM hit only; no curated decoy	no tree	
+parp		family present	False	HMM hit only; 0 of 1 curated decoys alignable (need 2)	no tree	
+ddb1		family present	False	HMM hit only; 0 of 3 curated decoys alignable (need 2)	no tree	
+xpc		family present	False	HMM hit only; 0 of 1 curated decoys alignable (need 2)	no tree	
+rad23		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+xpa		family present	False	HMM hit only; no curated decoy	no tree	
+rad7_ggr		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+csa		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+mre11		family present	False	HMM hit only; 0 of 2 curated decoys alignable (need 2)	no tree	
+rad50		family present	False	HMM hit only; 0 of 4 curated decoys alignable (need 2)	no tree	

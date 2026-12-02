@@ -1,0 +1,8 @@
+group	phylum	rows	rows_ge70pct_hmm_covered	share
+extra_140_to_242.7	Basidiomycota	1959	1929	0.985
+extra_140_to_242.7	Mucoromycota	772	771	0.999
+extra_140_to_242.7	Chytridiomycota	136	135	0.993
+extra_140_to_242.7	ALL	2867	2835	0.989
+original_ge_242.7	Basidiomycota	477	477	1.000
+original_ge_242.7	Ascomycota	19367	19367	1.000
+original_ge_242.7	ALL	19846	19846	1.000

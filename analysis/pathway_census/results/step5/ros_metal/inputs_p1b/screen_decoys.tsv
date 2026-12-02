@@ -1,0 +1,7 @@
+hmm	protein	entry	best_score	best_cov	n_domains_ge_min	union_cov	pass_best	pass_union
+cu_atpase_p1b	P13586	ATC1_YEAST	81.8	0.142	3	0.26	False	False
+cu_atpase_p1b	P05030	PMA1_YEAST	75.4	0.347	2	0.426	False	False
+cu_atpase_p1b	P13587	ATN1_YEAST	70.8	0.127	3	0.23	False	False
+pca1_cd_atpase	P13586	ATC1_YEAST	23.7	0.12	2	0.32	False	False
+pca1_cd_atpase	P05030	PMA1_YEAST	38.0	0.188	2	0.251	False	False
+pca1_cd_atpase	P13587	ATN1_YEAST	35.3	0.205	2	0.248	False	False

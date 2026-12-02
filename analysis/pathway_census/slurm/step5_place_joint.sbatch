@@ -4,7 +4,7 @@
 # (clade_members.<S>.tsv), keeps the proteins that have a row of S in PC_STEP_CAND_DIR, and runs assign_steps for S.
 # Required: PC_STEP (joint id), PC_STEPS, PC_ROOT, PC_PATHWAY, PC_CAND_DIR (the SAME union folder as part 1),
 #   PC_STEP_CAND_DIR (rows per step), PC_MIN_SUPPORT, PC_SCORES (pks_scores.tsv), PC_GENOMES, PC_OUT. Optional: PC_MIN_LWR (0.5), PC_MAX_PENDANT (1.0),
-#   PC_EPA_ARGS (extra epa-ng arguments; unset = epa-ng defaults, at most 7 placements per query).
+#   PC_PATHWAY_YAML (a pathway yaml of the steps of this tree; default pathways/$PC_PATHWAY.yaml), PC_EPA_ARGS (extra epa-ng arguments; unset = epa-ng defaults, at most 7 placements per query).
 #SBATCH -p intel
 #SBATCH -c 16
 #SBATCH --mem=64G
@@ -35,7 +35,13 @@ NCOL=$(awk '/^>/{n++; next} n==1{L+=length($0)} END{print L}' $OUT/ref_set.trim.
 hmmbuild --symfrac 0 --informat afa -n ${PC_STEP}_ref $OUT/ref.hmm $OUT/ref_set.trim.afa > $OUT/hmmbuild.log
 LEN=$(awk '$1=="LENG"{print $2}' $OUT/ref.hmm)
 [ "$LEN" = "$NCOL" ] || { echo "ref.hmm has $LEN match states, trimmed MSA has $NCOL" >&2; exit 1; }
-hmmalign --outformat afa $OUT/ref.hmm $OUT/domains.faa > $W/aln.afa 2> $OUT/hmmalign.log
+# hmmalign: parallel over CPUS parts (as step5_place_parallel.sbatch; hmmalign is one thread and dominates for 100,000+ domains)
+mkdir -p $W/parts
+awk -v n=$CPUS -v d=$W/parts '/^>/{i++} {print > (d "/part" (i % n) ".faa")}' $OUT/domains.faa
+ls $W/parts/part*.faa | xargs -P $CPUS -I{} sh -c 'hmmalign --outformat afa '$OUT'/ref.hmm {} > {}.aln 2>> '$OUT'/hmmalign.log'
+cat $W/parts/part*.faa.aln > $W/aln.afa
+[ "$(grep -c '^>' $W/aln.afa)" = "$(grep -c '^>' $OUT/domains.faa)" ] || { echo "hmmalign parts lost sequences" >&2; exit 1; }
+rm -rf $W/parts
 # match-cols from upo_place: drop insert columns (lowercase and '.')
 $PY $UPO match-cols $W/aln.afa --length $NCOL --out $W/q.fa
 zstd -qf -T0 -c $W/q.fa > $OUT/query_match_cols.fa.zst   # kept so that the rarefaction runs need no new hmmalign
@@ -55,8 +61,12 @@ for S in $PC_STEPS; do
   # lesson: candidates_step and placements must have the same proteins
   NC=$(tail -n +2 $OUT/candidates_step.$S.tsv | cut -f1 | sort -u | wc -l)
   NP=$(($(wc -l < $OUT/placements.$S.tsv) - 1))
-  [ "$NC" = "$NP" ] || { echo "$S: $NC candidate proteins, $NP placements" >&2; exit 1; }
-  $PY $PC_ROOT/bin/assign_steps.py --pathway $PC_ROOT/pathways/$PC_PATHWAY.yaml \
+  # candidates_step lists every protein with a row of S; placements lack the proteins whose domain was not extracted (extract_failures.tsv).
+  # Allowed gap: the proteins of S that are in extract_failures.tsv (ros_metal placement run; the PKS run had 0 failures).
+  NMISS=$(tail -n +2 $OUT/extract_failures.tsv 2>/dev/null | cut -f1 | sort -u | grep -c -F -x -f <(tail -n +2 $OUT/candidates_step.$S.tsv | cut -f1 | sort -u) || true)
+  [ "$NC" = "$((NP + NMISS))" ] || { echo "$S: $NC candidate proteins, $NP placements, $NMISS in extract_failures" >&2; exit 1; }
+  echo "$S: $NC candidate proteins = $NP placements + $NMISS extraction failures" | tee -a $OUT/filter_placements.jsonl
+  $PY $PC_ROOT/bin/assign_steps.py --pathway ${PC_PATHWAY_YAML:-$PC_ROOT/pathways/$PC_PATHWAY.yaml} \
     --candidates $OUT/candidates_step.$S.tsv --placements $OUT/placements.$S.tsv \
     --min-support $PC_MIN_SUPPORT --out $OUT/assigned.$S.tsv --provisional
 done
@@ -72,6 +82,7 @@ for p in sorted(glob.glob(f"{d}/candidates.chunk*.PROVISIONAL.tsv.zst")):
 print(n)
 PYEOF
 )
-[ "$NJ" = "$N_DOM" ] || { echo "joint candidates $NJ rows, domains placed $N_DOM" >&2; exit 1; }
+NFAIL=$(tail -n +2 $OUT/extract_failures.tsv 2>/dev/null | cut -f1 | sort -u | wc -l)
+[ "$NJ" = "$((N_DOM + NFAIL))" ] || { echo "joint candidates $NJ rows, domains placed $N_DOM, extraction failures $NFAIL" >&2; exit 1; }
 $PY $TOOL_J report --out-dir $OUT --scores $PC_SCORES --genomes $PC_GENOMES
 echo "step5_place_joint done $(date +%T): domains placed $N_DOM, joint candidate rows $NJ"

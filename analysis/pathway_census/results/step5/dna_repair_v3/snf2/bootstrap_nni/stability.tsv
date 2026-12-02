@@ -1,0 +1,12 @@
+step	measure	trees	of	fraction
+csb	default rule target exists	50	50	1.0000
+csb	target leaf set equals the best-tree target	50	50	1.0000
+rad16_ggr	default rule target exists	50	50	1.0000
+rad16_ggr	target leaf set equals the best-tree target	13	50	0.2600
+rad5	default rule target exists	48	50	0.9600
+rad5	target leaf set equals the best-tree target	30	50	0.6000
+rad54	default rule target exists	50	50	1.0000
+rad54	target leaf set equals the best-tree target	24	50	0.4800
+rdh54	default rule target exists	32	50	0.6400
+rdh54	target leaf set equals the best-tree target	20	50	0.4000
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

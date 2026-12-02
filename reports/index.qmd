@@ -91,6 +91,15 @@ page lists the negative results and what was not done.
 
 Source: [`analysis/pathway_census/reports/carotenoid/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/carotenoid)
 
+### [Biosynthetic gene clusters in the BFD genomes: overview](bgc/index.html)
+
+The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic
+gene clusters, the workflow in order (detect, check the lite choice, snapshot, read the MIBiG hits,
+describe the regions, group them into families), where the key numbers come from, and the limits that
+apply to every page. **A MIBiG match is similarity, not an intact cluster or a made compound.**
+
+Source: [`analysis/bgc_subset/BGC_OVERVIEW.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md)
+
 ### [DHN and L-DOPA melanin genes in 23,376 BFD fungal genomes](pathway_melanin/index.html)
 
 Search, tree placement and gain and loss for the DHN and L-DOPA melanin steps, with a
@@ -106,6 +115,39 @@ Search, tree placement and gain and loss for three mycosporine steps (`ddgs`, `o
 
 Source: [`analysis/pathway_census/reports/mycosporine/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine)
 
+### [antiSMASH on the BFD genomes: a lite run and how it was used](antismash_lite/index.html)
+
+How antiSMASH 8.0.4 was run in a reduced form on BFD genomes, and the tests behind that
+choice: dropping `--cb-general` saved 1.8x to 6.9x on 7 genomes with identical regions and
+MIBiG tables. The page counts the 24,345-genome v5 snapshot (840,295 regions, 39.0 % on a
+contig edge), proposes an evidence class for MIBiG hits (65 % of the regions at similarity 75
+or higher rest on entries of fewer than 3 proteins), and records how the EBC collaboration used
+the tables. **A `known` region means similarity to a MIBiG entry, not a made compound.** The v5
+run was done by other sessions; this page counts its tables and gives no run cost for it.
+
+Source: [`analysis/bgc_subset/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REPORT.md)
+
+### [Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot](antismash_regions/index.html)
+
+A descriptive companion to the antiSMASH page. 327,432 of 840,295 regions (39.0 %) lie on a contig
+edge, from 17 to 27 % in some classes to over 80 % in several early-diverging phyla; dropping them
+halves the Ascomycota median regions per genome. Of the 596,180 regions with no MIBiG hit,
+84.1 % have a single core gene; the page breaks them down by taxon, product type, size and spread
+across species, and lists a subset of 63,566 that are off an edge and have two or more core genes.
+**"Unannotated" does not mean novel**, and the uniqueness measure is coarse (2,185 signatures).
+
+Source: [`analysis/bgc_subset/REGION_SUMMARIES.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md)
+
+### [Gene-cluster families of the 67 panel genomes](antismash_gcf/index.html)
+
+BiG-SCAPE 2.0.3 families of the 4,412 antiSMASH regions of 67 genomes of a metabolomics collaboration's
+panel, at four distance cut-offs (0.25 to 0.40), and of 125 *A. niger* genomes. 75 to 81 % of the 67-genome families are singletons, 33 to 35 % in the single-species set. As a control
+that was not used for tuning, the pestalamide cluster regions of the five carrier genomes form one family
+of exactly five regions at every cut-off, and the non-carrier and a related cluster stay singletons.
+**Legacy BiG-SCAPE classes, no MIBiG reference set, no per-class cut-offs.**
+
+Source: [`analysis/bgc_subset/gcf_panel67/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/gcf_panel67/REPORT.md)
+
 ## Not published here
 
 Work that is in the repository but has no page here:
@@ -119,8 +161,7 @@ Work that is in the repository but has no page here:
   in a basidiomycete clade) is explicitly unresolved pending a test the report specifies
   but does not run.
 
-- **The antiSMASH subset work** —
-  [`analysis/bgc_subset/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset).
-  Scripts and `FINDINGS.md` for running antiSMASH 8.0.4 on BFD genomes and keeping only the
-  tables a compound-to-cluster analysis needs (32 genomes, 13 species so far). It has no
-  page because the run is a pilot, and the database form of a cluster is not decided.
+- **The antiSMASH working notes and EBC message log** —
+  [`analysis/bgc_subset/FINDINGS.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md)
+  holds the full test tables behind the page above. The collaboration messages live in the
+  EBC-KT repository, not here.

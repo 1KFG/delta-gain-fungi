@@ -1,0 +1,14 @@
+{
+ "steps": [
+  "chek1",
+  "chek2",
+  "dun1"
+ ],
+ "steps_with_clade": [
+  "chek1",
+  "dun1"
+ ],
+ "proteins_target_for_more_than_one_step": 0,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

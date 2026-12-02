@@ -1,0 +1,5 @@
+step	min_score	basis	n_refs	rule_min_score
+ku70	165.5	lowest leave-one-out score	5	165.5
+ku80	100.2	lowest leave-one-out score	4	100.2
+lig4	482.7	lowest leave-one-out score	5	482.7
+polx	25.0	lowest leave-one-out score	2	25.0

@@ -1,0 +1,10 @@
+step	target_kind	target_step	accession	score
+atm	decoy	atr	P38110	1901.1
+atm	decoy	atr	O74630	3477.3
+atr	decoy	atm	P38111	3345.5
+atr	decoy	atm	Q02099	3557.0
+chek2	decoy	chek1	P22216	937.4
+chek2	decoy	dun1	P22216	937.4
+chek2	decoy	dun1	Q09170	761.0
+dun1	decoy	chek2	P39009	1238.7
+tp53bp1	decoy	topbp1	P87074	531.9

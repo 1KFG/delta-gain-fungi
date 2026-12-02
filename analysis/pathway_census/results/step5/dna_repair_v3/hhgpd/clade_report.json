@@ -1,0 +1,112 @@
+{
+ "joint_id": "hhgpd",
+ "n_leaves": 409,
+ "steps": [
+  "alka",
+  "mutyh",
+  "nthl1",
+  "ogg1"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [],
+ "rooting_source": "none (unrooted)",
+ "n_references": 11,
+ "n_decoys": 0,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 398,
+ "references": {
+  "alka": [
+   "O94468",
+   "P22134",
+   "Q92383"
+  ],
+  "mutyh": [
+   "Q10159",
+   "Q9UIF7"
+  ],
+  "nthl1": [
+   "C8VC05",
+   "P31378",
+   "Q08214",
+   "Q09907"
+  ],
+  "ogg1": [
+   "O15527",
+   "P53397"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "alka": {
+   "n_references": 3,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 107,
+   "smallest_side_labelled_leaves": [
+    "O94468",
+    "P22134",
+    "Q92383"
+   ],
+   "target_size": 107,
+   "target_references": 3,
+   "target_representatives": 104,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 302,
+   "decoy_side_representatives": 294
+  },
+  "mutyh": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 88,
+   "smallest_side_labelled_leaves": [
+    "Q10159",
+    "Q9UIF7"
+   ],
+   "target_size": 88,
+   "target_references": 2,
+   "target_representatives": 86,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 321,
+   "decoy_side_representatives": 312
+  },
+  "nthl1": {
+   "n_references": 4,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 108,
+   "smallest_side_labelled_leaves": [
+    "C8VC05",
+    "P31378",
+    "Q08214",
+    "Q09907"
+   ],
+   "target_size": 108,
+   "target_references": 4,
+   "target_representatives": 104,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 301,
+   "decoy_side_representatives": 294
+  },
+  "ogg1": {
+   "n_references": 2,
+   "refs_isolated": true,
+   "smallest_side_with_refs_size": 106,
+   "smallest_side_labelled_leaves": [
+    "O15527",
+    "P53397"
+   ],
+   "target_size": 106,
+   "target_references": 2,
+   "target_representatives": 104,
+   "target_named_members": 0,
+   "target_decoys": 0,
+   "decoy_side_size": 303,
+   "decoy_side_representatives": 294
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

@@ -1,0 +1,13 @@
+{
+ "steps": [
+  "lig1",
+  "lig4"
+ ],
+ "steps_with_clade": [
+  "lig1",
+  "lig4"
+ ],
+ "proteins_target_for_more_than_one_step": 374,
+ "classes_listed_min_genomes": 20,
+ "genomes_with_proteins": 23376
+}

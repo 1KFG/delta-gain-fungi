@@ -1,0 +1,7 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+stationary_match0.1	ccs1	2000	1086	1090.6615	983	1190	0.5305	1	1.8925	0	5	96	97.2625	73.975	121	0	0.4825	20	25.2705	0	64.5075
+stationary_match0.1	pca1_cd_atpase	2000	845	827.888	763	921	0.3495	44	33.562	17	54	96	127.804	93	164	3	5.0435	10	24.9885	0	15.037
+stationary_match0.1	nrps_fusarinine_type	2000	334	324.035	301	362	0.282	0	1.626	0	5	107	113.544	87	148	0	0.333	16	24.716	0	13218.457
+stationary_match0.1	nrps_coprinoferrin_type	2000	107	106.115	97	117	0.461	0	1.404	0	4	32	42.0545	23	64	0	0.3125	5	8.418	0	969.913
+stationary_match0.1	laccase_abr2	2000	7	7	7	7	1	4	4.7865	2	7	0	0.004	0	0	2	1.1645	0	0.002	0	32.961
+stationary_match0.1	mco_abr1	2000	66	64.9195	60	72	0.405	1	3.1575	0	7	45	31.0005	15	49	0	0.391	7	5.7375	0	855.262

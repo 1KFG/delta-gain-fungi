@@ -1,0 +1,39 @@
+{
+ "n_bootstrap_trees": 50,
+ "decoy_scope": "union",
+ "steps": {
+  "dmc1": {
+   "target_in_best_tree": true,
+   "trees_with_target": 49,
+   "fraction_with_target": 0.98,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 45
+  },
+  "rad51": {
+   "target_in_best_tree": true,
+   "trees_with_target": 49,
+   "fraction_with_target": 0.98,
+   "median_jaccard_with_best_target": 1.0,
+   "n_exact_same_target": 48
+  },
+  "rad55": {
+   "target_in_best_tree": true,
+   "trees_with_target": 45,
+   "fraction_with_target": 0.9,
+   "median_jaccard_with_best_target": 0.9276595744680851,
+   "n_exact_same_target": 0
+  },
+  "rad57": {
+   "target_in_best_tree": true,
+   "trees_with_target": 43,
+   "fraction_with_target": 0.86,
+   "median_jaccard_with_best_target": 0.8846153846153846,
+   "n_exact_same_target": 0
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 50,
+  "in_best_tree": null
+ }
+}

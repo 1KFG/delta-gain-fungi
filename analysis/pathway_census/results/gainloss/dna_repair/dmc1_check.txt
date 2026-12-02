@@ -1,0 +1,16 @@
+steps: dmc1 rad51 rad55 rad57 rad54 mus81 
+dmc1 NA tips: 34 
+rad51 NA tips: 34 
+rad55 NA tips: 34 
+rad57 NA tips: 34 
+rad54 NA tips: 34 
+mus81 NA tips: 34 
+rooted tree tips 1613 common tips 1609 
+step tree tips 1609 
+same tip set: TRUE 
+seed 1 step-tree: loglik -747.2217 r01 0.45807 r10 1.64471 gains 27 losses 146 unc 321 | common-tree: loglik -747.2210 r01 0.45961 r10 1.64376 gains 27 losses 146 unc 321
+seed 2 step-tree: loglik -747.2210 r01 0.45937 r10 1.64402 gains 27 losses 146 unc 321 | common-tree: loglik -747.2210 r01 0.45940 r10 1.64373 gains 27 losses 146 unc 321
+seed 3 step-tree: loglik -747.2211 r01 0.46008 r10 1.64386 gains 28 losses 146 unc 318 | common-tree: loglik -747.2210 r01 0.45905 r10 1.64501 gains 27 losses 146 unc 321
+seed 4 step-tree: loglik -747.2212 r01 0.46032 r10 1.64269 gains 28 losses 146 unc 318 | common-tree: loglik -747.2213 r01 0.45752 r10 1.64608 gains 27 losses 146 unc 321
+seed 5 step-tree: loglik -747.2210 r01 0.45883 r10 1.64471 gains 27 losses 146 unc 321 | common-tree: loglik -747.2212 r01 0.45764 r10 1.64568 gains 27 losses 146 unc 321
+edge identical: TRUE  all.equal tree: TRUE 

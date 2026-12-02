@@ -1,0 +1,6 @@
+step	source	n_reps	n_present	n_absent	n_NA	n_call_genomes_not_in_reps	n_rep_calls_but_NA
+cpd_photolyase	placed	1654	982	668	4	15631	0
+cry_dash	placed	1654	902	748	4	10096	0
+photolyase_64	placed	1654	775	875	4	9548	0
+atl	placed	1654	875	775	4	12947	0
+mgmt	placed	1654	80	1570	4	3952	0

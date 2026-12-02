@@ -1,0 +1,9 @@
+step	target_kind	target_step	accession	score
+polh	decoy	polk	Q04049	1101.8
+polh	decoy	rev1	Q04049	1101.8
+polk	decoy	polh	O74944	499.3
+polk	decoy	rev1	O74944	499.3
+polk	decoy	rev1	Q9UBT6	1844.7
+rad5	decoy	rad18	P32849	1702.1
+rev1	decoy	polh	P12689	1897.3
+rev1	decoy	polk	P12689	1897.3

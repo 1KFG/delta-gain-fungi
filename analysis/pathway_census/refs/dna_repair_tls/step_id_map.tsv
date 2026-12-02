@@ -1,0 +1,9 @@
+old_step_id	new_step_id	s_cerevisiae_gene	s_pombe_gene	human_gene	status
+rev1	rev1	REV1	rev1	REV1	active
+rev3	rev3	REV3	rev3	REV3L	active
+rev7	rev7	REV7	rev7	MAD2L2 (REV7)	active
+rad30	polh	RAD30	eso1 (N-terminal part)	POLH	active
+polk	polk		mug40	POLK	active
+rad6	rad6	RAD6	rhp6	UBE2A; UBE2B	active
+rad18	rad18	RAD18	rhp18	RAD18	active
+rad5	rad5	RAD5	rad8		active

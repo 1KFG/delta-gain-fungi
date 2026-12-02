@@ -1,0 +1,13 @@
+step_a	step_b	type	n_all	n_internal
+dun1	atm	gain_gain	0	0
+dun1	atm	loss_loss	0	0
+dun1	atm	gain_loss	0	0
+dun1	atm	loss_gain	0	0
+dun1	atr	gain_gain	0	0
+dun1	atr	loss_loss	0	0
+dun1	atr	gain_loss	0	0
+dun1	atr	loss_gain	0	0
+atm	atr	gain_gain	2	1
+atm	atr	loss_loss	24	1
+atm	atr	gain_loss	0	0
+atm	atr	loss_gain	0	0

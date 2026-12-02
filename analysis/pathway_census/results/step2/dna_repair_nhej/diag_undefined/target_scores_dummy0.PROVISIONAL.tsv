@@ -1,0 +1,5 @@
+step	target_kind	target_step	accession	score	min_score	at_or_above_min
+xlf	decoy	xrcc4	Q06148	523.3	0.0	True
+xlf	decoy	xrcc4	Q9P7J2	355.2	0.0	True
+xrcc4	decoy	xlf	P53150	842.1	0.0	True
+xrcc4	decoy	xlf	Q92361	311.4	0.0	True

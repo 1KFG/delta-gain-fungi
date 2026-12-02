@@ -1,0 +1,5 @@
+step	min_score	basis	n_refs	rule_min_score
+atx1	75.6	lowest leave-one-out score	3	75.6
+ccs1	84.5	lowest leave-one-out score	5	84.5
+ctr_transporter	46.0	lowest leave-one-out score	9	46.0
+cu_atpase_p1b	496.5	lowest leave-one-out score	4	496.5

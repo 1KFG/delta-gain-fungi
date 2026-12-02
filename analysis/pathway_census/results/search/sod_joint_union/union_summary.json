@@ -1,0 +1,67 @@
+{
+ "steps": [
+  "sod_cuzn",
+  "sod_cu_only",
+  "ccs1"
+ ],
+ "joint_id": "sod_joint",
+ "rows_per_step": {
+  "sod_cu_only": 24216,
+  "sod_cuzn": 19846,
+  "ccs1": 19984
+ },
+ "proteins_union": 64046,
+ "proteins_by_n_steps_hit": {
+  "1": 64046
+ },
+ "per_chunk": {
+  "candidates.chunk00000.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5400,
+   "rows_union": 5400
+  },
+  "candidates.chunk00001.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5530,
+   "rows_union": 5530
+  },
+  "candidates.chunk00002.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5460,
+   "rows_union": 5460
+  },
+  "candidates.chunk00003.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5485,
+   "rows_union": 5485
+  },
+  "candidates.chunk00004.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5522,
+   "rows_union": 5522
+  },
+  "candidates.chunk00005.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5570,
+   "rows_union": 5570
+  },
+  "candidates.chunk00006.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5445,
+   "rows_union": 5445
+  },
+  "candidates.chunk00007.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5409,
+   "rows_union": 5409
+  },
+  "candidates.chunk00008.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5340,
+   "rows_union": 5340
+  },
+  "candidates.chunk00009.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5535,
+   "rows_union": 5535
+  },
+  "candidates.chunk00010.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5540,
+   "rows_union": 5540
+  },
+  "candidates.chunk00011.PROVISIONAL.tsv.zst": {
+   "rows_steps": 3810,
+   "rows_union": 3810
+  }
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "set": "melanin-manual",
+ "meta": {
+  "status": "PROVISIONAL",
+  "date": "2026-11-30",
+  "target": "wt_melanin analysis/pathway_census/reports/melanin/REPORT.md after commit 135ab91 (first apply pass)",
+  "recount": "/usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+  "note": "No pair edits the report by itself. The engine dry run on a copy in $SCRATCH checks that every old string occurs once."
+ },
+ "pairs": [
+  {
+   "id": "mn01",
+   "section": "6.3 'Counts that stand out' bullet 1",
+   "old": "- Under the headline rules, DHN only is positive in Eurotiomycetes (86 species), Leotiomycetes (26), Lecanoromycetes (16), Sordariomycetes (3) and Dothideomycetes (1) among the classes of Table 7b, and is 0 in every other class listed there.",
+   "new": "- Under the headline rules, DHN only is positive in 6 of the 25 classes of Table 7b: Sordariomycetes (853 of 1,613 species), Eurotiomycetes (511 of 742), Dothideomycetes (15 of 611), Lecanoromycetes (278 of 406), Leotiomycetes (191 of 236), (no label) (6 of 122). It is 0 in the other 19 classes. This counts species; the class \"(no label)\" mixes phyla.",
+   "comment": "tables_relabel/four_class_by_class.tsv, columns species_DHN_only and n_species, classes with n_species >= 20 (Table 7b rows), sorted by n_species. Old text (Eurotiomycetes 86 ... ) came from the earlier tables. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn02",
+   "section": "6.3 'Counts that stand out' bullet 2",
+   "old": "- \"Both\" is positive in Sordariomycetes (850 of 1,613 species), Eurotiomycetes (425 of 742), Lecanoromycetes (262 of 406), Leotiomycetes (165 of 236) and Dothideomycetes (14 of 611).",
+   "new": "- \"L-DOPA only\" is positive in Eurotiomycetes (11 of 742 species) and Tremellomycetes (9 of 220 species), and is 0 in the other 23 classes of Table 7b. \"Both\" is 0 species and 0 genomes in every class and every order under the headline rules (0 and 0 in the classes of Table 7b). Under the wide rule (`D_any` / `L_any`, `tables_relabel/four_class_by_class.D_any.L_any.tsv`) \"both\" is positive in Eurotiomycetes (15 of 742 species) and 0 in every other class of Table 7b.",
+   "comment": "tables_relabel/four_class_by_class.tsv (species_LDOPA_only, species_both, genome_both), four_class_by_order.tsv (species_both, genome_both), four_class_by_class.D_any.L_any.tsv (species_both). The old text listed 'both' counts of the earlier rules. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn03",
+   "section": "6.3 'Counts that stand out' bullet 3",
+   "old": "- \"Neither\" is 100 % or nearly so in Pichiomycetes (664 of 666), Saccharomycetes (366 of 366), Dipodascomycetes (210 of 210), Mucoromycetes (106 of 106) and Kickxellomycetes (141 of 141).",
+   "new": "- \"Neither\" holds every species of 18 of the 25 classes of Table 7b. The five largest are Agaricomycetes (1,171 of 1,171), Pichiomycetes (666 of 666), Saccharomycetes (366 of 366), Dipodascomycetes (210 of 210), Kickxellomycetes (141 of 141). Classes with 90 % or more in \"neither\" are listed in Table 7d.",
+   "comment": "tables_relabel/four_class_by_class.tsv: classes with n_species >= 20 and species_neither == n_species. Old text (Pichiomycetes 664 of 666 ...) is from the earlier tables. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn04",
+   "section": "6.3 'Counts that stand out' bullet 4",
+   "old": "- Basidiomycota: 960 of 1,655 species are L-DOPA only and 0 are DHN-positive (no Basidiomycota genome has a placed PKS call, Table 3).",
+   "new": "- Basidiomycota: 9 of 1,655 species are L-DOPA only and 0 are DHN only (Table 7a). No Basidiomycota genome has a placed PKS call (0 of 3,242 genomes for `thn_synthase`, `hexaketide_pks` and `heptaketide_pks`; Table 3).",
+   "comment": "tables_relabel/four_class_by_phylum.tsv (Basidiomycota row), step_presence_by_phylum.tsv. The old 960 of 1,655 is not in any current table. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn05",
+   "section": "Table 7d caption",
+   "old": "MEASURED, computed from Tables 7b and 7c. No group reaches 90 % in \"DHN only\" or, among classes, in \"both\". The largest \"DHN only\" share is Eurotiales, 15.2 % of species (86 of 564), and among classes Eurotiomycetes, 11.6 % (86 of 742).",
+   "new": "MEASURED (block `dominant` of `make_report_tables.py`, from `tables_relabel/four_class_by_class.tsv` and `four_class_by_order.tsv`; orders with 50 or more species are used here, Table 7c shows 100 or more). No class reaches 90 % in \"DHN only\", \"L-DOPA only\" or \"both\", and no order reaches it in \"L-DOPA only\" or \"both\". 8 orders reach 90 % in \"DHN only\": Xylariales (161 of 163); Sordariales (157 of 160); Glomerellales (146 of 149); Microascales (81 of 84); Ophiostomatales (78 of 81); Chaetothyriales (78 of 80); Diaporthales (79 of 79); Amphisphaeriales (66 of 67). The largest \"DHN only\" share among classes is Leotiomycetes, 80.9 % of species (191 of 236); among orders it is Diaporthales, 100.0 % (79 of 79).",
+   "comment": "Same tables as the dominant block. The old sentence 'No group reaches 90 % in DHN only' is false: 8 orders reach 90 %. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn06",
+   "section": "Section 3 bullet 'The 5 re-annotated genomes'",
+   "old": "**The 5 re-annotated genomes.** 39,700 proteins in 5 genomes have an id prefix that is not the locus tag of the genome table (F8B45790, FE750E90, FE41F6C9, FF465DA3, F6D07108; new prefixes F7CB232C, F317F9F5, FB9275E9, F629B7B9, FAD1592B). These genomes were re-annotated from new assembly versions and got new locus tags. The search covered all their proteins. ",
+   "new": "**The 6 re-annotated genomes (`prefix_aliases.tsv`, 6 rows).** Five genomes were searched from protein files whose ids have a prefix that is not the locus tag of the genome table: 39,700 proteins (5,021 + 5,806 + 17,618 + 4,391 + 6,864; `n_bad_id_prefix` in `searched.chunk*.tsv`; `bad id prefixes 39,700` in `summary.txt`) in FE750E90, F8B45790, FE41F6C9, FF465DA3 and F6D07108 (new prefixes F7CB232C, F317F9F5, FB9275E9, F629B7B9, FAD1592B). The headers of the current protein files of these five genomes give the same 39,700 proteins. These genomes were re-annotated from new assembly versions and got new locus tags. The search covered all their proteins. The sixth alias row, F3547434 (*Arxiozyma pintolopesii*, alias prefix F201F649), was searched under its table locus tag with 4,967 proteins (`n_bad_id_prefix` 0; the seqdb file has 4,967 ids with prefix F3547434). Its file in `genome_annotation/` was rewritten on 2026-11-26, after the search (summary written 2026-11-24), and now has 4,968 ids with prefix F201F649. So the search read 44,667 proteins in the six genomes, and the current six files hold 44,668. It is UNVERIFIED whether the 4,967 and 4,968 proteins of F3547434 are the same annotation. ",
+   "comment": "Protein counts: searched.chunk*.tsv (n_proteins, n_bad_id_prefix) of results/search/melanin_myco_full; sum of the five n_bad_id_prefix = summary.txt 'bad id prefixes' = 39,700 (old text right for five). Current files: header counts of proteins_path in prefix_aliases.tsv (zcat | grep -c '>'). Sixth genome: n_proteins 4,967, n_bad 0 in searched.chunk; seqdb file 4,967 ids prefix F3547434; current file 4,968 ids prefix F201F649. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn07",
+   "section": "Section 3 bullet 'Rows lost in placement'",
+   "old": "- Rows lost in placement (MEASURED, step 5 note, section 6): 11 melanin hit rows were not placed because the protein file for the new prefix is missing or the coordinates no longer match (`ayg1` 1, `hppd` 5, `tyrosinase` 5). The 5 genomes have no placed call for any step (Table 8, section 6.4).",
+   "new": "- Rows lost in placement (MEASURED; counts of candidates minus placed rows in the runs of Table 2): 11 melanin hit rows were not placed (`ayg1` 1, `hppd` 5, `tyrosinase` 5). 9 of them carry an alias prefix of a re-annotated genome (`ayg1` 1, `hppd` 3, `tyrosinase` 5; candidates files of the full search), and the protein file for the new prefix is missing for placement. The cause of the other 2 `hppd` rows was not checked (UNVERIFIED). The 6 genomes have no placed call for any step (Table 8, section 6.4).",
+   "comment": "not placed = candidates - target - decoy - other - unassigned in other_steps_summary.tsv (ayg1), .v2.tsv (hppd_v2), .allplace.tsv (tyrosinase_v2_allplace); alias hit rows = candidates.chunk*.zst rows with an alias prefix (13 rows in all steps: 9 melanin, 4 mycosporine; 11 to FE41F6C9, 1 to F8B45790, 1 to F6D07108, as in the old bullet). Old text said hppd 5 had an alias prefix; the files give 3 (the old text counted 11 melanin alias rows). Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn08",
+   "section": "Table 2 row hppd (generated block)",
+   "old": "| `hppd` | `hppd_v2` | 20,103 |",
+   "new": "| `hppd` | `hppd_v2` (family present) | 20,103 |",
+   "comment": "steps.tsv role of hppd = family_present; the proposed make_report_tables.py patch writes this label, so a later generator run keeps it.",
+   "action": "apply"
+  },
+  {
+   "id": "mn09",
+   "section": "Table 2 row hmga (generated block)",
+   "old": "| `hmga` | `hmga` | 2,313 |",
+   "new": "| `hmga` | `hmga` (family present) | 2,313 |",
+   "comment": "steps.tsv role of hmga = family_present; same note as mn08.",
+   "action": "apply"
+  },
+  {
+   "id": "mn10",
+   "section": "Table 3 caption",
+   "old": "MEASURED (`tables/step_presence_by_phylum.tsv`). The 8 phyla",
+   "new": "MEASURED (`tables_relabel/step_presence_by_phylum.tsv`). The 8 phyla",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn11",
+   "section": "Figure 1 note",
+   "old": "are in `tables/step_presence_by_class.tsv`.",
+   "new": "are in `tables_relabel/step_presence_by_class.tsv`.",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn12",
+   "section": "Section 6 intro",
+   "old": "All counts are MEASURED from `tables/`, and all rules",
+   "new": "All counts are MEASURED from `tables_relabel/`, and all rules",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn13",
+   "section": "Table 4 caption",
+   "old": "MEASURED (`tables/species_collapse.tsv`, `species_most_genomes.tsv`)",
+   "new": "MEASURED (`tables_relabel/species_collapse.tsv`, `species_most_genomes.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn14",
+   "section": "Table 5 caption (rule counts)",
+   "old": "MEASURED counts (`tables/rule_counts.tsv`)",
+   "new": "MEASURED counts (`tables_relabel/rule_counts.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn15",
+   "section": "Table 5 caption (PKS union)",
+   "old": "the union is 5,523 genomes (`tables/pks_union.tsv`)",
+   "new": "the union is 5,523 genomes (`tables_relabel/pks_union.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn16",
+   "section": "Table 6 caption",
+   "old": "MEASURED (`tables/sensitivity_four_class.tsv`)",
+   "new": "MEASURED (`tables_relabel/sensitivity_four_class.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn17",
+   "section": "Section 6.3 'By clade' intro",
+   "old": "are in `tables/four_class_by_*.tsv` and not here",
+   "new": "are in `tables_relabel/four_class_by_*.tsv` and not here",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn18",
+   "section": "Table 7a caption",
+   "old": "MEASURED (`tables/four_class_by_phylum.tsv`)",
+   "new": "MEASURED (`tables_relabel/four_class_by_phylum.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn19",
+   "section": "Table 7b caption",
+   "old": "MEASURED (`tables/four_class_by_class.tsv`). The same table for the wide and strict rules is in `tables/four_class_by_class.D_any.L_any.tsv` and `.D_route.L_route.tsv`.",
+   "new": "MEASURED (`tables_relabel/four_class_by_class.tsv`). The same table for the wide and strict rules is in `tables_relabel/four_class_by_class.D_any.L_any.tsv` and `.D_route.L_route.tsv`.",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn20",
+   "section": "Table 7c caption",
+   "old": "MEASURED (`tables/four_class_by_order.tsv`; 35 orders",
+   "new": "MEASURED (`tables_relabel/four_class_by_order.tsv`; 35 orders",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn21",
+   "section": "Table 8 caption",
+   "old": "(`tables/reannotated_5_hit_rows.tsv`)",
+   "new": "(`tables_relabel/reannotated_5_hit_rows.tsv`)",
+   "comment": "tables_relabel/ holds the new numbers (the blocks are generated from it; cmp with tables/ shows the files differ, except pks_union.tsv and species_most_genomes.tsv, which are byte-equal in both folders: the citation names tables_relabel/ for one source only).",
+   "action": "apply"
+  },
+  {
+   "id": "mn22",
+   "section": "Section 11 file table row 'Summary tables'",
+   "old": "| Summary tables | `reports/melanin/bin/summarise_calls.py` -> `reports/melanin/tables/*.tsv` |",
+   "new": "| Summary tables | `reports/melanin/bin/relabel_rules.py` (rule columns from placed steps) then `reports/melanin/bin/summarise_calls.py` -> `reports/melanin/tables_relabel/*.tsv` (current). `reports/melanin/tables/` holds the earlier tables (before the stability-rule labels); `tables_mco_only/` holds the earlier rules with the Fet3 filter |",
+   "comment": "Table 'Methods' of section 11; relabel note 2026-11-29 section 3 names the two table sets.",
+   "action": "apply"
+  },
+  {
+   "id": "mn23",
+   "section": "Section 6.2 'Why D_route is small'",
+   "old": "Why `D_route` is small (MEASURED, `genome_calls.mcoonly.tsv`; the earlier counts are in `tables/route_gap_t3hn.tsv`): 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 559 and 1. For route (a), 2,713 genomes have `thn_synthase` and `scytalone_dehydratase`, and 1,968 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.",
+   "new": "Why `D_route` is small (MEASURED, `route_gap_placed.tsv` in `docs/superpowers/notes/2026-11-30-melanin-manual-pairs/` of `wt_notes`, from the per-genome table of `build_genome_calls.py` and `relabel_rules.py`; `tables_relabel/route_gap_t3hn.tsv` is a copy of the earlier table that required `t4hn_reductase` and `ayg1` and is not used): 1,219 genomes have `heptaketide_pks` and `scytalone_dehydratase` placed, and 0 of them has a placed `t3hn_reductase`. For the hexaketide route the numbers are 559 and 1. For route (a), 2,713 genomes have `thn_synthase` and `scytalone_dehydratase`, and 1,968 of them also have `t3hn_reductase`. The `t3hn_reductase` target holds 2,187 Sordariomycetes genomes of its 2,199 genomes.",
+   "comment": "All numbers equal the numbers already in the report (1,219 / 0; 559 / 1; 2,713 / 1,968; 2,187 of 2,199): recomputed from genome_calls.relabel.tsv. The old 491 and 2,593 are no longer in the report; they are the counts under the earlier rule (hexaketide + ayg1 + t4hn_reductase + scytalone = 491; thn + t4hn_reductase + scytalone = 2593), both re-derived. Only the source text changes here. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn24",
+   "section": "Section 1 item 4",
+   "old": "for the hexaketide route 559 genomes and 1 (section 6.3).",
+   "new": "for the hexaketide route 559 genomes and 1 (section 6.2).",
+   "comment": "The sentence is in section 6.2 ('Why D_route is small'), not in 6.3.",
+   "action": "apply"
+  },
+  {
+   "id": "mn25",
+   "section": "Figure 1 caption",
+   "old": "Read the Dothideomycetes row with section 4.2: 2,550 genomes have a PKS hit row and 5 have a placed call.",
+   "new": "Read the Dothideomycetes row with section 4.2: 2,550 genomes have a `thn_synthase` hit row and 5 have a placed `thn_synthase` call (2,558 have a hit row for any of the three PKS HMMs and 15 have a placed call for any of the three PKS steps).",
+   "comment": "genome_calls.relabel.tsv, CLASS == Dothideomycetes (2,724 genomes): hit_thn_synthase 2,550; any of 3 PKS hit columns 2,558; placed thn_synthase 5; D_pks 15. The old caption said 'PKS hit row' for the 2,550 thn_synthase rows. Recompute: /usr/bin/python3.12 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_notes/docs/superpowers/notes/2026-11-30-melanin-manual-pairs/recount_melanin_manual.py --pc <wt_melanin>/analysis/pathway_census --calls <genome_calls.relabel.tsv> --out-dir <dir>  (run_dry.sh does all steps)",
+   "action": "apply"
+  },
+  {
+   "id": "mn26",
+   "section": "Section 6.5 bullet 1",
+   "old": "The strict route rule needs 4 or 5 steps placed; the headline needs one PKS placed.",
+   "new": "The strict route rule needs 3 steps placed (one PKS step, `scytalone_dehydratase` and `t3hn_reductase`); the headline needs one PKS placed.",
+   "comment": "relabel_rules.py ROUTES: every route has 3 placed steps. '4 or 5' counted t4hn_reductase and ayg1, which are family present now.",
+   "action": "apply"
+  },
+  {
+   "id": "mn27",
+   "section": "Section 8 open item 2",
+   "old": "(2) BFD data fix for the five re-annotated genomes (the BFD owner's call).",
+   "new": "(2) BFD data fix for the 6 re-annotated genomes (the BFD owner's call).",
+   "comment": "prefix_aliases.tsv has 6 rows (the sixth, F3547434, was added 2026-11-27). The date-2026-11-24 decision rows above it keep their own wording.",
+   "action": "apply"
+  }
+ ],
+ "stale": [
+  {
+   "phrase": "960 of 1,655",
+   "max": 0
+  },
+  {
+   "phrase": "No group reaches 90",
+   "max": 0
+  },
+  {
+   "phrase": "no group reaches 90",
+   "max": 0
+  },
+  {
+   "phrase": "86 of 564",
+   "max": 0
+  },
+  {
+   "phrase": "(664 of 666)",
+   "max": 0
+  },
+  {
+   "phrase": "850 of 1,613",
+   "max": 0
+  },
+  {
+   "phrase": "425 of 742",
+   "max": 0
+  },
+  {
+   "phrase": "39,700 proteins in 5 genomes",
+   "max": 0
+  },
+  {
+   "phrase": "The 5 genomes have no placed call",
+   "max": 0
+  },
+  {
+   "phrase": "The 5 re-annotated genomes.**",
+   "max": 0
+  },
+  {
+   "phrase": "five re-annotated genomes",
+   "max": 0
+  },
+  {
+   "phrase": "4 or 5 steps placed",
+   "max": 0
+  },
+  {
+   "phrase": "2,550 genomes have a PKS hit row",
+   "max": 0
+  },
+  {
+   "phrase": "1,214",
+   "max": 0
+  },
+  {
+   "phrase": "2,593",
+   "max": 0
+  },
+  {
+   "phrase": "1,892",
+   "max": 0
+  },
+  {
+   "phrase": " 491 ",
+   "max": 0
+  },
+  {
+   "phrase": "(section 6.3).",
+   "max": 1,
+   "note": "item 5 of section 1 cites 6.3 for L_route 250 (right: 6.3 shows it)"
+  },
+  {
+   "phrase": "`tables/",
+   "max": 1,
+   "note": "the one left cites the earlier route_gap table on purpose (mn23)"
+  },
+  {
+   "phrase": "tables/step_presence",
+   "max": 0
+  },
+  {
+   "phrase": "tables/four_class",
+   "max": 0
+  },
+  {
+   "phrase": "tables/sensitivity",
+   "max": 0
+  },
+  {
+   "phrase": "tables/rule_counts",
+   "max": 0
+  },
+  {
+   "phrase": "the 5 above and 45 more",
+   "max": 1,
+   "note": "section 10: not recomputed (UNVERIFIED); may need 6 above and 44 more, or no change"
+  },
+  {
+   "phrase": "any of the 9 DHN steps (not placed)",
+   "max": 1,
+   "note": "D_hit_any definition (search-hit level; 9 DHN HMMs are searched): right as written"
+  },
+  {
+   "phrase": "read as \"family present\"",
+   "max": 1,
+   "note": "decision-table row of 2026-11-24 for hmga: historical owner wording"
+  }
+ ]
+}

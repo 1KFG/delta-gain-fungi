@@ -1,0 +1,10 @@
+stage	seconds
+stage_and_count_proteins	1040.5
+hmmsearch:blm	699.3
+hmmsearch:xpb	289.8
+hmmsearch:rad16_ggr	554.4
+total	2584.7
+n_genomes	6000
+n_proteins	62995273
+n_candidates	130135
+cpus	16

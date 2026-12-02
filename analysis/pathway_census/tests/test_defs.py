@@ -303,3 +303,59 @@ def test_region_malformed_rejected(tmp_path, region):
 
 
 # --- domain normalisation (quality) lives in test_quality.py ---
+
+
+# ---- uniprot_checked: optional machine-rule flag on a ref or a decoy; it is not `verified` ----
+
+_UC_YAML = """id: x
+verified: false
+steps:
+  - id: s1
+    name: n
+    copy_expect: single
+    role: catalytic
+    refs:
+      - {accession: A1, species: sp, pmid: "1", verified: false%s}
+    decoys:
+      - {accession: D1, species: sp, pmid: null, verified: false%s}
+"""
+
+
+def _uc(tmp_path, ref_extra="", decoy_extra=""):
+    f = tmp_path / "pathways" / "x.yaml"
+    f.parent.mkdir()
+    f.write_text(_UC_YAML % (ref_extra, decoy_extra))
+    return f
+
+
+def test_uniprot_checked_defaults_to_false_when_absent(tmp_path):
+    p = load_pathway(_uc(tmp_path))
+    assert p.steps[0].refs[0].uniprot_checked is False
+    assert p.steps[0].decoys[0].uniprot_checked is False
+    assert validate(p) == []
+
+
+def test_uniprot_checked_loads_on_ref_and_decoy_and_leaves_verified_alone(tmp_path):
+    p = load_pathway(_uc(tmp_path, ", uniprot_checked: true", ", uniprot_checked: true"))
+    r, d = p.steps[0].refs[0], p.steps[0].decoys[0]
+    assert r.uniprot_checked is True and d.uniprot_checked is True
+    assert r.verified is False and d.verified is False
+    assert validate(p) == []
+
+
+@pytest.mark.parametrize("val", ['"true"', "yes_please", "1"])
+def test_uniprot_checked_must_be_bool(tmp_path, val):
+    with pytest.raises(ValueError, match="uniprot_checked"):
+        load_pathway(_uc(tmp_path, f", uniprot_checked: {val}"))
+
+
+def test_uniprot_checked_does_not_satisfy_a_verified_pathway():
+    p = Pathway("x", [_step(refs=[Ref("A", "sp", "1", False, uniprot_checked=True)])], True)
+    assert any("not verified" in e for e in validate(p))
+
+
+def test_existing_pathways_without_the_key_still_load():
+    root = Path(__file__).parent.parent / "pathways"
+    for name in ("carotenoid", "melanin_dhn", "melanin_ldopa", "mycosporine"):
+        p = load_pathway(root / f"{name}.yaml")
+        assert not any(r.uniprot_checked for s in p.steps for r in s.refs + s.decoys)

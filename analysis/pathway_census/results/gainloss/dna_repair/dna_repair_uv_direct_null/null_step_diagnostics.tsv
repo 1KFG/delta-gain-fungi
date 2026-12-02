@@ -1,0 +1,11 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+stationary_match0.1	cpd_photolyase	2000	975	982.812	884	1067	0.5735	80	62.4785	36	93	46	64.476	41	88	6	12.2395	6	13.1875	0	4.8585
+stationary_match0.1	cry_dash	2000	896	898.7555	813	981	0.5275	30	30.37	14.975	49	53	70.361	44	98	12	6.5175	7	17.2075	0	9.679
+stationary_match0.1	photolyase_64	2000	771	764.3435	696	844	0.4405	13	19.4595	8	32	85	93.43	62	129	1	4.039	15	22.429	0	20.0005
+stationary_match0.1	atl	2000	871	812.461	784.975	872	0.027	10	29.1315	15	45.0249999999999	238	154.147	123	188	1	3.2685	16	25.702	0	568.424
+stationary_match0.1	mgmt	2000	80	79.405	72	88	0.467	12	15.3035	8	23	22	13.0575	3	30	2	3.609	2	2.4095	0	22.503
+stationary	cpd_photolyase	2000	975	975.5885	457.975	1359.025	0.5555	80	61.2145	8	134	46	65.05	16	107	6	12.0775	6	12.827	0	1
+stationary	cry_dash	2000	896	567.5775	127.975	1305.025	0.2505	30	45.456	5	77	53	42.8045	2	114	12	10.0805	7	9.7255	0	1
+stationary	photolyase_64	2000	771	258.306	58	933.124999999999	0.065	13	34.36	10	50	85	28.237	0	127	1	7.4145	15	6.316	0	1
+stationary	atl	2000	871	405.2585	244.975	663.05	0	10	72.3015	38.975	100.025	238	53.928	13	125	1	10.2895	16	8.603	0	1
+stationary	mgmt	2000	80	67.711	13	392.05	0.201	12	13.9035	6	22	22	10.884	0	83	2	2.7085	2	2.208	0	1

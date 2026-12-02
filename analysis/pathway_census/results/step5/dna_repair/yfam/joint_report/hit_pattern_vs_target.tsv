@@ -1,0 +1,13 @@
+hmm_hits	target_of	proteins
+polh	polh	23727
+rev1	rev1	22566
+polk	polk	16692
+rev1	no_target	42
+polk	polh	33
+polh	no_target	32
+rev1	polh	29
+polk	no_target	24
+polk	rev1	18
+polh	rev1	17
+polh	polk	7
+rev1	polk	1

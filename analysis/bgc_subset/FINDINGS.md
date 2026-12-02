@@ -161,3 +161,38 @@ One genome each from three groups outside the Pezizomycotina, picked as the geno
 - A cancel command with comma-separated job names did not cancel; 9 jobs ran to the end with the old extractor and were overwritten. Check `squeue` after `scancel`.
 - The first module test failed because my test script's `projectDir` had no `bin/`. It was a test error, not a module error.
 - I committed module changes into the shared `Fungi_BFD` checkout before another session asked me not to touch it. They are listed in the message to that session.
+
+## 13. Evidence class added to the region table (v4, 2026-11-23)
+
+Reason: gemini-hpcc-003 recomputed that 188 of 430 `known` regions rest on one-protein MIBiG entries and that the *A. nidulans* sterigmatocystin region (58, 10 of 17 genes) is called `weak`. The similarity-only status is kept. The column `evidence_class` is added (PROPOSED rule, not yet agreed by the owner or EBC):
+
+- `known_multigene`: similarity 75 or higher, entry has 3 or more proteins, at least 50% of its genes hit, at least 1 core gene hit.
+- `known_single`: similarity 75 or higher, entry has fewer than 3 proteins.
+- `known_other`: similarity 75 or higher, 3 or more proteins, but under 50% of genes hit or no core hit.
+- `partial_multigene`: similarity under 75 but the multigene rule holds.
+- `weak`, `none`: the rest.
+
+MEASURED on `summary/ebc_regions_v4_43genomes.tsv.gz` (2,841 regions, 43 genomes): known_multigene 276, known_single 289, known_other 1, partial_multigene 133, weak 369, none 1,773. Of 566 `known` regions, 289 (51%) are `known_single`. The sterigmatocystin region of FGSC A4 is `partial_multigene`. The 50% and 3-protein thresholds are my choice. They are not tuned on any data. The 43 genomes are all genomes with results on HPCC at this date; message 014 had 35.
+
+## 14. Stemphone strain census (ebc-037 part A)
+`summary/stemphone_strain_census_bfd.csv`: 114 strain codes from the EBC map. Matched by collection-code pattern against the BFD protein file names only (no BioSample metadata). 54 hit, 53 no hit, 7 not searched (non-collection names). *A. biplanus* NRRL 5071, *A. diversus* NRRL 5074 and *A. conjunctus* NRRL 5080 are in BFD. A no hit can mean the strain is in BFD under a different label.
+
+## 15. Translation checks: the 15 short translations and genetic code table 26 (2026-11-28)
+
+Reruns with raw JSON kept (`NO_CBG=1 KEEP_RAW=1 TOPN=5`, SLURM 32554909 to 32554912), output in `cbg_check/trans/` (git-ignored), compared with `check_translation.py` against the BFD protein FASTA.
+
+| Genome | CDS | Identical | Different | Cause of the differences |
+|---|---|---|---|---|
+| *M. hiemalis* (F00CDB58) | 10,434 | 10,427 | 7 | 5 with a non-zero first-CDS phase (4 phase 2, 1 phase 1); 2 differ only at residue 1 |
+| *F. filiformis* HNY6 (F67CDA18) | 14,976 | 14,968 | 8 | 3 with a non-zero first-CDS phase; 2 differ only at residue 1; 3 where the BFD protein has an internal stop |
+| *P. tannophilus* NRRL Y-2460 (FEE46F7A), table 26, no fix | 4,287 | 753 | 3,534 | wrong genetic code |
+| same, `;transl_table=26` added | 4,287 | 4,250 | 37 | 35 BFD protein with an internal stop; 1 non-zero phase; 1 residue 1 |
+
+- All genes with a non-zero phase on their first CDS line mismatch: 5 of 5 (*M. hiemalis*), 3 of 3 (*F. filiformis*), 1 of 1 (*P. tannophilus*). antiSMASH translates from the first base of the first CDS, so a 5'-partial gene model of phase 1 or 2 is read in the wrong frame. PROPOSED: the module could drop the first 1 or 2 bases of such CDS lines. I did not test that.
+- Residue-1 differences: antiSMASH writes Met where the BFD protein has another residue (an alternative start codon).
+- Table 26 works through the same `transl_table` attribute as table 12 (4 regions in both runs, no MIBiG hit, 94 s against 96 s). One genome only.
+- Mistake in my own check along the way: my first comparison read the first character of a string translation and reported 0 differences. The corrected version reproduces `check_translation.py` (7, 8 and 37).
+
+## 16. `--cb-general` check on 33 genomes (2026-11-29)
+
+Selection by `cbg_check/select_genomes.py` (stratified by class, seed 42, genetic code 1, 3 to 120 v5 regions); runs by `run_antismash_one.sbatch` with `TOPN=5` and `--cb-general` (SLURM 32555168 to 32555200, retries 32562439 to 32562442 on `batch`); comparison by `cbg_check/compare_cbg.py` against the v5 per-genome store. Result: 0 of 33 genomes differ in regions, `known` or `known_pairs` (935 regions, 619 hit rows, 2,165 pair rows). 4 genomes needed more than 2 hours with `--cb-general`. Details and limits: `REPORT.md` section 4.1a.

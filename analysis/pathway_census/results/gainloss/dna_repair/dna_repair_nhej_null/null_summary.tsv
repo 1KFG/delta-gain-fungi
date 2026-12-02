@@ -1,0 +1,17 @@
+variant	step_a	step_b	type	scope	observed	null_mean	null_lo	null_hi	n_rep	n_ge	p	q
+asr_match0.1	ku70	ku80	gain_gain	all_edges	0	0	0	0	2000	2000	1	1
+asr_match0.1	ku70	ku80	gain_gain	internal_edges	0	0	0	0	2000	2000	1	1
+asr_match0.1	ku70	ku80	loss_loss	all_edges	15	2.007	0	5	2000	0	0.000499750124937531	0.00199900049975012
+asr_match0.1	ku70	ku80	loss_loss	internal_edges	3	0.23	0	1	2000	4	0.00249875062468766	0.00999500249875063
+asr_match0.1	ku70	ku80	gain_loss	all_edges	0	0.001	0	0	2000	2000	1	1
+asr_match0.1	ku70	ku80	gain_loss	internal_edges	0	5e-04	0	0	2000	2000	1	1
+asr_match0.1	ku70	ku80	loss_gain	all_edges	0	0.1065	0	1	2000	2000	1	1
+asr_match0.1	ku70	ku80	loss_gain	internal_edges	0	0.0115	0	0	2000	2000	1	1
+stationary	ku70	ku80	gain_gain	all_edges	0	0	0	0	2000	2000	1	1
+stationary	ku70	ku80	gain_gain	internal_edges	0	0	0	0	2000	2000	1	1
+stationary	ku70	ku80	loss_loss	all_edges	15	0	0	0	2000	0	0.000499750124937531	0.00199900049975012
+stationary	ku70	ku80	loss_loss	internal_edges	3	0	0	0	2000	0	0.000499750124937531	0.00199900049975012
+stationary	ku70	ku80	gain_loss	all_edges	0	0	0	0	2000	2000	1	1
+stationary	ku70	ku80	gain_loss	internal_edges	0	0	0	0	2000	2000	1	1
+stationary	ku70	ku80	loss_gain	all_edges	0	0	0	0	2000	2000	1	1
+stationary	ku70	ku80	loss_gain	internal_edges	0	0	0	0	2000	2000	1	1

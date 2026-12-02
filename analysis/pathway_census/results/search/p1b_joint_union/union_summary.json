@@ -1,0 +1,66 @@
+{
+ "steps": [
+  "cu_atpase_p1b",
+  "pca1_cd_atpase"
+ ],
+ "joint_id": "p1b_joint",
+ "rows_per_step": {
+  "cu_atpase_p1b": 46534,
+  "pca1_cd_atpase": 21516
+ },
+ "proteins_union": 66944,
+ "proteins_by_n_steps_hit": {
+  "1": 65838,
+  "2": 1106
+ },
+ "per_chunk": {
+  "candidates.chunk00000.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5759,
+   "rows_union": 5671
+  },
+  "candidates.chunk00001.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5844,
+   "rows_union": 5765
+  },
+  "candidates.chunk00002.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5930,
+   "rows_union": 5829
+  },
+  "candidates.chunk00003.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5779,
+   "rows_union": 5670
+  },
+  "candidates.chunk00004.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5893,
+   "rows_union": 5801
+  },
+  "candidates.chunk00005.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5853,
+   "rows_union": 5769
+  },
+  "candidates.chunk00006.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5896,
+   "rows_union": 5789
+  },
+  "candidates.chunk00007.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5773,
+   "rows_union": 5680
+  },
+  "candidates.chunk00008.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5736,
+   "rows_union": 5620
+  },
+  "candidates.chunk00009.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5681,
+   "rows_union": 5592
+  },
+  "candidates.chunk00010.PROVISIONAL.tsv.zst": {
+   "rows_steps": 5876,
+   "rows_union": 5779
+  },
+  "candidates.chunk00011.PROVISIONAL.tsv.zst": {
+   "rows_steps": 4030,
+   "rows_union": 3979
+  }
+ }
+}

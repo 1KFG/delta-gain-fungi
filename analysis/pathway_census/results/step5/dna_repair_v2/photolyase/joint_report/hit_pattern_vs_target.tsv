@@ -1,0 +1,8 @@
+hmm_hits	target_of	proteins
+cry_dash	cry_dash	11792
+photolyase_64	photolyase_64	10476
+cpd_photolyase+cry_dash	cpd_photolyase	10373
+cpd_photolyase	cpd_photolyase	9473
+cry_dash	cpd_photolyase	987
+cry_dash+photolyase_64	photolyase_64	141
+cry_dash	photolyase_64	2

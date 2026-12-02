@@ -1,0 +1,25 @@
+{
+ "n_bootstrap_trees": 50,
+ "decoy_scope": "union",
+ "steps": {
+  "atl": {
+   "target_in_best_tree": true,
+   "trees_with_target": 50,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 0.788235294117647,
+   "n_exact_same_target": 0
+  },
+  "mgmt": {
+   "target_in_best_tree": true,
+   "trees_with_target": 50,
+   "fraction_with_target": 1.0,
+   "median_jaccard_with_best_target": 0.9030303030303031,
+   "n_exact_same_target": 0
+  }
+ },
+ "hepta_refs_clade_without_wA": {
+  "trees": 0,
+  "of": 50,
+  "in_best_tree": null
+ }
+}

@@ -55,18 +55,34 @@ OG=${PC_OUTGROUP_FA:-}
 CPUS=${SLURM_CPUS_PER_TASK:-8}
 
 # 1. cut domains from the BFD protein files
+# PC_SKIP_EXTRACT=1: reuse domains.faa and extract_summary.json already in $OUT (ros_metal placement: extraction ran once for the cluster-count test)
+if [ "${PC_SKIP_EXTRACT:-0}" = 1 ] && [ -s $OUT/domains.faa ] && [ -s $OUT/extract_summary.json ]; then
+  echo "extract skipped: reusing $OUT/domains.faa"
+else
 $PY $TOOL extract --candidates $PC_CAND_DIR/candidates.chunk*.PROVISIONAL.tsv.zst --step $PC_STEP \
   --seqdb $PC_SEQDB --out-fasta $OUT/domains.faa --out-coords $OUT/domain_coords.tsv \
   --out-fail $OUT/extract_failures.tsv --out-json $OUT/extract_summary.json --workers $CPUS
+fi
 
 # 2. cluster at 50% identity, 80% coverage (both directions)
+# PC_SKIP_CLUSTER=1 reuses $OUT/clusters.tsv.zst; PC_REP_IDS_FILE (a made rep_ids.txt, with PC_REP_REPORT/PC_REP_JSON) replaces select-reps (ros_metal run: step-stratified draw)
+if [ "${PC_SKIP_CLUSTER:-0}" = 1 ] && [ -s $OUT/clusters.tsv.zst ]; then
+  echo "cluster skipped: reusing $OUT/clusters.tsv.zst"
+else
 mmseqs easy-cluster $OUT/domains.faa $W/clu $W/tmp --min-seq-id ${PC_MIN_SEQ_ID:-0.5} -c 0.8 --cov-mode 0 --threads $CPUS
 cp $W/clu_cluster.tsv $OUT/clusters.tsv
 mmseqs version > $OUT/mmseqs.version
 zstd -qf -T0 $OUT/clusters.tsv
+fi
+if [ -n "${PC_REP_IDS_FILE:-}" ]; then
+  cp $PC_REP_IDS_FILE $OUT/rep_ids.txt
+  [ -z "${PC_REP_REPORT:-}" ] || cp $PC_REP_REPORT $OUT/reps_by_phylum.tsv
+  [ -z "${PC_REP_JSON:-}" ] || cp $PC_REP_JSON $OUT/reps_summary.json
+else
 $PY $TOOL select-reps --clusters $OUT/clusters.tsv.zst --genomes ${PC_GENOMES:?set PC_GENOMES}  \
   --max-reps $PC_MAX_REPS --seed 1 --out-ids $OUT/rep_ids.txt --out-report $OUT/reps_by_phylum.tsv \
   --out-json $OUT/reps_summary.json
+fi
 $PY - $OUT/domains.faa $OUT/rep_ids.txt $OUT/reps.faa <<'PYEOF'
 import sys
 ids = {l.strip() for l in open(sys.argv[2]) if l.strip()}
@@ -84,7 +100,9 @@ $PY $TOOL make-refset --refs $REFS --decoys $DECOYS ${PC_MEMBERS_FA:+--members $
   ${OG:+--outgroups $OG} --reps $OUT/reps.faa --out $OUT/ref_set.faa
 mafft --auto --thread $CPUS $OUT/ref_set.faa > $OUT/ref_set.aln.faa 2> $OUT/mafft.log
 mafft --version 2> $OUT/mafft.version || true
-clipkit $OUT/ref_set.aln.faa -m smart-gap -o $OUT/ref_set.trim.afa > $OUT/clipkit.log 2>&1
+# PC_CLIPKIT_MODE (default smart-gap) and PC_CLIPKIT_G (gap fraction, for mode gappy): ros_metal placement run, SOD tree (smart-gap kept 90.6% gaps)
+clipkit $OUT/ref_set.aln.faa -m ${PC_CLIPKIT_MODE:-smart-gap} ${PC_CLIPKIT_G:+-g $PC_CLIPKIT_G} -o $OUT/ref_set.trim.afa > $OUT/clipkit.log 2>&1
+clipkit $OUT/ref_set.aln.faa -m smart-gap -o $OUT/ref_set.smartgap.afa > $OUT/clipkit_smartgap.log 2>&1 || true   # for the record: the default trim of the same alignment
 clipkit --version > $OUT/clipkit.version 2>&1 || true
 
 RAXML_STARTS=${PC_RAXML_STARTS:-}

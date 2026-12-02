@@ -1,0 +1,38 @@
+go_id	name	aspect	obsolete	n_reviewed_fungal	n_retrieved	retrieved_on
+GO:0004784	superoxide dismutase activity	molecular_function	false	55	55	2026-11-26
+GO:0004096	catalase activity	molecular_function	false	48	48	2026-11-26
+GO:0004601	peroxidase activity	molecular_function	false	162	162	2026-11-26
+GO:0004602	glutathione peroxidase activity	molecular_function	false	12	12	2026-11-26
+GO:0051920	peroxiredoxin activity	molecular_function	false	27	27	2026-11-26
+GO:0015035	protein-disulfide reductase activity	molecular_function	false	74	74	2026-11-26
+GO:0004791	thioredoxin-disulfide reductase (NADPH) activity	molecular_function	false	14	14	2026-11-26
+GO:0004362	glutathione-disulfide reductase (NADPH) activity	molecular_function	false	11	11	2026-11-26
+GO:0004364	glutathione transferase activity	molecular_function	false	33	33	2026-11-26
+GO:0006979	response to oxidative stress	biological_process	false	593	593	2026-11-26
+GO:0034599	cellular response to oxidative stress	biological_process	false	481	481	2026-11-26
+GO:0098869	cellular oxidant detoxification	biological_process	false	256	256	2026-11-26
+GO:0008113	peptide-methionine (S)-S-oxide reductase activity	molecular_function	false	2	2	2026-11-26
+GO:0033743	peptide-methionine (R)-S-oxide reductase activity	molecular_function	false	2	2	2026-11-26
+GO:0004130	cytochrome-c peroxidase activity	molecular_function	false	16	16	2026-11-26
+GO:0009916	alternative oxidase activity	molecular_function	false	19	19	2026-11-26
+GO:0016175	superoxide-generating NAD(P)H oxidase activity	molecular_function	false	6	6	2026-11-26
+GO:0008941	nitric oxide dioxygenase [NAD(P)H] activity	molecular_function	false	5	5	2026-11-26
+GO:0004357	glutamate-cysteine ligase activity	molecular_function	false	4	4	2026-11-26
+GO:0004363	glutathione synthase activity	molecular_function	false	2	2	2026-11-26
+GO:0032542	sulfiredoxin activity	molecular_function	false	2	2	2026-11-26
+GO:0003885	D-arabinono-1,4-lactone oxidase activity	molecular_function	false	8	8	2026-11-26
+GO:0016532	superoxide dismutase copper chaperone activity	molecular_function	false	6	6	2026-11-26
+GO:0008379	obsolete thioredoxin peroxidase activity	molecular_function	true	23	23	2026-11-26
+GO:0052699	ergothioneine biosynthetic process	biological_process	false	8	8	2026-11-26
+GO:0047066	phospholipid-hydroperoxide glutathione peroxidase activity	molecular_function	false	5	5	2026-11-26
+GO:0033744	L-methionine (S)-S-oxide reductase activity	molecular_function	false	2	2	2026-11-26
+GO:0016209	antioxidant activity	molecular_function	false	248	248	2026-11-26
+GO:0006801	superoxide metabolic process	biological_process	false	76	76	2026-11-26
+GO:0042744	hydrogen peroxide catabolic process	biological_process	false	118	118	2026-11-26
+GO:0006749	glutathione metabolic process	biological_process	false	48	48	2026-11-26
+GO:0045454	cell redox homeostasis	biological_process	false	73	73	2026-11-26
+GO:0008785	obsolete alkyl hydroperoxide reductase activity	molecular_function	true	0	0	2026-11-26
+GO:0050136	NADH dehydrogenase (quinone) (non-electrogenic) activity	molecular_function	false	7	7	2026-11-26
+GO:0015038	glutathione disulfide oxidoreductase activity	molecular_function	false	23	23	2026-11-26
+GO:0033745	L-methionine (R)-S-oxide reductase activity	molecular_function	false	1	1	2026-11-26
+GO:0016176	superoxide-generating NADPH oxidase activator activity	molecular_function	false	0	0	2026-11-26

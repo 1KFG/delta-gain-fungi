@@ -1,0 +1,179 @@
+--- reports/melanin/REPORT.md	2026-11-26 01:35:53.411264313 -0800
++++ /scratch/jstajich/32501967/rg/REPORT.md	2026-11-30 08:55:47.340503418 -0800
+@@ -153 +153 @@
+-| Ascomycota | 19,203 | 3,123 (16.3) | 600 (3.1) | 2,091 (10.9) | 8,524 (44.4) | 7,851 (40.9) | 2,198 (11.4) | 7,406 (38.6) | 3,411 (17.8) | 1,897 (9.9) | 12,643 (65.8) | 0 (0.0) | 49 (0.3) | 42 (0.2) | 16,119 (83.9) | 2,280 (11.9) |
++| Ascomycota | 19,203 | 3,123 (16.3) | 600 (3.1) | 2,091 (10.9) | 8,524 (44.4) | 7,851 (40.9) | 2,198 (11.4) | 7,406 (38.6) | 3,411 (17.8) | 1,647 (8.6) | 12,643 (65.8) | 0 (0.0) | 49 (0.3) | 42 (0.2) | 16,119 (83.9) | 2,280 (11.9) |
+@@ -161 +161 @@
+-| all searched genomes | 23,376 | 3,124 (13.4) | 600 (2.6) | 2,091 (8.9) | 8,525 (36.5) | 7,852 (33.6) | 2,199 (9.4) | 7,408 (31.7) | 3,411 (14.6) | 1,897 (8.1) | 14,219 (60.8) | 215 (0.9) | 49 (0.2) | 42 (0.2) | 16,830 (72.0) | 2,280 (9.8) |
++| all searched genomes | 23,376 | 3,124 (13.4) | 600 (2.6) | 2,091 (8.9) | 8,525 (36.5) | 7,852 (33.6) | 2,199 (9.4) | 7,408 (31.7) | 3,411 (14.6) | 1,647 (7.0) | 14,219 (60.8) | 215 (0.9) | 49 (0.2) | 42 (0.2) | 16,830 (72.0) | 2,280 (9.8) |
+@@ -198 +198 @@
+-| Re-annotated genomes among the searched (mapped through the alias file) | 5 |
++| Re-annotated genomes among the searched (mapped through the alias file) | 6 |
+@@ -213 +213 @@
+-| `D_any` | any placed call in any of the 9 DHN steps | 10,992 of 23,376 (47.0 %) |
++| `D_any` | any placed call in any of the 9 DHN steps | 10,161 of 23,376 (43.5 %) |
+@@ -215 +215 @@
+-| `D_route` | all placed steps of at least one yaml PKS route (strict) | 1,892 of 23,376 (8.1 %) |
++| `D_route` | all placed steps of at least one yaml PKS route (strict) | 1,968 of 23,376 (8.4 %) |
+@@ -218,2 +218,2 @@
+-| `L_any` | any placed call in tyrosinase, laccase_diphenol, aspulvinone_e_synthase or asp_melanin_tyrosinase | 14,449 of 23,376 (61.8 %) |
+-| `L_dopa` | tyrosinase or laccase_diphenol placed (the two routes that oxidise L-tyrosine or L-DOPA or diphenols) | 14,434 of 23,376 (61.7 %) |
++| `L_any` | any placed call in tyrosinase, laccase_diphenol, aspulvinone_e_synthase or asp_melanin_tyrosinase | 271 of 23,376 (1.2 %) |
++| `L_dopa` | tyrosinase or laccase_diphenol placed (the two routes that oxidise L-tyrosine or L-DOPA or diphenols) | 215 of 23,376 (0.9 %) |
+@@ -222 +222 @@
+-| `L_route` | complete route: tyrosinase, or laccase_diphenol, or both Asp-melanin steps (headline) | 14,439 of 23,376 (61.8 %) |
++| `L_route` | complete route: tyrosinase, or laccase_diphenol, or both Asp-melanin steps (headline) | 250 of 23,376 (1.1 %) |
+@@ -224,2 +224,2 @@
+-| `route_pks_thn` | all placed steps of yaml route pks_thn | 1,892 of 23,376 (8.1 %) |
+-| `route_pks_hexaketide` | all placed steps of yaml route pks_hexaketide | 0 of 23,376 (0.0 %) |
++| `route_pks_thn` | all placed steps of yaml route pks_thn | 1,968 of 23,376 (8.4 %) |
++| `route_pks_hexaketide` | all placed steps of yaml route pks_hexaketide | 1 of 23,376 (0.0 %) |
+@@ -240,12 +240,12 @@
+-| `D_pks` / `L_route` | species, any genome positive | 7,387 | 133 | 2,933 | 1,725 | 2,596 |
+-| `D_pks` / `L_route` | species, all genomes positive | 7,387 | 150 | 2,929 | 1,657 | 2,651 |
+-| `D_pks` / `L_route` | species with one genome | 5,545 | 107 | 2,169 | 1,293 | 1,976 |
+-| `D_pks` / `L_route` | genomes | 23,376 | 316 | 9,232 | 5,207 | 8,621 |
+-| `D_any` / `L_any` | species, any genome positive | 7,387 | 162 | 1,714 | 2,949 | 2,562 |
+-| `D_any` / `L_any` | species, all genomes positive | 7,387 | 193 | 1,735 | 2,856 | 2,603 |
+-| `D_any` / `L_any` | species with one genome | 5,545 | 130 | 1,340 | 2,125 | 1,950 |
+-| `D_any` / `L_any` | genomes | 23,376 | 426 | 3,883 | 10,566 | 8,501 |
+-| `D_route` / `L_route` | species, any genome positive | 7,387 | 2 | 3,969 | 689 | 2,727 |
+-| `D_route` / `L_route` | species, all genomes positive | 7,387 | 2 | 3,944 | 642 | 2,799 |
+-| `D_route` / `L_route` | species with one genome | 5,545 | 2 | 2,959 | 503 | 2,081 |
+-| `D_route` / `L_route` | genomes | 23,376 | 2 | 12,549 | 1,890 | 8,935 |
++| `D_pks` / `L_route` | species, any genome positive | 7,387 | 1,858 | 20 | 0 | 5,509 |
++| `D_pks` / `L_route` | species, all genomes positive | 7,387 | 1,807 | 17 | 0 | 5,563 |
++| `D_pks` / `L_route` | species with one genome | 5,545 | 1,400 | 12 | 0 | 4,133 |
++| `D_pks` / `L_route` | genomes | 23,376 | 5,523 | 250 | 0 | 17,603 |
++| `D_any` / `L_any` | species, any genome positive | 7,387 | 2,967 | 19 | 15 | 4,386 |
++| `D_any` / `L_any` | species, all genomes positive | 7,387 | 2,891 | 16 | 10 | 4,470 |
++| `D_any` / `L_any` | species with one genome | 5,545 | 2,146 | 11 | 8 | 3,380 |
++| `D_any` / `L_any` | genomes | 23,376 | 10,139 | 249 | 22 | 12,966 |
++| `D_route` / `L_route` | species, any genome positive | 7,387 | 703 | 20 | 0 | 6,664 |
++| `D_route` / `L_route` | species, all genomes positive | 7,387 | 661 | 17 | 0 | 6,709 |
++| `D_route` / `L_route` | species with one genome | 5,545 | 515 | 12 | 0 | 5,018 |
++| `D_route` / `L_route` | genomes | 23,376 | 1,968 | 250 | 0 | 21,158 |
+@@ -256,4 +256,4 @@
+-| `D_route_ox` / `L_route` | species, any genome positive | 7,387 | 1 | 4,631 | 27 | 2,728 |
+-| `D_route_ox` / `L_route` | species, all genomes positive | 7,387 | 1 | 4,565 | 21 | 2,800 |
+-| `D_route_ox` / `L_route` | species with one genome | 5,545 | 1 | 3,443 | 19 | 2,082 |
+-| `D_route_ox` / `L_route` | genomes | 23,376 | 1 | 14,358 | 81 | 8,936 |
++| `D_route_ox` / `L_route` | species, any genome positive | 7,387 | 28 | 20 | 0 | 7,339 |
++| `D_route_ox` / `L_route` | species, all genomes positive | 7,387 | 22 | 17 | 0 | 7,348 |
++| `D_route_ox` / `L_route` | species with one genome | 5,545 | 20 | 12 | 0 | 5,513 |
++| `D_route_ox` / `L_route` | genomes | 23,376 | 82 | 250 | 0 | 23,044 |
+@@ -286,2 +286,2 @@
+-| Ascomycota | 19,203 | 5,155 | 133 | 1,907 | 1,724 | 1,391 | 316 | 7,442 | 5,206 | 6,239 |
+-| Basidiomycota | 3,242 | 1,655 | 0 | 960 | 0 | 695 | 0 | 1,706 | 0 | 1,536 |
++| Ascomycota | 19,203 | 5,155 | 1,857 | 11 | 0 | 3,287 | 5,522 | 35 | 0 | 13,646 |
++| Basidiomycota | 3,242 | 1,655 | 0 | 9 | 0 | 1,646 | 0 | 215 | 0 | 3,027 |
+@@ -289 +289 @@
+-| Mucoromycota | 292 | 118 | 0 | 1 | 0 | 117 | 0 | 1 | 0 | 291 |
++| Mucoromycota | 292 | 118 | 0 | 0 | 0 | 118 | 0 | 0 | 0 | 292 |
+@@ -291,5 +291,5 @@
+-| Chytridiomycota | 83 | 59 | 0 | 16 | 0 | 43 | 0 | 22 | 0 | 61 |
+-| Mortierellomycota | 100 | 55 | 0 | 17 | 0 | 38 | 0 | 23 | 0 | 77 |
+-| Glomeromycota | 59 | 31 | 0 | 18 | 0 | 13 | 0 | 24 | 0 | 35 |
+-| Basidiobolomycota | 18 | 17 | 0 | 12 | 0 | 5 | 0 | 12 | 0 | 6 |
+-| Zoopagomycota | 11 | 11 | 0 | 2 | 0 | 9 | 0 | 2 | 0 | 9 |
++| Chytridiomycota | 83 | 59 | 0 | 0 | 0 | 59 | 0 | 0 | 0 | 83 |
++| Mortierellomycota | 100 | 55 | 0 | 0 | 0 | 55 | 0 | 0 | 0 | 100 |
++| Glomeromycota | 59 | 31 | 0 | 0 | 0 | 31 | 0 | 0 | 0 | 59 |
++| Basidiobolomycota | 18 | 17 | 0 | 0 | 0 | 17 | 0 | 0 | 0 | 18 |
++| Zoopagomycota | 11 | 11 | 0 | 0 | 0 | 11 | 0 | 0 | 0 | 11 |
+@@ -300 +300 @@
+-| (no label) | 2 | 2 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 1 |
++| (no label) | 2 | 2 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 |
+@@ -312,6 +312,6 @@
+-| Sordariomycetes | Ascomycota | 5,981 | 1,613 | 3 | 754 | 850 | 6 | 3 | 3,477 | 2,476 | 25 |
+-| Agaricomycetes | Basidiomycota | 1,844 | 1,171 | 0 | 926 | 0 | 245 | 0 | 1,454 | 0 | 390 |
+-| Eurotiomycetes | Ascomycota | 3,201 | 742 | 86 | 193 | 425 | 38 | 262 | 750 | 2,072 | 117 |
+-| Pichiomycetes | Ascomycota | 2,929 | 666 | 0 | 2 | 0 | 664 | 0 | 2 | 0 | 2,927 |
+-| Dothideomycetes | Ascomycota | 2,724 | 611 | 1 | 593 | 14 | 3 | 2 | 2,700 | 13 | 9 |
+-| Lecanoromycetes | Ascomycota | 478 | 406 | 16 | 126 | 262 | 2 | 17 | 142 | 316 | 3 |
++| Sordariomycetes | Ascomycota | 5,981 | 1,613 | 853 | 0 | 0 | 760 | 2,479 | 0 | 0 | 3,502 |
++| Agaricomycetes | Basidiomycota | 1,844 | 1,171 | 0 | 0 | 0 | 1,171 | 0 | 0 | 0 | 1,844 |
++| Eurotiomycetes | Ascomycota | 3,201 | 742 | 511 | 11 | 0 | 220 | 2,334 | 35 | 0 | 832 |
++| Pichiomycetes | Ascomycota | 2,929 | 666 | 0 | 0 | 0 | 666 | 0 | 0 | 0 | 2,929 |
++| Dothideomycetes | Ascomycota | 2,724 | 611 | 15 | 0 | 0 | 596 | 15 | 0 | 0 | 2,709 |
++| Lecanoromycetes | Ascomycota | 478 | 406 | 278 | 0 | 0 | 128 | 333 | 0 | 0 | 145 |
+@@ -319,2 +319,2 @@
+-| Leotiomycetes | Ascomycota | 429 | 236 | 26 | 41 | 165 | 4 | 31 | 76 | 317 | 5 |
+-| Tremellomycetes | Basidiomycota | 556 | 220 | 0 | 14 | 0 | 206 | 0 | 221 | 0 | 335 |
++| Leotiomycetes | Ascomycota | 429 | 236 | 191 | 0 | 0 | 45 | 348 | 0 | 0 | 81 |
++| Tremellomycetes | Basidiomycota | 556 | 220 | 0 | 9 | 0 | 211 | 0 | 215 | 0 | 341 |
+@@ -323,2 +323,2 @@
+-| (no label) | (mixed) | 177 | 122 | 0 | 15 | 6 | 101 | 0 | 20 | 10 | 147 |
+-| Pezizomycetes | Ascomycota | 171 | 121 | 0 | 116 | 0 | 5 | 0 | 166 | 0 | 5 |
++| (no label) | (mixed) | 177 | 122 | 6 | 0 | 0 | 116 | 10 | 0 | 0 | 167 |
++| Pezizomycetes | Ascomycota | 171 | 121 | 0 | 0 | 0 | 121 | 0 | 0 | 0 | 171 |
+@@ -326,3 +326,3 @@
+-| Microbotryomycetes | Basidiomycota | 318 | 78 | 0 | 1 | 0 | 77 | 0 | 1 | 0 | 317 |
+-| Chytridiomycetes | Chytridiomycota | 82 | 58 | 0 | 16 | 0 | 42 | 0 | 22 | 0 | 60 |
+-| Mortierellomycetes | Mortierellomycota | 100 | 55 | 0 | 17 | 0 | 38 | 0 | 23 | 0 | 77 |
++| Microbotryomycetes | Basidiomycota | 318 | 78 | 0 | 0 | 0 | 78 | 0 | 0 | 0 | 318 |
++| Chytridiomycetes | Chytridiomycota | 82 | 58 | 0 | 0 | 0 | 58 | 0 | 0 | 0 | 82 |
++| Mortierellomycetes | Mortierellomycota | 100 | 55 | 0 | 0 | 0 | 55 | 0 | 0 | 0 | 100 |
+@@ -330 +330 @@
+-| Exobasidiomycetes | Basidiomycota | 91 | 37 | 0 | 2 | 0 | 35 | 0 | 10 | 0 | 81 |
++| Exobasidiomycetes | Basidiomycota | 91 | 37 | 0 | 0 | 0 | 37 | 0 | 0 | 0 | 91 |
+@@ -332,4 +332,4 @@
+-| Glomeromycetes | Glomeromycota | 59 | 31 | 0 | 18 | 0 | 13 | 0 | 24 | 0 | 35 |
+-| Orbiliomycetes | Ascomycota | 67 | 30 | 0 | 30 | 0 | 0 | 0 | 67 | 0 | 0 |
+-| Pucciniomycetes | Basidiomycota | 116 | 28 | 0 | 1 | 0 | 27 | 0 | 1 | 0 | 115 |
+-| Cystobasidiomycetes | Basidiomycota | 29 | 22 | 0 | 12 | 0 | 10 | 0 | 15 | 0 | 14 |
++| Glomeromycetes | Glomeromycota | 59 | 31 | 0 | 0 | 0 | 31 | 0 | 0 | 0 | 59 |
++| Orbiliomycetes | Ascomycota | 67 | 30 | 0 | 0 | 0 | 30 | 0 | 0 | 0 | 67 |
++| Pucciniomycetes | Basidiomycota | 116 | 28 | 0 | 0 | 0 | 28 | 0 | 0 | 0 | 116 |
++| Cystobasidiomycetes | Basidiomycota | 29 | 22 | 0 | 0 | 0 | 22 | 0 | 0 | 0 | 29 |
+@@ -344,6 +344,6 @@
+-| Hypocreales | Ascomycota | 3,515 | 756 | 0 | 738 | 13 | 5 | 0 | 3,440 | 54 | 21 |
+-| Eurotiales | Ascomycota | 2,480 | 564 | 86 | 117 | 328 | 33 | 261 | 272 | 1,839 | 108 |
+-| Serinales | Ascomycota | 2,345 | 475 | 0 | 2 | 0 | 473 | 0 | 2 | 0 | 2,343 |
+-| Agaricales | Basidiomycota | 818 | 440 | 0 | 316 | 0 | 124 | 0 | 590 | 0 | 228 |
+-| Boletales | Basidiomycota | 505 | 409 | 0 | 336 | 0 | 73 | 0 | 412 | 0 | 93 |
+-| Pleosporales | Ascomycota | 1,011 | 277 | 1 | 271 | 4 | 1 | 2 | 1,004 | 3 | 2 |
++| Hypocreales | Ascomycota | 3,515 | 756 | 13 | 0 | 0 | 743 | 54 | 0 | 0 | 3,461 |
++| Eurotiales | Ascomycota | 2,480 | 564 | 414 | 11 | 0 | 139 | 2,100 | 35 | 0 | 345 |
++| Serinales | Ascomycota | 2,345 | 475 | 0 | 0 | 0 | 475 | 0 | 0 | 0 | 2,345 |
++| Agaricales | Basidiomycota | 818 | 440 | 0 | 0 | 0 | 440 | 0 | 0 | 0 | 818 |
++| Boletales | Basidiomycota | 505 | 409 | 0 | 0 | 0 | 409 | 0 | 0 | 0 | 505 |
++| Pleosporales | Ascomycota | 1,011 | 277 | 5 | 0 | 0 | 272 | 5 | 0 | 0 | 1,006 |
+@@ -351,2 +351,2 @@
+-| (no label) | (mixed) | 255 | 190 | 1 | 41 | 27 | 121 | 1 | 50 | 35 | 169 |
+-| Helotiales | Ascomycota | 368 | 188 | 0 | 38 | 150 | 0 | 0 | 66 | 302 | 0 |
++| (no label) | (mixed) | 255 | 190 | 28 | 0 | 0 | 162 | 36 | 0 | 0 | 219 |
++| Helotiales | Ascomycota | 368 | 188 | 150 | 0 | 0 | 38 | 302 | 0 | 0 | 66 |
+@@ -354 +354 @@
+-| Lecanorales | Ascomycota | 191 | 176 | 15 | 18 | 143 | 0 | 16 | 19 | 156 | 0 |
++| Lecanorales | Ascomycota | 191 | 176 | 158 | 0 | 0 | 18 | 172 | 0 | 0 | 19 |
+@@ -356,3 +356,3 @@
+-| Xylariales | Ascomycota | 256 | 163 | 0 | 2 | 161 | 0 | 0 | 3 | 253 | 0 |
+-| Sordariales | Ascomycota | 429 | 160 | 2 | 3 | 155 | 0 | 2 | 6 | 419 | 2 |
+-| Glomerellales | Ascomycota | 566 | 149 | 0 | 2 | 146 | 1 | 0 | 12 | 553 | 1 |
++| Xylariales | Ascomycota | 256 | 163 | 161 | 0 | 0 | 2 | 253 | 0 | 0 | 3 |
++| Sordariales | Ascomycota | 429 | 160 | 157 | 0 | 0 | 3 | 421 | 0 | 0 | 8 |
++| Glomerellales | Ascomycota | 566 | 149 | 146 | 0 | 0 | 3 | 553 | 0 | 0 | 13 |
+@@ -361,3 +361,3 @@
+-| Pezizales | Ascomycota | 171 | 121 | 0 | 116 | 0 | 5 | 0 | 166 | 0 | 5 |
+-| Polyporales | Basidiomycota | 198 | 118 | 0 | 104 | 0 | 14 | 0 | 180 | 0 | 18 |
+-| Mycosphaerellales | Ascomycota | 408 | 107 | 0 | 102 | 5 | 0 | 0 | 403 | 5 | 0 |
++| Pezizales | Ascomycota | 171 | 121 | 0 | 0 | 0 | 121 | 0 | 0 | 0 | 171 |
++| Polyporales | Basidiomycota | 198 | 118 | 0 | 0 | 0 | 118 | 0 | 0 | 0 | 198 |
++| Mycosphaerellales | Ascomycota | 408 | 107 | 5 | 0 | 0 | 102 | 5 | 0 | 0 | 403 |
+@@ -373 +373 @@
+-| L-DOPA only | class | Dothideomycetes (593 of 611); Pezizomycetes (116 of 121); Orbiliomycetes (30 of 30) |
++| L-DOPA only | class | none |
+@@ -375,5 +375,5 @@
+-| neither | class | Pichiomycetes (664 of 666); Saccharomycetes (366 of 366); Tremellomycetes (206 of 220); Dipodascomycetes (210 of 210); Kickxellomycetes (141 of 141); Mucoromycetes (106 of 106); Microbotryomycetes (77 of 78); Ustilaginomycetes (54 of 54); Exobasidiomycetes (35 of 37); Lipomycetes (35 of 35); Pucciniomycetes (27 of 28); Malasseziomycetes (22 of 22) |
+-| DHN only | order | none |
+-| L-DOPA only | order | Hypocreales (738 of 756); Pleosporales (271 of 277); Pezizales (116 of 121); Mycosphaerellales (102 of 107); Onygenales (73 of 78); Cladosporiales (54 of 55); Botryosphaeriales (48 of 50) |
+-| both | order | Xylariales (161 of 163); Sordariales (155 of 160); Glomerellales (146 of 149); Microascales (81 of 84); Ophiostomatales (78 of 81); Chaetothyriales (78 of 80); Diaporthales (79 of 79); Amphisphaeriales (66 of 67) |
+-| neither | order | Serinales (473 of 475); Dipodascales (210 of 210); Saccharomycetales (181 of 181); Pichiales (173 of 173); Kickxellales (141 of 141); Phaffomycetales (128 of 128); Mucorales (106 of 106); Trichosporonales (70 of 70); Ustilaginales (50 of 50) |
++| neither | class | Agaricomycetes (1,171 of 1,171); Pichiomycetes (666 of 666); Dothideomycetes (596 of 611); Saccharomycetes (366 of 366); Tremellomycetes (211 of 220); Dipodascomycetes (210 of 210); Kickxellomycetes (141 of 141); Pezizomycetes (121 of 121); Mucoromycetes (106 of 106); Microbotryomycetes (78 of 78); Chytridiomycetes (58 of 58); Mortierellomycetes (55 of 55); Ustilaginomycetes (54 of 54); Exobasidiomycetes (37 of 37); Lipomycetes (35 of 35); Glomeromycetes (31 of 31); Orbiliomycetes (30 of 30); Pucciniomycetes (28 of 28); Cystobasidiomycetes (22 of 22); Malasseziomycetes (22 of 22) |
++| DHN only | order | Xylariales (161 of 163); Sordariales (157 of 160); Glomerellales (146 of 149); Microascales (81 of 84); Ophiostomatales (78 of 81); Chaetothyriales (78 of 80); Diaporthales (79 of 79); Amphisphaeriales (66 of 67) |
++| L-DOPA only | order | none |
++| both | order | none |
++| neither | order | Hypocreales (743 of 756); Serinales (475 of 475); Agaricales (440 of 440); Boletales (409 of 409); Pleosporales (272 of 277); Dipodascales (210 of 210); Saccharomycetales (181 of 181); Pichiales (173 of 173); Kickxellales (141 of 141); Phaffomycetales (128 of 128); Pezizales (121 of 121); Polyporales (118 of 118); Mycosphaerellales (102 of 107); Mucorales (106 of 106); Tremellales (85 of 94); Onygenales (78 of 78); Russulales (76 of 76); Trichosporonales (70 of 70); Mortierellales (55 of 55); Cladosporiales (54 of 55); Botryosphaeriales (49 of 50); Ustilaginales (50 of 50) |
+@@ -400,0 +401 @@
++| F3547434 | Arxiozyma pintolopesii | Saccharomycetes | none | 0 | 0 |

@@ -1,0 +1,10 @@
+Loading R/4.2.0
+  Loading requirement: java/21.0.7 texlive/20220403 pandoc/2.17.1.1
+    workspace/scratch
+Warning message:
+package ‘ape’ was built under R version 4.2.2 
+Warning message:
+package ‘castor’ was built under R version 4.2.2 
+root tips: Opisthosporidia 3; Blastocladiomycota 6; Chytridiomycota 36 
+tips in tree: 1613  tips with data for all steps: 1609 
+done

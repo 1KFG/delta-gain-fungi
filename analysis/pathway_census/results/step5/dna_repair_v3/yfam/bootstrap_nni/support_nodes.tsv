@@ -1,0 +1,5 @@
+node	n_leaves	labelled_leaves	fbp	tbe
+target.polh	111	O42917,Q04049	92.0	0.999091
+target.polk	84	O74944,Q9UBT6	72.0	0.928675
+target.rev1	111	O94623,P12689	90.0	0.972727
+all_references	278	O42917,O74944,O94623,P12689,Q04049,Q9UBT6	28.0	0.816296

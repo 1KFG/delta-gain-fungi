@@ -1,0 +1,10 @@
+hmm_hits	target_of	proteins
+ferroxidase_fet3	no_target	35095
+laccase_abr2	no_target	7607
+laccase_abr2	laccase_abr2	2020
+mco_abr1	mco_abr1	1660
+laccase_diphenol	laccase_diphenol	402
+ferroxidase_fet3+mco_abr1	mco_abr1	254
+ferroxidase_fet3	mco_abr1	190
+laccase_abr2+mco_abr1	laccase_abr2	3
+laccase_abr2+mco_abr1	mco_abr1	1

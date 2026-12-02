@@ -1,4 +1,5 @@
 #!/bin/bash
+# RECORD: run with the older extract interface (--searched, --alias, --newer-than; seqdb fallback for genomes rewritten after the search). After the merge of main (PR #34) extract reads the protein file the search used via --proteins-manifest/--aliases (PC_MANIFEST, PC_ALIASES; see results/manifests/chunk_manifest.size1000.tsv.zst); --newer-than was not carried over. Re-running this script needs that change.
 # Re-extract (fixed extraction: protein file of the search) and re-place on the EXISTING tree (2026-11-27). No tree rebuild.
 # Env: PC_ROOT PC_TREE PC_PATHWAY PC_STEP PC_SEARCH (results/search/<name>) ; PC_CTRL=1 keeps the old domains (control: new epa-ng settings only).
 # epa-ng: --filter-acc-lwr 0.999 --filter-max 10000. assign: --min-lwr 0.5 --max-pendant 1.0 ; assign_steps --min-support 0.5 (same as the original runs).

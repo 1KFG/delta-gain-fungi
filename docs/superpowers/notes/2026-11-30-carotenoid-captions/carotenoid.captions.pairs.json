@@ -1,0 +1,159 @@
+{
+ "set": "carotenoid.captions",
+ "meta": {
+  "target_default": "/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_pigment/analysis/pathway_census/reports/carotenoid/REPORT.md"
+ },
+ "pairs": [
+  {
+   "id": "cap-fig9",
+   "section": "Caption of Figure 9",
+   "old": "*Rings from inside: `phytoene_synthase`, `phytoene_desaturase`, `lycopene_cyclase`, `cart`, `ggpp_synthase` (placed, hits of 150 bits or more); blue is present, grey absent, orange no data. Microsporidia are excluded and the tree is rooted on Blastocladiomycota. Clades are labelled by the largest clade of at least 90% purity for each class or phylum. **The figure shows that presence is clustered by clade, that the first three rings agree closely, and that the fifth ring is nearly all present with absent tips mostly single or in Pichiomycetes and Agaricomycetes; it does not show where the steps were gained or lost, because branch lengths are not drawn and one genome stands for each genus.** [PDF](figures/out/fig9_tree_presence.pdf)*",
+   "new": "*Rings from inside: `phytoene_synthase`, `phytoene_desaturase`, `lycopene_cyclase`, `cart`, `ggpp_synthase` (placed, hits of 150 bits or more); blue is present, grey absent, orange no data (4 of the 1,613 tips). Microsporidia (30 tips) are excluded and the tree is rooted on Blastocladiomycota. Present / absent tips of the 1,609 tips with data: 737 / 872, 687 / 922, 683 / 926, 217 / 1,392 and 1,542 / 67. Clades are labelled by the largest clade of at least 90% purity for each class or phylum. **The figure shows that presence is clustered by clade; that the first three rings agree at most tips (all three equal at 1,470 of 1,609 tips; pairs equal at 1,519, 1,541 and 1,489 of 1,609); and that the fifth ring is present in 1,542 of 1,609 tips (96%), with 67 absent tips, of which 22 are in Agaricomycetes (of 318) and 16 in Pichiomycetes (of 66); it does not show where the steps were gained or lost, because branch lengths are not drawn and one genome stands for each genus.** [PDF](figures/out/fig9_tree_presence.pdf)*",
+   "action": "apply",
+   "source": "carotenoid-figures-addendum section 2, Figure 9"
+  },
+  {
+   "id": "cap-fig10",
+   "section": "Caption of Figure 10",
+   "old": "*Counts of branches under the all-rates-different model (ARD) and the equal-rates model (ER); \"[lower AIC]\" marks the better model of each step (ARD for the four carotenoid steps, ER for `ggpp_synthase` by 0.5 AIC units). Diamonds are gains in one parsimony reconstruction under two tie rules. **The figure shows that the gain count depends on the method (for `phytoene_synthase`, 13 under ARD against a parsimony range several times higher), while the loss count is stable under ARD; it does not give one true number of gains. For `ggpp_synthase` the figure shows 0 gains and 58 losses under both models, which is what a step present in 96% of tips gives.** [PDF](figures/out/fig10_gain_loss_counts.pdf)*",
+   "new": "*Counts of branches under the all-rates-different model (ARD) and the equal-rates model (ER); \"[lower AIC]\" marks the better model of each step (ARD for the four carotenoid steps, ER for `ggpp_synthase` by 0.5 AIC units; the four carotenoid steps differ by 53 to 154 AIC units). Diamonds are gains in one parsimony reconstruction under two tie rules. **The figure shows that the counts depend on the method. For `phytoene_synthase` the gains are 13 under ARD, 32 under ER and 42 to 52 in the parsimony reconstructions, and the losses are 85 under ARD and 47 under ER (ARD against ER for the other three steps: losses 117 / 63, 103 / 57 and 39 / 22). It does not give one true number of gains or losses. For `ggpp_synthase` the figure shows 0 gains and 58 losses under both models (parsimony: 0 to 1 gain), with 1,542 of 1,609 tips present; a step present in 96% of tips leaves little room for gains.** [PDF](figures/out/fig10_gain_loss_counts.pdf)*",
+   "action": "apply",
+   "source": "carotenoid-figures-addendum section 2, Figure 10"
+  },
+  {
+   "id": "cap-fig11",
+   "section": "Caption of Figure 11",
+   "old": "*Observed branches with an event in both steps, the count expected if one step's events were drawn at random among eligible branches, and the BH q value over 40 tests (10 pairs by 4 event types). **The figure shows that gains and losses of the three core steps fall on the same branches far more often than a random draw predicts, and that `ggpp_synthase` does not (co-loss q 0.25 to 1.0, no co-gain because it has no gain); it does not show that the null is right, because the draw ignores tree structure and the q values of the core pairs sit at the permutation floor (0.0005). Section 6h uses a tree-aware null.** [PDF](figures/out/fig11_co_events.pdf)*",
+   "new": "*Observed branches with an event in both steps, the count expected if one step's events were drawn at random among eligible branches, and the BH q value over 40 tests (10 pairs by 4 event types). **The figure shows that gains and losses of the three core steps fall on the same branches far more often than a random draw predicts (co-gain 9, 9 and 8 branches against 0.08 to 0.12 expected; co-loss 62, 68 and 69 against 5.0, 4.6 and 6.8; q < 0.001 in all six), and that `ggpp_synthase` does not (co-loss 4, 3, 3 and 0 branches with synthase, desaturase, cyclase and `cart`, against 1.5, 2.1, 1.9 and 0.7 expected; q 0.254, 0.785, 0.758 and 1.0; no co-gain because it has no gain); the `cart` pairs have co-loss 3, 6 and 3 (q 0.785, 0.068, 0.785) and no co-gain; it does not show that the null is right, because the draw ignores tree structure and the q values of the core pairs sit at the permutation floor (0.0005). Section 6h uses a tree-aware null.** [PDF](figures/out/fig11_co_events.pdf)*",
+   "action": "apply",
+   "source": "carotenoid-figures-addendum section 2, Figure 11"
+  },
+  {
+   "id": "cap-fig13b",
+   "section": "Caption of Figure 13 and 13b",
+   "old": "*Blue bars are the null (2,000 replicates), the orange line is the observed count, for all edges and for internal edges only, for the 10 pairs of five steps. Microsporidia are excluded and the root is Blastocladiomycota. **The figure shows that the shared losses of the three core steps lie far outside the null on all edges and on internal edges, while the `cart` and `ggpp_synthase` pairs lie inside it; it does not show that the steps are functionally linked, and the `phytoene_synthase` and `lycopene_cyclase` row is not a meaningful test because the two are one fused gene.** The null does not model missing data or a shared technical cause. [PDF](figures/out/fig13b_null_co_events_prevalence_matched.pdf)*",
+   "new": "*Blue bars are the null (2,000 replicates), the orange line is the observed count, for all edges and for internal edges only, for the 10 pairs of five steps. Microsporidia are excluded and the root is Blastocladiomycota. The null is matched to the observed prevalence of each step (+-10%); p 0.0005 is the floor of 2,000 replicates. **The figure shows that the shared losses of the three core steps lie far outside the null on all edges (62, 68 and 69 branches against null means of 8.8, 8.2 and 9.7, upper limits 18, 17 and 19) and on internal edges (13, 16 and 13 against 1.2, 1.1 and 1.3, upper limit 4; p 0.0005), that the co-gains do too (9, 9 and 8 against 0.17 to 0.19, p 0.0005; internal 2, 1 and 1 branches, p 0.0015, 0.044 and 0.033), and that the `cart` pairs (co-loss p 0.23 to 0.50) and `ggpp_synthase` pairs (co-loss 4, 3, 3 and 0 branches, p 0.41, 0.70, 0.66 and 1.0) lie inside it; it does not show that the steps are functionally linked, and the `phytoene_synthase` and `lycopene_cyclase` row is not a meaningful test because the two are one fused gene.** The null does not model missing data or a shared technical cause. For `ggpp_synthase` the null has a mean of 1,470 present tips against 1,542 observed (in 1% of replicates the null has 1,542 or more present tips), so its null is less prevalent than the data. [PDF](figures/out/fig13b_null_co_events_prevalence_matched.pdf)*",
+   "action": "apply",
+   "source": "carotenoid-figures-addendum section 2, Figure 13 and 13b"
+  },
+  {
+   "id": "cap-fig15",
+   "section": "Caption of Figure 15",
+   "old": "*Classes with at least 150 genomes, all 23,376 searched genomes. **The figure shows that placing the 150-bit candidates in the GGPP synthase clade keeps almost every genome that has a 150-bit hit (21,958 of 22,102), and that both recover the yeasts that the rule cutoff misses; it does not show that every placed protein is a GGPP synthase, because the target clade is defined by only two references and the tree is a single run.** [PDF](figures/out/fig15_ggpp_placed_vs_hits.pdf)*",
+   "new": "*Classes with at least 150 genomes, all 23,376 searched genomes: 22,102 (94.5%) have a hit of 150 bits or more and 21,958 (93.9%) have a protein placed in the clade. The placement file is the old-tree re-placement of 2026-11-28 (`results/step5/pigment_v2/ggpp_synthase/oldtree/`); the rule-cutoff bars (369.3 bits) are recounted from the 150-bit search and equal the earlier figure for every class. The class `(no label)` has 183 genomes, 6 of them the new locustags of the 6 genome ids missing from the new file. **The figure shows that placing the 150-bit candidates in the GGPP synthase clade keeps almost every genome that has a 150-bit hit (21,958 of 22,102, 99.3%; every placed genome has a 150-bit hit), and that both recover the yeasts that the rule cutoff misses; it does not show that every placed protein is a GGPP synthase, because the target clade is defined by only two references and the tree is a single run.** [PDF](figures/out/fig15_ggpp_placed_vs_hits.pdf)*",
+   "action": "apply",
+   "source": "carotenoid-figures-addendum section 2, Figure 15"
+  },
+  {
+   "id": "l11-header",
+   "section": "Top callout header (line 11)",
+   "old": "the text of sections 1, 6f, 6g, 6h and 9 follows the re-run; the figures were not redrawn).",
+   "new": "the text of sections 1, 6f, 6g, 6h and 9 follows the re-run; Figures 9, 10, 11, 13b and 15 were redrawn from the five-step v2 run on 2026-11-30, and Figures 7, 8 and 14 were not).",
+   "action": "apply",
+   "source": "addendum section 3 item 1, reworded to the owner statement"
+  },
+  {
+   "id": "l11-redrawn",
+   "section": "Top callout: redraw sentence (line 11)",
+   "old": "Figures 9, 10, 11, 13 and 13b were not redrawn.",
+   "new": "Figures 9, 10, 11, 13b and 15 were redrawn from the five-step v2 run (`results/gainloss/carotenoid_noMicro_blasto_5steps_v2/` and its `_null` folder). Figure 13 is the file `fig13b_null_co_events_prevalence_matched`. The as-specified null (`fig13_null_co_events`) was not re-run and shows the run of 2026-11-23. Figures 7, 8 and 14 were not redrawn.",
+   "action": "apply",
+   "source": "addendum section 3 item 2 and the task statement"
+  },
+  {
+   "id": "l11-epa-10of25",
+   "section": "Top callout: three flagged statements (1 of 3)",
+   "old": "The epa-ng setting (`--filter-acc-lwr 0.999 --filter-max 10000`) caused 10 of the 25 added genomes.",
+   "new": "The epa-ng setting (`--filter-acc-lwr 0.999 --filter-max 10000`) alone added 10 genomes and lost none (21,933 to 21,943, old domains). The re-cut domains then added 21 genome ids and removed 6 (21,943 to 21,958). Net change since the first run: +25 genomes, from 31 added ids and 6 missing ids.",
+   "action": "apply",
+   "source": "addendum section 4 item 1"
+  },
+  {
+   "id": "l11-lost-no-genome",
+   "section": "Top callout: three flagged statements (2 of 3)",
+   "old": "the new setting changed 7 of 42 earlier trees across the pigment reports and lost no genome.",
+   "new": "the new epa-ng setting changed 7 of 42 earlier trees across the pigment reports and lost no genome in any of them (MEASURED, `docs/superpowers/notes/2026-11-28-epa999-summary-all.tsv`). The 6 genome ids missing from the new `ggpp_synthase` file come from the re-cut domains, not from the epa-ng setting.",
+   "action": "apply",
+   "source": "addendum section 4 item 2"
+  },
+  {
+   "id": "l11-21933-21943",
+   "section": "Top callout: three flagged statements (3 of 3)",
+   "old": "Of the carotenoid trees, only `ggpp_synthase` (21,933 to 21,943 genomes) and `acaa` (one query moved from unassigned to decoy; 284 genomes before and after) changed.",
+   "new": "Of the carotenoid trees, only `ggpp_synthase` (21,933 to 21,943 genomes with the old domains) and `acaa` (one query moved from unassigned to decoy; 284 genomes before and after) changed from the epa-ng setting.",
+   "action": "apply",
+   "source": "addendum section 4 item 3"
+  },
+  {
+   "id": "l411-p-6h",
+   "section": "Pagel bullet, last sentence (line 411)",
+   "old": "The test of shared events is the one in section 6h (p 0.44).",
+   "new": "The test of shared events is the one in section 6h (p 0.41, matched null, `null_summary.tsv`: 0.4143; this is the v2 run, not the Pagel run).",
+   "action": "apply",
+   "source": "addendum section 3 item 5; Pagel was not re-run and its sentences are unchanged"
+  },
+  {
+   "id": "l421-fig13-null-old-run",
+   "section": "Reading trap, as-specified null (line 421)",
+   "old": "unrelated to the pair (`fig13_null_co_events`).",
+   "new": "unrelated to the pair (`fig13_null_co_events`). That image shows the run of 2026-11-23 (1,540 present tips and 60 losses for `ggpp_synthase`) and was not redrawn.",
+   "action": "apply",
+   "source": "addendum section 3 item 4"
+  },
+  {
+   "id": "l447-1540",
+   "section": "6h, ggpp_synthase bullet (line 447)",
+   "old": "(786 present tips against 1,540 observed)",
+   "new": "(786 present tips against 1,542 observed in the current calls and 1,540 in the calls of 2026-11-23, on which that null was run)",
+   "action": "apply",
+   "source": "addendum section 3 item 3"
+  }
+ ],
+ "stale": [
+  {
+   "phrase": "the figures were not redrawn",
+   "max": 0,
+   "note": "old header"
+  },
+  {
+   "phrase": "13 and 13b were not redrawn",
+   "max": 0,
+   "note": "old sentence"
+  },
+  {
+   "phrase": "caused 10 of the 25",
+   "max": 0,
+   "note": "old callout statement"
+  },
+  {
+   "phrase": "(p 0.44)",
+   "max": 0,
+   "note": "old p of the 6h co-loss test"
+  },
+  {
+   "phrase": "agree closely",
+   "max": 0,
+   "note": "old Figure 9 wording"
+  },
+  {
+   "phrase": "loss count is stable under ARD",
+   "max": 0,
+   "note": "not supported (Figure 10)"
+  },
+  {
+   "phrase": "co-loss q 0.25 to 1.0",
+   "max": 0,
+   "note": "old Figure 11 wording"
+  },
+  {
+   "phrase": "786 present tips against 1,540 observed)",
+   "max": 0,
+   "note": "old line 447"
+  },
+  {
+   "phrase": "1,540",
+   "max": 3,
+   "note": "allowed: Pagel bullet (line 411, run of 2026-11-23), line 421 new sentence, line 447 new sentence"
+  }
+ ]
+}

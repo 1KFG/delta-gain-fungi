@@ -1,0 +1,34 @@
+protein_id	reason
+FB53F6ED_001792-T1	bad_coordinates:alignment 280-810 is outside a protein of length 213
+FB53F6ED_007940-T1	bad_coordinates:alignment 245-730 is outside a protein of length 139
+F2C0E662_009136-T1	bad_coordinates:alignment 200-835 is outside a protein of length 106
+F7CB232C_003346-T1	protein_file_missing
+F7CB232C_004116-T1	protein_file_missing
+F7CB232C_004191-T1	protein_file_missing
+F9CAE114_001395-T1	bad_coordinates:alignment 193-806 is outside a protein of length 159
+F4132733_011719-T1	bad_coordinates:alignment 156-797 is outside a protein of length 72
+F2ADAE73_007125-T1	bad_coordinates:alignment 276-809 is outside a protein of length 73
+F201F649_003485-T1	protein_file_missing
+F201F649_000746-T1	protein_file_missing
+F201F649_001228-T1	protein_file_missing
+FD3A621F_002555-T1	bad_coordinates:alignment 245-730 is outside a protein of length 0
+F7CA19EC_000546-T1	bad_coordinates:alignment 200-835 is outside a protein of length 98
+F13F4723_000741-T1	bad_coordinates:alignment 1-783 is outside a protein of length 0
+F13F4723_003546-T1	id_not_in_protein_file
+F13F4723_004352-T1	id_not_in_protein_file
+F317F9F5_004016-T1	protein_file_missing
+F317F9F5_003390-T1	protein_file_missing
+F317F9F5_001923-T1	protein_file_missing
+F5A5E1F4_009499-T1	bad_coordinates:alignment 23-858 is outside a protein of length 0
+FB9275E9_010126-T1	protein_file_missing
+FB9275E9_015216-T1	protein_file_missing
+FB9275E9_012961-T1	protein_file_missing
+FB9275E9_008038-T1	protein_file_missing
+F8DF93D8_021255-T1	bad_coordinates:alignment 52-826 is outside a protein of length 0
+F8DF93D8_005585-T1	id_not_in_protein_file
+F8DF93D8_004764-T1	id_not_in_protein_file
+F629B7B9_003668-T1	protein_file_missing
+F629B7B9_003391-T1	protein_file_missing
+FAD1592B_003741-T1	protein_file_missing
+FAD1592B_000658-T1	protein_file_missing
+FAD1592B_004349-T1	protein_file_missing

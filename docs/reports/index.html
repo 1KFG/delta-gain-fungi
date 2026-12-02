@@ -120,6 +120,29 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./pathway_carotenoid/index.html"> 
 <span class="menu-text">Carotenoid genes</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="./bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item">
     <a class="nav-link" href="./pathway_melanin/index.html"> 
 <span class="menu-text">Melanin genes</span></a>
@@ -153,8 +176,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#fungal-pigments-carotenoid-melanin-and-mycosporine-pathways" id="toc-fungal-pigments-carotenoid-melanin-and-mycosporine-pathways" class="nav-link" data-scroll-target="#fungal-pigments-carotenoid-melanin-and-mycosporine-pathways">Fungal pigments: carotenoid, melanin and mycosporine pathways</a></li>
   <li><a href="#pathway-knowledge-base-and-the-metabolite-corpus" id="toc-pathway-knowledge-base-and-the-metabolite-corpus" class="nav-link" data-scroll-target="#pathway-knowledge-base-and-the-metabolite-corpus">Pathway knowledge base and the metabolite corpus</a></li>
   <li><a href="#carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes" id="toc-carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes">Carotenoid biosynthesis genes in 23,376 BFD fungal genomes</a></li>
+  <li><a href="#biosynthetic-gene-clusters-in-the-bfd-genomes-overview" id="toc-biosynthetic-gene-clusters-in-the-bfd-genomes-overview" class="nav-link" data-scroll-target="#biosynthetic-gene-clusters-in-the-bfd-genomes-overview">Biosynthetic gene clusters in the BFD genomes: overview</a></li>
   <li><a href="#dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes" id="toc-dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes">DHN and L-DOPA melanin genes in 23,376 BFD fungal genomes</a></li>
   <li><a href="#mycosporine-genes-in-23376-bfd-fungal-genomes" id="toc-mycosporine-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#mycosporine-genes-in-23376-bfd-fungal-genomes">Mycosporine genes in 23,376 BFD fungal genomes</a></li>
+  <li><a href="#antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used" id="toc-antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used" class="nav-link" data-scroll-target="#antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used">antiSMASH on the BFD genomes: a lite run and how it was used</a></li>
+  <li><a href="#contig-edge-regions-and-the-unannotated-regions-in-the-v5-antismash-snapshot" id="toc-contig-edge-regions-and-the-unannotated-regions-in-the-v5-antismash-snapshot" class="nav-link" data-scroll-target="#contig-edge-regions-and-the-unannotated-regions-in-the-v5-antismash-snapshot">Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot</a></li>
+  <li><a href="#gene-cluster-families-of-the-67-panel-genomes" id="toc-gene-cluster-families-of-the-67-panel-genomes" class="nav-link" data-scroll-target="#gene-cluster-families-of-the-67-panel-genomes">Gene-cluster families of the 67 panel genomes</a></li>
   </ul></li>
   <li><a href="#not-published-here" id="toc-not-published-here" class="nav-link" data-scroll-target="#not-published-here">Not published here</a></li>
   </ul>
@@ -177,7 +204,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">November 26, 2026</p>
+      <p class="date-modified">November 30, 2026</p>
     </div>
   </div>
     
@@ -227,6 +254,11 @@ ul.task-list li input[type="checkbox"] {
 <p>The first census result for the carotenoid pathway: 14 step HMMs, the score check that sets each cutoff, a search of 244,451,335 proteins, and what a lower cutoff would add. <strong>It reports search hits, not genes.</strong> Tree placement was run for one step only, and the 5 reference proteins of that step lie inside a clade that holds 98.6 % of the candidates (10,708 of 10,863), so the placement cannot yet tell candidates apart. Every output is stamped <code>PROVISIONAL</code>. The page lists the negative results and what was not done.</p>
 <p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/carotenoid"><code>analysis/pathway_census/reports/carotenoid/</code></a></p>
 </section>
+<section id="biosynthetic-gene-clusters-in-the-bfd-genomes-overview" class="level3">
+<h3 class="anchored" data-anchor-id="biosynthetic-gene-clusters-in-the-bfd-genomes-overview"><a href="bgc/index.html">Biosynthetic gene clusters in the BFD genomes: overview</a></h3>
+<p>The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic gene clusters, the workflow in order (detect, check the lite choice, snapshot, read the MIBiG hits, describe the regions, group them into families), where the key numbers come from, and the limits that apply to every page. <strong>A MIBiG match is similarity, not an intact cluster or a made compound.</strong></p>
+<p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md"><code>analysis/bgc_subset/BGC_OVERVIEW.md</code></a></p>
+</section>
 <section id="dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes" class="level3">
 <h3 class="anchored" data-anchor-id="dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes"><a href="pathway_melanin/index.html">DHN and L-DOPA melanin genes in 23,376 BFD fungal genomes</a></h3>
 <p>Search, tree placement and gain and loss for the DHN and L-DOPA melanin steps, with a per-species comparison of the two pathways. Several calls are close to search hits and <code>tyrosinase</code> carries most of the L-DOPA signal. Every output is stamped <code>PROVISIONAL</code>.</p>
@@ -237,13 +269,28 @@ ul.task-list li input[type="checkbox"] {
 <p>Search, tree placement and gain and loss for three mycosporine steps (<code>ddgs</code>, <code>omt</code>, <code>atp_grasp_ligase</code>). No step has a verified fungal reference. Every output is stamped <code>PROVISIONAL</code>.</p>
 <p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine"><code>analysis/pathway_census/reports/mycosporine/</code></a></p>
 </section>
+<section id="antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used" class="level3">
+<h3 class="anchored" data-anchor-id="antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used"><a href="antismash_lite/index.html">antiSMASH on the BFD genomes: a lite run and how it was used</a></h3>
+<p>How antiSMASH 8.0.4 was run in a reduced form on BFD genomes, and the tests behind that choice: dropping <code>--cb-general</code> saved 1.8x to 6.9x on 7 genomes with identical regions and MIBiG tables. The page counts the 24,345-genome v5 snapshot (840,295 regions, 39.0 % on a contig edge), proposes an evidence class for MIBiG hits (65 % of the regions at similarity 75 or higher rest on entries of fewer than 3 proteins), and records how the EBC collaboration used the tables. <strong>A <code>known</code> region means similarity to a MIBiG entry, not a made compound.</strong> The v5 run was done by other sessions; this page counts its tables and gives no run cost for it.</p>
+<p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REPORT.md"><code>analysis/bgc_subset/REPORT.md</code></a></p>
+</section>
+<section id="contig-edge-regions-and-the-unannotated-regions-in-the-v5-antismash-snapshot" class="level3">
+<h3 class="anchored" data-anchor-id="contig-edge-regions-and-the-unannotated-regions-in-the-v5-antismash-snapshot"><a href="antismash_regions/index.html">Contig-edge regions and the unannotated regions in the v5 antiSMASH snapshot</a></h3>
+<p>A descriptive companion to the antiSMASH page. 327,432 of 840,295 regions (39.0 %) lie on a contig edge, from 17 to 27 % in some classes to over 80 % in several early-diverging phyla; dropping them halves the Ascomycota median regions per genome. Of the 596,180 regions with no MIBiG hit, 84.1 % have a single core gene; the page breaks them down by taxon, product type, size and spread across species, and lists a subset of 63,566 that are off an edge and have two or more core genes. <strong>“Unannotated” does not mean novel</strong>, and the uniqueness measure is coarse (2,185 signatures).</p>
+<p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/REGION_SUMMARIES.md"><code>analysis/bgc_subset/REGION_SUMMARIES.md</code></a></p>
+</section>
+<section id="gene-cluster-families-of-the-67-panel-genomes" class="level3">
+<h3 class="anchored" data-anchor-id="gene-cluster-families-of-the-67-panel-genomes"><a href="antismash_gcf/index.html">Gene-cluster families of the 67 panel genomes</a></h3>
+<p>BiG-SCAPE 2.0.3 families of the 4,412 antiSMASH regions of 67 genomes of a metabolomics collaboration’s panel, at four distance cut-offs (0.25 to 0.40), and of 125 <em>A. niger</em> genomes. 75 to 81 % of the 67-genome families are singletons, 33 to 35 % in the single-species set. As a control that was not used for tuning, the pestalamide cluster regions of the five carrier genomes form one family of exactly five regions at every cut-off, and the non-carrier and a related cluster stay singletons. <strong>Legacy BiG-SCAPE classes, no MIBiG reference set, no per-class cut-offs.</strong></p>
+<p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/gcf_panel67/REPORT.md"><code>analysis/bgc_subset/gcf_panel67/REPORT.md</code></a></p>
+</section>
 </section>
 <section id="not-published-here" class="level2">
 <h2 class="anchored" data-anchor-id="not-published-here">Not published here</h2>
 <p>Work that is in the repository but has no page here:</p>
 <ul>
 <li><p><strong>The BFD gene-model and annotation findings</strong> — <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/enzymes_UPO/bfd_findings"><code>analysis/enzymes_UPO/bfd_findings/</code></a>. Summarized in §6 of the UPO report above. It has no page of its own because its main result — that the start/stop-codon completeness flags are wrong database-wide — was fixed upstream the same day it was found, so its tables describe a snapshot that is being rebuilt, and its most interesting observation (≈2,265 ascomycete proteins placing in a basidiomycete clade) is explicitly unresolved pending a test the report specifies but does not run.</p></li>
-<li><p><strong>The antiSMASH subset work</strong> — <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/bgc_subset"><code>analysis/bgc_subset/</code></a>. Scripts and <code>FINDINGS.md</code> for running antiSMASH 8.0.4 on BFD genomes and keeping only the tables a compound-to-cluster analysis needs (32 genomes, 13 species so far). It has no page because the run is a pilot, and the database form of a cluster is not decided.</p></li>
+<li><p><strong>The antiSMASH working notes and EBC message log</strong> — <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/FINDINGS.md"><code>analysis/bgc_subset/FINDINGS.md</code></a> holds the full test tables behind the page above. The collaboration messages live in the EBC-KT repository, not here.</p></li>
 </ul>
 
 

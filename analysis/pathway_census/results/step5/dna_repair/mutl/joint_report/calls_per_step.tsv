@@ -1,0 +1,5 @@
+step	proteins_with_hit	target	other_side	unassigned	assigned_proteins(assign_steps)	genomes_with_assigned	genomes_with_hit	not_extracted
+mlh1	22571	22485	76	0	22485	21885	21959	10
+mlh2	16600	8121	8467	0	8121	7941	12656	12
+mlh3	55482	12368	43064	1	12368	12011	22823	49
+pms2	23790	23685	89	0	23685	22462	22547	16

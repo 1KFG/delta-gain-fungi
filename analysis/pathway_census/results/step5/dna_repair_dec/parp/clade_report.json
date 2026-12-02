@@ -1,0 +1,45 @@
+{
+ "joint_id": "parp",
+ "n_leaves": 118,
+ "steps": [
+  "parp"
+ ],
+ "target_rule": "largest side with all references of the step and no decoy, outgroup, named member or reference of another step",
+ "rooting_leaves": [
+  "Q0E0Q3",
+  "Q9FK91",
+  "Q9Y6F1"
+ ],
+ "rooting_source": "decoys",
+ "n_references": 3,
+ "n_decoys": 3,
+ "n_named_members": 0,
+ "n_outgroups": 0,
+ "n_representatives_in_tree": 112,
+ "references": {
+  "parp": [
+   "G5EB68",
+   "P09874",
+   "Q7S7M3"
+  ]
+ },
+ "decoy_scope": "union",
+ "step_decoys": null,
+ "variant_include": {},
+ "per_step": {
+  "parp": {
+   "n_references": 3,
+   "refs_isolated": false,
+   "smallest_side_with_refs_size": 104,
+   "smallest_side_labelled_leaves": [
+    "G5EB68",
+    "P09874",
+    "Q0E0Q3",
+    "Q7S7M3",
+    "Q9FK91",
+    "Q9Y6F1"
+   ]
+  }
+ },
+ "target_pairs_sharing_a_leaf": 0
+}

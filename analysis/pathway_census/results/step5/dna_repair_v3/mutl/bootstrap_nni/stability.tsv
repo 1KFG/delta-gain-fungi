@@ -1,0 +1,10 @@
+step	measure	trees	of	fraction
+mlh1	default rule target exists	50	50	1.0000
+mlh1	target leaf set equals the best-tree target	31	50	0.6200
+mlh2	default rule target exists	50	50	1.0000
+mlh2	target leaf set equals the best-tree target	3	50	0.0600
+mlh3	default rule target exists	50	50	1.0000
+mlh3	target leaf set equals the best-tree target	13	50	0.2600
+pms2	default rule target exists	47	50	0.9400
+pms2	target leaf set equals the best-tree target	14	50	0.2800
+heptaketide_pks	smallest side with both heptaketide references does not hold wA	0	50	0.0000

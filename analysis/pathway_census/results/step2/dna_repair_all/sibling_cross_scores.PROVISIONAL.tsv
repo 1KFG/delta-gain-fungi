@@ -1,0 +1,305 @@
+group	hmm_step	hmm_min_score	ref_of_step	accession	also_own_ref_of_hmm_step	score_on_hmm	at_or_above_min
+reca_family	rad51	605.6	dmc1	O42634	no	369.0	no
+reca_family	rad51	605.6	dmc1	P25453	no	380.0	no
+reca_family	rad51	605.6	rad55	O14129	no	no hit E<=10	no
+reca_family	rad51	605.6	rad55	P38953	no	no hit E<=10	no
+reca_family	rad51	605.6	rad57	P25301	no	76.2	no
+reca_family	rad51	605.6	rad57	Q9UUL2	no	74.5	no
+reca_family	dmc1	455.0	rad51	P25454	no	370.6	no
+reca_family	dmc1	455.0	rad51	P36601	no	367.7	no
+reca_family	dmc1	455.0	rad51	P78579	no	363.9	no
+reca_family	dmc1	455.0	rad51	Q1K929	no	365.6	no
+reca_family	dmc1	455.0	rad51	Q99133	no	372.1	no
+reca_family	dmc1	455.0	rad55	O14129	no	no hit E<=10	no
+reca_family	dmc1	455.0	rad55	P38953	no	16.9	no
+reca_family	dmc1	455.0	rad57	P25301	no	76.3	no
+reca_family	dmc1	455.0	rad57	Q9UUL2	no	50.5	no
+reca_family	rad55	16.1	rad51	P25454	no	no hit E<=10	no
+reca_family	rad55	16.1	rad51	P36601	no	no hit E<=10	no
+reca_family	rad55	16.1	rad51	P78579	no	no hit E<=10	no
+reca_family	rad55	16.1	rad51	Q1K929	no	no hit E<=10	no
+reca_family	rad55	16.1	rad51	Q99133	no	no hit E<=10	no
+reca_family	rad55	16.1	dmc1	O42634	no	11.3	no
+reca_family	rad55	16.1	dmc1	P25453	no	no hit E<=10	no
+reca_family	rad55	16.1	rad57	P25301	no	no hit E<=10	no
+reca_family	rad55	16.1	rad57	Q9UUL2	no	10.9	no
+reca_family	rad57	128.3	rad51	P25454	no	85.9	no
+reca_family	rad57	128.3	rad51	P36601	no	82.1	no
+reca_family	rad57	128.3	rad51	P78579	no	86.7	no
+reca_family	rad57	128.3	rad51	Q1K929	no	84.9	no
+reca_family	rad57	128.3	rad51	Q99133	no	79.6	no
+reca_family	rad57	128.3	dmc1	O42634	no	75.0	no
+reca_family	rad57	128.3	dmc1	P25453	no	74.1	no
+reca_family	rad57	128.3	rad55	O14129	no	no hit E<=10	no
+reca_family	rad57	128.3	rad55	P38953	no	no hit E<=10	no
+muts	msh1	517.6	msh2	O13396	no	213.6	no
+muts	msh1	517.6	msh2	O74773	no	198.1	no
+muts	msh1	517.6	msh2	P25847	no	214.3	no
+muts	msh1	517.6	msh3	P0CO92	no	190.3	no
+muts	msh1	517.6	msh3	P25336	no	201.8	no
+muts	msh1	517.6	msh3	P26359	no	235.0	no
+muts	msh1	517.6	msh3	Q4P6I8	no	157.7	no
+muts	msh1	517.6	msh3	Q7SD11	no	152.3	no
+muts	msh1	517.6	msh6	O74502	no	189.7	no
+muts	msh1	517.6	msh6	Q03834	no	164.2	no
+muts	msh2	581.8	msh1	O13921	no	237.0	no
+muts	msh2	581.8	msh1	P25846	no	221.8	no
+muts	msh2	581.8	msh3	P0CO92	no	200.5	no
+muts	msh2	581.8	msh3	P25336	no	265.5	no
+muts	msh2	581.8	msh3	P26359	no	269.9	no
+muts	msh2	581.8	msh3	Q4P6I8	no	219.4	no
+muts	msh2	581.8	msh3	Q7SD11	no	258.6	no
+muts	msh2	581.8	msh6	O74502	no	244.7	no
+muts	msh2	581.8	msh6	Q03834	no	285.7	no
+muts	msh3	533.9	msh1	O13921	no	312.5	no
+muts	msh3	533.9	msh1	P25846	no	233.9	no
+muts	msh3	533.9	msh2	O13396	no	390.4	no
+muts	msh3	533.9	msh2	O74773	no	341.7	no
+muts	msh3	533.9	msh2	P25847	no	360.2	no
+muts	msh3	533.9	msh6	O74502	no	543.5	yes
+muts	msh3	533.9	msh6	Q03834	no	453.5	no
+muts	msh6	890.8	msh1	O13921	no	190.9	no
+muts	msh6	890.8	msh1	P25846	no	158.0	no
+muts	msh6	890.8	msh2	O13396	no	296.4	no
+muts	msh6	890.8	msh2	O74773	no	297.6	no
+muts	msh6	890.8	msh2	P25847	no	268.1	no
+muts	msh6	890.8	msh3	P0CO92	no	364.3	no
+muts	msh6	890.8	msh3	P25336	no	272.8	no
+muts	msh6	890.8	msh3	P26359	no	379.9	no
+muts	msh6	890.8	msh3	Q4P6I8	no	302.8	no
+muts	msh6	890.8	msh3	Q7SD11	no	299.9	no
+mutl	mlh1	337.9	pms2	P14242	no	142.0	no
+mutl	mlh1	337.9	pms2	P54280	no	181.4	no
+mutl	mlh1	337.9	mlh2	Q07980	no	85.7	no
+mutl	mlh1	337.9	mlh3	Q12083	no	102.9	no
+mutl	mlh1	337.9	mlh3	Q9UHC1	no	84.6	no
+mutl	pms2	205.5	mlh1	P38920	no	170.0	no
+mutl	pms2	205.5	mlh1	Q9P7W6	no	145.0	no
+mutl	pms2	205.5	mlh2	Q07980	no	89.9	no
+mutl	pms2	205.5	mlh3	Q12083	no	85.7	no
+mutl	pms2	205.5	mlh3	Q9UHC1	no	81.3	no
+mutl	mlh2	71.2	mlh1	P38920	no	71.2	yes
+mutl	mlh2	71.2	mlh1	Q9P7W6	no	54.4	no
+mutl	mlh2	71.2	pms2	P14242	no	68.5	no
+mutl	mlh2	71.2	pms2	P54280	no	66.3	no
+mutl	mlh2	71.2	mlh3	Q12083	no	31.4	no
+mutl	mlh2	71.2	mlh3	Q9UHC1	no	no hit E<=10	no
+mutl	mlh3	83.5	mlh1	P38920	no	108.0	yes
+mutl	mlh3	83.5	mlh1	Q9P7W6	no	104.6	yes
+mutl	mlh3	83.5	pms2	P14242	no	82.2	no
+mutl	mlh3	83.5	pms2	P54280	no	116.5	yes
+mutl	mlh3	83.5	mlh2	Q07980	no	47.6	no
+y_family_polymerases	rev1	226.7	polh	O42917	no	no hit E<=10	no
+y_family_polymerases	rev1	226.7	polh	Q04049	no	no hit E<=10	no
+y_family_polymerases	rev1	226.7	polk	O74944	no	89.9	no
+y_family_polymerases	rev1	226.7	polk	Q9UBT6	no	no hit E<=10	no
+y_family_polymerases	polh	105.2	rev1	O94623	no	no hit E<=10	no
+y_family_polymerases	polh	105.2	rev1	P12689	no	no hit E<=10	no
+y_family_polymerases	polh	105.2	polk	O74944	no	26.4	no
+y_family_polymerases	polh	105.2	polk	Q9UBT6	no	31.5	no
+y_family_polymerases	polk	157.4	rev1	O94623	no	69.5	no
+y_family_polymerases	polk	157.4	rev1	P12689	no	no hit E<=10	no
+y_family_polymerases	polk	157.4	polh	O42917	no	41.7	no
+y_family_polymerases	polk	157.4	polh	Q04049	no	19.4	no
+rev_set	rev1	226.7	rev3	P14284	no	no hit E<=10	no
+rev_set	rev1	226.7	rev3	Q1K906	no	no hit E<=10	no
+rev_set	rev1	226.7	rev3	Q9P6L6	no	no hit E<=10	no
+rev_set	rev1	226.7	rev7	P38927	no	no hit E<=10	no
+rev_set	rev1	226.7	rev7	Q0E7J8	no	no hit E<=10	no
+rev_set	rev3	958.3	rev1	O94623	no	no hit E<=10	no
+rev_set	rev3	958.3	rev1	P12689	no	no hit E<=10	no
+rev_set	rev3	958.3	rev7	P38927	no	no hit E<=10	no
+rev_set	rev3	958.3	rev7	Q0E7J8	no	no hit E<=10	no
+rev_set	rev7	22.5	rev1	O94623	no	no hit E<=10	no
+rev_set	rev7	22.5	rev1	P12689	no	no hit E<=10	no
+rev_set	rev7	22.5	rev3	P14284	no	no hit E<=10	no
+rev_set	rev7	22.5	rev3	Q1K906	no	no hit E<=10	no
+rev_set	rev7	22.5	rev3	Q9P6L6	no	no hit E<=10	no
+photolyase_cryptochrome	cpd_photolyase	390.4	photolyase_64	E9F0S1	no	110.8	no
+photolyase_cryptochrome	cpd_photolyase	390.4	photolyase_64	J4WK53	no	108.1	no
+photolyase_cryptochrome	cpd_photolyase	390.4	photolyase_64	O48652	no	144.8	no
+photolyase_cryptochrome	cpd_photolyase	390.4	cry_dash	Q4I1Q6	no	119.1	no
+photolyase_cryptochrome	cpd_photolyase	390.4	cry_dash	Q7SI68	no	115.0	no
+photolyase_cryptochrome	cpd_photolyase	390.4	cry_dash	Q84KJ5	no	137.4	no
+photolyase_cryptochrome	photolyase_64	276.3	cpd_photolyase	E9EYW7	no	123.0	no
+photolyase_cryptochrome	photolyase_64	276.3	cpd_photolyase	J4KQS2	no	128.9	no
+photolyase_cryptochrome	photolyase_64	276.3	cpd_photolyase	P05066	no	76.7	no
+photolyase_cryptochrome	photolyase_64	276.3	cpd_photolyase	P27526	no	109.4	no
+photolyase_cryptochrome	photolyase_64	276.3	cry_dash	Q4I1Q6	no	79.4	no
+photolyase_cryptochrome	photolyase_64	276.3	cry_dash	Q7SI68	no	116.7	no
+photolyase_cryptochrome	photolyase_64	276.3	cry_dash	Q84KJ5	no	101.0	no
+photolyase_cryptochrome	cry_dash	123.7	cpd_photolyase	E9EYW7	no	128.2	yes
+photolyase_cryptochrome	cry_dash	123.7	cpd_photolyase	J4KQS2	no	137.7	yes
+photolyase_cryptochrome	cry_dash	123.7	cpd_photolyase	P05066	no	109.0	no
+photolyase_cryptochrome	cry_dash	123.7	cpd_photolyase	P27526	no	128.7	yes
+photolyase_cryptochrome	cry_dash	123.7	photolyase_64	E9F0S1	no	121.1	no
+photolyase_cryptochrome	cry_dash	123.7	photolyase_64	J4WK53	no	115.9	no
+photolyase_cryptochrome	cry_dash	123.7	photolyase_64	O48652	no	77.6	no
+snf2	rad16_ggr	935.9	csb	P40352	no	70.9	no
+snf2	rad16_ggr	935.9	csb	Q9UR24	no	69.9	no
+snf2	rad16_ggr	935.9	rad54	P32863	no	84.2	no
+snf2	rad16_ggr	935.9	rad54	P41410	no	85.2	no
+snf2	rad16_ggr	935.9	rad54	Q7RVS3	no	79.8	no
+snf2	rad16_ggr	935.9	rdh54	P38086	no	95.8	no
+snf2	rad16_ggr	935.9	rdh54	Q09772	no	71.1	no
+snf2	rad16_ggr	935.9	rad5	P0CQ66	no	175.5	no
+snf2	rad16_ggr	935.9	rad5	P32849	no	157.9	no
+snf2	rad16_ggr	935.9	rad5	P36607	no	155.4	no
+snf2	rad16_ggr	935.9	rad5	Q7S1P9	no	168.8	no
+snf2	csb	868.6	rad16_ggr	P31244	no	72.2	no
+snf2	csb	868.6	rad16_ggr	P79051	no	74.8	no
+snf2	csb	868.6	rad54	P32863	no	267.8	no
+snf2	csb	868.6	rad54	P41410	no	287.4	no
+snf2	csb	868.6	rad54	Q7RVS3	no	292.7	no
+snf2	csb	868.6	rdh54	P38086	no	251.7	no
+snf2	csb	868.6	rdh54	Q09772	no	220.3	no
+snf2	csb	868.6	rad5	P0CQ66	no	79.2	no
+snf2	csb	868.6	rad5	P32849	no	83.7	no
+snf2	csb	868.6	rad5	P36607	no	79.6	no
+snf2	csb	868.6	rad5	Q7S1P9	no	80.9	no
+snf2	rad54	929.3	rad16_ggr	P31244	no	75.7	no
+snf2	rad54	929.3	rad16_ggr	P79051	no	87.1	no
+snf2	rad54	929.3	csb	P40352	no	281.7	no
+snf2	rad54	929.3	csb	Q9UR24	no	316.8	no
+snf2	rad54	929.3	rdh54	P38086	no	489.8	no
+snf2	rad54	929.3	rdh54	Q09772	no	419.2	no
+snf2	rad54	929.3	rad5	P0CQ66	no	111.2	no
+snf2	rad54	929.3	rad5	P32849	no	73.0	no
+snf2	rad54	929.3	rad5	P36607	no	88.5	no
+snf2	rad54	929.3	rad5	Q7S1P9	no	86.5	no
+snf2	rdh54	366.5	rad16_ggr	P31244	no	91.7	no
+snf2	rdh54	366.5	rad16_ggr	P79051	no	94.9	no
+snf2	rdh54	366.5	csb	P40352	no	266.3	no
+snf2	rdh54	366.5	csb	Q9UR24	no	263.7	no
+snf2	rdh54	366.5	rad54	P32863	no	482.6	yes
+snf2	rdh54	366.5	rad54	P41410	no	496.9	yes
+snf2	rdh54	366.5	rad54	Q7RVS3	no	484.6	yes
+snf2	rdh54	366.5	rad5	P0CQ66	no	108.6	no
+snf2	rdh54	366.5	rad5	P32849	no	86.4	no
+snf2	rdh54	366.5	rad5	P36607	no	103.9	no
+snf2	rdh54	366.5	rad5	Q7S1P9	no	101.8	no
+snf2	rad5	668.2	rad16_ggr	P31244	no	220.6	no
+snf2	rad5	668.2	rad16_ggr	P79051	no	226.6	no
+snf2	rad5	668.2	csb	P40352	no	103.9	no
+snf2	rad5	668.2	csb	Q9UR24	no	110.4	no
+snf2	rad5	668.2	rad54	P32863	no	124.1	no
+snf2	rad5	668.2	rad54	P41410	no	124.3	no
+snf2	rad5	668.2	rad54	Q7RVS3	no	121.2	no
+snf2	rad5	668.2	rdh54	P38086	no	122.1	no
+snf2	rad5	668.2	rdh54	Q09772	no	99.6	no
+pikk_kinases	atr	887.7	atm	O74630	no	264.4	no
+pikk_kinases	atr	887.7	atm	P0CP60	no	302.3	no
+pikk_kinases	atr	887.7	atm	P38110	no	247.7	no
+pikk_kinases	atr	887.7	atm	Q5BHE2	no	298.0	no
+pikk_kinases	atr	887.7	atm	Q7RZT9	no	291.9	no
+pikk_kinases	atm	627.9	atr	A7UVV8	no	294.4	no
+pikk_kinases	atm	627.9	atr	P38111	no	278.0	no
+pikk_kinases	atm	627.9	atr	Q02099	no	298.8	no
+pikk_kinases	atm	627.9	atr	Q9UVP2	no	282.8	no
+checkpoint_kinases	chek2	220.5	dun1	P39009	no	333.5	yes
+checkpoint_kinases	chek2	220.5	chek1	P0C198	no	140.2	no
+checkpoint_kinases	chek2	220.5	chek1	P34208	no	173.9	no
+checkpoint_kinases	chek2	220.5	chek1	P38147	no	155.3	no
+checkpoint_kinases	dun1	155.1	chek2	P22216	no	133.4	no
+checkpoint_kinases	dun1	155.1	chek2	Q09170	no	128.6	no
+checkpoint_kinases	dun1	155.1	chek2	Q7SEK0	no	268.4	yes
+checkpoint_kinases	dun1	155.1	chek1	P0C198	no	73.1	no
+checkpoint_kinases	dun1	155.1	chek1	P34208	no	77.1	no
+checkpoint_kinases	dun1	155.1	chek1	P38147	no	84.6	no
+checkpoint_kinases	chek1	251.9	chek2	P22216	no	159.1	no
+checkpoint_kinases	chek1	251.9	chek2	Q09170	no	177.4	no
+checkpoint_kinases	chek1	251.9	chek2	Q7SEK0	no	185.3	no
+checkpoint_kinases	chek1	251.9	dun1	P39009	no	153.2	no
+hhh_gpd_glycosylases	ogg1	173.3	nthl1	C8VC05	no	16.7	no
+hhh_gpd_glycosylases	ogg1	173.3	nthl1	P31378	no	10.1	no
+hhh_gpd_glycosylases	ogg1	173.3	nthl1	Q08214	no	no hit E<=10	no
+hhh_gpd_glycosylases	ogg1	173.3	nthl1	Q09907	no	17.5	no
+hhh_gpd_glycosylases	ogg1	173.3	mutyh	Q10159	no	no hit E<=10	no
+hhh_gpd_glycosylases	ogg1	173.3	mutyh	Q9UIF7	no	no hit E<=10	no
+hhh_gpd_glycosylases	ogg1	173.3	alka	O94468	no	no hit E<=10	no
+hhh_gpd_glycosylases	ogg1	173.3	alka	P22134	no	no hit E<=10	no
+hhh_gpd_glycosylases	ogg1	173.3	alka	Q92383	no	no hit E<=10	no
+hhh_gpd_glycosylases	nthl1	202.4	ogg1	O15527	no	15.2	no
+hhh_gpd_glycosylases	nthl1	202.4	ogg1	P53397	no	16.5	no
+hhh_gpd_glycosylases	nthl1	202.4	mutyh	Q10159	no	41.3	no
+hhh_gpd_glycosylases	nthl1	202.4	mutyh	Q9UIF7	no	24.3	no
+hhh_gpd_glycosylases	nthl1	202.4	alka	O94468	no	no hit E<=10	no
+hhh_gpd_glycosylases	nthl1	202.4	alka	P22134	no	no hit E<=10	no
+hhh_gpd_glycosylases	nthl1	202.4	alka	Q92383	no	no hit E<=10	no
+hhh_gpd_glycosylases	mutyh	251.2	ogg1	O15527	no	no hit E<=10	no
+hhh_gpd_glycosylases	mutyh	251.2	ogg1	P53397	no	no hit E<=10	no
+hhh_gpd_glycosylases	mutyh	251.2	nthl1	C8VC05	no	30.8	no
+hhh_gpd_glycosylases	mutyh	251.2	nthl1	P31378	no	21.9	no
+hhh_gpd_glycosylases	mutyh	251.2	nthl1	Q08214	no	26.1	no
+hhh_gpd_glycosylases	mutyh	251.2	nthl1	Q09907	no	39.6	no
+hhh_gpd_glycosylases	mutyh	251.2	alka	O94468	no	no hit E<=10	no
+hhh_gpd_glycosylases	mutyh	251.2	alka	P22134	no	no hit E<=10	no
+hhh_gpd_glycosylases	mutyh	251.2	alka	Q92383	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	ogg1	O15527	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	ogg1	P53397	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	nthl1	C8VC05	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	nthl1	P31378	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	nthl1	Q08214	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	nthl1	Q09907	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	mutyh	Q10159	no	no hit E<=10	no
+hhh_gpd_glycosylases	alka	47.4	mutyh	Q9UIF7	no	no hit E<=10	no
+udg_superfamily	ung	277.7	tdg	O59825	no	no hit E<=10	no
+udg_superfamily	ung	277.7	tdg	Q13569	no	no hit E<=10	no
+udg_superfamily	tdg	92.4	ung	O74834	no	no hit E<=10	no
+udg_superfamily	tdg	92.4	ung	P12887	no	no hit E<=10	no
+rad2_xpg_nucleases	fen1	488.7	xpg	P07276	no	99.8	no
+rad2_xpg_nucleases	fen1	488.7	xpg	P28706	no	83.5	no
+rad2_xpg_nucleases	fen1	488.7	exo1	P39875	no	83.5	no
+rad2_xpg_nucleases	fen1	488.7	exo1	P53695	no	83.0	no
+rad2_xpg_nucleases	xpg	248.8	fen1	A7UW97	no	73.8	no
+rad2_xpg_nucleases	xpg	248.8	fen1	P0CS60	no	66.6	no
+rad2_xpg_nucleases	xpg	248.8	fen1	P26793	no	65.8	no
+rad2_xpg_nucleases	xpg	248.8	fen1	P39750	no	59.7	no
+rad2_xpg_nucleases	xpg	248.8	fen1	Q4P1V1	no	70.0	no
+rad2_xpg_nucleases	xpg	248.8	exo1	P39875	no	54.4	no
+rad2_xpg_nucleases	xpg	248.8	exo1	P53695	no	49.5	no
+rad2_xpg_nucleases	exo1	264.9	fen1	A7UW97	no	88.6	no
+rad2_xpg_nucleases	exo1	264.9	fen1	P0CS60	no	68.5	no
+rad2_xpg_nucleases	exo1	264.9	fen1	P26793	no	75.0	no
+rad2_xpg_nucleases	exo1	264.9	fen1	P39750	no	67.2	no
+rad2_xpg_nucleases	exo1	264.9	fen1	Q4P1V1	no	92.1	no
+rad2_xpg_nucleases	exo1	264.9	xpg	P07276	no	56.5	no
+rad2_xpg_nucleases	exo1	264.9	xpg	P28706	no	51.5	no
+atp_ligases	lig1	727.0	lig4	A8N936	no	137.6	no
+atp_ligases	lig1	727.0	lig4	O74833	no	132.5	no
+atp_ligases	lig1	727.0	lig4	P0CN08	no	115.3	no
+atp_ligases	lig1	727.0	lig4	Q08387	no	106.9	no
+atp_ligases	lig1	727.0	lig4	Q7SB49	no	133.1	no
+atp_ligases	lig4	482.7	lig1	P04819	no	195.8	no
+atp_ligases	lig4	482.7	lig1	P12000	no	204.4	no
+ercc4_nucleases	xpf	396.5	mus81	P87231	no	no hit E<=10	no
+ercc4_nucleases	xpf	396.5	mus81	Q04149	no	no hit E<=10	no
+ercc4_nucleases	xpf	396.5	mus81	Q5B8L2	no	no hit E<=10	no
+ercc4_nucleases	xpf	396.5	mus81	Q7SD49	no	no hit E<=10	no
+ercc4_nucleases	mus81	299.9	xpf	P06777	no	no hit E<=10	no
+ercc4_nucleases	mus81	299.9	xpf	P36617	no	no hit E<=10	no
+ercc4_nucleases	mus81	299.9	xpf	Q7RW07	no	10.4	no
+rad52_family	rad52	242.4	rad59	Q12223	no	47.1	no
+rad52_family	rad59	31.3	rad52	P06778	no	27.4	no
+rad52_family	rad59	31.3	rad52	P36592	no	30.6	no
+rad52_family	rad59	31.3	rad52	Q8NK72	no	34.4	yes
+rad52_family	rad59	31.3	rad52	Q96UP6	no	32.6	yes
+rad52_family	rad59	31.3	rad52	Q9HGI2	no	40.2	yes
+uvrd_helicases	srs2	223.7	fbh1	Q9USU3	no	20.2	no
+uvrd_helicases	fbh1	20.5	srs2	P12954	no	13.4	no
+uvrd_helicases	fbh1	20.5	srs2	Q10213	no	20.5	yes
+ku	ku70	165.5	ku80	Q04437	no	43.4	no
+ku	ku70	165.5	ku80	Q5B4H8	no	33.4	no
+ku	ku70	165.5	ku80	Q7RX73	no	39.3	no
+ku	ku70	165.5	ku80	Q9HGM8	no	43.5	no
+ku	ku80	100.2	ku70	O94395	no	39.0	no
+ku	ku80	100.2	ku70	P0CO50	no	no hit E<=10	no
+ku	ku80	100.2	ku70	P32807	no	no hit E<=10	no
+ku	ku80	100.2	ku70	Q5AVC7	no	44.8	no
+ku	ku80	100.2	ku70	Q7SA95	no	53.1	no
+alkyltransferase_fold	mgmt	78.1	atl	P0AFP2	no	50.2	no
+alkyltransferase_fold	mgmt	78.1	atl	Q9UTN9	no	47.2	no
+alkyltransferase_fold	atl	63.9	mgmt	P0AFH0	no	48.3	no
+alkyltransferase_fold	atl	63.9	mgmt	P16455	no	40.9	no
+alkyltransferase_fold	atl	63.9	mgmt	P26188	no	44.1	no
+alkyltransferase_fold	atl	63.9	mgmt	Q5A0Y8	no	21.2	no

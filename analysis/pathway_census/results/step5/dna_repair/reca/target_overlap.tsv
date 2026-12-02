@@ -1,0 +1,7 @@
+step_a	step_b	size_a	size_b	shared_leaves
+dmc1	rad51	4	6	0
+dmc1	rad55	4	229	0
+dmc1	rad57	4	170	0
+rad51	rad55	6	229	0
+rad51	rad57	6	170	0
+rad55	rad57	229	170	0

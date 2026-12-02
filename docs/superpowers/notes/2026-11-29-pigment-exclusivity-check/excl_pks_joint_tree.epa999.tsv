@@ -1,0 +1,4 @@
+set	step	proteins_in_target	in_target_of_other_step	exclusive	exclusive_share	top_overlaps
+melanin_dhn	thn_synthase	3163	0	3163	1.000	
+melanin_dhn	hexaketide_pks	609	0	609	1.000	
+melanin_dhn	heptaketide_pks	2123	0	2123	1.000	

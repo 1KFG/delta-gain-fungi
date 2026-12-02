@@ -1,0 +1,248 @@
+id: photolyase
+verified: false
+routes: []
+steps:
+- id: cpd_photolyase
+  name: 'CPD photolyase, class I (Phr1 of Saccharomyces cerevisiae, Phr of Neurospora
+    crassa) [S. cerevisiae: PHR1]'
+  ec: 4.1.99.3
+  refs:
+  - accession: P05066
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PHR1
+    pmid: '2911265'
+    verified: false
+    uniprot_checked: true
+  - accession: P27526
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: phr
+    pmid: '1833725'
+    verified: false
+    uniprot_checked: false
+  - accession: J4KQS2
+    species: Beauveria bassiana (strain ARSEF 2860)
+    gene_name: PHR1
+    pmid: '22761991'
+    verified: false
+    uniprot_checked: false
+  - accession: E9EYW7
+    species: Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)
+    gene_name: PHR1
+    pmid: '21253567'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: E9F0S1
+    species: Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)
+    gene_name: PHR2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: J4WK53
+    species: Beauveria bassiana (strain ARSEF 2860)
+    gene_name: PHR2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SI68
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: cry
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q43125
+    species: Arabidopsis thaliana
+    gene_name: CRY1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q84KJ5
+    species: Arabidopsis thaliana
+    gene_name: CRYD
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00875
+  - PF03441
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Repairs cyclobutane pyrimidine dimers with light. KEY STEP for the UV-protection
+    comparison with pigments. UniProt function text of P05066 (PHR1, Saccharomyces
+    cerevisiae), quoted: "Involved in repair of UV radiation-induced DNA damage. Catalyzes
+    the light-dependent monomerization (300-600 nm) of cyclobutyl pyrimidine dimers
+    (in cis-syn configuration), which are formed between adjacent bases on the same
+    DNA strand upon exposure to ..." EVIDENCE (GO evidence codes of the UniProt entries,
+    retrieved 2026-11-26; no paper was read; levels A-D are defined in the file header):
+    P05066 PHR1 (Saccharomyces cerevisiae) level A; P27526 phr (Neurospora crassa)
+    level C; J4KQS2 PHR1 (Beauveria bassiana) level C; E9EYW7 PHR1 (Metarhizium robertsii)
+    level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00875, PF03441; per reference: P05066 PF00875,PF03441 (565 aa); P27526 PF00875,PF03441
+    (615 aa); J4KQS2 PF00875,PF03441 (587 aa); E9EYW7 PF00875,PF03441 (587 aa). CUT
+    (PROPOSED): N-terminal photolyase domain (PF00875) and C-terminal FAD-binding
+    domain (PF03441); both are shared by every member of the family, so the cut does
+    not separate the steps. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: One family (photolyase/cryptochrome) holds this step, photolyase_64
+    and cry_dash: all three need one joint tree. Gene-name trap: PHR1 of Candida albicans
+    is a pH-responsive glycosidase (MEASURED, discover.py). CLASS: repair. PROTECTANT
+    LINK (PROPOSED): uv. Gene names: PHR1 (Saccharomyces cerevisiae); phr (Neurospora
+    crassa); PHR1 (Beauveria bassiana); PHR1 (Metarhizium robertsii). A gene name
+    is valid only with its organism.'
+- id: photolyase_64
+  name: (6-4) photolyase (Phr2 of Metarhizium robertsii and Beauveria bassiana)
+  ec: 4.1.99.13
+  refs:
+  - accession: E9F0S1
+    species: Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)
+    gene_name: PHR2
+    pmid: '21253567'
+    verified: false
+    uniprot_checked: false
+  - accession: J4WK53
+    species: Beauveria bassiana (strain ARSEF 2860)
+    gene_name: PHR2
+    pmid: '22761991'
+    verified: false
+    uniprot_checked: false
+  - accession: O48652
+    species: Arabidopsis thaliana
+    gene_name: UVR3
+    pmid: '9421527'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P05066
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PHR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P27526
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: phr
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q7SI68
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: cry
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q43125
+    species: Arabidopsis thaliana
+    gene_name: CRY1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00875
+  - PF03441
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Repairs (6-4) photoproducts with light. Absent from Saccharomyces cerevisiae
+    and Schizosaccharomyces pombe reviewed entries (MEASURED, discover.py: 0 entries).
+    KEY STEP for the pigment comparison. UniProt function text of E9F0S1 (PHR2, Metarhizium
+    robertsii), quoted: "Photolyase that enables photorepair of fungal DNA lesions
+    in the forms of UV-induced (6-4)-pyrimidine-pyrimidone (6-4PP) photoproducts (PubMed:33438355,
+    PubMed:36441642). PHR1 and PHR2 are highly efficient in reactivation of UVB-inactivated
+    conidia ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): E9F0S1 PHR2 (Metarhizium
+    robertsii) level C; J4WK53 PHR2 (Beauveria bassiana) level C; O48652 UVR3 (Arabidopsis
+    thaliana, non-fungal) level A. DOMAINS (Pfam ids of the UniProt entries): common
+    to all references: PF00875, PF03441; per reference: E9F0S1 PF00875,PF03441 (614
+    aa); J4WK53 PF00875,PF03441 (623 aa); O48652 PF00875,PF03441 (556 aa). CUT (PROPOSED):
+    as cpd_photolyase. No reference is cut in this pass. PLACEMENT (PROPOSED): tree
+    placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: Both fungal references are Hypocreales (one order). Fungal (6-4)
+    photolyase and cryptochrome-like regulators may be one clade (not checked). CLASS:
+    repair. PROTECTANT LINK (PROPOSED): uv. Gene names: PHR2 (Metarhizium robertsii);
+    PHR2 (Beauveria bassiana); UVR3 (Arabidopsis thaliana). A gene name is valid only
+    with its organism.'
+- id: cry_dash
+  name: cryptochrome DASH (Cry of Neurospora crassa)
+  ec: null
+  refs:
+  - accession: Q7SI68
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: cry
+    pmid: '12655011'
+    verified: false
+    uniprot_checked: false
+  - accession: Q4I1Q6
+    species: Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL
+      31084 / PH-1)
+    gene_name: FGSG_08852
+    pmid: '17823352'
+    verified: false
+    uniprot_checked: false
+  - accession: Q84KJ5
+    species: Arabidopsis thaliana
+    gene_name: CRYD
+    pmid: '19074258'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P05066
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: PHR1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P27526
+    species: Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM
+      1257 / FGSC 987)
+    gene_name: phr
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: E9F0S1
+    species: Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075)
+    gene_name: PHR2
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q43125
+    species: Arabidopsis thaliana
+    gene_name: CRY1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00875
+  - PF03441
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): DETECTION CLASS and BOUNDARY: the owner listed cryptochrome/CRY-DASH as
+    a UV-sensing photoreceptor. It is kept in this file because it is one protein
+    family with the photolyases and can only be called in their joint tree. Whether
+    a fungal CRY-DASH is a photoreceptor, a single-strand DNA photolyase, or both
+    is not decided here. UniProt function text of Q7SI68 (cry, Neurospora crassa),
+    quoted: "May have a photoreceptor function" EVIDENCE (GO evidence codes of the
+    UniProt entries, retrieved 2026-11-26; no paper was read; levels A-D are defined
+    in the file header): Q7SI68 cry (Neurospora crassa) level C; Q4I1Q6 FGSG_08852
+    (Gibberella zeae) level C; Q84KJ5 CRYD (Arabidopsis thaliana, non-fungal) level
+    B. DOMAINS (Pfam ids of the UniProt entries): common to all references: PF00875,
+    PF03441; per reference: Q7SI68 PF00875,PF03441 (745 aa); Q4I1Q6 PF00875,PF03441
+    (697 aa); Q84KJ5 PF00875,PF03441 (569 aa). CUT (PROPOSED): as cpd_photolyase.
+    No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the
+    decoys is needed for a step call (paralog-rich or promiscuous family). RISK: Both
+    fungal entries are named ''Putative cryptochrome DASH'' in UniProt. Their function
+    is not shown in the records. CLASS: signalling. PROTECTANT LINK (PROPOSED): uv.
+    Gene names: cry (Neurospora crassa); FGSG_08852 (Gibberella zeae); CRYD (Arabidopsis
+    thaliana). A gene name is valid only with its organism.'

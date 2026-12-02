@@ -1,0 +1,5 @@
+step	model_lower_AIC	gains.Blastocladiomycota	losses.Blastocladiomycota	uncertain.Blastocladiomycota	gains.Chytridiomycota	losses.Chytridiomycota	uncertain.Chytridiomycota
+sod_cuzn	ARD	0	110	9	0	110	9
+sod_cu_only	ARD	8	52	53	10	51	48
+nox_a	ARD	1	69	12	1	69	12
+nox_b	ARD	3	58	21	3	58	21

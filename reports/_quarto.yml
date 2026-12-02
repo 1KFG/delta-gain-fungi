@@ -34,6 +34,16 @@ website:
         text: "Pathways and corpus"
       - href: pathway_carotenoid/index.qmd
         text: "Carotenoid genes"
+      - text: "Biosynthetic gene clusters"
+        menu:
+          - href: bgc/index.qmd
+            text: "Overview"
+          - href: antismash_lite/index.qmd
+            text: "antiSMASH on BFD genomes"
+          - href: antismash_regions/index.qmd
+            text: "Contig edge and unannotated regions"
+          - href: antismash_gcf/index.qmd
+            text: "Gene-cluster families"
       - href: pathway_melanin/index.qmd
         text: "Melanin genes"
       - href: pathway_mycosporine/index.qmd

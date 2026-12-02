@@ -1,0 +1,18 @@
+step	min_score	basis	n_refs	rule_min_score
+atm	627.9	lowest leave-one-out score	5	627.9
+atr	887.7	lowest leave-one-out score	4	887.7
+atrip	17.0	lowest leave-one-out score	3	17.0
+chek1	251.9	lowest leave-one-out score	3	251.9
+chek2	220.5	lowest leave-one-out score	3	220.5
+ddb1	206.0	lowest leave-one-out score	2	206.0
+dun1	1238.7	highest decoy score (single reference, floor)	1	1238.7
+parp	368.5	lowest leave-one-out score	3	368.5
+rad1	18.3	lowest leave-one-out score	3	18.3
+rad17	49.8	lowest leave-one-out score	2	49.8
+rad9	9.7	lowest leave-one-out score	2	9.7
+rfx	140.2	lowest leave-one-out score	3	140.2
+rpa1	428.9	lowest leave-one-out score	2	428.9
+timeless	123.1	lowest leave-one-out score	2	123.1
+tipin	37.0	lowest leave-one-out score	2	37.0
+topbp1	31.3	lowest leave-one-out score	2	31.3
+tp53bp1	24.2	lowest leave-one-out score	2	24.2

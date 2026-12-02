@@ -1,0 +1,21 @@
+{
+ "clusters_by_step": {
+  "cry_dash": 251,
+  "cpd_photolyase": 99,
+  "photolyase_64": 49
+ },
+ "allocation": {
+  "photolyase_64": 49,
+  "cpd_photolyase": 99,
+  "cry_dash": 152
+ },
+ "max_reps": 300,
+ "selected_cpd_photolyase": 99,
+ "selected_cry_dash": 152,
+ "selected_photolyase_64": 49,
+ "representatives_total": 399,
+ "representatives_selected": 300,
+ "clusters": 399,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

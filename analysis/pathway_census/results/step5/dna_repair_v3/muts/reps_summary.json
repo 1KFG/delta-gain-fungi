@@ -1,0 +1,24 @@
+{
+ "clusters_by_step": {
+  "msh3": 265,
+  "msh1": 112,
+  "msh2": 92,
+  "msh6": 35
+ },
+ "allocation": {
+  "msh6": 35,
+  "msh2": 92,
+  "msh1": 112,
+  "msh3": 161
+ },
+ "max_reps": 400,
+ "selected_msh1": 112,
+ "selected_msh2": 92,
+ "selected_msh3": 161,
+ "selected_msh6": 35,
+ "representatives_total": 504,
+ "representatives_selected": 400,
+ "clusters": 504,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

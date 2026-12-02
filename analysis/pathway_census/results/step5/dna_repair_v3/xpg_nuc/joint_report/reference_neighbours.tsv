@@ -1,0 +1,91 @@
+reference	step	rank	neighbour	neighbour_role	distance	genus	class	n_candidates_in_cluster
+A7UW97	fen1	1	FC4465BE_002913-T1	representative	0.1646	Fusarium	Sordariomycetes	10701
+A7UW97	fen1	2	F6365D46_005114-T1	representative	0.7492	Saitoella	Saitoellomycetes	9453
+A7UW97	fen1	3	F0B743CA_010231-T1	representative	0.9400	Leccinum	Agaricomycetes	2024
+A7UW97	fen1	4	P0CS60	reference	0.9434			
+A7UW97	fen1	5	P39750	reference	0.9950			
+A7UW97	fen1	6	F5659BD7_000620-T1	representative	1.0408	Hohenbuehelia	Agaricomycetes	760
+A7UW97	fen1	7	Q4P1V1	reference	1.1472			
+A7UW97	fen1	8	P26793	reference	1.1474			
+A7UW97	fen1	9	F593D5EA_001838-T1	representative	3.4008	Geotrichum	Dipodascomycetes	1
+A7UW97	fen1	10	F39431C9_003077-T1	representative	3.4010	Alloascoidea	Alloascoideomycetes	2
+P07276	xpg	1	F6CBD640_004993-T1	representative	0.0000	Saccharomyces	Saccharomycetes	1
+P07276	xpg	2	FA849D97_004677-T1	representative	0.0020	Saccharomyces	Saccharomycetes	54
+P07276	xpg	3	FC9A08DA_003462-T1	representative	0.0070	Saccharomyces	Saccharomycetes	1
+P07276	xpg	4	F5CF5BE9_002454-T1	representative	0.0112	Saccharomyces	Saccharomycetes	4
+P07276	xpg	5	F6144F2A_002158-T1	representative	0.0219	Saccharomyces	Saccharomycetes	17
+P07276	xpg	6	FCDCE9C2_003638-T1	representative	0.0222	Saccharomyces	Saccharomycetes	1
+P07276	xpg	7	FD8ACC52_010797-T1	representative	0.1683	Saccharomyces	Saccharomycetes	58
+P07276	xpg	8	F591856B_001915-T1	representative	0.5878	Jamesozyma	Saccharomycetes	20
+P07276	xpg	9	F07E4D21_004182-T1	representative	0.5948	Kazachstania	Saccharomycetes	1
+P07276	xpg	10	FD864D54_002968-T1	representative	0.6089	Kazachstania	Saccharomycetes	21
+P0CS60	fen1	1	F0B743CA_010231-T1	representative	0.5899	Leccinum	Agaricomycetes	2024
+P0CS60	fen1	2	Q4P1V1	reference	0.6592			
+P0CS60	fen1	3	F5659BD7_000620-T1	representative	0.6907	Hohenbuehelia	Agaricomycetes	760
+P0CS60	fen1	4	F6365D46_005114-T1	representative	0.8414	Saitoella	Saitoellomycetes	9453
+P0CS60	fen1	5	FC4465BE_002913-T1	representative	0.9125	Fusarium	Sordariomycetes	10701
+P0CS60	fen1	6	A7UW97	reference	0.9434			
+P0CS60	fen1	7	P39750	reference	1.0871			
+P0CS60	fen1	8	P26793	reference	1.2395			
+P0CS60	fen1	9	F593D5EA_001838-T1	representative	3.7213	Geotrichum	Dipodascomycetes	1
+P0CS60	fen1	10	F39431C9_003077-T1	representative	3.7215	Alloascoidea	Alloascoideomycetes	2
+P26793	fen1	1	F6365D46_005114-T1	representative	0.9674	Saitoella	Saitoellomycetes	9453
+P26793	fen1	2	FC4465BE_002913-T1	representative	1.1165	Fusarium	Sordariomycetes	10701
+P26793	fen1	3	A7UW97	reference	1.1474			
+P26793	fen1	4	P39750	reference	1.2132			
+P26793	fen1	5	F0B743CA_010231-T1	representative	1.2362	Leccinum	Agaricomycetes	2024
+P26793	fen1	6	P0CS60	reference	1.2395			
+P26793	fen1	7	F5659BD7_000620-T1	representative	1.3370	Hohenbuehelia	Agaricomycetes	760
+P26793	fen1	8	Q4P1V1	reference	1.4433			
+P26793	fen1	9	F593D5EA_001838-T1	representative	3.9253	Geotrichum	Dipodascomycetes	1
+P26793	fen1	10	F39431C9_003077-T1	representative	3.9255	Alloascoidea	Alloascoideomycetes	2
+P28706	xpg	1	FF137481_015795-T1	representative	1.2368	Aureobasidium	Dothideomycetes	9
+P28706	xpg	2	F3AE8958_002724-T1	representative	1.3260	Botryozyma	Trigonopsidomycetes	3
+P28706	xpg	3	F9A3C086_007056-T1	representative	1.3305	Neopestalotiopsis	Sordariomycetes	59
+P28706	xpg	4	F033BF16_000855-T1	representative	1.3590	Botryozyma	Trigonopsidomycetes	1
+P28706	xpg	5	F53B407F_000354-T1	representative	1.3732	Nannizziopsis	Eurotiomycetes	2
+P28706	xpg	6	F49BD91F_004116-T1	representative	1.3956	Taphrina	Taphrinomycetes	2
+P28706	xpg	7	FED36313_001693-T1	representative	1.4660	Huntiella	Sordariomycetes	9265
+P28706	xpg	8	FD4C90E2_000279-T1	representative	1.4916	Spencermartinsiella	Dipodascomycetes	160
+P28706	xpg	9	F06605DD_000238-T1	representative	1.5536	Trigonopsis	Trigonopsidomycetes	2
+P28706	xpg	10	F67B6853_008239-T1	representative	1.5959	Magnusiomyces	Dipodascomycetes	1
+P39750	fen1	1	F6365D46_005114-T1	representative	0.6750	Saitoella	Saitoellomycetes	9453
+P39750	fen1	2	FC4465BE_002913-T1	representative	0.9641	Fusarium	Sordariomycetes	10701
+P39750	fen1	3	A7UW97	reference	0.9950			
+P39750	fen1	4	F0B743CA_010231-T1	representative	1.0838	Leccinum	Agaricomycetes	2024
+P39750	fen1	5	P0CS60	reference	1.0871			
+P39750	fen1	6	F5659BD7_000620-T1	representative	1.1846	Hohenbuehelia	Agaricomycetes	760
+P39750	fen1	7	P26793	reference	1.2132			
+P39750	fen1	8	Q4P1V1	reference	1.2910			
+P39750	fen1	9	F593D5EA_001838-T1	representative	3.7729	Geotrichum	Dipodascomycetes	1
+P39750	fen1	10	F39431C9_003077-T1	representative	3.7731	Alloascoidea	Alloascoideomycetes	2
+P39875	exo1	1	F9E9498E_004766-T1	representative	0.0000	Saccharomyces	Saccharomycetes	9
+P39875	exo1	2	F2153A63_003247-T1	representative	0.1899	Saccharomyces	Saccharomycetes	1638
+P39875	exo1	3	FE293420_002710-T1	representative	0.7872	Torulaspora	Saccharomycetes	268
+P39875	exo1	4	F8EF3A1C_000972-T1	representative	0.9011	Zygosaccharomyces	Saccharomycetes	1736
+P39875	exo1	5	FF348104_001493-T1	representative	0.9067	Naumovozyma	Saccharomycetes	3
+P39875	exo1	6	FBACAA8A_003938-T1	representative	1.0084	Kazachstania	Saccharomycetes	1
+P39875	exo1	7	FEB451CD_003891-T1	representative	1.0120	Vanderwaltozyma	Saccharomycetes	6
+P39875	exo1	8	FB81430F_000215-T1	representative	1.0677	Maudiozyma	Saccharomycetes	34
+P39875	exo1	9	F25CE69F_000068-T1	representative	1.1093	Maudiozyma	Saccharomycetes	12
+P39875	exo1	10	F2BE661D_004084-T1	representative	1.1155	Kazachstania	Saccharomycetes	2
+P53695	exo1	1	F860C58B_008365-T1	representative	0.8407	Schizosaccharomyces	Schizosaccharomycetes	4
+P53695	exo1	2	FADCB796_000449-T1	representative	2.0060	Pneumocystis	Pneumocystomycetes	1
+P53695	exo1	3	FEC49E8E_009430-T1	representative	2.0783	Endogone	Endogonomycetes	9297
+P53695	exo1	4	F40F134B_011793-T1	representative	2.1847	Phymatotrichopsis	Pezizomycetes	546
+P53695	exo1	5	FECD90A3_003533-T1	representative	2.2158	Malassezia	Malasseziomycetes	1
+P53695	exo1	6	F0D28B5E_000653-T1	representative	2.2385	Malassezia	Malasseziomycetes	2
+P53695	exo1	7	FC465438_006217-T1	representative	2.2450	Arthrobotrys	Orbiliomycetes	2908
+P53695	exo1	8	F4D8AF16_003724-T1	representative	2.2633	Basidiobolus	Basidiobolomycetes	26
+P53695	exo1	9	F4F225C3_001528-T1	representative	2.2842	Dimargaris	Dimargaritomycetes	12
+P53695	exo1	10	FC8CABEE_008012-T1	representative	2.2914	Seirophora	Lecanoromycetes	4
+Q4P1V1	fen1	1	P0CS60	reference	0.6592			
+Q4P1V1	fen1	2	F0B743CA_010231-T1	representative	0.7937	Leccinum	Agaricomycetes	2024
+Q4P1V1	fen1	3	F5659BD7_000620-T1	representative	0.8945	Hohenbuehelia	Agaricomycetes	760
+Q4P1V1	fen1	4	F6365D46_005114-T1	representative	1.0452	Saitoella	Saitoellomycetes	9453
+Q4P1V1	fen1	5	FC4465BE_002913-T1	representative	1.1163	Fusarium	Sordariomycetes	10701
+Q4P1V1	fen1	6	A7UW97	reference	1.1472			
+Q4P1V1	fen1	7	P39750	reference	1.2910			
+Q4P1V1	fen1	8	P26793	reference	1.4433			
+Q4P1V1	fen1	9	F593D5EA_001838-T1	representative	3.9251	Geotrichum	Dipodascomycetes	1
+Q4P1V1	fen1	10	F39431C9_003077-T1	representative	3.9253	Alloascoidea	Alloascoideomycetes	2

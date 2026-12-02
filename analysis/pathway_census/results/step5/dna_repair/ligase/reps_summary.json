@@ -1,0 +1,18 @@
+{
+ "clusters_by_step": {
+  "lig4": 347,
+  "lig1": 68
+ },
+ "allocation": {
+  "lig1": 68,
+  "lig4": 232
+ },
+ "max_reps": 300,
+ "selected_lig1": 68,
+ "selected_lig4": 232,
+ "representatives_total": 415,
+ "representatives_selected": 300,
+ "clusters": 415,
+ "capped": true,
+ "rule": "step-stratified water-filling, phylum-stratified inside"
+}

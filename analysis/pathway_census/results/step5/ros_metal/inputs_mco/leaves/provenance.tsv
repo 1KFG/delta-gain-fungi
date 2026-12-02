@@ -1,0 +1,17 @@
+role	accession	organism	gene	name	length	ec	best_score	best_cov	union_cov	fungal
+named_member	W3X7K0	Pestalotiopsis fici (strain W106-1 / CGMCC3.15140)	PfmaD PFICI_07100	Multicopper oxidase PfmaD (EC 1.-.-.-) (Conidial pigment biosynthesis cluster protein D)	584	1.-.-.-	523.6	0.869	0.869	True
+named_member	Q12541	Agaricus bisporus (White button mushroom)	lcc1	Laccase-1 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 1) (Diphenol oxidase 1) (Laccase I) (Urishiol oxidase 1)	520	1.10.3.2	338.0	0.831	0.831	True
+named_member	Q12719	Trametes versicolor (White-rot fungus) (Coriolus versicolor)	LCC4 LCC1	Laccase-4 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 4) (Diphenol oxidase 4) (Urishiol oxidase 4)	520	1.10.3.2	325.0	0.83	0.83	True
+named_member	Q02081	Thanatephorus cucumeris (Black scurf of potato) (Rhizoctonia solani)	LCC4	Laccase-4 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 4) (Diphenol oxidase 4) (Urishiol oxidase 4)	531	1.10.3.2	323.9	0.774	0.774	True
+named_member	Q99056	Trametes villosa (White-rot fungus)	LCC5	Laccase-5 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 5) (Diphenol oxidase 5) (Urishiol oxidase 5)	527	1.10.3.2	323.1	0.804	0.804	True
+named_member	O59896	Pycnoporus cinnabarinus (Cinnabar-red polypore) (Trametes cinnabarina)	LCC3-1 LAC3 LCC1	Laccase (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase) (Diphenol oxidase) (Ligninolytic phenoloxidase) (Urishiol oxidase)	518	1.10.3.2	317.8	0.827	0.827	True
+named_member	Q02497	Trametes hirsuta (White-rot fungus) (Coriolus hirsutus)		Laccase (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase) (Diphenol oxidase) (Ligninolytic phenoloxidase) (Urishiol oxidase)	520	1.10.3.2	312.0	0.83	0.83	True
+named_member	D0VWU3	Trametes maxima (White-rot fungus) (Cerrena maxima)		Laccase (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase) (Diphenol oxidase) (Urishiol oxidase)	499	1.10.3.2	309.4	0.795	0.795	True
+named_member	S8FGV1	Fomitopsis schrenkii (Brown rot fungus)	LCC2 FOMPIDRAFT_51906	Laccase-2 (EC 1.10.3.2) (FpLCC2)	530	1.10.3.2	308.8	0.792	0.792	True
+named_member	Q01679	Phlebia radiata (Wrinkled crust fungus)	LAC	Laccase (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase) (Diphenol oxidase) (Ligninolytic phenoloxidase) (Urishiol oxidase)	520	1.10.3.2	297.7	0.804	0.804	True
+tree_outgroup	P14133	Cucumis sativus (Cucumber)		L-ascorbate oxidase (ASO) (Ascorbase) (EC 1.10.3.3)	587	1.10.3.3	278.7	0.797	0.797	False
+tree_outgroup	M4DUF2	Brassica rapa subsp. pekinensis (Chinese cabbage) (Brassica pekinensis)	AO	L-ascorbate oxidase (AAO) (AO) (ASO) (Ascorbase) (EC 1.10.3.3)	570	1.10.3.3	269.0	0.799	0.799	False
+tree_outgroup	Q69L99	Oryza sativa subsp. japonica (Rice)	LAC14 Os07g0101000 LOC_Os07g01110 B1026C12.14 OsJ_021873	Laccase-14 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 14) (Diphenol oxidase 14) (Urishiol oxidase 14)	583	1.10.3.2	136.1	0.501	0.676	False
+tree_outgroup	Q12729	Pleurotus ostreatus (Oyster mushroom) (Agaricus ostreatus)	POX1	Laccase-1 (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase 1) (Diphenol oxidase 1) (Urishiol oxidase 1)	529	1.10.3.2	278.3	0.723	0.723	True
+tree_outgroup	Q03966	Cryphonectria parasitica (Chestnut blight fungus) (Endothia parasitica)	LAC-1	Laccase (EC 1.10.3.2) (Benzenediol:oxygen oxidoreductase) (Diphenol oxidase) (Urishiol oxidase)	591	1.10.3.2	256.2	0.784	0.784	True
+tree_outgroup	Q04399	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	GMC1 YDR506C D9719.12	Putative multicopper oxidase GMC1 (EC 1.-.-.-) (Grand meiotic recombination cluster protein 1)	608	1.-.-.-	146.6	0.578	0.805	True

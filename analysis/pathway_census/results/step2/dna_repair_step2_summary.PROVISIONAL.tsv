@@ -1,0 +1,82 @@
+pathway	step	n_refs	n_fungal_refs	n_species	phyla	n_decoy_rows	ref_min	ref_max	loo_min	loo_min_accession	loo_second_lowest	loo_not_found	loo_not_found_accessions	max_decoy_tool	max_decoy_excl_own_refs	own_refs_listed_as_decoy	min_score	basis	decoy_within_15pct_or_above	decoys_at_or_above	other_refs_at_or_above	other_file_refs_at_or_above
+dna_repair_ber	alka	3	3	2	Ascomycota	4	301.3	397.1	47.4	P22134	105.0	0		301.3	51.5	P22134	47.4	lowest leave-one-out score	yes	P04395:51.5		
+dna_repair_ber	apex2	2	2	2	Ascomycota	4	1004.2	1028.7	120.6	P87175	128.4	0		37.4	37.4		120.6	lowest leave-one-out score	no			
+dna_repair_ber	endo4	2	2	2	Ascomycota	2	701.8	751.4	316.7	P50525	317.9	0					316.7	lowest leave-one-out score				
+dna_repair_ber	fen1	5	5	5	Ascomycota;Basidiomycota	4	697.1	719.9	488.7	P0CS60	571.2	0		99.8	99.8		488.7	lowest leave-one-out score	no			
+dna_repair_ber	lig1	2	2	2	Ascomycota	4	1541.2	1582.9	727.0	P12000	729.6	0		194.5	194.5		727.0	lowest leave-one-out score	no			
+dna_repair_ber	mpg	2	1	2	Microsporidia;non-fungal:Metazoa	0	422.5	640.1	180.1	P29372	183.8	0					180.1	lowest leave-one-out score				
+dna_repair_ber	mutyh	2	1	2	Ascomycota;non-fungal:Metazoa	3	920.7	1106.3	251.2	Q9UIF7	265.5	0		920.7	214.1	Q10159	251.2	lowest leave-one-out score	yes			
+dna_repair_ber	nthl1	4	4	3	Ascomycota	4	445.2	630.8	202.4	C8VC05	279.7	0		613.0	89.7	P31378;Q09907	202.4	lowest leave-one-out score	no			
+dna_repair_ber	ogg1	2	1	2	Ascomycota;non-fungal:Metazoa	4	664.4	767.9	173.3	O15527	196.3	0		767.9	17.5	P53397	173.3	lowest leave-one-out score	no			
+dna_repair_ber	tdg	2	1	2	Ascomycota;non-fungal:Metazoa	2	590.8	827.2	92.4	O59825	93.7	0		590.8	83.7	O59825	92.4	lowest leave-one-out score	yes			
+dna_repair_ber	tdp1	2	1	2	Ascomycota;non-fungal:Metazoa	1	1035.1	1186.3	30.2	Q9NUW8	49.6	0					30.2	lowest leave-one-out score				
+dna_repair_ber	ung	2	2	2	Ascomycota	3	621.5	745.5	277.7	O74834	287.3	0		745.5	256.3	P12887	277.7	lowest leave-one-out score	yes			
+dna_repair_ner	csa	2	2	2	Ascomycota	2	577.3	1011.5	46.6	Q9USR0	56.6	0		31.8	31.8		46.6	lowest leave-one-out score	no			
+dna_repair_ner	csb	2	2	2	Ascomycota	4	1996.1	2232.4	868.6	Q9UR24	877.6	0		2232.4	272.2	P40352	868.6	lowest leave-one-out score	no			
+dna_repair_ner	ercc1	3	3	3	Ascomycota	0	315.0	521.4	78.8	P06838	208.4	0					78.8	lowest leave-one-out score				
+dna_repair_ner	rad16_ggr	2	2	2	Ascomycota	3	1672.5	1832.3	935.9	P31244	937.3	0		157.9	157.9		935.9	lowest leave-one-out score	no			
+dna_repair_ner	rad23	2	2	2	Ascomycota	2	685.3	779.9	158.7	O74803	199.6	0		45.3	45.3		158.7	lowest leave-one-out score	no			
+dna_repair_ner	rad7_ggr	2	2	2	Ascomycota	2	1058.9	1078.0	160.3	O74999	161.5	0		27.0	27.0		160.3	lowest leave-one-out score	no			
+dna_repair_ner	xpa	2	2	2	Ascomycota	0	479.9	767.8	159.7	O59753	168.6	0					159.7	lowest leave-one-out score				
+dna_repair_ner	xpb	2	2	2	Ascomycota	3	1752.6	1885.4	1280.8	O13768	1284.9	0					1280.8	lowest leave-one-out score				
+dna_repair_ner	xpc	4	4	2	Ascomycota	1	857.7	943.9	98.5	Q06665	207.5	0		12.2	12.2		98.5	lowest leave-one-out score	no			
+dna_repair_ner	xpd	2	2	2	Ascomycota	4	1706.8	1727.5	1275.9	P26659	1277.9	0		1727.5	130.6	P06839	1275.9	lowest leave-one-out score	no			
+dna_repair_ner	xpf	3	3	3	Ascomycota	2	1548.8	1713.3	396.5	P36617	450.0	0					396.5	lowest leave-one-out score				
+dna_repair_ner	xpg	2	2	2	Ascomycota	4	2010.6	2159.7	248.8	P07276	255.4	0		65.8	65.8		248.8	lowest leave-one-out score	no			
+dna_repair_uv_direct	alkb	3	0	2	non-fungal:Metazoa;non-fungal:Pseudomonadati	5	240.9	464.4	74.6	Q6NS38	77.4	1	P05050	21.6	21.6		74.6	lowest leave-one-out score	no			
+dna_repair_uv_direct	atl	2	1	2	Ascomycota;non-fungal:Pseudomonadati	3	221.3	250.8	63.9	P0AFP2	68.8	0		250.8	48.3	P0AFP2;Q9UTN9	63.9	lowest leave-one-out score	no			
+dna_repair_uv_direct	cpd_photolyase	4	4	4	Ascomycota	5	897.5	1151.8	390.4	P05066	872.4	0		1098.4	186.5	P05066;P27526	390.4	lowest leave-one-out score	no			
+dna_repair_uv_direct	cry_dash	3	2	3	Ascomycota;non-fungal:Viridiplantae	4	724.9	1299.1	123.7	Q84KJ5	675.9	0		1231.8	128.7	Q7SI68;Q84KJ5	123.7	lowest leave-one-out score	yes	P27526:128.7	J4KQS2:137.7;P27526:128.7;E9EYW7:128.2	
+dna_repair_uv_direct	mgmt	4	2	4	Ascomycota;non-fungal:Metazoa;non-fungal:Pseudomonadati	2	217.3	250.7	78.1	P16455	97.6	0		250.7	50.2	P0AFH0;P16455;P26188	78.1	lowest leave-one-out score	no			
+dna_repair_uv_direct	photolyase_64	3	2	3	Ascomycota;non-fungal:Viridiplantae	4	611.1	1282.1	276.3	O48652	979.4	0		1282.1	116.7	E9F0S1;J4WK53	276.3	lowest leave-one-out score	no			
+dna_repair_uv_direct	uvde	2	2	2	Ascomycota	2	1178.1	1376.5	354.2	Q10988	355.5	0					354.2	lowest leave-one-out score				
+dna_repair_mmr	exo1	2	2	2	Ascomycota	4	1055.3	1430.7	264.9	P53695	268.5	0		487.9	487.9		264.9	lowest leave-one-out score	yes	Q12086:487.9		
+dna_repair_mmr	mlh1	2	2	2	Ascomycota	4	1278.3	1548.6	337.9	P38920	339.4	0		1548.6	142.0	P38920	337.9	lowest leave-one-out score	no			
+dna_repair_mmr	mlh2	1	1	1	Ascomycota	3	1661.9	1661.9				0		1661.9	71.2	Q07980	71.2	highest decoy score (single reference, floor)	yes	P38920:71.2	P38920:71.2	
+dna_repair_mmr	mlh3	2	1	2	Ascomycota;non-fungal:Metazoa	3	1316.1	3158.7	83.5	Q9UHC1	90.4	0		1316.1	108.0	Q12083	83.5	lowest leave-one-out score	yes	P38920:108.0	P54280:116.5;P38920:108.0;Q9P7W6:104.6	
+dna_repair_mmr	msh1	2	2	2	Ascomycota	5	1845.0	1906.1	517.6	O13921	522.5	0		1906.1	214.3	P25846	517.6	lowest leave-one-out score	no			
+dna_repair_mmr	msh2	3	3	3	Ascomycota	5	1664.4	1755.0	581.8	P25847	605.8	0		1735.6	285.7	P25847	581.8	lowest leave-one-out score	no			
+dna_repair_mmr	msh3	5	5	5	Ascomycota;Basidiomycota	5	989.0	1726.6	533.9	P25336	813.4	0		989.0	453.5	P25336	533.9	lowest leave-one-out score	no		O74502:543.5	
+dna_repair_mmr	msh6	2	2	2	Ascomycota	5	2479.7	2521.2	890.8	O74502	903.9	0		2479.7	272.8	Q03834	890.8	lowest leave-one-out score	no			
+dna_repair_mmr	pms2	2	2	2	Ascomycota	4	1470.0	1760.0	205.5	P54280	206.7	0		1760.0	170.0	P14242	205.5	lowest leave-one-out score	no			
+dna_repair_hr	blm	4	4	4	Ascomycota	3	1734.2	2236.6	733.4	P35187	784.7	0		477.9	477.9		733.4	lowest leave-one-out score	no			
+dna_repair_hr	dmc1	2	2	2	Ascomycota	4	706.9	707.1	455.0	P25453	456.8	0		707.1	372.1	O42634;P25453	455.0	lowest leave-one-out score	no			
+dna_repair_hr	fancm	5	5	4	Ascomycota	2	1202.0	1552.1	457.7	P40562	615.9	0		62.1	62.1		457.7	lowest leave-one-out score	no			
+dna_repair_hr	fbh1	1	1	1	Ascomycota	4	2133.2	2133.2				0		2133.2	20.5	Q9USU3	20.5	highest decoy score (single reference, floor)	yes	Q10213:20.5	Q10213:20.5	
+dna_repair_hr	mre11	5	5	5	Ascomycota;Basidiomycota	2	1037.8	1221.7	612.1	Q9UVN9	648.4	0					612.1	lowest leave-one-out score				
+dna_repair_hr	mus81	4	4	4	Ascomycota	2	488.2	1000.1	299.9	Q5B8L2	317.7	0					299.9	lowest leave-one-out score				
+dna_repair_hr	rad50	3	3	3	Ascomycota	4	1986.4	2203.7	689.1	G0SHW7	732.2	0		11.2	11.2		689.1	lowest leave-one-out score	no			
+dna_repair_hr	rad51	5	5	5	Ascomycota;Basidiomycota	6	691.4	711.2	605.6	P25454	626.2	0		711.2	380.0	P25454;P36601;Q99133	605.6	lowest leave-one-out score	no			
+dna_repair_hr	rad52	5	5	5	Ascomycota	2	357.6	837.6	242.4	P06778	305.3	0		610.1	292.0	P06778;P36592	242.4	lowest leave-one-out score	yes	O42905:292.0		
+dna_repair_hr	rad54	3	3	3	Ascomycota	5	1607.9	1667.4	929.3	P32863	1025.8	0		1667.4	489.8	P32863;P41410	929.3	lowest leave-one-out score	no			
+dna_repair_hr	rad55	2	2	2	Ascomycota	5	578.9	791.5	16.1	O14129	18.6	0		791.5	18.6	P38953	16.1	lowest leave-one-out score	yes	P0A7G6:18.6		
+dna_repair_hr	rad57	2	2	2	Ascomycota	5	565.7	939.7	128.3	P25301	129.1	0		939.7	85.9	P25301	128.3	lowest leave-one-out score	no			
+dna_repair_hr	rad59	1	1	1	Ascomycota	3	568.2	568.2				0		568.2	31.3	Q12223	31.3	highest decoy score (single reference, floor)	yes	O42905:31.3	Q9HGI2:40.2;Q8NK72:34.4;Q96UP6:32.6	
+dna_repair_hr	rdh54	2	2	2	Ascomycota	3	1524.7	1942.9	366.5	Q09772	384.0	0		1942.9	496.9	P38086;Q09772	366.5	lowest leave-one-out score	yes	P41410:496.9;P32863:482.6	P41410:496.9;Q7RVS3:484.6;P32863:482.6	
+dna_repair_hr	srs2	2	2	2	Ascomycota	3	1162.6	2379.9	223.7	Q10213	227.9	0		2379.9	181.2	P12954;Q10213	223.7	lowest leave-one-out score	no			
+dna_repair_nhej	ku70	5	5	5	Ascomycota;Basidiomycota	2	697.1	1047.3	165.5	P0CO50	193.4	0		896.2	43.5	O94395;P32807	165.5	lowest leave-one-out score	no			
+dna_repair_nhej	ku80	4	4	4	Ascomycota	2	800.1	1162.5	100.2	Q04437	420.5	0		1120.7	39.0	Q04437;Q9HGM8	100.2	lowest leave-one-out score	no			
+dna_repair_nhej	lig4	5	5	5	Ascomycota;Basidiomycota	3	1201.1	1471.5	482.7	Q08387	737.2	0		228.4	228.4		482.7	lowest leave-one-out score	no			
+dna_repair_nhej	polx	2	2	2	Ascomycota	4	697.6	1122.8	25.0	Q09693	27.7	0		101.6	101.6		25.0	lowest leave-one-out score	yes	P06746:101.6;P04053:99.5;Q9NP87:95.4		
+dna_repair_tls	polh	2	2	2	Ascomycota	3	1071.3	1101.8	105.2	O42917	185.4	0		1101.8	31.5	Q04049	105.2	lowest leave-one-out score	no			
+dna_repair_tls	polk	2	1	2	Ascomycota;non-fungal:Metazoa	2	499.3	1844.7	157.4	Q9UBT6	160.1	0		1844.7	19.4	O74944;Q9UBT6	157.4	lowest leave-one-out score	no			
+dna_repair_tls	rad18	4	4	4	Ascomycota	1	518.0	727.8	212.4	P10862	228.0	0		19.5	19.5		212.4	lowest leave-one-out score	no			
+dna_repair_tls	rad5	4	4	4	Ascomycota;Basidiomycota	3	1702.1	1799.9	668.2	P36607	762.3	0		1702.1	356.0	P32849	668.2	lowest leave-one-out score	no			
+dna_repair_tls	rad6	5	5	5	Ascomycota;Basidiomycota	4	308.1	329.8	275.1	P0CS16	294.2	0		135.3	135.3		275.1	lowest leave-one-out score	no			
+dna_repair_tls	rev1	2	2	2	Ascomycota	3	1804.4	1897.3	226.7	P12689	287.3	0		1897.3	89.9	P12689	226.7	lowest leave-one-out score	no			
+dna_repair_tls	rev3	3	3	3	Ascomycota	3	1891.6	2930.9	958.3	Q9P6L6	984.4	0		327.7	327.7		958.3	lowest leave-one-out score	no			
+dna_repair_tls	rev7	2	2	2	Ascomycota	1	378.6	455.9	22.5	P38927	23.1	0		50.5	50.5		22.5	lowest leave-one-out score	yes	P40958:50.5		
+dna_damage_sensing_checkpoint	atm	5	5	5	Ascomycota;Basidiomycota	5	1901.1	4093.5	627.9	P38110	710.9	0		3477.3	298.8	O74630;P38110	627.9	lowest leave-one-out score	no			
+dna_damage_sensing_checkpoint	atr	4	4	4	Ascomycota	5	3345.5	3746.3	887.7	P38111	1359.5	0		3557.0	264.4	P38111;Q02099	887.7	lowest leave-one-out score	no			
+dna_damage_sensing_checkpoint	chek1	3	3	3	Ascomycota;Basidiomycota	3	791.4	875.9	251.9	P38147	258.8	0		184.9	184.9		251.9	lowest leave-one-out score	no			
+dna_damage_sensing_checkpoint	chek2	3	3	3	Ascomycota	5	761.0	937.4	220.5	Q7SEK0	269.3	0		937.4	333.5	P22216;Q09170	220.5	lowest leave-one-out score	yes	P39009:333.5;Q10292:279.6;P06782:251.8;P27466:235.9;P24719:220.9	P39009:333.5	
+dna_damage_sensing_checkpoint	ddb1	2	1	2	Ascomycota;non-fungal:Metazoa	3	1991.6	2232.4	206.0	O13807	209.4	0					206.0	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	dun1	1	1	1	Ascomycota	3	1238.7	1238.7				0		1238.7	155.1	P39009	155.1	highest decoy score (single reference, floor)	yes	P27466:155.1	Q7SEK0:268.4	
+dna_damage_sensing_checkpoint	parp	3	2	3	Ascomycota;non-fungal:Metazoa	1	1047.5	1190.0	368.5	P09874	581.3	0		25.8	25.8		368.5	lowest leave-one-out score	no			
+dna_damage_sensing_checkpoint	rad1	3	3	3	Ascomycota;Basidiomycota	2	430.8	542.1	18.3	P22193	30.8	0					18.3	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	rad17	2	2	2	Ascomycota	4	610.6	1139.5	49.8	P50531	52.0	0		19.8	19.8		49.8	lowest leave-one-out score	no			
+dna_damage_sensing_checkpoint	rfx	3	3	3	Ascomycota	0	1076.5	1347.6	140.2	P48383	141.1	0					140.2	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	rpa1	2	2	2	Ascomycota	2	1208.4	1246.4	428.9	Q92372	435.8	0					428.9	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	timeless	2	2	2	Ascomycota	0	1684.4	2477.2	123.1	Q9UUM2	215.4	0					123.1	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	tipin	2	2	2	Ascomycota	0	306.8	663.7	37.0	O14350	39.2	0					37.0	lowest leave-one-out score				
+dna_damage_sensing_checkpoint	topbp1	2	2	2	Ascomycota	3	1216.0	1491.7	31.3	P32372	38.8	0		16.5	16.5		31.3	lowest leave-one-out score	no			

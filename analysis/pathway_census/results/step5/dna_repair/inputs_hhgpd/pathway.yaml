@@ -1,0 +1,297 @@
+id: hhgpd
+verified: false
+routes: []
+steps:
+- id: nthl1
+  name: 'endonuclease III family glycosylase/AP lyase (Ntg1 and Ntg2 of Saccharomyces
+    cerevisiae, Nth1 of Schizosaccharomyces pombe) [S. cerevisiae: NTG1; NTG2; S.
+    pombe: nth1; human: NTHL1]'
+  ec: 4.2.99.18
+  refs:
+  - accession: P31378
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: NTG1
+    pmid: '9020769'
+    verified: false
+    uniprot_checked: true
+  - accession: Q08214
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: NTG2
+    pmid: '9020769'
+    verified: false
+    uniprot_checked: true
+  - accession: Q09907
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: nth1
+    pmid: '8811082'
+    verified: false
+    uniprot_checked: true
+  - accession: C8VC05
+    species: Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL
+      194 / M139)
+    gene_name: nth1
+    pmid: '16372000'
+    verified: false
+    uniprot_checked: false
+  decoys:
+  - accession: Q10159
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: myh1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P17802
+    species: Escherichia coli (strain K12)
+    gene_name: mutY
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P53397
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: OGG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P22134
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MAG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00730
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): BOUNDARY with the ROS topic: removes oxidised pyrimidines from DNA, so
+    it is DNA repair. Gene-name trap: NTH1 of Saccharomyces cerevisiae is neutral
+    trehalase (MEASURED, discover.py). UniProt function text of P31378 (NTG1, Saccharomyces
+    cerevisiae), quoted: "Bifunctional DNA N-glycosylase with associated apurinic/apyrimidinic
+    (AP) lyase function that catalyzes the first step in base excision repair (BER),
+    the primary repair pathway for the repair of oxidative DNA damage. The DNA N-glycosylase
+    activity releases ..." EVIDENCE (GO evidence codes of the UniProt entries, retrieved
+    2026-11-26; no paper was read; levels A-D are defined in the file header): P31378
+    NTG1 (Saccharomyces cerevisiae) level A; Q08214 NTG2 (Saccharomyces cerevisiae)
+    level A; Q09907 nth1 (Schizosaccharomyces pombe) level A; C8VC05 nth1 (Aspergillus
+    nidulans) level C. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00730; per reference: P31378 PF00633,PF00730 (399 aa); Q08214 PF00730 (380 aa);
+    Q09907 PF00633,PF00730 (355 aa); C8VC05 PF00633,PF00730 (443 aa). CUT (PROPOSED):
+    single HhH-GPD domain (plus an iron-sulfur cluster loop in some members); no cut.
+    No reference is cut in this pass. PLACEMENT (PROPOSED): tree placement with the
+    decoys is needed for a step call (paralog-rich or promiscuous family). RISK: HhH-GPD
+    superfamily. Two paralogs in Saccharomyces cerevisiae, one in Schizosaccharomyces
+    pombe: copy number is the signal. CLASS: repair. PROTECTANT LINK (PROPOSED): ox.
+    Gene names: NTG1 (Saccharomyces cerevisiae); NTG2 (Saccharomyces cerevisiae);
+    nth1 (Schizosaccharomyces pombe); nth1 (Aspergillus nidulans). A gene name is
+    valid only with its organism.'
+- id: ogg1
+  name: '8-oxoguanine DNA glycosylase (Ogg1 of Saccharomyces cerevisiae) [S. cerevisiae:
+    OGG1; human: OGG1]'
+  ec: 4.2.99.18
+  refs:
+  - accession: P53397
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: OGG1
+    pmid: '8643552'
+    verified: false
+    uniprot_checked: true
+  - accession: O15527
+    species: Homo sapiens
+    gene_name: OGG1
+    pmid: '14706345'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P31378
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: NTG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P22134
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MAG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P04395
+    species: Escherichia coli (strain K12)
+    gene_name: alkA
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q09907
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: nth1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00730
+  - PF07934
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): BOUNDARY with the ROS topic: Ogg1 removes an oxidised base from DNA, so
+    it is DNA repair by the rule ''acts on DNA''. Schizosaccharomyces pombe is reported
+    to lack an Ogg1 gene (curator''s memory, no PMID checked): a candidate loss step.
+    UniProt function text of P53397 (OGG1, Saccharomyces cerevisiae), quoted: "DNA
+    repair enzyme that incises DNA at 8-oxoG residues. Excises 7,8-dihydro-8-oxoguanine
+    and 2,6-diamino-4-hydroxy-5-N-methylformamidopyrimidine (FAPY) from damaged DNA.
+    Has a beta-lyase activity that nicks DNA 3'' to the lesion" EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): P53397 OGG1 (Saccharomyces cerevisiae) level
+    A; O15527 OGG1 (Homo sapiens, non-fungal) level A. DOMAINS (Pfam ids of the UniProt
+    entries): common to all references: PF00730, PF07934; per reference: P53397 PF00730,PF07934
+    (376 aa); O15527 PF00730,PF07934 (345 aa). CUT (PROPOSED): two domains in Pfam
+    (N-terminal OGG domain and the HhH-GPD glycosylase domain); the HhH-GPD domain
+    is shared with nthl1, mutyh and alka, so the step HMM should be the OGG N-terminal
+    domain or the full protein. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: One fungal reference (only Saccharomyces cerevisiae has a reviewed
+    fungal entry with the gene name OGG1). HhH-GPD superfamily: needs a tree with
+    nthl1, mutyh and alka. CLASS: repair. PROTECTANT LINK (PROPOSED): ox. Gene names:
+    OGG1 (Saccharomyces cerevisiae); OGG1 (Homo sapiens). A gene name is valid only
+    with its organism.'
+- id: mutyh
+  name: 'adenine DNA glycosylase, MutY family (Myh1 of Schizosaccharomyces pombe)
+    [S. pombe: myh1; human: MUTYH]'
+  ec: 3.2.2.31
+  refs:
+  - accession: Q10159
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: myh1
+    pmid: '24559510'
+    verified: false
+    uniprot_checked: true
+  - accession: Q9UIF7
+    species: Homo sapiens
+    gene_name: MUTYH
+    pmid: '20848659'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: Q09907
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: nth1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P31378
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: NTG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P0AB83
+    species: Escherichia coli (strain K12)
+    gene_name: nth
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00633
+  - PF00730
+  - PF14815
+  copy_expect: single
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Removes adenine paired with 8-oxoguanine. Saccharomyces cerevisiae has
+    no reviewed MutY-family entry (discover.py found only S. pombe myh1): a candidate
+    loss step, and part of the oxidative-lesion set. UniProt function text of Q10159
+    (myh1, Schizosaccharomyces pombe), quoted: "Adenine glycosylase active on G-A
+    mispairs. Has glycosylase and nicking activities and is active at A/G and A/GO
+    sites" EVIDENCE (GO evidence codes of the UniProt entries, retrieved 2026-11-26;
+    no paper was read; levels A-D are defined in the file header): Q10159 myh1 (Schizosaccharomyces
+    pombe) level A; Q9UIF7 MUTYH (Homo sapiens, non-fungal) level B. DOMAINS (Pfam
+    ids of the UniProt entries): common to all references: PF00633, PF00730, PF14815;
+    per reference: Q10159 PF00633,PF00730,PF10576,PF14815 (461 aa); Q9UIF7 PF00633,PF00730,PF14815
+    (546 aa). CUT (PROPOSED): HhH-GPD domain plus a C-terminal NUDIX-like domain;
+    the C-terminal domain separates MutY from endonuclease III. No reference is cut
+    in this pass. PLACEMENT (PROPOSED): tree placement with the decoys is needed for
+    a step call (paralog-rich or promiscuous family). RISK: One fungal reference.
+    Close to nth in the HhH-GPD domain. CLASS: repair. PROTECTANT LINK (PROPOSED):
+    ox. Gene names: myh1 (Schizosaccharomyces pombe); MUTYH (Homo sapiens). A gene
+    name is valid only with its organism.'
+- id: alka
+  name: '3-methyladenine DNA glycosylase, AlkA family (Mag1 of Saccharomyces cerevisiae,
+    Mag1 and Mag2 of Schizosaccharomyces pombe) [S. cerevisiae: MAG1; S. pombe: mag1;
+    mag2]'
+  ec: 3.2.2.21
+  refs:
+  - accession: P22134
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: MAG1
+    pmid: '18472311'
+    verified: false
+    uniprot_checked: true
+  - accession: Q92383
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mag1
+    pmid: '15722486'
+    verified: false
+    uniprot_checked: true
+  - accession: O94468
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: mag2
+    pmid: '23245849'
+    verified: false
+    uniprot_checked: true
+  decoys:
+  - accession: P53397
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: OGG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: P31378
+    species: Saccharomyces cerevisiae (strain ATCC 204508 / S288c)
+    gene_name: NTG1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q09907
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: nth1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  - accession: Q10159
+    species: Schizosaccharomyces pombe (strain 972 / ATCC 24843)
+    gene_name: myh1
+    pmid: null
+    verified: false
+    uniprot_checked: true
+  domains_any:
+  - PF00730
+  copy_expect: multi
+  role: catalytic
+  optional: true
+  reactions: []
+  lineage_note: 'CURATOR NOTE (general knowledge, not checked against a paper in this
+    pass): Removes alkylated bases. Gene-name trap: MAG2 of Saccharomyces cerevisiae
+    is an E3 ubiquitin ligase (MEASURED, discover.py). The owner listed ''Mag1/Dun1
+    pathway components'' under detection: Mag1 is a repair enzyme and stays here;
+    its damage-induced transcription is a property of the gene, not a sensor function.
+    UniProt function text of P22134 (MAG1, Saccharomyces cerevisiae), quoted: "Hydrolysis
+    of the deoxyribose N-glycosidic bond to excise 3-methyladenine or 7-methyladenine
+    from the damaged DNA polymer formed by alkylation lesions" EVIDENCE (GO evidence
+    codes of the UniProt entries, retrieved 2026-11-26; no paper was read; levels
+    A-D are defined in the file header): P22134 MAG1 (Saccharomyces cerevisiae) level
+    A; Q92383 mag1 (Schizosaccharomyces pombe) level A; O94468 mag2 (Schizosaccharomyces
+    pombe) level A. DOMAINS (Pfam ids of the UniProt entries): common to all references:
+    PF00730; per reference: P22134 PF00730 (296 aa); Q92383 PF00730 (228 aa); O94468
+    PF00730 (213 aa). CUT (PROPOSED): HhH-GPD domain with an N-terminal AlkA-type
+    domain; no cut proposed. No reference is cut in this pass. PLACEMENT (PROPOSED):
+    tree placement with the decoys is needed for a step call (paralog-rich or promiscuous
+    family). RISK: HhH-GPD superfamily. Mag2 of Schizosaccharomyces pombe is named
+    ''glycosidase-like'' in UniProt; whether it has glycosylase activity is not checked
+    here. CLASS: repair. PROTECTANT LINK (PROPOSED): alk. Gene names: MAG1 (Saccharomyces
+    cerevisiae); mag1 (Schizosaccharomyces pombe); mag2 (Schizosaccharomyces pombe).
+    A gene name is valid only with its organism.'

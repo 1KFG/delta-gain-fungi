@@ -1,0 +1,8 @@
+step	n_tips	present	absent	prevalence	AIC_ER	AIC_ARD	model_lower_AIC	delta_AIC_ARD_minus_ER	rate_01	rate_10	gains	losses	uncertain	gains_tip	gains_internal	losses_tip	losses_internal	parsimony_gains_late	parsimony_gains_early	gains_ER	losses_ER	uncertain_ER	gains_ARD	losses_ARD	uncertain_ARD
+thn_synthase	1609	348	1261	0.2163	513.4	416.4	ARD	-97.0	0.0293	0.8365	6	36	25	6	0	24	12	11	15	10	31	13	6	36	25
+hexaketide_pks	1609	85	1524	0.0528	411.9	348.1	ARD	-63.7	0.0129	5.0208	0	43	143	0	0	34	9	26	24	24	7	5	0	43	143
+heptaketide_pks	1609	9	1600	0.0056	51.8	45.6	ARD	-6.2	0.0063	1.2581	2	0	3	0	2	0	0	3	2	2	1	0	2	0	3
+t3hn_reductase	1609	141	1468	0.0876	275.0	183.4	ARD	-91.6	0.0085	0.9826	0	18	19	0	0	17	1	4	6	4	19	0	0	18	19
+scytalone_dehydratase	1609	568	1041	0.353	720.2	651.5	ARD	-68.8	0.0699	0.6365	16	44	30	10	6	34	10	20	26	17	34	55	16	44	30
+laccase_abr2	1609	98	1511	0.0609	705.5	630.3	ARD	-75.1	0.1951	6.2728	7	39	458	7	0	34	5	66	63	61	2	19	7	39	458
+mco_abr1	1609	66	1543	0.041	432.9	274.0	ARD	-158.9	0.02	4.8678	1	45	106	1	0	38	7	31	28	27	8	13	1	45	106
