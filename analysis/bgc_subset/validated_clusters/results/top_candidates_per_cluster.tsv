@@ -1,0 +1,49 @@
+mibig	compounds	rank	strain_code	species	genome	anchor_pident	n_found	n_queries	longest_chain	class	anchor_record	anchor_region	family_c0.3
+BGC0000004	aflatoxin G1	1	RIB40	Aspergillus oryzae	F86C163C	100	23	23	23	cluster	NC_036437.1	9	c0.3_FAM_09881
+BGC0000004	aflatoxin G1	2	NRRL26010	Aspergillus bombycis	FB3F789E	92.9	23	23	23	cluster	LYCR01000023.1	1	c0.3_FAM_06791
+BGC0000004	aflatoxin G1	3	NRRL6327	Aspergillus cavernicola	F009EA01	62.4	23	23	19	cluster	JAPDEK010000082.1	1	c0.3_FAM_09572
+BGC0000027	rubropunctatine	1	NRRL35690	Monascus ruber	F550F215	100	22	24	22	cluster	JAPDEW010000038.1	1	c0.3_FAM_07182
+BGC0000027	rubropunctatine	2	NRRL3503	Talaromyces pinophilus	F5F6E749	65.6	20	24	12	cluster	JAPDFG010000005.1	5	c0.3_FAM_06789
+BGC0000027	rubropunctatine	3	NRRL3647	Talaromyces pinophilus	F1B7A626	65.6	20	24	12	cluster	JAPDFH010000031.1	1	c0.3_FAM_06789
+BGC0000070	griseofulvin/alternariol	1	ATCC48735	Penicillium capsulatum	F0C59886	85.1	21	21	10	fragmented	JPLQ01000001.1	10	c0.3_FAM_07033
+BGC0000070	griseofulvin/alternariol	2	NRRL13627	Penicillium coprophilum	F83B83A8	81.0	20	21	10	fragmented	JAPDEY010000004.1	1	c0.3_FAM_09777
+BGC0000070	griseofulvin/alternariol	3	A. brasiliensis	Aspergillus brasiliensis	F30225E9	43.5	20	21	6	fragmented	NW_027137442.1	3	c0.3_FAM_07134
+BGC0000098	monacolin K	1	NRRL35690	Monascus ruber	F550F215	100	9	9	9	cluster	JAPDEW010000064.1	1	c0.3_FAM_07454
+BGC0000098	monacolin K	2	ATCC20542	Aspergillus terreus	F1135795	76.8	9	9	9	cluster	JAAWWR010000002.1	7	c0.3_FAM_09560
+BGC0000098	monacolin K	3	NRRL741	Penicillium decumbens	FCEA150B	50.9	9	9	4	fragmented	JAPDEZ010000019.1	4	c0.3_FAM_07419
+BGC0000152	sterigmatocystin	1	5mAN	Aspergillus nidulans	FA3D1438	96.9	17	17	17	cluster	JAPDKT010000034.1	1	c0.3_FAM_11524
+BGC0000152	sterigmatocystin	2	NRRL227	Aspergillus cvjetkovicii	F20DD301	78.5	17	17	17	cluster	JAPDKS010000002.1	1	c0.3_FAM_09572
+BGC0000152	sterigmatocystin	3	NRRL6327	Aspergillus cavernicola	F009EA01	78.1	17	17	17	cluster	JAPDEK010000082.1	1	c0.3_FAM_09572
+BGC0000293	acetylaszonalenin	1	NRRL4744	Aspergillus funiculosus	F76FAD96	41.8	3	3	1	none_or_isolated	JAPDEN010000046.1	1	c0.3_FAM_01675
+BGC0000293	acetylaszonalenin	2	ATCC20542	Aspergillus terreus	F1135795	39.4	3	3	2	none_or_isolated	JAAWWR010000002.1	5	c0.3_FAM_09796
+BGC0000293	acetylaszonalenin	3	NRRL1202	Penicillium digitatum	FEC71A00	39.4	3	3	1	none_or_isolated	JAPDKW010000151.1	1	c0.3_FAM_01806
+BGC0000420	roquefortine/meleagrin	1	NRRL792	Penicillium chrysogenum	FFA8FD99	100	7	7	7	cluster	JAPDEX010000036.1	1	c0.3_FAM_09471
+BGC0000420	roquefortine/meleagrin	2	NRRL1001	Penicillium vulpinum	F25550A1	83.1	7	7	6	cluster	JAPDFE010000001.1	1	c0.3_FAM_09471
+BGC0000420	roquefortine/meleagrin	3	NRRL13627	Penicillium coprophilum	F83B83A8	82.5	7	7	7	cluster	JAPDEY010000025.1	1	c0.3_FAM_09471
+BGC0000442	terrequinone A	1	5mAN	Aspergillus nidulans	FA3D1438	97.8	5	5	5	cluster	JAPDKT010000046.1	2	c0.3_FAM_09591
+BGC0000442	terrequinone A	2	NRRL1938	Hamigera avellanea	F4F6B3D4	85.3	5	5	5	cluster	JAPDKU010000203.1	1	c0.3_FAM_09591
+BGC0000442	terrequinone A	3	NRRL5071	Aspergillus biplanus	F2F8583B	72.4	5	5	5	cluster	JAPDEJ010000043.1	1	c0.3_FAM_10030
+BGC0000818	notoamide	1	NRRL13000	Aspergillus bridgeri	FCA67B39	60.0	17	18	5	fragmented	JAPDKQ010000192.1	1	c0.3_FAM_09648
+BGC0000818	notoamide	2	NRRL227	Aspergillus cvjetkovicii	F20DD301	57.0	16	18	5	fragmented	JAPDKS010000013.1	3	c0.3_FAM_09731
+BGC0000818	notoamide	3	NRRL3752	Aspergillus kassunensis	F8DF4E24	48.7	16	18	3	fragmented	JAPDEQ010000038.1	1	c0.3_FAM_01482
+BGC0001290	emericellamide	1	5mAN	Aspergillus nidulans	FA3D1438	100.0	4	5	4	cluster	JAPDKT010000047.1	2	c0.3_FAM_11521
+BGC0001290	emericellamide	2	NRRL4770	Aspergillus asperescens	FE44214A	72.4	4	5	4	cluster	JAPDEH010000053.1	1	c0.3_FAM_11434
+BGC0001290	emericellamide	3	NRRL6327	Aspergillus cavernicola	F009EA01	71.0	4	5	4	cluster	JAPDEK010000007.1	1	c0.3_FAM_11480
+BGC0001338	citrinin	1	NRRL756	Penicillium citrinum	F4988643	74.9	16	16	9	cluster	JAPDKV010000001.1	1	c0.3_FAM_07237
+BGC0001338	citrinin	2	NRRL1075	Penicillium simplicissimum	F6697383	57.7	16	16	6	fragmented	JAPDFC010000002.1	1	c0.3_FAM_07198
+BGC0001338	citrinin	3	NRRL13137	Aspergillus nomiae	FC36A3EC	47.2	16	16	3	fragmented	NW_015378294.1	1	c0.3_FAM_06816
+BGC0001399	fellutamide B	1	5mAN	Aspergillus nidulans	FA3D1438	100	9	9	9	cluster	JAPDKT010000052.1	1	c0.3_FAM_01884
+BGC0001399	fellutamide B	2	NRRL239	Aspergillus fructus	FC0B2822	76.4	9	9	8	cluster	JAPDEM010000001.1	7	c0.3_FAM_09795
+BGC0001399	fellutamide B	3	NRRL227	Aspergillus cvjetkovicii	F20DD301	76.1	9	9	8	cluster	JAPDKS010000001.1	4	c0.3_FAM_01469
+BGC0001545	chrysogine	1	NRRL26010	Aspergillus bombycis	FB3F789E	60.4	6	6	5	cluster	LYCR01000004.1	1	c0.3_FAM_01391
+BGC0001545	chrysogine	2	NRRL13137	Aspergillus nomiae	FC36A3EC	60.4	6	6	5	cluster	NW_015378388.1	1	c0.3_FAM_01391
+BGC0001545	chrysogine	3	NRRL35451	Penicillium janthinellum	FEFEE8FF	59.7	6	6	6	cluster	JAPDFA010000151.1	1	c0.3_FAM_01577
+BGC0001677	mycophenolic acid	1	NRRL62501	Aspergillus baeticus	F896D0F6	56.2	7	7	2	none_or_isolated	JAPDEI010000002.1	2	c0.3_FAM_09911
+BGC0001677	mycophenolic acid	2	NRRL4744	Aspergillus funiculosus	F76FAD96	49.0	7	7	2	none_or_isolated	JAPDEN010000017.1	1	c0.3_FAM_10056
+BGC0001677	mycophenolic acid	3	NRRL5080	Aspergillus conjunctus	F2DD6020	48.2	7	7	1	none_or_isolated	JAPDEL010000073.1	1	c0.3_FAM_09722
+BGC0001722	aspernidine A	1	5mAN	Aspergillus nidulans	FA3D1438	99.5	6	6	6	cluster	JAPDKT010000079.1	1	c0.3_FAM_07010
+BGC0001722	aspernidine A	2	NRRL4770	Aspergillus asperescens	FE44214A	75.9	6	6	6	cluster	JAPDEH010000139.1	1	c0.3_FAM_07081
+BGC0001722	aspernidine A	3	NRRL6327	Aspergillus cavernicola	F009EA01	68.4	6	6	6	cluster	JAPDEK010000044.1	2	c0.3_FAM_07344
+BGC0000356	tryprostatin B (fumitremorgin cluster; queries of message 028)	1	NRRL227	Aspergillus cvjetkovicii	F20DD301	46.1	8	8	5	cluster	JAPDKS010000013.1	3	c0.3_FAM_09731
+BGC0000356	tryprostatin B (fumitremorgin cluster; queries of message 028)	2	NRRL13000	Aspergillus bridgeri	FCA67B39	48.0	8	8	3	fragmented	JAPDKQ010000192.1	1	c0.3_FAM_09648
+BGC0000356	tryprostatin B (fumitremorgin cluster; queries of message 028)	3	CBS 106.47	Aspergillus luchuensis	F5776496	36.2	8	8	3	fragmented	KV878236.1	3	c0.3_FAM_01947

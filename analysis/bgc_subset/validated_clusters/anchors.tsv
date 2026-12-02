@@ -1,0 +1,17 @@
+mibig	compounds	n_proteins	anchor	anchor_product	anchor_aa	anchor_rule	min_genes_for_cluster_class
+BGC0000004	aflatoxin G1	23	BAE71314.1	polyketide synthase	2009	keyword	12
+BGC0000027	rubropunctatine	24	AGN71604.1	conidial yellow pigment biosynthesis polyketide           sy	2689	longest(no keyword match)	12
+BGC0000070	griseofulvin/alternariol	21	ADI24953.1	GsfA	1790	longest(no keyword match)	11
+BGC0000098	monacolin K	9	ABA02239.1	polyketide synthase	3075	keyword	5
+BGC0000152	sterigmatocystin	17	AAC49191.1	putative polyketide synthase	2181	keyword	9
+BGC0000293	acetylaszonalenin	3	EAW16180.1	nonribosomal peptide synthase, putative	2359	keyword	3
+BGC0000420	roquefortine/meleagrin	7	CAP96445.1	no_product_annotation	2372	longest(no keyword match)	4
+BGC0000442	terrequinone A	5	CBF80711.1	TdiA [Source:UniProtKB/TrEMBL;Acc:A7XRY0]	949	longest(no keyword match)	3
+BGC0000818	notoamide	18	AGC83576.1	NRPS	2225	keyword	9
+BGC0001290	emericellamide	5	CBF87069.1	nonribosomal peptide synthase, putative           (Eurofung)	6919	keyword	3
+BGC0001338	citrinin	16	ALI92655.1	CitS citrinin polyketide synthase	2593	keyword	8
+BGC0001399	fellutamide B	9	CBF76036.1	putative nonribosomal peptide synthetase           (Eurofung	2326	keyword	5
+BGC0001545	chrysogine	6	XP_011325838.1	hypothetical protein	2381	longest(no keyword match)	3
+BGC0001677	mycophenolic acid	7	API82664.1	putative polyketide synthase	2305	keyword	4
+BGC0001722	aspernidine A	6	CBF83139.1	polyketide synthase, putative (JCVI)	2193	keyword	3
+BGC0000356	tryprostatin B (fumitremorgin cluster; queries of message 028)	8	ftmA	ftmA (queries of message 028)	0	carried over	4

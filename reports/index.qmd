@@ -91,15 +91,6 @@ page lists the negative results and what was not done.
 
 Source: [`analysis/pathway_census/reports/carotenoid/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/carotenoid)
 
-### [Biosynthetic gene clusters in the BFD genomes: overview](bgc/index.html)
-
-The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic
-gene clusters, the workflow in order (detect, check the lite choice, snapshot, read the MIBiG hits,
-describe the regions, group them into families), where the key numbers come from, and the limits that
-apply to every page. **A MIBiG match is similarity, not an intact cluster or a made compound.**
-
-Source: [`analysis/bgc_subset/BGC_OVERVIEW.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md)
-
 ### [DHN and L-DOPA melanin genes in 23,376 BFD fungal genomes](pathway_melanin/index.html)
 
 Search, tree placement and gain and loss for the DHN and L-DOPA melanin steps, with a
@@ -114,6 +105,15 @@ Search, tree placement and gain and loss for three mycosporine steps (`ddgs`, `o
 `atp_grasp_ligase`). No step has a verified fungal reference. Every output is stamped `PROVISIONAL`.
 
 Source: [`analysis/pathway_census/reports/mycosporine/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine)
+
+### [Biosynthetic gene clusters in the BFD genomes: overview](bgc/index.html)
+
+The entry point to a group of three pages on antiSMASH regions: what the project does with biosynthetic
+gene clusters, the workflow in order (detect, check the lite choice, snapshot, read the MIBiG hits,
+describe the regions, group them into families), where the key numbers come from, and the limits that
+apply to every page. **A MIBiG match is similarity, not an intact cluster or a made compound.**
+
+Source: [`analysis/bgc_subset/BGC_OVERVIEW.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/BGC_OVERVIEW.md)
 
 ### [antiSMASH on the BFD genomes: a lite run and how it was used](antismash_lite/index.html)
 
@@ -147,6 +147,17 @@ of exactly five regions at every cut-off, and the non-carrier and a related clus
 **Legacy BiG-SCAPE classes, no MIBiG reference set, no per-class cut-offs.**
 
 Source: [`analysis/bgc_subset/gcf_panel67/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/gcf_panel67/REPORT.md)
+
+### [Protein search of the clusters behind the validated pairs of Caesar et al. 2023](antismash_validated/index.html)
+
+A search for 15 reference clusters in the 67 genomes of a metabolomics collaboration's panel, to find seed
+regions that the MIBiG comparison misses. The protein search recovers every genome that MIBiG finds for its five
+controls (for example emericellamide 11 of 11 and chrysogine 6 of 6). Of the ten pairs without a seed, mycophenolic
+acid has no chain in any genome, griseofulvin has three *Penicillium* candidates with the anchor at 81 to 85 %, and
+notoamide has no clear carrier. **Presence of a cluster's proteins is not production of the compound**; anchors and
+thresholds were fixed before any result and not tuned.
+
+Source: [`analysis/bgc_subset/validated_clusters/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/validated_clusters/REPORT.md)
 
 ## Not published here
 

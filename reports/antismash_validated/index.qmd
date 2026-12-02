@@ -1,0 +1,18 @@
+---
+title: "Protein search of the clusters behind the validated pairs of Caesar et al. 2023"
+subtitle: "Are 15 reference clusters present in the 67 panel genomes, by protein homology and gene order? Controls first"
+date: 2026-12-01
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## What this is, and where it stops being reliable
+
+A descriptive search, not a test, and nothing is bench-tested. **Homology of a cluster's proteins shows that the cluster is present, not that it makes the compound.** The anchors and class thresholds were fixed by a mechanical rule before any result was seen and were not tuned; a different rule changes the class counts (the griseofulvin case shows this). The tryprostatin B row uses queries that were not part of the request. Part of the [biosynthetic gene cluster section](../bgc/index.html).
+
+The source of truth is [`analysis/bgc_subset/validated_clusters/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/validated_clusters/REPORT.md); this page renders it, so the two cannot drift.
+:::
+
+{{< include ../../analysis/bgc_subset/validated_clusters/REPORT.md >}}
