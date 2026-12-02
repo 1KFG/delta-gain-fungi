@@ -1,17 +1,17 @@
 # Fungal pigments: carotenoid, melanin and mycosporine pathways in the fungal genome census
 
-Status: pre-census chapter. Written 2026-11-21. Code and tables: `analysis/pathway_census/`.
+Status: evidence page for the curated tables. Written 2026-11-21 before the census runs; slimmed on 2026-12-02 so that it holds only what the pathway reports do not: the evidence tiers, the curation notes and the candidate search of section 3.5. Search and placement results are in the pathway reports. Code and tables: `analysis/pathway_census/`.
 
 ::: {.callout-note}
 ## What this chapter is, what it is not, and where it stops being reliable
 
 This chapter describes the **curated knowledge bases** for four fungal pigment and pigment-like pathways: carotenoid, DHN melanin, L-DOPA melanin and mycosporine. It describes what each table holds and how strong the evidence is for each step.
 
-**It reports no gene counts.** The census has not been run on the BFD genomes for any of the four pathways. It waits for the owner's review of the curated step sets (section 6). Every statement of the form "fungi have X genes" is therefore missing on purpose.
+**Gene counts are in the three pathway reports, not here.** The search and the tree placement have been run on the 23,376 searched BFD genomes: carotenoid ([report](pathway_carotenoid/index.html)), DHN and L-DOPA melanin ([report](pathway_melanin/index.html)) and mycosporine ([report](pathway_mycosporine/index.html)). All results are `PROVISIONAL`: the pathway files carry `verified: false`, no hit is a called pathway gene, and none was tested at the bench. This page makes no claim of the form "fungi have X genes".
 
 **Nothing here was tested at the bench.** The curators read PubMed abstracts and database records. They did not read full texts, except where a table says so.
 
-**Two evidence readings exist.** Under the strict quote rule used in the tables, no carotenoid route and no complete DHN route is above tier T3. Under the alternative context reading, two links (carG, Q9P885; SDH1, P56221) stay at T1a and the route tiers rise. The owner has not chosen between them.
+**Two evidence readings exist.** Under the strict quote rule used in the tables, no carotenoid route and no complete DHN route is above tier T3. Under the alternative context reading, two links (carG, Q9P885; SDH1, P56221) stay at T1a and the route tiers rise. The owner chose the strict reading on 2026-11-22; the context reading stays recorded as the alternative (`docs/superpowers/notes/2026-11-22-owner-decisions.md`).
 
 Labels: MEASURED = counted from the committed tables on 2026-11-21. REPORTED = taken from a message of the EBC agent, not re-measured. UNVERIFIED = not checked. General biology that is not in the tables is marked *background* and was not verified here.
 :::
@@ -20,7 +20,7 @@ Labels: MEASURED = counted from the committed tables on 2026-11-21. REPORTED = t
 
 The project began as two chapters for the fungal genome census, carotenoid and melanin biosynthesis, modelled on the earlier peroxygenase (UPO) chapter. Structure and affinity prediction was dropped. Mycosporines and mycosporine-like amino acids (MAAs) were added later because the metabolite corpus (held by the EBC agent) shows MAA library names in marine samples.
 
-The working question was whether a genome that carries a pathway shows its product more often in the metabolite corpus. That comparison failed its pre-set detectability gate and was not run (section 5). The curated tables remain useful on their own as a reference for later census work.
+The working question was whether a genome that carries a pathway shows its product more often in the metabolite corpus. That comparison failed its pre-set detectability gate and was not run (section 5). The curated tables remain useful on their own as a reference. They also define the steps, references and decoys that the census used (section 4).
 
 ## 2. How the tables are built
 
@@ -57,6 +57,8 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 
 **Torularhodin** (the red yeast carotenoid) has no identified enzyme in the table. A census cannot place it.
 
+**Census results:** see the [carotenoid report](pathway_carotenoid/index.html). Not repeated here.
+
 ### 3.2 DHN melanin
 
 **Steps (MEASURED):** three alternative polyketide synthase steps (THN, hexaketide, heptaketide), a hydrolase (Ayg1), two naphthol reductases (4HNR and 3HNR), scytalone dehydratase and two polymerisation steps (an Abr2-type laccase and an Abr1-type multicopper oxidase).
@@ -69,7 +71,7 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 
 **Review found a swap.** In the pathway review the two DHN reductases were swapped. Q9HFV6 is the 4HNR and Q12634 the 3HNR. The curator caught it by fetching the UniProt records. The accession of every reference is now fetched, and a recalled accession counts only as a lead.
 
-**Open items:** Q9HFV6 has no UniProt gene name, so the gene-name rule cannot be met; the vermelone dehydration link on P56221 (SDH1) is T3 under the strict reading; two routes have no product compound; the *Colletotrichum* and *Glomerella* organism key needs an owner decision.
+**Open items:** the vermelone dehydration link on P56221 (SDH1) is T3 under the strict reading; two routes have no product compound; the *Colletotrichum* and *Glomerella* organism key needs an owner decision. Q9HFV6 has no UniProt gene name. The 2026-11-22 gene-name rule applies to it, and the owner chose the working name 4HNR.
 
 ### 3.3 L-DOPA and other melanins
 
@@ -82,6 +84,8 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 | Links | 2 | 3 | 2 | 20 | 2 |
 
 This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3. Two T1a links remain after the strict rule.
+
+**Census results:** see the [melanin report](pathway_melanin/index.html). Not repeated here.
 
 **Reference sequence error.** Q2UP46 was carried as the assayed melB protein. The assayed sequence is A0A1S9DK56 (615 of 616 positions agree with PDB 3W6W; Q2UP46 agrees at 585). The reference was moved. A0A1S9DK56 has an ORF name only, so it is tied to the paper by structure, not by gene name. This tie is an owner decision.
 
@@ -101,51 +105,48 @@ This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3.
 
 **No kingdom-wide fungal gene list is claimed.**
 
+**Census results:** see the [mycosporine report](pathway_mycosporine/index.html). Not repeated here.
+
 ### 3.5 Candidate search for mycosporine genes in other fungi
 
-An earlier project folder (`/bigdata/stajichlab/shared/projects/Mycosporine`, an HGT candidate search) holds a 5,000-genome protein database. A DIAMOND search of six *Phaffia* and older query proteins against it was started on 2026-11-21. It **hit the 2-hour time limit and was cancelled**. `diamond_hits.tsv` is empty. The tree-placement job that depended on it never started. So no candidate list exists. Earlier, and from the owner's note: no horizontal gene transfer has been identified yet; the earlier work was about finding candidates first.
+An earlier project folder (`/bigdata/stajichlab/shared/projects/Mycosporine`, an HGT candidate search) holds a 5,000-genome protein database (56,670,804 sequences). A DIAMOND search of six queries against it (three *Phaffia* proteins WEV88679.1 to WEV88681.1 and three older queries) was run twice (MEASURED from `sacct` and the logs; scripts, run record and tables in `candidate_search/mycosporine/`).
 
-The search needs a smaller query set or a longer time limit (PROPOSED).
+- **First run, 2026-11-21 (job 32359412):** it hit the 2-hour limit (128 CPUs, `short`) and was cancelled. It wrote no hits, and the placement job that depended on it was cancelled.
+- **Second run, 2026-11-22 (jobs 32374778 and 32374779):** the search finished in 4 min 38 s (32 CPUs, 2-day limit) with 29,880 pairwise alignments. The placement job finished in 12 min 27 s and built FastTree trees for DDGS, OMT and ATPG.
+
+After the filter (E-value at most 1e-20, query and subject coverage at least 0.5), the hits are:
+
+| Family | Older queries (proteins / genomes) | *Phaffia* queries (proteins / genomes) |
+|---|---|---|
+| ATPG | 2,334 / 2,180 | 1,826 / 1,767 |
+| DDGS | 2,000 / 1,931 | 1,954 / 1,904 |
+| OMT | 4,345 / 2,893 | 4,008 / 2,836 |
+
+2,254 genomes have hits in at least two of the three families. Of these, 1,547 have all three, and 1,755 have both DDGS and ATPG. In 714 genomes the closest DDGS and ATPG hits are 1 gene apart on one contig, and in 1,405 they are at most 5 genes apart. By phylum the 2,254 genomes are Ascomycota 2,027, Basidiomycota 197, Chytridiomycota 3, Zoopagomycota 1, and 26 with no phylum recorded.
+
+**These are family hits, not a mycosporine capability call.** The older DDGS query (B2VZE7) is annotated in UniProt as 2-epi-5-epi-valiolone synthase and the older OMT query (A1C9L2) as a catechol O-methyltransferase; both families are broad. The FastTree trees were built but not examined here. No horizontal gene transfer has been identified, and none is claimed. The earlier work was about finding candidates first.
+
+Not done here: reading the trees, placing the hits relative to the decoys, and any test of gene order against a background (PROPOSED).
 
 ## 4. What the tables can be used for now
 
 - As a reference of curated, quote-checked enzyme links with the tier attached. A T3 link is an annotation. It is not an assay.
-- As the definition of steps for a census: protein family per step, optional steps, alternative routes, and decoy proteins (121 decoy references pass the existence and sequence checks).
+- As the definition of steps for the census: protein family per step, optional steps, alternative routes, and decoy proteins (121 decoy references pass the existence and sequence checks). The three pathway reports use these tables.
 - As a list of known gaps. Torularhodin, dopachrome onward, and the two mycosporine steps without an enzyme cannot be searched for. The census can report only the steps that have a defined family.
 
-## 5. What happened when the corpus was compared with the genomes
+## 5. The corpus comparison
 
-Counts in this section are REPORTED by the EBC agent (corpus version `quant_v5`) unless marked otherwise. The gate was fixed before counts arrived: at least 6 capable accessions, at least 3 of them showing the compound, and a positive-control cohort at 3 accessions. The thresholds were not lowered afterward.
+The comparison of these pathways with the metabolite corpus (EBC `quant_v5`) failed its pre-set detectability gate for fungal carotenoids, melanin and MAAs, and was not run. A result below the gate means "not testable", not "no effect". The counts, the gate and the reasons a null cannot be read as absence are on [the pathway and corpus report](pathway_corpus.html).
 
-| Target | Fungal-reference accessions showing it | Gate |
-|---|---|---|
-| β-carotene, zeaxanthin, canthaxanthin | 0 of 84 each | Fail |
-| Astaxanthin, retinal, torulene | 1, 2 and 0 of 84 | Fail |
-| Melanin library names | 5 of 7 names zero; L-DOPA 0 fungal groups | Fail |
-| Melanin formulas | 10 to 35% of groups in every cohort | Background, not evidence |
-| MAAs in fungi | 0 of 82 | Fail |
-| MAAs in marine samples | 36 of 87 marine accessions against 216 of 5,379 others; odds ratio 16.9 | Positive control only |
+## 6. Owner decisions on the curated tables
 
-A weaker result than the gate is "not testable", not "no effect". The marine MAA signal shows that MAAs are present in marine samples. It does not show who made them; cyanobacteria, algae, fungi and animals that take MAAs up all occur there (UNVERIFIED).
-
-Reasons a null cannot be read as absence (none resolved): the compound is not extracted or ionised by the corpus methods; the cultures do not express the pathway; melanin is polymeric, so the monomer is absent; the library lacks the names; the fungal reference set is small and dominated by yeasts that do not make these compounds. Full detail is in [the pathway and corpus report](pathway_corpus.html).
-
-## 6. What is needed before a census
-
-These are the owner's decisions. The full lists are in `refs/<pathway>/UNVERIFIED.md` and the review packet.
-
-1. **Strict or context reading of the quote rule.** The strict reading is in the tables. Under the context reading, carG and SDH1 stay T1a and the carotenoid and DHN route tiers rise.
-2. **Entries with no UniProt gene name** (Q9HFV6, Q2TL94, and ORF-name-only entries such as A0A1S9DK56): write a rule or drop them.
-3. **GenBank-only *Phaffia* references:** accept a record that cites the paper as the tie, or not.
-4. **Open per-pathway items** listed in section 3.
-
-After these, the census can run: count genes per step per genome, report route completeness per organism, and keep tiers attached to every claim. I propose a start on the *Phaffia* genomes (a pathway with a known fungal reference) and on *Aspergillus* melanin (DHN) genes, since both have verified T1 references. This is a proposal and has not been tested.
+Decided on 2026-11-22 (`docs/superpowers/notes/2026-11-22-owner-decisions.md`): the strict reading of the quote rule, and a gene-name rule for references whose UniProt entry has none (with working names for four accessions). Still open: whether a GenBank-only *Phaffia* reference may be tied to its paper by the record's citation, and the per-pathway items in section 3. The decisions made during the census runs are in the "Owner decisions" sections of the three pathway reports. The census was run before every item was settled, so every result is `PROVISIONAL`.
 
 ## 7. Not done here
 
-- No census on real data for any pathway.
+- No called pathway genes. The census on real data (search and tree placement of 23,376 genomes) is in the three pathway reports. Every result is `PROVISIONAL`, and a placed hit is a protein in a tree region, not a tested enzyme.
 - No bench work, no chemical identification, no full-text reading of the cited papers.
 - No corpus comparison for fungal carotenoids, melanin or MAAs (gate failed).
 - No fungal MAA gene list beyond *Phaffia rhodozyma*.
-- No homology-based candidate search for mycosporine genes in other fungi (the job was cancelled).
+- No reading of the trees from the candidate search for mycosporine genes in other fungi (section 3.5), and no horizontal gene transfer call.
 - No antiSMASH cluster call for these pathways. The antiSMASH work for the EBC pilot (see the BGC subset note) does not target pigment clusters.

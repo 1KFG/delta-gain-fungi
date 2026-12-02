@@ -1,0 +1,2255 @@
+locustag	species	phylum	class	DDGS	OMT	ATPG	min_gene_distance_ATPG_DDGS	min_gene_distance_DDGS_OMT	min_gene_distance_ATPG_OMT	phaffia_ddgs_hit	phaffia_atpg_hit
+F004230E	Thelonectria discophora	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F00901EC	Calonectria fujianensis	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F0095C7F	Paecilomyces niveus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F009D8E7	Neohortaea acidophila	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F009EA01	Aspergillus cavernicola	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F00B2096	Penicillium cinerascens	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F00BCD1C	Macroventuria anomochaeta	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F01023E8	Cryphonectria radicalis	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F0107072	Xanthoria sp. 2 TBL-2021	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	False
+F0107ED6	Cryphonectria japonica	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F0110190	Alternaria gaisen	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F0110880	Hypocreales sp. ML197-S3	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F0141B12	Alternaria sp. KAS5449	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F019F81D	Cladosporium sp. MBC 237	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F01B2F5E	Periconia sp. R9002	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F01E0868	Meira nashicola	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+F0220420	Cronartium quercuum	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+F022FB28	Gomphillus americanus	Ascomycota	Lecanoromycetes	1	2	2	2	1	1	True	True
+F025832A	Pseudozyma hubeiensis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F02703F5	Wilcoxina mikolae	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F029BB50	Microcera coccophila	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F02F8254	Fusarium sororula	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F032D0A8	Daldinia sp. EC12	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F0349401	Fusarium graminearum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F036E946	Aspergillus caelatus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F03E969F	Fusarium luffae	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F03F3572	Zasmidium citrigriseum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F04178F9	Orbilia blumenaviensis	Ascomycota	Orbiliomycetes	1	0	1	1	NA	NA	True	True
+F042DB9A	Hermanssonia centrifuga	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F04328D8	Talaromyces piceae	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	241	False	False
+F046E6EB	Colletotrichum sp. SAR 10_99	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F047FDF8	Pestalotiopsis sp. DP-2020a	Ascomycota	Sordariomycetes	0	1	1	NA	NA	NA	False	True
+F0483298	Xylographa bjoerkii	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F04BAADE	Fusarium mundagurra	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F05131DB	Penicillium cf. viridicatum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F051BE95	Emericellopsis terricola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F052D549	Phoma sp. ATCC 74077	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F0530086	Massariosphaeria phaeospora	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F05584FD	Exophiala lecanii-corni	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F0563499	Cryptococcus sp. GC_Crypt_3	Basidiomycota	Tremellomycetes	1	1	1	1	NA	NA	True	True
+F05D3311	Aspergillus vadensis	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F05F1A86	Auricularia sp. M13	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F060A7B7	Fusarium austroafricanum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F0625E0F	Kwoniella heveanensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F06270D0	Calonectria multiphialidica	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F0635A13	Ascodesmis sphaerospora	Ascomycota	Pezizomycetes	1	1	1	1	NA	NA	True	True
+F0640D9B	Morchella sp. 2018-W16	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F065094A	Xylaria sp. FL0064	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F0658F4E	Fusarium sp. PT	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F0671374	Aspergillus quadricinctus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F067C6D1	Meristemomyces frigidus	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F0693843	Xanthoparmelia taractica	Ascomycota	Lecanoromycetes	2	1	1	1	1	2	True	True
+F06943D4	Beauveria sp. NWAFU-1	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F06B7C67	Talaromyces sp. F31	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F06FAB2C	Fusarium sp. NRRL 29148	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F0702E76	Lasiodiplodia sp. COLG20	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+F071287E	Bipolaris cookei	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F072A9EB	Stachybotrys elegans	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F072FF26	Annulohypoxylon bovei	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F073E6E8	Ciboria shiraiana	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+F074AE29	Verticillium isaacii	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F074B56F	Macrophomina phaseolina	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F0779CA9	Sphaerulina populicola	Ascomycota	Dothideomycetes	1	1	0	NA	NA	NA	True	False
+F077DD14	Aspergillus sp. F3601	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F078427D	Venturia inaequalis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F0791C14	Didymosphaeria variabile	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F079D37E	Talaromyces sp. PF3502	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F07B297C	Thelonectria rubi	Ascomycota	Sordariomycetes	1	2	1	3	1	2	True	True
+F08016EA	Hypoxylon fragiforme	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F0802B45	Xylaria sp. MSU_SB201401	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F0802BE4	Aspergillus spinulosporus	Ascomycota	Eurotiomycetes	0	1	2	NA	NA	NA	False	True
+F0820830	Gyromitra sp. 13 AD-2024	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F084B443	Oidium heveae	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F084B9C9	Annulohypoxylon maeteangense	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F085045E	Cronartium ribicola	Basidiomycota	Pucciniomycetes	2	0	1	NA	NA	NA	True	True
+F089B7A0	Hymenoscyphus koreanus	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F08BED7C	Pseudozyma thailandica	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+F08DF36E	Fusarium proliferatum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F09002BB	Alternaria sp. KAS5477	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F093BB82	Daldinia childiae	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F09425E6	Phialocephala subalpina	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F0943129	Hyaloscypha bicolor	Ascomycota	Leotiomycetes	2	1	1	2	1	1	True	True
+F0959EAC	Fusarium stilboides	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F0969518	Cronartium comandrae	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+F09FC65B	Penicillium sp. G339	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F09FEC9D	Chrysoporthe puriensis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F0A483AA	Apiospora koreana	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F0A85D71	Penicillium crystallinum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F0AA1731	Talaromyces variabilis	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	194	False	False
+F0ABA25A	Penicillium pancosmium	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F0AEDD87	Pseudopestalotiopsis chinensis	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F0AF3B58	Saitozyma sp. JCM 24511	Basidiomycota	Tremellomycetes	2	1	0	NA	NA	NA	True	False
+F0B869ED	Talaromyces sp. PF30-5	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F0B94504	Calycina herbarum	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F0BB1062	Cystobasidium sp. 2NF920	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F0BEA8A4	Ustilago cynodontis	Basidiomycota	Ustilaginomycetes	1	0	1	6	NA	NA	True	True
+F0BFFC0E	Microcyclospora pomicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F0C18633	Colletotrichum fioriniae	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+F0C21537	Xanthoria mediterranea	Ascomycota	Lecanoromycetes	1	0	1	1	NA	NA	True	False
+F0C281F5	Calonectria pteridis	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F0C34388	Cercospora zeina	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F0C55BEB				1	1	1	2	1	1	True	True
+F0C60497	Pseudocercospora vitis	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F0C7775F	Colletotrichum lupini	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+F0C79DD1	Colletotrichum spaethianum	Ascomycota	Sordariomycetes	1	1	1	47	1	48	True	True
+F0C97111	Penicillium aurantiogriseum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F0CC72A5	Fusarium drepaniforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F0CF2E68	Naganishia randhawae	Basidiomycota	Tremellomycetes	1	2	1	1	1	2	True	True
+F0CF6B68	Epichloe gansuensis	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F0D08076	Xylographa parallela	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F0D1FFF6	Penicillium nucicola	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F0D7B4BF	Dermatocarpon miniatum	Ascomycota	Eurotiomycetes	2	1	1	11	1	12	True	True
+F0D7C58D	Talaromyces purpureogenus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F0D82A64	Cordyceps fumosorosea	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F0DEAB5F	Didymella keratinophila	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F0DF40D6	Bipolaris maydis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F0E157EE				1	1	1	1	NA	NA	True	True
+F0E3C1D0	Sarocladium implicatum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F0E3EC65	Myriosclerotinia curreyana	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F0E6B391	Fonsecaea pugnacius	Ascomycota	Eurotiomycetes	1	0	2	1	NA	NA	True	True
+F0E79BD2	Exophiala sideris	Ascomycota	Eurotiomycetes	1	2	2	3	1	2	True	True
+F0E902FF	Cetradonia linearis	Ascomycota	Lecanoromycetes	0	1	1	NA	NA	3	False	True
+F0E9A7DC	Xylariaceae sp. X3-2	Ascomycota	Sordariomycetes	1	1	1	1	2	3	True	True
+F0ED08AA	Trichothecium sympodiale	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F0EE5036	Neonectria hederae	Ascomycota	Sordariomycetes	1	2	1	6	1	5	True	True
+F0F12694	Aspergillus sp. 2NF925	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F0F543A9	Neonectria neomacrospora	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F0F5A4C0	Hypoxylon sp. FL1284	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F0F7551A	Colletotrichum sansevieriae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F0F88B1D	Pseudopestalotiopsis theae	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F0F98B13	Monosporascus sp. 5C6A	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F0FD439D	Paramyrothecium foliicola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F0FDE551	Penicillium angulare	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F100D791	Pseudevernia furfuracea	Ascomycota	Lecanoromycetes	2	1	1	1	2	3	True	True
+F1021FF8	Moesziomyces globuligerus	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F103B73A	Beauveria medogensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F1047864	Aspergillus sp. S1903S	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F106BE0C	Apiospora kogelbergensis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F106CBAC	Colletotrichum asianum	Ascomycota	Sordariomycetes	1	1	1	54	1	55	True	True
+F109D5D4	Ustilago bromivora	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+F10A3DEB	Cadophora malorum	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F1101860	Aspergillus aculeatinus	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F1126D48	Cadophora luteo-olivacea	Ascomycota	Leotiomycetes	2	1	2	2	1	1	True	True
+F112B1B0	Camillea tinctor	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F1168AC6	Taphrina populina	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F1178BA8	Stenocarpella maydis	Ascomycota	Sordariomycetes	1	1	2	1	1	2	True	True
+F117BA10	Alternaria brassicae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F118BAA0	Parmelia sp. 050094	Ascomycota	Lecanoromycetes	2	0	1	1	NA	NA	True	True
+F11C0976	Colletotrichum liriopes	Ascomycota	Sordariomycetes	1	1	1	48	1	49	True	True
+F11CF42C	Penicillium sp. G342	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F11E4BAA	Purpureocillium lilacinum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F1200940	Pseudonectria buxi	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F12304B5	Peniophora sp. CBMAI 1063	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F1242A49	Aspergillus udagawae	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F1249C48	Cladosporium sphaerospermum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F12548D5	Fusarium tardichlamydosporum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F12A4DD3	Aspergillus sp. R2804	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F12A5B84	Talaromyces sp. PYS2103	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F12B7463	Sphaerulina vaccinii	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F12CCB7E	Diaporthe eres	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F12F80DC	Fusarium langsethiae	Ascomycota	Sordariomycetes	1	1	1	1	644	645	True	True
+F1302C10	Talaromyces rugulosus	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	321	False	False
+F130BCDF	Cystobasidium minutum	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F130D510				1	1	0	NA	1	NA	True	False
+F1342BBD	Sclerotinia borealis	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F1356FE3	Venustampulla echinocandica	Ascomycota	Leotiomycetes	0	1	1	NA	NA	NA	False	False
+F136007B	Exophiala sp. CCFEE 6169	Ascomycota	Eurotiomycetes	1	2	2	3	1	2	True	True
+F13BC270	Aspergillus egyptiacus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F13C5D7B	Fusarium hostae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F13D4453	Fusarium cerealis	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F13F3617	Vermiconidia calcicola	Ascomycota	Dothideomycetes	1	2	2	3	1	2	True	True
+F140786E	Pestalotiopsis fici	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F1422E8E	Cladonia stellaris	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F1458033	Mycocentrospora acerina	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F146031A	Fusarium sp. NRRL 66739	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F14CC972	Ascochyta pisi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F150DC21	Penicillium maclennaniae	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F1558300	Fusarium mesoamericanum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F155A5CF	Penicillium sp. WT45	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F15638F7	Clonostachys rosea	Ascomycota	Sordariomycetes	1	3	1	NA	1	NA	True	True
+F157B2F6	Lepraria neglecta	Ascomycota	Lecanoromycetes	0	2	1	NA	NA	3	False	True
+F15C01D5	Aspergillus ustus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F15C830A	Penicillium desertorum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F15CDDD3	Lecanosticta acicola	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F15E165C	Penicillium sp. MT45	Ascomycota	Eurotiomycetes	1	4	1	2	1	1	True	True
+F161E645	Talaromyces sp. PL2406	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F1627639	Fusarium sp. NRRL 25303	Ascomycota	Sordariomycetes	1	3	1	1	NA	NA	True	True
+F162A3E2	Maublancomyces accumbens	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F164FF43	Pyrenophora tritici-repentis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F1668EC8	Penicillium chrysogenum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F1670049	Lithohypha guttulata	Ascomycota	Eurotiomycetes	1	1	1	461	1	462	True	True
+F167DED9	Neofusicoccum cordaticola	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F1695080	Ceraceosorus bombacis	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+F169CFA2	Stagonosporopsis chrysanthemi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F16A5543	Fusarium begoniae	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F16D4091	Fusarium gerlachii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F16D54EC	Botryosphaeria agaves	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F16D9727	Thermoascus crustaceus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F16EB77A	Penicillium canariense	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F172D52C	Stagonosporopsis rhizophila	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F175098E	Herpotrichia juniperi	Ascomycota	Dothideomycetes	1	1	1	3	NA	NA	True	True
+F176AED0	Fusarium subglutinans	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F1791008	Didymobotryum rigidum	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F179D8A2	Pyricularia urashimae	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F17E6A32	Venturia effusa	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F180DDBB	Xylographa trunciseda	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F1823ED8	Massarina eburnea	Ascomycota	Dothideomycetes	2	1	1	2	1	1	True	True
+F18311DC	Candelaria pacifica	Ascomycota	Candelariomycetes	1	1	1	1	1	2	True	True
+F189A706				1	1	1	2	1	1	True	True
+F18A2215	Monilinia fructicola	Ascomycota	Leotiomycetes	1	2	0	NA	1	NA	True	False
+F18A5EC4	Tilletia horrida	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+F18A64F7	Fusarium avenaceum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F18AEF34	Penicillium turbatum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F18F3475	Exophiala oligosperma	Ascomycota	Eurotiomycetes	1	2	2	4	1	3	True	True
+F1907BFA	Aureobasidium subglaciale	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1929034	Fusarium boothii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F192E294	Pseudophaeomoniella oleicola	Ascomycota	Eurotiomycetes	1	1	1	2	1	3	True	True
+F19322EB	Aspergillus sp. PA40-03	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F1932811	Udeniomyces megalosporus	Basidiomycota	Tremellomycetes	1	1	1	2	1	1	True	True
+F1936884	Neopestalotiopsis sp. PM2101E	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+F193A177	Phaeosphaeria sp. A1 3.1a	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F194583B	Calonectria aciculata	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F194D3D4	Cryphonectria nitschkei	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F196B698	Pseudopithomyces chartarum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F197696E	Aspergillus nidulans	Ascomycota	Eurotiomycetes	1	3	2	2	1	1	True	True
+F1978098	Fusarium sp. MBC 181	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F197885B	Colletotrichum orbiculare	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F19C6243	Aspergillus sp. S3505	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F19DB45F	Talaromyces stipitatus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F19F3CAE	Allantophomopsis cytisporea	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+F19F6843	Xylographa pallens	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F1A38812	Penicillium odoratum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F1A5D184	Amphichorda felina	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F1A69A01	Venturia nashicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1AA251F	Penicillium longicatenatum	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F1ACBC8B	Clarireedia jacksonii	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F1AD76A5	Diaporthe amygdali	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F1AE69A1	Pestalotiopsis sp. IQ-011	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F1AEF5A0	Colletotrichum plurivorum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F1B3B896	Alternaria solani	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1B4BC9D	Ilyonectria destructans	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F1B7058F	Drepanopeziza brunnea	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F1B8127F	Aurifilum marmelostoma	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F1B8C6CE	Ustilago loliicola	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F1B8D260	Paecilomyces sp. COH1141	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F1BB8A46	Beauveria bassiana	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F1BC9084	Zymoseptoria brevis	Ascomycota	Dothideomycetes	0	1	1	NA	NA	NA	False	True
+F1BED1D7	Gyromitra sp. 'persicula'	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F1BF5FE9	Fusarium nisikadoi	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F1C143CC	Lachnellula hyalina	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+F1C2DDC0	Clathrospora elynae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1C48C45	Aspergillus wentii	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F1C75CF5	Colletotrichum sp. SAR 10_96	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F1C7CE95	Aspergillus sp. PYS4241	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F1CFC8CC	Cyanodermella asteris	Ascomycota	Lecanoromycetes	1	2	1	2	1	1	True	True
+F1D218CE	Ascochyta fabae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1D23492	Aschersonia sp. MBC 593	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F1D46216	Aspergillus sp. ADI1	Ascomycota	Eurotiomycetes	0	1	2	NA	NA	NA	False	True
+F1D5645A	Xylariaceae sp. FL0804	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F1D675FC	Fusarium setosum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F1D950EF	Cercospora citrullina	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F1D98AE3	Fusarium solani-melongenae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F1D9984E	Myrmaecium sp. VS I D KN 1	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F1DA4542	Didymella exigua	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F1DC2EE7	Penicillium sp. 32 TS-2023	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F1DD88B0	Aspergillus sp. MA 6038	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F1DF4763	Aspergillus sp. PB4105	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F1DF6270	Diaporthe caulivora	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F1DFE787	Fusarium heterosporum	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F1E155D2	Penicillium sp. HKF2	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F1E3126C	Penicillium sp. PH3801	Ascomycota	Eurotiomycetes	1	2	1	2	1	1	True	True
+F1E40D87	Nectriaceae sp. PG4201	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F1E54BA0	Scleromitrula shiraiana	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F1E56FA4	Moesziomyces aphidis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F1E684E1	Xylaria curta	Ascomycota	Sordariomycetes	2	1	0	NA	1	NA	True	False
+F1E7544A	Hypoxylon cercidicola	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F1EA0705	Alternaria sp. DET2104	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1EA517E	Gyromitra esculenta	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F1EF4CCD	Fusarium falciforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F1EF73D4	Sarocladium strictum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F1EF9300	Bipolaris gigantea	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1F5D2E0	Phaffia tasmanica	Basidiomycota	Tremellomycetes	1	0	1	1	NA	NA	True	True
+F1F9A3A2				2	2	2	2	1	1	True	True
+F1FA1244	Epichloe uncinata	Ascomycota	Sordariomycetes	2	2	2	2	1	1	True	True
+F1FAA3A7	Bipolaris sorokiniana	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F1FB531C	Fusarium hainanense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F1FBD2D2	Saxispiralis lemnorum	Ascomycota	Dothideomycetes	1	1	1	8	1	9	True	True
+F1FCBF29	Aureobasidium sp. P6	Ascomycota	Dothideomycetes	1	1	1	NA	1	NA	True	True
+F2010C19	Dacryopinax spathularia	Basidiomycota	Dacrymycetes	1	1	1	1	2	1	True	True
+F20212AA	Saitozyma podzolica	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F207BA59	Cladophialophora brunneola	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F207BBFB	Halenospora varia	Ascomycota	Leotiomycetes	1	1	1	3	1	2	True	True
+F2098371	Alternaria cf. alternata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F20A5187	Exophiala dermatitidis	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F20DD301	Aspergillus cvjetkovicii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F20E0DA5	Phoma sp. RAV-16-625	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F20E334F	Hypoxylon perforatum	Ascomycota	Sordariomycetes	2	1	1	1	1	2	True	True
+F21010A9	Annulohypoxylon sp. FPYF3050	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F2107A80	Pestalotiopsis sp. CR013	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F2119E6B	Colletotrichum trifolii	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F212459B	Neonectria galligena	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F2137557	Trimorphomyces papilionaceus	Basidiomycota	Tremellomycetes	1	1	2	1	1	2	True	True
+F213F054	Balansia obtecta	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F21421D8	Drechslera avenae	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F21658D1	Scorias spongiosa	Ascomycota	Dothideomycetes	1	1	1	8	1	7	True	True
+F2196703	Diaporthe nobilis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F21F0DBC	Fusarium nematophilum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F2204574	Discina warnei	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F220A301	Fonsecaea nubica	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F220D13E	Candida dendrica	Ascomycota	Saccharomycetes	1	1	0	NA	NA	NA	False	False
+F221AC59	Claviceps pusilla	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F22385DF	Maublancomyces geogenius	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F2245B52	Cytospora leucostoma	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F2247F68	Sporormia fimetaria	Ascomycota	Dothideomycetes	1	1	1	1	1	2	True	True
+F2277114	Aspergillus costiformis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F227A21C	Diplocarpon coronariae	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F2286AD3	Dothideomycetes sp. NU200	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F2293137	Fusarium ambrosium	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F22B89FB	Colletotrichum ledebouriae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F22C6CAA	Colletotrichum simmondsii	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F232C3BA	Fusarium gaditjirri	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F2343DA3	Shiraia bambusicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2346391	Neonectria sp. DH2	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F235B3C9	Dothistroma septosporum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F2362104	Diplodia sapinea	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2381808	Lasiodiplodia sp. KE8409	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F23B55D4	Irpex sp. P115-07	Basidiomycota	Agaricomycetes	1	0	2	NA	NA	NA	True	True
+F23B95B1	Fusarium piperis	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F23D2203	Gyromitra sp. 6 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F240940E	Curvularia lunata	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F2446B61	Spiromastix sp. SCSIO F190	Ascomycota	Eurotiomycetes	1	1	0	NA	NA	NA	True	False
+F245D303	Aspergillus sp. 2663	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F24602C9	Botrytis porri	Ascomycota	Leotiomycetes	1	2	1	124	1	125	True	True
+F246FCB4	Metschnikowia matae	Ascomycota	Pichiomycetes	1	1	0	NA	NA	NA	False	False
+F247C67E	Aspergillus persii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F2485A31	Fusarium cf. aywerte	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F24A6A05	Exutisphaerella laricina	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F24A738D	Fusarium albidum	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F24CB608	Aspergillus proliferans	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F252DF2F	Lachnellula suecica	Ascomycota	Leotiomycetes	1	2	2	2	1	1	True	True
+F2549BC5	Ramichloridium luteum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F254C7F2	Oleoguttula sp. CCFEE 5521	Ascomycota	Dothideomycetes	1	1	2	2	1	1	True	True
+F25515A8	Fusarium anthophilum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F25738B3	Sclerophora amabilis	Ascomycota	Coniocybomycetes	1	2	1	1	1	2	True	True
+F25843CD	Sclerotinia asari	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F258EECB	Stictis urceolata	Ascomycota	Lecanoromycetes	1	1	1	2	1	1	True	True
+F259F2FE	Botrytis paeoniae	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F25C9B55	Ramularia endophylla	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F25D5F36	Fusarium austroamericanum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F25E2E71	Colletotrichum kahawae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F25EF280	Fusarium ussurianum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F262175B	Penicillium taxi	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F262CABF	Didymella arachidicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2645225	Naganishia sp. IF7SW-B1	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F265B02D	Fusarium illudens	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F265B4E0	Pseudocercospora cruenta	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F26689A0	Cercospora nicotianae	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F26696B3	Penicillium carneum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F266E7AC	Hyaloscypha finlandica	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F267B22A	Saxophila tyrrhenica	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F26C659B	Fusarium devonianum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F26D28C6	Colletotrichum cuscutae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F26DAD4A	Peltula sp. TS41687	Ascomycota	Lichinomycetes	1	1	1	3	1	4	True	True
+F26DE346				1	2	1	2	1	1	True	True
+F271FE36	Cryomyces minteri	Ascomycota	Dothideomycetes	2	2	1	2	1	1	True	True
+F272810D	Fusarium penzigii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F272F6E1	Melampsora americana	Basidiomycota	Pucciniomycetes	2	0	2	NA	NA	NA	True	True
+F2759D9E	Diaporthe helianthi	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F2784966	Erythrobasidium hasegawianum	Basidiomycota	Cystobasidiomycetes	2	0	2	1	NA	NA	True	True
+F27877B3	Aspergillus amstelodami	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F27D6224	Talaromyces sp. PX2802	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F27D7B79	Cyphellophora attinorum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	True
+F27DFAFE	Plenodomus libanotidis	Ascomycota	Dothideomycetes	1	1	1	1	1	2	True	True
+F27DFD71	Penicillium sp. PF1803	Ascomycota	Eurotiomycetes	1	3	1	NA	NA	3	False	False
+F27FA8ED	Botrytis hyacinthi	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F281530D	Fusarium napiforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F28635A6	Fusarium sp. NRRL 53497	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F289AF5C	Acrocalymma vagum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F28BEF4A	Fusarium pseudoanthophilum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F28D8A82	Annulohypoxylon truncatum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F28EF405	Neogyromitra parma	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F29021A2	Aspergillus sp. PH3601	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F291B200	Pyrenochaeta sp. MPI-SDFR-AT-0127	Ascomycota	Dothideomycetes	2	1	1	2	1	1	True	True
+F2948AFF	Ceraceosorus guamensis	Basidiomycota	Exobasidiomycetes	2	0	1	NA	NA	NA	True	True
+F2952194	Chrysoporthe austroafricana	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F295EF12	Penicillium roqueforti	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F2967D9E	Penicillium sp. C7 2024	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F2985E37	Aspergillus clavatus	Ascomycota	Eurotiomycetes	1	2	2	2	1	1	True	True
+F29987C0	Aspergillus sp. R3607	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F29AB932	Elsinoe arachidis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F29FFA7D	Colletotrichum lentis	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F2A00177	Cladonia borealis	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F2A471A9	Penicillium polonicum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F2A5DC34	Arthrinium puccinioides	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F2AAD198	Fusarium sp. Na10	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F2ABFEC7	Letharia lupina	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F2AC92A6	Gallowayella cf. fulva	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F2AD0D27	Papiliotrema fonsecae	Basidiomycota	Tremellomycetes	1	0	1	1	NA	NA	True	True
+F2AD813A	Fusarium sp. MBC 438	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F2AE9633	Candelina mexicana	Ascomycota	Candelariomycetes	1	1	1	1	1	2	True	True
+F2B0FEBC	Septoriella neoarundinis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2B41FD7	Bjerkandera adusta	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F2B46393	Testicularia cyperi	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F2B55C23	Sporisorium reilianum	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F2B56E29	Ilyonectria mors-panacis	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F2B942F0	Ustilago hordei	Basidiomycota	Ustilaginomycetes	1	0	1	6	NA	NA	True	True
+F2BB6489	Phaffia australis	Basidiomycota	Tremellomycetes	1	0	1	1	NA	NA	True	True
+F2BB7E27	Elsinoe ampelina	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2BC1C4F	Cryptococcus sp. GC_Crypt_5	Basidiomycota	Tremellomycetes	1	1	1	1	NA	NA	True	True
+F2BD7AD2	Fusarium paranaense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F2BF8CFA	Rhizosphaera kalkhoffii	Ascomycota	Dothideomycetes	1	3	2	2	1	1	True	True
+F2C21852	Tuber magnatum	Ascomycota	Pezizomycetes	0	1	1	NA	NA	21	False	True
+F2C262E7	Ilyonectria robusta	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F2C3596E	Ophiocordyceps unilateralis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F2C9845E	Aschersonia sp. MBC 710	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F2CA1079	Eurotiales sp. R3503	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F2CB0BC5	Cercospora brassicicola	Ascomycota	Dothideomycetes	2	1	1	1	NA	NA	True	True
+F2CDC6BF	Claviceps sp. LM78 group G4	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F2CE10EF	Penicillium sp. MBC 424	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F2D081AD	Neonectria ditissima	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F2D15797	Leptoxyphium fumago	Ascomycota	Dothideomycetes	1	1	1	7	1	6	True	True
+F2D18BB7	Calonectria henricotiae	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F2D1C788	Alternaria atra	Ascomycota	Dothideomycetes	2	2	2	2	1	1	True	True
+F2D7ED74	Fusarium marasasianum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F2D7F341	Fusarium brevicatenulatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F2DCA7F9	Teratosphaeriaceae sp. CCFEE 6253	Ascomycota	Dothideomycetes	0	2	2	NA	NA	1	False	True
+F2DD6020	Aspergillus conjunctus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F2DF3BCD	Anthracocystis walkeri	Basidiomycota	Ustilaginomycetes	1	0	1	NA	NA	NA	True	True
+F2E2B494	Purpureocillium lavendulum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F2E46EAC	Umbilicaria muhlenbergii	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F2E6C237	Graphiopsis chlorocephala	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F2E7168E	Acarospora aff. strigata	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F2E7DB21	Penicillium fructuariae-cellae	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	False
+F2E938FC	Aspergillus sp. PB2407	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F2EE2E40	Penicillium italicum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	2	False	False
+F2EE48A7	Floridaphiala radiotolerans	Ascomycota	Dothideomycetes	1	1	2	2	1	1	True	True
+F2EE6837	Aaosphaeria pasadenensis	Ascomycota	Dothideomycetes	1	2	1	50	1	49	True	True
+F2EE82A6	Colletotrichum noveboracense	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F2EEDFC4	Colletotrichum tanaceti	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F2F08A28	Paecilomyces sp. M2902	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F2F0BE95	Cytospora piceicola	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F2F39887	Phialophora tarda	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F2F47168	Penicillium thymicola	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F2F728B9	Chrysoporthe syzygiicola	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F2F84183	Antrodiella citrinella	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+F2F8583B	Aspergillus biplanus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F2F88008				2	1	1	1	NA	NA	True	True
+F2F8C8DF	Pseudopyrenochaeta terrestris	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F2F91B1F	Ustilago crameri	Basidiomycota	Ustilaginomycetes	1	0	1	11	NA	NA	True	True
+F2F94472	Cladobotryum mycophilum	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F2FB3FF0	Thelonectria olida	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F300242E	Papiliotrema laurentii	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F30371DA	Xylariaceae sp. FL1272	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F307DB3A	Claviceps lovelessii	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F30B18A1	Fusarium sp. MBC 101	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F30CB335	Penicillium rolfsii	Ascomycota	Eurotiomycetes	1	2	1	NA	1	1	True	False
+F30F68F8	Penicillium sp. 91 TS-2023	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F310531C	Arthrocladium fulminans	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F312BF1F	Diaporthe destruens	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F315D462	Colletotrichum brevisporum	Ascomycota	Sordariomycetes	1	1	1	54	1	53	True	True
+F31724AE	Sporisorium graminicola	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F318FF88	Claviceps sp. Clav32 group G5	Ascomycota	Sordariomycetes	1	1	1	NA	NA	1	True	True
+F31A126E	Plectosphaerella cucumerina	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F31C1A2B	Oleoguttula sp. CCFEE 6159	Ascomycota	Dothideomycetes	1	1	1	NA	NA	1	True	True
+F31E2320	Penicillium griseoroseum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F31E694C	Penicillium biforme	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F322E0E7	Calonectria montana	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F3238142	Colletotrichum tropicicola	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F3255DA1	Fusarium siculi	Ascomycota	Sordariomycetes	1	3	1	1	NA	NA	True	True
+F3264CDE	Xylona heveae	Ascomycota	Xylonomycetes	1	1	1	1	1	2	True	True
+F3278E82	Colletotrichum phormii	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+F3279C04	Tricladium varicosporioides	Ascomycota	Leotiomycetes	1	1	1	3	1	2	True	True
+F32A42A6	Penicillium freii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F32D3341	Colletotrichum sp. JS-367	Ascomycota	Sordariomycetes	1	1	1	57	1	56	True	True
+F32F9D17	Penicillium sp. str. #12	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F3325C9B	Paecilomyces sp. PK2413	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F336EB25	Penicillium samsonianum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F33937AA	Aspergillus violaceofuscus	Ascomycota	Eurotiomycetes	1	7	2	2	1	1	True	True
+F33D041A	Fusarium sp. S18_2	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F33D5E14	Rutstroemia sp. NJR-2017a BVV2	Ascomycota	Leotiomycetes	1	1	1	132	1	133	True	True
+F3412C3F	Aspergillus tennesseensis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F34253C3	Colletotrichum siamense	Ascomycota	Sordariomycetes	1	1	1	54	1	55	True	True
+F34284C8	Auricularia heimuer	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F3459717	Ramularia coccinea	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F347EDEF	Lachnellula occidentalis	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F34B2731	Aspergillus bertholletiae	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F34C3522	Aspergillus intermedius	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F34CEB69	Pseudorhizina californica	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F34DEB74	Physcia stellaris	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F34E3C88	Calonectria honghensis	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F34E4A59	Fonsecaea multimorphosa	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F34E99B4	Shiraia sp. slf14	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+F3529545	Septoria petroselini	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F353016A	Choiromyces venosus	Ascomycota	Pezizomycetes	2	0	2	1	NA	NA	True	True
+F354BC4E	Neoascochyta sp. HWLR27	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3591727	Fusarium dlaminii	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F35B5D42	Kwoniella newhampshirensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F360FD8E	Exobasidium cylindrosporum	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+F3638870	Leptosphaerulina australis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F36687D7	Mixia osmundae	Basidiomycota	Mixiomycetes	1	0	1	1	NA	NA	True	True
+F3670BC7	Lasiodiplodia gonubiensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F36A162E	Piscidiscina leucoxantha	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F36F6845	Taphrina pruni	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F3716721	Pleurotus ostreatoroseus	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F3742110	Fusarium acutatum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F374C8FE	Metarhizium acridum	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F374E820	Diplodia scrobiculata	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F3781AE9	Penicillium parvum	Ascomycota	Eurotiomycetes	1	1	1	NA	NA	1	False	False
+F37B9BFE	Fusarium brasilicum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F37D78D3	Fusarium sp. NFCCI 5145	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F37DCAD7	Xylographa carneopallida	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F37E2F67	Phialophora chinensis	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F37E3B92	Claviceps ripicola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F383526F	Peniophora incarnata	Basidiomycota	Agaricomycetes	2	0	2	1	NA	NA	True	True
+F383E729	Ilyonectria sp. MPI-CAGE-AT-0026	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F3879F8B	Myriangium duriaei	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F38B0BE4	Aspergillus texensis	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F38C02BA	Fusarium scirpi	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F38DB309	Aspergillus ochraceus	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F38E7A32	Colletotrichum musae	Ascomycota	Sordariomycetes	1	1	1	53	1	52	True	True
+F38EBA79	Byssochlamys sp. IMV 00236	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F393BADB	Patellaria atrata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3953D74	Cadophora sp. MPI-SDFR-AT-0126	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F3969BD4	Cladosporium sp. SW67	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+F3990BF3	Pseudodiscina melaleucoides	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F399AC24	Sclerotinia nivalis	Ascomycota	Leotiomycetes	1	1	1	238	1	237	True	True
+F39F92AC	Fusarium sibiricum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F3A14B75	Xylariomycetidae sp. FL0641	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F3A20605	Aspergillus sp. MA 6037	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F3A563DB	Cryptococcus sp. GC_Crypt_2	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F3A7A970	Filobasidium globisporum	Basidiomycota	Tremellomycetes	1	1	1	1	2	3	True	True
+F3AAC4C4				1	0	1	8	NA	NA	True	True
+F3ACA4B4	Xylaria scruposa	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F3ADE0B5	Aspergillus sp. S2105	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F3ADF7A9	Diaporthe sp. PMI_573	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F3AF718B	Macrophomina tecta	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F3B086DC	Juglanconis sp. DMW523	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F3B0F809	Colletotrichum destructivum	Ascomycota	Sordariomycetes	1	1	1	40	1	41	True	True
+F3B33643	Apiospora rasikravindrae	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F3B73AF8	Clarireedia hainanense	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F3B9C8D6	Xylaria longipes	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F3BA29D6	Corynespora olivacea	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3BCDB18	Exophiala sp. CCFEE 6388	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F3BD46A3	Apiospora phragmitis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F3BE2732	Aspergillus sp. S3606	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F3BF97A4	Fusarium sp. Barmshour	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F3C43092	Epichloe sibirici	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F3C46C5A	Geopyxis carbonaria	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F3C79A11	Aspergillus austwickii	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F3C7EA2B	Fusarium succisae	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F3C979DD	Aureobasidium lini	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3C9A4DF	Podosphaera leucotricha	Ascomycota	Leotiomycetes	2	1	1	2	1	1	True	True
+F3C9EDF6	Penicillium dipodomyicola	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F3CCFD4D	Aspergillus sergii	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F3D18616	Penicillium sp. PG113-03A	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F3D3477A	Fusarium floridanum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F3D39655	Cladosporium cucumerinum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3D557EB	Claviceps sp. LM220 group G6	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F3D5FB6D	Neonectria punicea	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F3D799C5	Curvularia sp. IFB-Z10	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F3D7DC09	Arachnopeziza araneosa	Ascomycota	Leotiomycetes	1	3	2	1	1	2	True	True
+F3D7F7A0	Alternaria dauci	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3DB38C3	Claviceps capensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F3DB52D2	Fusarium sublunatum	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F3DC5624	Penicillium alfredii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F3DEADC9	Fonsecaea erecta	Ascomycota	Eurotiomycetes	1	1	1	2	1	1	True	True
+F3DF65DD	Claviceps bavariensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F3E102D1	Aspergillus sp. S3605	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F3E15B8F	Diatrype stigma	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F3E3E8C6	Xylariomycetidae sp. FL2044	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F3EA544D	Neonectria neomacrospora	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F3EB8A08	Colletotrichum australisinense	Ascomycota	Sordariomycetes	1	2	1	28	1	29	True	True
+F3EC2E4B	Cumuliphoma indica	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3ED356B	Diaporthe macadamiae	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F3EDAB34	Tremellales sp. FJII-L8-SW-PAB2	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F3EDE74C	Elaphomyces granulatus	Ascomycota	Eurotiomycetes	1	2	1	NA	NA	NA	True	False
+F3EE2CB6	Ascochyta koolunga	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3F0EB2B	Lasiodiplodia sp. KE8368	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3F3694E	Exserohilum rostratum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F3F5EEB1	Fusarium equiseti	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	False
+F3FF0E81	Ustilago sp. UG-2017a	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+F400FA7A	Fonsecaea monophora	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F401AB16	Gyromitra sp. 2 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F4022265	Pyricularia sp. MG12	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F404D741	Hymenotorrendiella dingleyae	Ascomycota	Leotiomycetes	1	1	1	3	1	2	True	True
+F40617A0	Fusarium sp. NRRL 47473	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F40622CD	Apiospora aurea	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F407732A	Cladosporium sp. IMV 00045	Ascomycota	Dothideomycetes	2	1	2	1	1	1	True	True
+F409CB94	Fusarium zealandicum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F40CD9FE	Penicillium canescens	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F40F1C72	Penicillium lividum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F4111E08	Alternaria sp. S3601	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4132733	Albifimbria verrucaria	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F413FD33	Fusarium veterinarium	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F4148206	Talaromyces sp. X2403	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	NA	False	False
+F41582AC	Naganishia albida	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F4198549	Moesziomyces antarcticus	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F41CC00D	Talaromyces proteolyticus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	851	False	False
+F41EED49	Nothopassalora personata	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F421854E	Aspergillus subversicolor	Ascomycota	Eurotiomycetes	1	2	1	1	NA	NA	True	True
+F4220373	Pseudonectria foliicola	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F42211FE	Naganishia onofrii	Basidiomycota	Tremellomycetes	1	2	1	1	1	2	True	True
+F425027C	Claviceps africana	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F425DF7C	Aspergillus oerlinghausenensis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F42703A8	Nectriaceae sp.	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F427BDDA	Epichloe inebrians	Ascomycota	Sordariomycetes	1	0	1	NA	NA	NA	True	True
+F42860F6	Penicillium sp. VS AB III KN 1	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F428E293	Parathielavia appendiculata	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F4295A44	Tilletia indica	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+F42ABF01	Penicillium solitum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F432CD16	Monosporascus sp. mg162	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F432CEE9	Irpex sp. M6601	Basidiomycota	Agaricomycetes	1	0	1	7	NA	NA	True	True
+F433CFFD	Diaporthe sp. DP-2020a	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4361BA3	Aspergillus sp. S1802E	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F43779CF	Plenodomus biglobosus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F437A0E2	Aspergillus tamarii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F437EF3D	Pyricularia sp. MG08	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4413E4B	Penicillium occitanis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F4418DD2	Penicillium hispanicum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F441B937	Kwoniella sp. DSM 27419	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F4426EAA	Colletotrichum tamarilloi	Ascomycota	Sordariomycetes	1	2	1	30	1	31	True	True
+F445B572	Diaporthe sp. NJD1	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4472A19	Monosporascus sp. GIB2	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F44861AD	Kwoniella mangrovensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F448A8E7	Ustilago tritici	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+F449D222	Curvularia geniculata	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F451B373	Byssothecium circinans	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	False
+F451F76B	Penicillium sp. VS I D KN 3	Ascomycota	Eurotiomycetes	0	7	1	NA	NA	1	False	False
+F45399A6	Xylaria nigripes	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F45560BE	Fusarium verrucosum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F456CF12	Pyricularia grisea	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F45E0824	Phaeosphaeria sp. H6.2b	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F462D03F	Pestalotiopsis sp. MUOB 440515	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F46674DC	Dissoconium aciculare	Ascomycota	Dothideomycetes	1	1	1	NA	NA	69	True	True
+F46947A5	Fusarium brasiliense	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F46A773D	Trizodia sp. TS-e1964	Ascomycota		1	1	1	NA	1	NA	True	True
+F46CAC72	Colletotrichum sp. SAR 10_77	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F46F929A	Fusarium globosum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F4702B1C	Colletotrichum sp. SAR11_59	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F4713C6D	Fusarium nepalense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4747A5A	Curvularia clavata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4782EB1	Fusarium sp. KOD 1611	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F479FA3D	Cryptococcus sp. GC_Crypt_6	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F47CADED	Tetracladium setigerum	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+F47DCC53	Microdochium bolleyi	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F48242C6	Fusarium sp. NRRL 66088	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4837512	Elsinoe perseae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F484F006	Chaenotheca gracillima	Ascomycota	Coniocybomycetes	1	2	1	1	1	2	True	True
+F4854D13	Talaromyces sp. PB3601	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F4885A19	Diaporthe capsici	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F488AC60	Talaromyces sp. PG4302	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F489DAB0	Candida sp. Y128-05C	Ascomycota	Pichiomycetes	1	2	0	NA	NA	NA	True	False
+F4907269	Arthrobotrys entomopaga	Ascomycota	Orbiliomycetes	1	0	1	1	NA	NA	True	True
+F49152D2	Talaromyces liani	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F49509F6	Fusarium sp. C39	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4960215	Scolecobasidium constrictum	Ascomycota	Dothideomycetes	1	1	1	31	1	30	True	True
+F496E9E3	Aspergillus brunneus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F4979311	Curvularia verruculosa	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F49C12FE	Seirophora lacunosa	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F49CBF26	Fusarium cf. solani	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F49CDC41	Aspergillus mulundensis	Ascomycota	Eurotiomycetes	1	2	2	2	1	1	True	True
+F4A05088	Rutstroemia sp. NJR-2017a WRK4	Ascomycota	Leotiomycetes	1	1	1	NA	NA	NA	True	True
+F4A3328E	Cladophialophora bantiana	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F4A4F7CC	Dothidotthia symphoricarpi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4A5652F	Penicillium sp. VS AB III KN	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F4A94E7F	Aspergillus rambellii	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F4AB9CF9	Fusarium sp. NRRL 53293	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F4ABCCAB	Antarctomyces pellizariae	Ascomycota	Leotiomycetes	1	1	1	2	1	3	True	True
+F4B1916C	Hydnotrya sp. 1 AD-2023	Ascomycota	Pezizomycetes	1	0	1	2	NA	NA	True	True
+F4B1D20E	Cercospora janseana	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F4B1F323	Aureobasidium melanogenum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4B37B8C	Xylaria sp. FL1777	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4B5FB71	Trypethelium eluteriae	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F4B6555B	Verpa conica	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F4B7591D	Penicillium sp. CMV-2018d	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F4B761FB	Fusarium papillatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4BDC673	Fusarium louisianense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F4BE1DDF	Dactylellina leptospora	Ascomycota	Orbiliomycetes	1	0	1	1	NA	NA	True	True
+F4BEB30D	Ophiocordyceps sinensis	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F4BF9E30	Pyricularia oryzae	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4C0C774	Pseudopyricularia cyperi	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4C12959	Aspergillus aculeatus	Ascomycota	Eurotiomycetes	1	5	2	1	NA	1	True	True
+F4C8EEBF	Umbilicaria vellea	Ascomycota	Lecanoromycetes	2	1	1	NA	1	NA	True	True
+F4C955BC	Penicillium sp. D2Mb	Ascomycota	Eurotiomycetes	1	2	1	2	1	1	True	True
+F4C9D27C	Paraconiothyrium sp. Pb-2020	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4CB99A7	Fusarium sp. FV32968	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F4CF2465	Ramularia collo-cygni	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F4D0033A	Pyricularia sp. CD86	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4D1177D	Pseudozyma sp. F8B2	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F4D32050	Aspergillus pseudocaelatus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F4D4E94A	Trematosphaeria pertusa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4DD30CC	Gyromitra venenata	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F4DEF86D	Ophiocordycipitaceae sp.	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F4E129E4	Epicoccum sorghinum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F4E47451	Erysiphe neolycopersici	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F4E553E6	Phialemonium inflatum	Ascomycota	Sordariomycetes	0	2	1	NA	NA	NA	False	False
+F4E85141	Xylaria telfairii	Ascomycota	Sordariomycetes	0	1	1	NA	NA	1	False	True
+F4E8663B	Fusarium irregulare	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F4EC2F60	Colletotrichum tropicale	Ascomycota	Sordariomycetes	1	1	1	53	1	54	True	True
+F4EC445A	Penicillium sp. BW_12	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F4ED2AAB	Cytospora piceae	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F4ED6F6D	Claviceps fusiformis	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F4EE55CC	Coleophoma cylindrospora	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F4EFA2BF	Phaeophleospora eucalypticola	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F4F1F935	Aspergillus sp. F3603	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F4F32FD8	Penicillium bialowiezense	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F4F4CD94	Candida saitoana	Ascomycota	Pichiomycetes	1	1	0	NA	NA	NA	True	False
+F4F6B3D4	Hamigera avellanea	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F4F77CCF	Lachnellula willkommii	Ascomycota	Leotiomycetes	1	2	2	2	1	1	True	False
+F4FB85E4	Tilletia setariae	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+F4FC39BC	Aciculosporium take	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F4FE3485	Mycoblastus sanguinarius	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F4FE6DAC	Meripilus lineatus	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+F501BD4E	Aspergillus sp. F3604	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F5027FD2	Talaromyces sp. PT3601	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F5033EDB	Filobasidium elegans	Basidiomycota	Tremellomycetes	1	1	1	1	2	3	True	True
+F5046C53	Colletotrichum musicola	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F5070E29	Stereum hirsutum	Basidiomycota	Agaricomycetes	2	0	1	3	NA	NA	True	True
+F50AECFA	Lojkania enalia	Ascomycota	Dothideomycetes	1	2	0	NA	NA	NA	True	False
+F50ECB17	Phialophora expanda	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F50F7ECF	Paramyrothecium roridum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F5140277	Fusarium newnesense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F515804B	Pezicula neosporulosa	Ascomycota	Leotiomycetes	2	4	1	2	1	3	True	True
+F51CCC22	Melampsora laricis-populina	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+F52017D9	Eutypella sp. D-1	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F520F104	Aureobasidium sp. TD-062	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F5218E9B	Recurvomyces mirabilis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F52CDC63	Cladosporium sp. MBC 869	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F52E1DAF	Gyalolechia ehrenbergii	Ascomycota	Lecanoromycetes	2	1	1	1	1	2	True	False
+F5327486	Rusavskia elegans	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F5361910	Ceriporiopsis andreanae	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F5362F83	Botrytis byssoidea	Ascomycota	Leotiomycetes	1	2	1	129	1	130	True	True
+F536B271	Penicillium sp. S1701	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F536E336	Aspergillus sp. S3602	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F538ACE1	Zasmidium cellare	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F53A149B	Cutaneotrichosporon sp. M94-02A	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F53B832E	Fusarium sp. NRRL 66335	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F53C7A8E	Coniella lustricola	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F53EBAD9	Colletotrichum graminicola	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F541BEB1	Beauveria sp. IMV 00265	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F5457454	Astrocystis sublimbata	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F546038A	Fusarium babinda	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F5461391	Pseudocercospora fuligena	Ascomycota	Dothideomycetes	1	3	1	1	NA	NA	True	True
+F5487CD4	Cladosporium oxysporum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F54934D7	Claviceps sp. LM84 group G4	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F54975D0	Alternaria novae-zelandiae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F54978DB	Nigrospora sphaerica	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F549BA07	Limonomyces culmigenus	Basidiomycota	Agaricomycetes	1	1	1	NA	1	NA	True	True
+F54A7E8F	Zymoseptoria tritici	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F54BC168	Aureobasidium sp. EXF-3399	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F54CF363	Alternaria tenuissima	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F54D5299	Melampsora occidentalis	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+F54F2CEB	Fusarium concolor	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F54F460E	Periconia sp. TS-2	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F55217E3	Cystobasidium sp. R9020	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F5564136	Gnomoniopsis sp. IMI 355080	Ascomycota	Sordariomycetes	1	3	1	1	1	2	True	True
+F556922A	Talaromyces sp. PF30-1C	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F55E0E22	Usnochroma carphineum	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F55EB956	Epichloe scottii	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F5614F2A	Fusarium sp. Ph1	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F562749D	Ophiocordyceps camponoti-saundersi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F5644656	Colletotrichum theobromicola	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F5659BD7	Hohenbuehelia grisea	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F565D87F	Naganishia vishniacii	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F566D936	Calonectria pseudoturangicola	Ascomycota	Sordariomycetes	1	3	0	NA	1	NA	True	False
+F5671B3D	Aspergillus sp. S1905	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F567B2D0	Evansstolkia leycettana	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F5696A53	Colletotrichum sp. SAR11_57	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F56B5128	Cordyceps sp. RAO-2017	Ascomycota	Sordariomycetes	1	1	1	NA	NA	1	True	True
+F56D6058	Alternaria sp. M3908	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F5701D2E	Fusarium solani	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5721576	Hypoxylon rubiginosum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F572A504	Pyrenophora teres	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F573F648	Torrubiellomyces zombiae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F574C1D2	Fusarium sp. JS626	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F577857D	Aspergillus quadrilineatus	Ascomycota	Eurotiomycetes	1	2	1	2	1	1	True	True
+F57803F5	Taphrina confusa	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F57A44D1	Mycosphaerella arachidis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F5821478	Aspergillus panamensis	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F5823D12	Aspergillus pseudonomiae	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	7	False	False
+F5840BC4	Lasiodiplodia iranensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F58820BB	Alternaria oregonensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F58BF6E3	Phlebia brevispora	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F58C3F34	Aspergillus latus	Ascomycota	Eurotiomycetes	1	0	2	1	NA	NA	True	True
+F58D65BD	Aspergillus lentulus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F59719F3	Pseudocercospora eumusae	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F59795AD	Aspergillus sp. R2305	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F597E6BA	Penicillium sp. DT28	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F599257B	Botrytis fragariae	Ascomycota	Leotiomycetes	1	2	1	133	1	134	True	True
+F59B27B6	Cladophialophora exuberans	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F59BDBC9	Exophiala mesophila	Ascomycota	Eurotiomycetes	1	0	1	1	NA	NA	True	True
+F5A183F8	Pyricularia sp. MG05	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5A51A0E	Penicillium tannophilum	Ascomycota	Eurotiomycetes	0	7	1	NA	NA	1	False	False
+F5A5DA09	Morchella conica	Ascomycota	Pezizomycetes	1	1	0	NA	2	NA	True	False
+F5A75CBA	Sphaerulina musiva	Ascomycota	Dothideomycetes	1	1	0	NA	NA	NA	True	False
+F5AECD74	Lichina confinis	Ascomycota	Lichinomycetes	1	1	1	2	1	3	True	True
+F5AF4373	Morchella sp. 2018-W22B	Ascomycota	Pezizomycetes	1	1	1	1	2	3	True	True
+F5AFAD6E	Maublancomyces montanus	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F5B0CF87	Aureobasidium sp. M94-06E	Ascomycota	Dothideomycetes	2	1	1	2	1	1	True	True
+F5B1FD30	Aureobasidium sp. EXF-12298	Ascomycota	Dothideomycetes	2	2	2	NA	NA	1	True	True
+F5B33603	Fusarium sp. FIESC RH6	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5B4F1E2	Fusarium agapanthi	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5B77D30	Filosporella fistucella	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F5B78CB2	Aspergillus diversus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F5BBC79C	Fusarium aywerte	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5C1E7AD	Aspergillus brunneoviolaceus	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F5C437B0	Emericellopsis atlantica	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F5CA16A7	Caloplaca aetnensis	Ascomycota	Lecanoromycetes	1	1	0	NA	1	NA	True	False
+F5CCB082	Aspergillus sp. PYS4201	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F5CD5806	Moelleriella libera	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F5D1CBEA	Naganishia friedmannii	Basidiomycota	Tremellomycetes	1	2	1	1	1	2	True	True
+F5D2787C	Diaporthe citrichinensis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F5D69F67	Akanthomyces lecanii	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F5D70F5B	Neonectria coccinea	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F5D8B8B3	Watsoniomyces obsoletus	Ascomycota	Lichinomycetes	1	1	1	NA	1	NA	True	True
+F5D8BF46	Xylaria bambusicola	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F5DE2E4D	Neofusicoccum parvum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F5E18D48	Phanerochaete carnosa	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F5E4AE17	Dothistroma pini	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F5E4D9CF	Xylaria polymorpha	Ascomycota	Sordariomycetes	0	1	1	NA	NA	1	False	True
+F5E6814F	Aspergillus versicolor	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F5E97B22	Neogyromitra brunnea	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F5EC2FDD	Varicellaria rhodocarpa	Ascomycota	Lecanoromycetes	1	2	1	1	1	2	True	True
+F5EF78DF	Morchella sextelata	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F5F07E7D	Terana coerulea	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F5F0AF9E	Corynespora cassiicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F5F12D60	Gloeophyllum trabeum	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F5F21687	Fusarium aethiopicum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F5F6A375	Pestalotiopsis sp. JCM 9685	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F5F6DC25	Aspergillus fumigatiaffinis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F5F6DD29	Pseudocercospora ulei	Ascomycota	Dothideomycetes	1	1	1	1	41	40	True	True
+F5F9F821	Pseudocercospora fijiensis	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F5FB0698	Aspergillus sojae	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F5FCF485	Passalora sequoiae	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F5FEB707	Aspergillus sp. R2302	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F5FF8F46	Claviceps digitariae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F6025E49	Penicillium mononematosum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F603B15E	Ramalina farinacea	Ascomycota	Lecanoromycetes	1	1	1	3	1	2	True	True
+F604C658	Botrytis medusae	Ascomycota	Leotiomycetes	1	2	0	NA	1	NA	True	False
+F605F0BC	Clonostachys rhizophaga	Ascomycota	Sordariomycetes	1	3	1	NA	1	NA	True	True
+F607B671	Cladosporium oxysporum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F608D644	Fusarium sp. DS 682	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F6092141	Hymenoscyphus salicellus	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F609FC82	Fusarium lyarnte	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F60A00F4	Aspergillus steynii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F60A2F61	Rhizodermea veluwensis	Ascomycota	Leotiomycetes	0	2	1	NA	NA	1	False	True
+F60E3B6D	Exophiala alcalophila	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F60F58ED	Aspergillus sp. PM3602	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F610C255	Neofusicoccum sp. NPBT67	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6138D83	Aspergillus sp. R3602	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F61417C6	Udeniomyces pyricola	Basidiomycota	Tremellomycetes	1	1	1	2	1	1	True	True
+F61ABECA	Kalmusia sp. IMI 367209	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F61BFDF5	Claviceps sp. LM458 group G5	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F61C370B	Monilinia aucupariae	Ascomycota	Leotiomycetes	1	1	1	186	1	187	True	True
+F6215D34	Aspergillus glaucus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F622B0EE	Hypoxylon sp. CI-4A	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F623EC89	Colletotrichum chrysophilum	Ascomycota	Sordariomycetes	1	1	1	56	1	57	True	True
+F6255923	Pseudocercospora musae	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F626B169	Phoma sp. YAFEF320	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6291E57	Abortiporus biennis	Basidiomycota	Agaricomycetes	1	0	1	4	NA	NA	True	True
+F62DF538	Cladosporium colombiae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F631A9F5	Fusarium sp. NRRL 62610	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F634EC16	Morchella semilibera	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F635514B				1	2	1	52	1	51	True	True
+F6365D46	Saitoella complicata	Ascomycota		1	0	1	NA	NA	NA	True	True
+F636F195	Aspergillus sp. 'subgen. Cremei'	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F637175D	Hymenoscyphus fructigenus	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F638E2E8	Bullera alba	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F639B0FD	Aspergillus amoenus	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F63FDFD7	Epichloe typhina	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F641CAF9	Diaporthe vaccinii	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F64212CF	Pseudocercospora pini-densiflorae	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F64262E1	Aspergillus sp. ATCC 12892	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F6438517	Heliocybe sulcata	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F643D8F4	Hypoxylon lienhwacheense	Ascomycota	Sordariomycetes	1	1	1	1	2	3	True	True
+F646FACB	Xylariaceae sp. X167	Ascomycota	Sordariomycetes	1	1	1	1	2	3	True	True
+F6470634	Fusarium tupiense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F647A3C6	Alternaria porri	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F647B8D7	Penicillium sp. E22	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F649C75A	Karstenula rhodostoma	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F64B7DFE	Neofusicoccum umdonicola	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F64D327F	Peltaster fructicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F64EB132	Incumbomyces lentus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	227	False	True
+F650A957	Pasadenomyces melaninifex	Ascomycota	Dothideomycetes	1	1	1	NA	1	NA	True	True
+F650D06E	Coniosporium apollinis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F650FDCD	Kwoniella europaea	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F652F7DD	Sclerotinia subarctica	Ascomycota	Leotiomycetes	1	1	1	123	1	122	True	True
+F655C3A7	Fusarium sp. FW16.1	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F65A963D	Fusarium nygamai	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F65B6F41	Botrytis sinoallii	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F65C34B2	Fusarium phyllophilum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F65D1F27	Acidomyces sp. 'richmondensis'	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F65DA903	Hypoxylon intermedium	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F65EBA67	Hypoxylon sp. FL1150	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F65FA09C	Cryphonectria macrospora	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F65FD153	Apiospora saccharicola	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F661DD9A	Calonectria crousiana	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F66A4788	Pseudozyma flocculosa	Basidiomycota	Ustilaginomycetes	1	0	1	9	NA	NA	True	True
+F66A4EBC	Colletotrichum sojae	Ascomycota	Sordariomycetes	1	1	1	54	1	53	True	True
+F66D07EC	Fusarium nelsonii	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F66DD0DA	Tremellales sp. Uapishka_1	Basidiomycota	Tremellomycetes	1	1	1	1	NA	NA	True	True
+F6720CE4	Ascodesmis nigricans	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F67305CB	Aspergillus indologenus	Ascomycota	Eurotiomycetes	1	7	2	2	1	1	True	True
+F677D92E	Claviceps perihumidiphila	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F67B4E65	Paragyromitra ambigua	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F680D20F	Stylonectria norvegica	Ascomycota	Sordariomycetes	1	1	1	NA	NA	1	True	True
+F68339DD	Maublancomyces larryi	Ascomycota	Pezizomycetes	1	1	0	NA	1	NA	True	False
+F683C1F9	Aspergillus sp. S2805	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F683DD91	Mariannaea elegans	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F6849E85	Fusarium poae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F686C401	Acidiella bohemica	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F687AB24	Fusarium cuneirostrum	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F687B123	Morchella sp. 2015-shanyang	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F6893ACE	Cladonia metacorallifera	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F689C258	Kwoniella shivajii	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F68B69E9	Daldinia grandis	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F68C1C2B	Monosporascus sp. MG133	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F68EEBD5	Fusarium sp. MBC 364	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F68F2F12	Claviceps maximensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F691E714	Rhynchosporium secalis	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F692A6B3	Xylaria venustula	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F694138C	Bertia moriformis	Ascomycota	Sordariomycetes	0	3	1	NA	NA	1	False	False
+F694E500	Hyaloscypha hepaticicola	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+F6959AE7	Fusarium caatingaense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F695DC8F	Penicillium digitatum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F6993BE6	Discina spinosospora	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F69AEE21	Pezicula radicicola	Ascomycota	Leotiomycetes	1	1	1	1	1	2	True	True
+F69BF47B	Ophiosphaerella korrae	Ascomycota	Dothideomycetes	1	1	0	NA	1	NA	True	False
+F69CC702	Parathielavia hyrcaniae	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F69D86DB	Melanodothis sp. VS III C KN 2	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6A203EC	Aureobasidium uvarum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6A4458E	Cercospora sp. J1 LZ-2022	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F6A6A25C	Colletotrichum sp. SAR 10_70	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	False
+F6A92066	Waltergamsia citrina	Ascomycota	Sordariomycetes	1	1	1	5	1	4	True	True
+F6AA1B17	Boeremia exigua	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6ACB272	Diaporthe caatingaensis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F6ACEAB8	Zalaria obscura	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6AE770A	Fusarium sp. JS1030	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F6B21F09	Acremonium sp. FKII-L8-BK-P5	Ascomycota	Sordariomycetes	1	1	1	5	1	4	True	True
+F6B29D60	Ploettnerulaceae sp. D365	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F6B43774	Aspergillus sp. R109-04A	Ascomycota	Eurotiomycetes	0	6	2	NA	NA	1	False	True
+F6B53C57	Alternaria angustiovoidea	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6B7DAC9	Fusarium musae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F6B8AD89	Botryosphaeria dothidea	Ascomycota	Dothideomycetes	3	3	2	2	1	1	True	True
+F6B94F75	Claussenomyces sp. TS43310	Ascomycota	Leotiomycetes	1	0	1	1	NA	NA	True	True
+F6B97B7E	Calonectria pseudoreteaudii	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F6BE5195	Pyricularia pennisetigena	Ascomycota	Sordariomycetes	2	1	1	1	1	2	True	True
+F6BE9C19	Bryoglossum gracile	Ascomycota	Leotiomycetes	1	1	2	1	NA	NA	True	True
+F6C03A61	Curvularia papendorfii	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6C0B16E	Whalleya microplaca	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F6C14AF2	Penicillium egyptiacum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F6C363D5	Penicillium capsulatum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1104	False	False
+F6C3BC43	Penicillium sp. CF05	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F6C4337B	Cladophialophora chaetospira	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F6C49422	Chrysoporthe zambiensis	Ascomycota	Sordariomycetes	2	0	1	1	NA	NA	True	True
+F6C5610A	Aspergillus aff. floccosus IMV 01167	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F6C7908F	Alyxoria varia	Ascomycota	Arthoniomycetes	1	1	1	1	NA	NA	True	True
+F6C9BEA6	Cladosporium sp. BF-F	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6CC4C4D	Diplocarpon mali	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F6CDA0F3	Pseudovirgaria hyperparasitica	Ascomycota	Dothideomycetes	1	4	1	2	1	1	True	True
+F6CFC146	Naganishia adeliensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F6D0F73F	Xylariaceae sp. FL0594	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F6D2CF01	Fusarium cf. falciforme	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F6D77F79	Neofusicoccum sp. Z2	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6D8329E	Beauveria sp. AdecLV25a	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F6DA467E	Tilletia controversa	Basidiomycota	Exobasidiomycetes	2	0	3	1	NA	NA	True	True
+F6DAA382	Aureobasidium sp. SLJ-2021a	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6DE53D0	Mycosphaerella sp. Ston1	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F6E2D093	Sympodiomycopsis paphiopedili	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+F6E445B1	Elsinoe necatrix	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+F6E88BFC	Fusarium cf. nygamai	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F6EB14FD	Stachybotrys chartarum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F6EB27D3	Botryotinia calthae	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F6ED525A	Curvularia eragrostidis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F6EE621B	Alternaria sp. SPS-2	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F6EE71DE	Xenoacremonium recifei	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F6EF348E	Bacidia gigantensis	Ascomycota	Lecanoromycetes	1	1	1	6	1	5	True	True
+F6F1E379	Clonostachys sp. G600	Ascomycota	Sordariomycetes	1	3	1	NA	1	NA	True	True
+F6F44BC5	Colletotrichum cordylinicola	Ascomycota	Sordariomycetes	1	1	1	52	1	53	True	True
+F6F53989	Penicillium viridicatum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F6F9F3CD	Acaromyces ingoldii	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+F6FB30A3	Aspergillus ruber	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F6FD8289				1	1	0	NA	1	NA	True	False
+F6FEBE1D	Myriosclerotinia duriaeana	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F703798F	Fusarium algeriense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7040976	Astrothelium macrocarpum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F7059964	Boeremia lycopersici	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F706C691	Fusarium sp. NRRL 25184	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F70CBE21	Fusarium thapsinum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F70CCFFC	Phaeomoniella chlamydospora	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F71002E0	Aspergillus sclerotiorum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F7114C5C	Chrysoporthe cubensis	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7123ADE	Fonsecaea pedrosoi	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F712D867	Fusarium sp. AF-6	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F71349D1	Penicillium majusculum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F714AC02				1	2	1	2	1	1	True	True
+F716202B	Aureobasidium sp. EXF-10727	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7164EF4	Ptychographa xylographoides	Ascomycota	Lecanoromycetes	1	1	1	1	2	3	True	True
+F71C1107	Xylaria sp. FL0043	Ascomycota	Sordariomycetes	1	1	1	2	1	3	False	True
+F720C1C9	Fusarium anguioides	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F7212665	Fusarium virguliforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7215A9B	Penicillium cataractarum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	False
+F722CC32	Xylographa vitiligo	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F7239755	Umbilicaria subpolyphylla	Ascomycota	Lecanoromycetes	1	0	1	2	NA	NA	True	True
+F7277902	Stagonosporopsis cucurbitacearum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7283B1E	Colletotrichum melonis	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+F7288317	Rutstroemia sp. NJR-2017a BBW	Ascomycota	Leotiomycetes	1	1	1	120	1	119	True	True
+F728D46E	Cryoendolithus antarcticus	Ascomycota	Dothideomycetes	2	2	2	2	1	1	True	True
+F72965E8	Anthracocystis panici-leucophaei	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F72A1CDE	Colletotrichum coccodes	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F72B268C	Fusarium sp. LHS14.1	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F72C1F5F	Apiospora sp. TS-2023a	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F72FCD7A	Viridothelium virens	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F7301A11	Plenodomus tracheiphilus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7327D56	Paraphaeosphaeria sporulosa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F73349A3	Phoma sp. XZ068	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7381500	Aspergillus sp. S2109	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F738317C	Colletotrichum cereale	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F7389E35	Sarocladium oryzae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F73AA024	Neoarthrinium moseri	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F73F37E0	Paecilomyces fulvus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F741C337	Calonectria hongkongensis	Ascomycota	Sordariomycetes	1	3	0	NA	1	NA	True	False
+F741EBA0	Letrouitia transgressa	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F7427243	Colletotrichum sp. COLG25	Ascomycota	Sordariomycetes	1	1	1	75	1	74	True	True
+F742CF12	Cordyceps militaris	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F74528AB	Gyromitra antarctica	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F745868D	Cladonia rangiferina	Ascomycota	Lecanoromycetes	2	1	1	1	1	2	True	True
+F74621AA	Exophiala sp. LBMH1013	Ascomycota	Eurotiomycetes	1	0	2	1	NA	NA	True	True
+F7463120	Periconia macrospinosa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F746E063	Aspergillus creber	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F747D8AF				1	1	1	2	1	1	True	True
+F7490626	Aspergillus sp. S2101G	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	NA	False	False
+F74AB1E7	Morchella eximia	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F74C6441	Hawksworthiomyces lignivorus	Ascomycota	Sordariomycetes	1	2	0	NA	NA	NA	False	False
+F74D2E4C	Acephala macrosclerotiorum	Ascomycota	Leotiomycetes	0	1	1	NA	NA	NA	False	True
+F7520A92	Ascochyta clinopodiicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F75B4B0F	Ustilago xerochloae	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F75C2D08	Aureobasidium sp. EXF-3400	Ascomycota	Dothideomycetes	2	2	2	NA	NA	1	True	True
+F75E41DE	Thozetella sp. PMI_491	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F75F0235				1	2	1	2	1	1	True	True
+F761B316	Fusarium subtropicale	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F761E8B0	Fusarium sp. QHM	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F7625893	Fusarium nurragi	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F764E147	Knufia obscura	Ascomycota	Eurotiomycetes	1	1	2	16	1	15	True	True
+F767DF47	Penicillium sp. PG115-01	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F76A0906	Endothia cerciana	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F76FE2C1				1	0	1	NA	NA	NA	False	True
+F77118B3	Fusarium incarnatum	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F773377F	Alternaria viburni	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7746CC6	Alternaria ventricosa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F775406D	Naganishia antarctica	Basidiomycota	Tremellomycetes	1	2	0	NA	1	NA	True	False
+F776334B	Steccherinum ochraceum	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+F7781614	Alternaria sp. BMP 0032	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F77A1331	Rutstroemia sydowiana	Ascomycota	Leotiomycetes	1	2	1	NA	NA	NA	True	True
+F77D1F16	Sarocladium attenuatum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F77E07EE	Pestalotiopsis neglecta	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F782B956	Xanthoria steineri	Ascomycota	Lecanoromycetes	1	0	1	1	NA	NA	True	False
+F7854100	Aspergillus montevidensis	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F78781A8	Bogoriella megaspora	Ascomycota	Dothideomycetes	1	0	1	2	NA	NA	True	True
+F788DCCD	Alternaria sp. KAS5474	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F78A18EE	Aspergillus sp. M3605	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F78B89C9	Fusarium sp. CBS 123663	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F78CC030	Fusarium sp. MBC 441	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F78F428F	Fusarium sp. NRRL 62957	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+F78F84DB	Gyromitra sp. 4 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F78FE1E2	Cystobasidium onofrii	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F790F98F	Epicoccum latusicollum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F791089A	Polychaeton citri	Ascomycota	Dothideomycetes	1	1	1	5	1	4	True	True
+F79133C9	Diaporthe citriasiana	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F7919404	Eurotiomycetes sp.	Ascomycota	Eurotiomycetes	1	1	2	NA	1	NA	True	True
+F7925BC3	Phialemoniopsis sp. UDSM-2020	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F792BA6D	Colletotrichum gloeosporioides	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F793CACD	Claviceps paspali	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F7963813	Colletotrichum orchidophilum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F7979960	Hymenoscyphus sp. LP001	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F798666B	Diplogelasinospora grovesii	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F798C5EA	Phoma herbarum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F79CD8DC	Paragyromitra xinjiangensis	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F7A4BE06	Clonostachys solani	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F7A5A4F4	Cordyceps javanica	Ascomycota	Sordariomycetes	0	1	1	NA	NA	1	False	False
+F7A6B261	Ramalina peruviana	Ascomycota	Lecanoromycetes	1	1	1	NA	1	NA	True	False
+F7A7FA04	Penicillium lagena	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F7A82BD3	Darksidea phi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7AA3508	Morchella sp. 2016-57	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F7AA45B6	Elsinoe batatas	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7AC806E	Aspergillus pseudoviridinutans	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F7AD0CD4	Venturia pyrina	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F7B26109	Aspergillus sp. GBTC2 WXH	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F7B48F19	Thelotrema lepadinum	Ascomycota	Lecanoromycetes	1	2	2	3	2	1	True	True
+F7B508CB	Fusarium dimerum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7B5CA53	Diaporthe velutina	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F7B69981	Symbiotaphrina buchneri	Ascomycota		0	2	1	NA	NA	NA	False	True
+F7B6C576	Talaromyces sp. B14P1	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F7B9414A	Myriosclerotinia scirpicola	Ascomycota	Leotiomycetes	1	2	1	250	1	249	True	True
+F7BAC46A	Paragyromitra infula	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F7BD9C9A	Podospora appendiculata	Ascomycota	Sordariomycetes	0	1	2	NA	NA	823	False	True
+F7BE2615	Talaromyces sp. PYS2902	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F7BFE363	Knufia petricola	Ascomycota	Eurotiomycetes	1	0	2	NA	NA	NA	True	True
+F7C1580B	Chrysothrix sp. TS-e1954	Ascomycota	Arthoniomycetes	1	1	1	1	NA	NA	True	True
+F7C7F467	Xylaria sp. BCC 1067	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F7C86D58	Plenodomus lindquistii	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7C8B7F3	Aspergillus turcosus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F7C925B6	Penicillium palitans	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F7C9E123	Epichloe sylvatica	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F7CBEE24	Penicillium sp. S1602	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F7CBFF16	Volutella citrinella	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F7CC312C	Plectosphaerella plurivora	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F7CCF97A	Curvularia sp. ZM96	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F7D07199	Claviceps sp. Clav50 group G5	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F7D254D6	Clarireedia aff. paspali H2	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F7D28EEC	Erysiphe pulchra	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	False
+F7D365CE	Penicillium salamii	Ascomycota	Eurotiomycetes	1	3	2	2	1	1	True	True
+F7D69522	Tothia fuscella	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F7D79249	Hymenoscyphus linearis	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F7DCCD49	Sarcosagium campestre	Ascomycota		0	1	1	NA	NA	2	False	False
+F7DE2B2E	Claviceps purpurea	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F7E005D6	Lasiodiplodia pseudotheobromae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7E28AAD	Taphrina deformans	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F7E355AA	Beauveria rudraprayagi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F7E6C31D	Teratosphaeria epicoccoides	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F7EA0C5B	Morchella sp. 2015-Win8	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F7EB33BB	Phialophora macrospora	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F7EC56A0	Lachnellula subtilissima	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+F7EEB554	Xylaria sp. FL1042	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F7F3090E	Basidiobolus ranarum	Zoopagomycota	Basidiobolomycetes	1	4	1	NA	1	NA	True	True
+F7F366F8	Pyricularia sp. MG07	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F7F55EA2	Fusarium redolens	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7F79EE1	Cystobasidium tubakii	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F7F8EBB2	Morchella sp. 2018-W30	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F7FB0499	Fusarium buharicum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F7FE53D3	Glonium stellatum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7FE95DA	Alternaria burnsii	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F7FF3227	Meira miltonrushii	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+F800F57A	Alternaria consortialis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8035711	Imshaugia aleurites	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F804884A	Diplodia mutila	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8048B14	Colletotrichum sp. SAR11_239	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	False
+F80513D5	Venturia aucupariae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8076B0E	Pterulicium gracile	Basidiomycota	Agaricomycetes	1	1	1	NA	1	NA	True	True
+F808AED9	Xylaria castorea	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F8095066	Aspergillus sp. GbtcF1	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F80ABFDC	Fusarium sarcochroum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F80D5443	Cystastrum externum	Basidiomycota	Cystobasidiomycetes	2	0	2	1	NA	NA	True	True
+F80D7153	Zymoseptoria ardabiliae	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F81189AA	Aureobasidium sp. EXF-10728	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8122562	Hymenoscyphus albidus	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F813B459	Fusarium sulawesiense	Ascomycota	Sordariomycetes	1	2	1	1	781	782	True	True
+F81AD3B0	Clohesyomyces aquaticus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F81AD44B	Fusarium meridionale x Fusarium asiaticum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F81AE428	Pyrenula massariospora	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	True
+F81EC6C7	Exophiala aquamarina	Ascomycota	Eurotiomycetes	1	2	2	2	1	1	True	True
+F81EE144	Alternaria incomplexa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F81F8576	Daldinia eschscholtzii	Ascomycota	Sordariomycetes	1	0	1	2	NA	NA	True	True
+F820262E	Cordyceps cateniannulata	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F8242868	Alternaria gansuensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F82656EA	Fusarium sp. VM40	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F828078E	Fusarium sacchari	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F828346D	Vezdaea acicularis	Ascomycota		1	1	1	1	1	2	True	True
+F82946F1	Talaromyces sp. PF30-10	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F82BC78A	Chrysoporthe deuterocubensis	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F82D7EE7	Thelonectria blattea	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F82DBB5F	Clonostachys byssicola	Ascomycota	Sordariomycetes	1	3	1	NA	1	NA	True	True
+F82DC78C	Dirinaria sp. GBRC AP01	Ascomycota	Lecanoromycetes	1	0	1	NA	NA	NA	False	True
+F82DC83C	Ophiocordyceps robertsii	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F82F92F4	Fusarium sp. HKF-74	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8303B10	Talaromyces stollii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F8323390	Fusarium xyrophilum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8361DF1	Clarireedia sp. CPB17	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F83A6243	Talaromyces sp. P118-02	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F83BA514	Aspergillus sp. B3601	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F83C8B85	Exserohilum turcicum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F83CC4D5	Verticillium alfalfae	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F83D7E49	Bathelium mastoideum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F841757E	Papiliotrema flavescens	Basidiomycota	Tremellomycetes	0	1	1	NA	NA	1	False	True
+F842EEFB	Diaporthe vexans	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F844B42A	Podosphaera xanthii	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F844F32B	Aplosporella prunicola	Ascomycota	Dothideomycetes	1	1	0	NA	1	NA	True	False
+F84668E8	Penicillium sp. IBT 31633x	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F848B890	Talaromyces albobiverticillius	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F84F1D5D	Aspergillus sp. S4402	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F84F5560	Blumeriella jaapii	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F851B0B0	Fusarium lateritium	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F8540085	Colletotrichum camelliae	Ascomycota	Sordariomycetes	1	1	1	54	1	55	True	True
+F8540605	Papiliotrema terrestris	Basidiomycota	Tremellomycetes	1	1	1	1	NA	NA	True	True
+F8558C9E	Hypomyces rosellus	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F855DBE3	Aspergillus floridensis	Ascomycota	Eurotiomycetes	1	6	2	2	1	1	True	True
+F855ED7D	Diplodia corticola	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F85952B4	Ustilago shanxiensis	Basidiomycota	Ustilaginomycetes	1	0	1	5	NA	NA	True	True
+F85C5601	Aspergillus fumigatus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F8610448	Alternaria sp. DAOMC 225332	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F861835E	Diaporthe sp. X43	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F8620338	Parasarocladium wereldwijsianum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F867B3E9	Botrytis deweyae	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F8689DA6	Aspergillus puulaauensis	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F86AA730	Colletotrichum abscissum	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+F86C163C	Aspergillus oryzae	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F86C1FE4	Beauveria caledonica	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F86D89B9	Paecilomyces dactylethromorphus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F86E1568	Cairneyella variabilis	Ascomycota	Leotiomycetes	1	0	2	NA	NA	NA	True	True
+F86FBC68	Pseudoverpa anthracobia	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F86FFE28	Cadophora gregata	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F8718AD1	Phaeosphaeriaceae sp. UM 1110	Ascomycota	Dothideomycetes	1	1	1	NA	1	NA	True	True
+F8751962	Penicillium verrucosum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F8792FB6	Camptophora hylomeconis	Ascomycota	Eurotiomycetes	1	2	2	8	1	7	True	True
+F87A99EF	Caloplaca ligustica	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	False
+F87B148C	Dioszegia hungarica	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F87CC4B2	Cladosporium austrohemisphaericum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F87DFB21	Ophiocordyceps polyrhachis-furcata	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F87EBB31	Didymellaceae sp. YAFEF048	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F87F2AF1	Alternaria sp. Ai002NY15	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F882DE42	Filobasidium floriforme	Basidiomycota	Tremellomycetes	1	1	1	1	2	3	True	True
+F8846103	Nothophaeocryptopus gaeumannii	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+F8858998	Neobulgaria alba	Ascomycota	Leotiomycetes	1	1	1	3	1	2	True	True
+F886FC27	Coleophoma crateriformis	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F889CA1B	Fusarium nanum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F88A72E2	Monosporascus sp. CRB-8-3	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F88ACAFF	Aspergillus aflatoxiformans	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F88B0107	Alternaria sp. KAS5470	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F88C307D	Caeruleum heppii	Ascomycota		1	1	1	1	1	2	True	True
+F88C3081	Cercospora sojina	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+F88D5C9D	Pestalotiopsis sp. 9143b	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+F8902A33	Ampelomyces quisqualis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8913182	Morchella sp. 2016-50	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F892187A	Fusarium foetens	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F89247B5	Paecilomyces sp. PL2402	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F89418D5	Venturia asperata	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F896D0F6	Aspergillus baeticus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F89745DC	Xylaria flabelliformis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F899E93D	Alternaria triticimaculans	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F89D60E5	Botryotinia narcissicola	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F89ECF8D	Colletotrichum euphorbiae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F89EE5C7	Penicillium sp. BW_MB	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F89EEAC8	Claviceps sp. LM454 group G7	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F8A1BE3C	Sclerotinia trifoliorum	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+F8A4EBCB	Phialophora americana	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F8AAB193	Monilinia laxa	Ascomycota	Leotiomycetes	1	2	1	66	1	65	True	True
+F8AEFCD2	Sporisorium iseilematis-ciliati	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F8B0BB6C	Thelocarpon superellum	Ascomycota		1	1	1	1	1	2	True	True
+F8B4B3F5	Aspergillus sp. S1801	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F8B54C32	Aureobasidium namibiae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8B63485	Ustilago vetiveriae	Basidiomycota	Ustilaginomycetes	1	0	1	6	NA	NA	True	True
+F8B68BA4	Aspergillus sp. S2111G.1	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+F8B7EFB7	Claviceps monticola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F8B8026A	Aspergillus sp. Z5	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F8BBC75C	Moesziomyces parantarcticus	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F8BC86FD	Mycosphaerelloides madeirae	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+F8BDABAE	Colletotrichum magnum	Ascomycota	Sordariomycetes	1	1	1	53	1	52	True	True
+F8C1B14C	Fusarium sp. M6JPR69	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8C2AF48	Fusarium sp. S18_39	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8C2F75E	Discina perlata	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F8C4A3B1	Apiospora marii	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F8C506F3	Dactylellina parvicollis	Ascomycota	Orbiliomycetes	1	1	1	2	1	1	True	True
+F8C7BE3F	Laburnicola sp. JP_R_19	Ascomycota	Dothideomycetes	1	1	0	NA	1	NA	True	False
+F8CA1FC2	Penicillium sp. F51	Ascomycota	Eurotiomycetes	1	2	1	NA	1	1	True	False
+F8D08267	Flavodon sp. x10	Basidiomycota	Agaricomycetes	1	0	1	9	NA	NA	True	True
+F8D3E540	Talaromyces sp. R2405	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+F8D41221	Kwoniella dendrophila	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F8D591D6	Seirophora villosa	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F8D622B2	Teratosphaeria pseudoeucalypti	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F8D73348	Immersiporthe knoxdaviesiana	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F8D84E8B	Knufia fluminis	Ascomycota	Eurotiomycetes	1	2	2	16	1	15	True	True
+F8D9DF47	Atkinsonella texensis	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F8DA531F	Cadophora sp. M221	Ascomycota	Leotiomycetes	1	1	2	1	NA	NA	True	True
+F8DAC071	Fusarium torulosum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8DC06C0	Talaromyces nanjingensis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F8DCC00A	Taphrina communis	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F8DECE6F	Colletotrichum limetticola	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+F8DF6999	Penicillium nalgiovense	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F8E17600	Claviceps occidentalis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F8E4BD94	Aspergillus fijiensis	Ascomycota	Eurotiomycetes	1	6	2	2	1	1	True	True
+F8E51281	Hirsutella thompsonii	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F8E9AA8C	Kwoniella dejecticola	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F8EAD0D2	Aspergillus sp. PM3601	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+F8EAD6F0	Astrothelium subdiscretum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8EB63D0	Dothiorella sarmentorum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8EF8A46	Arthrinium phaeospermum	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F8EFAFE3	Jaminaea rosea	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+F8F03145	Juglanconis oblonga	Ascomycota	Sordariomycetes	1	2	1	1	6	7	True	True
+F8F1E21A	Fusarium multiceps	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8F36391	Fusarium metavorans	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F8F47E41	Botrytis pseudocinerea	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F8F55FCC	Paecilomyces sp. PL2405	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F8FA224D	Aspergillus terreus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F8FA429B	Rhinocladiella similis	Ascomycota	Eurotiomycetes	1	1	2	4	1	3	True	True
+F8FAAC20	Neopestalotiopsis sp. PM2101	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+F8FB1DB2	Cordyceps farinosa	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+F8FB3C5E	Cladosporium phlei	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F8FBBE6D	Penicillium cosmopolitanum	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F8FE1FF8	Zymoseptoria pseudotritici	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+F9035D46	Xylographa soralifera	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F90955C9	Naganishia sp. PT2105A-2	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F9099B0D	Coniella vitis	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F909FFCC	Fusarium miscanthi	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F90A674C	Sclerotinia glacialis	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F9106546	Penicillium sp. BM32	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F9136DAA	Symmetrospora coprosmae	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+F9181E73	Fusarium purpurascens	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F9199A4D	Penicillium sumatraense	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F91A6A25	Alternaria sp. DET2042	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F91B3154	Diaporthe citri	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F91BFB42	Colletotrichum neosansevieriae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F91C00EA	Penicillium malachiteum	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+F91FB7E0	Friedmanniomyces endolithicus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F922B2DC	Calonectria pseudonaviculata	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F923953F	Phaeosphaeriaceae sp. SRC1lsM3a	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F928227F	Maublancomyces korfii	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F9287D16	Cyphellophora europaea	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+F929528F	Taphrina wiesneri	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+F92AB360	Umbilicaria deusta	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F92C48FB	Fusarium odoratissimum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F92D9885	Rhexocercosporidium sp. MPI-PUGE-AT-0058	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+F92F31E4	Fusarium phaseoli	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+F9306BC1	Plectosphaerella sp. P0831	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F930DD96	Penicillium ochrochloron	Ascomycota	Eurotiomycetes	1	4	1	NA	1	3	True	False
+F9319D5D	Beauveria varroae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F932020B	Fusarium phialophorum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+F9355C3E	Aspergillus cristatus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F9389B09	Rhynchosporium graminicola	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F938F61C	Penicillium sp. S1126A	Ascomycota	Eurotiomycetes	1	3	1	2	1	1	True	True
+F93AF74B	Phanerodontia chrysosporium	Basidiomycota	Agaricomycetes	2	0	2	1	NA	NA	True	True
+F93AFDF8	Lobaria immixta	Ascomycota	Lecanoromycetes	1	2	1	1	1	2	True	True
+F93B06AA	Cladonia macilenta	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	False
+F93DCF29	Talaromyces sp. PF30-1D	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F93E08C0	Diaporthe sp. P23	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F94052A1	Fusarium culmorum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F940B56A	Dacryopinax primogenitus	Basidiomycota	Dacrymycetes	1	1	1	1	2	1	True	True
+F940C7CF	Colletotrichum eremochloae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F940EAD4	Gremmenia infestans	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F9415247	Aspergillaceae sp. MA 6039	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F941AB40	Cryphonectria naterciae	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+F94BE4A7	Neolentinus lepideus	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+F94DFBA4	Discina ancilis	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F94FBB93	Colletotrichum caudatum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F94FF33E	Parafenestella ontariensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9501015				1	1	1	NA	1	NA	True	False
+F9506B60	Aspergillus sp. S2111Y	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+F951F178	Alternaria sp. DET2105	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F954F267	Penicillium sp. CF01	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+F9551C9E	Colletotrichum karsti	Ascomycota	Sordariomycetes	1	1	1	61	1	62	True	True
+F95625FC	Melanopsichium pennsylvanicum	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+F95736F6	Baudoinia panamericana	Ascomycota	Dothideomycetes	1	1	1	2	1	3	True	True
+F95752A3	Fusarium tjaetaba	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F95CC378	Filobasidium wieringae	Basidiomycota	Tremellomycetes	1	2	1	1	2	3	True	True
+F95D518F	Friedmanniomyces simplex	Ascomycota	Dothideomycetes	2	1	2	1	1	1	True	True
+F96000E8	Paraphoma sp. B47-9	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F96093D8	Diaporthe australafricana	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F96130C5	Cucurbitaria berberidis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F963356E	Coniothyrium glycines	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F96731B7	Akanthomyces dipterigenus	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9682B2F	Seiridium cardinale	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F96AD419	Alternaria arbusti	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F96E4512	Bipolaris zeicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9724A80	Paecilomyces sp. M2901	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F977762B	Panus rudis	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+F97CF6FE	Fusarium sp. NRRL 66894	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F97CF956	Sclerotinia sulcata	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+F97F4695	Cryptococcus sp. GC_Crypt_7	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F97F8D1B	Sarocladium brachiariae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F97FA254	Alternaria brassicicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F981CC9A	Cytospora paraplurivora	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F983F9F8	Fusarium cortaderiae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F984F98E	Colletotrichum agaves	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F9856183	Corinectria fuckeliana	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+F9872993	Teloschistes chrysophthalmus	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+F98ACCE5	Cladosporiales sp.	Ascomycota	Dothideomycetes	2	3	2	NA	1	1	True	True
+F98F5C04	Claviceps sp. LM219 group G6	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9909707	Fusarium sp. BWC1	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F990FAD3	Dendrostoma leiphaemia	Ascomycota	Sordariomycetes	1	3	1	1	1	2	True	True
+F9926188	Xenosphaeropsis pyriputrescens	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F9926B92	Fusarium sp. S18_7	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F993E64B	Cryptococcus sp. GC_Crypt_1	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+F993F2A0	Aspergillus uvarum	Ascomycota	Eurotiomycetes	1	6	2	2	1	1	True	True
+F994F1AA	Monosporascus sp. CRB-9-2	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F996CEFE	Paecilomyces formosus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F99811C6	Delphinella strobiligena	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9987FA8	Aspergillus sp. R2506	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+F99DA181	Teratosphaeria eucalypti	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F99EB3F7	Microdochium paspali	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F99F041D	Fusarium euwallaceae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F9A0557E	Talaromyces sp. PF2101	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	NA	False	False
+F9A2903B	Epichloe bromicola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9A45688	Exophiala bonariae	Ascomycota	Eurotiomycetes	1	2	2	2	1	1	True	True
+F9A5D186	Alternaria ethzedia	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9A6CA71	Aspergillus sp. S1107B	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F9A897E8	Apiospora sphaerosperma	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F9A8F1F2	Neofusicoccum laricinum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F9A9046A	Botrytis cinerea	Ascomycota	Leotiomycetes	1	2	1	118	1	119	True	True
+F9A90DEE	Mollisiaceae sp. DMI_Dod_QoI	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F9A997E7	Aspergillus japonicus	Ascomycota	Eurotiomycetes	1	7	2	2	1	1	True	True
+F9AD2E69	Fusarium kuroshium	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F9AD6373	Mycosarcoma maydis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+F9B1C0B1	Claviceps aff. humidiphila group G2b	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9B24E3A	Pyrenophora seminiperda	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9B31F1B	Gyromitra sp. 8 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F9B4CCBB	Diplodia seriata	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+F9B586BC	Claviceps quebecensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9BB268B	Stagonosporopsis tanaceti	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9BE5318	Penicillium chermesinum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+F9C02FED	Aspergillus sparsus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+F9C5672E	Colletotrichum shisoi	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F9C98ADC	Fusarium pseudonygamai	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F9CE2D6D	Hypoxylon sp. FL0890	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+F9CEEE6F	Laburnicola sp. R22_1	Ascomycota	Dothideomycetes	1	1	0	NA	1	NA	True	False
+F9CF5A56	Ustilago trichophora	Basidiomycota	Ustilaginomycetes	2	0	2	7	NA	NA	True	True
+F9D12942	Verpa bohemica	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+F9D277F0	Verticillium nubilum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+F9D2A4C6	Ciborinia camelliae	Ascomycota	Leotiomycetes	1	1	1	259	1	260	True	True
+F9D4A421	Anthostomella pinea	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F9D75CB3	Colletotrichum filicis	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+F9D8AAA0	Penicillium verhagenii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+F9D90F9D	Aspergillus sp. DX121-18F	Ascomycota	Eurotiomycetes	1	7	2	2	1	1	True	True
+F9D9B1B7	Exophiala phaeomuriformis	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+F9DBB357	Chaetomiaceae sp. R4402	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9DD71A2				1	1	1	47	1	46	True	True
+F9E36933	Talaromyces thailandensis	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+F9E4744C	Hemileia vastatrix	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+F9E564E1	Alternaria sp. KAS5446	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9E61B0E	Ascochyta viciae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+F9E6D48F	Fusarium asiaticum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+F9E7F636	Amniculicola lignicola	Ascomycota	Dothideomycetes	1	1	2	1	NA	1	True	True
+F9E8F4E6	Sarocladiaceae sp. R1802	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9E98992	Colletotrichum spinosum	Ascomycota	Sordariomycetes	1	1	1	51	1	50	True	True
+F9ED0366	Aspergillus parasiticus	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+F9F360A8	Podosphaera fusca	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+F9F4E7D9	Aspergillus sp. PYS4240	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+F9FCBE22	Diaporthe sp. P46	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+F9FCD2B8	Monilinia polystroma	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+F9FCEB8D	Claviceps humidiphila	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+F9FDEFE1	Kondoa malvinella	Basidiomycota	Agaricostilbomycetes	1	0	1	NA	NA	NA	True	True
+F9FDF067	Aspergillus affinis	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+F9FFA095	Colletotrichum sp. SAR 10_71	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FA00F1E7	Candida sp. Y128-05E	Ascomycota	Pichiomycetes	1	2	0	NA	NA	NA	True	False
+FA013EA4	Rugonectria rugulosa	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA016F9F	Rachicladosporium monterosium	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA05A6B1	Pyrenochaeta sp. UM 256	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA097402	Seiridium unicorne	Ascomycota	Sordariomycetes	2	1	1	2	1	1	True	True
+FA09F412	Xanthoria sp. 1 TBL-2021	Ascomycota	Lecanoromycetes	2	1	1	1	1	2	True	True
+FA0AC185	Talaromyces sp. R2412	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FA0B81F1	Aspergillus sp. F3605	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FA0C22CA	Fusarium vorosii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FA0C6E06	Penicillium sp. IBT 18751x	Ascomycota	Eurotiomycetes	1	3	1	NA	1	1	True	False
+FA0F0CD6	Alternaria triticina	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA12AB3F	Penicillium sp. MBC 428	Ascomycota	Eurotiomycetes	1	4	2	2	1	1	True	True
+FA131D26	Cladosporium sp. D2B6	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA144B67	Penicillium expansum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FA16B63D	Hypoxylon sp. FL0543	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FA196355	Pyronema omphalodes	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA197C79	Epichloe sp. AL9924	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA19DAE6	Sphaceloma murrayae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA1C622D	Evernia prunastri	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FA1CD795	Alternaria hordeiaustralica	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA1D39A8	Beauveria asiatica	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA1F2D2F	Penicillium corylophilum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FA20FA65	Discina mcknightii	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA21C2B8	Beauveria scarabaeidicola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA2481EA	Alternaria conjuncta	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA25425F	Aureobasidium pullulans	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA27BB3E	Pseudorhizina sphaerospora	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA281E5A	Botryotinia convoluta	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FA2896D1	Hypocreales sp.	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FA2EEEC8	Ustilago curta	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FA2F389E	Botrytis aclada	Ascomycota	Leotiomycetes	1	2	1	129	1	130	True	True
+FA305B5F	Verticillium nonalfalfae	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FA35E01E	Penicillium subrubescens	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	4	False	False
+FA36FAA3	Cercospora zeae-maydis	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FA3969AF	Cladosporium sp. VS III D KN 1	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FA3999E7	Penicillium sp. PT4103	Ascomycota	Eurotiomycetes	1	3	1	2	1	1	True	True
+FA3B25B3	Kwoniella bestiolae	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FA3BADB9	Fusarium tuaranense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FA3DB794	Exophiala sp. HKRS030	Ascomycota	Eurotiomycetes	1	1	3	5	2	3	True	True
+FA3E7180	Rhytidhysteron rufulum	Ascomycota	Dothideomycetes	1	2	1	NA	1	NA	True	True
+FA3F297A	Gamarada debralockiae	Ascomycota	Leotiomycetes	0	1	1	NA	NA	1	False	True
+FA3F9ADF	Penicillium glabrum	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+FA40CC03	Fusarium burgessii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FA419014	Fusarium sp. 'flavolapis'	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FA41A0BF	Teratosphaeria nubilosa	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FA448A77	Aschersonia sp. MBC 622	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA48F006	Epichloe glyceriae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA49E9D2	Icmadophila ericetorum	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FA4A49A0	Fusarium temperatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FA4B4FC5	Blastomyces emzantsi	Ascomycota	Eurotiomycetes	1	1	0	NA	NA	NA	False	False
+FA4D815A	Calonectria naviculata	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FA4F2C4C	Sarocladium sparsum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA52B7CF	Fimicolochytrium jonesii	Chytridiomycota	Chytridiomycetes	1	1	1	1	NA	NA	True	False
+FA551EE1	Aspergillus flavus	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+FA55D3C6	Umbilicaria phaea	Ascomycota	Lecanoromycetes	1	1	1	2	1	3	True	True
+FA56ABAB	Purpureocillium takamizusanense	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FA57834A	Acarospora socialis	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FA5896EE	Microdochium nivale	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FA5C1C8B	Variospora aurantia	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FA5D59DF	Helotiales sp. F229	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FA607EDE	Xylariaceae sp. FL1019	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FA61AE42	Talaromyces sp. P2101	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FA62100E	Cladonia squamosa	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FA63FB35	Ophiognomonia clavigignenti-juglandacearum	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FA659A8C	Pleochaeta shiraiana	Ascomycota	Leotiomycetes	1	1	1	3	4	1	True	True
+FA65B36E	Colletotrichum incanum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FA662CB5	Fusarium vanettenii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FA67C576	Cladosporium endophyticum	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+FA681262	Cryphonectria parasitica	Ascomycota	Sordariomycetes	1	3	1	1	1	2	True	True
+FA68A40F	Aspergillus sp. PA3604	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FA68ADED	Talaromyces pinophilus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FA68FD6C	Penicillium sp. S1316	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FA697386	Aspergillus sp. S2103	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FA709154	Alternaria sp. DET2106	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA718272	Morchella sp. a71	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA726085	Niebla homalea	Ascomycota	Lecanoromycetes	1	1	1	3	1	2	True	True
+FA73115E	Sclerotinia minor	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+FA755507	Morchella sp. 2016-72	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA77AFEB	Pezicula carpinea	Ascomycota	Leotiomycetes	1	2	1	NA	1	1	True	True
+FA787783	Pseudocyphellaria aurata	Ascomycota	Lecanoromycetes	1	3	1	1	1	2	True	True
+FA78BB71	Colletotrichum tofieldiae	Ascomycota	Sordariomycetes	1	1	1	48	1	49	True	True
+FA7987EB	Gliomastix tumulicola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA7F30F6	Talaromyces ruber	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FA818BE5	Pleosporales sp. CS-2015	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FA824125	Penicillium oxalicum	Ascomycota	Eurotiomycetes	1	3	1	2	1	1	True	True
+FA8435FD	Farysia itapuensis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FA843C04	Penicillium sp. MA 6036	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FA877B98	Pyricularia sp. CBS 133598	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FA89A4D8	Clarireedia homoeocarpa	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FA8D18CD	Lecanicillium sp. LEC01	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FA8D5DE3	Zasmidium angulare	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FA9400C6	Pleomassaria siparia	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FA945640	Anthracocystis setariae	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FA94C438	Tricharina praecox	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FA9512BE	Aspergillus incahuasiensis	Ascomycota	Eurotiomycetes	1	2	1	NA	1	NA	True	False
+FA956130	Penicillium steckii	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FA95D820				1	2	1	2	1	1	True	True
+FA95E223	Pseudofabraea citricarpa	Ascomycota	Leotiomycetes	1	2	2	2	1	1	True	True
+FA9BA5F3	Aspergillus novoparasiticus	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+FA9DFF79	Cystobasidium slooffiae	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+FA9F1D11	Daldinia sp. FL1419	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+FA9FA173	Colletotrichum viniferum	Ascomycota	Sordariomycetes	1	1	1	54	1	55	True	True
+FAA04768	Penicillium antarcticum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FAA12585	Usnea hakonensis	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FAA3304E	Neospermospora avenae	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FAA39425	Morchella importuna	Ascomycota	Pezizomycetes	1	1	0	NA	1	NA	True	False
+FAA8E0A4	Fusarium torreyae	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FAABF78A	Lignoscripta atroalba	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FAAC03CD	Mycosphaerella sp. PB-2012b	Ascomycota	Dothideomycetes	1	1	0	NA	NA	NA	True	False
+FAAEADBE	Colletotrichum acutatum	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+FAAF2E28	Didymella sp. IMI 355093	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FAAFB4D3	Claviceps sp. LM218 group G6	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FAB2507A	Thecaphora frezii	Basidiomycota	Ustilaginomycetes	1	0	1	NA	NA	NA	True	True
+FAB2FA7C	Quambalaria eucalypti	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+FAB37FBC	Cercospora berteroae	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FAB7C120	Papiliotrema nemorosa	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FABA250D	Aspergillus sp. B3605	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FABC0E3C	Dioszegia aurantiaca	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FABC3479	Stromatinia cepivora	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FABD83E9	Talaromyces sp. PX2406	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+FAC07522	Cercophora scortea	Ascomycota	Sordariomycetes	0	1	2	NA	NA	1124	False	True
+FAC1A223	Aspergillus sp. M3606	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FACA296A	Epichloe brachyelytri	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FACB71B8	Morchella sp. 2014-9hei	Ascomycota	Pezizomycetes	1	1	1	1	2	3	True	True
+FACECFCD	Neophaeococcomyces aloes	Ascomycota	Eurotiomycetes	1	2	1	40	1	41	True	True
+FAD05101	Clarireedia sp. SE16F4	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FAD1CB17	Bimuria novae-zelandiae	Ascomycota	Dothideomycetes	1	1	1	NA	NA	1	True	True
+FAD8D547	Aspergillus sp. MEXU 27854	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	4	False	False
+FADA150C	Cystobasidium sp. P9004	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+FADB3474	Alternaria sp. DET2103	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FADFE0FE	Aspergillus sclerotialis	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	2	False	False
+FAE1161D	Cladonia rubrotincta	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FAE1B29E	Hyaloscypha sp. PMI_1271	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FAE36BFA	Colletotrichum fructicola	Ascomycota	Sordariomycetes	1	1	1	55	1	56	True	True
+FAE6D990	Ustilago sp. UG-2017b	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FAE7B546	Fusarium protoensiforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FAEB31CE	Cercospora kikuchii	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FAEBAB79	Aureobasidium mustum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FAEE92D9	Colletotrichum endophyticum	Ascomycota	Sordariomycetes	1	1	1	52	1	53	True	True
+FAF22CDB	Capronia coronata	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FAF4A9E2	Fusarium bactridioides	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FAF7D0FC	Pyronema domesticum	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FAF88A13	Talaromyces verruculosus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FAF9C57F	Aspergillus fischeri	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FAFA8FA8	Epicoccum nigrum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FAFD66A8	Diaporthe ampelina	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+FAFF8EEA	Hyaloscypha variabilis	Ascomycota	Leotiomycetes	1	3	2	2	1	1	True	True
+FB006E9D	Fusarium acaciae-mearnsii	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FB0114B7	Neonectria magnoliae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FB0378CF	Kockovaella imperatae	Basidiomycota	Tremellomycetes	1	1	0	NA	1	NA	True	False
+FB047DEC	Lecanoromycetidae sp. Uapishka_2	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FB06860E	Aspergillus carlsbadensis	Ascomycota	Eurotiomycetes	0	2	2	NA	NA	NA	False	False
+FB087FA4	Neogyromitra grandis	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FB0A2C7B	Penicillium sp. D9	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+FB0D1C4A	Aspergillus foetidus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FB1108B1	Fusarium decemcellulare	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FB1288E7	Gamszarea kalimantanensis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FB140AD7	Parengyodontium torokii	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FB16F25E	Saccharata proteae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB18985F	Colletotrichum sublineola	Ascomycota	Sordariomycetes	1	1	1	42	1	43	True	True
+FB1A7BE2	Epichloe aotearoae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FB1B122A	Aspergillus elegans	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FB1B661E	Penicillium fuscoglaucum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FB1CE40B	Fusarium verticillioides	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FB20EC24	Ascochyta rabiei	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB222F42	Penicillium sp. R1202D	Ascomycota	Eurotiomycetes	1	3	1	2	1	1	True	True
+FB242FC7				1	1	1	2	1	1	True	True
+FB2B1CC7	Tuber brumale	Ascomycota	Pezizomycetes	0	1	1	NA	NA	1	False	True
+FB2B7B0A	Neodothiora pruni	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB2EE30E	Rasamsonia emersonii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FB3027F8	Thoreauomyces humboldtii	Chytridiomycota	Chytridiomycetes	1	1	0	NA	NA	NA	True	False
+FB322DC9	Colletotrichum sp. SAR 10_98	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FB32B57A	Naganishia liquefaciens	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FB336C86	Flavoplaca oasis	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FB35EBCC	Hansfordia pulvinata	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FB36A521	Phaeoacremonium minimum	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+FB389F2C	Aspergillus avenaceus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	3	False	False
+FB3B78AF	Candelina submexicana	Ascomycota	Candelariomycetes	2	1	1	1	1	2	True	True
+FB3CECA2	Aspergillus sydowii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FB3F7109	Penicillium sp. SPG-F15	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FB4198D4	Talaromyces sp. PX1902	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FB44F286	Penicillium sp. F50	Ascomycota	Eurotiomycetes	1	2	1	NA	1	1	True	False
+FB4507EF	Penicillium daleae	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FB4C3189	Fusarium udum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FB526F00	Aspergillus thermomutatus	Ascomycota	Eurotiomycetes	1	1	1	NA	NA	1	False	False
+FB55235A	Alternaria arborescens	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB5628D0	Colletotrichum sp. HC292	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FB5B30FB	Ophiosphaerella herpotricha	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB5C19FE	Fusarium sp. S19_10	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FB5DEDA2	Epichloe hybrida	Ascomycota	Sordariomycetes	2	2	2	2	1	1	True	True
+FB6040EA	Herpotrichiellaceae sp. UM238	Ascomycota	Eurotiomycetes	1	2	1	NA	1	NA	True	True
+FB61C939	Neopestalotiopsis sp. 37M	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+FB6515DC	Dothideomycetidae sp. 11243	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FB685D51	Aspergillus sp. PG3603	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FB689068	Lasiodiplodia citricola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB6C866B	Alternaria alternata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB6E4FD7	Samsoniella hepiali	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FB6E8602	Penicillium pulvis	Ascomycota	Eurotiomycetes	0	8	1	NA	NA	1	False	False
+FB727A08	Cladophialophora psammophila	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FB72CF39	Articulospora tetracladia	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+FB74ABD4	Penicillium fimorum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FB7F8AEB	Truncatella angustata	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FB80C92C	Furcasterigmium sp. R96-07A1	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FB85E2A5	Aspergillus sp. PB4106	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FB8697BF	Cladosporium sp. BSL10	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB879AE7	Parastagonospora nodorum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FB8CBCBB	Colletotrichum tabaci	Ascomycota	Sordariomycetes	1	1	1	43	1	44	True	True
+FB8E438A	Penicillium cf. griseofulvum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FB8E4923	Paecilomyces lecythidis	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FB93F00A	Extremus antarcticus	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FB97012B	Holtermanniella nyarrowii	Basidiomycota	Tremellomycetes	1	1	2	1	1	2	True	True
+FB972567	Fusarium flagelliforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FB988ED5	Colletotrichum somersetense	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FB9A9C4B	Clarireedia monteithiana	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FB9EBF66	Anisogramma anomala	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+FBA33D73	Botrytis galanthina	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FBA535DF	Gyromitra splendida	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FBA588EA	Pseudocercospora crystallina	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FBA6D15B	Colletotrichum sp. HC278	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+FBA7EEE3	Fusarium tucumaniae	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+FBA86FEC	Umbilicaria grisea	Ascomycota	Lecanoromycetes	1	1	1	2	1	3	True	True
+FBAA30D0	Coccinonectria pachysandricola	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FBAA93BA	Sclerotinia spermophila	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FBADB658	Penicillium sp. F2 2024	Ascomycota	Eurotiomycetes	1	2	1	NA	1	1	True	False
+FBBACB83	Fusarium sp. FL617	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FBBD1B91	Irpex lacteus	Basidiomycota	Agaricomycetes	1	0	1	7	NA	NA	True	True
+FBBD7369	Paragyromitra sichuanensis	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FBBE6F2F	Aspergillus leporis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FBC0BE7B	Plenodomus lingam	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+FBC133C7	Mollisia scopiformis	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FBC64C10	Lentithecium fluviatile	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FBC96E1F	Kwoniella sp. CBS 9459	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FBC9FD64	Fusarium sp. NRRL 52700	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FBCDA3AB	Paramyrothecium sp. XJ0827	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FBCDFD9E	Microstroma glucosiphilum	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+FBCF9579	Tilletia walkeri	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+FBD2974D				1	1	1	1	1	2	True	True
+FBD32A45	Alternaria postmessia	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FBD3767F	Cerrena zonata	Basidiomycota	Agaricomycetes	1	1	1	30	NA	NA	True	True
+FBD40602	Arthonia radiata	Ascomycota	Arthoniomycetes	1	1	1	1	NA	NA	True	True
+FBD849F5	Macrophomina pseudophaseolina	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FBD8AC15				1	1	1	2	1	1	True	True
+FBD906CC	Aspergillus sp. R1430	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FBDAA516	Aspergillus hancockii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FBDAB5FB	Didymella heteroderae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FBDB2FE6	Rhizophlyctis rosea	Chytridiomycota	Chytridiomycetes	1	3	1	NA	NA	NA	True	True
+FBDBDBED				1	1	1	NA	1	NA	True	True
+FBE065D2	Colletotrichum sp. SAR 10_86	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FBE0705B	Aspergillus sp. R2407	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FBE239EC	Alternaria metachromatica	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FBE7F3A3	Penicillium olsonii	Ascomycota	Eurotiomycetes	1	5	2	2	1	1	True	True
+FBEAB7BC	Lasiodiplodia theobromae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FBED4C02	Beauveria australis	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+FBF0758C	Colletotrichum salicis	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FBF0BB22	Aspergillus homomorphus	Ascomycota	Eurotiomycetes	1	6	2	2	1	1	True	True
+FBF14681	Colletotrichum gigasporum	Ascomycota	Sordariomycetes	1	1	1	55	1	54	True	True
+FBF30D0E	Clavariopsis aquatica	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FBF3DB90	Colletotrichum sp. SAR 10_76	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FBF4356B	Morchella sp. 2018-W26	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FBF4D91C	Fusarium praegraminearum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FBF66B87	Teloschistes flavicans	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	False
+FBF7F37C	Colletotrichum scovillei	Ascomycota	Sordariomycetes	1	1	1	29	1	30	True	True
+FBF8C31B	Clarireedia paspali	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FBFB466B	Aspergillus sp. S1902Y	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FBFDB5F9	Kwoniella sp. CBS 6097	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FBFDB827	Tolypocladium ovalisporum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FC019C81	Umbilicaria freyi	Ascomycota	Lecanoromycetes	2	2	2	2	1	3	True	True
+FC0630B4	Phylliscum demangeonii	Ascomycota	Lichinomycetes	1	1	1	1	1	2	True	True
+FC070015	Penicillium sp. SPG-F1	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FC076266	Fusarium abutilonis	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC0782D0	Lophiotrema nucula	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC0A007C	Calonectria hawksworthii	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FC0A112F	Fusarium staphyleae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC0B2822	Aspergillus fructus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FC0E4423	Aspergillus verrucosus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FC0EE6A5	Fusarium sp. 190-020-2	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC0FB6C6	Aspergillus saccharolyticus	Ascomycota	Eurotiomycetes	1	3	2	2	1	1	True	True
+FC1233E9	Pestalotiopsis sp. LF_19_12	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FC135A5E	Stachybotrys chlorohalonatus	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FC19EF4E	Neofusicoccum caryigenum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FC1C00E9	Colletotrichum liaoningense	Ascomycota	Sordariomycetes	1	2	1	28	1	29	True	True
+FC1CAD9C	Kwoniella sp. B9012	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FC1CBB48	Cladosporium cladosporioides	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC1CE944	Cristinia sonorae	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+FC1E11AC	Emericellopsis cladophorae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FC1E5085	Colletotrichum lini	Ascomycota	Sordariomycetes	1	1	1	44	1	45	True	True
+FC1EAD7A	Peziza echinospora	Ascomycota	Pezizomycetes	1	0	1	1	NA	NA	True	True
+FC1F0B45	Xylaria sp. 218_066	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FC1F22EB	Tympanopsis confertula	Ascomycota	Sordariomycetes	0	4	1	NA	NA	1	False	False
+FC215AC3	Lachnellula cervina	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	False
+FC2632AE	Cerataphis brasiliensis yeast-like symbiont	Ascomycota		1	1	1	NA	NA	NA	True	False
+FC2634FD	Sphaerosporella brunnea	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FC26BB1F	Moesziomyces sp. F5C1	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FC2720DD	Stachybotrys echinatus	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FC27D229	Hypoxylon sp. NC1633	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FC2852AF	Aspergillus westerdijkiae	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FC2C6E79	Cladobotryum protrusum	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FC2CA21B	Naganishia sp. PT2105A	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FC35E29C	Neopestalotiopsis rosae	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+FC36A3EC	Aspergillus nomiae	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FC36CB78	Penicillium cf. chrysogenum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FC37A262	Colletotrichum navitas	Ascomycota	Sordariomycetes	1	1	1	42	1	43	True	True
+FC3D787B	Poronia punctata	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FC3ED143	Cercospora sesami	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FC4150B4	Opeltia flavorubescens	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FC438C85	Fusarium venenatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC43F091	Fusarium secorum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC46D14C	Sarocladium kiliense	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FC47E9E3	Fusarium acuminatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC4B89E1	Didymella glomerata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC4CE312	Diaporthe sp. P3_1W	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FC4DAD0F	Aspergillus melleus	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FC4DCC50	Simplicillium sp. C3G150-2	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FC4ECEB6	Fusarium sp. NRRL 66182	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC4F328E	Fusarium sp. FV-FL-02	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FC52319A	Paracamarosporium sp. OC-R06-R3	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC554CB3	Penicilliopsis zonata	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FC5661A0	Apiospora malaysiana	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FC56900F	Bipolaris sp. L1-2	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC59513B	Cladosporium sp. SL-16	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC5B71FE	Morchella sp. 2018-W45	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FC5DC511	Golovinomyces cichoracearum	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FC6289FB	Parastagonospora avenae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC65C0C7	Penicillium griseofulvum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FC67F703	Fusarium pseudocircinatum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FC688AB6	Talaromyces sp. PT2101	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FC68AC4C	Sporisorium exsertum	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FC6905A2	Beauveria pseudobassiana	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FC6B0312	Taphrina betulina	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+FC6B3DC4	Paraconiothyrium brasiliense	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FC6BB738	Aspergillus ochraceoroseus	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FC6DB7D3	Didymella pinodella	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC6E0CBD	Phialophora verrucosa	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FC6E1B43	Naganishia sp. PG3902-1	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FC6EB23A	Neonectria sp. B-13	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FC70DBBC	Talaromyces sp. PM2405	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+FC70FE80	Claviceps citrina	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FC717AC5	Pyrenula aspistea	Ascomycota	Eurotiomycetes	1	2	1	1	1	2	True	True
+FC73F186	Cryptococcus sp. GC_Crypt_4	Basidiomycota	Tremellomycetes	1	1	1	4	NA	NA	True	True
+FC76F686	Aspergillus arachidicola	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FC77112B	Fusarium guadeloupense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC772C7D	Sclerotinia sclerotiorum	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+FC7A1E40	Clonostachys chloroleuca	Ascomycota	Sordariomycetes	1	2	1	NA	1	NA	True	True
+FC7D7539	Diaporthe sp. HANT25	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FC7EC7B5	Farysia acheniorum	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FC80843A	Hypoxylon pulicicidum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FC82A495	Cyclaneusma minus	Ascomycota	Leotiomycetes	1	1	1	9	1	8	True	True
+FC82CE09	Ascobolus immersus	Ascomycota	Pezizomycetes	0	1	1	NA	NA	1	False	False
+FC859F4B	Hortaea werneckii	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	False
+FC87EB66	Penicillium sp. BW_162_3FA	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FC8A75CE	Taphrina flavorubra	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+FC8DAB21	Neopestalotiopsis clavispora	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+FC8FFADD	Salmacisia buchloeana	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+FC917D5E	Fusarium keratoplasticum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FC9298C0	Pseudomonodictys pantanalensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC950828	Ophiobolus disseminans	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FC984F53	Fusarium sp. MPI-SDFR-AT-0072	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FC9929CE	Fusarium sp. TH15	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FC9A98C0	Talaromyces trachyspermus	Ascomycota	Eurotiomycetes	1	1	0	NA	NA	NA	False	False
+FC9D3BEC	Chaetomiaceae sp. PT3202	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FCA1EBEE	Pycnora praestabilis	Ascomycota	Candelariomycetes	1	1	1	1	1	2	True	True
+FCA2A9CD	Penicillium sp. S103-07	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FCA2B3E3	Gyromitra sp. 3 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FCA3BF1A	Aspergillus tanneri	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	25	False	False
+FCA4CB8B	Fusarium domesticum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FCA67B39	Aspergillus bridgeri	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	False
+FCADE15D	Paecilomyces variotii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FCAE9763	Stipitochalara longipes	Ascomycota	Leotiomycetes	1	3	2	2	1	1	True	True
+FCAFB5CF	Aspergillus sp. 2NF923	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FCB48958	Tuber aestivum	Ascomycota	Pezizomycetes	0	1	1	NA	NA	1	False	True
+FCB62869	Colletotrichum zoysiae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FCB92900	Fusarium concentricum	Ascomycota	Sordariomycetes	1	3	1	1	NA	NA	True	True
+FCBBCD17	Epichloe festucae	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	False
+FCBC93E4	Epichloe elymi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FCBE85AB	Penicillium goetzii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	3	False	False
+FCC617B6	Ophiocordyceps camponoti-floridani	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FCC66BA4	Bipolaris bicolor	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FCC683C9	Xylaria cubensis	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FCC7E657	Naganishia kalamii	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FCC980C4	Ramalina intermedia	Ascomycota	Lecanoromycetes	1	1	1	3	1	2	True	True
+FCCA4CD8	Pyrenophora graminea	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FCCB914F	Irpex rosettiformis	Basidiomycota	Agaricomycetes	1	0	1	8	NA	NA	True	True
+FCCC815E	Talaromyces sp. UPCC 4333	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FCCE8A22	Alternaria sp. BMP 2799	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FCCEF4C2	Penicillium brasilianum	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FCCFEA56	Calonectria ilicicola	Ascomycota	Sordariomycetes	2	3	1	3	1	2	True	True
+FCD1EBCC	Neogyromitra martinii	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FCD5D898	Xylographa opegraphella	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FCDA22CC	Phaeotremella pseudofoliacea	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FCDCE0BE	Diplocarpon rosae	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FCDCFFE7	Penicillium atrosanguineum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FCDDAB3C	Biscogniauxia mediterranea	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+FCE04D41	Leptodontidium sp. 2 PMI_412	Ascomycota	Leotiomycetes	0	1	1	NA	NA	NA	False	True
+FCE0901D	Cladosporium antarcticum	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FCE4A7F1	Aspergillus pseudoglaucus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FCE658AB	Diaporthe longicolla	Ascomycota	Sordariomycetes	1	0	1	1	NA	NA	True	True
+FCE65980	Aspergillus sp. S4401N	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FCE68628	Botrytis fabae	Ascomycota	Leotiomycetes	1	2	1	120	1	121	True	True
+FCE8FAD2	Morchella snyderi	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FCE9E38C	Paradiscina melaleuca	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FCEA150B	Penicillium decumbens	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FCEA7D29	Hymenoscyphus infarciens	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FCEEADD8	Claviceps aff. purpurea	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FCEF1A0E	Allantophomopsis lycopodina	Ascomycota	Leotiomycetes	1	2	1	2	1	1	True	True
+FCF133E6	Chaetoscypha palmicola	Ascomycota	Leotiomycetes	0	1	1	NA	NA	1	False	True
+FCF443A2	Colletotrichum falcatum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FCF5D92B	Nigrospora osmanthi	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FCF6EAD3	Alternaria panax	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FCF83625	Penicillium caseifulvum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FCF8613B	Penicillium sp. IBT 16267x	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FCFBA5A3	Ustanciosporium gigantosporum	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FCFD1CEB	Curvularia hawaiiensis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FCFDF4BB	Didymella pinodes	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FCFE2DDB	Mycosphaerella populi	Ascomycota	Dothideomycetes	0	5	1	NA	NA	1	False	False
+FCFFFF2C	Xylariaceae sp. X170	Ascomycota	Sordariomycetes	1	1	1	1	2	3	True	True
+FD02F063	Penicillium herquei	Ascomycota	Eurotiomycetes	0	6	1	NA	NA	1	False	False
+FD02F66E	Aspergillus transmontanensis	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+FD0341E5	Neocucurbitaria cava	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD03A8C7	Fusarium cyanostomum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD03BA51	Wickerhamomyces sydowiorum	Ascomycota	Saccharomycetes	1	1	0	NA	NA	NA	True	False
+FD054B29	Gyromitra recurva	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FD0576CE	Rhinocladiella mackenziei	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FD07A17F	Fusarium pilosicola	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FD09A18D	Tilletia caries	Basidiomycota	Exobasidiomycetes	1	0	3	1	NA	NA	True	True
+FD0AD664	Lambiella insularis	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FD0C231D	Annulohypoxylon nitens	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD0C479A	Fusarium kyushuense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FD0C574B	Erysiphe necator	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FD12EA72	Calonectria pauciramosa	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FD179291	Hymenoscyphus repandus	Ascomycota	Leotiomycetes	1	1	1	3	1	2	True	True
+FD179ECA	Phanerochaete sordida	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+FD1A64AA	Coniosporium tulheliwenetii	Ascomycota	Dothideomycetes	0	1	1	NA	NA	1	False	True
+FD1C370C	Cirrosporium novae-zelandiae	Ascomycota	Xylobotryomycetes	0	1	1	NA	NA	1	False	True
+FD1E20C4	Kwoniella botswanensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FD209798	Penicillium sp. B98-03	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FD20F1B8	Xylaria palmicola	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD2192CD	Salinomyces thailandicus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD23D2A2	Elsinoe australis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD243FA4	Fusarium humuli	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD25103A	Ustilago lituana	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FD269011	Diaporthe ilicicola	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD29E4FF	Pyrenochaeta sp. DS3sAY3a	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD2AC086	Aschersonia sp. MBC 508	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+FD2DFDEE	Fusarium brachygibbosum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD2E1F73	Pyricularia sp. MG03	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD2FDD8F	Thecaphora thlaspeos	Basidiomycota	Ustilaginomycetes	1	0	1	6	NA	NA	True	True
+FD31320B	Xylaria sp. L1 SY-2022	Ascomycota	Sordariomycetes	1	1	1	1	2	3	True	True
+FD3283ED	Alternaria sp. DET2072	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD33E850	Penicillium paradoxum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FD357B40	Claviceps arundinis	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FD37A158	Claviceps sorghi	Ascomycota	Sordariomycetes	1	0	1	NA	NA	NA	True	True
+FD38332D	Talaromyces amestolkiae	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FD386BFE	Fusarium pininemorale	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FD3E0EF2	Teratosphaeria destructans	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FD3E2670	Leptodontidium sp. MPI-SDFR-AT-0119	Ascomycota	Leotiomycetes	0	1	1	NA	NA	NA	False	True
+FD3FE154	Hypoxylon rickii	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD401455	Xylaria arbuscula	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FD430BD2	Sarocladiaceae sp. CBMAI 1973	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FD452882	Trametopsis cervina	Basidiomycota	Agaricomycetes	1	0	1	18	NA	NA	True	True
+FD454FF5	Caloplaca aegaea	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FD4A104F	Delitschia confertaspora	Ascomycota	Dothideomycetes	1	0	1	1	NA	NA	True	True
+FD4A6545	Colletotrichum paranaense	Ascomycota	Sordariomycetes	1	1	1	31	1	32	True	True
+FD4B9F99	Setomelanomma holmii	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD4D4E23	Trichophaea hybrida	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FD50CC65	Aureobasidium sp. GC_Fusr_1	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD53724A	Phialocephala sp. D728	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FD540848	Periconia digitata	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD54A074	Penicillium macrosclerotiorum	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FD558FBE	Penicillium argentinense	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	False
+FD57FD6A	Sclerotiophoma versabilis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FD58A09B	Exophiala sp. BO6	Ascomycota	Eurotiomycetes	1	3	0	NA	1	NA	True	False
+FD5A0071	Fusarium fracticaudum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FD5C175B	Colletotrichum aenigma	Ascomycota	Sordariomycetes	1	1	1	51	1	52	True	True
+FD5FD6D7	Dactylellina sp. 'tibetensis'	Ascomycota	Orbiliomycetes	1	0	1	2	NA	NA	True	True
+FD605B9C	Fusarium pseudograminearum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD6060B1	Helotiales sp. EF0021	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FD6082CD	Ascomycota sp.	Ascomycota		1	1	1	1	1	2	True	True
+FD624E01	Aspergillus chevalieri	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FD6508EC	Exidia glandulosa	Basidiomycota	Agaricomycetes	2	0	2	2	NA	NA	True	True
+FD664435	Sticta canariensis	Ascomycota	Lecanoromycetes	1	2	1	1	1	2	True	True
+FD68B63E	Aeminium ludgeri	Ascomycota	Dothideomycetes	1	1	1	10	1	11	True	True
+FD6B8B85	Hymenoscyphus fraxineus	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FD741D79	Alternaria infectoria	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD748117	Fusarium meridionale	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD7DE703	Lecanicillium sp. S3808	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FD7E4F46	Cytospora chrysosperma	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD801133	Curvularia spicifera	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FD81CB66	Alternaria sp. KAS5486	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD84FFB8	Elsinoe fawcettii	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD853B40	Lophiostoma macrostomum	Ascomycota	Dothideomycetes	1	1	1	NA	1	NA	True	True
+FD874E4D	Vishniacozyma victoriae	Basidiomycota	Tremellomycetes	1	1	1	3	1	4	True	True
+FD8BD657	Apiospora arundinis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FD8D3B19	Lineolata rhizophorae	Ascomycota	Dothideomycetes	0	1	1	NA	NA	1	False	False
+FD8DBFFE	Penicillium rubens	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FD8DE02F	Pyricularia sp. 18-2	Ascomycota	Sordariomycetes	2	2	1	1	1	2	True	True
+FD8E05DE	Hymenoscyphus occultus	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FD8E7D5E	Maublancomyces gigas	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FD8FAC39	Lichenothelia convexa	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FD8FAF16	Fusarium cf. hostae	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD8FD8D1	Neoscytalidium dimidiatum	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FD919E95	Fusarium armeniacum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FD9268F6	Diploschistes diacapsis	Ascomycota	Lecanoromycetes	1	1	2	2	1	1	True	True
+FD92A4A7	Tranzscheliella williamsii	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FD93D426	Penicillium sclerotiorum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FD9CB1AB	Aspergillus sp. PK2410	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FD9D3432	Cladophialophora yegresii	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FDA08A41	Bachmanniomyces sp. S44760	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FDA22C69	Elasticomyces elasticus	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDA6C17D	Erysiphe pisi	Ascomycota	Leotiomycetes	2	1	1	NA	NA	1	True	True
+FDAC3729	Aspergillus sp. PH2503	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FDAC4746	Podospora didyma	Ascomycota	Sordariomycetes	1	0	1	2	NA	NA	True	True
+FDAC5ADA	Fusarium transvaalense	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FDB6AB81	Pseudopyricularia javanii	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FDBA2DE2	Hypoxylon lenormandii	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FDBCB1DC	Juglanconis juglandina	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FDC1654E	Cystobasidiaceae sp. HBUAS51001	Basidiomycota	Cystobasidiomycetes	2	0	2	1	NA	NA	True	True
+FDC2FAC7	Monilinia vaccinii-corymbosi	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FDC400AA	Neonectria faginata	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FDC7E164	Pseudomicrostroma phylloplanum	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+FDC873DE	Calonectria leucothoes	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FDC924CF	Mycosarcoma mackinlayi	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FDCC6BB8	Helostroma bacarum	Basidiomycota	Exobasidiomycetes	1	0	1	NA	NA	NA	True	True
+FDCE913B	Fusarium oligoseptatum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FDCFC706	Neocatenulostroma microsporum	Ascomycota	Dothideomycetes	1	1	2	1	NA	NA	True	True
+FDD05005	Cercospora apii	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FDD2F24A	Aspergillus sp. R2504	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FDD36BE5	Fusarium albosuccineum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FDD425EC	Microcyclosporella mali	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FDD519FB	Fusarium ramigenum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FDD5EB20	Melampsora medusae	Basidiomycota	Pucciniomycetes	1	0	1	NA	NA	NA	True	True
+FDD7181F	Trichocomaceae sp. PYS4502	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FDD7DFD1	Solicoccozyma phenolica	Basidiomycota	Tremellomycetes	1	1	1	1	2	3	True	True
+FDD990C6	Morchella sp. 2016-41	Ascomycota	Pezizomycetes	1	1	0	NA	1	NA	True	False
+FDDA8A81	Colletotrichum echinochloae	Ascomycota	Sordariomycetes	1	1	1	41	1	42	True	True
+FDDB0F6D	Rachicladosporium sp. CCFEE 5018	Ascomycota	Dothideomycetes	1	2	2	2	1	1	True	True
+FDDBBD67	Claviceps pazoutovae	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FDDE33B2	Alternaria sp. M3903	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDE1693B	Agyrium rufum	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FDE26B4B	Bathelium albidoporum	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDE29271	Aureobasidium sp. EXF-12344	Ascomycota	Dothideomycetes	2	2	2	NA	NA	1	True	True
+FDE3BB6D	Colletotrichum nymphaeae	Ascomycota	Sordariomycetes	1	1	1	29	1	30	True	True
+FDE59559	Didymella segeticola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDEA04A0	Dactylellina cionopaga	Ascomycota	Orbiliomycetes	1	1	0	NA	1	NA	True	False
+FDEAF192	Trichothecium ovalisporum	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FDEBC118	Alternaria sp. DET2107	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDECF4D6	Aureobasidium leucospermi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDED7A5D	Morchella sp. 2016-103	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FDEDD060	Bipolaris oryzae	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FDEEAA3A	Penicillium sp. MA 6040	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FDF19DE7	Aureobasidium zeae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDF2CA60	Botryosphaeria kuwatsukai	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FDF89977	Piccolia ochrophora	Ascomycota		1	1	1	1	1	2	True	True
+FDF8D4C8	Fusarium nodosum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FDFB3D05	Puttea exsequens	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FDFC17FF	Fusarium haematococcum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FDFEA9BC	Neogyromitra caroliniana	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FDFEC69F	Rhynchosporium agropyri	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FDFFDD37	Paraphaeosphaeria minitans	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE017796	Xylariaceae sp. FL0016	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+FE041958	Stachybotrys microspora	Ascomycota	Sordariomycetes	1	1	1	NA	NA	1	True	True
+FE04B653	Colletotrichum eleusines	Ascomycota	Sordariomycetes	1	1	1	44	1	45	True	True
+FE054905	Fusarium sterilihyphosum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FE089262	Zymoseptoria passerinii	Ascomycota	Dothideomycetes	1	1	1	NA	NA	NA	True	True
+FE0FB23B	Furcasterigmium furcatum	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FE0FFF7A	Penicillium ucsense	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FE10691A	Epichloe baconii	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FE14ED86	Lasiodiplodia hormozganensis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE14FF2C	Ciboria batschiana	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FE17DA2E	Penicillium paxilli	Ascomycota	Eurotiomycetes	1	2	2	1	NA	NA	True	True
+FE1833B7	Polyplosphaeria fusca	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE194081	Tilletiopsis washingtonensis	Basidiomycota	Exobasidiomycetes	1	0	1	1	NA	NA	True	True
+FE1C1F14	Aspergillus ostianus	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FE1D2668	Alternaria sp. KAS5506	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE1FD3AA	Pseudozyma tsukubaensis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FE204991	Fusarium liriodendri	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FE22679B	Aspergillus sp. 2NF922	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FE22DCBF	Epichloe amarillans	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	False
+FE2639EA	Byssochlamys sp. AF001	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FE270B9B	Pestalotiopsis sp. NC0098	Ascomycota	Sordariomycetes	1	3	1	2	1	1	True	True
+FE2A3A88	Aureobasidium sp. FSWF8-4	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE2B5683	Venturia carpophila	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FE30B97E	Diaporthe humulicola	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FE30FE5B	Stemphylium vesicarium	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE335777	Phaeosphaeria sp. MPI-PUGE-AT-0046c	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE347AAE	Microthyrium microscopicum	Ascomycota	Dothideomycetes	1	2	1	1	NA	NA	True	True
+FE39515D	Penicillium brefeldianum	Ascomycota	Eurotiomycetes	2	2	2	1	NA	3	True	True
+FE3DEBEB	Apiospora hydei	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FE3F5047	Cercospora canescens	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FE409C57	Aspergillus viridinutans	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FE414EE4	Penicillium sp. IBT 35674x	Ascomycota	Eurotiomycetes	0	7	1	NA	NA	1	False	False
+FE438B1C	Diaporthe batatas	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FE44214A	Aspergillus asperescens	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FE474EA5	Fusarium bulbicola	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FE475999	Colletotrichum sp. COLG31	Ascomycota	Sordariomycetes	1	1	1	42	1	43	True	True
+FE4A835E	Botryotinia globosa	Ascomycota	Leotiomycetes	1	2	1	133	1	134	True	True
+FE533743	Fusarium mexicanum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FE548AFF	Aspergillus pseudotamarii	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FE5572C1	Teratosphaeria gauchensis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FE595949	Fusarium continuum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FE5BFC7A	Lizonia empirigonia	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FE5D92D2				1	1	1	2	1	1	True	True
+FE5E5028	Botrytis squamosa	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FE60BAC5	Glarea lozoyensis	Ascomycota	Leotiomycetes	2	1	1	2	1	1	True	True
+FE6304B6	Microcyclospora tardicrescens	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE6466B1	Ustilago esculenta	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FE662127	Colletotrichum cliviicola	Ascomycota	Sordariomycetes	1	1	1	54	1	53	True	True
+FE6AD3A6	Aspergillus jensenii	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	NA	False	False
+FE6AFA39				1	1	1	2	1	1	True	True
+FE6B3D6F	Aspergillus sp. MA 6041	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FE6C0C0A	Annulohypoxylon moriforme	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FE701F89	Taphrina sp. SM11	Ascomycota	Taphrinomycetes	1	0	1	NA	NA	NA	True	True
+FE72C66A	Ophiocordyceps camponoti-rufipedis	Ascomycota	Sordariomycetes	1	0	1	NA	NA	NA	True	True
+FE751814	Stereocaulon alpinum	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FE79BE79	Neofusicoccum sp. Z40	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FE7A4800	Penicillium riverlandense	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FE7E6E41	Hyphodiscus hymeniophilus	Ascomycota	Leotiomycetes	1	2	2	2	1	1	True	True
+FE7E72DA	Penicillium coffeae	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FE7F8021	Fusarium oxysporum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FE8431C6	Claviceps spartinae	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FE84A80D	Pleurotus tuber-regium	Basidiomycota	Agaricomycetes	1	0	1	NA	NA	NA	True	True
+FE84CA71	Fusarium goolgardi	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FE85A8B4	Kalmanozyma brasiliensis	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FE865FC7	Aspergillus sp. A31	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FE88E631	Teratosphaeria zuluensis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FE898B50	Colletotrichum sp. SAR 10_66	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FE8D482B	Lichina pygmaea	Ascomycota	Lichinomycetes	1	1	1	2	1	3	True	True
+FE8FD2AF	Ascochyta viciae-villosae	Ascomycota	Dothideomycetes	1	1	1	NA	NA	1	True	True
+FE91D7C2	Phlebiopsis gigantea	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+FE940E99	Lachnellula arida	Ascomycota	Leotiomycetes	1	2	2	2	1	1	True	True
+FE945EF6				1	1	1	2	1	1	True	True
+FE958E24	Nilaparvata lugens yeast-like symbiont	Ascomycota		1	0	1	1	NA	NA	True	False
+FE965E2E	Aspergillus calidoustus	Ascomycota	Eurotiomycetes	1	2	2	2	1	1	True	False
+FE97979A	Lachnum nothofagi	Ascomycota	Leotiomycetes	2	1	0	NA	1	NA	True	False
+FE9C804C	Penicillium hetheringtonii	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FE9F8E38	Penicillium sp. VS I D KN	Ascomycota	Eurotiomycetes	0	7	1	NA	NA	1	False	False
+FE9FC910	Fusarium longipes	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FE9FFCF6	Fusarium robinianum	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+FEA035B1	Colletotrichum nupharicola	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FEA05764	Lanzia echinophila	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FEA196EB	Penicillium diatomitis	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FEA5966C	Sordariomycetes sp.	Ascomycota	Sordariomycetes	1	2	0	NA	1	NA	True	False
+FEA84CD7	Aspergillus sp. PM3604	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FEB1B383	Microdochium trichocladiopsis	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FEB2591E	Exophiala spinifera	Ascomycota	Eurotiomycetes	1	1	2	3	1	2	True	True
+FEB40F92	Verruconis sp.	Ascomycota	Dothideomycetes	1	1	1	NA	1	NA	True	True
+FEB4A94B	Zymoseptoria crescenta	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FEB63BBA	Schaereria dolodes	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FEB939F8	Auricularia auricula-judae	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+FEBB419A	Fulvia fulva	Ascomycota	Dothideomycetes	1	3	1	2	1	1	True	True
+FEBE0F84	Ascochyta lentis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FEBEA33C	Bacidia rubella	Ascomycota	Lecanoromycetes	1	1	1	NA	1	NA	True	True
+FEC2FC70	Xanthoria aureola	Ascomycota	Lecanoromycetes	1	1	1	1	NA	NA	True	False
+FEC576A3	Fusarium guttiforme	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FEC73311	Penicillium frequentans	Ascomycota	Eurotiomycetes	0	7	1	NA	NA	1	False	False
+FEC75C76	Clonostachys sp. G952	Ascomycota	Sordariomycetes	1	3	1	NA	1	NA	True	True
+FEC77EF9	Fusarium sp. FSAMSC_23	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FEC83E57	Cystobasidium sp. 2NP905A	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+FEC8FBA9	Gyromitra sp. 9 AD-2023	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FEC9FDF0	Fusarium sambucinum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FECA24D4	Lasiodiplodia sp. COLG96	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FECA9734	Letharia columbiana	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FECBD927	Colletotrichum sp. SAR 10_65	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FECE9B8A	Fusarium palustre	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FED00E8C	Dendryphion nanum	Ascomycota	Dothideomycetes	1	1	1	7	1	6	True	True
+FED2AB33	Aureobasidium vineae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FED4031D	Hortaea sp. C3G1500-4	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FED4D5BC	Helminthosporium solani	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FED86BEF	Umbilicaria hispanica	Ascomycota	Lecanoromycetes	1	1	1	2	1	3	True	True
+FED8D8EE	Cystobasidium ongulense	Basidiomycota	Cystobasidiomycetes	1	0	1	1	NA	NA	True	True
+FED99884	Pseudopyrenochaeta lycopersici	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FEDB4C21	Taxawa tesnikishii nom. ined.	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FEDC52AB	Nigrograna mackinnonii	Ascomycota	Dothideomycetes	1	2	0	NA	1	NA	True	False
+FEDCC140	Fusarium azukiicola	Ascomycota	Sordariomycetes	1	0	1	NA	NA	NA	True	True
+FEDDEDDF	Umbilicaria spodochroa	Ascomycota	Lecanoromycetes	1	1	1	2	1	3	True	True
+FEDE43AF	Aspergillus sp. PG3608	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FEDF6529	Kwoniella shandongensis	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FEE01744	Dothideomycetes sp. NU30	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FEE0D052	Septoria linicola	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FEE319DD	Lasallia pustulata	Ascomycota	Lecanoromycetes	1	1	1	2	1	3	True	True
+FEE3DA2F	Akanthomyces muscarius	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FEE48183	Tilletia laevis	Basidiomycota	Exobasidiomycetes	1	0	2	1	NA	NA	True	True
+FEE57CF0	Aspergillus sp. GbtcF2	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+FEEC8F4A	Penicillium silybi	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FEEEAF9D	Cladonia uncialis	Ascomycota	Lecanoromycetes	2	1	1	1	1	2	True	True
+FEEFD1EF	Colletotrichum higginsianum	Ascomycota	Sordariomycetes	1	1	1	41	1	42	True	True
+FEEFD926	Fusarium buxicola	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FEF249BE	Talaromyces wortmannii	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+FEF511F4	Aspergillus bombycis	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	7	False	False
+FEFC2956	Cladophialophora carrionii	Ascomycota	Eurotiomycetes	1	1	2	2	1	1	True	True
+FEFEE8FF	Penicillium janthinellum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	2	False	False
+FF071146	Cryphonectria carpinicola	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+FF075079	Fusarium duplospermum	Ascomycota	Sordariomycetes	1	1	0	NA	NA	NA	True	False
+FF08C3CC	Endocarpon pusillum	Ascomycota	Eurotiomycetes	1	1	1	1	1	2	True	True
+FF09BD07	Alternaria longipes	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF0BFB45	Penicillium hordei	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FF0C1DA0	Didymella lethalis	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF0DDC5C	Colletotrichum costaricense	Ascomycota	Sordariomycetes	1	2	1	29	1	30	True	True
+FF0E0C6C	Cercospora cf. flagellaris	Ascomycota	Dothideomycetes	1	1	1	1	NA	NA	True	True
+FF0ECD64	Biscogniauxia sp. FL1348	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+FF139194	Stagonosporopsis vannaccii	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF192CC4	Exophiala xenobiotica	Ascomycota	Eurotiomycetes	1	2	2	3	1	2	True	True
+FF1B2460	Cadophora sp. DSE1049	Ascomycota	Leotiomycetes	1	1	1	NA	1	NA	True	True
+FF1C4719	Fusarium denticulatum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FF1D71F5	Xylariales sp. AK1849	Ascomycota	Sordariomycetes	2	1	1	3	1	2	True	True
+FF1E69A1	Ophiocordyceps australis	Ascomycota	Sordariomycetes	1	2	1	2	1	1	True	True
+FF206B12	Cytospora schulzeri	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FF220136	Trichothecium roseum	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF25B7BB	Aspergillus sp. PG3606C	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	NA	False	False
+FF27D600	Fusarium sp. MBC 119	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FF299EC1	Aspergillus minisclerotigenes	Ascomycota	Eurotiomycetes	0	5	1	NA	NA	1	False	False
+FF2BC208	Talaromyces atroroseus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FF2CB73C	Marcelleina donadinii	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FF2F3D3E	Aspergillus felis	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FF34768C	Alternaria sp. 'sect. Undifilum'	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF362A21				1	1	1	2	1	1	True	True
+FF386239	Penicillium arizonense	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	1	False	False
+FF3DA782	Decorospora gaudefroyi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF3E70F6	Penicillium sp. PF2412A	Ascomycota	Eurotiomycetes	1	3	1	2	1	1	True	True
+FF3FB44D	Colletotrichum sp. SAR11_240	Ascomycota	Sordariomycetes	1	1	1	NA	NA	NA	True	True
+FF404629	Zalaria sp. Him3	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF4070FC	Sarea resinae	Ascomycota	Sareomycetes	1	1	1	1	1	2	True	True
+FF42A38D	Alternaria rosae	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF430769	Fusarium sp. NRRL 66896	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FF431F68	Exophiala viscosa	Ascomycota	Eurotiomycetes	1	2	2	1	NA	NA	True	True
+FF44DD90	Colletotrichum chlorophyti	Ascomycota	Sordariomycetes	1	1	1	63	1	62	True	True
+FF46129B	Fusarium annulatum	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FF4CECA3	Alternaria alternarina	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF4DB25F	Beauveria brongniartii	Ascomycota	Sordariomycetes	1	0	1	NA	NA	NA	True	True
+FF4FF684	Fusarium xylarioides	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FF568B29	Naganishia diffluens	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FF5840CF	Aaosphaeria arxii	Ascomycota	Dothideomycetes	1	2	1	50	1	49	True	True
+FF59EDE1	Phaeosphaeriaceae sp.	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF5A1570	Stemphylium beticola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF5AA886	Tuber indicum	Ascomycota	Pezizomycetes	0	1	1	NA	NA	1	False	True
+FF5B4836	Aureobasidium mangrovei	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FF5BA099	Aspergillus sp. PB4102	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FF5D2DAA	Colletotrichum godetiae	Ascomycota	Sordariomycetes	1	2	1	30	1	31	True	True
+FF5E5046	Botrytis elliptica	Ascomycota	Leotiomycetes	1	2	1	124	1	125	True	True
+FF5F397B	Hypoxylon subgilvum	Ascomycota	Sordariomycetes	2	3	3	1	1	2	True	True
+FF629A12	Penicillium citrinum	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	1	False	False
+FF6CE679	Diaporthe aspalathi	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FF6E5259	Ustilago nuda	Basidiomycota	Ustilaginomycetes	1	0	1	7	NA	NA	True	True
+FF6E85A6	Venturia oleaginea	Ascomycota	Dothideomycetes	2	2	2	2	1	1	True	True
+FF73E688	Claviceps cyperi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF756B9B	Oleoguttula mirabilis	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FF7793A4	Cladophialophora immunda	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	True
+FF799F24	Fusarium sporotrichioides	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FF7A8E2C	Auricularia sp. M12	Basidiomycota	Agaricomycetes	1	0	1	1	NA	NA	True	True
+FF7B76B9	Claviceps sp. LM77 group G4	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF7B977D	Lindgomyces ingoldianus	Ascomycota	Dothideomycetes	1	2	0	NA	NA	NA	True	False
+FF7C3E62	Aspergillus protuberus	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FF7E87E6	Neodidymelliopsis sp. IMI 364377	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF800694	Thyridium curvatum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FF828788	Neopestalotiopsis sp. M2102B	Ascomycota	Sordariomycetes	2	2	1	2	1	1	True	True
+FF83DCFD	Teratosphaeria viscida	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FF8414F3	Moesziomyces sp. F16C1	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FF848B96	Aspergillus haitiensis	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FF887E32	Hyphodiscus sp. D1413	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FF8BCBB2	Penicillium sclerotigenum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FF8BF472	Proliferodiscus dingleyae	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FF8C9960	Fusarium beomiforme	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FF8D09CF	Cercospora beticola	Ascomycota	Dothideomycetes	1	1	0	NA	NA	NA	True	False
+FF8EF108	Curvularia kusanoi	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF91F66B	Mariannaea sp. PMI_226	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF92FE33	Aspergillus sp. PG3606D	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FF9364D8	Atkinsonella hypoxylon	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF94A47D	Penicillium flavigenum	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FF962D63	Xylaria sp. JS573	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FF975B05	Aspergillus sp. PA2101	Ascomycota	Eurotiomycetes	0	2	1	NA	NA	NA	False	False
+FF98C5DC	Alternaria sp. MG1	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FF9BFF0C	Ophiocordyceps camponoti-leonardi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FF9CEC31	Botrytis tulipae	Ascomycota	Leotiomycetes	1	2	1	NA	1	NA	True	True
+FF9EBF2C	Platismatia glauca	Ascomycota	Lecanoromycetes	0	1	1	NA	NA	3	False	True
+FF9EEB10	Auricularia cornea	Basidiomycota	Agaricomycetes	1	0	2	NA	NA	NA	True	True
+FFA06BC4	Naganishia vaughanmartiniae	Basidiomycota	Tremellomycetes	1	2	1	1	1	2	True	True
+FFA18C9F	Aspergillus coremiiformis	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FFA237B3	Paradendryphiella salina	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FFA41330	Venturiaceae sp. KMAF11	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FFA4EB53	Talaromyces marneffei	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FFA64BCD	Morchella sp. 2018-W38C	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FFAA5005	Neofusicoccum kwambonambiense	Ascomycota	Dothideomycetes	1	2	1	2	1	1	True	True
+FFAF9610	Penicillium brevicompactum	Ascomycota	Eurotiomycetes	1	4	2	2	1	1	True	True
+FFB07E46	Fusarium graminum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FFB16222	Aspergillus sp. PYS2105	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FFB21448	Aureobasidium sp. Y128-05A	Ascomycota	Dothideomycetes	2	1	1	2	1	1	True	True
+FFB3C0EB	Cryptococcus sp. GC_Crypt_8	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FFB433E9	Penicillium sp. M1327	Ascomycota	Eurotiomycetes	0	4	1	NA	NA	1	False	False
+FFB55B7C	Fusarium mangiferae	Ascomycota	Sordariomycetes	1	3	1	1	NA	NA	True	True
+FFB5F9F1	Tolypocladium pustulatum	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FFB6F341	Celoporthe dispersa	Ascomycota	Sordariomycetes	1	2	1	1	1	2	True	True
+FFB838DD	Colletotrichum sp. SAR 10_75	Ascomycota	Sordariomycetes	1	1	1	NA	1	NA	True	True
+FFBEDA42	Xylariaceae sp. FL0662B	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FFBEE607	Penicillium glycyrrhizacola	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	1	False	False
+FFBF3543	Pseudozyma pruni	Basidiomycota	Ustilaginomycetes	1	0	1	8	NA	NA	True	True
+FFC0B83C	Penicillium sp. OUCMDZ-019	Ascomycota	Eurotiomycetes	0	3	1	NA	NA	NA	False	False
+FFC159DB	Irpex sp. Y119-03	Basidiomycota	Agaricomycetes	1	0	1	8	NA	NA	True	True
+FFC2A6BB	Pezicula rhizophila	Ascomycota	Leotiomycetes	1	1	1	1	1	2	True	True
+FFC531DA	Metarhizium rileyi	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True
+FFC86BE0	Fusarium fujikuroi	Ascomycota	Sordariomycetes	1	3	1	1	NA	NA	True	True
+FFC99E47	Aspergillus olivimuriae	Ascomycota	Eurotiomycetes	0	1	1	NA	NA	NA	False	False
+FFCA65B1	Maublancomyces americanigigas	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FFCAF2BB	Annulohypoxylon stygium	Ascomycota	Sordariomycetes	1	1	0	NA	1	NA	True	False
+FFCB28D9	Letrouitia leprolyta	Ascomycota	Lecanoromycetes	1	1	1	1	1	2	True	True
+FFCFCE70	Hymenoscyphus scutula	Ascomycota	Leotiomycetes	1	1	2	2	1	1	True	True
+FFD00E29	Morchella rufobrunnea	Ascomycota	Pezizomycetes	1	1	1	1	1	2	True	True
+FFD09809	Colletotrichum horii	Ascomycota	Sordariomycetes	1	1	1	52	1	53	True	True
+FFD21450	Colletotrichum sidae	Ascomycota	Sordariomycetes	1	1	1	52	1	51	True	True
+FFD3BF12				0	2	1	NA	NA	NA	False	False
+FFD56DFE	Fusarium camptoceras	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FFD77108	Sclerotinia sativa	Ascomycota	Leotiomycetes	1	1	0	NA	1	NA	True	False
+FFDDFEFA	Paraphoma chrysanthemicola	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FFE6EACA	Hypoxylon trugodes	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FFE76D2A	Fusarium tricinctum	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FFEB2AF7	Dioszegia crocea	Basidiomycota	Tremellomycetes	1	1	1	1	1	2	True	True
+FFF5132E	Fusarium zanthoxyli	Ascomycota	Sordariomycetes	1	1	1	1	NA	NA	True	True
+FFF616B6	Coleophoma eucalyptorum	Ascomycota	Leotiomycetes	0	1	1	NA	NA	NA	False	False
+FFF63643	Cladosporium velox	Ascomycota	Dothideomycetes	1	1	1	2	1	1	True	True
+FFF662BE	Margaritispora aquatica	Ascomycota	Leotiomycetes	1	1	1	2	1	1	True	True
+FFF7B4FE	Fusarium tanahbumbuense	Ascomycota	Sordariomycetes	1	2	1	1	NA	NA	True	True
+FFFA1A9A	Xylaria sp. FL0933	Ascomycota	Sordariomycetes	1	1	1	1	1	2	True	True
+FFFC336A	Laburnicola sp. JP-R-44	Ascomycota	Dothideomycetes	1	1	0	NA	1	NA	True	False
+FFFCF7EE	Epichloe coenophiala	Ascomycota	Sordariomycetes	3	3	2	2	1	1	True	True
+FFFCF9DF	Sordariomycetes sp. S80-01Y	Ascomycota	Sordariomycetes	1	1	1	2	1	1	True	True

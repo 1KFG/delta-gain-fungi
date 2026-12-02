@@ -59,11 +59,11 @@ published.
 
 ### [Fungal pigments: carotenoid, melanin and mycosporine pathways](pigments.html)
 
-A chapter on the four curated pigment knowledge bases: steps, evidence tiers per pathway,
-review errors that were caught, and the owner decisions that block a census. **No gene
-census has been run**; the chapter reports no gene counts. Under the strict evidence rule no
-carotenoid route and no complete DHN route is above tier T3. The fungal mycosporine
-references come from one species, *Phaffia rhodozyma*.
+The evidence page for the four curated pigment knowledge bases: steps, evidence tiers per pathway,
+review errors that were caught, and an earlier DIAMOND candidate search for mycosporine genes.
+The census results are in the carotenoid, melanin and mycosporine reports; all are `PROVISIONAL`.
+Under the strict evidence rule no carotenoid route and no complete DHN route is above tier T3. The
+fungal mycosporine references come from one species, *Phaffia rhodozyma*.
 
 Source: [`analysis/pathway_census/PIGMENTS.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/pathway_census/PIGMENTS.md)
 
