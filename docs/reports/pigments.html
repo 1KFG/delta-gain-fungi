@@ -186,7 +186,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#candidate-search-for-mycosporine-genes-in-other-fungi" id="toc-candidate-search-for-mycosporine-genes-in-other-fungi" class="nav-link" data-scroll-target="#candidate-search-for-mycosporine-genes-in-other-fungi">3.5 Candidate search for mycosporine genes in other fungi</a></li>
   </ul></li>
   <li><a href="#what-the-tables-can-be-used-for-now" id="toc-what-the-tables-can-be-used-for-now" class="nav-link" data-scroll-target="#what-the-tables-can-be-used-for-now">4. What the tables can be used for now</a></li>
-  <li><a href="#what-happened-when-the-corpus-was-compared-with-the-genomes" id="toc-what-happened-when-the-corpus-was-compared-with-the-genomes" class="nav-link" data-scroll-target="#what-happened-when-the-corpus-was-compared-with-the-genomes">5. What happened when the corpus was compared with the genomes</a></li>
+  <li><a href="#the-corpus-comparison" id="toc-the-corpus-comparison" class="nav-link" data-scroll-target="#the-corpus-comparison">5. The corpus comparison</a></li>
   <li><a href="#owner-decisions-on-the-curated-tables" id="toc-owner-decisions-on-the-curated-tables" class="nav-link" data-scroll-target="#owner-decisions-on-the-curated-tables">6. Owner decisions on the curated tables</a></li>
   <li><a href="#not-done-here" id="toc-not-done-here" class="nav-link" data-scroll-target="#not-done-here">7. Not done here</a></li>
   </ul></li>
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Fungal pigments: carotenoid, melanin and mycosporine pathways</h1>
-<p class="subtitle lead">What the curated knowledge bases hold, how strong the evidence is, and where the census results are</p>
+<p class="subtitle lead">What the curated knowledge bases hold, how strong the evidence is, and a candidate search for mycosporine genes</p>
 </div>
 
 
@@ -240,22 +240,16 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Update of 2026-12-02: what has changed since this chapter was written
+Where the results are
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>The chapter was written on 2026-11-21, before any census run. It was audited on 2026-12-02. Sections 2 and 5 and the tier tables of section 3 are unchanged. Four things have changed:</p>
-<ul>
-<li><strong>The search and tree placement have been run for all three pathway groups</strong> on 23,376 searched BFD genomes. The results are in three reports: <a href="pathway_carotenoid/index.html">carotenoid</a>, <a href="pathway_melanin/index.html">DHN and L-DOPA melanin</a> and <a href="pathway_mycosporine/index.html">mycosporine</a>. Section 3 of this chapter summarises each. All results are <code>PROVISIONAL</code>, no hit is a called pathway gene, and nothing was tested at the bench.</li>
-<li><strong>Owner decisions of 2026-11-22:</strong> the strict reading of the evidence rule is accepted (the tables already used it, so no tier changed), and a written rule for references whose UniProt entry has no gene name is accepted. The mycosporine decisions and the carotenoid items after DC1 were deferred.</li>
-<li><strong>The earlier mycosporine candidate search</strong> (DIAMOND against the 5,000-genome database of the earlier project) was cancelled on its first run and finished on its second (section 3.5).</li>
-<li><strong>Where this chapter says “no census has been run” or “no gene counts”, that is no longer true for the three reports above.</strong> It is still true that no step call is a verified gene call.</li>
-</ul>
+<p>This page holds the curated knowledge bases: the evidence tiers, the curation notes and the earlier mycosporine candidate search. It was written on 2026-11-21 and slimmed on 2026-12-02. The search and tree-placement results for 23,376 searched BFD genomes are in three reports: <a href="pathway_carotenoid/index.html">carotenoid</a>, <a href="pathway_melanin/index.html">DHN and L-DOPA melanin</a> and <a href="pathway_mycosporine/index.html">mycosporine</a>. All results are <code>PROVISIONAL</code>, no hit is a called pathway gene, and nothing was tested at the bench.</p>
 </div>
 </div>
 <section id="fungal-pigments-carotenoid-melanin-and-mycosporine-pathways-in-the-fungal-genome-census" class="level1">
 <h1>Fungal pigments: carotenoid, melanin and mycosporine pathways in the fungal genome census</h1>
-<p>Status: written 2026-11-21 as a pre-census chapter; audited and partly updated 2026-12-02 after the census runs. Sections 2, 5 and the tier tables of section 3 are unchanged from 2026-11-21. Code and tables: <code>analysis/pathway_census/</code>.</p>
+<p>Status: evidence page for the curated tables. Written 2026-11-21 before the census runs; slimmed on 2026-12-02 so that it holds only what the pathway reports do not: the evidence tiers, the curation notes and the candidate search of section 3.5. Search and placement results are in the pathway reports. Code and tables: <code>analysis/pathway_census/</code>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -267,7 +261,7 @@ What this chapter is, what it is not, and where it stops being reliable
 </div>
 <div class="callout-body-container callout-body">
 <p>This chapter describes the <strong>curated knowledge bases</strong> for four fungal pigment and pigment-like pathways: carotenoid, DHN melanin, L-DOPA melanin and mycosporine. It describes what each table holds and how strong the evidence is for each step.</p>
-<p><strong>Gene counts are in the three pathway reports, not here.</strong> The search and the tree placement have since been run on the 23,376 searched BFD genomes: carotenoid (<a href="pathway_carotenoid/index.html">report</a>), DHN and L-DOPA melanin (<a href="pathway_melanin/index.html">report</a>) and mycosporine (<a href="pathway_mycosporine/index.html">report</a>). Their numbers are summarised in section 3. All of them are <code>PROVISIONAL</code>: the pathway files carry <code>verified: false</code>, no hit is a called pathway gene, and none was tested at the bench. This chapter makes no claim of the form “fungi have X genes”.</p>
+<p><strong>Gene counts are in the three pathway reports, not here.</strong> The search and the tree placement have been run on the 23,376 searched BFD genomes: carotenoid (<a href="pathway_carotenoid/index.html">report</a>), DHN and L-DOPA melanin (<a href="pathway_melanin/index.html">report</a>) and mycosporine (<a href="pathway_mycosporine/index.html">report</a>). All results are <code>PROVISIONAL</code>: the pathway files carry <code>verified: false</code>, no hit is a called pathway gene, and none was tested at the bench. This page makes no claim of the form “fungi have X genes”.</p>
 <p><strong>Nothing here was tested at the bench.</strong> The curators read PubMed abstracts and database records. They did not read full texts, except where a table says so.</p>
 <p><strong>Two evidence readings exist.</strong> Under the strict quote rule used in the tables, no carotenoid route and no complete DHN route is above tier T3. Under the alternative context reading, two links (carG, Q9P885; SDH1, P56221) stay at T1a and the route tiers rise. The owner chose the strict reading on 2026-11-22; the context reading stays recorded as the alternative (<code>docs/superpowers/notes/2026-11-22-owner-decisions.md</code>).</p>
 <p>Labels: MEASURED = counted from the committed tables on 2026-11-21. REPORTED = taken from a message of the EBC agent, not re-measured. UNVERIFIED = not checked. General biology that is not in the tables is marked <em>background</em> and was not verified here.</p>
@@ -353,7 +347,7 @@ What this chapter is, what it is not, and where it stops being reliable
 <p><strong>What holds up:</strong> individual enzyme links exist at T1a and T1b for several fungal species (MEASURED, T1a or T1b rows: <em>Neurospora crassa</em>, <em>Fusarium fujikuroi</em>, <em>Mucor circinelloides</em>, <em>Phaffia rhodozyma</em>, <em>Phycomyces blakesleeanus</em> and <em>Ustilago maydis</em>). <strong>What does not:</strong> under the strict rule every route that ends in a named product is T3, because the link carG (Q9P885) fails the rule that the quoted sentence names the protein, and it decides the carotenoid route tiers (curation ledger; I did not re-derive this per route).</p>
 <p><strong>Evidence review changed tiers.</strong> Phytoene desaturase tiers in the first review list differed from the abstracts by organism: four-step T1a for three organisms, five-step T1a for <em>Neurospora</em> AL-1 only, T1b for <em>Fusarium</em> carB. The owner has not yet decided these changes.</p>
 <p><strong>Torularhodin</strong> (the red yeast carotenoid) has no identified enzyme in the table. A census cannot place it.</p>
-<p><strong>Census result (MEASURED in the <a href="pathway_carotenoid/index.html">carotenoid report</a>, PROVISIONAL, as of 2026-11-30).</strong> The 14 step HMMs were searched against 23,376 genomes (244,451,335 proteins) and returned 238,898 candidate rows. Tree placement was run for 11 of the 14 steps; <code>carx</code>, <code>crtr</code> and <code>ylo1</code> have none. Five steps with a single reference are placed with a clade rule (PROPOSED), and their target is a clade bounded by the labelled leaves, not a set of orthologs. A gain and loss analysis (five steps, 1,613-tip genus tree, prevalence-matched null) found that the three core steps lose together more often than the null expects (62 to 69 shared losses against a null mean of 8 to 10), while <code>ggpp_synthase</code> shares no gains or losses with them beyond chance. Nothing in the report shows that a BFD gene makes a carotenoid.</p>
+<p><strong>Census results:</strong> see the <a href="pathway_carotenoid/index.html">carotenoid report</a>. Not repeated here.</p>
 </section>
 <section id="dhn-melanin" class="level3">
 <h3 class="anchored" data-anchor-id="dhn-melanin">3.2 DHN melanin</h3>
@@ -409,7 +403,7 @@ What this chapter is, what it is not, and where it stops being reliable
 </tbody>
 </table>
 <p>This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3. Two T1a links remain after the strict rule.</p>
-<p><strong>Census result for DHN and L-DOPA melanin (MEASURED in the <a href="pathway_melanin/index.html">melanin report</a>, PROVISIONAL, as of 2026-11-30).</strong> 18 HMMs (15 melanin steps) were searched against 23,376 genomes. 12 of the 15 melanin steps are placed on trees and the three PKS steps share one joint tree. By the stability rule of 2026-11-28, 10 steps are labelled <code>target</code> and 5 are <code>family present</code> (<code>t4hn_reductase</code>, <code>ayg1</code>, <code>tyrosinase</code>, <code>hppd</code>, <code>hmga</code>), which are not placed calls. The L-DOPA side has no placed tyrosinase left. Under the headline rules (PROPOSED, not owner-approved), 7,387 species fall into DHN only 1,858, L-DOPA only 20, both 0 and neither 5,509, and the counts change by thousands of species under other reasonable rules. Gain and loss for seven DHN steps (matched null) gave 0 of 84 tests at q below 0.05.</p>
+<p><strong>Census results:</strong> see the <a href="pathway_melanin/index.html">melanin report</a>. Not repeated here.</p>
 <p><strong>Reference sequence error.</strong> Q2UP46 was carried as the assayed melB protein. The assayed sequence is A0A1S9DK56 (615 of 616 positions agree with PDB 3W6W; Q2UP46 agrees at 585). The reference was moved. A0A1S9DK56 has an ORF name only, so it is tied to the paper by structure, not by gene name. This tie is an owner decision.</p>
 </section>
 <section id="mycosporines-and-maas" class="level3">
@@ -441,7 +435,7 @@ What this chapter is, what it is not, and where it stops being reliable
 <p><strong>All fungal references come from one species.</strong> Literature curation found fungal MAA biosynthetic genes in <em>Phaffia rhodozyma</em> only (PMID 36983003: a three-gene cluster, DDGS, OMT and an ATP-grasp ligase, GenBank OQ547787). BFD holds 12 <em>Phaffia</em> genomes (MEASURED). The two T2 links use the cyanobacterium <em>Nostoc punctiforme</em> as the reference organism.</p>
 <p><strong>Six of eight references are <code>verified: false</code>.</strong> The three <em>Phaffia</em> proteins (WEV88679.1, WEV88680.1, WEV88681.1) are GenBank records with no UniProtKB entry, so the gene-name rule cannot be met. The records cite the paper by DOI. Accepting that tie is an owner decision. The <em>Nostoc</em> references cite a genome paper, not a paper on these steps, so they were tied by gene name in another abstract.</p>
 <p><strong>No kingdom-wide fungal gene list is claimed.</strong></p>
-<p><strong>Census result (MEASURED in the <a href="pathway_mycosporine/index.html">mycosporine report</a>, PROVISIONAL, as of 2026-11-30).</strong> Only three steps can be searched (<code>ddgs</code>, <code>omt</code>, <code>atp_grasp_ligase</code>); the two steps without a known gene were not searched. The search returned 32,474 candidate rows in 12,739 of 23,376 genomes (54.5%). All three calls are present in 7,793 genomes (33.3%), almost all in Ascomycota (7,657 of 19,203) and 136 of 3,242 Basidiomycota. These are calls of widely distributed protein families, not mycosporine-pathway calls: <code>ddgs</code> has 8,864 of 8,865 placed candidates in the target, and <code>omt</code> is a single-reference placement. In the 12 <em>Phaffia</em> genomes, 7 have all three calls and 5 have none. No genome can be called a producer of any mycosporine.</p>
+<p><strong>Census results:</strong> see the <a href="pathway_mycosporine/index.html">mycosporine report</a>. Not repeated here.</p>
 </section>
 <section id="candidate-search-for-mycosporine-genes-in-other-fungi" class="level3">
 <h3 class="anchored" data-anchor-id="candidate-search-for-mycosporine-genes-in-other-fungi">3.5 Candidate search for mycosporine genes in other fungi</h3>
@@ -495,68 +489,13 @@ What this chapter is, what it is not, and where it stops being reliable
 <li>As a list of known gaps. Torularhodin, dopachrome onward, and the two mycosporine steps without an enzyme cannot be searched for. The census can report only the steps that have a defined family.</li>
 </ul>
 </section>
-<section id="what-happened-when-the-corpus-was-compared-with-the-genomes" class="level2">
-<h2 class="anchored" data-anchor-id="what-happened-when-the-corpus-was-compared-with-the-genomes">5. What happened when the corpus was compared with the genomes</h2>
-<p>Counts in this section are REPORTED by the EBC agent (corpus version <code>quant_v5</code>) unless marked otherwise. The gate was fixed before counts arrived: at least 6 capable accessions, at least 3 of them showing the compound, and a positive-control cohort at 3 accessions. The thresholds were not lowered afterward.</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Target</th>
-<th>Fungal-reference accessions showing it</th>
-<th>Gate</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>β-carotene, zeaxanthin, canthaxanthin</td>
-<td>0 of 84 each</td>
-<td>Fail</td>
-</tr>
-<tr class="even">
-<td>Astaxanthin, retinal, torulene</td>
-<td>1, 2 and 0 of 84</td>
-<td>Fail</td>
-</tr>
-<tr class="odd">
-<td>Melanin library names</td>
-<td>5 of 7 names zero; L-DOPA 0 fungal groups</td>
-<td>Fail</td>
-</tr>
-<tr class="even">
-<td>Melanin formulas</td>
-<td>10 to 35% of groups in every cohort</td>
-<td>Background, not evidence</td>
-</tr>
-<tr class="odd">
-<td>MAAs in fungi</td>
-<td>0 of 82</td>
-<td>Fail</td>
-</tr>
-<tr class="even">
-<td>MAAs in marine samples</td>
-<td>36 of 87 marine accessions against 216 of 5,379 others; odds ratio 16.9</td>
-<td>Positive control only</td>
-</tr>
-</tbody>
-</table>
-<p>A weaker result than the gate is “not testable”, not “no effect”. The marine MAA signal shows that MAAs are present in marine samples. It does not show who made them; cyanobacteria, algae, fungi and animals that take MAAs up all occur there (UNVERIFIED).</p>
-<p>Reasons a null cannot be read as absence (none resolved): the compound is not extracted or ionised by the corpus methods; the cultures do not express the pathway; melanin is polymeric, so the monomer is absent; the library lacks the names; the fungal reference set is small and dominated by yeasts that do not make these compounds. Full detail is in <a href="pathway_corpus.html">the pathway and corpus report</a>.</p>
+<section id="the-corpus-comparison" class="level2">
+<h2 class="anchored" data-anchor-id="the-corpus-comparison">5. The corpus comparison</h2>
+<p>The comparison of these pathways with the metabolite corpus (EBC <code>quant_v5</code>) failed its pre-set detectability gate for fungal carotenoids, melanin and MAAs, and was not run. A result below the gate means “not testable”, not “no effect”. The counts, the gate and the reasons a null cannot be read as absence are on <a href="pathway_corpus.html">the pathway and corpus report</a>.</p>
 </section>
 <section id="owner-decisions-on-the-curated-tables" class="level2">
 <h2 class="anchored" data-anchor-id="owner-decisions-on-the-curated-tables">6. Owner decisions on the curated tables</h2>
-<p>The census was run before every item below was settled. All results carry the <code>PROVISIONAL</code> stamp for that reason. The full lists are in <code>refs/&lt;pathway&gt;/UNVERIFIED.md</code> and the review packet.</p>
-<ol type="1">
-<li><strong>Strict or context reading of the quote rule: decided 2026-11-22.</strong> The strict reading stays in the tables. The context reading is recorded as the alternative.</li>
-<li><strong>Entries with no UniProt gene name</strong> (Q9HFV6, Q2TL94, and ORF-name-only entries such as A0A1S9DK56): decided 2026-11-22. An abbreviation of the paper or the ORF name may be used with its organism. The owner chose working names for four accessions.</li>
-<li><strong>GenBank-only <em>Phaffia</em> references:</strong> accept a record that cites the paper as the tie, or not. Still open (deferred with the other mycosporine decisions).</li>
-<li><strong>Open per-pathway items</strong> listed in section 3 and in the “Owner decisions” sections of the three reports.</li>
-</ol>
-<p>The earlier proposal to start the census on <em>Phaffia</em> genomes and on <em>Aspergillus</em> DHN genes was not followed as a separate step. The census ran on all 23,376 searched genomes (section 3).</p>
+<p>Decided on 2026-11-22 (<code>docs/superpowers/notes/2026-11-22-owner-decisions.md</code>): the strict reading of the quote rule, and a gene-name rule for references whose UniProt entry has none (with working names for four accessions). Still open: whether a GenBank-only <em>Phaffia</em> reference may be tied to its paper by the record’s citation, and the per-pathway items in section 3. The decisions made during the census runs are in the “Owner decisions” sections of the three pathway reports. The census was run before every item was settled, so every result is <code>PROVISIONAL</code>.</p>
 </section>
 <section id="not-done-here" class="level2">
 <h2 class="anchored" data-anchor-id="not-done-here">7. Not done here</h2>

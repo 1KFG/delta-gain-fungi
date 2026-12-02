@@ -1,6 +1,6 @@
 ---
 title: "Fungal pigments: carotenoid, melanin and mycosporine pathways"
-subtitle: "What the curated knowledge bases hold, how strong the evidence is, and where the census results are"
+subtitle: "What the curated knowledge bases hold, how strong the evidence is, and a candidate search for mycosporine genes"
 date: 2026-11-21
 date-modified: today
 author: "Stajich Lab"
@@ -8,14 +8,9 @@ toc-depth: 3
 ---
 
 ::: {.callout-important}
-## Update of 2026-12-02: what has changed since this chapter was written
+## Where the results are
 
-The chapter was written on 2026-11-21, before any census run. It was audited on 2026-12-02. Sections 2 and 5 and the tier tables of section 3 are unchanged. Four things have changed:
-
-- **The search and tree placement have been run for all three pathway groups** on 23,376 searched BFD genomes. The results are in three reports: [carotenoid](pathway_carotenoid/index.html), [DHN and L-DOPA melanin](pathway_melanin/index.html) and [mycosporine](pathway_mycosporine/index.html). Section 3 of this chapter summarises each. All results are `PROVISIONAL`, no hit is a called pathway gene, and nothing was tested at the bench.
-- **Owner decisions of 2026-11-22:** the strict reading of the evidence rule is accepted (the tables already used it, so no tier changed), and a written rule for references whose UniProt entry has no gene name is accepted. The mycosporine decisions and the carotenoid items after DC1 were deferred.
-- **The earlier mycosporine candidate search** (DIAMOND against the 5,000-genome database of the earlier project) was cancelled on its first run and finished on its second (section 3.5).
-- **Where this chapter says "no census has been run" or "no gene counts", that is no longer true for the three reports above.** It is still true that no step call is a verified gene call.
+This page holds the curated knowledge bases: the evidence tiers, the curation notes and the earlier mycosporine candidate search. It was written on 2026-11-21 and slimmed on 2026-12-02. The search and tree-placement results for 23,376 searched BFD genomes are in three reports: [carotenoid](pathway_carotenoid/index.html), [DHN and L-DOPA melanin](pathway_melanin/index.html) and [mycosporine](pathway_mycosporine/index.html). All results are `PROVISIONAL`, no hit is a called pathway gene, and nothing was tested at the bench.
 :::
 
 {{< include ../analysis/pathway_census/PIGMENTS.md >}}

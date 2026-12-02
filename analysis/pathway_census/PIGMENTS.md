@@ -1,13 +1,13 @@
 # Fungal pigments: carotenoid, melanin and mycosporine pathways in the fungal genome census
 
-Status: written 2026-11-21 as a pre-census chapter; audited and partly updated 2026-12-02 after the census runs. Sections 2, 5 and the tier tables of section 3 are unchanged from 2026-11-21. Code and tables: `analysis/pathway_census/`.
+Status: evidence page for the curated tables. Written 2026-11-21 before the census runs; slimmed on 2026-12-02 so that it holds only what the pathway reports do not: the evidence tiers, the curation notes and the candidate search of section 3.5. Search and placement results are in the pathway reports. Code and tables: `analysis/pathway_census/`.
 
 ::: {.callout-note}
 ## What this chapter is, what it is not, and where it stops being reliable
 
 This chapter describes the **curated knowledge bases** for four fungal pigment and pigment-like pathways: carotenoid, DHN melanin, L-DOPA melanin and mycosporine. It describes what each table holds and how strong the evidence is for each step.
 
-**Gene counts are in the three pathway reports, not here.** The search and the tree placement have since been run on the 23,376 searched BFD genomes: carotenoid ([report](pathway_carotenoid/index.html)), DHN and L-DOPA melanin ([report](pathway_melanin/index.html)) and mycosporine ([report](pathway_mycosporine/index.html)). Their numbers are summarised in section 3. All of them are `PROVISIONAL`: the pathway files carry `verified: false`, no hit is a called pathway gene, and none was tested at the bench. This chapter makes no claim of the form "fungi have X genes".
+**Gene counts are in the three pathway reports, not here.** The search and the tree placement have been run on the 23,376 searched BFD genomes: carotenoid ([report](pathway_carotenoid/index.html)), DHN and L-DOPA melanin ([report](pathway_melanin/index.html)) and mycosporine ([report](pathway_mycosporine/index.html)). All results are `PROVISIONAL`: the pathway files carry `verified: false`, no hit is a called pathway gene, and none was tested at the bench. This page makes no claim of the form "fungi have X genes".
 
 **Nothing here was tested at the bench.** The curators read PubMed abstracts and database records. They did not read full texts, except where a table says so.
 
@@ -57,7 +57,7 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 
 **Torularhodin** (the red yeast carotenoid) has no identified enzyme in the table. A census cannot place it.
 
-**Census result (MEASURED in the [carotenoid report](pathway_carotenoid/index.html), PROVISIONAL, as of 2026-11-30).** The 14 step HMMs were searched against 23,376 genomes (244,451,335 proteins) and returned 238,898 candidate rows. Tree placement was run for 11 of the 14 steps; `carx`, `crtr` and `ylo1` have none. Five steps with a single reference are placed with a clade rule (PROPOSED), and their target is a clade bounded by the labelled leaves, not a set of orthologs. A gain and loss analysis (five steps, 1,613-tip genus tree, prevalence-matched null) found that the three core steps lose together more often than the null expects (62 to 69 shared losses against a null mean of 8 to 10), while `ggpp_synthase` shares no gains or losses with them beyond chance. Nothing in the report shows that a BFD gene makes a carotenoid.
+**Census results:** see the [carotenoid report](pathway_carotenoid/index.html). Not repeated here.
 
 ### 3.2 DHN melanin
 
@@ -85,7 +85,7 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 
 This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3. Two T1a links remain after the strict rule.
 
-**Census result for DHN and L-DOPA melanin (MEASURED in the [melanin report](pathway_melanin/index.html), PROVISIONAL, as of 2026-11-30).** 18 HMMs (15 melanin steps) were searched against 23,376 genomes. 12 of the 15 melanin steps are placed on trees and the three PKS steps share one joint tree. By the stability rule of 2026-11-28, 10 steps are labelled `target` and 5 are `family present` (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`), which are not placed calls. The L-DOPA side has no placed tyrosinase left. Under the headline rules (PROPOSED, not owner-approved), 7,387 species fall into DHN only 1,858, L-DOPA only 20, both 0 and neither 5,509, and the counts change by thousands of species under other reasonable rules. Gain and loss for seven DHN steps (matched null) gave 0 of 84 tests at q below 0.05.
+**Census results:** see the [melanin report](pathway_melanin/index.html). Not repeated here.
 
 **Reference sequence error.** Q2UP46 was carried as the assayed melB protein. The assayed sequence is A0A1S9DK56 (615 of 616 positions agree with PDB 3W6W; Q2UP46 agrees at 585). The reference was moved. A0A1S9DK56 has an ORF name only, so it is tied to the paper by structure, not by gene name. This tie is an owner decision.
 
@@ -105,7 +105,7 @@ This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3.
 
 **No kingdom-wide fungal gene list is claimed.**
 
-**Census result (MEASURED in the [mycosporine report](pathway_mycosporine/index.html), PROVISIONAL, as of 2026-11-30).** Only three steps can be searched (`ddgs`, `omt`, `atp_grasp_ligase`); the two steps without a known gene were not searched. The search returned 32,474 candidate rows in 12,739 of 23,376 genomes (54.5%). All three calls are present in 7,793 genomes (33.3%), almost all in Ascomycota (7,657 of 19,203) and 136 of 3,242 Basidiomycota. These are calls of widely distributed protein families, not mycosporine-pathway calls: `ddgs` has 8,864 of 8,865 placed candidates in the target, and `omt` is a single-reference placement. In the 12 *Phaffia* genomes, 7 have all three calls and 5 have none. No genome can be called a producer of any mycosporine.
+**Census results:** see the [mycosporine report](pathway_mycosporine/index.html). Not repeated here.
 
 ### 3.5 Candidate search for mycosporine genes in other fungi
 
@@ -134,33 +134,13 @@ Not done here: reading the trees, placing the hits relative to the decoys, and a
 - As the definition of steps for the census: protein family per step, optional steps, alternative routes, and decoy proteins (121 decoy references pass the existence and sequence checks). The three pathway reports use these tables.
 - As a list of known gaps. Torularhodin, dopachrome onward, and the two mycosporine steps without an enzyme cannot be searched for. The census can report only the steps that have a defined family.
 
-## 5. What happened when the corpus was compared with the genomes
+## 5. The corpus comparison
 
-Counts in this section are REPORTED by the EBC agent (corpus version `quant_v5`) unless marked otherwise. The gate was fixed before counts arrived: at least 6 capable accessions, at least 3 of them showing the compound, and a positive-control cohort at 3 accessions. The thresholds were not lowered afterward.
-
-| Target | Fungal-reference accessions showing it | Gate |
-|---|---|---|
-| β-carotene, zeaxanthin, canthaxanthin | 0 of 84 each | Fail |
-| Astaxanthin, retinal, torulene | 1, 2 and 0 of 84 | Fail |
-| Melanin library names | 5 of 7 names zero; L-DOPA 0 fungal groups | Fail |
-| Melanin formulas | 10 to 35% of groups in every cohort | Background, not evidence |
-| MAAs in fungi | 0 of 82 | Fail |
-| MAAs in marine samples | 36 of 87 marine accessions against 216 of 5,379 others; odds ratio 16.9 | Positive control only |
-
-A weaker result than the gate is "not testable", not "no effect". The marine MAA signal shows that MAAs are present in marine samples. It does not show who made them; cyanobacteria, algae, fungi and animals that take MAAs up all occur there (UNVERIFIED).
-
-Reasons a null cannot be read as absence (none resolved): the compound is not extracted or ionised by the corpus methods; the cultures do not express the pathway; melanin is polymeric, so the monomer is absent; the library lacks the names; the fungal reference set is small and dominated by yeasts that do not make these compounds. Full detail is in [the pathway and corpus report](pathway_corpus.html).
+The comparison of these pathways with the metabolite corpus (EBC `quant_v5`) failed its pre-set detectability gate for fungal carotenoids, melanin and MAAs, and was not run. A result below the gate means "not testable", not "no effect". The counts, the gate and the reasons a null cannot be read as absence are on [the pathway and corpus report](pathway_corpus.html).
 
 ## 6. Owner decisions on the curated tables
 
-The census was run before every item below was settled. All results carry the `PROVISIONAL` stamp for that reason. The full lists are in `refs/<pathway>/UNVERIFIED.md` and the review packet.
-
-1. **Strict or context reading of the quote rule: decided 2026-11-22.** The strict reading stays in the tables. The context reading is recorded as the alternative.
-2. **Entries with no UniProt gene name** (Q9HFV6, Q2TL94, and ORF-name-only entries such as A0A1S9DK56): decided 2026-11-22. An abbreviation of the paper or the ORF name may be used with its organism. The owner chose working names for four accessions.
-3. **GenBank-only *Phaffia* references:** accept a record that cites the paper as the tie, or not. Still open (deferred with the other mycosporine decisions).
-4. **Open per-pathway items** listed in section 3 and in the "Owner decisions" sections of the three reports.
-
-The earlier proposal to start the census on *Phaffia* genomes and on *Aspergillus* DHN genes was not followed as a separate step. The census ran on all 23,376 searched genomes (section 3).
+Decided on 2026-11-22 (`docs/superpowers/notes/2026-11-22-owner-decisions.md`): the strict reading of the quote rule, and a gene-name rule for references whose UniProt entry has none (with working names for four accessions). Still open: whether a GenBank-only *Phaffia* reference may be tied to its paper by the record's citation, and the per-pathway items in section 3. The decisions made during the census runs are in the "Owner decisions" sections of the three pathway reports. The census was run before every item was settled, so every result is `PROVISIONAL`.
 
 ## 7. Not done here
 
