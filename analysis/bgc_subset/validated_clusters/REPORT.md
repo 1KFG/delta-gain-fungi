@@ -1,6 +1,6 @@
 # Protein search of the clusters behind the validated pairs of Caesar et al. 2023
 
-**Is each of 15 reference clusters present in the 67 genomes of the stemphone panel, judged by protein homology and gene order and not by the antiSMASH MIBiG comparison?**
+**Is each of 16 reference clusters (the 15 of the request and the fumitremorgin cluster for tryprostatin B) present in the 67 genomes of the stemphone panel, judged by protein homology and gene order and not by the antiSMASH MIBiG comparison?**
 
 2026-12-01. Working analysis; nothing is bench-tested. **Homology of a cluster's proteins shows that a cluster is present, not that it makes the compound.** The anchors and class thresholds were fixed by a mechanical rule before any result was seen and were not tuned. The tryprostatin B row uses queries that were not part of the request (see section 2).
 
@@ -10,7 +10,7 @@ The EBC collaboration (the metabolomics side) tests whether a genome-side cluste
 ## 2. What was run
 | Item | Value |
 |---|---|
-| Queries | 176 proteins of 14 clusters, fetched by EBC from the GenBank records named in the MIBiG 4.0 entries (REPORTED); tryprostatin B (BGC0000356) is not in MIBiG 4.0, so I used my 8 fumitremorgin-cluster queries (UniProt Q4WAW3 to Q4WAX1, *A. fumigatus* Af293) as an assumption that this is the intended cluster |
+| Queries | 176 proteins of the 15 clusters of the request, fetched by EBC from the GenBank records named in the MIBiG 4.0 entries (REPORTED); tryprostatin B (BGC0000356) is not in MIBiG 4.0, so I used my 8 fumitremorgin-cluster queries (UniProt Q4WAW3 to Q4WAX1, *A. fumigatus* Af293) as an assumption that this is the intended cluster |
 | Genomes | the 67 genomes of the panel (the `panel_genomes_and_pestalamide_B` table of EBC message 062) |
 | Method | DIAMOND blastp `--sensitive`, e-value 1e-4, query coverage 50% or more, best hit per genome and query; chain on one scaffold with at most 4 genes between neighbours (the method of the earlier searches of this collaboration); one run per cluster |
 | Anchor | chosen before any result: among proteins whose product text matches a backbone keyword (PKS, NRPS, synthetase and similar) the longest; if none matches, the longest protein of the cluster (6 clusters fell back to the longest; for two of them, roquefortine CAP96445.1 and chrysogine XP_011325838.1, the product text gives no backbone name, so that the anchor is a backbone is UNVERIFIED) |

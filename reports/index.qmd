@@ -150,7 +150,7 @@ Source: [`analysis/bgc_subset/gcf_panel67/REPORT.md`](https://github.com/1KFG/de
 
 ### [Protein search of the clusters behind the validated pairs of Caesar et al. 2023](antismash_validated/index.html)
 
-A search for 15 reference clusters in the 67 genomes of a metabolomics collaboration's panel, to find seed
+A search for 16 reference clusters in the 67 genomes of a metabolomics collaboration's panel, to find seed
 regions that the MIBiG comparison misses. The protein search recovers every genome that MIBiG finds for its five
 controls (for example emericellamide 11 of 11 and chrysogine 6 of 6). Of the ten pairs without a seed, mycophenolic
 acid has no chain in any genome, griseofulvin has three *Penicillium* candidates with the anchor at 81 to 85 %, and

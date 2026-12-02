@@ -190,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <h1 class="title">Protein search of the clusters behind the validated pairs of Caesar et al.&nbsp;2023</h1>
-<p class="subtitle lead">Are 15 reference clusters present in the 67 panel genomes, by protein homology and gene order? Controls first</p>
+<p class="subtitle lead">Are 16 reference clusters present in the 67 panel genomes, by protein homology and gene order? Controls first</p>
 </div>
 
 
@@ -239,7 +239,7 @@ What this is, and where it stops being reliable
 <p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/validated_clusters/REPORT.md"><code>analysis/bgc_subset/validated_clusters/REPORT.md</code></a>; this page renders it, so the two cannot drift.</p>
 </div>
 </div>
-<p><strong>Is each of 15 reference clusters present in the 67 genomes of the stemphone panel, judged by protein homology and gene order and not by the antiSMASH MIBiG comparison?</strong></p>
+<p><strong>Is each of 16 reference clusters (the 15 of the request and the fumitremorgin cluster for tryprostatin B) present in the 67 genomes of the stemphone panel, judged by protein homology and gene order and not by the antiSMASH MIBiG comparison?</strong></p>
 <p>2026-12-01. Working analysis; nothing is bench-tested. <strong>Homology of a cluster’s proteins shows that a cluster is present, not that it makes the compound.</strong> The anchors and class thresholds were fixed by a mechanical rule before any result was seen and were not tuned. The tryprostatin B row uses queries that were not part of the request (see section 2).</p>
 <section id="why-this-was-done" class="level2">
 <h2 class="anchored" data-anchor-id="why-this-was-done">1. Why this was done</h2>
@@ -261,7 +261,7 @@ What this is, and where it stops being reliable
 <tbody>
 <tr class="odd">
 <td>Queries</td>
-<td>176 proteins of 14 clusters, fetched by EBC from the GenBank records named in the MIBiG 4.0 entries (REPORTED); tryprostatin B (BGC0000356) is not in MIBiG 4.0, so I used my 8 fumitremorgin-cluster queries (UniProt Q4WAW3 to Q4WAX1, <em>A. fumigatus</em> Af293) as an assumption that this is the intended cluster</td>
+<td>176 proteins of the 15 clusters of the request, fetched by EBC from the GenBank records named in the MIBiG 4.0 entries (REPORTED); tryprostatin B (BGC0000356) is not in MIBiG 4.0, so I used my 8 fumitremorgin-cluster queries (UniProt Q4WAW3 to Q4WAX1, <em>A. fumigatus</em> Af293) as an assumption that this is the intended cluster</td>
 </tr>
 <tr class="even">
 <td>Genomes</td>
