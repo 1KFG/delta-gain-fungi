@@ -1,0 +1,8 @@
+tree	rows_before	rows_v2	domains_before	domains_1127	domains_v2	failures_before	failures_1127	failures_v2	seqdb_fallback_genomes_1127	seqdb_fallback_genomes_v2	v2_vs_before_diff_seq	v2_vs_before_only_new	v2_vs_before_only_old	v2_vs_1127_diff_seq	v2_vs_1127_only_new	v2_vs_1127_only_old
+ggpp_synthase	52479	52479	52474	52479	52479	5	0	0	48	0	61	98	93	0	93	93
+astaxanthin_synthase	12	4459	4459	4459	4459	0	0	0	17	0	42	55	55	19	55	55
+hppd_v2	20103	20103	20098	20103	20103	5	0	0	27	0	27	31	26	0	26	26
+tyrosinase_v2	50452	50452	50447	50452	50452	5	0	0	30	0	23	121	116	0	116	116
+ddgs	8866	8866	8865	8866	8866	1	0	0	14	0	3	14	13	0	13	13
+omt_v2	14441	14441	14439	14441	14441	2	0	0	11	0	4	12	10	0	10	10
+ayg1	11836	11836	11835	11836	11836	1	0	0	23	0	0	25	24	0	24	24

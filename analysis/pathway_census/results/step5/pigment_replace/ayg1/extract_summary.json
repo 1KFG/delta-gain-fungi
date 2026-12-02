@@ -1,0 +1,9 @@
+{
+ "rows_in_step": 11836,
+ "duplicate_rows_dropped": 0,
+ "genomes": 8526,
+ "domains_extracted": 11836,
+ "failures": 0,
+ "genomes_seqdb_fallback": 23,
+ "rows_seqdb_fallback": 25
+}

@@ -1,0 +1,12 @@
+leaf	leaf_role	leaf_clade	new_seq_placed_clade	support	old_len	new_len	n_diff_if_same_len	same_clade_as_leaf
+F7D2E210_009789-T1	representative	target	target	1.000	214	615	NA	True
+FBB3179F_003005-T1	representative	target	target	1.000	217	621	NA	True
+FBB3179F_013467-T1	representative	target	target	1.000	278	303	NA	True
+FBB3179F_013469-T1	representative	target	target	1.000	145	145	135	True
+F7D28424_006556-T1	representative	target	target	1.000	351	621	NA	True
+F5A5E1F4_008389-T1	representative	target	target	1.000	636	621	NA	True
+F5A5E1F4_011242-T1	representative	target	target	1.000	303	616	NA	True
+FADCCC61_011370-T1	representative	target	target	1.000	414	415	NA	True
+FA457BD5_009794-T1	representative	target	target	1.000	245	615	NA	True
+FA457BD5_008758-T1	representative	target	target	1.000	636	621	NA	True
+F2DC5960_009751-T1	representative	target	target	1.000	416	416	398	True

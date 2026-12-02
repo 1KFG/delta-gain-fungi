@@ -1,0 +1,17 @@
+root	step	model	n_tips_equal	n_present_equal	n_absent_equal	npar_equal	gains_equal	losses_equal	uncertain_equal	same_equal	n_edges_equal	pars_changes_equal	pars_gains_late_equal	pars_losses_late_equal	pars_gains_early_equal	pars_losses_early_equal	best_by_AIC_equal	max_rel_diff_float_cols
+Blastocladiomycota	phytoene_synthase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	5.04e-09
+Blastocladiomycota	phytoene_synthase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	2.42e-06
+Blastocladiomycota	phytoene_desaturase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0.000117
+Blastocladiomycota	phytoene_desaturase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0.00257
+Blastocladiomycota	lycopene_cyclase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	2.42e-05
+Blastocladiomycota	lycopene_cyclase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0.0101
+Blastocladiomycota	cart	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	7.12e-08
+Blastocladiomycota	cart	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0.00011
+Chytridiomycota	phytoene_synthase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	phytoene_synthase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	phytoene_desaturase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	phytoene_desaturase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	lycopene_cyclase	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	lycopene_cyclase	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	cart	ER	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0
+Chytridiomycota	cart	ARD	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	0

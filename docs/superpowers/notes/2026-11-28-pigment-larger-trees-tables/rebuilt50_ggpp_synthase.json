@@ -1,0 +1,296 @@
+{
+ "full": {
+  "leaves": 375,
+  "pruned": 0,
+  "best_target": 339,
+  "target_fraction_of_leaves": 0.904,
+  "bootstrap_trees": 50,
+  "with_target": 50,
+  "target_equals_best": 0,
+  "fraction_equals_best": 0.0,
+  "jaccard_median": 0.4678,
+  "jaccard_min": 0.1923,
+  "n_jaccard_ge_0.9": 5
+ },
+ "n_leaves_switching_ge_0.1": 297,
+ "n_leaves_switching_ge_0.3": 253,
+ "top_rogue": [
+  {
+   "leaf": "B2DBE9",
+   "role": "named_member",
+   "side": "other",
+   "in_target": 50,
+   "n": 50,
+   "switches": 50,
+   "frac": 1.0
+  },
+  {
+   "leaf": "F7C7F467_002743-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 50,
+   "n": 50,
+   "switches": 50,
+   "frac": 1.0
+  },
+  {
+   "leaf": "FA2E600B_003666-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 50,
+   "n": 50,
+   "switches": 50,
+   "frac": 1.0
+  },
+  {
+   "leaf": "Q6F5E6",
+   "role": "named_member",
+   "side": "other",
+   "in_target": 50,
+   "n": 50,
+   "switches": 50,
+   "frac": 1.0
+  },
+  {
+   "leaf": "F00B2096_001556-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 49,
+   "n": 50,
+   "switches": 49,
+   "frac": 0.98
+  },
+  {
+   "leaf": "F645BD44_006009-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 49,
+   "n": 50,
+   "switches": 49,
+   "frac": 0.98
+  },
+  {
+   "leaf": "F96130C5_003490-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 49,
+   "n": 50,
+   "switches": 49,
+   "frac": 0.98
+  },
+  {
+   "leaf": "FE4477B7_010454-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 48,
+   "n": 50,
+   "switches": 48,
+   "frac": 0.96
+  },
+  {
+   "leaf": "F4132733_002168-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 47,
+   "n": 50,
+   "switches": 47,
+   "frac": 0.94
+  },
+  {
+   "leaf": "F71E12DC_008520-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 45,
+   "n": 50,
+   "switches": 45,
+   "frac": 0.9
+  },
+  {
+   "leaf": "F0107072_004959-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "F23FEA93_002599-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "F5F50235_007184-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "FACD8F7E_007791-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "FC955835_003947-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "FD0AD664_008987-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 43,
+   "n": 50,
+   "switches": 43,
+   "frac": 0.86
+  },
+  {
+   "leaf": "F866FB1A_002655-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 42,
+   "n": 50,
+   "switches": 42,
+   "frac": 0.84
+  },
+  {
+   "leaf": "FAEB69AA_008321-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 42,
+   "n": 50,
+   "switches": 42,
+   "frac": 0.84
+  },
+  {
+   "leaf": "FBDBC9F6_010523-T1",
+   "role": "representative",
+   "side": "other",
+   "in_target": 42,
+   "n": 50,
+   "switches": 42,
+   "frac": 0.84
+  },
+  {
+   "leaf": "A0A1U8QLG8",
+   "role": "named_member",
+   "side": "other",
+   "in_target": 41,
+   "n": 50,
+   "switches": 41,
+   "frac": 0.82
+  }
+ ],
+ "pruned": {
+  "5": {
+   "leaves": 370,
+   "pruned": 5,
+   "best_target": 339,
+   "target_fraction_of_leaves": 0.9162,
+   "bootstrap_trees": 50,
+   "with_target": 50,
+   "target_equals_best": 0,
+   "fraction_equals_best": 0.0,
+   "jaccard_median": 0.4743,
+   "jaccard_min": 0.195,
+   "n_jaccard_ge_0.9": 7,
+   "roles_dropped": {
+    "representative": 3,
+    "decoy": 0,
+    "named_member": 2,
+    "outgroup": 0
+   }
+  },
+  "10": {
+   "leaves": 365,
+   "pruned": 10,
+   "best_target": 339,
+   "target_fraction_of_leaves": 0.9288,
+   "bootstrap_trees": 50,
+   "with_target": 50,
+   "target_equals_best": 0,
+   "fraction_equals_best": 0.0,
+   "jaccard_median": 0.481,
+   "jaccard_min": 0.1972,
+   "n_jaccard_ge_0.9": 7,
+   "roles_dropped": {
+    "representative": 8,
+    "decoy": 0,
+    "named_member": 2,
+    "outgroup": 0
+   }
+  },
+  "20": {
+   "leaves": 355,
+   "pruned": 20,
+   "best_target": 339,
+   "target_fraction_of_leaves": 0.9549,
+   "bootstrap_trees": 50,
+   "with_target": 50,
+   "target_equals_best": 0,
+   "fraction_equals_best": 0.0,
+   "jaccard_median": 0.4935,
+   "jaccard_min": 0.2029,
+   "n_jaccard_ge_0.9": 7,
+   "roles_dropped": {
+    "representative": 17,
+    "decoy": 0,
+    "named_member": 3,
+    "outgroup": 0
+   }
+  },
+  "40": {
+   "leaves": 335,
+   "pruned": 40,
+   "best_target": 325,
+   "target_fraction_of_leaves": 0.9701,
+   "bootstrap_trees": 50,
+   "with_target": 50,
+   "target_equals_best": 0,
+   "fraction_equals_best": 0.0,
+   "jaccard_median": 0.5231,
+   "jaccard_min": 0.2154,
+   "n_jaccard_ge_0.9": 9,
+   "roles_dropped": {
+    "representative": 25,
+    "decoy": 0,
+    "named_member": 15,
+    "outgroup": 0
+   }
+  },
+  "80": {
+   "leaves": 295,
+   "pruned": 80,
+   "best_target": 285,
+   "target_fraction_of_leaves": 0.9661,
+   "bootstrap_trees": 50,
+   "with_target": 50,
+   "target_equals_best": 0,
+   "fraction_equals_best": 0.0,
+   "jaccard_median": 0.5895,
+   "jaccard_min": 0.2456,
+   "n_jaccard_ge_0.9": 8,
+   "roles_dropped": {
+    "representative": 58,
+    "decoy": 0,
+    "named_member": 22,
+    "outgroup": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "tree": "tyrosinase_v2",
+ "rows": 50452,
+ "rows_old_candidates_step": 50452,
+ "before": {
+  "placed": 50447,
+  "labels": {
+   "unassigned": 14,
+   "target": 50433
+  },
+  "target": 50433,
+  "genomes_target": 14216,
+  "assign_steps_labels": {
+   "assigned": 50433,
+   "unassigned": 19
+  },
+  "assign_steps_genomes_assigned": 14216
+ },
+ "ctrl": {
+  "placed": 50447,
+  "labels": {
+   "target": 50447
+  },
+  "target": 50447,
+  "genomes_target": 14219,
+  "assign_steps_labels": {
+   "assigned": 50447,
+   "unassigned": 5
+  },
+  "assign_steps_genomes_assigned": 14219
+ },
+ "after": {
+  "placed": 50452,
+  "labels": {
+   "target": 50452
+  },
+  "target": 50452,
+  "genomes_target": 14220,
+  "assign_steps_labels": {
+   "assigned": 50452
+  },
+  "assign_steps_genomes_assigned": 14220
+ },
+ "genomes_lost_before_to_after": [],
+ "genomes_gained_before_to_after": [
+  "F4132733",
+  "F5386186",
+  "F7D28424",
+  "FE41F6C9"
+ ],
+ "genomes_lost_before_to_ctrl": [],
+ "genomes_gained_before_to_ctrl": [
+  "F4132733",
+  "F5386186",
+  "F7D28424"
+ ],
+ "genomes_lost_ctrl_to_after": [],
+ "genomes_gained_ctrl_to_after": [
+  "FE41F6C9"
+ ],
+ "proteins_in_both": 50447,
+ "proteins_only_after": 5,
+ "proteins_only_before": 0,
+ "clade_changed_before_after_same_protein": 14,
+ "clade_changed_before_ctrl_same_protein": 14,
+ "clade_changed_ctrl_after_same_protein": 0,
+ "clade_transitions_before_after": {
+  "unassigned->target": 14
+ },
+ "extract_old": {
+  "rows_in_step": 50452,
+  "duplicate_rows_dropped": 0,
+  "genomes": 14220,
+  "domains_extracted": 50447,
+  "failures": 5,
+  "failures_by_cause": {
+   "protein_file_missing": 5
+  }
+ },
+ "extract_new": {
+  "rows_in_step": 50452,
+  "duplicate_rows_dropped": 0,
+  "genomes": 14220,
+  "domains_extracted": 50452,
+  "failures": 0,
+  "genomes_seqdb_fallback": 30,
+  "rows_seqdb_fallback": 126,
+  "failures_by_cause": {}
+ },
+ "extract_new_failures": [],
+ "domains_old": 50447,
+ "domains_new": 50452,
+ "domains_different_sequence": 23,
+ "domains_only_new": 5,
+ "domains_only_old": 0,
+ "leaves_total": 1010,
+ "leaves_bfd_ids": 1000,
+ "leaves_bfd_in_new_domains": 1000,
+ "leaves_bfd_not_in_new_domains": 0,
+ "leaves_differ_from_search_file": 11,
+ "leaves_differ_new_seq_in_other_clade": 0,
+ "leaves_differ_by_role": {
+  "representative": 11
+ },
+ "leaves_differ_clade_transitions": {
+  "target->target": 11
+ }
+}

@@ -1,0 +1,10 @@
+tree	pathway	step	queries	placed_before	placed_after	labels_before	labels_after	target_before	target_after	genomes_target_before	genomes_target_after	assign_steps_genomes_before	assign_steps_genomes_after	label_changes	genomes_lost	genomes_gained	n_placements_ge7_before	n_placements_ge7_after
+hppd	melanin_ldopa	hppd	20098	20098	20098	decoy=14216;target=5850;unassigned=32	decoy=14234;target=5850;unassigned=14	5850	5850	5685	5685	5685	5685	18	0	0	191	1266
+tyrosinase	melanin_ldopa	tyrosinase	50447	50447	50447	target=50426;unassigned=21	target=50446;unassigned=1	50426	50446	14212	14219	14212	14219	20	0	7	88	218
+ggpp_synthase	carotenoid	ggpp_synthase	52474	52474	52474	decoy=15444;target=31243;unassigned=5787	decoy=15452;target=31260;unassigned=5762	31243	31260	21933	21943	21933	21943	25	0	10	348	908
+astaxanthin_synthase	carotenoid	astaxanthin_synthase	4459	4459	4459	decoy=4288;outgroup=159;unassigned=12	decoy=4288;outgroup=159;unassigned=12	0	0	0	0	0	0	0	0	0	0	0
+hppd_v2	melanin_ldopa	hppd	20098	20098	20098	decoy=1;target=20083;unassigned=14	decoy=1;target=20097	20083	20097	16830	16842	16830	16842	14	0	12	302	1005
+tyrosinase_v2	melanin_ldopa	tyrosinase	50447	50447	50447	target=50433;unassigned=14	target=50447	50433	50447	14216	14219	14216	14219	14	0	3	62	190
+ddgs	mycosporine	ddgs	8865	8865	8865	decoy=1;target=8864	decoy=1;target=8864	8864	8864	8760	8760	8760	8760	0	0	0	90	161
+omt_v2	mycosporine	omt	14439	14439	14439	decoy=2703;target=11730;unassigned=6	decoy=2703;target=11730;unassigned=6	11730	11730	10446	10446	10446	10446	0	0	0	104	559
+ayg1	melanin_dhn	ayg1	11835	11835	11835	target=11835	target=11835	11835	11835	8525	8525	8525	8525	0	0	0	1	10

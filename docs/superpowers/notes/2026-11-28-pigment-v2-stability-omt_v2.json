@@ -1,0 +1,8 @@
+{
+ "best_target_size": 159,
+ "bootstrap_trees": 50,
+ "with_target": 50,
+ "target_equals_best": 0,
+ "jaccard_min": 0.018633540372670808,
+ "jaccard_median": 0.0877751572327044
+}

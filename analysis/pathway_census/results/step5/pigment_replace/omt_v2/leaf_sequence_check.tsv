@@ -1,0 +1,5 @@
+leaf	leaf_role	leaf_clade	new_seq_placed_clade	support	old_len	new_len	n_diff_if_same_len	same_clade_as_leaf
+F75533D7_004914-T1	representative	decoy	decoy	1.000	255	241	NA	True
+F4132733_002485-T1	representative	decoy	target	0.999	194	194	182	False
+FADCCC61_005545-T1	representative	decoy	target	0.999	202	202	189	False
+F6610F88_003379-T1	representative	decoy	decoy	1.000	255	241	NA	True

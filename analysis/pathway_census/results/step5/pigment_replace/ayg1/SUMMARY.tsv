@@ -1,0 +1,56 @@
+key	value	status
+extract.rows_in_step	11836	MEASURED
+extract.duplicate_rows_dropped	0	MEASURED
+extract.genomes	8526	MEASURED
+extract.domains_extracted	11836	MEASURED
+extract.failures	0	MEASURED
+extract.genomes_seqdb_fallback	23	MEASURED
+extract.rows_seqdb_fallback	25	MEASURED
+clades.step_id	ayg1	MEASURED
+clades.n_leaves	283	MEASURED
+clades.target_rule	largest side with all references and no labelled leaf of another kind	MEASURED
+clades.rooting_leaves	"[""A7ZHZ8"", ""B5R5R5"", ""B5Y1D9"", ""Q6D1I1"", ""Q6LTX5"", ""Q8Z933""]"	MEASURED
+clades.rooting_source	outgroup file	MEASURED
+clades.n_references	3	MEASURED
+clades.n_decoys	4	MEASURED
+clades.n_outgroups	6	MEASURED
+clades.n_named_members	6	MEASURED
+clades.refs_form_clade_free_of_decoys	True	MEASURED
+clades.smallest_target_size	266	MEASURED
+clades.decoys_share_side_without_refs	True	MEASURED
+clades.outgroups_monophyletic	False	MEASURED
+clades.outgroup_mrca_size	7	MEASURED
+clades.outgroup_mrca_roles	"{""tree_outgroup"": 6, ""decoy"": 1}"	MEASURED
+clades.decoys_inside_outgroup_mrca	1	MEASURED
+clades.decoys_monophyletic	False	MEASURED
+clades.decoy_mrca_size	16	MEASURED
+clades.decoy_mrca_roles	"{""named_member"": 6, ""tree_outgroup"": 6, ""decoy"": 4}"	MEASURED
+clades.target_size	267	MEASURED
+clades.target_refs	3	MEASURED
+clades.target_representatives	264	MEASURED
+clades.target_named_members	0	MEASURED
+clades.target_is_reference_only	False	MEASURED
+clades.decoy_size	4	MEASURED
+clades.decoy_representatives	0	MEASURED
+placement.queries	11836	MEASURED
+placement.call.target	11836	MEASURED
+placement.long_pendant	0	MEASURED
+support_target.n_ge_0.5	11836	MEASURED
+support_target.n_ge_0.7	11836	MEASURED
+support_target.n_ge_0.9	11836	MEASURED
+support_target.n_ge_0.95	11836	MEASURED
+support_target.n	11836	MEASURED
+support_target.median	1.0	MEASURED
+support_target.min	0.999	MEASURED
+support_target.max	1.0	MEASURED
+support_all_queries_best_clade.n_ge_0.5	11836	MEASURED
+support_all_queries_best_clade.n_ge_0.9	11836	MEASURED
+support_all_queries_best_clade.n	11836	MEASURED
+support_all_queries_best_clade.median	1.0	MEASURED
+support_all_queries_best_clade.min	0.999	MEASURED
+support_all_queries_best_clade.max	1.0	MEASURED
+assign_steps.label.assigned	11836	MEASURED
+assign_steps.fusion_candidate_true	0	MEASURED
+assign_steps.assigned_proteins	11836	MEASURED
+assign_steps.genomes_with_assigned	8526	MEASURED
+assign_steps.copy_distribution	"{""1"": 5783, ""2"": 2290, ""3"": 351, ""4"": 95, ""5"": 5, ""7"": 1, ""8"": 1}"	MEASURED

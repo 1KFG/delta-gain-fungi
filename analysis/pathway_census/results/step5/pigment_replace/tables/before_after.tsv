@@ -1,0 +1,8 @@
+tree	step	rows	before_placed	before_target	before_genomes	before_labels	ctrl_placed	ctrl_target	ctrl_genomes	after_placed	after_target	after_genomes	after_labels	assign_steps_after_assigned	assign_steps_after_genomes	genomes_lost	genomes_gained	clade_changed_same_protein	clade_changed_due_to_epa_only	clade_changed_due_to_extraction
+ggpp_synthase	ggpp_synthase	52479	52474	31243	21933	decoy=15444;target=31243;unassigned=5787	52474	31260	21943	52479	31296	21958	decoy=15430;target=31296;unassigned=5753	31296	21958	0	25	50	25	32
+astaxanthin_synthase	astaxanthin_synthase	4459	4459	0	0	decoy=4288;outgroup=159;unassigned=12	4459	0	0	4459	0	0	decoy=4288;outgroup=159;unassigned=12		0	0	0	0	0	0
+hppd_v2	hppd	20103	20098	20083	16830	decoy=1;target=20083;unassigned=14	20098	20097	16842	20103	20102	16846	decoy=1;target=20102	20102	16846	0	16	14	14	0
+tyrosinase_v2	tyrosinase	50452	50447	50433	14216	target=50433;unassigned=14	50447	50447	14219	50452	50452	14220	target=50452	50452	14220	0	4	14	14	0
+ddgs	ddgs	8866	8865	8864	8760	decoy=1;target=8864	8865	8864	8760	8866	8866	8762	target=8866	8866	8762	0	2	1	0	1
+omt_v2	omt	14441	14439	11730	10446	decoy=2703;target=11730;unassigned=6	14439	11730	10446	14441	11733	10449	decoy=2702;target=11733;unassigned=6	11733	10449	0	3	2	0	2
+ayg1	ayg1	11836	11835	11835	8525	target=11835	11835	11835	8525	11836	11836	8526	target=11836	11836	8526	0	1	0	0	0

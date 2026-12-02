@@ -1,0 +1,8 @@
+tree	leaves	bfd_id_leaves	bfd_leaves_in_domains	bfd_leaves_not_in_domains	leaves_differ	differ_new_seq_other_clade	differ_by_role	leaf_clade_to_new_seq_clade
+ggpp_synthase	375	300	300	0	32	21	representative=32	decoy->decoy=1;decoy->target=21;target->target=10
+astaxanthin_synthase	108	90	90	0	23	0	representative=23	decoy->decoy=23
+hppd_v2	667	662	662	0	22	0	representative=22	target->target=22
+tyrosinase_v2	1010	1000	1000	0	11	0	representative=11	target->target=11
+ddgs	156	131	131	0	3	1	representative=3	decoy->target=1;target->target=2
+omt_v2	311	300	300	0	4	2	representative=4	decoy->decoy=2;decoy->target=2
+ayg1	283	264	264	0	0	0		

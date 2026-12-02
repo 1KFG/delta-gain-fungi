@@ -1,0 +1,6 @@
+variant	step	n_rep	obs_present	null_present_mean	null_present_lo	null_present_hi	frac_null_present_ge_obs	obs_gains	null_gains_mean	null_gains_lo	null_gains_hi	obs_losses	null_losses_mean	null_losses_lo	null_losses_hi	obs_internal_gains	null_internal_gains_mean	obs_internal_losses	null_internal_losses_mean	frac_degenerate	mean_draws_per_accept
+stationary_match0.1	phytoene_synthase	2000	737	730.415	666	805	0.436	13	13.6345	5	24	85	100.587	67	137	2	2.96	20	24.139	0	32.816
+stationary_match0.1	phytoene_desaturase	2000	687	675.2005	621	750	0.3675	13	12.8545	4.975	23	117	117.9815	80	156.025	4	2.4875	23	27.2225	0	55.068
+stationary_match0.1	lycopene_cyclase	2000	683	676.1745	618	746	0.4205	15	14.5215	6	25	103	111.3615	77	151	2	2.898	21	25.9395	0	41.9985
+stationary_match0.1	cart	2000	217	215.2965	197	237	0.444	5	5.8215	1	11	39	49.8785	28	80	1	1.4985	5	10.565	0	146.073
+stationary_match0.1	ggpp_synthase	2000	1542	1469.942	1394	1537	0.01	0	2.466	0	9	58	50.5625	38	64	0	0.557	3	12.1775	0	3.6285

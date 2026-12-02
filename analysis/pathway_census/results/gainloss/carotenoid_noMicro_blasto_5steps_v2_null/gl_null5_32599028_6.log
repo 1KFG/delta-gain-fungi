@@ -1,0 +1,8 @@
+Loading R/4.2.0
+  Loading requirement: java/21.0.7 texlive/20220403 pandoc/2.17.1.1
+    workspace/scratch
+Warning message:
+package ‘ape’ was built under R version 4.2.2 
+Warning message:
+package ‘castor’ was built under R version 4.2.2 
+task 6: 250 replicates in 1371.9 s (5.49 s per replicate), root=stationary match_tol=0.1

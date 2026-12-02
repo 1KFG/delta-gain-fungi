@@ -1,0 +1,8 @@
+tree	rows	old_extracted	old_failures	old_causes	new_extracted	new_failures	new_causes	genomes_seqdb_fallback	rows_seqdb_fallback	domains_different_sequence	domains_only_new	domains_only_old
+ggpp_synthase	52479	52474	5	bad_coordinates=3;id_not_in_protein_file=2	52479	0		48	103	61	5	0
+astaxanthin_synthase	4459	4459	0		4459	0		17	74	23	0	0
+hppd_v2	20103	20098	5	bad_coordinates=2;protein_file_missing=3	20103	0		27	28	27	5	0
+tyrosinase_v2	50452	50447	5	protein_file_missing=5	50452	0		30	126	23	5	0
+ddgs	8866	8865	1	protein_file_missing=1	8866	0		14	14	3	1	0
+omt_v2	14441	14439	2	protein_file_missing=2	14441	0		11	11	4	2	0
+ayg1	11836	11835	1	protein_file_missing=1	11836	0		23	25	0	1	0
