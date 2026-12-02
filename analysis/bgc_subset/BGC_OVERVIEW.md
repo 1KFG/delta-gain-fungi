@@ -16,11 +16,13 @@ Fungal secondary metabolism is encoded by clusters of genes. The BFD collection 
 | 4. Read the hits | evidence class that separates multigene calls from one-protein matches; tie-break between equal hits | same page, section 5 |
 | 5. Describe the regions | how many sit on a contig edge; what the 596,180 regions without a MIBiG hit look like by taxon, product type and size | [Contig-edge and unannotated regions](https://dgf.fungalgenomes.org/reports/antismash_regions/index.html) |
 | 6. Group regions into families | BiG-SCAPE 2.0.3 families of the regions of 67 panel genomes and of 125 *A. niger* genomes at four cut-offs | [Gene-cluster families of the 67 panel genomes](https://dgf.fungalgenomes.org/reports/antismash_gcf/index.html) |
+| 7. Find seed regions the MIBiG hits miss | protein search of 15 reference clusters in the 67 panel genomes, with five controls that already work through MIBiG hits | [Protein search of the validated clusters](https://dgf.fungalgenomes.org/reports/antismash_validated/index.html) |
 
 ## 3. Key numbers and where they come from
 - **39.0% of the v5 regions** lie on a contig edge, and **70.9%** have no MIBiG hit (84.1% of those have one core gene): see the regions page.
 - Dropping `--cb-general` saved 1.8x to 6.9x on seven genomes, and 40 genomes gave identical regions and MIBiG tables with and without it: see the antiSMASH page, sections 4.1 and 4.1a.
 - **65% of regions at similarity 75 or higher** rest on a MIBiG entry of fewer than 3 proteins, which is why the evidence class exists: see the antiSMASH page, section 5.
+- **The protein search recovers every MIBiG-seed genome of its five controls**; of the ten pairs without a seed, none reaches the cluster class for griseofulvin, notoamide or mycophenolic acid: see the validated-cluster page.
 - **75 to 81% of the BiG-SCAPE families** of the 67-genome set are singletons, against 33 to 35% in the 125-genome *A. niger* set: see the families page.
 
 ## 4. Data and code
