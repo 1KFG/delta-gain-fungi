@@ -237,7 +237,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 1, 2026</p>
+      <p class="date-modified">December 2, 2026</p>
     </div>
   </div>
     
@@ -299,6 +299,20 @@ Sources
 </div>
 <p><strong>DHN melanin.</strong> The yaml has three PKS routes to 1,8-dihydroxynaphthalene and a polymerisation group. Route (a) <code>pks_thn</code>: <code>thn_synthase</code>, <code>t4hn_reductase</code>, <code>scytalone_dehydratase</code>, <code>t3hn_reductase</code>, <code>scytalone_dehydratase</code>. Route (b) <code>pks_hexaketide</code>: <code>hexaketide_pks</code>, <code>ayg1</code>, then the same four enzyme steps. Route (c) <code>pks_heptaketide</code>: <code>heptaketide_pks</code>, <code>ayg1</code>, then the same. The three PKS steps are alternatives, never consecutive. <code>laccase_abr2</code> and <code>mco_abr1</code> form the polymerisation group; the yaml says the order is not settled and the evidence is a colour phenotype only. The polymer is not a compound in the tables.</p>
 <p><strong>L-DOPA melanin.</strong> The yaml has four routes. <code>tyrosinase_dopa</code>: <code>tyrosinase</code>. <code>laccase_exogenous</code>: <code>laccase_diphenol</code>; its substrate comes from outside the fungus, so gene presence alone shows nothing about a pigment. <code>pyomelanin</code>: <code>hppd</code>. <code>tyrosine_degradation</code>: <code>hppd</code>, <code>hmga</code>; the yaml declares it “so that hmgA counts against pyomelanin”. <code>asp_melanin</code>: <code>aspulvinone_e_synthase</code>, <code>asp_melanin_tyrosinase</code>. Owner decision 6: <code>hppd</code> is reported as “family present”, not as a placed step. This report treats <code>hmga</code> the same way, because its placement carries no information (decision of 2026-11-24, “keep as is”).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5a_pathway_dhn.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5a. DHN melanin: three PKS routes meet at T4HN, then one reduction and dehydration chain, and a polymerisation group.</figcaption>
+</figure>
+</div>
+<p><em>The DHN pathway as curated in <code>kb/melanin_dhn</code>, with the three alternative PKS routes of <code>pathways/melanin_dhn.yaml</code> drawn as separate edges: (a) <code>thn_synthase</code> makes T4HN directly; (b) <code>hexaketide_pks</code> makes 2-acetyl-T4HN and <code>ayg1</code> deacetylates it; (c) <code>heptaketide_pks</code> makes YWA1 and <code>ayg1</code> shortens it. Edge colour and line style give the best evidence tier among the curated reactions on that edge (T1a darkest, T4 dotted). The letter after a step is its census label: [T] <code>target</code>, [F] <code>family present</code> (Table 2). The tables link both reductase steps to both reduction reactions, so both ids sit on each reduction edge. The two polymerisation oxidases (<code>laccase_abr2</code>, <code>mco_abr1</code>) are drawn on one edge because their order is not settled (T1c, colour-phenotype evidence only). Flaviolin from T4HN autooxidation is a non-enzymatic side product with no census step. This figure is evidence for which steps and alternative routes the census definition contains. It is not evidence that a fungus uses a route, and an edge tier is not a route tier (the tier of a route is its weakest step).</em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5b_pathway_ldopa.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5b. L-DOPA and related melanins: tyrosinase, exogenous-substrate laccase, pyomelanin and Asp-melanin routes.</figcaption>
+</figure>
+</div>
+<p><em>The L-DOPA side as curated in <code>kb/melanin_ldopa</code>, drawn from the four routes of <code>pathways/melanin_ldopa.yaml</code> plus Asp-melanin. <code>tyrosinase</code> makes L-dopaquinone from L-tyrosine or L-DOPA. <code>laccase_diphenol</code> oxidises diphenols that are supplied from outside the fungus (L-DOPA, dopamine; also homogentisic acid at T3), so its presence alone shows no pigment. From L-dopaquinone onward the tables list no fungal enzyme (T4). Pyomelanin forms from homogentisic acid with no enzyme link; <code>hmga</code> removes homogentisic acid and competes with it. The Asp-melanin products are not in the tables. Tyrosine aminotransferase (L-tyrosine to 4-hydroxyphenylpyruvate) is not a census step. Labels and edge styles as in Figure 5a. This figure is evidence for which steps and alternative routes the census definition contains. The <code>laccase_diphenol</code> references are all </em>Cryptococcus* (section 2.1), so the step does not represent laccases of other lineages.*</p>
 <p><strong>Steps defined by reaction.</strong> The PKS steps are defined by reaction (<code>thn_synthase</code>, <code>hexaketide_pks</code>, <code>heptaketide_pks</code>; owner decision 9), plus an “any DHN PKS” column (<code>D_pks</code>, section 6). The owner did not answer whether to define them by pathway role instead; the yaml definition stays (open, section 8).</p>
 <section id="steps-references-and-cutoffs" class="level3">
 <h3 class="anchored" data-anchor-id="steps-references-and-cutoffs">2.1 Steps, references and cutoffs</h3>

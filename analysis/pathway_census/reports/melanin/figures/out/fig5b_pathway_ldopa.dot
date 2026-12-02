@@ -1,0 +1,38 @@
+digraph G {
+  rankdir=TB; bgcolor="#fcfcfb"; nodesep=0.35; ranksep=0.6; pad=0.3;
+  labelloc=t; labeljust=l; fontname="Helvetica-Bold"; fontsize=15; label="L-DOPA and related melanins: tyrosinase, exogenous-substrate laccase, pyomelanin and Asp-melanin routes";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#8a8985", penwidth=1.2];
+  edge [fontname="Helvetica", fontsize=9, arrowsize=0.8];
+  TYR [label="L-tyrosine"];
+  HPP [label="4-hydroxyphenylpyruvate"];
+  LDOPA [label="L-DOPA"];
+  DA [label="dopamine
+(supplied)", fillcolor="#efeeea", color="#b9b8b3", fontcolor="#52514e"];
+  LDQ [label="L-dopaquinone"];
+  DCHR [label="L-dopachrome"];
+  DHICA [label="5,6-dihydroxyindole-
+2-carboxylic acid"];
+  DAC [label="dopaminechrome
+(decarboxy dopachrome)"];
+  HGA [label="homogentisic acid"];
+  MAA [label="4-maleylacetoacetate
+(removed)"];
+  PYO [label="pyomelanin"];
+  ASPE [label="aspulvinone E"];
+  ASPM [label="Asp-melanin
+(product not in the tables)", fillcolor="#efeeea", color="#b9b8b3", fontcolor="#52514e"];
+  TYR -> LDQ [label="tyrosinase [F]\nT1c · tyrosinase route", color="#6baed6", fontcolor="#0b0b0b", penwidth=2.0, style=solid];
+  LDOPA -> LDQ [label="tyrosinase [F]\nT3 · tyrosinase route", color="#6f6e6a", fontcolor="#0b0b0b", penwidth=1.5, style=dashed];
+  LDOPA -> LDQ [label="laccase_diphenol [T]\nT1c · exogenous substrate", color="#6baed6", fontcolor="#0b0b0b", penwidth=2.0, style=solid];
+  DA -> DAC [label="laccase_diphenol [T]\nT3 · exogenous substrate", color="#6f6e6a", fontcolor="#0b0b0b", penwidth=1.5, style=dashed];
+  LDQ -> DCHR [label="no step\nT4 · no fungal enzyme", color="#8a8985", fontcolor="#0b0b0b", penwidth=1.2, style=dotted];
+  DCHR -> DHICA [label="no step\nT4 · no fungal enzyme", color="#8a8985", fontcolor="#0b0b0b", penwidth=1.2, style=dotted];
+  TYR -> HPP [label="no step\nno tier · tyrosine aminotransferase (not a census step)", color="#b9b8b3", fontcolor="#0b0b0b", penwidth=1.2, style=dotted];
+  HPP -> HGA [label="hppd [F]\nT1b · pyomelanin route", color="#2171b5", fontcolor="#0b0b0b", penwidth=2.2, style=solid];
+  HGA -> MAA [label="hmga [F]\nT1b · competes with pyomelanin", color="#2171b5", fontcolor="#0b0b0b", penwidth=2.2, style=solid];
+  HGA -> PYO [label="no step\nno tier · no enzyme link", color="#b9b8b3", fontcolor="#0b0b0b", penwidth=1.2, style=dotted];
+  HGA -> PYO [label="laccase_diphenol [T]\nT3 · exogenous substrate", color="#6f6e6a", fontcolor="#0b0b0b", penwidth=1.5, style=dashed];
+  HPP -> ASPE [label="aspulvinone_e_synthase [T]\nT1a · Asp-melanin route", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  ASPE -> ASPM [label="asp_melanin_tyrosinase [T]\nT3 · Asp-melanin route", color="#6f6e6a", fontcolor="#0b0b0b", penwidth=1.5, style=dashed];
+  legend [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="2"><TR><TD><B>Best evidence tier of the reaction</B></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#08306b"><B>&#9472;&#9472;</B></FONT> T1a</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#2171b5"><B>&#9472;&#9472;</B></FONT> T1b</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#6baed6"><B>&#9472;&#9472;</B></FONT> T1c</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#6f6e6a"><B>- - -</B></FONT> T3</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#8a8985"><B>&#183; &#183; &#183;</B></FONT> T4</TD></TR><TR><TD ALIGN="LEFT">[T] census label target</TD></TR><TR><TD ALIGN="LEFT">[F] census label family present</TD></TR></TABLE>>];
+}
