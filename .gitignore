@@ -55,3 +55,8 @@ __pycache__/
 
 # pathway_census fetcher cache (public-database responses)
 analysis/pathway_census/.cache/
+
+# editor/script backups
+*.bak
+*.bak-*
+*.bak.*
