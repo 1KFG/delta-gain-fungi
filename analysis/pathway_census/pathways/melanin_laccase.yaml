@@ -1,0 +1,126 @@
+# Laccase-family search for the melanin census (owner request 2026-12-02). Pathway-level verified: false.
+#
+# Why: laccase_diphenol (pathways/melanin_ldopa.yaml) has only three Cryptococcus references, so its cutoff finds
+# Cryptococcus only. This one-step definition adds reviewed, full-length laccases of Agaricomycetes. It is a laccase-FAMILY
+# search. A hit is not a melanin call: most Agaricomycete laccases are known for lignin or xenobiotic oxidation, and no
+# reference here is tied to melanin. Evidence review: docs/superpowers/notes/2026-12-02-laccase-family-references.md.
+# Built by curation_scripts/melanin_laccase_family/add_laccase_family.py from fetched UniProt records.
+id: melanin_laccase
+verified: false
+routes: []
+steps:
+  - id: laccase_agaricomycotina
+    name: "laccase family of Agaricomycotina: reviewed laccases of Agaricomycetes plus LAC1 and LAC2 of Cryptococcus (family-level; not a melanin call)"
+    ec: "1.10.3.2"
+    refs:
+      - accession: Q55P57
+        species: "Cryptococcus deneoformans (strain B-3501A)"
+        gene_name: "LAC1"
+        pmid: "8300520"
+        verified: true
+      - accession: J9VY90
+        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
+        gene_name: "LAC1"
+        pmid: "12581355"
+        verified: true
+      - accession: J9VQZ4
+        species: "Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487)"
+        gene_name: "LAC2"
+        pmid: "24743168"
+        verified: true
+      - accession: S8FIE4
+        species: "Fomitopsis schrenkii"
+        gene_name: "LCC1"
+        pmid: "34116754"
+        verified: true
+      - accession: S8FGV1
+        species: "Fomitopsis schrenkii"
+        gene_name: "LCC2"
+        pmid: "34116754"
+        verified: true
+      - accession: P56193
+        species: "Thanatephorus cucumeris"
+        gene_name: "LCC1"
+        pmid: "8598061"
+        verified: true
+      - accession: Q12739
+        species: "Pleurotus ostreatus"
+        gene_name: "POX2"
+        pmid: "8654395"
+        verified: true
+      - accession: Q12729
+        species: "Pleurotus ostreatus"
+        gene_name: "POX1"
+        pmid: "7793961"
+        verified: true
+      - accession: Q12541
+        species: "Agaricus bisporus"
+        gene_name: "lcc1"
+        pmid: "8360614"
+        verified: true
+      - accession: D0VWU3
+        species: "Trametes maxima"
+        gene_name: ""
+        pmid: "17012782"
+        verified: true
+      - accession: Q12718
+        species: "Trametes versicolor"
+        gene_name: "LCC2"
+        pmid: "9322748"
+        verified: true
+      - accession: O59896
+        species: "Pycnoporus cinnabarinus"
+        gene_name: "LCC3-1"
+        pmid: "9572949"
+        verified: true
+      - accession: Q01679
+        species: "Phlebia radiata"
+        gene_name: "LAC"
+        pmid: "1955850"
+        verified: true
+      - accession: A0A2S0X9K6
+        species: "Peniophora lycii"
+        gene_name: ""
+        pmid: "27400399"
+        verified: true
+      - accession: A0A873P8Q8
+        species: "Amylostereum areolatum"
+        gene_name: ""
+        pmid: "33266512"
+        verified: false
+    decoys:
+      - accession: P38993
+        species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"
+        gene_name: "FET3"
+        pmid: null
+        verified: true
+      - accession: Q8LPL3
+        species: "Arabidopsis thaliana"
+        gene_name: "AAO"
+        pmid: null
+        verified: true
+      - accession: Q4WZB4
+        species: "Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293)"
+        gene_name: "abr1"
+        pmid: null
+        verified: true
+      - accession: Q0CCX6
+        species: "Aspergillus terreus (strain NIH 2624 / FGSC A1156)"
+        gene_name: "gedJ"
+        pmid: null
+        verified: true
+      - accession: P0DYC3
+        species: "Talaromyces sp"
+        gene_name: "phlC"
+        pmid: null
+        verified: true
+      - accession: P00450
+        species: "Homo sapiens"
+        gene_name: "CP"
+        pmid: null
+        verified: true
+    domains_any: [PF07732, PF00394, PF07731]
+    copy_expect: multi
+    role: catalytic
+    fused_with: []
+    optional: true
