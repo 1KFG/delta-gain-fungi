@@ -1,0 +1,36 @@
+digraph G {
+  rankdir=TB; bgcolor="#fcfcfb"; nodesep=0.35; ranksep=0.6; pad=0.3;
+  labelloc=t; labeljust=l; fontname="Helvetica-Bold"; fontsize=15; label="DHN melanin: three PKS routes meet at T4HN, then one reduction and dehydration chain";
+  node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#8a8985", penwidth=1.2];
+  edge [fontname="Helvetica", fontsize=9, arrowsize=0.8];
+  AC [label="acetyl-CoA +
+malonyl-CoA"];
+  T4HN [label="1,3,6,8-tetrahydroxynaphthalene
+(T4HN)"];
+  AT4HN [label="2-acetyl-T4HN"];
+  YWA1 [label="YWA1
+(naphthopyrone)"];
+  SCY [label="scytalone"];
+  T3HN [label="1,3,8-trihydroxynaphthalene
+(T3HN)"];
+  VER [label="vermelone"];
+  DHN [label="1,8-dihydroxynaphthalene
+(DHN)"];
+  POLY [label="DHN-melanin
+(polymer; not a compound
+of the tables)", fillcolor="#efeeea", color="#b9b8b3", fontcolor="#52514e"];
+  FLAV [label="flaviolin
+(side product)", fillcolor="#efeeea", color="#b9b8b3", fontcolor="#52514e"];
+  AC -> T4HN [label="thn_synthase [T]\nT1a · route (a)", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  AC -> AT4HN [label="hexaketide_pks [T]\nT1c · route (b)", color="#6baed6", fontcolor="#0b0b0b", penwidth=2.0, style=solid];
+  AC -> YWA1 [label="heptaketide_pks [T]\nT1a · route (c)", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  AT4HN -> T4HN [label="ayg1 [F]\nT1b · route (b)", color="#2171b5", fontcolor="#0b0b0b", penwidth=2.2, style=solid];
+  YWA1 -> T4HN [label="ayg1 [F]\nT1a · route (c)", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  T4HN -> SCY [label="t4hn_reductase [F]\nt3hn_reductase [T]\nT1a", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  SCY -> T3HN [label="scytalone_dehydratase [T]\nT1a", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  T3HN -> VER [label="t3hn_reductase [T]\nt4hn_reductase [F]\nT1a", color="#08306b", fontcolor="#0b0b0b", penwidth=2.6, style=solid];
+  VER -> DHN [label="scytalone_dehydratase [T]\nT3", color="#6f6e6a", fontcolor="#0b0b0b", penwidth=1.5, style=dashed];
+  DHN -> POLY [label="laccase_abr2 [T]\nmco_abr1 [T]\nT1c · order not settled", color="#6baed6", fontcolor="#0b0b0b", penwidth=2.0, style=solid];
+  T4HN -> FLAV [label="no step\nno tier · non-enzymatic", color="#b9b8b3", fontcolor="#0b0b0b", penwidth=1.2, style=dotted];
+  legend [shape=plain, label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="2"><TR><TD><B>Best evidence tier of the reaction</B></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#08306b"><B>&#9472;&#9472;</B></FONT> T1a</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#2171b5"><B>&#9472;&#9472;</B></FONT> T1b</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#6baed6"><B>&#9472;&#9472;</B></FONT> T1c</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#6f6e6a"><B>- - -</B></FONT> T3</TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#8a8985"><B>&#183; &#183; &#183;</B></FONT> T4</TD></TR><TR><TD ALIGN="LEFT">[T] census label target</TD></TR><TR><TD ALIGN="LEFT">[F] census label family present</TD></TR></TABLE>>];
+}

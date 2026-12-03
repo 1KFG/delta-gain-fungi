@@ -35,6 +35,14 @@ All numbers are MEASURED unless marked. Denominators: 23,376 searched genomes an
 
 **L-DOPA melanin.** The yaml has four routes. `tyrosinase_dopa`: `tyrosinase`. `laccase_exogenous`: `laccase_diphenol`; its substrate comes from outside the fungus, so gene presence alone shows nothing about a pigment. `pyomelanin`: `hppd`. `tyrosine_degradation`: `hppd`, `hmga`; the yaml declares it "so that hmgA counts against pyomelanin". `asp_melanin`: `aspulvinone_e_synthase`, `asp_melanin_tyrosinase`. Owner decision 6: `hppd` is reported as "family present", not as a placed step. This report treats `hmga` the same way, because its placement carries no information (decision of 2026-11-24, "keep as is").
 
+![Figure 1. DHN melanin: three PKS routes meet at T4HN, then one reduction and dehydration chain, and a polymerisation group.](figures/out/fig1_pathway_dhn.png)
+
+*The DHN pathway as curated in `kb/melanin_dhn`, with the three alternative PKS routes of `pathways/melanin_dhn.yaml` drawn as separate edges: (a) `thn_synthase` makes T4HN directly; (b) `hexaketide_pks` makes 2-acetyl-T4HN and `ayg1` deacetylates it; (c) `heptaketide_pks` makes YWA1 and `ayg1` shortens it. Edge colour and line style give the best evidence tier among the curated reactions on that edge (T1a darkest, T4 dotted). The letter after a step is its census label: [T] `target`, [F] `family present` (Table 2). The tables link both reductase steps to both reduction reactions, so both ids sit on each reduction edge. The two polymerisation oxidases (`laccase_abr2`, `mco_abr1`) are drawn on one edge because their order is not settled (T1c, colour-phenotype evidence only). Flaviolin from T4HN autooxidation is a non-enzymatic side product with no census step. This figure is evidence for which steps and alternative routes the census definition contains. It is not evidence that a fungus uses a route, and an edge tier is not a route tier (the tier of a route is its weakest step).*
+
+![Figure 2. L-DOPA and related melanins: tyrosinase, exogenous-substrate laccase, pyomelanin and Asp-melanin routes.](figures/out/fig2_pathway_ldopa.png)
+
+*The L-DOPA side as curated in `kb/melanin_ldopa`, drawn from the four routes of `pathways/melanin_ldopa.yaml` plus Asp-melanin. `tyrosinase` makes L-dopaquinone from L-tyrosine or L-DOPA. `laccase_diphenol` oxidises diphenols that are supplied from outside the fungus (L-DOPA, dopamine; also homogentisic acid at T3), so its presence alone shows no pigment. From L-dopaquinone onward the tables list no fungal enzyme (T4). Pyomelanin forms from homogentisic acid with no enzyme link; `hmga` removes homogentisic acid and competes with it. The Asp-melanin products are not in the tables. Tyrosine aminotransferase (L-tyrosine to 4-hydroxyphenylpyruvate) is not a census step. Labels and edge styles as in Figure 1. This figure is evidence for which steps and alternative routes the census definition contains. The `laccase_diphenol` references are all *Cryptococcus* (section 2.1), so the step does not represent laccases of other lineages.*
+
 **Steps defined by reaction.** The PKS steps are defined by reaction (`thn_synthase`, `hexaketide_pks`, `heptaketide_pks`; owner decision 9), plus an "any DHN PKS" column (`D_pks`, section 6). The owner did not answer whether to define them by pathway role instead; the yaml definition stays (open, section 8).
 
 ### 2.1 Steps, references and cutoffs
@@ -167,9 +175,9 @@ Presence here is the fraction of searched genomes with at least one placed call 
 
 Table 3. Genomes with a placed call, by phylum (phyla with 50 or more genomes). Each cell is the count and the percent of the genomes in the row. MEASURED (`tables_relabel/step_presence_by_phylum.tsv`). The 8 phyla listed have 23,289 of the 23,376 searched genomes; the other 87 genomes are in smaller phyla or have no phylum label.
 
-![Figure 1. Step presence by class.](figures/out/fig1_step_presence_by_class.png)
+![Figure 3. Step presence by class.](figures/out/fig3_step_presence_by_class.png)
 
-*Percent of searched genomes (23,376; class size in brackets, classes with 25 or more genomes) with a placed call. Blue panels are the 7 placed DHN steps and the 3 placed L-DOPA steps. The grey panel holds the 5 family present steps (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`); its numbers are the share of genomes with a protein in the step's target region, and they are not placed calls. `mco_abr1` is drawn without the 254 proteins that also hit the Fet3 HMM (1,647 genomes, 7.0%). This figure is evidence for where each placed step has a call, not for pathway presence: a blank cell is "no placed call", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a `thn_synthase` hit row and 5 have a placed `thn_synthase` call (2,558 have a hit row for any of the three PKS HMMs and 15 have a placed call for any of the three PKS steps). Classes with no label (177 genomes) are drawn as "(no label)". [PDF](figures/out/fig1_step_presence_by_class.pdf)*
+*Percent of searched genomes (23,376; class size in brackets, classes with 25 or more genomes) with a placed call. Blue panels are the 7 placed DHN steps and the 3 placed L-DOPA steps. The grey panel holds the 5 family present steps (`t4hn_reductase`, `ayg1`, `tyrosinase`, `hppd`, `hmga`); its numbers are the share of genomes with a protein in the step's target region, and they are not placed calls. `mco_abr1` is drawn without the 254 proteins that also hit the Fet3 HMM (1,647 genomes, 7.0%). This figure is evidence for where each placed step has a call, not for pathway presence: a blank cell is "no placed call", and the placement targets are bounded by the labelled leaves (section 4). Read the Dothideomycetes row with section 4.2: 2,550 genomes have a `thn_synthase` hit row and 5 have a placed `thn_synthase` call (2,558 have a hit row for any of the three PKS HMMs and 15 have a placed call for any of the three PKS steps). Classes with no label (177 genomes) are drawn as "(no label)". [PDF](figures/out/fig3_step_presence_by_class.pdf)*
 
 Counts behind the figure, as genome counts per class, are in `tables_relabel/step_presence_by_class.tsv`.
 
@@ -277,9 +285,9 @@ Why `D_route` is small (MEASURED, `route_gap_placed.tsv` in `docs/superpowers/no
 
 Table 6. DHN only, L-DOPA only, both and neither, for six rule pairs and four units. MEASURED (`tables_relabel/sensitivity_four_class.tsv`). Each row sums to its `n`. The first block is the headline.
 
-![Figure 3. The four classes under each rule pair.](figures/out/fig3_rule_sensitivity.png)
+![Figure 5. The four classes under each rule pair.](figures/out/fig5_rule_sensitivity.png)
 
-*Species level (any genome positive; 7,387 species) and genome level (23,376 searched genomes) for five rule pairs. The pair `D_pks / L_nontyr` is not drawn: it equals the headline pair now. This figure is evidence that the split between the four classes depends on the rule, not that any rule is right. Read the wide rule (any placed step) and the headline against the strict route: the strict rule moves DHN only from 1,858 to 703 species because it needs `scytalone_dehydratase` and `t3hn_reductase` placed. The L-DOPA side is 20 species (headline, strict, strict with oxidase) or 19 (wide), and "both" is 0 except under the wide rule (15). L-DOPA is positive in 250 genomes, and this rests on `laccase_diphenol` (215 genomes) and the two Asp-melanin steps (35 more); `tyrosinase` is family present and is not counted. The search-hit rows are a contrast (3,124 species "both") and not placed calls. [PDF](figures/out/fig3_rule_sensitivity.pdf)*
+*Species level (any genome positive; 7,387 species) and genome level (23,376 searched genomes) for five rule pairs. The pair `D_pks / L_nontyr` is not drawn: it equals the headline pair now. This figure is evidence that the split between the four classes depends on the rule, not that any rule is right. Read the wide rule (any placed step) and the headline against the strict route: the strict rule moves DHN only from 1,858 to 703 species because it needs `scytalone_dehydratase` and `t3hn_reductase` placed. The L-DOPA side is 20 species (headline, strict, strict with oxidase) or 19 (wide), and "both" is 0 except under the wide rule (15). L-DOPA is positive in 250 genomes, and this rests on `laccase_diphenol` (215 genomes) and the two Asp-melanin steps (35 more); `tyrosinase` is family present and is not counted. The search-hit rows are a contrast (3,124 species "both") and not placed calls. [PDF](figures/out/fig5_rule_sensitivity.pdf)*
 
 What the sensitivity shows (counts only):
 
@@ -376,7 +384,7 @@ Table 7b. Four classes by class (25 classes with 20 or more species; 7,181 of 7,
 | Mucorales | Mucoromycota | 273 | 106 | 0 | 0 | 0 | 106 | 0 | 0 | 0 | 273 |
 <!-- END four_order -->
 
-Table 7c. Four classes by order (orders with 100 or more species). The order "(no label)" mixes classes and phyla. MEASURED (`tables_relabel/four_class_by_order.tsv`; 35 orders with 50 or more species are in figure 2).
+Table 7c. Four classes by order (orders with 100 or more species). The order "(no label)" mixes classes and phyla. MEASURED (`tables_relabel/four_class_by_order.tsv`; 35 orders with 50 or more species are in Figure 6).
 
 <!-- BEGIN dominant -->
 | Class | Rank | Groups with 90 % or more of their species in the class (species in the class of species in the group) |
@@ -393,9 +401,9 @@ Table 7c. Four classes by order (orders with 100 or more species). The order "(n
 
 Table 7d. Groups in which 90 % or more of the species fall in one class (classes with 20 or more species, orders with 50 or more; groups with no label left out). MEASURED (block `dominant` of `make_report_tables.py`, from `tables_relabel/four_class_by_class.tsv` and `four_class_by_order.tsv`; orders with 50 or more species are used here, Table 7c shows 100 or more). No class reaches 90 % in "DHN only", "L-DOPA only" or "both", and no order reaches it in "L-DOPA only" or "both". 8 orders reach 90 % in "DHN only": Xylariales (161 of 163); Sordariales (157 of 160); Glomerellales (146 of 149); Microascales (81 of 84); Ophiostomatales (78 of 81); Chaetothyriales (78 of 80); Diaporthales (79 of 79); Amphisphaeriales (66 of 67). The largest "DHN only" share among classes is Leotiomycetes, 80.9 % of species (191 of 236); among orders it is Diaporthales, 100.0 % (79 of 79).
 
-![Figure 2. Four classes per species, by class and by order.](figures/out/fig2_four_class_by_clade.png)
+![Figure 6. Four classes per species, by class and by order.](figures/out/fig6_four_class_by_clade.png)
 
-*Percent of species in each class, headline rules, `any` collapse; the number in brackets is the species count of the group. This figure is evidence that the four classes are lineage-structured under these rules; it does not show why. Read it with Figure 3: under the strict route rule the blue segments shrink, and under the wide rule they grow. The green segment ("both") is empty under the headline rules (0 species and 0 genomes). Groups with few species have coarse percentages (an order with 50 species moves 2 points per species). Numbers in the bars are percent; segments under 8 % are not labelled. [PDF](figures/out/fig2_four_class_by_clade.pdf)*
+*Percent of species in each class, headline rules, `any` collapse; the number in brackets is the species count of the group. This figure is evidence that the four classes are lineage-structured under these rules; it does not show why. Read it with Figure 5: under the strict route rule the blue segments shrink, and under the wide rule they grow. The green segment ("both") is empty under the headline rules (0 species and 0 genomes). Groups with few species have coarse percentages (an order with 50 species moves 2 points per species). Numbers in the bars are percent; segments under 8 % are not labelled. [PDF](figures/out/fig6_four_class_by_clade.pdf)*
 
 Counts that stand out (MEASURED; counts only, no biological reading):
 
@@ -454,9 +462,9 @@ Table 8. The six genomes whose protein ids changed prefix. MEASURED (`tables_rel
 
 "Any DHN PKS" is present in 402 of 1,609 tips (7 gains, 41 losses; unchanged). The two co-losses it had (with `t4hn_reductase` and `ayg1`) are gone with those steps. Matched null over 40 tests: 0 with q below 0.05 (smallest q 0.107). Permutation test (40 tests): co-loss with `scytalone_dehydratase` 15 (q 0.0032), `laccase_abr2` 6 (q 0.0032), `mco_abr1` 6 (q 0.010), `t3hn_reductase` 4 (q 0.030). `heptaketide_pks` (9 present tips) shares no event (no test of the 7-step matched null has q below 0.05). Pagel was not run (owner decision 2026-11-30).
 
-![Gain and loss counts per DHN step. This figure is evidence for how model choice and tip-edge losses drive the counts.](figures/out/gl_melanin_dhn_v2_counts.png)
+![Figure 7. Gain and loss counts per DHN step. This figure is evidence for how model choice and tip-edge losses drive the counts.](figures/out/gl_melanin_dhn_v2_counts.png)
 
-![DHN co-events against the prevalence-matched null. This figure is evidence that no pair of the 7 placed steps exceeds the null after BH correction (0 of 84 tests with q below 0.05). It is not evidence of a mechanism.](figures/out/gl_melanin_dhn_v2_coevents_null_matched.png)
+![Figure 8. DHN co-events against the prevalence-matched null. This figure is evidence that no pair of the 7 placed steps exceeds the null after BH correction (0 of 84 tests with q below 0.05). It is not evidence of a mechanism.](figures/out/gl_melanin_dhn_v2_coevents_null_matched.png)
 
 ### L-DOPA melanin
 

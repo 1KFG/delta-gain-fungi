@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Figures of the melanin report (PNG and PDF) from the tables of bin/summarise_calls.py.
 
-fig1  placed-call presence of each step by class (percent of searched genomes)
-fig2  DHN only / L-DOPA only / both / neither per species, by class and by order (headline rule pair)
-fig3  the four classes under each rule pair, genome level and species level (rule sensitivity)
+fig3  placed-call presence of each step by class (percent of searched genomes)
+fig6  DHN only / L-DOPA only / both / neither per species, by class and by order (headline rule pair)
+fig5  the four classes under each rule pair, genome level and species level (rule sensitivity)
 """
 from __future__ import annotations
 
@@ -71,7 +71,7 @@ def fig1(step_by_class, out_dir, min_n):
         for s in ax.spines.values():
             s.set_visible(False)
         ax.tick_params(length=0)
-    save(fig, out_dir, "fig1_step_presence_by_class")
+    save(fig, out_dir, "fig3_step_presence_by_class")
 
 
 def stacked(ax, d, label_col, species=True, title=""):
@@ -106,7 +106,7 @@ def fig2(by_class, by_order, out_dir, min_class, min_order):
     stacked(axes[1], o, "ORDER", True, f"Order (species >= {min_order})")
     h, l = axes[0].get_legend_handles_labels()
     fig.legend(h, l, loc="lower center", ncol=4, frameon=False, fontsize=8.5)
-    save(fig, out_dir, "fig2_four_class_by_clade")
+    save(fig, out_dir, "fig6_four_class_by_clade")
 
 
 def fig3(sens, out_dir):
@@ -136,7 +136,7 @@ def fig3(sens, out_dir):
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.28), ncol=4, frameon=False, fontsize=8.5)
-    save(fig, out_dir, "fig3_rule_sensitivity")
+    save(fig, out_dir, "fig5_rule_sensitivity")
 
 
 def main(argv=None):
