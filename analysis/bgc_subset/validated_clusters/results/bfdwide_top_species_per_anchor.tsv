@@ -1,0 +1,193 @@
+anchor	rank	species	n_genomes_in_species	n_ge80	max_pident
+BGC0000004__BAE71314.1	1	Aspergillus flavus	331	249	100.0
+BGC0000004__BAE71314.1	2	Aspergillus oryzae	130	50	100.0
+BGC0000004__BAE71314.1	3	Aspergillus parasiticus	49	45	99.4
+BGC0000004__BAE71314.1	4	Aspergillus sojae	6	6	97.7
+BGC0000004__BAE71314.1	5	Aspergillus pseudonomiae	4	4	92.9
+BGC0000004__BAE71314.1	6	Aspergillus minisclerotigenes	3	3	99.0
+BGC0000004__BAE71314.1	7	Aspergillus nomiae	3	3	93.4
+BGC0000004__BAE71314.1	8	Aspergillus austwickii	2	2	99.4
+BGC0000004__BAE71314.1	9	Aspergillus arachidicola	2	2	98.1
+BGC0000004__BAE71314.1	10	Aspergillus texensis	2	2	96.5
+BGC0000004__BAE71314.1	11	Aspergillus pseudotamarii	2	2	94.3
+BGC0000004__BAE71314.1	12	Aspergillus bombycis	2	2	92.9
+BGC0000027__AGN71604.1	1	Monascus purpureus	15	15	96.0
+BGC0000027__AGN71604.1	2	Monascus ruber	6	6	100.0
+BGC0000027__AGN71604.1	3	Monascus pilosus	4	4	100.0
+BGC0000027__AGN71604.1	4	Porpidia albocaerulescens	1	0	67.6
+BGC0000027__AGN71604.1	5	Talaromyces liani	2	0	66.4
+BGC0000027__AGN71604.1	6	Talaromyces stollii	2	0	66.3
+BGC0000027__AGN71604.1	7	Talaromyces sp. PYS2902	1	0	66.3
+BGC0000027__AGN71604.1	8	Talaromyces sp. PYS2103	1	0	66.3
+BGC0000027__AGN71604.1	9	Talaromyces sp. PX2802	1	0	66.3
+BGC0000027__AGN71604.1	10	Talaromyces sp. PX1902	1	0	66.3
+BGC0000027__AGN71604.1	11	Talaromyces sp. PT2101	1	0	66.3
+BGC0000027__AGN71604.1	12	Talaromyces sp. PG4302	1	0	66.3
+BGC0000070__ADI24953.1	1	Penicillium canescens	7	7	85.8
+BGC0000070__ADI24953.1	2	Aspergillus alliaceus	4	4	84.7
+BGC0000070__ADI24953.1	3	Penicillium griseofulvum	4	4	82.1
+BGC0000070__ADI24953.1	4	Penicillium coprophilum	3	3	81.0
+BGC0000070__ADI24953.1	5	Penicillium capsulatum	4	2	85.1
+BGC0000070__ADI24953.1	6	Xylaria flabelliformis	2	2	83.2
+BGC0000070__ADI24953.1	7	Penicillium vulpinum	2	2	83.0
+BGC0000070__ADI24953.1	8	Penicillium egyptiacum	1	1	85.4
+BGC0000070__ADI24953.1	9	Xylaria castorea	1	1	84.5
+BGC0000070__ADI24953.1	10	Circinaria calcarea	1	1	84.5
+BGC0000070__ADI24953.1	11	Penicillium sclerotigenum	1	1	84.3
+BGC0000070__ADI24953.1	12	Xylariales sp. AK1849	1	1	84.2
+BGC0000098__ABA02239.1	1	Monascus ruber	6	6	100.0
+BGC0000098__ABA02239.1	2	Aspergillus pseudonomiae	4	2	86.1
+BGC0000098__ABA02239.1	3	Monascus pilosus	4	2	81.7
+BGC0000098__ABA02239.1	4	Aspergillus aspearensis	1	1	94.4
+BGC0000098__ABA02239.1	5	Aspergillus tamarii	9	1	88.3
+BGC0000098__ABA02239.1	6	Aspergillus nomiae	3	1	86.1
+BGC0000098__ABA02239.1	7	Aspergillus hortae	3	0	77.3
+BGC0000098__ABA02239.1	8	Aspergillus terreus	25	0	77.1
+BGC0000098__ABA02239.1	9	Aspergillus sp. A31	1	0	76.8
+BGC0000098__ABA02239.1	10	Aspergillus sp. 121D	1	0	76.8
+BGC0000098__ABA02239.1	11	Aspergillus unguis	9	0	76.2
+BGC0000098__ABA02239.1	12	Aspergillus sp. PG119-06	1	0	76.2
+BGC0000152__AAC49191.1	1	Aspergillus nidulans	40	40	97.2
+BGC0000152__AAC49191.1	2	Aspergillus latus	28	28	97.1
+BGC0000152__AAC49191.1	3	Aspergillus spinulosporus	11	11	88.8
+BGC0000152__AAC49191.1	4	Aspergillus quadrilineatus	4	4	91.8
+BGC0000152__AAC49191.1	5	Aspergillus egyptiacus	2	2	86.4
+BGC0000152__AAC49191.1	6	Aspergillus tetrazonus	1	1	91.5
+BGC0000152__AAC49191.1	7	Aspergillus foveolatus	1	1	90.5
+BGC0000152__AAC49191.1	8	Aspergillus fruticulosus	1	1	87.2
+BGC0000152__AAC49191.1	9	Aspergillus falconensis	1	1	86.9
+BGC0000152__AAC49191.1	10	Aspergillus puulaauensis	4	1	86.4
+BGC0000152__AAC49191.1	11	Aspergillus navahoensis	1	1	86.4
+BGC0000152__AAC49191.1	12	Aspergillus sp. MA 6037	1	0	78.9
+BGC0000293__EAW16180.1	1	Aspergillus fischeri	5	5	100.0
+BGC0000293__EAW16180.1	2	Aspergillus fumigatiaffinis	5	2	92.2
+BGC0000293__EAW16180.1	3	Aspergillus viridinutans	2	2	84.3
+BGC0000293__EAW16180.1	4	Aspergillus oerlinghausenensis	1	1	94.1
+BGC0000293__EAW16180.1	5	Aspergillus novofumigatus	1	1	90.8
+BGC0000293__EAW16180.1	6	Aspergillus spinosus	1	1	90.6
+BGC0000293__EAW16180.1	7	Neosartorya sp. G150_14	1	1	90.0
+BGC0000293__EAW16180.1	8	Aspergillus terreus	25	0	78.3
+BGC0000293__EAW16180.1	9	Aspergillus sp. A31	1	0	78.0
+BGC0000293__EAW16180.1	10	Aspergillus quadricinctus	2	0	56.0
+BGC0000293__EAW16180.1	11	Aspergillus turcosus	2	0	55.9
+BGC0000293__EAW16180.1	12	Aspergillus campestris	2	0	53.5
+BGC0000356__ftmA	1	Aspergillus fumigatus	417	412	100.0
+BGC0000356__ftmA	2	Aspergillus fischeri	5	5	88.4
+BGC0000356__ftmA	3	Aspergillus felis	4	3	85.5
+BGC0000356__ftmA	4	Aspergillus viridinutans	2	2	86.0
+BGC0000356__ftmA	5	Aspergillus udagawae	6	2	85.2
+BGC0000356__ftmA	6	Emarellia grisea	1	1	99.7
+BGC0000356__ftmA	7	Aspergillus sp. GbtcF1	1	1	99.5
+BGC0000356__ftmA	8	Aspergillus latus	28	1	99.5
+BGC0000356__ftmA	9	Aspergillus oerlinghausenensis	1	1	89.4
+BGC0000356__ftmA	10	Neosartorya sp. G150_14	1	1	86.1
+BGC0000356__ftmA	11	Aspergillus fumigatiaffinis	5	1	85.8
+BGC0000356__ftmA	12	Aspergillus hancockii	1	1	85.7
+BGC0000420__CAP96445.1	1	Penicillium chrysogenum	91	91	100.0
+BGC0000420__CAP96445.1	2	Penicillium roqueforti	50	49	86.1
+BGC0000420__CAP96445.1	3	Penicillium rubens	15	14	100.0
+BGC0000420__CAP96445.1	4	Penicillium expansum	13	13	85.3
+BGC0000420__CAP96445.1	5	Penicillium paneum	10	10	84.4
+BGC0000420__CAP96445.1	6	Penicillium solitum	14	8	82.5
+BGC0000420__CAP96445.1	7	Penicillium crustosum	7	7	82.9
+BGC0000420__CAP96445.1	8	Penicillium cf. chrysogenum	5	4	99.9
+BGC0000420__CAP96445.1	9	Penicillium griseofulvum	4	4	82.9
+BGC0000420__CAP96445.1	10	Penicillium dipodomyicola	3	3	99.9
+BGC0000420__CAP96445.1	11	Penicillium griseoroseum	3	3	98.9
+BGC0000420__CAP96445.1	12	Penicillium nalgiovense	3	3	90.3
+BGC0000442__CBF80711.1	1	Aspergillus nidulans	40	40	97.8
+BGC0000442__CBF80711.1	2	Aspergillus latus	28	28	97.7
+BGC0000442__CBF80711.1	3	Aspergillus spinulosporus	11	11	90.5
+BGC0000442__CBF80711.1	4	Aspergillus calidoustus	8	8	84.6
+BGC0000442__CBF80711.1	5	Aspergillus quadrilineatus	4	4	94.3
+BGC0000442__CBF80711.1	6	Aspergillus tetrazonus	1	1	94.1
+BGC0000442__CBF80711.1	7	Aspergillus foveolatus	1	1	92.4
+BGC0000442__CBF80711.1	8	Aspergillus terricola	1	1	89.3
+BGC0000442__CBF80711.1	9	Aspergillus similis	1	1	88.0
+BGC0000442__CBF80711.1	10	Aspergillus falconensis	1	1	85.7
+BGC0000442__CBF80711.1	11	Aspergillus fruticulosus	1	1	85.4
+BGC0000442__CBF80711.1	12	Hamigera avellanea	1	1	85.3
+BGC0000818__AGC83576.1	1	Aspergillus protuberus	3	3	94.7
+BGC0000818__AGC83576.1	2	Aspergillus versicolor	6	2	94.8
+BGC0000818__AGC83576.1	3	Aspergillus puulaauensis	4	2	82.3
+BGC0000818__AGC83576.1	4	Aspergillus amoenus	2	1	97.9
+BGC0000818__AGC83576.1	5	Aspergillus sp. S1902Y	1	1	94.8
+BGC0000818__AGC83576.1	6	Aspergillus sp. F3603	1	1	94.8
+BGC0000818__AGC83576.1	7	Aspergillus sp. S2805	1	1	94.7
+BGC0000818__AGC83576.1	8	Aspergillus sp. R3607	1	1	94.7
+BGC0000818__AGC83576.1	9	Aspergillus sp. PM3604	1	1	94.7
+BGC0000818__AGC83576.1	10	Aspergillus sp. R2305	1	1	93.9
+BGC0000818__AGC83576.1	11	Aspergillus sp. S3605	1	1	82.1
+BGC0000818__AGC83576.1	12	Aspergillus sp. S3602	1	1	82.1
+BGC0001290__CBF87069.1	1	Aspergillus nidulans	40	40	100.0
+BGC0001290__CBF87069.1	2	Aspergillus latus	28	28	99.9
+BGC0001290__CBF87069.1	3	Aspergillus spinulosporus	11	11	88.6
+BGC0001290__CBF87069.1	4	Aspergillus quadrilineatus	4	2	94.9
+BGC0001290__CBF87069.1	5	Aspergillus foveolatus	1	1	92.8
+BGC0001290__CBF87069.1	6	Aspergillus similis	1	1	88.0
+BGC0001290__CBF87069.1	7	Aspergillus terricola	1	1	87.1
+BGC0001290__CBF87069.1	8	Aspergillus fruticulosus	1	1	82.2
+BGC0001290__CBF87069.1	9	Aspergillus falconensis	1	1	82.2
+BGC0001290__CBF87069.1	10	Aspergillus navahoensis	1	1	81.8
+BGC0001290__CBF87069.1	11	Aspergillus recurvatus	1	1	81.5
+BGC0001290__CBF87069.1	12	Aspergillus desertorum	1	1	81.4
+BGC0001338__ALI92655.1	1	Monascus purpureus	15	15	100.0
+BGC0001338__ALI92655.1	2	Penicillium expansum	13	13	85.3
+BGC0001338__ALI92655.1	3	Penicillium verrucosum	4	4	84.4
+BGC0001338__ALI92655.1	4	Aspergillus hortae	3	3	82.3
+BGC0001338__ALI92655.1	5	Aspergillus terreus	25	2	82.6
+BGC0001338__ALI92655.1	6	Penicillium sp. D9	1	1	85.2
+BGC0001338__ALI92655.1	7	Penicillium sp. 91 TS-2023	1	1	84.3
+BGC0001338__ALI92655.1	8	Penicillium odoratum	1	1	83.5
+BGC0001338__ALI92655.1	9	Penicillium sp. C7 2024	1	1	83.4
+BGC0001338__ALI92655.1	10	Aspergillus sp. MEXU 27854	1	1	83.3
+BGC0001338__ALI92655.1	11	Aspergillus floccosus	1	1	82.8
+BGC0001338__ALI92655.1	12	Aspergillus aff. floccosus IMV 01167	1	1	82.7
+BGC0001399__CBF76036.1	1	Aspergillus nidulans	40	40	100.0
+BGC0001399__CBF76036.1	2	Aspergillus latus	28	28	100.0
+BGC0001399__CBF76036.1	3	Aspergillus spinulosporus	11	11	89.0
+BGC0001399__CBF76036.1	4	Aspergillus quadrilineatus	4	4	95.4
+BGC0001399__CBF76036.1	5	Aspergillus tetrazonus	1	1	95.3
+BGC0001399__CBF76036.1	6	Aspergillus foveolatus	1	1	92.0
+BGC0001399__CBF76036.1	7	Aspergillus similis	1	1	89.5
+BGC0001399__CBF76036.1	8	Aspergillus terricola	1	1	89.0
+BGC0001399__CBF76036.1	9	Aspergillus recurvatus	1	1	85.5
+BGC0001399__CBF76036.1	10	Aspergillus fructus	1	0	76.4
+BGC0001399__CBF76036.1	11	Aspergillus versicolor	6	0	76.3
+BGC0001399__CBF76036.1	12	Aspergillus sp. 2NF925	1	0	76.2
+BGC0001545__XP_011325838.1	1	Fusarium asiaticum	259	259	96.1
+BGC0001545__XP_011325838.1	2	Fusarium graminearum	151	151	100.0
+BGC0001545__XP_011325838.1	3	Fusarium poae	88	38	80.1
+BGC0001545__XP_011325838.1	4	Fusarium culmorum	14	14	95.8
+BGC0001545__XP_011325838.1	5	Fusarium boothii	8	8	96.7
+BGC0001545__XP_011325838.1	6	Fusarium cortaderiae	6	6	96.0
+BGC0001545__XP_011325838.1	7	Fusarium pseudograminearum	6	6	95.1
+BGC0001545__XP_011325838.1	8	Fusarium meridionale	5	5	96.3
+BGC0001545__XP_011325838.1	9	Fusarium austroamericanum	5	5	96.3
+BGC0001545__XP_011325838.1	10	Fusarium sporotrichioides	5	5	82.9
+BGC0001545__XP_011325838.1	11	Fusarium sambucinum	5	5	82.4
+BGC0001545__XP_011325838.1	12	Fusarium cerealis	4	4	96.4
+BGC0001677__API82664.1	1	Penicillium roqueforti	50	49	99.5
+BGC0001677__API82664.1	2	Penicillium psychrosexuale	1	1	89.5
+BGC0001677__API82664.1	3	Penicillium carneum	1	1	88.9
+BGC0001677__API82664.1	4	Penicillium samsonianum	1	1	84.8
+BGC0001677__API82664.1	5	Penicillium sp. E22	1	1	84.7
+BGC0001677__API82664.1	6	Penicillium egyptiacum	1	1	83.8
+BGC0001677__API82664.1	7	Bertia moriformis	1	0	71.9
+BGC0001677__API82664.1	8	Paecilomyces niveus	1	0	71.7
+BGC0001677__API82664.1	9	Aspergillus pseudoglaucus	2	0	71.6
+BGC0001677__API82664.1	10	Aspergillus brunneus	1	0	71.4
+BGC0001677__API82664.1	11	Paecilomyces dactylethromorphus	5	0	67.7
+BGC0001677__API82664.1	12	Byssochlamys sp. AF001	1	0	67.7
+BGC0001722__CBF83139.1	1	Aspergillus nidulans	40	40	100.0
+BGC0001722__CBF83139.1	2	Aspergillus latus	28	28	99.5
+BGC0001722__CBF83139.1	3	Aspergillus spinulosporus	11	11	93.2
+BGC0001722__CBF83139.1	4	Aspergillus quadrilineatus	4	4	97.0
+BGC0001722__CBF83139.1	5	Aspergillus tetrazonus	1	1	97.0
+BGC0001722__CBF83139.1	6	Aspergillus foveolatus	1	1	96.1
+BGC0001722__CBF83139.1	7	Aspergillus terricola	1	1	92.3
+BGC0001722__CBF83139.1	8	Aspergillus similis	1	1	92.2
+BGC0001722__CBF83139.1	9	Aspergillus fruticulosus	1	1	87.4
+BGC0001722__CBF83139.1	10	Aspergillus falconensis	1	1	87.4
+BGC0001722__CBF83139.1	11	Aspergillus navahoensis	1	1	86.7
+BGC0001722__CBF83139.1	12	Aspergillus recurvatus	1	1	86.6
