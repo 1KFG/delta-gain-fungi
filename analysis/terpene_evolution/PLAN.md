@@ -1,0 +1,290 @@
+# Terpene synthase clusters across the BFD fungi: questions, data and a plan
+
+Status: plan, revised 2026-12-02 after the Opus review of §8b (see §8c). Original draft 2026-12-01 is kept as `PLAN_2026-12-01_before_review.md`.
+Labels: MEASURED (I counted it from a file), REPORTED (from a source I read or searched, not checked in full), PROPOSED (a plan item, not tested), UNVERIFIED (I did not check it).
+
+## 0. Scope
+
+A terpene region is an antiSMASH region whose product list contains the exact token `terpene`. Products are `;`-separated. Products such as `terpene-precursor` do not count. This definition is used in every count in this plan (see §8c, point 1).
+
+This plan covers:
+
+1. What the lite antiSMASH run (v5 snapshot) says about terpene clusters.
+2. The questions about enzyme evolution, structure, a sequence model and metabolomics matching.
+3. What the literature says and what is missing.
+4. A staged plan with decision gates and test outcomes.
+
+It does not claim any compound is made. A `known` call means a MIBiG resemblance, not a confirmed product.
+
+## 1. What the data shows now
+
+Source: `EBC_share/antismash_v5_20261127/` (frozen v5 snapshot). Script: `scripts/v5_terpene_counts.py`. Output: `results/v5_terpene_counts.txt`.
+
+| Quantity | Value | Status |
+|---|---|---|
+| Regions in v5 | 840,295 | MEASURED |
+| Regions whose product list contains `terpene` (exact token) | 262,413 (31.2%) | MEASURED |
+| Regions whose product is exactly `terpene` | 231,255 | MEASURED |
+| Terpene regions on a contig edge | 92,675 (35.3%) | MEASURED |
+| Genomes with at least one terpene region | 24,126 of 24,345 with a result | MEASURED |
+| Terpene regions per terpene genome: median, mean, max | 8, 10.9, 130 | MEASURED |
+| Terpene regions by MIBiG status: none / known / weak | 190,077 / 43,160 / 29,176 | MEASURED |
+| Share of regions that are terpene, Basidiomycota | 57.8% (46,950 of 81,264) | MEASURED |
+| Share of regions that are terpene, Ascomycota | 28.4% (211,755 of 746,610) | MEASURED |
+| Share of regions that are terpene, Mucoromycota | 40.1% (1,700 of 4,239) | MEASURED |
+| Terpene regions, Microsporidia | 0 of 183 | MEASURED |
+| MIBiG hit rows on terpene regions | 117,962, of which 84,930 are MIBiG class `terpene` | MEASURED |
+| Distinct MIBiG `terpene` entries hit | 74 | MEASURED |
+
+Top MIBiG terpene entries by hit-row count (hit rows, not genomes): clavaric acid (BGC0001248.3, 19,535), squalestatin S1 (BGC0001839.3, 11,205), (+)-δ-cadinol (BGC0002708.2, 3,786), T-2 toxin (BGC0001278.4, 3,040), PR-toxin (BGC0000667.3, 2,771), koraiol (BGC0001642.3, 2,741).
+
+Caveats that limit these numbers:
+
+- **Rule-based calls.** antiSMASH calls `terpene` from its rules. I have not checked that each region holds a terpene synthase (TPS) domain. The lite run dropped per-gene Pfam, so the export cannot show this.
+- **Region counts, not cluster counts.** One real cluster can split across contigs. 35% of terpene regions sit on a contig edge.
+- **Hit rows, not compounds.** One MIBiG entry is the best hit for many regions across many genomes. Counts of hit rows for one entry say nothing about how many genomes make it.
+- **Status depends on entry size.** 65% of regions with similarity 75 or higher rest on one-protein MIBiG entries (REPORT.md §5). Use `evidence_class` before counting "known" terpenes.
+- **Yeast and Microsporidia are under-called.** MIBiG holds mostly filamentous-fungus clusters (REPORT.md §8).
+- **Genetic code.** 1,164 genomes use table 12 (CUG = Ser). All 1,164 are class Pichiomycetes, order Serinales (MEASURED, `genomes_v5.tsv.gz`). 1,143 of them have terpene regions (3,012 regions in total). antiSMASH translates them with table 1. A 10-genome pilot found no change in region calls (§8a D1). The other genomes are not checked.
+
+## 2. Questions, grouped
+
+### Q1. Diversity and number
+
+- Q1a. How many distinct terpene cluster architectures exist? Define an architecture by the set of gene families in the region (TPS, prenyltransferase, P450, transporter, transcription factor), not by antiSMASH label.
+- Q1b. How many terpene regions per genome, and how does that vary by phylum, class and lifestyle? Control for genome size and contig count (REPORT.md §3 shows wall time follows contig count; region count may also).
+- Q1c. How many regions are real, complete clusters? A region needs a TPS gene, and it should not sit on a contig edge.
+- Q1d. Which terpene regions have no MIBiG match at all (`none`, 72% of terpene regions)? These may be new architectures or missed calls. This is the most interesting group for the question "what is new".
+
+### Q2. Enzyme evolution
+
+- Q2a. Which TPS families are present? Split by fold and motif: class I (DDXXD and NSE/DTE motifs), class II (DxDD, protonation-initiated), bifunctional class I/II, and chimeric enzymes with a fused prenyltransferase.
+- Q2b. Did chimeric TPS-prenyltransferase enzymes arise once or several times? Phylogeny of the TPS domain and the prenyltransferase domain separately, then compare topologies.
+- Q2c. Is there evidence of horizontal transfer or gene-family expansion? Compare TPS trees with the species tree (duplication/transfer reconciliation).
+- Q2d. Do TPS clades track product classes in MIBiG? Test whether clades group by MIBiG `mibig_class` or by compound.
+
+### Q3. Structure
+
+- Q3a. For each terpene gene, does a solved structure or a close model exist? Check PDB (structure search) and AlphaFold DB (by UniProt accession, once mapped).
+- Q3b. Which genes can be folded here? Use a structure predictor on the subset that has no database model. The subset size and runtime are not measured yet.
+- Q3c. Does a predicted fold have the metal-binding motifs? A model with no motif (for example FlvF in REPORTED literature) is a repurposed enzyme, not a TPS. Structure is needed to tell these apart.
+
+### Q4. A transformer for the "language of terpenes"
+
+Two different models answer two different questions. Keep them apart.
+
+- Model A, protein level: a pretrained protein language model turns each TPS sequence into an embedding. Use this to cluster TPS sequences and to predict product class. Train no new base model at first.
+- Model B, cluster level: a sequence model reads a region as tokens (gene family, strand, order, gap). Use this to ask whether region grammar predicts product class. This is the only option that tests "language" in the cluster sense.
+
+Open question: is Model B needed? A plain gene-family-count baseline may already match it. Measure the baseline first.
+
+### Q5. Link to the metabolomics corpus (quant_v6 and the EBC work)
+
+- Q5a. Which terpene product classes can LC-MS even see? Many terpenes ionize poorly or fragment to common ions. Check the instrument and method in the quant metadata before any matching. (UNVERIFIED: I have not checked the instrument types across the usable groups in quant_v6.)
+- Q5b. Can a terpene-class feature be matched to a genome-side cluster? The EBC gate asks for a cluster matched to a compound in 2 or more species. The gate still failed in the 2026-11 check for the BGC set REPORT.md §7 covers (EBC count: 3 name-matched pairs, 1 known, none in 2 or more species). PROPOSED: terpenes are unlikely to pass it without class-level matching, but this is not tested.
+- Q5c. Does a metabolite class (not one compound) predict a cluster family? Use class-level labels (for example sesquiterpene skeleton) and a phylogeny-controlled test.
+
+Known limits in the corpus: the quant_v5 handoff reports 16.2% of features with MS/MS, 0.64% with a top-1 library hit, and most top-ranked "compounds" as contaminants (EBC-KT quant_v5 handoff, MEASURED by EBC). These are v5 figures. The v6 figures are not yet checked here (D4).
+
+## 3. What the literature says (REPORTED, from search snippets; not checked in full text)
+
+- Fungal chimeric TPS with a C-terminal prenyltransferase and an N-terminal class I domain occur only in Dikarya in a systematic genome search. The phylogeny suggests several origins (PNAS per the search snippet, PMID 34257153; year and journal not checked).
+- Some fungal TPS genes look bacterial and may come from horizontal transfer. A 2019 Scientific Reports paper names the group BTPSL (bacterial terpene synthase-like) (doi 10.1038/s41598-019-45532-1).
+- Isoprenyl diphosphate synthases in *Melampsora* spp. give putative TPS-like genes. The 2020 Scientific Reports paper argues TPS evolved several times from prenyl synthases (doi 10.1038/s41598-020-71219-z).
+- Structures: trichodiene synthase (*Fusarium sporotrichioides*, class I) and aristolochene synthase (*Aspergillus terreus*, PMID 17261032, 2.2 Å, class I fold, tetramer, metal bound in one subunit). Copu9 (*Coniophora puteana*) is the first Basidiomycota class I sesquiterpene synthase structure in the search results. FlvF (*A. flavus*) has the class I fold without the canonical motifs.
+- Machine learning: TpsGPT (arXiv 2512.08772, NeurIPS 2025 workshop) fine-tunes ProtGPT2 on about 79k TPS sequences to generate candidates. Its training size differs between arXiv v1 and v2. A bioRxiv preprint (10.1101/2024.01.29.577750) uses structure plus a protein language model to predict TPS activity and substrate. Both are preprints. Neither was tested on BFD.
+
+What I did not find: a genome-wide survey of fungal class I/class II bifunctional enzymes in one pass; a dataset that links fungal TPS sequences to measured products with structures; any published use of a cluster-level language model on fungal regions. These are gaps to check with a targeted search before a claim of novelty.
+
+**State of the field (REPORTED and PROPOSED, not MEASURED):** fungal TPS structures are few, mostly class I and mostly from ascomycetes. Most fungal product assignments come from heterologous expression of single genes. Cluster-level evidence (a region plus its product) is rare. That rarity is the main limit on any learned model.
+
+## 4. Plan
+
+Each stage has an input, a method, a test, and a gate. Stop at a failed gate and report, do not move on.
+
+### Stage 0. Lock the inputs (no new compute)
+
+- Build a TPS gene table from the v5 regions: one row per terpene gene, with region key, genome, taxonomy, MIBiG status, evidence class, contig-edge flag, and BFD protein ID.
+- Map each region to its gene IDs using `bgc_cluster_gene.parquet`.
+- Genetic code: the 10-genome pilot is done and passed (§8a D1). The other table-12 genomes with terpene regions (1,133 genomes) are not checked. Flag them in the table; re-run only if a larger check fails.
+- Output: `results/tps_gene_table.tsv.zst` (compressed, per project rule).
+- Gate: row count equals the sum of gene IDs per terpene region. Fail on mismatch.
+
+### Stage 1. Architecture census (answers Q1)
+
+- Annotate Pfam on terpene-region proteins only (the cloci pilot already has Pfam output for one Aspergillaceae set; reuse where it covers). BFD `pfam.parquet` already covers 93.8% of the biosynthetic genes in terpene regions (§8a D2); the census uses it.
+- Define architectures by domain set. Count distinct architectures and their frequency by phylum.
+- Test: does the architecture count per genome track contig count after a regression? If yes, Q1b uses a corrected count.
+- Gate: the Pfam coverage is at least 95% of terpene genes. Current coverage is 93.8% of biosynthetic genes (a narrower denominator than "terpene genes"), which is below the gate. Report the gap by gene kind (core 90.8%, additional 95.6%) and check the 6% before Stage 1 (§8c, point 2).
+
+### Stage 2. TPS family and motif classification (answers Q2a)
+
+- Align TPS domains. Score the class I motifs (DDXXD, NSE/DTE) and class II motif (DxDD).
+- Report counts by class and by phylum. Report genes with no motif as a separate group.
+- Test (PROPOSED threshold; the basis for 90% is not yet stated): the motif call agrees with the antiSMASH label for at least 90% of regions where both exist. Report the disagreements by hand.
+
+### Stage 3. Trees and evolution (answers Q2b–Q2d)
+
+- Build a TPS domain tree and a prenyltransferase tree per chimeric architecture.
+- Compare the two trees. Discordance is evidence for fusion events.
+- Reconcile TPS trees with the species tree to count duplications and transfers. The tool choice is open (UNVERIFIED which tools are installed on HPCC).
+- Test (Dikarya claim): chimeric architectures occur only in Dikarya in BFD. Compare with the literature finding. A non-Dikarya chimera is a result to check, not a result to report.
+- Gate: tree support and alignment quality reported per clade. Clades with low support are not interpreted.
+
+### Stage 4. Structure coverage (answers Q3)
+
+- Coverage pass: for each TPS protein, look for a UniProt accession (via the BFD protein sequences) and then an AlphaFold DB model. Count hits. The mapping rate is not measured. Most BFD gene models are BFD's own predictions, so expect a low rate. Measure it on a sample first.
+- Structural search, in this order (see §8c, point 6):
+  1. Sequence search of each TPS protein against PDB SEQRES (MMseqs2 or BLAST). Cheap, and it does not need a structure.
+  2. For proteins with no hit, fold a capped subset with ESMFold (weights at `/srv/projects/db/esm/esmfold2_weights`), or derive 3Di with Foldseek ProstT5 mode (UNVERIFIED that the ProstT5 weights are installed).
+  3. Foldseek search of those structures against the PDB database (`/srv/projects/db/foldseek/pdb`). Foldseek is installed as module `foldseek/10-941cd33` (CPU) and `foldseek/10-941cd33-gpu` (MEASURED).
+  4. Do not use the `afproteome` database for the "close model" question unless it holds fungal TPS. It is the AlphaFold model-organism set and is UNVERIFIED for this use.
+- Folding pass: fold only the proteins that have no AlphaFold model and a high-scoring TPS domain. Use the structure predictor that the lab has tested (ESMFold or AF3; check which is installed; the `ProteinStructureTools` home is planned, not built, per memory).
+- Test: for each folded model, check the motif geometry (the metal-binding residues within a set distance). Report the fraction that pass.
+- Gate: the folding pass covers a stated subset with a stated runtime. Do not extrapolate to all genes without measuring.
+
+### Stage 5. Sequence models (answers Q4)
+
+- Baseline first: a gene-family-count or Pfam-profile classifier of product class. Target: the compound class from MIBiG entries (§8c, point 3), not the antiSMASH product or subtype. Features: Pfam counts only. `functions` (antiSMASH rule labels) is an ablation, reported separately.
+- Cross-validation (see §8c, point 5): group by genus as the main estimate. Report species grouping beside it. Keep one genome per species, or down-weight genomes, so that a few large species do not dominate the score. Also group by MIBiG reference entry for the label-based test, so that test regions point to entries unseen in training.
+- Model A: embeddings from a pretrained protein language model. Compare clustering and classification against the baseline using the same split.
+- Model B (only if Model A is not enough): a small transformer over region tokens. Compare with the same baseline.
+- Test: the model must beat the baseline on a held-out species set by a margin fixed before the run. Set the margin before training. Report the baseline score even when a model wins. The margin is not yet set (PROPOSED: set it in the Stage 5 run record).
+- Gate: if no model beats the baseline, say so and do not present the model as learned grammar.
+
+### Stage 6. Metabolomics link (answers Q5)
+
+- Stage 6a: list the instrument and method for each usable quant_v6 group (D4). Report what fraction could see small terpenes. Count only; no matching yet.
+- Stage 6b: define terpene product classes from MIBiG compound structures (for example by carbon count and skeleton class). Build a feature list from quant_v6 with class labels, using the blocklist of contaminants first.
+- Stage 6c: species-level test. For each class, count species with a terpene cluster family and with a feature of that class. Compare with a phylogeny-matched null (shuffle class labels within clades).
+- Test: enrichment beyond the null, with a fixed threshold. Report negative results in full.
+- Gate: no compound-level claims. Class-level only. Mass alone is never a match (project rule, EBC agreement).
+
+## 5. Testable outcomes (summary)
+
+| ID | Claim to test | Pass means | Stage |
+|---|---|---|---|
+| T1 | Terpene region count per genome is not explained by contig count | Regression residual variance explained by taxonomy | 1 |
+| T2 | Most `none` terpene regions carry a TPS domain | At least 80% have a TPS motif call (PROPOSED threshold; basis not yet stated) | 2 |
+| T3 | Chimeric TPS-prenyltransferase genes occur only in Dikarya | No chimera outside Dikarya in BFD (claim from search snippets) | 3 |
+| T4 | TPS fusion topology is discordant with the species tree | Significant tree discordance | 3 |
+| T5 | Known-status clusters have higher structural match than none | Odds ratio above 1 with a confidence interval. Known status depends on the gene being characterized, so this test is weak (§8c, point 3) | 4 |
+| T6 | Model A beats the family-count baseline on held-out species | Margin set before training | 5 |
+| T7 | Terpene classes show enrichment against a phylogeny-matched null | Enrichment above the null at the fixed threshold | 6 |
+
+Each test needs its data, the denominator, and the null, written before the run.
+
+## 6. Dataset and compute needs
+
+| Need | Have it | Source |
+|---|---|---|
+| v5 regions, genes, MIBiG hits | yes | `EBC_share/antismash_v5_20261127/` |
+| Protein sequences for BFD genes | yes (BFD seqdb; check the path in the BFD layout memory) | BFD |
+| Pfam per terpene gene | yes for biosynthetic genes (93.8%); `analysis/cloci_gene_clusters` pilot is older | BFD `tables/pfam.parquet` |
+| Genetic code per genome | yes | `genomes_v5.tsv.gz` (column `transl_table`, BFD's recorded code) |
+| AlphaFold DB and PDB lookups | PDB Foldseek database present (`/srv/projects/db/foldseek/pdb`); AlphaFold copy `afproteome` present, fit not checked | `/srv/projects/db/foldseek` |
+| Structure predictor and PDB search tool on HPCC | Foldseek modules present; ESMFold weights present at `/srv/projects/db/esm/esmfold2_weights`; ProstT5 weights not checked | HPCC modules and `/srv/projects/db` |
+| Tree tools, reconciliation tool | not checked | to do |
+| Protein language model weights | not checked | to do |
+| quant_v6 corpus and metadata | index on the EBC host; read via the EBC agent (D4) | `EBC-KT/QUANT_V6_PARQUET_SCHEMA.md` |
+| Instrument and method per quant group | not checked | to do |
+
+Compute classes: Stage 1–3 are CPU jobs. Stage 4 folding and Stage 5 embeddings need GPU; the GPU queue limits are not checked here.
+
+## 7. Risks and limits
+
+- Circularity: antiSMASH rules define `terpene`, so a model trained on those labels learns the rules. Use TPS motifs and structure as the check. The Pfam domains may also encode the same rules (for example, Terpene_syn_C_2 may be one of the antiSMASH rule profiles). This is UNVERIFIED: I have not checked the antiSMASH 8.0.4 rule files against the Pfam list.
+- Phylogenetic confounding: strains of one species share clusters. Every test uses grouped splits and phylogeny-matched nulls.
+- Detectability: many terpenes are not seen by LC-MS. A negative metabolomics result may mean "not detectable", not "absent".
+- Preprints: the ML literature here is recent and not peer-reviewed in the sources I found.
+- Scale: 262k terpene regions is far larger than any curated TPS set. Labels for most of them do not exist.
+- Sample size: the code-12 pilot covers 10 genomes (§8a D1). It rules out large per-genome effects only.
+
+## 8. Points for Opus to check
+
+Answered in §8c. The original six questions are §8b.
+
+## 8a. Decisions
+
+**D1. Genetic code 12 (CUG = Ser). Test before any rerun. Status: pilot done and passed (2026-12-02).**
+
+- Fact (MEASURED): 1,164 genomes use table 12 in BFD (`genomes_v5.tsv.gz`, `transl_table` = 12). All 1,164 are class Pichiomycetes, order Serinales. 1,143 of them have terpene regions (exact token): 3,012 terpene regions in total. (The earlier figure of 5,186 used the substring match `LIKE '%terpene%'`. It is retired.)
+- Fact (REPORTED, REPORT.md §4.4): one genome (*D. hansenii*, no MIBiG hits) had 65.9% of CDS translated differently. Its region calls did not change. Adding `;transl_table=12` to the CDS lines of the GFF3 fixed the translations. antiSMASH 8.0.4 translates with table 1 and has no option for table 12.
+- Effect on Pfam: none. The BFD protein sequences already use table 12. BFD Pfam rows are the right input.
+- Pilot (done): 10 genomes (`pilot_genomes.tsv`), not 20 (user decision, 2026-12-01). Run with `scripts/run_cug_pilot.sbatch`, same flags as v5 (no `--cb-general`), plus `transl_table=12` on the CDS lines. Jobs 32621588 to 32621597, all COMPLETED with exit 0.
+- Result (MEASURED, `scripts/compare_cug_pilot_v5.py`, output `cug_pilot/compare/`):
+  - Regions: 77 of 77 match v5 on record, coordinates, product list and contig-edge flag.
+  - Genes: 1,172 of 1,172 match on gene ID and gene kind. Subtype labels (`functions`) match for all of them.
+  - MIBiG hits: 25 of 25 match. The pilot writes the top 3 hits per region, so the v5 side is capped at antiSMASH rank 3 for the comparison (the v5 export keeps up to 5).
+  - Translation check: the 4 biosynthetic proteins of F8541374 in the pilot output are identical to the BFD protein (table 12). This is a small check. It shows the pilot translation is the table-12 protein, not table 1.
+- Gate result: passed. No genome shows a difference in region calls, product lists, subtype labels or MIBiG hits. Per the gate, the other 1,133 table-12 genomes with terpene regions are not rerun.
+- Limit: 10 genomes. With 0 changes in 10, the 95% upper bound on the per-genome change rate is 26%. With 20 genomes it would be 14%. This sample does not rule out a rare change. If that matters, the owner decides whether to run a larger check.
+- Cost (MEASURED, pilot timings `cug_pilot/results/timings.tsv`): wall time 69 to 877 s per genome. Median 176 s, mean 244 s. The 877 s genome (F0004BF1) has 1,920 records and only 4.6 s of antiSMASH module time, so contig count drives its wall time. A full rerun of 1,143 genomes would take about 77 wall-hours, or about 620 CPU-hours at 8 CPUs. This cost is not incurred, because the gate passed. The earlier D1 range (60 to 170 CPU-hours) was too low. The measured mean gives about 620 CPU-hours (§8c, point 2).
+- Reference timings: `analysis/bgc_subset/summary/timings.tsv` covers 36 runs of filamentous Ascomycota with `--cb-general`. It is not the right reference for Pichiomycetes (§8c).
+
+**D2. Pfam and synthetase picking: no antiSMASH rerun.**
+
+- Definition: terpene region = product list contains the exact token `terpene` (§0). Recounted 2026-12-02 (`scripts/terpene_gene_pfam_join.sql`, output `results/terpene_gene_pfam_join.txt`). The earlier substring output is kept as `results/terpene_gene_pfam_join.substring_LIKE_v1.txt`.
+- Fact (MEASURED, exact token): 262,413 terpene regions. The export holds 3,046,110 gene rows in these regions. Of 886,872 biosynthetic genes (kind `biosynthetic` or `biosynthetic-additional`), 831,794 (93.8%) have a BFD Pfam row.
+- Fact (MEASURED, join rate by gene kind): `biosynthetic` (core) 303,989 of 334,805 (90.8%); `biosynthetic-additional` 527,805 of 552,067 (95.6%).
+- Fact (MEASURED, Pfam hits in those genes, exact token): Terpene_syn_C_2 103,989 genes; SQHop_cyclase_C 33,439; SQHop_cyclase_N 32,823; polyprenyl_synt 28,902; Terpene_synth_C 13,100; Prenyltrans 9,727; Trp_DMAT 3,203; Lycopene_cycl 805.
+- Fact (MEASURED, v1, substring definition, not recounted): antiSMASH subtype label counts, T1TS 138,678; PT_FPPS_like 90,334; T2TS 58,115; phytoene_synt 42,057; PT_phytoene_like 39,456; TS_UbiA 23,690; TS_Pyr4 18,363; Lycopene_cycl_fung 10,673; T1TS_KS 6,104. These need a recount on the exact token before use.
+- Caveat: a Pfam hit is a domain hit. It is not a terpene synthase call. Treat Terpene_syn_C_2 and polyprenyl_synt as candidates until motif checks in Stage 2.
+- Decision: use the BFD Pfam table and the existing subtype labels. Rerun antiSMASH only if a later check requires it. The D1 pilot did not.
+
+**D3. Baseline first.** Stage 5's family-count classifier is the first model. It uses only D2 inputs. Model A and Model B wait for its score.
+
+**D4. Metabolomics uses quant_v6, not v5.** Summaries and any EBC request use the v6 index (`EBC-KT/QUANT_V6_PARQUET_SCHEMA.md`). The v6 index is on the EBC host, so the EBC agent runs those queries. Questions go to the EBC agent through the collab channel only after the data steps in §4 are done, and only as counts and small tables (project rule). The quant_v5 figures in §2 are context only.
+
+**D5. Questions for Opus.** Answered in §8c. The questions are in §8b.
+
+## 8b. Brief for Opus review
+
+The six questions below were sent to Opus on 2026-12-02. The answers are in §8c.
+
+1. Is the D1 pilot size (10 genomes) enough to show that CUG does not change terpene calls, given about 1,143 genomes with terpene regions? State the detection limit.
+2. Is a 93.8% Pfam join rate on biosynthetic genes enough to build the family-count baseline, or should the 6% without Pfam be checked for a systematic cause (contig edge, gene model, or phase)?
+3. Is `functions` (antiSMASH subtype) a fair baseline feature, or is it circular with the product label we want to predict? Propose a split that avoids this.
+4. Compare the cost estimates in D1 with the timing data in `analysis/bgc_subset/summary/timings.tsv`. Are the bundle sizes right?
+5. For the family-count baseline, which grouping for cross-validation (genome, species, genus) gives an honest estimate without leaking near-identical strains?
+6. Is Foldseek the right first structure step, and what is the minimum database it needs on HPCC?
+
+## 8c. Opus review of §8b (2026-12-02) and what changed
+
+The review was run as a subagent on the Opus model with the plan and the data files as its brief. It read the files and made no edits. Its claims were checked against the files before any change was made. Two of its claims were wrong and are corrected below (point 2 median; the `v5_genes.tsv` header-only claim, which was true of an earlier file and is not true now).
+
+**1. Two definitions of "terpene region" (fixed).** `v5_terpene_counts.py` used the exact token. The join SQL used `LIKE '%terpene%'`. The two gave 262,413 and 321,601 regions. The plan now uses the exact token everywhere (§0). The join was rerun (D2). The table-12 figure changed from 5,186 to 3,012 regions (1,143 genomes).
+
+**2. D1 cost unit error (fixed).** The old estimate gave wall time as CPU time. The pilot median is 176 s (the review gave 188 s; the file says 176 s). A full rerun would be about 77 wall-hours, or about 620 CPU-hours at 8 CPUs. The rerun is not planned because the gate passed. The pilot size is 10, not 20.
+
+**3. Circularity and the target label (plan changed, not yet run).** The plan now says: the baseline target is the MIBiG compound class, not the antiSMASH label. Features are Pfam counts only. `functions` is an ablation. Splits are grouped by MIBiG entry (§4 Stage 5). Open: whether the Pfam list also encodes antiSMASH rules is UNVERIFIED (§7). Only 74 distinct MIBiG terpene entries are hit (§1), so expect few positives per class. The review also says T5 is weak, because known status depends on the gene being characterized. T5 is marked as weak in §5.
+
+**4. Pilot sample and detection limit (answered).** The pilot passed on all 10 genomes (§8a D1). The detection limit is 26% per genome at 95% confidence (n = 10), or 14% (n = 20). The review says the pilot is not random: all 1,164 table-12 genomes are Pichiomycetes. The review proposes a census of all table-12 genomes instead of a sample. This is an option for the owner, not a plan item yet.
+
+**5. Pfam join rate (answered in part).** The join rate is 93.8% overall, 90.8% for core `biosynthetic` genes, and 95.6% for `biosynthetic-additional`. The systematic-cause check on the 6% (protein-ID mismatch, no Pfam, or a gene model problem) is not done. It is a Stage 1 gate item (§4 Stage 1).
+
+**6. Structure and cross-validation (plan changed).**
+- Cross-validation: group by genus as the main estimate. Report species grouping beside it. Keep one genome per species, or down-weight genomes. Add a MIBiG-entry grouping for the label test (§4 Stage 5).
+- Foldseek: the plan said "not verified on HPCC". That is wrong. The Foldseek modules and the `pdb`, `afproteome` and `cath` databases are present (MEASURED, §4 Stage 4 and §6). ESMFold weights are present. The first step is now a cheaper sequence search against PDB, then ESMFold or ProstT5 for the subset without a hit, then Foldseek against `pdb`. ProstT5 weights are UNVERIFIED.
+- Mapping BFD proteins to UniProt: the review expects a low mapping rate, because most BFD gene models are BFD's own predictions. This is not measured. Measure it on a sample first (§4 Stage 4).
+
+**7. Smaller points (plan changed).**
+- The 631 TPS-specific Pfam hits outside terpene regions are mostly SQHop (squalene-hopene cyclase) domains. The Pfam output lists SQHop_cyclase_C with 342 gene hits and SQHop_cyclase_N with 102. Some of these may be oxidosqualene (sterol) cyclases, which belong to primary metabolism. The plan keeps SQHop candidates separate from TPS candidates. This is a judgment, not checked by sequence.
+- T2 (80%) and Stage 2 (90%) thresholds have no stated basis. Both are marked PROPOSED.
+- T3 rests on a snippet-level claim. It is marked as such in §5.
+
+**Status of the review questions.** Q1 (pilot size): answered, §8a D1. Q2 (Pfam join): answered in part, §8c point 5. Q3 (`functions` circularity): plan changed, not run. Q4 (cost and bundle sizes): corrected, §8a D1. The bundle plan is open: pack jobs by `n_records` from `genomes_v5.tsv.gz`, because wall time follows contig count. Q5 (grouping): plan changed, §4 Stage 5. Q6 (Foldseek): corrected, §4 Stage 4.
+
+**Owner's decisions open after this review:**
+- Whether to run a larger genetic-code check (the census option in point 4) or accept the 10-genome pilot.
+- Whether to build the systematic-cause check on the 6% without Pfam (point 5) before Stage 1.
+- Whether to recount the v1 subtype label counts on the exact token (§8a D2).
+
+## 9. Not done here
+
+- No tree, no folding, no model, no metabolomics match was run.
+- The literature section uses search snippets. Full texts were not read.
+- No cluster was confirmed as making a compound.
+- Counts in §1 are region and hit-row counts from the frozen v5 snapshot. They were not checked against the raw antiSMASH output.
+- The subtype label counts in D2 (v1) are not recounted on the exact token.
+- The 631 candidates (outside terpene regions) are not checked by motif or by genome status.
