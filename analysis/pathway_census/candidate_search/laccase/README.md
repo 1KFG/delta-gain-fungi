@@ -93,3 +93,22 @@ The smallest side holding all 12 references has 104 to 119 leaves (most often 11
 **Not done / not known (UNVERIFIED).** Whether these Chytridiomycetes and Mortierellomycetes proteins are laccases was not checked (no domain, structure or literature check). Whether the three non-Agaricomycete target proteins in the 104-leaf clade and 3 in the 9-leaf part are real placements was not examined. The census tables and the melanin report still carry the 18,711 figure.
 
 **Owner decision (PROPOSED, not applied):** set the Chytridiomycetes and Mortierellomycetes calls to non-target (family present, outside the Agaricomycete target), or keep the stored rule.
+
+### Sequence test of the Chytridiomycetes and Mortierellomycetes target proteins (2026-12-03, MEASURED; sequence evidence only)
+
+Method (`step5/ligand_inputs.py`, `step5/ligand_run.sh`, `step5/ligand_check.py`; run from `analysis/pathway_census`): the domain extracts of 35 target proteins, 500 other-side Chytridiomycetes and Mortierellomycetes proteins, 30 random Agaricomycete target proteins and 6 target proteins of other classes were added to the reference alignment (mafft 7.505 `--add --keeplength`). Core His set = the 13 columns where at least 11 of the 12 non-*Cryptococcus* references have the same His (*T. versicolor* Q12718 residues 84, 86, 129, 131, 173, 236, 415, 418, 420, 422, 472, 474, 478). T1 site = His-Cys-His of the motif H-C-H-x3-H-x4-[LFM] (Q12718 472 to 474; axial residue 483). Disulfide Cys = the four other Cys columns shared by the references. BLASTP of the extracts against a Swiss-Prot BLAST database (`/bigdata/stajichlab/llofgren/swissprot`, release date not known). Table: `tables/chy_mort_laccase_test.tsv`.
+
+| Group | n | All 13 core His | T1 H-C-H | Axial L/F/M | 3 or 4 disulfide Cys |
+|---|---:|---:|---:|---:|---:|
+| 12 laccase references | 12 | 12 | 12 | 12 | 11 |
+| Agaricomycete target (random 30) | 30 | 16 | 24 | 27 | 21 |
+| Chytridiomycetes target | 19 | 7 | 19 | 19 | 0 |
+| Mortierellomycetes target | 16 | 0 | 0 | 6 | 0 |
+| Other-side Chytridiomycetes and Mortierellomycetes | 500 | 460 | 485 | 490 | 0 |
+| Decoys (Fet3, Abr1, gedJ) | 3 | 3 | 3 | 3 | 0 |
+
+- **Chytridiomycetes (19).** All 19 have the T1 site with an axial Leu. All 19 have 12 of the 13 core His. The 13th column (Q12718 173) is His in 7 of 19 (Ser 5, Asn 3, Gly 2). None has the disulfide Cys of the Agaricomycete laccases. The top Swiss-Prot hit of each is a fungal laccase (Laccase-1, -2, -4 or Laccase), 39 to 47% identity, 91 to 98% query coverage.
+- **Mortierellomycetes (16).** None has the T1 site HCH. In 7 the extract has no residue at the T1 columns. In the other 9 the T1 columns carry Tyr, Gln or Asn. Core His are replaced in many columns (for example 415: Gln in 12 of 16; 131: Tyr in 9). The top Swiss-Prot hit of each is a fungal laccase, 34 to 44% identity. Whether the 7 extracts are short because the gene model is truncated or because the HMM alignment ends early was not checked.
+- **Reading.** An intact copper-ligand set is what a laccase-type multicopper oxidase needs. By this test the Chytridiomycetes proteins have it (one column excepted) and the Mortierellomycetes proteins do not. The 500 other-side proteins also have intact sites in 460 of 500 and the Fet3 and Abr1 decoys do too, so the ligand set does not separate a laccase from a ferroxidase or other multicopper oxidase. The disulfide Cys pattern separates the Agaricomycete laccases from every other group here.
+- **Swiss-Prot top hit does not separate the groups.** The top hit is a laccase for 100% of the 35 targets and also for 297 of 500 other-side proteins (164 have Fet3 or another ferroxidase as top hit). Swiss-Prot has few non-Agaricomycete laccases.
+- **Not done (UNVERIFIED).** No enzyme assay, structure or ferroxidase-residue test (for example the acidic residues of Fet3). No signal peptide or transmembrane prediction. The test uses domain extracts, not full proteins. These sequences cannot be shown to be laccases from sequence alone. The Chytridiomycetes proteins are laccase-type multicopper oxidases by ligands and BLAST, with the family assignment (laccase or ferroxidase-type) open. The Mortierellomycetes proteins are not supported as laccases by this test.

@@ -1,0 +1,8 @@
+laccase_agaricomycotina	results/hmms/melanin_laccase/laccase_agaricomycotina.PROVISIONAL.hmm
+wrote results/step2/melanin_laccase
+leave_one_out.PROVISIONAL.tsv
+step_scores.PROVISIONAL.tsv
+targets_at_or_above_min.PROVISIONAL.tsv
+wrote results/step2/melanin_laccase/min_scores.PROVISIONAL.tsv (1 steps)
+step	min_score	basis	n_refs	rule_min_score
+laccase_agaricomycotina	348.6	lowest leave-one-out score	15	348.6
