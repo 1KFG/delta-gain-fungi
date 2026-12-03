@@ -27,11 +27,14 @@ Standard library only. Gzipped inputs are read directly.
 import csv
 import gzip
 import os
+import re
 import sys
 from collections import defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # analysis/terpene_evolution
+# Defaults are the 10-genome pilot. Override with: --manifest FILE --results DIR --out DIR
+MANIFEST = os.path.join(ROOT, "pilot_genomes.tsv")
 PILOT = os.path.join(ROOT, "cug_pilot", "results")
 COMP = os.path.join(ROOT, "cug_pilot", "compare")
 V5 = "/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/EBC_share/antismash_v5_20261127"
@@ -50,10 +53,21 @@ def norm_functions(s):
 
 
 def main():
-    # the manifest has no header; the first column is the genome ID
-    with open(os.path.join(ROOT, "pilot_genomes.tsv")) as fh:
-        genomes = [line.split("\t")[0] for line in fh if line.strip()]
+    global MANIFEST, PILOT, COMP
+    args = sys.argv[1:]
+    for flag, name in (("--manifest", "MANIFEST"), ("--results", "PILOT"), ("--out", "COMP")):
+        if flag in args:
+            i = args.index(flag)
+            globals()[name] = os.path.abspath(args[i + 1])
+            del args[i:i + 2]
+    # the manifest may have a header; genome IDs are the first column of rows matching the ID pattern
+    # genome ID = column 1, or column 2 when the manifest has a 'bundle' header (cug_full/manifest.tsv)
+    with open(MANIFEST) as fh:
+        lines = [l.rstrip("\n").split("\t") for l in fh if l.strip()]
+    col = 1 if lines and lines[0][0] == "bundle" else 0
+    genomes = [r[col] for r in lines if len(r) > col and re.fullmatch(r"F[0-9A-F]{6,8}", r[col])]
 
+    # v5 exports for these genomes are written by scripts/export_v5_subset.sh into COMP
     v5_reg = read_tsv(os.path.join(COMP, "v5_regions.tsv"))
     v5_gene = read_tsv(os.path.join(COMP, "v5_genes.tsv"))
     v5_mibig = read_tsv(os.path.join(V5, "mibig_hits_v5.tsv.gz"))

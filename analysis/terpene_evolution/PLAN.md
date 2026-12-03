@@ -86,6 +86,38 @@ Open question: is Model B needed? A plain gene-family-count baseline may already
 
 Known limits in the corpus: the quant_v5 handoff reports 16.2% of features with MS/MS, 0.64% with a top-1 library hit, and most top-ranked "compounds" as contaminants (EBC-KT quant_v5 handoff, MEASURED by EBC). These are v5 figures. The v6 figures are not yet checked here (D4).
 
+## 2b. Model: comparing terpene evolution across Kingdom Fungi (PROPOSED, 2026-12-02)
+
+**Why a new trait is needed.** Presence of any terpene region is not informative across the kingdom. Measured in v5 (exact token), the share of genomes with at least one terpene region is 87% or more in most classes with 100 or more genomes, and 100% in some (Ustilaginomycetes, Agaricomycetes 98%). Microsporidia have none (0 of 167). So "has a terpene region" does not separate clades. The comparison must use counts and TPS-type genes.
+
+**Unit and trait.**
+- Unit: the genome (24,606 genomes in the v5 export; 7,594 species; 1,699 genera).
+- Trait A: count of TPS-type Pfam genes per genome (Terpene_syn_C_2 and Terpene_synth_C). Count separately the SQHop_cyclase domains (squalene-hopene and oxidosqualene cyclases), which are primary metabolism and are not TPS. Caveat: about 977 v5 genomes have no rows in the BFD gene tables, so Trait A is undercounted for them (§8d item 2). Restrict Trait A to genomes that have BFD Pfam rows, or use Trait B for all genomes.
+- Trait B: count of exact-token terpene regions per genome (antiSMASH view; circular with the rules, use as a second check).
+- Trait C: architecture per region, using the domain set (§4 Stage 1), counted per species after rarefaction.
+- Trait D (for a subset): presence of a TPS gene in a tree tip. Gain and loss events come from this, not from region counts.
+
+**Normalization.** Counts depend on contig count and gene count. Use an offset (log contig count, or log gene count from `gene_info`). Report raw and offset-adjusted values side by side.
+
+**Observation model (PROPOSED).** Counts per genome follow a negative binomial model:
+- log(mean) = class effect + offset + species random effect (grouped by species so near-identical strains do not inflate significance).
+- Phylogeny enters as a second random effect, for the tree subset only.
+- Fit the same model with class labels shuffled within clades (phylogeny-matched null) to get a null distribution for each class contrast.
+
+**Phylogenetic gain and loss (reuse, do not rebuild).** The pathway census already has a tree-aware gain and loss framework in `analysis/pathway_census/bin/` (`gainloss_lib.R`, `gainloss_null_lib.R`, `run_gainloss.R`) and a tree of about 1,600 tips (`results/gainloss/tree.noMicrosporidia.nwk`, MEASURED as present). Apply it with the TPS-gene trait (Trait D). Compare gain and loss rates between clades. Check the tip coverage of this tree against the 24,606 genomes before any claim (UNVERIFIED).
+
+**Sampling bias.** Species sampling is uneven. For example, *S. cerevisiae* has 1,322 genomes and *Candidozyma auris* 1,257 (MEASURED). Use one genome per species, or weight by species, for every cross-clade comparison. Report both.
+
+**Code-12 clades.** Pichiomycetes use CUG = Ser (1,164 genomes). Their TPS counts can be biased by the antiSMASH table-1 setting. The pilot found no region change (§8a D1). Keep Pichiomycetes as a sensitivity check: run the model with and without them.
+
+**Tests (PROPOSED; thresholds set before the run).**
+- K1. TPS-gene count per genome differs by class after the offset and species grouping. Null: phylogeny-matched shuffle.
+- K2. Gain rate of TPS genes differs between Basidiomycota and Ascomycota on the tree subset. Null: the pathway census tree-aware null.
+- K3. Architecture frequencies differ by class after one-genome-per-species rarefaction.
+- Gate: no cross-clade claim without the offset, the species grouping, and the null. Report negative results in full.
+
+**Open for this model.** The tree tip coverage; the 6% of biosynthetic genes with no BFD protein row (§8c point 5); the motif check of the 655 terpene-specific Pfam candidates (§8d); and whether Trait A (Pfam) is circular with antiSMASH rules (§7).
+
 ## 3. What the literature says (REPORTED, from search snippets; not checked in full text)
 
 - Fungal chimeric TPS with a C-terminal prenyltransferase and an N-terminal class I domain occur only in Dikarya in a systematic genome search. The phylogeny suggests several origins (PNAS per the search snippet, PMID 34257153; year and journal not checked).
@@ -228,7 +260,7 @@ Answered in §8c. The original six questions are §8b.
 - Fact (MEASURED, exact token): 262,413 terpene regions. The export holds 3,046,110 gene rows in these regions. Of 886,872 biosynthetic genes (kind `biosynthetic` or `biosynthetic-additional`), 831,794 (93.8%) have a BFD Pfam row.
 - Fact (MEASURED, join rate by gene kind): `biosynthetic` (core) 303,989 of 334,805 (90.8%); `biosynthetic-additional` 527,805 of 552,067 (95.6%).
 - Fact (MEASURED, Pfam hits in those genes, exact token): Terpene_syn_C_2 103,989 genes; SQHop_cyclase_C 33,439; SQHop_cyclase_N 32,823; polyprenyl_synt 28,902; Terpene_synth_C 13,100; Prenyltrans 9,727; Trp_DMAT 3,203; Lycopene_cycl 805.
-- Fact (MEASURED, v1, substring definition, not recounted): antiSMASH subtype label counts, T1TS 138,678; PT_FPPS_like 90,334; T2TS 58,115; phytoene_synt 42,057; PT_phytoene_like 39,456; TS_UbiA 23,690; TS_Pyr4 18,363; Lycopene_cycl_fung 10,673; T1TS_KS 6,104. These need a recount on the exact token before use.
+- Fact (MEASURED, exact token, `results/subtype_counts_exact.txt`): antiSMASH subtype labels on the 886,872 biosynthetic genes: T1TS 138,678; T2TS 58,115; phytoene_synt 42,057; PT_phytoene_like 39,456; PT_FPPS_like 29,267; TS_UbiA 23,690; TS_Pyr4 18,363; Lycopene_cycl_fung 10,673; T1TS_KS 6,104; Lycopene_cycl 4. The v1 (substring) count for PT_FPPS_like was 90,334. Of the genes in substring-only regions, 60,530 carry PT_FPPS_like (MEASURED). So the change comes from precursor-only regions, which the exact token excludes. The other labels are unchanged.
 - Caveat: a Pfam hit is a domain hit. It is not a terpene synthase call. Treat Terpene_syn_C_2 and polyprenyl_synt as candidates until motif checks in Stage 2.
 - Decision: use the BFD Pfam table and the existing subtype labels. Rerun antiSMASH only if a later check requires it. The D1 pilot did not.
 
@@ -279,6 +311,15 @@ The review was run as a subagent on the Opus model with the plan and the data fi
 - Whether to run a larger genetic-code check (the census option in point 4) or accept the 10-genome pilot.
 - Whether to build the systematic-cause check on the 6% without Pfam (point 5) before Stage 1.
 - Whether to recount the v1 subtype label counts on the exact token (§8a D2).
+
+## 8d. Open questions: status (2026-12-02, goal run)
+
+1. **Larger code-12 run (done, 2026-12-03).** All 75 bundles completed; 1,123 of 1,123 genomes finished with no failures. Compared with v5 (`cug_full/compare/gate_summary.txt`, `compare_by_genome.tsv`): 5,177 regions, all matched on record, coordinates, product list and contig-edge flag (0 differences); 66,789 genes, all matched on gene ID, gene kind and subtype labels (0 differences); 38 MIBiG hits (top 3 per region), all matched (0 differences). Gate passed for the full set: no genome changes its region calls with code 12, so no rerun is needed. Limits: antiSMASH's translation of the pilot's CDS was checked on 4 proteins only; the comparison is on region and gene calls, not on protein sequences. Run history below kept for the record.
+   - Earlier status (2026-12-02): 1,123 table-12 genomes with exact-token terpene regions, in 75 bundles of up to 15 genomes (`cug_full/manifest.tsv`, `cug_full/bundles.tsv`). Submitted as SLURM array 32676263 (tasks 0 to 74, 20 at a time). Status: PENDING with AssocGrpCpuLimit (account CPU cap). Not run: 10 table-12 genomes with terpene regions have no seqdb folder, so they cannot be run (`F002D76B`, `F109B87E`, `F1244869`, `F5BA64D1`, `F6C38A93`, `F8987ACC`, `F98C771D`, `FB43573D`, `FCD5E568`, `FDC55C1F`). Estimate (fit on the 10 pilot runs, MEASURED): wall time about 76 s per genome plus 0.41 s per contig. Sum over the run: about 59 wall-hours, about 470 CPU-hours at 8 CPUs. Largest bundle about 47 min, within the 2 h limit. Compare when done: `scripts/export_v5_subset.sh cug_full/manifest.tsv cug_full/compare`, then `scripts/compare_cug_pilot_v5.py --manifest cug_full/manifest.tsv --results cug_full/results --out cug_full/compare`. Failures go to `cug_full/failed.tsv`.
+2. **The 6% without Pfam (answered in part, MEASURED, `results/pfam_gap_check.txt`).** Of 886,872 biosynthetic genes in exact-token terpene regions: 831,794 (93.8%) have a Pfam row; 28,537 (3.2%) have no BFD gene-protein row at all; 26,541 (3.0%) have a protein row but no Pfam hit. Cause of the no-protein group (MEASURED, `scripts/noprotein_genes_check.sql`): whole genomes are missing from the BFD gene tables. Of the 28,537 genes, only 26 appear in `gene_info.parquet`. The 28,511 others belong to 977 genomes that have no rows in `gene_info` at all (example: F1070589, 1,536 v5 region genes, 0 BFD gene_info rows). `gene_info` covers 23,379 genomes; v5 has 24,345 genomes with a result. So the BFD gene tables are one build behind v5, and about 977 genomes are not in them. This is an owner decision on the BFD side (rebuild the gene tables, or accept the gap). Consequence for the model: any Pfam-based count (Trait A, §2b) undercounts these genomes. Motif-screen candidates show the same gap: 26 candidate genes have no matching proteome header (§8d item 3).
+3. **Outside-region TPS candidates (answered in part, MEASURED, exact token).** 655 terpene-specific Pfam genes sit outside terpene regions, in 428 genomes (the earlier 631 in 412 used the substring definition). 27 of them are in genomes with zero v5 regions. Motif screen (`scripts/tps_candidate_motif_check.py`, `results/tps_candidate_motifs.tsv`, PROPOSED regex, not an alignment): Terpene_syn-type genes: 58 class I, 33 class II, 182 no motif, 17 no protein. SQHop-type genes: 35 class I, 9 class II, 312 no motif, 9 no protein. The SQHop-type group is most likely sterol or primary-metabolism cyclases (§8c point 7), so it is not a TPS list. Domain-window check (`scripts/tps_domain_window_motif.py`, MEASURED): the 182 Terpene_syn-type no-motif genes were rescreened inside each Terpene_syn domain plus 30 residues on each side. All 182 still have no motif. The window lies inside the protein, so this check cannot add hits. It shows the regex screen agrees with the whole-protein result. It does not show these genes are not TPS: the regex is strict and a divergent motif would be missed. Next: a profile-HMM or alignment check of the 91 class I or II hits and the 182 no-motif genes, against TPS seed alignments (not yet available here).
+4. **Subtype label recount on the exact token (done).** `scripts/subtype_counts_exact.sql`, `results/subtype_counts_exact.txt`. Only PT_FPPS_like changes (90,334 in v1 to 29,267); the cause is precursor-only regions (60,530 genes; MEASURED). §8a D2 now shows the exact-token counts.
+5. **Kingdom-wide comparison model (PROPOSED, §2b).** Written. Its main finding: presence of a terpene region is saturated (87% or more of genomes in most classes), so the comparison uses TPS-gene counts, architectures and gain or loss on the existing pathway-census tree. Open: tree tip coverage against the 24,606 genomes.
 
 ## 9. Not done here
 
