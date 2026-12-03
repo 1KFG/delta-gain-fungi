@@ -60,3 +60,55 @@ Commands, from `analysis/pathway_census`: `sbatch candidate_search/laccase/step2
 - Bootstrap: 100 NNI replicates on the stored alignment (job 32643086, 20 tasks of 5, raxml-ng 2.0.4, LG+G4, seeds 4001-4020, about 600 s per replicate; see `*.time` in `results/step5/pigment_term_b/laccase_agaricomycotina/bootstrap_nni/`), scored with `curation_scripts/pigment_term_b/term_b.py` (rule `largest_free` reproduces the stored 109-leaf target). A target region exists in 100 of 100 trees (term b passes). The exact 109-leaf set appears in 74 of 100; median Jaccard 1.0, minimum 0.893. Table: `tables/term_b.json`. With (a) 33.7% and (c) 100% (no overlap with other steps), all three terms of the stability rule pass; the step can carry the label `target` for the family-level step. It is still not a melanin call.
 - Root: the 3 plant ascorbate oxidases form a 4-leaf clade; the other 3 "outgroups" are ascomycete MCOs inside the ingroup (MRCA of all 6 = 174 leaves). Rooted on the plant clade, the 10 Agaricomycete references form a 94-leaf clade, the 3 Cryptococcus references a separate 5-leaf clade, and the MRCA of all 13 has 316 of 323 leaves. So the split of the references does not depend on the root. `step5/root_check.py`, `tables/ref.rooted_AAO.nwk`. The stored tree was not rebuilt.
 - Heatmap by order: `fig_laccase_heatmap.py`, `figures/laccase_heatmap_by_order.*`, `tables/heatmap_by_order.tsv`.
+
+## Chytridiomycetes and Mortierellomycetes target calls, run 2 root and bootstrap check (2026-12-03, MEASURED)
+
+Question: the class table (`tables/step5_placement_by_class.tsv`) has 19 target proteins in Chytridiomycetes (12 genomes) and 16 in Mortierellomycetes (10 genomes). Are these calls supported? Scripts: `step5/tree_regions.py`, `step5/root_check_run2.py`, `step5/bootstrap_regions.py` (run from `analysis/pathway_census`).
+
+**Where the 35 proteins sit.** The target is the 123-leaf side of the root. It holds three parts (leaf counts from the stored rooted tree):
+- A 104-leaf clade with the 12 references and 92 Agaricomycete cluster representatives.
+- A 7-leaf Mortierellomycetes subclade.
+- A 3-leaf Chytridiomycetes subclade.
+- The other 9 leaves (8 Agaricomycetes, 1 Geminibasidiomycetes) form a separate part.
+
+Best-placement edge of each of the 18,711 target proteins (`tables/target_by_tree_region.tsv`): 17,765 in the 104-leaf clade, 911 in the 9-leaf part, 19 in the Chytridiomycetes subclade, 16 in the Mortierellomycetes subclade. All 19 Chytridiomycetes and all 16 Mortierellomycetes target proteins are in their own subclade. None is in the 104-leaf clade.
+
+**Root.** The 104-leaf clade is a split of the unrooted tree, so it does not depend on the root. With the root on plant ascorbate oxidases, the three ascomycete outgroups, all six outgroups, plant AAO plus Q8LPL3, Fet3, the three *Cryptococcus* references, or the midpoint, the smallest clade with the 12 references is the same 104 leaves. The Mortierellomycetes and Chytridiomycetes leaves are inside it in 0 of 7 roots. They are on the target side only because the stored root puts the 123-leaf side opposite the 195-leaf side. The six outgroups are not monophyletic in the stored tree (outgroup MRCA = 195 leaves), as in run 1.
+
+**Bootstrap (100 NNI trees, term b).**
+
+| Split | In N of 100 trees |
+|---|---:|
+| Exact 104-leaf clade | 5 |
+| Exact 123-leaf side | 76 |
+| Mortierellomycetes 7 leaves as a clade | 95 |
+| Chytridiomycetes 3 leaves as a clade | 61 |
+| Mortierellomycetes leaves all on the side of the 12 references (smallest side holding them) | 9 |
+| Chytridiomycetes leaves all on that side | 71 |
+
+The smallest side holding all 12 references has 104 to 119 leaves (most often 116, 31 of 100 trees) because representatives move between neighbours. A labelled outgroup, decoy or *Cryptococcus* leaf is on that side in 2 of 100 trees.
+
+**Result.** The Mortierellomycetes call (16 proteins) is supported in 9 of 100 bootstrap trees. The Chytridiomycetes call (19 proteins) is supported in 71 of 100, below the 80% of the owner rule. Neither class has a reference or a hit set in the 104-leaf clade. By the stability rule (b) as applied to this region, neither call holds. If both are set to non-target, the target is 18,676 proteins (18,711 minus 35), a drop of 0.19%. The HMM scores of the 35 are 351 to 578 (cutoff 348.6; Agaricomycete median 687), so most are in the lower part of the range, but the score alone does not separate them from other-side hits (other-side Chytridiomycetes 349 to 455).
+
+**Not done / not known (UNVERIFIED).** Whether these Chytridiomycetes and Mortierellomycetes proteins are laccases was not checked (no domain, structure or literature check). Whether the three non-Agaricomycete target proteins in the 104-leaf clade and 3 in the 9-leaf part are real placements was not examined. The census tables and the melanin report still carry the 18,711 figure.
+
+**Owner decision (PROPOSED, not applied):** set the Chytridiomycetes and Mortierellomycetes calls to non-target (family present, outside the Agaricomycete target), or keep the stored rule.
+
+### Sequence test of the Chytridiomycetes and Mortierellomycetes target proteins (2026-12-03, MEASURED; sequence evidence only)
+
+Method (`step5/ligand_inputs.py`, `step5/ligand_run.sh`, `step5/ligand_check.py`; run from `analysis/pathway_census`): the domain extracts of 35 target proteins, 500 other-side Chytridiomycetes and Mortierellomycetes proteins, 30 random Agaricomycete target proteins and 6 target proteins of other classes were added to the reference alignment (mafft 7.505 `--add --keeplength`). Core His set = the 13 columns where at least 11 of the 12 non-*Cryptococcus* references have the same His (*T. versicolor* Q12718 residues 84, 86, 129, 131, 173, 236, 415, 418, 420, 422, 472, 474, 478). T1 site = His-Cys-His of the motif H-C-H-x3-H-x4-[LFM] (Q12718 472 to 474; axial residue 483). Disulfide Cys = the four other Cys columns shared by the references. BLASTP of the extracts against a Swiss-Prot BLAST database (`/bigdata/stajichlab/llofgren/swissprot`, release date not known). Table: `tables/chy_mort_laccase_test.tsv`.
+
+| Group | n | All 13 core His | T1 H-C-H | Axial L/F/M | 3 or 4 disulfide Cys |
+|---|---:|---:|---:|---:|---:|
+| 12 laccase references | 12 | 12 | 12 | 12 | 11 |
+| Agaricomycete target (random 30) | 30 | 16 | 24 | 27 | 21 |
+| Chytridiomycetes target | 19 | 7 | 19 | 19 | 0 |
+| Mortierellomycetes target | 16 | 0 | 0 | 6 | 0 |
+| Other-side Chytridiomycetes and Mortierellomycetes | 500 | 460 | 485 | 490 | 0 |
+| Decoys (Fet3, Abr1, gedJ) | 3 | 3 | 3 | 3 | 0 |
+
+- **Chytridiomycetes (19).** All 19 have the T1 site with an axial Leu. All 19 have 12 of the 13 core His. The 13th column (Q12718 173) is His in 7 of 19 (Ser 5, Asn 3, Gly 2). None has the disulfide Cys of the Agaricomycete laccases. The top Swiss-Prot hit of each is a fungal laccase (Laccase-1, -2, -4 or Laccase), 39 to 47% identity, 91 to 98% query coverage.
+- **Mortierellomycetes (16).** None has the T1 site HCH. In 7 the extract has no residue at the T1 columns. In the other 9 the T1 columns carry Tyr, Gln or Asn. Core His are replaced in many columns (for example 415: Gln in 12 of 16; 131: Tyr in 9). The top Swiss-Prot hit of each is a fungal laccase, 34 to 44% identity. Whether the 7 extracts are short because the gene model is truncated or because the HMM alignment ends early was not checked.
+- **Reading.** An intact copper-ligand set is what a laccase-type multicopper oxidase needs. By this test the Chytridiomycetes proteins have it (one column excepted) and the Mortierellomycetes proteins do not. The 500 other-side proteins also have intact sites in 460 of 500 and the Fet3 and Abr1 decoys do too, so the ligand set does not separate a laccase from a ferroxidase or other multicopper oxidase. The disulfide Cys pattern separates the Agaricomycete laccases from every other group here.
+- **Swiss-Prot top hit does not separate the groups.** The top hit is a laccase for 100% of the 35 targets and also for 297 of 500 other-side proteins (164 have Fet3 or another ferroxidase as top hit). Swiss-Prot has few non-Agaricomycete laccases.
+- **Not done (UNVERIFIED).** No enzyme assay, structure or ferroxidase-residue test (for example the acidic residues of Fet3). No signal peptide or transmembrane prediction. The test uses domain extracts, not full proteins. These sequences cannot be shown to be laccases from sequence alone. The Chytridiomycetes proteins are laccase-type multicopper oxidases by ligands and BLAST, with the family assignment (laccase or ferroxidase-type) open. The Mortierellomycetes proteins are not supported as laccases by this test.
