@@ -25,22 +25,22 @@
  "bootstrap_trees": 100,
  "steps": {
   "laccase_agaricomycotina": {
-   "leaves": 323,
-   "refs": 10,
+   "leaves": 318,
+   "refs": 12,
    "decoys": 4,
    "outgroups": 6,
    "named_members": 13,
-   "stored_target": 109,
+   "stored_target": 123,
    "rule": "largest_free",
-   "best_target": 109,
-   "target_share_of_leaves": 0.3375,
-   "trees_with_target": 100,
-   "trees_exact_target": 74,
-   "term_b_fraction": 0.74,
+   "best_target": 123,
+   "target_share_of_leaves": 0.3868,
+   "trees_with_target": 98,
+   "trees_exact_target": 57,
+   "term_b_fraction": 0.57,
    "median_jaccard_trees_with_target": 1.0,
    "median_jaccard_missing_as_0": 1.0,
-   "jaccard_min": 0.8934,
-   "n_jaccard_ge_0.9": 99
+   "jaccard_min": 0.5528,
+   "n_jaccard_ge_0.9": 96
   }
  }
 }

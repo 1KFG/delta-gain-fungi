@@ -78,6 +78,16 @@ steps:
         gene_name: "LAC"
         pmid: "1955850"
         verified: true
+      - accession: A0A2S0X9K6
+        species: "Peniophora lycii"
+        gene_name: ""
+        pmid: "27400399"
+        verified: true
+      - accession: A0A873P8Q8
+        species: "Amylostereum areolatum"
+        gene_name: ""
+        pmid: "33266512"
+        verified: false
     decoys:
       - accession: P38993
         species: "Saccharomyces cerevisiae (strain ATCC 204508 / S288c)"

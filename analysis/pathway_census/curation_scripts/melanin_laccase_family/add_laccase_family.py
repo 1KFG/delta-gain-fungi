@@ -40,6 +40,14 @@ REFS = [
     ("O59896", "LCC3-1", "9572949", "Polyporales (Pycnoporus cinnabarinus); names lcc3-1, no assay in the abstract, family inference"),
     ("Q01679", "LAC", "1955850", "Polyporales (Phlebia radiata); sequence only, family inference"),
 ]
+# RELAXED references (owner ruling 2026-12-02, option 1): UniProt has no reviewed laccase of Boletales and only a 10-residue fragment for
+# Russulales. For Russulales only, unreviewed (TrEMBL) full-length entries with EC 1.10.3.2 and evidence at transcript level (existence 2)
+# are allowed. They are flagged `relaxed` in provenance.tsv. Boletales has no entry with that evidence and is not covered.
+# (accession, gene name, PMID, note, PMID cross-referenced by the UniProt entry?)
+RELAXED = [
+    ("A0A2S0X9K6", "", "27400399", "Russulales (Peniophora lycii) Laccase A; TrEMBL, transcript-level; PMID 27400399 (laccase gene families, NGS identification, no assay)", True),
+    ("A0A873P8Q8", "", "33266512", "Russulales (Amylostereum areolatum) Laccase 1; TrEMBL, transcript-level; the UniProt entry cites this paper by title only, so the PMID tie is by title (UNVERIFIED by cross-reference); 14 genes cloned, no assay of this one", False),
+]
 # decoys: other multicopper oxidases (same Pfam domains PF00394, PF07731, PF07732) that are not laccases of Agaricomycotina
 DECOYS = [
     ("P38993", "FET3 of Saccharomyces cerevisiae, a ferroxidase"),
@@ -68,7 +76,6 @@ def fetch(acc):
     fasta = get(f"https://rest.uniprot.org/uniprotkb/{acc}.fasta")
     seq = "".join(fasta.splitlines()[1:])
     assert j["primaryAccession"] == acc, acc
-    assert j["entryType"].startswith("UniProtKB reviewed"), (acc, j["entryType"])
     assert j["sequence"]["length"] == len(seq) == len(j["sequence"]["value"]), acc
     org = j["organism"]["scientificName"]
     assert f"OS={org}" in fasta.splitlines()[0], (acc, org)
@@ -77,11 +84,13 @@ def fetch(acc):
     cited = {x["id"] for r in j.get("references", []) for x in r.get("citation", {}).get("citationCrossReferences", []) if x["database"] == "PubMed"}
     a = j["entryAudit"]
     src = f"UniProtKB/Swiss-Prot (entry v{a['entryVersion']}, sequence v{a['sequenceVersion']})"
-    ecs = [e["value"] for e in j["proteinDescription"].get("recommendedName", {}).get("ecNumbers", [])]
-    pn = j["proteinDescription"]["recommendedName"]["fullName"]["value"]
+    pdn = j["proteinDescription"]
+    nm = pdn.get("recommendedName") or (pdn.get("submissionNames") or [{}])[0]
+    ecs = [e["value"] for e in nm.get("ecNumbers", [])]
+    pn = nm["fullName"]["value"]
     hdr, body = fasta.split("\n", 1)
     rec = f">{acc} {hdr[1:]}\n{body}" if body.endswith("\n") else f">{acc} {hdr[1:]}\n{body}\n"
-    return dict(j=j, org=org, gene=gene, cited=cited, src=src, ecs=ecs, pn=pn, rec=rec, n=len(seq))
+    return dict(reviewed=j["entryType"].startswith("UniProtKB reviewed"), existence=j["proteinExistence"], j=j, org=org, gene=gene, cited=cited, src=src, ecs=ecs, pn=pn, rec=rec, n=len(seq))
 
 
 def main():
@@ -89,6 +98,7 @@ def main():
     ref_fa, ref_rows, dec_fa, dec_rows = [], [], [], []
     for acc, gene_expect, pmid, note in REFS:
         d = fetch(acc)
+        assert d["reviewed"], (acc, "not reviewed")
         assert "1.10.3.2" in d["ecs"], (acc, d["ecs"])
         assert pmid in d["cited"], (acc, pmid, sorted(d["cited"]))
         assert d["gene"] == gene_expect, (acc, d["gene"], gene_expect)
@@ -97,6 +107,18 @@ def main():
         ref_rows.append(dict(step_id=STEP, accession=acc, species=d["org"], gene_name=d["gene"] or "", region="", pmid=pmid,
                              source_database=d["src"] + "; PubMed (cited by the entry)", retrieved_on=today, verified="true"))
         print("ref", acc, d["org"], d["gene"] or "-", d["n"], note, sep="\t")
+        time.sleep(0.3)
+    for acc, gene_expect, pmid, note, xref in RELAXED:
+        d = fetch(acc)
+        assert not d["reviewed"] and d["existence"].startswith("2"), (acc, d["reviewed"], d["existence"])
+        assert "1.10.3.2" in d["ecs"], (acc, d["ecs"])
+        assert d["gene"] == gene_expect and d["n"] >= 450, (acc, d["gene"], d["n"])
+        assert (pmid in d["cited"]) == xref, (acc, pmid, sorted(d["cited"]))
+        ref_fa.append(d["rec"])
+        ref_rows.append(dict(step_id=STEP, accession=acc, species=d["org"], gene_name=d["gene"] or "", region="", pmid=pmid,
+                             source_database=d["src"] + f"; RELAXED (unreviewed, {d['existence']}); " + ("PMID cited by the entry" if xref else "PMID by title only"),
+                             retrieved_on=today, verified="true" if xref else "false"))
+        print("relaxed", acc, d["org"], d["n"], d["existence"], note, sep="\t")
         time.sleep(0.3)
     for acc, note in DECOYS:
         d = fetch(acc)
@@ -137,7 +159,7 @@ def add_to_yaml(ref_rows, dec_rows):
     new = []
     for r in ref_rows:
         new += [f"      - accession: {r['accession']}", f"        species: {json.dumps(r['species'])}",
-                f"        gene_name: {json.dumps(r['gene_name'])}", f"        pmid: \"{r['pmid']}\"", "        verified: true"]
+                f"        gene_name: {json.dumps(r['gene_name'])}", f"        pmid: \"{r['pmid']}\"", f"        verified: {r['verified']}"]
     new += ["    decoys:"]
     for r in dec_rows:
         new += [f"      - accession: {r['accession']}", f"        species: {json.dumps(r['species'])}",

@@ -21,7 +21,7 @@ man = zs(R / "manifests/chunk_manifest.size4000.tsv.zst")[["locustag"]].drop_dup
 cand = pd.concat([zs(p)[["protein_id"]] for p in sorted((R / "search/melanin_laccase_full").glob("candidates.chunk*.PROVISIONAL.tsv.zst"))])
 tgt = set(pd.read_csv(R / "step5/melanin_laccase/laccase_agaricomycotina/assigned.PROVISIONAL.tsv", sep="\t", comment="#").query("label=='assigned'").protein_id)
 cand["target"] = cand.protein_id.isin(tgt); cand["locustag"] = cand.protein_id.str.split("_").str[0]
-assert cand.target.sum() == len(tgt) == 18725, (cand.target.sum(), len(tgt))
+assert cand.target.sum() == len(tgt), (cand.target.sum(), len(tgt))
 per = cand.groupby("locustag").agg(n_target=("target", "sum"), n_other=("target", lambda s: (~s).sum()))
 sp = duckdb.connect().execute(f"SELECT LOCUSTAG locustag, PHYLUM phylum, CLASS cls, \"ORDER\" ord FROM read_parquet('{a.species}')").df()
 g = man.merge(sp, on="locustag", how="left").merge(per, left_on="locustag", right_index=True, how="left").fillna({"n_target": 0, "n_other": 0})
