@@ -35,7 +35,8 @@ OUT = os.path.join(ROOT, "results", "tps_hmm_column_check.tsv")
 SUM = os.path.join(ROOT, "results", "tps_hmm_column_check_summary.txt")
 # Pfam 38.2 names used by the candidate list (tps_candidate_motifs.tsv, column pfams):
 # Terpene_syn_C_2 (PF19086, 280 candidate hits) and Terpene_synth_C (PF03936, 63 hits).
-FAMILIES = ["Terpene_syn_C_2", "Terpene_synth_C"]
+# SQHop_cyclase_C (PF13243) has DxDD at node 67 (DVDD); the TPS profiles have no DxDD node.
+FAMILIES = ["Terpene_syn_C_2", "Terpene_synth_C", "SQHop_cyclase_C"]
 
 
 def fetch_family_hmm(name, workdir):
