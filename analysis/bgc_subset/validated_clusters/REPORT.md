@@ -2,7 +2,7 @@
 
 **Is each of 16 reference clusters (the 15 of the request and the fumitremorgin cluster for tryprostatin B) present in the 67 genomes of the stemphone panel, judged by protein homology and gene order and not by the antiSMASH MIBiG comparison?**
 
-2026-12-01. Working analysis; nothing is bench-tested. **Homology of a cluster's proteins shows that a cluster is present, not that it makes the compound.** The anchors and class thresholds were fixed by a mechanical rule before any result was seen and were not tuned. The tryprostatin B row uses queries that were not part of the request (see section 2).
+2026-12-01, extended 2026-12-02 (sections 8 and 9). Working analysis; nothing is bench-tested. **Homology of a cluster's proteins shows that a cluster is present, not that it makes the compound.** The anchors and class thresholds were fixed by a mechanical rule before any result was seen and were not tuned. The tryprostatin B row uses queries that were not part of the request (see section 2). Sections 1 to 7 are the search in the 67 panel genomes; **section 8 scans all of BFD for the anchors, and section 9 tests the three clusters that had no seed in the 67 genomes across BFD.**
 
 ## 1. Why this was done
 The EBC collaboration (the metabolomics side) tests whether a genome-side cluster family matches a metabolite family across strains. Caesar et al. 2023 validated 25 metabolite-to-cluster pairs (their Table S4, 15 distinct MIBiG clusters). Using the [gene-cluster families](https://dgf.fungalgenomes.org/reports/antismash_gcf/index.html), EBC found that **10 of the 25 pairs had no seed region in the 58 panel strains with a genome**, because no region had a MIBiG hit of similarity 50 or more to the pair's cluster (REPORTED by EBC in `ebc-claude-064`). A family needs a seed, so those pairs could not be tested. This search looks for seeds by protein homology instead.
@@ -76,11 +76,54 @@ The five controls are the pairs that already work through MIBiG hits. "MIBiG see
 - Anchors and minima are mine and untuned; a different rule would change the class counts (the griseofulvin case shows it).
 - MIBiG protein lists may be incomplete, so a cluster can look fragmented because a gene is missing from the entry.
 - The strain mapping is the one of EBC's panel table; its `CBS 113.46` row maps to a *Daldinia* genome, so I did not interpret that strain.
-- Not done: genomes outside the 67; the test of the 25 pairs against metabolite data (EBC's); a replacement for the MIBiG 4.0 entry that lacks tryprostatin B beyond the fumitremorgin queries.
+- Not done in sections 1 to 7: genomes outside the 67 (done for the anchors and for three clusters in sections 8 and 9); the test of the 25 pairs against metabolite data (EBC's); a replacement for the MIBiG 4.0 entry that lacks tryprostatin B beyond the fumitremorgin queries.
 
-## 8. Files
+## 8. Beyond the 67 genomes: where the anchors occur in BFD
+The ten pairs without a seed lacked one in the 67 genomes. The anchors were searched in **24,394 of the 24,395 BFD proteome files** (one file missing: `Coleodictyospora_muriformis_UPVMICC_25-AK302`) with the same DIAMOND settings (`--sensitive`, e-value 1e-4, query coverage 50% or more), in 25 chunks of about 1,000 genomes, 4 to 6 minutes per chunk (SLURM array 32643877, merge job 32643878). Only the best hit per genome and anchor was kept: 224,619 hits in 16,529 genomes. Most hits are weak, because the anchors are common PKS and NRPS families; **an identity of 80% or more is the informative range.** This is presence of one anchor protein, not a cluster call.
+
+| Cluster (compounds) | Anchor | Genomes with a hit | At 60% or more | At 80% or more | Species at 80% or more |
+|---|---|---|---|---|---|
+| BGC0000070 griseofulvin and alternariol | ADI24953.1 (GsfA) | 15,043 | 781 | 41 | 24 |
+| BGC0000818 notoamide | AGC83576.1 | 14,287 | 35 | 28 | 24 |
+| BGC0001677 mycophenolic acid | API82664.1 | 14,477 | 86 | 54 | 6 |
+| BGC0000293 acetylaszonalenin | EAW16180.1 | 14,207 | 29 | 13 | 7 |
+| BGC0000356 tryprostatin B (fumitremorgin anchor ftmA) | ftmA | 14,315 | 449 | 433 | 14 |
+
+The table of all 16 anchors, with the 30, 40, 50, 70 and 90% columns, is in `results/bfdwide_summary_by_identity.tsv`; the top species per anchor in `results/bfdwide_top_species_per_anchor.tsv` and all species in `results/bfdwide_species_by_anchor.tsv.gz`.
+
+- **Griseofulvin (GsfA) at 80% or more:** *Penicillium canescens* 7 of 7 genomes, *Aspergillus alliaceus* 4 of 4, *P. griseofulvum* 4 of 4 (maximum 82.1%), *P. coprophilum* 3 of 3, *P. capsulatum* 2 of 4, *P. vulpinum* 2 of 2, *P. egyptiacum* and *Xylaria flabelliformis*. No genome reaches 90%.
+- **Notoamide at 80% or more:** *A. protuberus* 3 of 3 (maximum 94.7%), *A. versicolor* 2 of 6 (94.8%), *A. amoenus* (97.9%) and *A. puulaauensis*.
+- **Mycophenolic acid at 80% or more:** ***P. roqueforti* in 49 of its 50 genomes (maximum 99.5%)**, then *P. carneum*, *P. psychrosexuale*, *P. samsonianum* and *P. egyptiacum*, one genome each.
+- **The 67 panel genomes lacked the right species**, which is why the pairs had no seed. Genome counts follow BFD's sampling (*P. roqueforti* 50 genomes, *A. fumigatus* about 417), so species counts are the fairer summary. That *P. griseofulvum* and *P. roqueforti* lead their anchors' lists agrees with what is known about these producers; the literature was not checked.
+
+## 9. The chain test across BFD
+The chain test of section 2 (all proteins of the cluster, at most 4 genes between neighbours) was run for **griseofulvin, notoamide and mycophenolic acid in every BFD genome whose anchor is at 60% or more**: 781, 35 and 86 genomes (901 distinct). SLURM 32652003, 27 minutes. Anchors and class minima are those of section 2 (11 of 21, 9 of 18 and 4 of 7 proteins) and were not changed. Per-genome results are in `results/chain_by_genome.tsv.gz` (anchor identity and coverage, proteins found, longest chain, whether the chain contains the anchor, class, and the antiSMASH region holding the anchor), per-species counts in `results/chain_by_species.tsv`.
+
+| Cluster | Genomes tested | `cluster` | `fragmented` | `none_or_isolated` | Species with a `cluster` genome |
+|---|---|---|---|---|---|
+| griseofulvin | 781 | 1 | 110 | 670 | 1 |
+| notoamide | 35 | 31 | 4 | 0 | 27 |
+| mycophenolic acid | 86 | 78 | 8 | 0 | 18 |
+
+![Figure 9. Longest chain of the griseofulvin genomes with the anchor at 80% or more, and the class of the chain test per cluster.](figures/out/fig9_griseofulvin_chain_and_classes.png)
+
+*Evidence that the cluster-class minimum for griseofulvin (11 of 21 proteins) sits just above where the data cluster: of 41 genomes with the anchor at 80% or more, 16 have a longest chain of exactly 10 and one has 16. **It does not show that 10 is the correct minimum**; the chain length also depends on the rule of at most 4 genes between neighbours. The right panel shows classes under the untuned minima, so the griseofulvin bar is mostly `none_or_isolated` because 781 genomes (anchor 60% or more) include many partial matches.* [PDF](figures/out/fig9_griseofulvin_chain_and_classes.pdf) · [data](figures/out/fig9_griseofulvin_chain_and_classes.csv)
+
+- **Griseofulvin: the chain-of-10 pattern.** Of the 41 genomes at 80% or more, 18 have all 21 proteins found; 17 contain the anchor in a chain of 10 or more, in 6 species: *P. canescens*, *P. capsulatum*, *P. coprophilum*, *P. egyptiacum* (the only `cluster`, chain 16), *P. griseofulvum* and *P. sclerotigenum*. All 7 *P. canescens* genomes (IBT strains) have the anchor at 82 to 86%, 21 of 21 proteins and a chain of 10 containing the anchor. A rule of "chain of 10 or more with the anchor" is not applied here; it is shown to mark the natural break, and the raw table lets a reader apply their own rule.
+- **Notoamide:** 26 of the 28 genomes at 80% or more are `cluster`; **mycophenolic acid:** 51 of the 54 are `cluster`. The cluster is therefore present in BFD in 27 and 18 species, although absent from the 67 panel genomes.
+- **Strains.** The strongest griseofulvin producers in the metabolomics data (*P. raistrickii* ATCC 10490, *P. lanosocoeruleum* ATCC 48919, *P. canescens* ATCC 10419) have no BFD genome of that strain: BFD holds none of *P. raistrickii* or *P. lanosocoeruleum* under any label searched (species, strain, assembly id, the ATCC numbers, the JGI ids Penra1, Penca1, Penla1), and only other strains of *P. canescens*. A carrier species is a proxy for a measured strain, and the cluster can differ between strains.
+
+## 10. Limits of sections 8 and 9, and what was not done
+- **One anchor is not a cluster** (section 8); the chain test is the cluster-level evidence, with the thresholds of section 2.
+- **Tested genomes depend on the 60% anchor filter:** a genome with a rearranged or divergent cluster whose anchor is below 60% was not tested.
+- **The reference proteins come from single genomes**, not from the producers' own strains.
+- **Not done:** the chain test for the other 13 clusters across BFD; genomes outside BFD (the three MycoCosm proteomes for the strongest griseofulvin strains would need the BFD owner's approval); a comparison with the metabolite data (EBC's).
+
+## 11. Files
 | Path | What |
 |---|---|
 | `results/validated_clusters_by_genome.tsv.gz` | 1,072 rows = 16 clusters x 67 genomes: anchor identity and coverage, proteins found, longest chain, class, anchor region and its BiG-SCAPE family |
 | `results/cluster_summary_by_cluster.tsv`, `results/controls_vs_mibig_seeds.tsv`, `results/top_candidates_per_cluster.tsv` | per-cluster summary, the control comparison, and the top 3 genomes per cluster (ranked by class, proteins found, then identity; rank by `anchor_pident` for rearranged clusters) |
-| `anchors.tsv`, `cluster_search.py`, `run.sh`, `run_ftm.sh`, `compile.py`, `make_figs_validated.py` | anchors, the search, the runs, the tables and the figure (paths in the scripts are HPCC paths) |
+| `anchors.tsv`, `cluster_search.py`, `run.sh`, `run_ftm.sh`, `compile.py`, `make_figs_validated.py` | anchors, the search, the runs, the tables and figure 7 (paths in the scripts are HPCC paths) |
+| `bfdwide/` (`scan_chunk.sbatch`, `reduce.py`, `reduce.sbatch`, `make_chunks.py`, `anchors.faa`) and `results/bfdwide_*` | the BFD-wide anchor scan of section 8 and its summary tables (the full 224,619-row hit table is on HPCC, not in the repository) |
+| `chain/` (`run.sh`, `compile_chain.py`), `results/chain_by_genome.tsv.gz`, `results/chain_by_species.tsv`, `make_figs_chain.py` | the chain test across BFD of section 9 and figure 9 |
