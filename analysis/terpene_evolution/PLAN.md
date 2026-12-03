@@ -84,7 +84,7 @@ Open question: is Model B needed? A plain gene-family-count baseline may already
 - Q5b. Can a terpene-class feature be matched to a genome-side cluster? The EBC gate asks for a cluster matched to a compound in 2 or more species. The gate still failed in the 2026-11 check for the BGC set REPORT.md §7 covers (EBC count: 3 name-matched pairs, 1 known, none in 2 or more species). PROPOSED: terpenes are unlikely to pass it without class-level matching, but this is not tested.
 - Q5c. Does a metabolite class (not one compound) predict a cluster family? Use class-level labels (for example sesquiterpene skeleton) and a phylogeny-controlled test.
 
-Known limits in the corpus: the quant_v5 handoff reports 16.2% of features with MS/MS, 0.64% with a top-1 library hit, and most top-ranked "compounds" as contaminants (EBC-KT quant_v5 handoff, MEASURED by EBC). These are v5 figures. The v6 figures are not yet checked here (D4).
+Corpus facts for this plan use quant_v6 only (D4). From `/bigdata/stajichlab/shared/projects/BFD/EBC-KT/QUANT_V6_PARQUET_SCHEMA.md` (REPORTED by the EBC build notes, 2026-11-25): 13,183 groups with features (919 million features); 8,826 groups with accepted formulas; 8,250 groups with library hits. v6 feature IDs are not v5 feature IDs. The index is on the EBC host (`/home/user/quant_v6_index/`), so its MS/MS fraction and top-1 library-hit rate are not measured here. Ask the EBC agent for them before any claim about detectability. The quant_v5 figures (16.2% MS/MS, 0.64% library hits) are not used in this plan.
 
 ## 2b. Model: comparing terpene evolution across Kingdom Fungi (PROPOSED, 2026-12-02)
 
