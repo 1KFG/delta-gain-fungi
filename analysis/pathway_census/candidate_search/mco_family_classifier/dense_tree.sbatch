@@ -25,7 +25,7 @@ from Bio import SeqIO
 a = list(SeqIO.parse("$O/dense.gappy.faa", "fasta")); n = len(a[0].seq)
 keep = [r for r in a if sum(c != "-" for c in r.seq) / n >= 0.5]
 SeqIO.write(keep, "$O/dense.trim.faa", "fasta")
-open("$O/dropped_low_coverage.txt", "w").write("".join(r.id + "\t" + str(round(sum(c != "-" for c in r.seq) / n, 3)) + "\n" for r in a if r not in keep))
+open("$O/dropped_low_coverage.txt", "w").write("".join(r.id + "\t" + str(round(sum(c != "-" for c in r.seq) / n, 3)) + "\n" for r in a if r.id not in {k.id for k in keep}))
 print("sequences", len(a), "kept", len(keep), "trimmed columns", n)
 PY
 fi
