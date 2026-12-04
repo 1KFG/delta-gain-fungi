@@ -1,0 +1,10 @@
+family	ascomycete_laccase	ascomycete_other_mco	ascorbate_oxidase_plant	bacterial_mco	basidiomycete_laccase	ceruloplasmin_type	cryptococcus_laccase	fungal_fet3_ferroxidase	plant_laccase
+ascomycete_laccase	18	3	0	0	0	0	0	0	0
+ascomycete_other_mco	3	11	0	0	0	0	0	3	0
+ascorbate_oxidase_plant	0	0	11	0	0	0	0	0	0
+bacterial_mco	0	0	0	13	0	0	0	0	0
+basidiomycete_laccase	0	0	0	0	23	0	0	0	0
+ceruloplasmin_type	0	0	0	0	0	9	0	0	0
+cryptococcus_laccase	0	0	0	0	0	0	3	0	0
+fungal_fet3_ferroxidase	0	0	0	0	0	0	0	10	0
+plant_laccase	0	0	0	0	0	0	0	0	45
