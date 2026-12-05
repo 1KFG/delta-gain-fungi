@@ -50,6 +50,8 @@ website:
         text: "Melanin genes"
       - href: pathway_mycosporine/index.qmd
         text: "Mycosporine genes"
+      - href: pathway_synthesis/index.qmd
+        text: "Pathway synthesis"
       - href: clock_light/index.qmd
         text: "Clock and light genes"
 
