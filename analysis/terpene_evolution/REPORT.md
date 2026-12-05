@@ -170,7 +170,60 @@ Reading the table:
 **Limits.** A tree shows sequence similarity. It does not show what a gene makes. The reviewed seeds
 carry EC numbers, not product data. For three leads the nearest reviewed seed is more than 2
 substitutions per site away, so the placement among distant sequences is weak. The Boltz-2
-structure predictions for the five leads exist, but they are not analysed here.
+structure predictions for the five leads are analysed in §2.6.
+
+## 2.6 Structure of the five leads: Boltz-2 and Foldseek (MEASURED)
+
+**Models.** Boltz-2 (`boltz/2.2.1`, GPU) with MSAs from the ColabFold MMseqs2 server. Five
+diffusion samples per lead, one chain per model (job 32712576). Top-sample confidence:
+F9AA3594 0.938, F1A56572 0.875, FE07DE89 0.828, F030C0CF 0.808, F761510C 0.777. Single-chain
+models have no interface score, so iPTM is not used. The AlphaFold 3 run planned for these leads
+has not been done.
+
+**Motif geometry.** For each sample, the Cα–Cα distances and the closest carboxylate-oxygen
+distances between the motif residues (profile nodes 10, 11 and 14). Script
+`scripts/boltz_motif_geometry.py`; per-sample output `results/boltz_motif_geometry.tsv`; ranges
+`results/boltz_motif_geometry_summary.tsv`. Residue names were checked against the sequence for
+every sample: ASP at nodes 10 and 11, and ASP or GLU at node 14.
+
+| Lead | Cα D10–X14 (Å) | Cα D11–X14 (Å) | Carboxylate O–O D10–X14 (Å) | pLDDT at motif residues |
+|---|---|---|---|---|
+| F9AA3594 (DDPFD) | 5.89–6.15 | 5.20–5.30 | 4.53–4.97 | 85.4–87.4 |
+| FE07DE89 (DDDAD) | 6.03–6.15 | 4.97–5.02 | 3.07–3.32 | 84.2–85.8 |
+| F1A56572 (DDDAD) | 6.05–6.16 | 4.87–5.05 | 3.13–3.33 | 71.5–82.5 |
+| F030C0CF (DDTID) | 5.77–6.10 | 4.92–5.07 | 2.70–4.58 | 78.1–79.5 |
+| F761510C (DDAVE) | 7.58–8.14 | 5.95–7.42 | 6.07–7.48 | 71.5–73.3 |
+
+Range over five samples. Cα D10–D11 is 3.79–3.81 Å in every model. These are adjacent residues, so
+this value does not test the geometry. The samples agree closely with each other. The samples come
+from one MSA, so this agreement is not independent evidence. No published DDxxD carboxylate
+distance was used as a reference in this analysis. The distances are not yet compared with a
+known active site (§7).
+
+**Foldseek.** Each top model was searched against the PDB (`/srv/projects/db/foldseek/pdb`) and
+the AlphaFold proteome (`afproteome`), with Foldseek 10-941cd33 and E ≤ 1e-3 (job 32748517).
+Hits are ranked by query TM-score (qTM), which measures the whole lead. Identity is the
+sequence identity of the aligned region. A qTM of 0.5 or more is the usual threshold for the same
+fold (a convention, not checked here).
+
+| Lead | Best PDB hit (qTM, identity, E) | Best AFDB hit (qTM, identity, annotation) | Hits with qTM ≥ 0.5 (PDB / AFDB) |
+|---|---|---|---|
+| F9AA3594 | 8h6u, class I sesquiterpene synthase BCBOT2 (complex): 0.96, 44.5%, 1.5e-21 | AF-A0A175WA85: 0.98, 81.5%, "Terpene synthase" | 170 / 75 |
+| F1A56572 | 7w5g, trichobrasilenol synthase TaTC6 (apo): 0.85, 22.1%, 3.0e-15 | AF-C1H4R6: 0.95, 98.9%, "Terpene synthase" | 180 / 56 |
+| FE07DE89 | 7w5g, TaTC6 (apo): 0.79, 23.0%, 1.8e-15 | AF-C1H4R6: 0.86, 99.4%, "Terpene synthase" | 167 / 34 |
+| F030C0CF | 7w5g, TaTC6 (apo): 0.74, 17.9%, 3.3e-8 | AF-A0A175VT43: 0.78, 27.7%, "Terpene synthase" | 121 / 10 |
+| F761510C | 7ofl, sesquiterpene synthase Copu9: 0.58, 14.4%, 2.4e-5 | AF-A0A175VXL7: 0.67, 22.1%, "Iridoid synthase" | 39 / 6 |
+
+Reading the hits:
+
+- F9AA3594 (*Grosmannia*) has the strongest structural match. Its qTM to an experimental class I
+  sesquiterpene synthase is 0.96, and its closest AFDB entry is 81.5% identical.
+- The two *Paracoccidioides* leads each match one AFDB entry (AF-C1H4R6) at 99% identity. That
+  entry is annotated only as "Terpene synthase". Its product and organism were not checked.
+- F030C0CF has a fold-level match (qTM 0.74) to a trichobrasilenol synthase, at low identity.
+- F761510C has no clear structural neighbour. Its best qTM, 0.58 in the PDB and 0.67 in the AFDB,
+  is near the 0.5 threshold, and its motif has the lowest pLDDT of the five.
+- The Foldseek annotations come from the database headers. They are not product assays.
 
 # 3. TPS-domain leads
 
@@ -185,8 +238,8 @@ Five genes pass the seed-derived rule and have a TPS-type Pfam domain. Motif and
 | F030C0CF_010588 | *Pyricularia oryzae* | 366 | 75–285 | 0.88 | DDTID | yes |
 | F761510C_008657 | *Dothideomycetes* sp. NU332 | 376 | 87–266 | 0.82 | DDAVE | **no** |
 
-In the four leads with a domain start in the table, the motif sits 6 to 9 residues after the
-domain start (measured on the earlier candidate set; not recomputed for F761510C).
+In all five leads, the motif starts 7 to 9 residues after the domain start (MEASURED 2026-12-05, from
+`results/tps_motif_position.tsv`). The F030C0CF value was corrected from 6 to 7 on 2026-12-05 (§4).
 
 Three leads (FE07DE89, F1A56572, F761510C) are in genomes that BFD holds but the v5 snapshot does not.
 FE07DE89 and F1A56572 are new in the post-remerge candidate set. F761510C was in both sets, and it is a regex
@@ -215,6 +268,13 @@ set and the rule are named.
   45, because three class I regex hits carry DxDD on the SQHop profile and are counted under class II.
   The seed-rule run (§2.3) reports 48 failing class I candidates. That count includes the same
   three peptidase hits, which fail the DDxx[DE] rule at node 10.
+- **F030C0CF motif position (corrected 2026-12-05).** The motif was reported at residues 81 to 85.
+  The correct positions are 82 to 86 (DDTID, with D at 82, 83 and 86). The cause is a stop symbol
+  (`*`) at residue 58 of the proteome sequence. HMMER drops it from the alignment, so every later
+  residue index was one too low. The profile check now writes `*` as `X`. Only this lead and one
+  other candidate (FE4FB096_011397, no motif at the profile nodes) contain `*`. The motif letters,
+  the seed rule and the candidate calls did not change. Only the residue index moved. The earlier
+  outputs are kept in `results/pre_star_fix_2026-12-05/`.
 - **Four vs five leads.** The first message (033) listed four leads. F761510C_008657 was added after
   the seed-derived rule was applied, and FAED2092_002849 was dropped. Message 037 corrects the list.
 
@@ -243,8 +303,12 @@ Pfam families without the motif rules above.
 # 7. Not done here
 
 - No seed alignment with product-verified sequences. The seeds are EC-annotated.
-- No structure analysis. Boltz-2 predictions exist for the five leads, but the active-site geometry
-  and the Foldseek search are not done. No product assignment for any gene.
+- No comparison of the leads' motif geometry with a known TPS active site. The experimental
+  structures from the Foldseek hits (for example 8h6u and 7w5g) have their own DDxxD residues. Mapping
+  them onto the leads through the Foldseek alignment was not done, because alignment positions were
+  not exported. This is the next step.
+- No AlphaFold 3 model. Boltz-2 is the only structure predictor run here.
+- No product assignment for any gene. Foldseek annotations are database headers, not assays.
 - The phylogeny (§2.5) is a sequence tree on EC-annotated seeds. It does not test whether the five
   leads are orthologs of product-verified TPS.
 - No metabolite link between a lead and a measured compound.
@@ -274,7 +338,10 @@ What would settle the open questions:
 | Lead placement (nearest tips, support) | `results/phylo/lead_placement.tsv` |
 | Phylogeny input and removed seeds | `refs/phylo/tps_focused_input.fasta`, `refs/phylo/tps_focused_labels.tsv`, `refs/phylo/removed_nonterpene_seeds.tsv` (not in git) |
 | Scripts | `scripts/pfam_vs_antismash_terpene.sql`, `scripts/tps_candidate_motif_check.py`, `scripts/tps_hmm_column_check.py`, `scripts/tps_motif_position.py`, `scripts/tps_seed_motif_rule.py`, `scripts/tps_focused_phylogeny.py`, `scripts/tps_lead_placement.py` |
-| Batch scripts | `refs/phylo/run_tps_focused_phylogeny.sbatch` (MAFFT and IQ-TREE) |
+| Batch scripts | `refs/phylo/run_tps_focused_phylogeny.sbatch` (MAFFT and IQ-TREE); `refs/foldseek/run_foldseek.sbatch` |
+| Boltz-2 models (five leads, five samples each) | `refs/boltz/out/boltz_results_<lead>/predictions/<lead>/` (not in git) |
+| Motif geometry (per sample; summary) | `results/boltz_motif_geometry.tsv`, `results/boltz_motif_geometry_summary.tsv`; `scripts/boltz_motif_geometry.py` |
+| Foldseek hits | `results/foldseek/hits_pdb.tsv`, `results/foldseek/hits_afproteome.tsv` |
 | Seed sequences | `refs/seed/` (UniProt reviewed, EC 4.2.3 and 5.4.99), not in git. Terpene-only class I file: `refs/seed/fungal_tps_reviewed_ec4232.terpene_only.fasta` (191) |
 | Plan | `PLAN.md`, §8d item 3 |
 | EBC messages | `collab/to-ebc/` 033, 035, 036, 037 (EBC-KT repo) |

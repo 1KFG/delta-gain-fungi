@@ -133,7 +133,9 @@ def main():
         with open(fa, "w") as fh:
             for gid in gene_genome:
                 if gid in seqs:
-                    fh.write(f">{gid}\n{seqs[gid]}\n")
+                    # '*' (stop symbol in the proteome) is dropped by hmmalign, which shifts every
+                    # later residue index. Write it as X so residue positions match the sequence.
+                    fh.write(f">{gid}\n{seqs[gid].replace('*', 'X')}\n")
         summary = []
         rows = []
         for fam in FAMILIES:
