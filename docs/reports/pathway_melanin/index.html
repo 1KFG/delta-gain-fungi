@@ -158,6 +158,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Mycosporine genes</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../pathway_synthesis/index.html"> 
+<span class="menu-text">Pathway synthesis</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../clock_light/index.html"> 
 <span class="menu-text">Clock and light genes</span></a>
   </li>  
@@ -271,6 +275,25 @@ What this is, and where it stops being reliable
 <li>The per-species comparison (section 6) uses placed-step calls only. <code>t4hn_reductase</code>, <code>ayg1</code> and <code>tyrosinase</code> are no longer placed steps, so the rules and counts of section 6 changed (section 6.2). The L-DOPA side has no tyrosinase left: 250 genomes are positive (<code>laccase_diphenol</code> 215 genomes and 35 more with both Asp-melanin steps). A different reasonable rule moves the counts by thousands of species. The comparison reports counts only.</li>
 <li>Gain and loss (section 7) cover 7 placed DHN steps. <code>t4hn_reductase</code> and <code>ayg1</code> are family present and are not modelled, so the co-loss results that involved <code>t4hn_reductase</code> (5 of 144 tests at q below 0.05 before) no longer exist. Matched-null result of the 7-step run: 0 of 84 tests with q below 0.05 (smallest q 0.866). <code>mco_abr1</code> is counted without the 254 proteins that also hit the Fet3 HMM (owner ruling 2026-11-29). Model choice (ARD against ER) changes gain counts strongly.</li>
 <li>Labels: <strong>MEASURED</strong> is read from a file named in the text. <strong>PROPOSED</strong> is a choice or a rule. <strong>UNVERIFIED</strong> is not checked.</li>
+</ul>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Update 2026-12-05: what the other pathway analyses change here
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>The L-DOPA laccase step sees only <em>Cryptococcus</em>.</strong> <code>laccase_diphenol</code> has three <em>Cryptococcus</em> references, and it calls 0 Agaricomycete proteins. A broader laccase-family search (Run 2, 15 references) places 18,711 target proteins in 1,679 genomes, 18,670 of them Agaricomycete. None of these is a melanin call. The L-DOPA counts in this report describe <em>Cryptococcus</em> only (section 6.3).</li>
+<li><strong>The earlier L-DOPA headline is withdrawn.</strong> It counted the <code>tyrosinase</code> family as a placed step. The earlier headline was 133 DHN-only and 2,933 L-DOPA-only species. Current placed-step rule: DHN only 1,858, L-DOPA only 20 (section 1, item 3).</li>
+<li><strong><code>laccase_abr2</code> has three placements.</strong> This report uses the melanin placement (3,411 genomes in the placement table; 98 present tips in gain and loss). The metals report places the same 9,631 candidates on the <code>mco2_joint</code> tree (1,125 genomes). The family search uses a different candidate set. These numbers are not interchangeable.</li>
+<li><strong>The <code>t4hn_reductase</code> co-loss result is a BUSCO-filter result.</strong> It was checked on 2026-11-29 (<code>docs/superpowers/notes/2026-11-29-t4hn-busco-check.md</code>). The co-loss with <code>thn_synthase</code>, <code>ayg1</code> and <code>mco_abr1</code> holds at a BUSCO threshold of 90 (q 0.014). <code>t4hn_reductase</code> is now family present and is not modelled here.</li>
+<li><strong>Cross-pathway synthesis.</strong> See the synthesis page, “Pigment, antioxidant and metal pathways in 23,376 fungal genomes” (<code>analysis/pathway_census/reports/synthesis/REPORT.md</code>; site page <code>reports/pathway_synthesis/</code>) for the hypotheses that held and those that did not.</li>
 </ul>
 </div>
 </div>
