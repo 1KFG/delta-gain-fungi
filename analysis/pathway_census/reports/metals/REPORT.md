@@ -173,7 +173,7 @@ Tests: 15 pairs by 4 event types = 60. BH q is over the 60 tests (the number of 
 - **A-domain identity.** UNVERIFIED that the A domain cut from a candidate is the same module as the first A domain used for the 14 NRPS references (`2026-11-27-ros-metal-placement-nrps-adomain.md`).
 - **`pca1_cd_atpase` target.** It holds 106 of 305 leaves and one reference (P38360). A call means "on the Pca1 side of the tree". It is not a Cd-ATPase call (`2026-11-27-ros-metal-placement-p1b-atpase.md`).
 - **Completeness of genomes at tip losses.** A comparison of BUSCO completeness at tip-loss edges against tips that keep the step would show a data effect. Not done.
-- **N = 2,000 limits p**, but no test here is near the floor (smallest p 0.040). A larger N would not change the result.
+- **N = 2,000 limits p**, but no test here is near the floor (smallest p 0.046). A larger N would not change the result.
 - **No second tree** (no ASTRAL comparison) and no BUSCO-filtered run for these steps.
 - **Aliased genomes.** 6 genomes have protein ids with a prefix that differs from the genome table (`prefix_aliases.ros_metal.tsv`). The calls map them by that file. I did not check whether the placements for these 6 used the new or the old protein files (UNVERIFIED).
 
