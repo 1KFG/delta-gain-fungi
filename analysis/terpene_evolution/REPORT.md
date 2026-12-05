@@ -25,6 +25,9 @@ Nothing here has been tested at the bench. No product is assigned to any gene.
   terpene regions" means no antiSMASH run was made, not that no region exists.
 - **The seeds are EC-annotated, not product-verified.** No TPS alignment with verified products
   was available on this machine.
+- **The tree shows sequence similarity, not product.** Three of the five leads sit 2.4 to 3.8
+  substitutions per site from their nearest reviewed seed (§2.5). Their placement is weak evidence
+  for a family, and it says nothing about what the enzyme makes.
 :::
 
 # Summary
@@ -38,6 +41,8 @@ Nothing here has been tested at the bench. No product is assigned to any gene.
 | TPS-domain leads after dropping one SQHop-type gene | 5 | MEASURED |
 | Seeds passing the seed-derived rule | 58 of 124 well-covered seeds | MEASURED |
 | Seeds passing the fixed DDxxD rule | 41 of 124 | MEASURED |
+| Reviewed EC 4.2.3 seeds after removing 69 non-terpene entries (AROM, chorismate synthase and similar) | 191 (from 260) | MEASURED |
+| Focused tree: nearest reviewed seed to each lead (patristic distance, substitutions per site) | 0.31 (F9AA3594), 2.39 (FE07DE89), 2.40 (F1A56572), 2.72 (F030C0CF), 3.84 (F761510C) | MEASURED, §2.5 |
 
 The five leads are in the table in §3.
 
@@ -84,8 +89,11 @@ Terpene_syn_C_2, DDTYD at node 50 of Terpene_synth_C, DVDD at node 67 of SQHop_c
 
 ## 2.3 Seed-derived rule (MEASURED)
 
-`scripts/tps_seed_motif_rule.py` derives the motif from 260 reviewed fungal EC 4.2.3 sequences
-from UniProt, aligned to the Terpene_syn_C_2 profile. Of these, 124 have coverage of at least 0.5.
+`scripts/tps_seed_motif_rule.py` derives the motif from reviewed fungal EC 4.2.3 sequences from
+UniProt, aligned to the Terpene_syn_C_2 profile. The download had 260 sequences. On 2026-12-05,
+69 non-terpene entries were removed (§2.5), which leaves 191. Of the 191, 124 have coverage of at
+least 0.5. All 69 removed entries had coverage below 0.5, so the 124 are the same set as before
+the removal and the counts below did not change.
 
 | Rule | Seeds passing (of 124) |
 |---|---|
@@ -118,6 +126,51 @@ Seed check for class II: 82 reviewed EC 5.4.99 cyclases were aligned to SQHop_cy
 with coverage of at least 0.5, 5 carry DxDD at node 67. These five are squalene-hopene type
 (for example SHC1_SCHJY and EFUA_HORCR). The remainder are lanosterol or oxidosqualene synthases
 with a different motif.
+
+## 2.5 Focused phylogeny (MEASURED)
+
+**Question.** Where do the five leads sit among reviewed fungal TPS and cyclase sequences, and do
+they group with the class I candidates or with class II?
+
+**Input (335 sequences).** 70 regex class I or class II candidates (§2.1), 191 reviewed class I
+seeds, and 74 reviewed class II seeds (EC 5.4.99). The seeds were UniProt entries with an EC
+number. Their EC number does not show product. The 69 class I and 8 class II seeds with
+non-terpene names were removed before the run. These were pentafunctional AROM proteins, chorismate
+synthases, threonine synthases, CBF5 and RIB2. They share EC 4.2.3 with terpene cyclases, but they
+are not terpene enzymes. The list is `refs/phylo/removed_nonterpene_seeds.tsv`.
+
+**Method.** MAFFT 7.490 (`--auto`). IQ-TREE 2.2.2.6 with model Q.pfam+R6, chosen by BIC in an
+earlier run, and fixed here. 1,000 ultrafast bootstrap replicates. The first run used ModelFinder
+and used 11.7 hours on model selection alone. It then ran out of time before the bootstraps. The
+fixed model avoids that step. Job 32745928 completed in 1 h 4 min. The tree is
+`results/phylo/tps_focused.treefile`, with support values in `tps_focused.contree`.
+
+**Result.** Each row gives the nearest tip and the nearest reviewed seed. Distance is patristic
+(substitutions per site). Support is the bootstrap value on the branch joining the two tips.
+
+| Lead | Nearest tip (distance, support) | Nearest reviewed seed (distance, support) |
+|---|---|---|
+| F9AA3594_007059 (*Grosmannia penicillata*) | S0ECT9, reviewed class I, "Terpene cyclase 4" (0.31, 100%) | same tip |
+| FE07DE89_001247 (*P. lutzii* Pb01) | F1A56572_007291, candidate (0.014, 100%) | P9WER0, "Terpene cyclase braA" (2.39, 100%) |
+| F1A56572_007291 (*P. brasiliensis* Pb18) | FE07DE89_001247, candidate (0.014, 100%) | P9WER0, "Terpene cyclase braA" (2.40, 100%) |
+| F030C0CF_010588 (*Pyricularia oryzae*) | Q2U0K2, reviewed class I, "Sesquiterpene cyclase hepA" (2.72, 100%) | same tip |
+| F761510C_008657 (*Dothideomycetes* sp. NU332) | F4EFA2BF_007546, candidate, class II (0.25, 100%) | A0A0A2JP58, "(+)-bicyclogermacrene synthase TS4" (3.84, 48%) |
+
+Reading the table:
+
+- *Grosmannia* F9AA3594 groups with a reviewed class I seed at full support. This is the
+  closest reviewed link of the five.
+- The two *Paracoccidioides* leads are each other's nearest tips (0.014). Their nearest reviewed
+  seed is 2.4 substitutions per site away. The branch to that seed has 100% support, but the
+  distance is large.
+- *P. oryzae* F030C0CF is 2.7 from its nearest reviewed seed, also at full support.
+- F761510C has a class I regex motif (DDAVE). Its nearest tip is a class II candidate. Its link to
+  the class I seeds is 3.8 away, at 48% support. The class I call needs checking before it is used.
+
+**Limits.** A tree shows sequence similarity. It does not show what a gene makes. The reviewed seeds
+carry EC numbers, not product data. For three leads the nearest reviewed seed is more than 2
+substitutions per site away, so the placement among distant sequences is weak. The Boltz-2
+structure predictions for the five leads exist, but they are not analysed here.
 
 # 3. TPS-domain leads
 
@@ -190,8 +243,10 @@ Pfam families without the motif rules above.
 # 7. Not done here
 
 - No seed alignment with product-verified sequences. The seeds are EC-annotated.
-- No structure, no folding, and no product assignment for any gene.
-- No phylogeny of the leads, and no test of whether the five leads are orthologs of known TPS.
+- No structure analysis. Boltz-2 predictions exist for the five leads, but the active-site geometry
+  and the Foldseek search are not done. No product assignment for any gene.
+- The phylogeny (§2.5) is a sequence tree on EC-annotated seeds. It does not test whether the five
+  leads are orthologs of product-verified TPS.
 - No metabolite link between a lead and a measured compound.
 - No check of the 48 failing class I candidates against a more sensitive rule.
 - Species of the three leads without a v5 result have not been checked against the EBC species
@@ -215,8 +270,12 @@ What would settle the open questions:
 | Profile check | `results/tps_hmm_column_check.tsv` |
 | Motif positions | `results/tps_motif_position.tsv` |
 | Seed-derived rule | `results/tps_seed_rule_check.tsv` |
-| Scripts | `scripts/pfam_vs_antismash_terpene.sql`, `scripts/tps_candidate_motif_check.py`, `scripts/tps_hmm_column_check.py`, `scripts/tps_motif_position.py`, `scripts/tps_seed_motif_rule.py` |
-| Seed sequences | `refs/seed/` (UniProt reviewed, EC 4.2.3 and 5.4.99), not in git |
+| Focused tree (ML, bootstrap) | `results/phylo/tps_focused.treefile`, `results/phylo/tps_focused.contree`, `results/phylo/tps_focused.iqtree` |
+| Lead placement (nearest tips, support) | `results/phylo/lead_placement.tsv` |
+| Phylogeny input and removed seeds | `refs/phylo/tps_focused_input.fasta`, `refs/phylo/tps_focused_labels.tsv`, `refs/phylo/removed_nonterpene_seeds.tsv` (not in git) |
+| Scripts | `scripts/pfam_vs_antismash_terpene.sql`, `scripts/tps_candidate_motif_check.py`, `scripts/tps_hmm_column_check.py`, `scripts/tps_motif_position.py`, `scripts/tps_seed_motif_rule.py`, `scripts/tps_focused_phylogeny.py`, `scripts/tps_lead_placement.py` |
+| Batch scripts | `refs/phylo/run_tps_focused_phylogeny.sbatch` (MAFFT and IQ-TREE) |
+| Seed sequences | `refs/seed/` (UniProt reviewed, EC 4.2.3 and 5.4.99), not in git. Terpene-only class I file: `refs/seed/fungal_tps_reviewed_ec4232.terpene_only.fasta` (191) |
 | Plan | `PLAN.md`, §8d item 3 |
 | EBC messages | `collab/to-ebc/` 033, 035, 036, 037 (EBC-KT repo) |
 
