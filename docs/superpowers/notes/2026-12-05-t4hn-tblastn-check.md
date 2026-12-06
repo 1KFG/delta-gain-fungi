@@ -31,18 +31,19 @@ The first version of `t4hn_tblastn_summary.py` computed query coverage from the 
 ## Placement check of the six strong candidates (PROVISIONAL)
 
 - Input: the 5 t4hn references, the 85 proteins under passing hits, and the 6 candidates with identity ≥ 60% and alignment length ≥ 70% of the reference (`strong_candidates.tsv`). Alignment: mafft 7.505 `--auto` (92 sequences). Tree: IQ-TREE 3.0.1, ModelFinder, ML tree. Files in `overlap_check` (`placement.treefile`, `placement.log`).
-- Ultrafast bootstrap (1,000 replicates) was still running when this was written. Support values are NOT yet in this note.
+- Ultrafast bootstrap (1,000 replicates) finished. Best-fit model Q.PFAM+I+G4 (BIC). Wall-clock 1 h 10 min.
 - The tree is unrooted and has no outgroup from other short-chain dehydrogenase families. The five references are not monophyletic in it (their smallest common clade is the whole tree). Monophyly with the references cannot be tested here.
 - Nearest reference for each candidate (patristic distance) and the smallest clade containing that candidate and that reference:
 
-| Candidate | Nearest reference | Distance | Clade size (tips) | Non-reference, non-candidate tips in clade |
-|---|---|---|---|---|
-| F1FBD2D2 | A7DWM4 (*Sordaria*) | 0.505 | 3 | 1 |
-| F367266E | A7DWM4 | 0.730 | 7 | 2 |
-| F8F055B1 | E9QUT3 (*A. fumigatus* arp2) | 0.914 | 2 | 0 |
-| FA5D32D6 | A7DWM4 | 0.766 | 7 | 2 |
-| FC9EFE31 | A7DWM4 | 1.225 | 7 | 2 |
-| FF3C82E0 | Q9HFV6 (*Pyricularia*) | 0.884 | 92 | 81 |
+| Candidate | Nearest reference | Distance | UFBoot at joining node | Clade size (tips) | Non-reference, non-candidate tips in clade |
+|---|---|---|---|---|---|
+| F1FBD2D2 | A7DWM4 (*Sordaria*) | 0.505 | 100 | 3 | 1 |
+| F367266E | A7DWM4 | 0.730 | 100 | 7 | 2 |
+| F8F055B1 | E9QUT3 (*A. fumigatus* arp2) | 0.914 | 99 | 2 | 0 |
+| FA5D32D6 | A7DWM4 | 0.766 | 100 | 7 | 2 |
+| FC9EFE31 | A7DWM4 | 1.225 | 100 | 7 | 2 |
+| FF3C82E0 | Q9HFV6 (*Pyricularia*) | 0.884 | no value (unresolved) | 92 | 81 |
 
-- Reading: five candidates sit in small clades with a t4hn reference and at most two other proteins. FF3C82E0 does not resolve to a small clade.
+- Reading: five candidates join a t4hn reference at UFBoot 99 to 100, in clades of 2 to 7 tips with at most two other proteins. FF3C82E0 has no support value at its joining node and does not resolve to a small clade.
+- Support says the five small clades are stable within this alignment. It does not say that they are t4hn. Without an outgroup, the same clades could be other members of the family.
 - Without an outgroup, these clades do not establish t4hn membership. The candidates could be other members of the same family. A tree with a broader SDR outgroup is needed for that.
