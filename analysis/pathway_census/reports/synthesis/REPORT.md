@@ -140,7 +140,7 @@ Run 2026-12-05 to 2026-12-06. Threshold 90 on genome-mode `busco_complete` (`bin
 | ROS (4 steps) | 1,282 | 0 of 24 | Minimum p 0.004. `sod_cuzn` ARD gain rate is 0; the null used `--force_er sod_cuzn`, as in the unfiltered run. The first array (job 32748317) failed on this; the rerun is job 32748787. |
 | Metals (6 steps) | 1,282 | 0 of 60 | Minimum p 0.024. `laccase_abr2` has 7 present tips and ER is the better model. |
 
-Caveat: the melanin filter removes 330 tips. The earlier note gave 327 for the same threshold. The melanin calls table was regenerated for this run because the original file was missing from this checkout. The count of 3 tips is not yet reconciled. Caveat: a filter on genome completeness does not show whether a single gene is absent from a complete genome (see 3.7).
+Caveat: the melanin filter flags 330 rows of the calls table. The earlier note gave 327. The difference is 3 rows that are not in the 1,613-tip tree. Of the flagged rows, 327 are tree tips, and those 327 match the earlier note. The analysis uses only tree tips, so the 1,282 remaining tips are the same as before. The melanin calls table was regenerated for this run because the original file was missing from this checkout. Caveat: a filter on genome completeness does not show whether a single gene is absent from a complete genome (see 3.7).
 
 ## 4. Where the analyses disagree
 
