@@ -172,13 +172,18 @@ carry EC numbers, not product data. For three leads the nearest reviewed seed is
 substitutions per site away, so the placement among distant sequences is weak. The Boltz-2
 structure predictions for the five leads are analysed in §2.6.
 
-## 2.6 Structure of the five leads: Boltz-2 and Foldseek (MEASURED)
+## 2.6 Structure of the five leads: Boltz-2, AlphaFold 3 and Foldseek (MEASURED)
 
-**Models.** Boltz-2 (`boltz/2.2.1`, GPU) with MSAs from the ColabFold MMseqs2 server. Five
-diffusion samples per lead, one chain per model (job 32712576). Top-sample confidence:
-F9AA3594 0.938, F1A56572 0.875, FE07DE89 0.828, F030C0CF 0.808, F761510C 0.777. Single-chain
-models have no interface score, so iPTM is not used. The AlphaFold 3 run planned for these leads
-has not been done.
+**Models.** Two predictors were run on the five leads. Both used the same MSA, from the ColabFold
+MMseqs2 server, so the two predictions are not independent.
+
+- Boltz-2 (`boltz/2.2.1`, GPU), five diffusion samples per lead (job 32712576). Top-sample
+  confidence: F9AA3594 0.938, F1A56572 0.875, FE07DE89 0.828, F030C0CF 0.808, F761510C 0.777.
+- AlphaFold 3 (job array 32748580, five tasks, one per lead; 5 samples per lead; no templates; the
+  MSA was written from the Boltz MSA by `scripts/af3_inputs_from_boltz_msa.py`). Top-sample
+  ranking score: F9AA3594 0.93, F1A56572 0.91, F030C0CF 0.92, FE07DE89 0.90, F761510C 0.87.
+
+Single-chain models have no interface score, so iPTM is not used.
 
 **Motif geometry.** For each sample, the Cα–Cα distances and the closest carboxylate-oxygen
 distances between the motif residues (profile nodes 10, 11 and 14). Script
@@ -199,6 +204,41 @@ this value does not test the geometry. The samples agree closely with each other
 from one MSA, so this agreement is not independent evidence. No published DDxxD carboxylate
 distance was used as a reference in this analysis. The distances are not yet compared with a
 known active site (§7).
+
+**AlphaFold 3 motif geometry and agreement with Boltz-2.** Same metrics, script
+`scripts/af3_motif_geometry.py`; per-sample output `results/af3_motif_geometry.tsv`; comparison
+of the top models `results/af3_vs_boltz_summary.tsv`.
+
+| Lead | Cα D10–X14, AF3 (Å) | Cα D10–X14, Boltz (Å) | Carboxylate O–O D10–X14, AF3 / Boltz (Å) | pLDDT at motif, AF3 / Boltz | Core Cα RMSD (pLDDT ≥ 70, n) | Motif Cα RMSD |
+|---|---|---|---|---|---|---|
+| F9AA3594 | 6.13–6.37 | 5.89–6.15 | 3.53–5.18 / 4.53–4.97 | 86.9–87.8 / 85.4–87.4 | 0.62 (293) | 0.66 |
+| FE07DE89 | 5.96–6.04 | 6.03–6.15 | 3.95–4.18 / 3.07–3.32 | 80.4–82.5 / 84.2–85.8 | 0.51 (327) | 2.05 |
+| F1A56572 | 5.97–6.07 | 6.05–6.16 | 3.94–4.19 / 3.13–3.33 | 80.9–81.9 / 71.5–82.5 | 0.50 (324) | 1.96 |
+| F030C0CF | 6.02–6.13 | 5.77–6.10 | 4.00–4.20 / 2.70–4.58 | 85.7–87.3 / 78.1–79.5 | 1.10 (280) | 1.22 |
+| F761510C | 6.40–6.50 | 7.58–8.14 | 4.23–4.73 / 6.07–7.48 | 90.8–90.9 / 71.5–73.3 | 0.47 (265) | 1.62 |
+
+Ranges are over five samples. The two top models are compared in the last two columns: the top
+AF3 sample (highest ranking score) against the top Boltz sample (highest confidence). The core RMSD
+uses the residues with pLDDT of at least 70 in both models, with the superposition refit on those
+residues. The whole-chain Cα RMSD (not in the table; in `af3_vs_boltz_summary.tsv`) is 0.62 Å for
+F9AA3594, 4.0 to 4.5 Å for F761510C and F030C0CF, and 7.0 Å and 13.8 Å for F1A56572 and FE07DE89.
+Those larger values come from low-confidence regions and do not describe the core.
+
+Reading the comparison:
+
+- The cores of all five leads agree between the two predictors (core RMSD 0.47 to 1.10 Å). The
+  fold prediction is consistent across the two methods. The MSA is shared, so this is not
+  independent confirmation of the fold.
+- The motif Cα distances agree within about 0.5 Å for four leads. F761510C is the exception. Its
+  Boltz motif has pLDDT 71.5 to 73.3, and its D10–E14 distance (7.6 to 8.1 Å) is 1.1 to 1.7 Å longer
+  than the AF3 value (6.4 to 6.5 Å). The AF3 motif pLDDT is 90.8 to 90.9. Treat the F761510C motif
+  geometry as undetermined.
+- The carboxylate O–O distances differ. For F761510C, AF3 gives 4.2 to 4.7 Å and Boltz gives 6.1 to
+  7.5 Å. For FE07DE89 and F1A56572, AF3 is about 0.8 Å longer than Boltz. The F030C0CF Boltz range
+  (2.7 to 4.6 Å) is wider than the AF3 range (4.0 to 4.2 Å). These O–O values are one contact
+  measurement per model and carry no catalytic meaning here.
+- No product assay exists for any lead. Agreement between two predictors does not show that the
+  motif is catalytic.
 
 **Foldseek.** Each top model was searched against the PDB (`/srv/projects/db/foldseek/pdb`) and
 the AlphaFold proteome (`afproteome`), with Foldseek 10-941cd33 and E ≤ 1e-3 (job 32748517).
@@ -307,7 +347,9 @@ Pfam families without the motif rules above.
   structures from the Foldseek hits (for example 8h6u and 7w5g) have their own DDxxD residues. Mapping
   them onto the leads through the Foldseek alignment was not done, because alignment positions were
   not exported. This is the next step.
-- No AlphaFold 3 model. Boltz-2 is the only structure predictor run here.
+- AlphaFold 3 and Boltz-2 used one shared MSA (ColabFold server). Their agreement is not independent
+  evidence. No AF3 run with a separate MSA or with templates was done.
+- Foldseek was run on the Boltz-2 top models only, not on the AF3 models.
 - No product assignment for any gene. Foldseek annotations are database headers, not assays.
 - The phylogeny (§2.5) is a sequence tree on EC-annotated seeds. It does not test whether the five
   leads are orthologs of product-verified TPS.
@@ -341,6 +383,8 @@ What would settle the open questions:
 | Batch scripts | `refs/phylo/run_tps_focused_phylogeny.sbatch` (MAFFT and IQ-TREE); `refs/foldseek/run_foldseek.sbatch` |
 | Boltz-2 models (five leads, five samples each) | `refs/boltz/out/boltz_results_<lead>/predictions/<lead>/` (not in git) |
 | Motif geometry (per sample; summary) | `results/boltz_motif_geometry.tsv`, `results/boltz_motif_geometry_summary.tsv`; `scripts/boltz_motif_geometry.py` |
+| AlphaFold 3 models (five leads, five samples each) | `results/af3/<lead>/` (not in git); inputs `refs/af3/inputs/`, MSAs `refs/af3/msa/`; job file `refs/af3/run_af3.sbatch`; input writer `scripts/af3_inputs_from_boltz_msa.py` |
+| AF3 motif geometry and AF3-vs-Boltz agreement | `results/af3_motif_geometry.tsv`, `results/af3_vs_boltz_summary.tsv`; `scripts/af3_motif_geometry.py` |
 | Foldseek hits | `results/foldseek/hits_pdb.tsv`, `results/foldseek/hits_afproteome.tsv` |
 | Seed sequences | `refs/seed/` (UniProt reviewed, EC 4.2.3 and 5.4.99), not in git. Terpene-only class I file: `refs/seed/fungal_tps_reviewed_ec4232.terpene_only.fasta` (191) |
 | Plan | `PLAN.md`, §8d item 3 |
