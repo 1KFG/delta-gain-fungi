@@ -47,3 +47,24 @@ The first version of `t4hn_tblastn_summary.py` computed query coverage from the 
 - Reading: five candidates join a t4hn reference at UFBoot 99 to 100, in clades of 2 to 7 tips with at most two other proteins. FF3C82E0 has no support value at its joining node and does not resolve to a small clade.
 - Support says the five small clades are stable within this alignment. It does not say that they are t4hn. Without an outgroup, the same clades could be other members of the family.
 - Without an outgroup, these clades do not establish t4hn membership. The candidates could be other members of the same family. A tree with a broader SDR outgroup is needed for that.
+
+## Placement with an SDR outgroup (PROVISIONAL)
+
+- Input: 96 sequences in `placement2_input.faa` (the 5 t4hn references, the 85 proteins under passing hits, and 4 SDR outgroup proteins, OUT_Q4WB99, OUT_Q4X117, OUT_Q4WR19, OUT_Q4WKX1). Alignment: `placement2_aln.faa`. Tree: IQ-TREE 3.0.1, Q.PFAM+I+G4, ModelFinder, 1,000 UFBoot. Wall-clock 39 min 44 s. Files: `placement2.contree`, `placement2.iqtree`, `placement2.log`.
+- In the ML tree, the outgroup was not monophyletic. Target protein F12E855A_005227 sat inside the outgroup clade on a long branch (length 5.04).
+- Check: that one tip was removed from the tree, and the tree was rooted on the outgroup. No tree was re-run. With F12E855A removed, the four outgroup tips are monophyletic. The rooting is a post hoc choice made after seeing this result. Treat it as a sensitivity step.
+- Candidate joins on the rooted tree (UFBoot at the joining node):
+
+| Candidate | Nearest reference | UFBoot at join | Clade tips | Reference(s) in clade | Outgroup in clade |
+|---|---|---|---|---|---|
+| F1FBD2D2 | A7DWM4 | 99 | 3 | A7DWM4 | no |
+| F367266E | A7DWM4 | 100 | 7 | A7DWM4 | no |
+| F8F055B1 | E9QUT3 | 100 | 2 | E9QUT3 | no |
+| FA5D32D6 | A7DWM4 | 100 | 7 | A7DWM4 | no |
+| FC9EFE31 | A7DWM4 | 100 | 7 | A7DWM4 | no |
+| FF3C82E0 | Q9HFV6 | 100 | 4 | Q9HFV6, W3XAA0, F8WTI4 | no |
+
+- The FF3C82E0 join had no support value in the unrooted tree, because its joining node was the root-level split. After rooting, that split is a monophyletic group of 4 tips at UFBoot 100 (checked against the unrooted tree).
+- Test of t4hn membership: the five reference proteins are not monophyletic on the rooted tree. Their smallest common clade has 84 tips, and 79 of those are not references. A group of references that does not form a clade cannot show that the candidates belong to the reference group.
+- Reading: every candidate joins a clade that holds a t4hn reference, and the outgroup is outside those clades. The reference set itself does not form a clade in this tree. Membership is therefore not established. The result is that the candidates sit in the same broad SDR region as the references. It does not separate t4hn from other family members.
+- Next step if the question stays open: a larger SDR outgroup or a set of reviewed t4hn sequences from more lineages, so the reference group can be tested as a clade.
