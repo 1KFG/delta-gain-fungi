@@ -24,6 +24,13 @@
 
 :::
 
+::: {.callout-note}
+## Update 2026-12-05: BUSCO and Run 2 laccase sensitivity
+
+- BUSCO ≥90 (1,282 tips): 11 of 144 co-event tests have q below 0.05 (`results/gainloss/melanin_dhn_busco90`). This includes `t4hn_reductase` × `laccase_abr2` gain-loss (5 against 0.16, q 0.014). The unfiltered run has 5 tests below 0.05. The filter is a sensitivity layer only. See synthesis section 3.8.
+- Run 2 laccase tree (owner decision, 2026-12-05): `laccase_abr2` has 283 present tips of 1,609 (ARD; 1 gain, 16 losses). The 98 present tips above come from the melanin placement, a different tree. The two counts are not comparable. Run 2 co-event tests: 3 of 144 below 0.05 (`ayg1` × `t4hn_reductase` co-loss, q 0.048; `t4hn_reductase` × `scytalone_dehydratase` co-gain, q 0.036; `t4hn_reductase` × `mco_abr1` co-loss, q 0.036). Run 2 is unfiltered.
+:::
+
 ## 1. Findings so far
 
 All numbers are MEASURED unless marked. Denominators: 23,376 searched genomes and 7,387 species with at least one searched genome (section 6.1).

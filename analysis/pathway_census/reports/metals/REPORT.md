@@ -30,6 +30,13 @@ toc-depth: 3
 Both numbers are measured and both are correct for their own placement. They are not comparable. The melanin gain/loss report used the older placement run on the melanin tree: 98 present tips and 39 losses. This report uses the rebuilt MCO tree (`mco2_joint`, 330 leaves): the target has 5 leaves and the step has 7 present tips in the 1,609 tips with data (1,125 genomes of 23,376). The rebuilt target holds 1,151 of 9,631 rows (12.0%). The two placements define different regions of the tree. Do not read the drop from 98 to 7 as a change in the biology. Use the number from the report that matches the placement you cite. `mco_abr1` is different: the melanin report has 84 present tips and this report has 66, and the cause is the Fet3 ruling above, not the tree (section 3).
 :::
 
+::: {.callout-note}
+## Update 2026-12-05: BUSCO sensitivity and the laccase call
+
+- BUSCO ≥90 (1,282 tips): 0 of 60 co-event tests have q below 0.05 (minimum p 0.024). Run `results/gainloss/metals_busco90`, null `metals_busco90_null`.
+- The owner chose the Run 2 family-search tree as the single laccase call (2026-12-05). `laccase_abr2` here (7 present tips, ER model) is therefore superseded. Its metals result is not comparable with the Run 2 result (283 present tips of 1,609, melanin report). Re-running this report on Run 2 is not done.
+:::
+
 ## 1. Findings
 
 - **Seven metal-related steps have a stable target: `ccs1`, `pca1_cd_atpase`, `nrps_fusarinine_type`, `nrps_coprinoferrin_type`, `laccase_abr2`, `mco_abr1` and `laccase_diphenol`.** The number of genomes (of 23,376) with a placed call is 19,444 (83.2%), 13,234 (56.6%), 8,068 (34.5%), 674 (2.9%), 1,125 (4.8%), 1,645 (7.0%) and 215 (0.9%). `mco_abr1` is counted without the 254 Fet3 dual-hit proteins (1,895 genomes with them). At least one of the seven is present in 20,970 genomes (89.7%; 20,972 with the dual-hit proteins).
