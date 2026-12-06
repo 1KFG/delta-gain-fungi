@@ -130,6 +130,18 @@ Status key: **supported** (holds under the tests run), **revised** (the original
 - **Result.** At BUSCO threshold 90 (1,282 tips), the co-loss with `thn_synthase`, `ayg1` and `mco_abr1` holds under the matched null (q 0.014 each). The co-loss with `laccase_abr2` does not (q 0.22). The permutation test gives the same result at thresholds 70, 80 and a lineage-relative rule.
 - **Limits.** `t4hn_reductase` is family present now and is not modelled here; this result is for the earlier placed step. Absent tips have lower BUSCO (p 6.9e-05), so a small effect of incomplete genomes cannot be excluded. `scytalone_dehydratase` becomes significant after the filter (q 0.039). The filter removes all yeasts, whose low BUSCO may reflect the marker set (UNVERIFIED). Gene-prediction gaps were not tested.
 
+### 3.8 BUSCO completeness filter (threshold 90), gain and loss sensitivity
+
+Run 2026-12-05 to 2026-12-06. Threshold 90 on genome-mode `busco_complete` (`bin/filter_calls_busco.py`). Each set uses the same tree (`tree.noMicrosporidia.nwk`) and the same null (matched, prevalence window 10%, N = 2,000). Outputs: `results/gainloss/<set>_busco90/` and `<set>_busco90_null/`. This is a sensitivity layer. It does not replace the unfiltered results.
+
+| Set | Tips after filter | Co-event tests with q below 0.05 | Note |
+|---|---|---|---|
+| DHN melanin (9 steps) | 1,282 (330 removed) | 11 of 144 | Includes `t4hn_reductase` x `laccase_abr2` gain-loss (5 against 0.16, q 0.014) and the `t4hn_reductase` loss partners of 3.7. The earlier 3.7 values were loss-loss tests at threshold 90. |
+| ROS (4 steps) | 1,282 | 0 of 24 | Minimum p 0.004. `sod_cuzn` ARD gain rate is 0; the null used `--force_er sod_cuzn`, as in the unfiltered run. The first array (job 32748317) failed on this; the rerun is job 32748787. |
+| Metals (6 steps) | 1,282 | 0 of 60 | Minimum p 0.024. `laccase_abr2` has 7 present tips and ER is the better model. |
+
+Caveat: the melanin filter removes 330 tips. The earlier note gave 327 for the same threshold. The melanin calls table was regenerated for this run because the original file was missing from this checkout. The count of 3 tips is not yet reconciled. Caveat: a filter on genome completeness does not show whether a single gene is absent from a complete genome (see 3.7).
+
 ## 4. Where the analyses disagree
 
 **Laccase placements.** Two analyses used the same 9,631-row candidate set (cutoff 464.3) but placed it on different trees. A third search used a different candidate set (76,518 candidates, cutoff 348.6). No single number is the laccase count.
@@ -141,6 +153,8 @@ Status key: **supported** (holds under the tests run), **revised** (the original
 | Laccase-family search, Run 2 | 76,518 candidates (cutoff 348.6) | 318-leaf laccase tree | 18,676 target proteins in 1,657 genomes after the 2026-12-05 ruling (18,711 before; Agaricomycete side) |
 
 Read these as three questions. The melanin and metals numbers describe the same candidates on different trees. The family-search number describes a larger candidate set.
+
+**Decision (owner, 2026-12-05): adopt the Run 2 family-search tree as the single laccase call.** The melanin and metals placements are superseded for `laccase_abr2`. The Run 2 gain/loss run used the owner-ruled set (18,676 target proteins; `melanin_dhn_run2/steps.config.tsv`) and the 1,609-tip tree. It gave `laccase_abr2` 283 present tips (ARD better than ER by 32.5 AIC; 1 gain, 16 losses). It is an unfiltered run. Its co-event result: 3 of 144 tests with q below 0.05 (`ayg1` x `t4hn_reductase` co-loss 20 against null 6.01, q 0.048; `t4hn_reductase` x `scytalone_dehydratase` co-gain 4 against 0.11, q 0.036; `t4hn_reductase` x `mco_abr1` co-loss 17 against 2.72, q 0.036). The 98 present tips of the melanin placement and the 283 of Run 2 are not the same tree, so they are not comparable counts. `laccase_diphenol` is not modelled, as before (1 present tip).
 
 **Species counts.** The earlier headline was DHN only 133; L-DOPA only 2,933; both 1,725; neither 2,596 (of 7,387 species). It counted `tyrosinase` as a placed L-DOPA step, and it is withdrawn. The current placed-step rule gives DHN only 1,858; L-DOPA only 20; both 0; neither 5,509. The table in 3.1 gives the rules.
 
@@ -175,8 +189,8 @@ Read these as three questions. The melanin and metals numbers describe the same 
 
 ## 8. Owner decisions still open
 
-1. Which laccase placement the census tables should carry (section 4).
-2. Whether to apply the BUSCO filter to the other pathway analyses. It is applied only to the `t4hn_reductase` check.
+1. Decided 2026-12-05: the Run 2 tree is the single laccase call (section 4). The melanin and metals census tables still carry the older placements until they are regenerated.
+2. BUSCO filter: run for the melanin, ROS and metals sets as a sensitivity layer (section 3.8). Open: whether any filtered result replaces the unfiltered primary result.
 3. The step definition for `heptaketide_pks` (by reaction or by pathway role).
 
 ## 9. Not done
