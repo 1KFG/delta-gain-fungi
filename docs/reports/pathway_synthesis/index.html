@@ -192,6 +192,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#ros-steps" id="toc-ros-steps" class="nav-link" data-scroll-target="#ros-steps">3.5 ROS steps</a></li>
   <li><a href="#metal-steps" id="toc-metal-steps" class="nav-link" data-scroll-target="#metal-steps">3.6 Metal steps</a></li>
   <li><a href="#busco-check-of-the-t4hn_reductase-co-loss" id="toc-busco-check-of-the-t4hn_reductase-co-loss" class="nav-link" data-scroll-target="#busco-check-of-the-t4hn_reductase-co-loss">3.7 BUSCO check of the <code>t4hn_reductase</code> co-loss</a></li>
+  <li><a href="#busco-completeness-filter-threshold-90-gain-and-loss-sensitivity" id="toc-busco-completeness-filter-threshold-90-gain-and-loss-sensitivity" class="nav-link" data-scroll-target="#busco-completeness-filter-threshold-90-gain-and-loss-sensitivity">3.8 BUSCO completeness filter (threshold 90), gain and loss sensitivity</a></li>
   </ul></li>
   <li><a href="#where-the-analyses-disagree" id="toc-where-the-analyses-disagree" class="nav-link" data-scroll-target="#where-the-analyses-disagree">4. Where the analyses disagree</a></li>
   <li><a href="#negative-results" id="toc-negative-results" class="nav-link" data-scroll-target="#negative-results">5. Negative results</a></li>
@@ -276,7 +277,7 @@ Read this first
 <ul>
 <li><strong>DHN melanin.</strong> <code>thn_synthase</code> is placed in 3,124 of 23,376 genomes (13.4%); <code>heptaketide_pks</code> in 2,091 (8.9%); <code>hexaketide_pks</code> in 600 (2.6%). (3.1)</li>
 <li><strong>L-DOPA melanin.</strong> <code>laccase_diphenol</code> is placed in 215 genomes, all <em>Cryptococcus</em>. With Asp-melanin genomes, the route is positive in 250. Under the placed-step rule, 20 of 7,387 species are L-DOPA only; the earlier headline is withdrawn (3.2, section 4).</li>
-<li><strong>Laccase family.</strong> 18,711 target proteins in 1,679 genomes, 18,670 of them Agaricomycete. This is a family-level target, not a melanin call. (3.3)</li>
+<li><strong>Laccase family.</strong> 18,676 target proteins in 1,657 genomes after the owner’s non-target ruling for Chytridiomycetes and Mortierellomycetes (2026-12-05; 18,711 before it), 18,670 of them Agaricomycete. This is a family-level target, not a melanin call. (3.3)</li>
 <li><strong>ROS.</strong> <code>sod_cuzn</code> placed in 21,172 genomes (90.6%) at the working floor; <code>nox_a</code> in 11,919 (51.0%); <code>nox_b</code> in 8,848 (37.9%). (3.5)</li>
 <li><strong>Metals.</strong> <code>ccs1</code> placed in 19,444 genomes (83.2%); <code>nrps_fusarinine_type</code> in 8,068 (34.5%); <code>nrps_coprinoferrin_type</code> in 674 (2.9%). (3.6)</li>
 </ul>
@@ -326,8 +327,8 @@ Read this first
 </tr>
 <tr class="odd">
 <td>H5</td>
-<td>The 22 Mortierellomycetes proteins that the HMM classifier calls laccase-like are laccases.</td>
-<td><strong>open</strong>; 16 targets tested (no T1 site); the README reports no test of the other 6</td>
+<td>The 16 Mortierellomycetes target proteins are laccases.</td>
+<td><strong>not supported</strong>: 0 of 16 have the T1 motif in full-length sequence (<code>chy_mort_laccase_test.tsv</code>, checked 2026-12-05)</td>
 <td>3.4</td>
 </tr>
 <tr class="even">
@@ -440,9 +441,9 @@ Read this first
 <h3 class="anchored" data-anchor-id="laccase-family">3.3 Laccase family</h3>
 <ul>
 <li><strong>Search.</strong> Run 2 uses 15 references: 10 Agaricomycete and 2 Russulales laccases (the target-defining set), and 3 <em>Cryptococcus</em> laccases (non-target leaves, covered by <code>laccase_diphenol</code>). 76,518 candidates in 18,635 genomes; cutoff 348.6 (lowest leave-one-out score, P56193 held out). Highest decoy score 339.0 (margin 9.6 bits). Decoys: Fet3, ascorbate oxidase, Abr1, gedJ, phlC and ceruloplasmin. No decoy reaches the cutoff.</li>
-<li><strong>Placement.</strong> 18,711 target proteins in 1,679 genomes: Agaricomycetes 18,670 in 1,654 of 1,844; Chytridiomycetes 19 (12 genomes); Mortierellomycetes 16 (10 genomes); Tremellomycetes 1; 5 more in other classes. None in Sordariomycetes, Dothideomycetes, Eurotiomycetes, Leotiomycetes, Pichiomycetes or Saccharomycetes.</li>
-<li><strong>Stability.</strong> (a) 123 of 318 leaves (38.7%); (b) target in 98 of 100 bootstrap trees; (c) none of the 18,711 proteins is in another step’s target. All three pass. Owner accepted the Agaricomycete-side target.</li>
-<li><strong>Two exact-set values.</strong> The exact 123-leaf set is in 57 of 100 trees in the run 2 stability record, and in 76 of 100 in the bootstrap table of the Chytridiomycetes check. The README gives both and does not explain the difference. The exact 104-leaf clade is in 5 of 100. The 123-leaf side depends on the stored root. 911 target proteins sit in a 9-leaf part outside the 104-leaf clade. Status: unresolved.</li>
+<li><strong>Placement.</strong> 18,676 target proteins in 1,657 genomes after the 2026-12-05 owner ruling (18,711 before). Agaricomycetes 18,670 in 1,654 of 1,844 searched genomes; Geminibasidiomycetes 2; Tremellomycetes 1; 3 with no class assigned (1 genome). Chytridiomycetes (19 proteins, 12 genomes) and Mortierellomycetes (16 proteins, 10 genomes) are now non-target. No target protein is in Sordariomycetes, Dothideomycetes, Eurotiomycetes, Leotiomycetes, Pichiomycetes or Saccharomycetes.</li>
+<li><strong>Stability.</strong> (a) 123 of 318 leaves (38.7%); (b) target in 98 of 100 bootstrap trees; (c) 0 of the 18,711 pre-ruling target proteins are in another step’s target. All three pass.</li>
+<li><strong>Two exact-set values, resolved.</strong> The best tree’s 123-leaf split is present in 76 of 100 bootstrap trees (<code>bootstrap_regions.py</code>). The target rule, applied to each bootstrap tree, gives exactly the same 123 leaves in 57 of 100 (<code>tables/term_b.json</code>). The two numbers answer different questions: the first counts the split, the second counts the rule’s output on each tree. 911 target proteins sit on the 123-leaf side outside the 104-leaf refs-MRCA clade (<code>tables/target_by_tree_region.tsv</code>).</li>
 <li><strong>Composition.</strong> Mostly Agaricales (774 of 818 genomes with a target protein), Boletales (443 of 505), Polyporales (170 of 198), Russulales (83 of 92).</li>
 <li><strong>Reference quality.</strong> Most Agaricomycete references carry ECO:0000250 (by similarity) only. Experimental codes appear on three entries. The references note says no reference is tied to melanin (<code>docs/superpowers/notes/2026-12-02-laccase-family-references.md</code>). Two Russulales references are unreviewed and one cites its paper by title only. Boletales has no reference. A hit is a laccase-family hit, not a melanin call.</li>
 </ul>
@@ -451,13 +452,13 @@ Read this first
 <h3 class="anchored" data-anchor-id="chytridiomycetes-and-mortierellomycetes">3.4 Chytridiomycetes and Mortierellomycetes</h3>
 <ul>
 <li><strong>Which proteins.</strong> The HMM classifier calls 42 Chytridiomycetes and 22 Mortierellomycetes proteins laccase-like. Of these, 19 and 16 are in the Run 2 target. The other 23 Chytridiomycetes lie on the other side of the tree. Of the 22 Mortierellomycetes, 6 are not in the target; the focused tree puts 5 of them inside the clade of the 16 targets. Sequence tests and the focused tree below use the 64 focal proteins, or the 35 Run 2 targets, as the text says.</li>
-<li><strong>T1 site and ligands</strong> (laccase README, 35 targets). Chytridiomycetes: T1 site HCH in 19 of 19 with axial Leu; all 19 have 12 of 13 core His (the 13th column is His in 7 of 19); 0 of 19 have 3 or 4 disulfide Cys (the Agaricomycete targets have 21 of 30). Mortierellomycetes: 0 of 16 have the T1 site. The laccase README reports the T1 test for the 16 targets only; it does not report a test of the other 6 classifier-called Mortierellomycetes proteins.</li>
+<li><strong>T1 site and ligands</strong> (laccase README; <code>tables/chy_mort_laccase_test.tsv</code>). Chytridiomycetes (19): the T1 H-C-H motif is present in all 19, with an axial Leu. 12 of 13 core His are present in all 19; the 13th column is His in 7 of 19. 0 of 19 have 3 or 4 disulfide Cys. Mortierellomycetes (16): the exact T1 motif is absent in all 16 in full-length sequence (median 528 residues). 3 of 16 match a looser H-C-H core in the table’s <code>T1_core_HCH</code> column.</li>
 <li><strong>Ferroxidase residues.</strong> No target has all three Fet3 acidic residues (Glu185, Asp283, Asp409). The Asp283 column is a gap in all 12 references, all 19 Chytridiomycetes targets and all 30 Agaricomycete targets; the source does not state it for Mortierellomycetes. Chytridiomycetes keep Glu185; the laccase references do not.</li>
 <li><strong>Signal peptide and length.</strong> Chytridiomycetes targets: SignalP-positive in 15 of 19, no TM helix, 474 to 549 residues. Mortierellomycetes targets: 440 to 893 residues. The top Swiss-Prot hit is a fungal laccase for every target, but also for 297 of 500 other-side proteins, so BLAST does not separate the groups.</li>
 <li><strong>Focused tree</strong> (194 sequences, Q.PFAM+R4; figure below). Mortierellomycetes (22 focal): one clade, UFBoot 99. Chytridiomycetes (42 focal): not one clade. All 64 focal proteins sit in a 146-leaf clade, UFBoot 90, with 82 non-focal taxa. In the dense tree the 19 Chytridiomycetes targets form one clade (UFBoot 96).</li>
 <li><strong>AU test.</strong> The ML tree is the only tree not rejected (p-AU 0.997). Each constraint forces all 64 focal proteins together with one family: H_fet3 p-AU 0.0049 (p-SH 0.108); H_asco 0.00024; H_cryp 2.9e-05; H_basidio 2.1e-45. The test does not isolate the Chytridiomycetes.</li>
 <li><strong>Status.</strong> Mortierellomycetes: the T1 test is negative for the 16 targets, and the HMM and focused tree place them nearest basidiomycete laccase references. These two results disagree and the disagreement is not resolved; the status is open. Chytridiomycetes: T1-intact, SignalP-positive MCOs whose family (laccase or ferroxidase-type) is open. Target-side support is 71 of 100 trees, below the rule.</li>
-<li><strong>Owner decision (open).</strong> Set these groups to non-target, or keep the stored rule. Non-target gives 18,676 (both: 18,711 minus 35) or 18,695 (Mortierellomycetes only: 18,711 minus 16), against 18,711 stored.</li>
+<li><strong>Owner decision (applied 2026-12-05).</strong> Chytridiomycetes and Mortierellomycetes target calls are set to non-target. The raw placement file is unchanged; the rule is in <code>placement_by_class.py</code>. Laccase target: 18,676 proteins in 1,657 genomes (18,711 before).</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -557,7 +558,7 @@ Read this first
 </table>
 <ul>
 <li><strong>Weak rows.</strong> <code>laccase_abr2</code> rests on 7 present tips and is too few to read. <code>nrps_coprinoferrin_type</code> rests on 107.</li>
-<li><strong>Null.</strong> No shared event passes (60 tests, smallest p 0.046, q 1.0; the metals report text gives 0.040 in one place, and its table gives 0.046, which is used here). The largest co-loss is <code>pca1_cd_atpase</code> with <code>nrps_fusarinine_type</code> (14 against 10.95, p 0.24).</li>
+<li><strong>Null.</strong> No shared event passes (60 tests, smallest p 0.046, q 1.0). The largest co-loss is <code>pca1_cd_atpase</code> with <code>nrps_fusarinine_type</code> (14 against 10.95, p 0.24).</li>
 </ul>
 </section>
 <section id="busco-check-of-the-t4hn_reductase-co-loss" class="level3">
@@ -567,6 +568,47 @@ Read this first
 <li><strong>Result.</strong> At BUSCO threshold 90 (1,282 tips), the co-loss with <code>thn_synthase</code>, <code>ayg1</code> and <code>mco_abr1</code> holds under the matched null (q 0.014 each). The co-loss with <code>laccase_abr2</code> does not (q 0.22). The permutation test gives the same result at thresholds 70, 80 and a lineage-relative rule.</li>
 <li><strong>Limits.</strong> <code>t4hn_reductase</code> is family present now and is not modelled here; this result is for the earlier placed step. Absent tips have lower BUSCO (p 6.9e-05), so a small effect of incomplete genomes cannot be excluded. <code>scytalone_dehydratase</code> becomes significant after the filter (q 0.039). The filter removes all yeasts, whose low BUSCO may reflect the marker set (UNVERIFIED). Gene-prediction gaps were not tested.</li>
 </ul>
+</section>
+<section id="busco-completeness-filter-threshold-90-gain-and-loss-sensitivity" class="level3">
+<h3 class="anchored" data-anchor-id="busco-completeness-filter-threshold-90-gain-and-loss-sensitivity">3.8 BUSCO completeness filter (threshold 90), gain and loss sensitivity</h3>
+<p>Run 2026-12-05 to 2026-12-06. Threshold 90 on genome-mode <code>busco_complete</code> (<code>bin/filter_calls_busco.py</code>). Each set uses the same tree (<code>tree.noMicrosporidia.nwk</code>) and the same null (matched, prevalence window 10%, N = 2,000). Outputs: <code>results/gainloss/&lt;set&gt;_busco90/</code> and <code>&lt;set&gt;_busco90_null/</code>. This is a sensitivity layer. It does not replace the unfiltered results.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Set</th>
+<th>Tips after filter</th>
+<th>Co-event tests with q below 0.05</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DHN melanin (9 steps)</td>
+<td>1,282 (330 removed)</td>
+<td>11 of 144</td>
+<td>Includes <code>t4hn_reductase</code> x <code>laccase_abr2</code> gain-loss (5 against 0.16, q 0.014) and the <code>t4hn_reductase</code> loss partners of 3.7. The earlier 3.7 values were loss-loss tests at threshold 90.</td>
+</tr>
+<tr class="even">
+<td>ROS (4 steps)</td>
+<td>1,282</td>
+<td>0 of 24</td>
+<td>Minimum p 0.004. <code>sod_cuzn</code> ARD gain rate is 0; the null used <code>--force_er sod_cuzn</code>, as in the unfiltered run. The first array (job 32748317) failed on this; the rerun is job 32748787.</td>
+</tr>
+<tr class="odd">
+<td>Metals (6 steps)</td>
+<td>1,282</td>
+<td>0 of 60</td>
+<td>Minimum p 0.024. <code>laccase_abr2</code> has 7 present tips and ER is the better model.</td>
+</tr>
+</tbody>
+</table>
+<p>Caveat: the melanin filter flags 330 rows of the calls table. The earlier note gave 327. The difference is 3 rows that are not in the 1,613-tip tree. Of the flagged rows, 327 are tree tips, and those 327 match the earlier note. The analysis uses only tree tips, so the 1,282 remaining tips are the same as before. The melanin calls table was regenerated for this run because the original file was missing from this checkout. Caveat: a filter on genome completeness does not show whether a single gene is absent from a complete genome (see 3.7).</p>
 </section>
 </section>
 <section id="where-the-analyses-disagree" class="level2">
@@ -604,11 +646,12 @@ Read this first
 <td>Laccase-family search, Run 2</td>
 <td>76,518 candidates (cutoff 348.6)</td>
 <td>318-leaf laccase tree</td>
-<td>18,711 target proteins in 1,679 genomes (Agaricomycete side)</td>
+<td>18,676 target proteins in 1,657 genomes after the 2026-12-05 ruling (18,711 before; Agaricomycete side)</td>
 </tr>
 </tbody>
 </table>
 <p>Read these as three questions. The melanin and metals numbers describe the same candidates on different trees. The family-search number describes a larger candidate set.</p>
+<p><strong>Decision (owner, 2026-12-05): adopt the Run 2 family-search tree as the single laccase call.</strong> The melanin and metals placements are superseded for <code>laccase_abr2</code>. The Run 2 gain/loss run used the owner-ruled set (18,676 target proteins; <code>melanin_dhn_run2/steps.config.tsv</code>) and the 1,609-tip tree. It gave <code>laccase_abr2</code> 283 present tips (ARD better than ER by 32.5 AIC; 1 gain, 16 losses). It is an unfiltered run. Its co-event result: 3 of 144 tests with q below 0.05 (<code>ayg1</code> x <code>t4hn_reductase</code> co-loss 20 against null 6.01, q 0.048; <code>t4hn_reductase</code> x <code>scytalone_dehydratase</code> co-gain 4 against 0.11, q 0.036; <code>t4hn_reductase</code> x <code>mco_abr1</code> co-loss 17 against 2.72, q 0.036). The 98 present tips of the melanin placement and the 283 of Run 2 are not the same tree, so they are not comparable counts. <code>laccase_diphenol</code> is not modelled, as before (1 present tip).</p>
 <p><strong>Species counts.</strong> The earlier headline was DHN only 133; L-DOPA only 2,933; both 1,725; neither 2,596 (of 7,387 species). It counted <code>tyrosinase</code> as a placed L-DOPA step, and it is withdrawn. The current placed-step rule gives DHN only 1,858; L-DOPA only 20; both 0; neither 5,509. The table in 3.1 gives the rules.</p>
 <p><strong><code>mco_abr1</code>.</strong> The melanin run has 1,918 candidates in the target before removing the 254 Fet3 dual-hit proteins, and 1,664 after. The melanin and metals reports give 1,647 and 1,645 genomes after removal. This difference is not reconciled.</p>
 </section>
@@ -648,9 +691,8 @@ Read this first
 <section id="owner-decisions-still-open" class="level2">
 <h2 class="anchored" data-anchor-id="owner-decisions-still-open">8. Owner decisions still open</h2>
 <ol type="1">
-<li>Chytridiomycetes and Mortierellomycetes: non-target, or keep the stored rule (18,676 / 18,695 / 18,711).</li>
-<li>Which laccase placement the census tables should carry (section 4).</li>
-<li>Whether to apply the BUSCO filter to the other pathway analyses. It is applied only to the <code>t4hn_reductase</code> check.</li>
+<li>Decided 2026-12-05: the Run 2 tree is the single laccase call (section 4). The melanin and metals census tables still carry the older placements until they are regenerated.</li>
+<li>BUSCO filter: run for the melanin, ROS and metals sets as a sensitivity layer (section 3.8). Open: whether any filtered result replaces the unfiltered primary result.</li>
 <li>The step definition for <code>heptaketide_pks</code> (by reaction or by pathway role).</li>
 </ol>
 </section>
