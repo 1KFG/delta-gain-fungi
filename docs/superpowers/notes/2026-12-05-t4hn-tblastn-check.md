@@ -68,3 +68,12 @@ The first version of `t4hn_tblastn_summary.py` computed query coverage from the 
 - Test of t4hn membership: the five reference proteins are not monophyletic on the rooted tree. Their smallest common clade has 84 tips, and 79 of those are not references. A group of references that does not form a clade cannot show that the candidates belong to the reference group.
 - Reading: every candidate joins a clade that holds a t4hn reference, and the outgroup is outside those clades. The reference set itself does not form a clade in this tree. Membership is therefore not established. The result is that the candidates sit in the same broad SDR region as the references. It does not separate t4hn from other family members.
 - Next step if the question stays open: a larger SDR outgroup or a set of reviewed t4hn sequences from more lineages, so the reference group can be tested as a clade.
+
+## Broader SDR outgroup (job 32761932): did not resolve the placement
+
+- Sample: 60 genomes; Pfam PF00106 (adh_short) hits, 7,948 candidates. Removed 3,256 with DIAMOND hits to the t4hn references or the 87 target proteins (e ≤ 1e-5). Kept 4,692. Sampled 40 (one per genome, seed 42).
+- Tree: 136 tips (92 target and reference, 40 new SDR, 4 original OUT_), Q.PFAM+I+G4, UFBoot 1,000. Files in `overlap_check/sdr_outgroup/`.
+- The outgroup is not monophyletic. Its smallest clade holds 131 tips. For 34 of the 40 new SDR sequences, at least 5 of the 10 nearest tips are target proteins. The Pfam adh_short family covers the whole SDR superfamily, so a random SDR does not sit outside the target group.
+- Consequence: the tree cannot be rooted on the outgroup. The candidate joins and the reference-clade test were not computed on a rooted tree, and no membership call follows.
+- Status (owner decision, 2026-12-06): the placement is unresolved. Membership of the six candidates in the t4hn family is not established. Further work needs an outgroup from a clearly different SDR family (for example, reviewed sequences of families with known function) or more reviewed t4hn sequences.
+- Correction: `overlap_proteins.faa` holds 87 sequences. Earlier text in this note and in the synthesis report says 85.
