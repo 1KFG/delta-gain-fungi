@@ -1,0 +1,785 @@
+id	set	phylum	class	order	species	classifier_call_or_family
+E9RBR0	ref				Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) (Neosartorya fumigata)	ascomycete_laccase
+P06811	ref				Neurospora crassa (strain ATCC 24698 / 74-OR23-1A / CBS 708.71 / DSM 1257 / FGSC 987)	ascomycete_laccase
+Q70KY3	ref				Melanocarpus albomyces (Myriococcum albomyces)	ascomycete_laccase
+A0A0B4F1I0	ref				Metarhizium anisopliae (strain ARSEF 549)	ascomycete_laccase
+C3SAH7	ref				Metarhizium anisopliae (Entomophthora anisopliae)	ascomycete_laccase
+E9F648	ref				Metarhizium robertsii (strain ARSEF 23 / ATCC MYA-3075) (Metarhizium anisopliae (strain ARSEF 23))	ascomycete_laccase
+P17489	ref				Aspergillus nidulans (strain FGSC A4 / ATCC 38163 / CBS 112.46 / NRRL 194 / M139) (Emericella nidulans)	ascomycete_laccase
+P78722	ref				Podospora anserina (Pleurage anserina)	ascomycete_laccase
+A0A0B2WJN5	ref				Metarhizium album (strain ARSEF 1941)	ascomycete_laccase
+A0A0B4F5S2	ref				Metarhizium brunneum (strain ARSEF 3297)	ascomycete_laccase
+A0A0B4GLB5	ref				Metarhizium guizhouense (strain ARSEF 977)	ascomycete_laccase
+A0A0B4HQH6	ref				Metarhizium majus (strain ARSEF 297)	ascomycete_laccase
+A0A4Y6F0M8	ref				Ustilaginoidea virens (Rice false smut fungus) (Villosiclava virens)	ascomycete_laccase
+D4APX3	ref				Trichophyton mentagrophytes (strain ATCC MYA-4681 / CBS 112371) (Arthroderma benhamiae)	ascomycete_laccase
+E9E686	ref				Metarhizium acridum (strain CQMa 102)	ascomycete_laccase
+J5JH35	ref				Beauveria bassiana (strain ARSEF 2860) (White muscardine disease fungus) (Tritirachium shiotae)	ascomycete_laccase
+Q03966	ref				Cryphonectria parasitica (Chestnut blight fungus) (Endothia parasitica)	ascomycete_laccase
+Q12570	ref				Botrytis cinerea (Noble rot fungus) (Botryotinia fuckeliana)	ascomycete_laccase
+Q96UM2	ref				Botrytis cinerea (Noble rot fungus) (Botryotinia fuckeliana)	ascomycete_laccase
+Q96WM9	ref				Botrytis cinerea (Noble rot fungus) (Botryotinia fuckeliana)	ascomycete_laccase
+W3X732	ref				Pestalotiopsis fici (strain W106-1 / CGMCC3.15140)	ascomycete_laccase
+G2QFD0	ref				Thermothelomyces thermophilus (strain ATCC 42464 / BCRC 31852 / DSM 1799) (Sporotrichum thermophile)	ascomycete_other_mco
+Q4WZB4	ref				Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) (Neosartorya fumigata)	ascomycete_other_mco
+A0A1S7IUL2	ref				Talaromyces pinophilus (Penicillium pinophilum)	ascomycete_other_mco
+A0A443HK79	ref				Paecilomyces variotii (Byssochlamys spectabilis)	ascomycete_other_mco
+G2WRK6	ref				Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137) (Verticillium wilt)	ascomycete_other_mco
+I1RF62	ref				Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	ascomycete_other_mco
+I1RF64	ref				Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	ascomycete_other_mco
+Q0D1P3	ref				Aspergillus terreus (strain NIH 2624 / FGSC A1156)	ascomycete_other_mco
+W3X7K0	ref				Pestalotiopsis fici (strain W106-1 / CGMCC3.15140)	ascomycete_other_mco
+A0A2G5I8N8	ref				Cercospora beticola (Sugarbeet leaf spot fungus)	ascomycete_other_mco
+A0AAN4PCE0	ref				Aspergillus lentulus	ascomycete_other_mco
+F2SL83	ref				Trichophyton rubrum (strain ATCC MYA-4607 / CBS 118892) (Athlete's foot fungus)	ascomycete_other_mco
+G2WR51	ref				Verticillium dahliae (strain VdLs.17 / ATCC MYA-4575 / FGSC 10137) (Verticillium wilt)	ascomycete_other_mco
+P0DYC3	ref				Talaromyces sp	ascomycete_other_mco
+Q04399	ref				Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	ascomycete_other_mco
+Q0UHZ8	ref				Parastagonospora nodorum (strain SN15 / ATCC MYA-4574 / FGSC 10173) (Glume blotch fungus) (Phaeosphaeria nodorum)	ascomycete_other_mco
+Q2GPS9	ref				Chaetomium globosum (strain ATCC 6205 / CBS 148.51 / DSM 1962 / NBRC 6347 / NRRL 1970) (Soil fungus)	ascomycete_other_mco
+A0A0F7LJ96	ref				Helicoverpa armigera (Cotton bollworm) (Heliothis armigera)	ascorbate_oxidase_plant
+P37064	ref				Cucurbita pepo var. melopepo (Zucchini)	ascorbate_oxidase_plant
+Q49I37	ref				Tribolium castaneum (Red flour beetle)	ascorbate_oxidase_plant
+Q7PS90	ref				Anopheles gambiae (African malaria mosquito)	ascorbate_oxidase_plant
+Q8I8Y1	ref				Manduca sexta (Tobacco hawkmoth) (Tobacco hornworm)	ascorbate_oxidase_plant
+Q8LPL3	ref				Arabidopsis thaliana (Mouse-ear cress)	ascorbate_oxidase_plant
+Q9VLC3	ref				Drosophila melanogaster (Fruit fly)	ascorbate_oxidase_plant
+M4DUF2	ref				Brassica rapa subsp. pekinensis (Chinese cabbage) (Brassica pekinensis)	ascorbate_oxidase_plant
+P14133	ref				Cucumis sativus (Cucumber)	ascorbate_oxidase_plant
+P24792	ref				Cucurbita maxima (Pumpkin) (Winter squash)	ascorbate_oxidase_plant
+Q40588	ref				Nicotiana tabacum (Common tobacco)	ascorbate_oxidase_plant
+I6WZK7	ref				Mycobacterium tuberculosis (strain ATCC 25618 / H37Rv)	bacterial_mco
+P36649	ref				Escherichia coli (strain K12)	bacterial_mco
+P12374	ref				Pseudomonas syringae pv. tomato	bacterial_mco
+Q8ZRS2	ref				Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720)	bacterial_mco
+P59571	ref				Pseudomonas syringae pv. tomato (strain ATCC BAA-871 / DC3000)	bacterial_mco
+Q47452	ref				Escherichia coli	bacterial_mco
+Q69HT9	ref				Staphylococcus aureus	bacterial_mco
+Q8X947	ref				Escherichia coli O157:H7	bacterial_mco
+Q8Z9E1	ref				Salmonella typhi	bacterial_mco
+Q8ZBK0	ref				Yersinia pestis	bacterial_mco
+Q4LAB0	ref				Staphylococcus haemolyticus (strain JCSC1435)	bacterial_mco
+Q6GIX3	ref				Staphylococcus aureus (strain MRSA252)	bacterial_mco
+Q8CQF6	ref				Staphylococcus epidermidis (strain ATCC 12228 / FDA PCI 1200)	bacterial_mco
+D0VWU3	ref				Trametes maxima (White-rot fungus) (Cerrena maxima)	basidiomycete_laccase
+S8FGV1	ref				Fomitopsis schrenkii (Brown rot fungus)	basidiomycete_laccase
+S8FIE4	ref				Fomitopsis schrenkii (Brown rot fungus)	basidiomycete_laccase
+O59896	ref				Pycnoporus cinnabarinus (Cinnabar-red polypore) (Trametes cinnabarina)	basidiomycete_laccase
+Q02079	ref				Thanatephorus cucumeris (Black scurf of potato) (Rhizoctonia solani)	basidiomycete_laccase
+Q02081	ref				Thanatephorus cucumeris (Black scurf of potato) (Rhizoctonia solani)	basidiomycete_laccase
+Q02497	ref				Trametes hirsuta (White-rot fungus) (Coriolus hirsutus)	basidiomycete_laccase
+Q12718	ref				Trametes versicolor (White-rot fungus) (Coriolus versicolor)	basidiomycete_laccase
+Q12739	ref				Pleurotus ostreatus (Oyster mushroom) (Agaricus ostreatus)	basidiomycete_laccase
+P56193	ref				Thanatephorus cucumeris (Black scurf of potato) (Rhizoctonia solani)	basidiomycete_laccase
+Q01679	ref				Phlebia radiata (Wrinkled crust fungus)	basidiomycete_laccase
+Q02075	ref				Thanatephorus cucumeris (Black scurf of potato) (Rhizoctonia solani)	basidiomycete_laccase
+Q12541	ref				Agaricus bisporus (White button mushroom)	basidiomycete_laccase
+Q12542	ref				Agaricus bisporus (White button mushroom)	basidiomycete_laccase
+Q12717	ref				Trametes versicolor (White-rot fungus) (Coriolus versicolor)	basidiomycete_laccase
+Q12719	ref				Trametes versicolor (White-rot fungus) (Coriolus versicolor)	basidiomycete_laccase
+Q12729	ref				Pleurotus ostreatus (Oyster mushroom) (Agaricus ostreatus)	basidiomycete_laccase
+Q99044	ref				Trametes villosa (White-rot fungus)	basidiomycete_laccase
+Q99046	ref				Trametes villosa (White-rot fungus)	basidiomycete_laccase
+Q99049	ref				Trametes villosa (White-rot fungus)	basidiomycete_laccase
+Q99055	ref				Trametes villosa (White-rot fungus)	basidiomycete_laccase
+Q99056	ref				Trametes villosa (White-rot fungus)	basidiomycete_laccase
+P9WEI1	ref				Ampulloclitocybe clavipes (Club foot) (Clitocybe clavipes)	basidiomycete_laccase
+P00450	ref				Homo sapiens (Human)	ceruloplasmin_type
+P13635	ref				Rattus norvegicus (Rat)	ceruloplasmin_type
+Q3V1H3	ref				Mus musculus (Mouse)	ceruloplasmin_type
+Q61147	ref				Mus musculus (Mouse)	ceruloplasmin_type
+Q6MZM0	ref				Homo sapiens (Human)	ceruloplasmin_type
+Q9BQS7	ref				Homo sapiens (Human)	ceruloplasmin_type
+Q9XT27	ref				Ovis aries (Sheep)	ceruloplasmin_type
+Q9Z0Z4	ref				Mus musculus (Mouse)	ceruloplasmin_type
+Q920H8	ref				Rattus norvegicus (Rat)	ceruloplasmin_type
+Q55P57	ref				Cryptococcus deneoformans (strain B-3501A) (Cryptococcus neoformans var. neoformans serotype D)	cryptococcus_laccase
+J9VY90	ref				Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	cryptococcus_laccase
+J9VQZ4	ref				Cryptococcus neoformans (strain H99 / ATCC 208821 / CBS 10515 / FGSC 9487) (Cryptococcus neoformans var. grubii serotype A)	cryptococcus_laccase
+P38993	ref				Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	fungal_fet3_ferroxidase
+P43561	ref				Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	fungal_fet3_ferroxidase
+E9R598	ref				Aspergillus fumigatus (strain ATCC MYA-4609 / CBS 101355 / FGSC A1100 / Af293) (Neosartorya fumigata)	fungal_fet3_ferroxidase
+I1RMG9	ref				Gibberella zeae (strain ATCC MYA-4620 / CBS 123657 / FGSC 9075 / NRRL 31084 / PH-1) (Wheat head blight fungus) (Fusarium graminearum)	fungal_fet3_ferroxidase
+Q09920	ref				Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	fungal_fet3_ferroxidase
+Q4PIF8	ref				Mycosarcoma maydis (Corn smut fungus) (Ustilago maydis)	fungal_fet3_ferroxidase
+Q96WT3	ref				Candida glabrata (strain ATCC 2001 / BCRC 20586 / JCM 3761 / NBRC 0622 / NRRL Y-65 / CBS 138) (Yeast) (Nakaseomyces glabratus)	fungal_fet3_ferroxidase
+K7NCS2	ref				Epichloe festucae (strain E2368)	fungal_fet3_ferroxidase
+P78591	ref				Candida albicans (Yeast)	fungal_fet3_ferroxidase
+Q6CII3	ref				Kluyveromyces lactis (strain ATCC 8585 / CBS 2359 / DSM 70799 / NBRC 1267 / NRRL Y-1140 / WM37) (Yeast) (Candida sphaerica)	fungal_fet3_ferroxidase
+O80434	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+O81081	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q84J37	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9LFD2	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q1PDH6	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q56YT0	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q6ID18	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q8VZA1	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9FJD5	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9FLB5	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9LMS3	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9LYQ2	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9SIY8	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9ZPY2	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+A2XCN6	ref				Oryza sativa subsp. indica (Rice)	plant_laccase
+A2Y9C2	ref				Oryza sativa subsp. indica (Rice)	plant_laccase
+A2Y9C5	ref				Oryza sativa subsp. indica (Rice)	plant_laccase
+B9FJH4	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+P0DKK6	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q0DHL5	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q0IP28	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q0IQU1	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q0JHP8	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q10ND7	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2QUN2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2QYS3	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2QZ80	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2R0L0	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2R0L2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q2RBK2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q339K6	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q53LU4	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q5N7A3	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q5N7B4	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q5N9W4	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q5N9X2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q5ZCW1	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q69L99	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q6Z8L2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q7XE50	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q8RYM9	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q941X2	ref				Oryza sativa subsp. japonica (Rice)	plant_laccase
+Q9FY79	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9LFD1	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+Q9SR40	ref				Arabidopsis thaliana (Mouse-ear cress)	plant_laccase
+F0000039_009930-T1	rep283	Ascomycota	Sordariomycetes	Microascales	Scedosporium aurantiacum	
+F0077350_007018-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Rhizoctonia solani	
+F0108797_006601-T1	rep283	Ascomycota	Sordariomycetes	Magnaporthales	Xenopyricularia zizaniicola	
+F013AB4E_011855-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Chondrostereum purpureum	
+F017FBC4_002528-T1	rep283	Basidiomycota	Agaricomycetes	Gomphales	Phaeoclavulina alboapiculata	
+F017FBC4_002660-T1	rep283	Basidiomycota	Agaricomycetes	Gomphales	Phaeoclavulina alboapiculata	
+F01E0868_001323-T1	rep283	Basidiomycota	Exobasidiomycetes	Exobasidiales	Meira nashicola	
+F033BF16_001907-T1	rep283	Ascomycota	Trigonopsidomycetes	Trigonopsidales	Botryozyma mucatilis	
+F0489859_006014-T1	rep283	Ascomycota	Sordariomycetes	Diaporthales	Cryphonectria radicalis	
+F051D7C0_004011-T1	rep283	Ascomycota	Sordariomycetes	Pleurotheciales	Phaeoisaria parallela	
+F0551682_001879-T1	rep283	Basidiomycota	Tremellomycetes	Holtermanniales	Holtermanniella sp. CLIB4445	
+F06EEEA5_009541-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Marasmius sp. AFHP31	
+F0739509_013198-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Suillus brevipes	
+F077008D_009095-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Ceratobasidium sp. 428	
+F085045E_003858-T1	rep283	Basidiomycota	Pucciniomycetes	Pucciniales	Cronartium ribicola	
+F08C3DBB_004755-T1	rep283	Ascomycota	Lipomycetes	Lipomycetales	Myxozyma mucilagina	
+F08F75B6_009208-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Suillus subaureus	
+F0903E90_005377-T1	rep283	Ascomycota	Trigonopsidomycetes	Trigonopsidales	Trigonopsis vinaria	
+F0A37E5F_007188-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Baeospora myosura	
+F0A7E44C_004696-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Strobilurus luchuensis	
+F0B15B6C_001954-T1	rep283	Basidiomycota	Microbotryomycetes	Kriegeriales	Phenoliferia glacialis	
+F0B95F20_005225-T1	rep283	Basidiomycota	Microbotryomycetes	Kriegeriales	Phenoliferia psychrophenolica	
+F0CBC149_009986-T1	rep283	Ascomycota	Orbiliomycetes	Orbiliales	Arthrobotrys sphaeroides	
+F0D9563D_009157-T1	rep283	Basidiomycota	Agaricomycetes	Sebacinales	Serendipita sp. 400	
+F0E02B61_004657-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Phylloporus gajari	
+F0FC3ABB_000341-T1	rep283	Ascomycota	Leotiomycetes	Helotiales	Chlorociboria aeruginascens	
+F10D3B66_002920-T1	rep283	Ascomycota	Leotiomycetes	Marthamycetales	Cyclaneusma minus	
+F1133B7D_009944-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Hydnum repandum	
+F132E050_010326-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Myochromella boudieri	
+F139FBB9_008028-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Leccinum olivaceoglutinosum	
+F142BBA5_002438-T1	rep283	Basidiomycota	Microbotryomycetes	Microbotryomycetes incertae sedis	Microbotryomycetes sp. JL201	
+F165E458_001511-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Agaricales sp. HM26-F1	
+F165E458_006988-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Agaricales sp. HM26-F1	
+F16C71CA_008411-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Rubroboletus pulcherrimus	
+F17363DD_004433-T1	rep283	Ascomycota	Trigonopsidomycetes	Trigonopsidales	Trigonopsis variabilis	
+F1760C57_007112-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium sp. JEL0117	unassigned
+F1760EAB_006289-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Flagelloscypha sp. PMI_526	
+F17C6EAB_005208-T1	rep283	Basidiomycota	Microbotryomycetes	Sporidiobolales	Rhodosporidiobolus nylandii	
+F1815028_001895-T1	rep283	Glomeromycota	Glomeromycetes	Entrophosporales	Entrophospora sp. SA101	
+F1836F69_014583-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Suillus ampliporus	
+F18A5EC4_006317-T1	rep283	Basidiomycota	Exobasidiomycetes	Tilletiales	Tilletia horrida	
+F1942C05_002984-T1	rep283	Zoopagomycota	Zoopagomycetes	Zoopagales	Piptocephalis cylindrospora	
+F1996767_003656-T1	rep283	Mucoromycota	Umbelopsidomycetes	Umbelopsidales	Umbelopsis isabellina	
+F1996767_008375-T1	rep283	Mucoromycota	Umbelopsidomycetes	Umbelopsidales	Umbelopsis isabellina	
+F20CE445_024462-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Mycena latifolia	
+F2186B22_016625-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Dentiscutata heterogama	
+F21A2C26_003891-T1	rep283	Basidiomycota	Peribolosporomycetes	Peribolosporales	Peribolospora baueri	
+F232E018_020345-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Dentiscutata erythropus	
+F2473677_008965-T1	rep283	Basidiomycota	Agaricomycetes	Russulales	Vararia minispora	
+F2476AC8_004040-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Podaxis sp. MADm22	
+F24FDE19_003847-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Boletales sp. KT-2023a	
+F25738B3_003361-T1	rep283	Ascomycota	Coniocybomycetes	Coniocybales	Sclerophora amabilis	
+F258EECB_005481-T1	rep283	Ascomycota	Lecanoromycetes	Ostropales	Stictis urceolata	
+F268574B_011200-T1	rep283	Mucoromycota	Endogonomycetes	Endogonales	Jimgerdemannia flammicorona	
+F2750ECB_004067-T1	rep283	Ascomycota	Dipodascomycetes	Dipodascales	Sugiyamaella valdiviana	
+F27DB97D_016518-T1	rep283	Basidiomycota	Agaricomycetes	Polyporales	Ganoderma boninense	
+F291B200_011123-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Pyrenochaeta sp. MPI-SDFR-AT-0127	
+F2A4F6F0_036486-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Mycena polygramma	
+F2A80B3D_004437-T1	rep283	Basidiomycota	Agaricomycetes	Polyporales	Ganoderma meredithae	
+F2B5954F_001266-T1	rep283	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium tenue	ascomycete_laccase
+F2D1A5D6_005803-T1	rep283	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Boothiomyces sp. JEL0866	unassigned
+F2D1A5D6_007320-T1	rep283	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Boothiomyces sp. JEL0866	fungal_fet3_ferroxidase
+F2DF53F9_003173-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Lanmaoa miniatopallescens	
+F30D4C03_001973-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Quaeritorhiza haematococci	basidiomycete_laccase
+F3253B6A_003652-T1	rep283	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium microbalum	unassigned
+F33D5451_009465-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Ceratobasidium sp. AG-Bb	
+F35B5D42_003263-T1	rep283	Basidiomycota	Tremellomycetes	Tremellales	Kwoniella newhampshirensis	
+F360FD8E_002968-T1	rep283	Basidiomycota	Exobasidiomycetes	Exobasidiales	Exobasidium cylindrosporum	
+F362112C_009165-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Phaeolepiota aurea	
+F364B80E_002333-T1	rep283	Basidiomycota	Ustilaginomycetes	Ustilaginales	Mycosarcoma maydis	
+F374AC72_006755-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Ceratobasidium sp. 423	
+F389CB0D_004379-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Cutaneotrichosporon cutaneum	
+F3B564FE_000854-T1	rep283	Basidiomycota	Agaricomycetes	Gomphales	Ramaria sp. MG151	
+F3CBA606_006574-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Apiotrichum siamense	
+F3EFA7DF_005204-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiales	Physocladia obscura	unassigned
+F3F2DEB6_005123-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Termitomyces sp. IC0026	
+F4173319_000630-T1	rep283	Ascomycota	Neolectomycetes	Neolectales	Neolecta irregularis	
+F4317B24_003243-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F46AF962_002782-T1	rep283	Zoopagomycota	Zoopagomycetes	Zoopagales	Acaulopage tetraceros	
+F47C9585_005642-T1	rep283	Basidiomycota	Agaricomycetes	Hymenochaetales	Trichaptum fuscoviolaceum	
+F4909EF4_004680-T1	rep283	Basidiomycota	Classiculomycetes	Classiculales	Classicula fluitans	
+F498E28D_007042-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	basidiomycete_laccase
+F4A9C2EC_007374-T1	rep283	Basidiomycota	Tremellomycetes	Tremellales	Kockovaella fuzhouensis	
+F4AA2B5F_001904-T1	rep283	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella sp. NVP85	ascomycete_other_mco
+F4AEDF05_006159-T1	rep283	Ascomycota	Lipomycetes	Lipomycetales	Myxozyma melibiosi	
+F4E48CF3_000486-T1	rep283	Ascomycota	Dothideomycetes	Venturiales	Verruconis gallopava	
+F4E6557F_018142-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Hymenopellis radicata	
+F4E85141_010064-T1	rep283	Ascomycota	Sordariomycetes	Xylariales	Xylaria telfairii	
+F51C1B64_004408-T1	rep283	Ascomycota	Eurotiomycetes	Eurotiales	Penicillium soppii	
+F54D9685_013585-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Psilocybe subaeruginosa	
+F54F460E_007136-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Periconia sp. TS-2	
+F5659BD7_001029-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Hohenbuehelia grisea	
+F56D313E_004448-T1	rep283	Basidiomycota	Exobasidiomycetes	Golubeviales	Golubevia sp. BC0812	
+F56D313E_008170-T1	rep283	Basidiomycota	Exobasidiomycetes	Golubeviales	Golubevia sp. BC0812	
+F5921132_011919-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Megacollybia marginata	
+F5A00E72_002272-T1	rep283	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium endobioticum	unassigned
+F5A1C374_005096-T1	rep283	Ascomycota	Sordariomycetes	Microascales	Scopulariopsis sp.	
+F5B27EDD_009065-T1	rep283	Ascomycota	Pezizomycetes	Pezizales	Tarzettaceae sp. PLDXAR	
+F5C4F326_005842-T1	rep283	Blastocladiomycota	Blastocladiomycetes	Blastocladiales	Sorochytrium milnesiophthora	
+F5C64448_018754-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Pholiota molesta	
+F5CF0355_007800-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Acrocalymma vagum	
+F5EA3BCC_004442-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Lepiota subincarnata	
+F5EA3BCC_006760-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Lepiota subincarnata	
+F5ED3122_000409-T1	rep283	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia erecta	
+F5FB4ECD_000325-T1	rep283	Ascomycota	Lipomycetes	Lipomycetales	Lipomyces oligophaga	
+F60E3B6D_005108-T1	rep283	Ascomycota	Eurotiomycetes	Chaetothyriales	Exophiala alcalophila	
+F61AF2BB_010672-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Panaeolus cyanescens	
+F6433100_011173-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Rhizoctonia solani	
+F650D06E_000392-T1	rep283	Ascomycota	Dothideomycetes	Dothideomycetes incertae sedis	Coniosporium apollinis	
+F65C6083_000145-T1	rep283	Ascomycota	Sordariomycetes	Coniochaetales	Coniochaeta ligniaria	
+F65EBA67_002033-T1	rep283	Ascomycota	Sordariomycetes	Xylariales	Hypoxylon sp. FL1150	
+F685E130_012353-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Strobilurus pachycystidiatus	
+F68864FE_000516-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Mycena galericulata	
+F698E0A2_001956-T1	rep283	Ascomycota	Pezizomycetes	Pezizales	Morchella pulchella	
+F6C9BBFC_009194-T1	rep283	Basidiomycota	Agaricomycetes	Sebacinales	Serendipita sp. 411	
+F6CBF814_008275-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Termitomyces sp. T159_Od127	
+F6F35840_000333-T1	rep283	Ascomycota	Arthoniomycetes	Arthoniomycetes incertae sedis	Arthoniomycetes sp. BF10	
+F6FE452E_000576-T1	rep283	Ascomycota	Dipodascomycetes	Dipodascales	Zygoascus flipseniorum	
+F7005949_003429-T1	rep283	Basidiomycota	Agaricomycetes	Hymenochaetales	Sanghuangporus lonicericola	
+F7040976_006896-T1	rep283	Ascomycota	Dothideomycetes	Trypetheliales	Astrothelium macrocarpum	
+F71754B8_003356-T1	rep283	Ascomycota	Pichiomycetes	Alaninales	Nakazawaea peltata	
+F72407AE_005252-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Suillus luteus	
+F728D46E_000673-T1	rep283	Ascomycota	Dothideomycetes	Cladosporiales	Cryoendolithus antarcticus	
+F728D46E_016311-T1	rep283	Ascomycota	Dothideomycetes	Cladosporiales	Cryoendolithus antarcticus	
+F73E06F8_010667-T1	rep283	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus irregularis	
+F74CFF13_006033-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Mycena sanguinolenta	
+F759C47D_003967-T1	rep283	Mucoromycota	Umbelopsidomycetes	Umbelopsidales	Umbelopsis nana	
+F75D53DE_003851-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Benniella sp.	basidiomycete_laccase
+F7688EEB_000772-T1	rep283	Ascomycota	Sordariomycetes	Microascales	Endoconidiophora polonica	
+F76D1687_001291-T1	rep283	Basidiomycota	Geminibasidiomycetes	Geminibasidiales	Basidioascus undulatus	
+F76D1687_001955-T1	rep283	Basidiomycota	Geminibasidiomycetes	Geminibasidiales	Basidioascus undulatus	basidiomycete_laccase
+F791089A_001989-T1	rep283	Ascomycota	Dothideomycetes	Capnodiales	Polychaeton citri	
+F7B103CA_006995-T1	rep283	Basidiomycota	Agaricostilbomycetes	Agaricostilbales	Cystobasidiopsis lactophilus	
+F7B42DBA_006909-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Sutorius australiensis	
+F7BBAD03_012703-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Psilocybe subaeruginosa	
+F7C34BD4_012392-T1	rep283	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Rhizophlyctis rosea	unassigned
+F7D2E9F5_014270-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Suillus lakei	
+F7D627C1_011092-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Psilocybe subaeruginosa	
+F7D7056F_007241-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora colombiana	
+F7D7056F_008638-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora colombiana	
+F7DDD747_002045-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Tephrocybe sp. NHM501043	
+F7E47E53_005289-T1	rep283	Ascomycota		Antarctolithicomycotina incertae sedis	Ascomycota sp. Antarctolithica obscura	
+F7FE53D3_006743-T1	rep283	Ascomycota	Dothideomycetes	Gloniales	Glonium stellatum	
+F8027CAE_005169-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiales	Dinochytrium kinnereticum	ascomycete_other_mco
+F8054907_002811-T1	rep283	Basidiomycota	Agaricomycetes	Sistotremastrales	Sertulicium niveocremeum	
+F80A6CDA_010056-T1	rep283	Basidiomycota	Agaricomycetes	Russulales	Russula virescens	
+F81354A2_023601-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Rhodocollybia butyracea	
+F832077F_010549-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Psilocybe subaeruginosa	
+F8412E80_003131-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Tubosaeta brunneosetosa	
+F85C2864_005126-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Cutaneotrichosporon sp. PL3408A	
+F86810A6_002058-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Termitomyces eurrhizus	
+F86A122A_000368-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Neostagonosporella sichuanensis	
+F884BED1_005211-T1	rep283	Mortierellomycota	Mortierellomycetes	Mortierellales	Haplosporangium bisporale	unassigned
+F8AB2242_005235-T1	rep283	Basidiomycota	Agaricomycetes	Polyporales	Grammothele lineata	
+F8B1B30A_004134-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Scleroderma citrinum	
+F8BFD527_009304-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora eburnea	
+F8D640A0_009982-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis luteolus	unassigned
+F8EF838E_002880-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Trichosporon asahii	
+F9024374_003931-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Schizophyllum commune	
+F91CC37C_005721-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Termitomyces sp. IC0034	
+F91E360A_007809-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Boletus aff. separans	
+F931C0AB_015386-T1	rep283	Basidiomycota	Agaricomycetes	Russulales	Russula griseocarnosa	
+F931F230_000002-T1	rep283	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Spizellomyces punctatus	unassigned
+F9401A9E_005790-T1	rep283	Mucoromycota	Mucoromycetes	Mucorales	Dichotomocladium elegans	
+F94BE4A7_009556-T1	rep283	Basidiomycota	Agaricomycetes	Gloeophyllales	Neolentinus lepideus	
+F94CEE97_002109-T1	rep283	Basidiomycota	Microbotryomycetes	Microbotryales	Microbotryum violaceum	
+F94D4984_005157-T1	rep283	Basidiomycota	Agaricomycetes	Hymenochaetales	Sanghuangporus baumii	
+F9501FD8_001643-T1	rep283	Ascomycota	Dipodascomycetes	Dipodascales	Blastobotrys peoriensis	
+F9518238_003352-T1	rep283	Ascomycota	Saccharomycetes	Saccharomycetales	Candida sp.	
+F9537470_010568-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Irineochytrium annulatum	basidiomycete_laccase
+F975C002_002005-T1	rep283	Basidiomycota	Peribolosporomycetes	Peribolosporales	Peribolospora baueri	
+F98229B4_002432-T1	rep283	Ascomycota	Lecanoromycetes	Rhizocarpales	Toensbergia leucococca	
+F983C1B1_006262-T1	rep283	Ascomycota	Saccharomycetes	Phaffomycetales	Hansenula ciferrii	
+F9A17E9D_005314-T1	rep283	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoophagus insidians	
+F9B8CE75_008730-T1	rep283	Ascomycota	Eurotiomycetes	Chaetothyriales	Exophiala calicioides	
+F9BA59DE_010921-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia gamsii	basidiomycete_laccase
+F9C04C1D_000102-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Amanita phalloides	
+F9CE7EF4_006290-T1	rep283	Ascomycota	Dothideomycetes	Dothideales	Aureobasidium castaneae	
+F9D4E4C8_010875-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F9DD6930_010303-T1	rep283	Basidiomycota	Pucciniomycetes	Pucciniales	Puccinia striiformis	
+F9E20838_004440-T1	rep283	Ascomycota	Saccharomycetes	Saccharomycetales	Torulaspora microellipsoides	
+F9E4744C_002356-T1	rep283	Basidiomycota	Pucciniomycetes	Pucciniales	Hemileia vastatrix	
+F9F7649B_006192-T1	rep283	Glomeromycota	Glomeromycetes	Archaeosporales	Ambispora gerdemannii	
+FA186146_087086-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+FA1B47E3_010288-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Ampulloclitocybe clavipes	
+FA21D079_000559-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Infundibulicybe gibba	
+FA25D4D8_001045-T1	rep283	Basidiomycota	Tremellomycetes	Tremellales	Cryptococcus neoformans	
+FA317EBD_004513-T1	rep283	Ascomycota	Sordariomycetes	Diaporthales	Gnomoniopsis sp. YN0743	
+FA44B50B_007381-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Spongiforma cf. squarepantsii	
+FA44B50B_011577-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Spongiforma cf. squarepantsii	
+FA4CCE0F_014069-T1	rep283	Glomeromycota	Glomeromycetes	Glomerales	Funneliformis geosporum	
+FA4F75D2_001075-T1	rep283	Ascomycota	Lipomycetes	Lipomycetales	Dipodascopsis uninucleata	
+FA54C30E_000678-T1	rep283	Ascomycota	Dipodascomycetes	Dipodascales	Trichomonascaceae sp. UFMG-CM-Y2876	
+FA5786B1_013862-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Lyophyllum semitale	
+FA68F750_001454-T1	rep283	Ascomycota	Pichiomycetes	Serinales	Schwanniomyces etchellsii	
+FA68FD6C_012909-T1	rep283	Ascomycota	Eurotiomycetes	Eurotiales	Penicillium sp. S1316	
+FAC27BB4_004953-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Moniliophthora roreri	
+FACB5838_005879-T1	rep283	Basidiomycota	Tremellomycetes	Tremellales	Phaeotremella skinneri	
+FAD1CB17_001694-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Bimuria novae-zelandiae	
+FAD40812_013304-T1	rep283	Ascomycota	Dothideomycetes	Mycosphaerellales	Pseudocercospora macadamiae	
+FAEF46D5_012887-T1	rep283	Basidiomycota	Agaricomycetes	Polyporales	Ganoderma lucidum	
+FAF46FCE_007166-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Boletaceae sp. TRTC168347	
+FB2EE30E_004257-T1	rep283	Ascomycota	Eurotiomycetes	Eurotiales	Rasamsonia emersonii	
+FB3261E7_005702-T1	rep283	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2336	
+FB335B11_007773-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Phylloporus sp. KM206838	
+FB359B16_019039-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Tricholoma terreum	
+FB583D9A_004471-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Tricholoma sp. MG77	
+FB60C082_011113-T1	rep283	Ascomycota	Eurotiomycetes	Chaetothyriales	Chaetothyriales sp. BF4	
+FB72CF39_006513-T1	rep283	Ascomycota	Leotiomycetes	Helotiales	Articulospora tetracladia	
+FB74883D_001689-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia amoeboidea	basidiomycete_laccase
+FB848A4A_006078-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Termitomyces sp. IC0032	
+FBC16A10_001241-T1	rep283	Ascomycota	Dipodascomycetes	Dipodascales	Dengshuqunia hispaniensis	
+FBC61A59_011240-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Trichosporon coremiiforme	
+FBD2A023_008324-T1	rep283	Ascomycota	Eurotiomycetes	Chaetothyriales	Cladophialophora sylvestris	
+FBE257F7_005890-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Hypsizygus marmoreus	
+FBF1FC94_000902-T1	rep283	Basidiomycota	Ustilaginomycetes	Violaceomycetales	Violaceomyces palustris	
+FC104475_008772-T1	rep283	Ascomycota	Orbiliomycetes	Orbiliales	Orbilia ellipsospora	
+FC1BDCFF_008226-T1	rep283	Basidiomycota	Pucciniomycetes	Pucciniales	Cronartium pini	
+FC41EFBB_004883-T1	rep283	Mortierellomycota	Mortierellomycetes	Mortierellales	Entomortierella parvispora	unassigned
+FC554CB3_008568-T1	rep283	Ascomycota	Eurotiomycetes	Eurotiales	Penicilliopsis zonata	
+FC59F19B_010879-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Leucocoprinus digitatocystis	
+FC6B0312_006020-T1	rep283	Ascomycota	Taphrinomycetes	Taphrinales	Taphrina betulina	
+FC82CE09_001497-T1	rep283	Ascomycota	Pezizomycetes	Pezizales	Ascobolus immersus	
+FC82CE09_009751-T1	rep283	Ascomycota	Pezizomycetes	Pezizales	Ascobolus immersus	
+FC847EB9_009980-T1	rep283	Basidiomycota	Agaricomycetes	Geastrales	Sphaerobolus stellatus	
+FC847EB9_010993-T1	rep283	Basidiomycota	Agaricomycetes	Geastrales	Sphaerobolus stellatus	
+FC8502C1_001536-T1	rep283	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	fungal_fet3_ferroxidase
+FC8B8027_012959-T1	rep283	Monoblepharomycota	Monoblepharidomycetes	Monoblepharidales	Gonapodya prolifera	
+FC96D4A1_011128-T1	rep283	Mucoromycota	Mucoromycetes	Mucorales	Apophysomyces trapeziformis	
+FC989D57_002057-T1	rep283	Ascomycota	Arthoniomycetes	Arthoniales	Coniocarpon cinnabarinum	
+FCAE58FD_005837-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Candolleomyces aberdarensis	
+FCB3EEE6_007345-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Leucoagaricus bulbosus	
+FCB48958_002983-T1	rep283	Ascomycota	Pezizomycetes	Pezizales	Tuber aestivum	
+FCD6A1C3_005768-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Chlorophyllum brunneum	
+FD02B3F8_004370-T1	rep283	Ascomycota	Dothideomycetes	Pleosporales	Exserohilum turcicum	
+FD084762_010539-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Psilocybe maluti	
+FD179ECA_009763-T1	rep283	Basidiomycota	Agaricomycetes	Polyporales	Phanerochaete sordida	
+FD1C4E3C_004701-T1	rep283	Ascomycota	Sordariomycetes	Hypocreales	Simplicillium lanosoniveum	
+FD1E6533_005890-T1	rep283	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora morrowiae	
+FD26BEEA_001450-T1	rep283	Basidiomycota	Exobasidiomycetes	Microstromatales	Parajaminaea phylloscopi	
+FD2C16A1_010290-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Xanthoconium separans	
+FD5D1F33_003030-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Blastosporella zonata	
+FD66DAEE_005989-T1	rep283	Basidiomycota	Tremellomycetes	Tremellales	Fonsecazyma sp. YL-2025a	
+FDAC4746_007151-T1	rep283	Ascomycota	Sordariomycetes	Sordariales	Podospora didyma	
+FDB986F7_015426-T1	rep283	Basidiomycota	Agaricomycetes	Hysterangiales	Hysterangium stoloniferum	
+FDE53A2E_007212-T1	rep283	Ascomycota	Sordariomycetes	Xylariales	Xylaria escharoidea	
+FDF60022_003645-T1	rep283	Ascomycota	Sordariomycetes	Microascales	Basipetospora chlamydospora	
+FDFA1A9D_003115-T1	rep283	Ascomycota	Eurotiomycetes	Verrucariales	cf. Muellerella sp. BF14	
+FDFDC980_023563-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Mycena maculata	
+FDFEB1F5_001976-T1	rep283	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	unassigned
+FDFEB1F5_009038-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+FE034506_002301-T1	rep283	Ascomycota	Eurotiomycetes	Chaetothyriales	Epibryon interlamellare	
+FE042A26_006221-T1	rep283	Ascomycota	Lipomycetes	Lipomycetales	Babjevia anomala	
+FE119F1F_006842-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Coprinus comatus	
+FE4C6AAA_002020-T1	rep283	Basidiomycota	Malasseziomycetes	Malasseziales	Malassezia globosa	
+FE5572C1_003768-T1	rep283	Ascomycota	Dothideomycetes	Mycosphaerellales	Teratosphaeria gauchensis	
+FE59C9BB_004001-T1	rep283	Ascomycota	Pichiomycetes	Serinales	Cephaloascus albidus	
+FE67E9EE_004782-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Leccinum ambiguum	
+FE719DCE_007131-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	unassigned
+FE719DCE_013837-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	unassigned
+FE7725A6_003502-T1	rep283	Basidiomycota	Agaricomycetes	Sistotremastrales	Sistotremastrum suecicum	
+FE9439F8_003935-T1	rep283	Basidiomycota	Tremellomycetes	Trichosporonales	Pascua guehoae	
+FEA489D0_001308-T1	rep283	Basidiomycota	Microbotryomycetes	Kriegeriales	Glaciozyma watsonii	
+FEAE894E_013683-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Hypsizygus marmoreus	
+FEB4A94B_003780-T1	rep283	Ascomycota	Dothideomycetes	Mycosphaerellales	Zymoseptoria crescenta	
+FEDEE90A_003329-T1	rep283	Ascomycota	Sordariomycetes	Hypocreales	Cordyceps tenuipes	
+FEF8F4D3_001804-T1	rep283	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Polyrhizophydium stewartii	unassigned
+FF1A552B_006411-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Marasmius oreades	
+FF2044E9_003598-T1	rep283	Basidiomycota	Agaricomycetes	Hymenochaetales	Rickenella mellea	
+FF2A7A5E_005739-T1	rep283	Basidiomycota	Tremellomycetes	Filobasidiales	Piskurozyma capsuligena	
+FF459FE5_008424-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Rhizoctonia solani	
+FF4AA66C_005195-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Rhizopogon sp. AM-2018a	
+FF6E4A88_011998-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Macrocybe gigantea	
+FF749382_006469-T1	rep283	Basidiomycota	Agaricomycetes	Cantharellales	Rhizoctonia solani	
+FF74A872_001551-T1	rep283	Ascomycota	Sordariomycetes	Hypocreales	Cylindrodendrum hubeiense	
+FF7B29BA_008249-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Coprinus comatus	
+FF836252_003216-T1	rep283	Basidiomycota	Agaricomycetes	Boletales	Leccinum subatratum	
+FF93B69A_012821-T1	rep283	Basidiomycota	Agaricomycetes	Agaricales	Hypsizygus marmoreus	
+FF98D640_002515-T1	rep283	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoopage sp. CT-All	
+FF9F6419_011383-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Podila clonocystis	basidiomycete_laccase
+FFBB52D7_010506-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	basidiomycete_laccase
+FFD05F24_001031-T1	rep283	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytridiales sp. JEL 0842	unassigned
+FFFB0CD2_010808-T1	focal	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Borealophlyctis nickersoniae	basidiomycete_laccase
+FB74883D_007045-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia amoeboidea	
+F797C73E_001305-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Zygophlyctidales	Zygophlyctis sp. KS116	
+FB649BE5_001634-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Chytridiomycetes sp.	
+FBA0BA73_010460-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Phlyctochytrium planicorne	fungal_fet3_ferroxidase
+F67CED83_001581-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Haplosporangium gracile	
+F797C73E_005287-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Zygophlyctidales	Zygophlyctis sp. KS116	
+F3EFA7DF_011727-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Physocladia obscura	
+FF7091F2_002035-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella sp. 14UC	unassigned
+F9C71CB2_031451-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus irregularis	
+FF465DA3_001498-T1	nondikarya_rep					
+F18B2F03_008093-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Racocetra persica	
+F9A17E9D_001518-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoophagus insidians	
+FA4CCE0F_014294-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Funneliformis geosporum	
+F277D783_006154-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis helioformis	
+F5C6AA96_004346-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Podochytrium sp. JEL0797	basidiomycete_laccase
+F4B33F37_004857-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Powellomyces hirtus	
+F2D4453A_002622-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Cetraspora pellucida	
+FAFA5985_006584-T1	nondikarya_rep	Calcarisporiellomycota	Calcarisporiellomycetes	Calcarisporiellales	Calcarisporiella thermophila	
+F23D806B_010473-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Circinella minor	
+FE719DCE_007132-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	
+FA3CC5B2_001453-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Halteromyces radiatus	
+F8D640A0_005031-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis luteolus	
+FC3A2542_015504-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Obelidium mucronatum	
+F4166311_015255-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus clarus	
+FE5E6180_017805-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+FA186146_042058-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+FEC49E8E_010717-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Endogone sp. FLAS-F59071	
+F22945DF_008011-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Bifiguratus adelaidae	
+F54AFF74_005985-T1	nondikarya_rep	NoPhylum			fungal sp. IPV F-433	
+F9A17E9D_007413-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoophagus insidians	
+F6B93D6D_007069-T1	nondikarya_rep					
+F186E471_005524-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Stylopage hadra	
+FE41F6C9_011739-T1	nondikarya_rep					
+FF98D640_001552-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoopage sp. CT-All	
+F2B5954F_008996-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium tenue	ascomycete_laccase
+F54AFF74_005217-T1	nondikarya_rep	NoPhylum			fungal sp. IPV F-433	
+FA81F55E_004536-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Gongronella butleri	
+F3F252DC_005542-T1	nondikarya_rep	Chytridiomycota	Caulochytriomycetes	Caulochytriales	Caulochytrium protostelioides	
+FCC8231C_000710-T1	nondikarya_rep	Aphelidiomycota	Aphelidea	Aphelidea incertae sedis	Amoeboaphelidium occidentale	
+F3253B6A_001435-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium microbalum	
+FA4E09D3_006158-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Phascolomyces articulosus	
+F771CC9E_001678-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia guatemalensis	
+F232E018_005802-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Dentiscutata erythropus	
+F8D640A0_001904-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis luteolus	
+FF98D640_005781-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoopage sp. CT-All	
+F22B2D3A_006968-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Boothiomyces macroporosus	fungal_fet3_ferroxidase
+F50540CB_001403-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia erecta	
+F61C387F_021231-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus irregularis	
+F75C1626_003655-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Podila humilis	ascomycete_other_mco
+F5655B54_012823-T1	nondikarya_rep	Monoblepharomycota	Hyaloraphidiomycetes	Hyaloraphidiales	Hyaloraphidium curvatum	
+F2BF32B8_004060-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F50540CB_000537-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia erecta	
+FD3FEA21_006839-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1972	
+FB3261E7_004234-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2336	
+FFB2AB77_007062-T1	nondikarya_rep	Aphelidiomycota	Aphelidea	Aphelidea incertae sedis	Aphelidium insulamus	
+FFC03817_004163-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces helicus	
+F74814D0_011765-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella parvicylindrica	
+F4081E1D_004391-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella sp. NVP41	unassigned
+FA4E09D3_009123-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Phascolomyces articulosus	
+F3B19FD7_013122-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium replicatum	
+FE0E32D4_001724-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Martensiomyces pterosporus	
+F3253B6A_006803-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium microbalum	unassigned
+FE0889C4_002040-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Cokeromyces recurvatus	
+F6DCEF1C_006967-T1	nondikarya_rep	Basidiobolomycota	Basidiobolomycetes	Basidiobolales	Basidiobolus sp. ARSEF 9912	
+F9B79CF9_008226-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+F5C9B3FE_002282-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Glomus cerebriforme	
+F8B45790_001404-T1	nondikarya_rep					
+FA9035DC_008849-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Cunninghamella echinulata	
+F359FEE0_015988-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+FE41F6C9_017136-T1	nondikarya_rep					
+F5C6AA96_006354-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Podochytrium sp. JEL0797	basidiomycete_laccase
+FE3D2DE5_004215-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1821	
+F280C406_005858-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Choanephora cucurbitarum	
+F5387F0C_005873-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Mycotypha africana	
+F4166311_000219-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus clarus	
+F6D07108_003217-T1	nondikarya_rep					
+FA81F55E_008001-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Gongronella butleri	
+FD6728B3_002952-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium endobioticum	unassigned
+FC8B8027_007097-T1	nondikarya_rep	Monoblepharomycota	Monoblepharidomycetes	Monoblepharidales	Gonapodya prolifera	
+F6FDE529_001255-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Kickxella alabastrina	
+F4D8AF16_004845-T1	nondikarya_rep	Basidiobolomycota	Basidiobolomycetes	Basidiobolales	Basidiobolus heterosporus	
+F8589389_000773-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1878	
+F57A2A8C_001276-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Lobulomycetales	Lobulomycetales sp.	
+F7F7C035_002701-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Gongronella sp. w5	
+F5ED3122_000016-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia erecta	
+FBDE6CDC_000915-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Racocetra fulgida	
+FF473FF1_003711-T1	nondikarya_rep	NoPhylum			Pleurotus ostreatus_Saccharomyces cerevisiae fusant	
+F37F92FF_002991-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Homolaphlyctis polyrhiza	
+F4D866EA_007651-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytridium lagenaria	
+F35F2201_004783-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Absidia sp. UoMAU379	
+F2EB4D2E_000816-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2702	
+F2BF32B8_005673-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+FC303ED2_013106-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Archaeosporales	Geosiphon pyriformis	
+FA186146_059295-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+FEC49E8E_002528-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Endogone sp. FLAS-F59071	
+FA4CCE0F_009414-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Funneliformis geosporum	
+F2BF32B8_014307-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F359FEE0_013927-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+FE4B8CC9_000358-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Syncephalastrum racemosum	
+F359FEE0_013850-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+FEACB2E7_010754-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Cunninghamella blakesleeana	
+F1D30920_007825-T1	nondikarya_rep	Kickxellomycota	Harpellomycetes	Harpellales	Smittium angustum	
+F6C0647F_005874-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Cryptocalciella humilis	unassigned
+FA5BF1FD_008273-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus irregularis	
+F30D4C03_005467-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Quaeritorhiza haematococci	
+F186E471_009430-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Stylopage hadra	
+FF473FF1_002686-T1	nondikarya_rep	NoPhylum			Pleurotus ostreatus_Saccharomyces cerevisiae fusant	
+F2EB4D2E_001019-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2702	
+F65A18B5_000352-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	
+FE41F6C9_017093-T1	nondikarya_rep					
+F5845C02_004287-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2424	
+FE719DCE_001529-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	
+F1815028_006152-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Entrophosporales	Entrophospora sp. SA101	
+F65A18B5_010250-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	
+F07B100A_009564-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Absidia glauca	
+F8D640A0_002021-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis luteolus	
+F120A448_006291-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Syncephalastrum monosporum	
+FE41F6C9_016850-T1	nondikarya_rep					
+F7609CBB_012686-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Polychytriales	Polychytrium aggregatum	
+FB9DECEF_006846-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Terramyces sp. JEL0728	
+F54AFF74_004783-T1	nondikarya_rep	NoPhylum			fungal sp. IPV F-433	
+F93EEF80_007077-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Phycomyces nitens	
+FF241265_004225-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Fennellomyces sp. T-0311	
+F87CC697_015218-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium globosum	
+F9D4E4C8_010554-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F2BF32B8_012086-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+FE41F6C9_004752-T1	nondikarya_rep					
+FE719DCE_001595-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	unassigned
+F3547434_003350-T1	nondikarya_rep					
+FF74C8A6_005274-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Lobulomycetales	Lobulomyces angularis	
+F67353AC_001448-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Batkoa obscura	
+FE41F6C9_006626-T1	nondikarya_rep					
+F2B5954F_012722-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium tenue	ascomycete_laccase
+F359FEE0_020717-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+FE717782_007118-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Jimgerdemannia flammicorona	
+FC8B8027_006325-T1	nondikarya_rep	Monoblepharomycota	Monoblepharidomycetes	Monoblepharidales	Gonapodya prolifera	
+FB9DECEF_001698-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Terramyces sp. JEL0728	
+FD3A14F2_018171-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora rosea	
+FE5E6180_012529-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+F888095F_000859-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Phycomyces blakesleeanus	
+F9197CED_004714-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1199	
+FE27A8BE_006091-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Capillidium rhysosporum	
+F2B5954F_002957-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium tenue	
+FFD05F24_002228-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytridiales sp. JEL 0842	
+F07B100A_002396-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Absidia glauca	
+F1942C05_000430-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Piptocephalis cylindrospora	
+FC3A2542_005426-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Obelidium mucronatum	basidiomycete_laccase
+F8EC00AA_005425-T1	nondikarya_rep	Mucoromycota	Umbelopsidomycetes	Umbelopsidales	Umbelopsis ramanniana	
+FF473FF1_004309-T1	nondikarya_rep	NoPhylum			Pleurotus ostreatus_Saccharomyces cerevisiae fusant	
+FCDBFCBD_001066-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Gorgonomyces haynaldii	
+FE41F6C9_000712-T1	nondikarya_rep					
+F8D640A0_009988-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Entophlyctis luteolus	unassigned
+FD1E6533_011263-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora morrowiae	
+FCC8231C_004909-T1	nondikarya_rep	Aphelidiomycota	Aphelidea	Aphelidea incertae sedis	Amoeboaphelidium occidentale	
+F341B6A7_004391-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia elongata	unassigned
+FE4EB007_004098-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1807	
+F9C77A76_010258-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Glomus cerebriforme	
+F931F230_005765-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Spizellomyces punctatus	
+FE717782_014620-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Jimgerdemannia flammicorona	
+FEBF3DD9_005573-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Absidia repens	
+FA186146_085173-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+F359FEE0_021345-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+FE5E6180_010167-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+FB2CB285_001112-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella tuberculispora	
+F6B93D6D_002566-T1	nondikarya_rep					
+F3FD1A97_006270-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Pilaira anomala	
+F9BFD60F_013553-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces cf. hyalinus JEL632	basidiomycete_laccase
+FB9A10E8_003791-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2711	
+FF0D8030_000377-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium hyalinum	
+FA186146_025696-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+F1DEA344_000631-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. BCRC 34301	
+F5914C48_004583-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Saksenaea vasiformis	
+F30D9B92_007270-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Zychaea mexicana	
+FC3A2542_017790-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Obelidium mucronatum	
+F7D7056F_010837-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora colombiana	
+FD7FFCA4_002855-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1939	
+F02BEDAE_004121-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces hyalinus	
+F2BF32B8_010212-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F87CC697_008562-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium globosum	
+F7A2B77F_014465-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Cunninghamella bainieri	
+FA186146_061869-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora margarita	
+F1B87CF3_005618-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia elongata	unassigned
+F3253B6A_007700-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium microbalum	
+F43C8248_005532-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Linderina pennispora	
+FA3354A5_005568-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	unassigned
+F9537470_005460-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Irineochytrium annulatum	
+F0A69C67_005640-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1843	
+FE41F6C9_003127-T1	nondikarya_rep					
+F068107F_005663-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Pilobolus umbonatus	
+FC90A656_003648-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 486	
+F9A17E9D_001503-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoophagus insidians	
+F3D937C5_004763-T1	nondikarya_rep	Kickxellomycota	Harpellomycetes	Harpellales	Capniomyces stellatus	
+F2B5954F_015512-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Cladochytriales	Cladochytrium tenue	
+FEBF3DD9_003991-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Absidia repens	
+F49993C4_008956-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Choanephora cucurbitarum	
+FB7A610E_003445-T1	nondikarya_rep	Mucoromycota	Umbelopsidomycetes	Umbelopsidales	Umbelopsis vinacea	
+FC1B5C44_001979-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Apophysomyces ossiformis	
+F4CFDB08_003837-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 552	
+F3EFA7DF_000294-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Physocladia obscura	
+F2BF32B8_007235-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F8B45790_001935-T1	nondikarya_rep					
+F3253B6A_006571-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium microbalum	
+FE41F6C9_017135-T1	nondikarya_rep					
+F65A18B5_011984-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	
+F6B93D6D_006271-T1	nondikarya_rep					
+F120A448_001674-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Syncephalastrum monosporum	
+FBDE6CDC_012606-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Racocetra fulgida	
+FD1E6533_005282-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Acaulospora morrowiae	
+FFD05F24_008514-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytridiales sp. JEL 0842	
+FF473FF1_008185-T1	nondikarya_rep	NoPhylum			Pleurotus ostreatus_Saccharomyces cerevisiae fusant	basidiomycete_laccase
+F9401A9E_008010-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Dichotomocladium elegans	
+F22E7D53_003584-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella morwellensis	
+F00A57ED_000851-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia javaensis	
+FD3A14F2_009282-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora rosea	
+F30D4C03_010912-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Quaeritorhiza haematococci	basidiomycete_laccase
+FAD8137F_000849-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia asiatica	
+F5655B54_010607-T1	nondikarya_rep	Monoblepharomycota	Hyaloraphidiomycetes	Hyaloraphidiales	Hyaloraphidium curvatum	
+F97F055E_001108-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2049	
+FFF4186D_004713-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia aciculifera	
+F08989DB_000585-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2603	
+F74814D0_008678-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella parvicylindrica	
+FD50F00E_005535-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Rhizomucor miehei	
+FB2CB285_008148-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella tuberculispora	
+FE269FF8_004052-T1	nondikarya_rep	Kickxellomycota	Harpellomycetes	Harpellales	Smittium megazygosporum	
+FB3027F8_000209-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Thoreauomyces humboldtii	
+F7609CBB_005860-T1	focal	Chytridiomycota	Chytridiomycetes	Polychytriales	Polychytrium aggregatum	basidiomycete_laccase
+FE41F6C9_008640-T1	nondikarya_rep					
+FE3CD348_003787-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia brasiliensis	
+F5655B54_000684-T1	nondikarya_rep	Monoblepharomycota	Hyaloraphidiomycetes	Hyaloraphidiales	Hyaloraphidium curvatum	
+F61EE814_002880-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1285	
+FF98D640_001553-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoopage sp. CT-All	
+F6D07108_000793-T1	nondikarya_rep					
+F5ED3122_000031-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia erecta	
+F67353AC_017207-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Batkoa obscura	
+FF98D640_003857-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Zoopage sp. CT-All	
+F96EBDDE_020861-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Glomerales	Rhizophagus irregularis	
+F2D4453A_021718-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Cetraspora pellucida	
+FD4B4AC6_004574-T1	nondikarya_rep	Blastocladiomycota	Physodermatomycetes	Physodermatales	Paraphysoderma sedebokerense	
+F7C34BD4_008368-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Rhizophlyctis rosea	
+F80EF3AC_008365-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces michiganensis	
+F43C8248_004374-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Linderina pennispora	
+F232E018_017772-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Dentiscutata erythropus	
+FC399414_016781-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Rhizopus microsporus	
+FE41F6C9_002176-T1	nondikarya_rep					
+F0AFF821_011044-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Conidiobolus coronatus	
+FA3CC5B2_006389-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Halteromyces radiatus	
+FEB493EF_002530-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Piptocephalis tieghemiana	
+F54AFF74_006817-T1	nondikarya_rep	NoPhylum			fungal sp. IPV F-433	
+FEC49E8E_009319-T1	nondikarya_rep	Mucoromycota	Endogonomycetes	Endogonales	Endogone sp. FLAS-F59071	
+FEB493EF_005147-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Piptocephalis tieghemiana	
+F67353AC_015285-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Batkoa obscura	
+F46AF962_003843-T1	nondikarya_rep	Zoopagomycota	Zoopagomycetes	Zoopagales	Acaulopage tetraceros	
+F2C29E4A_011127-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Mucor sp. M7501	
+FF465DA3_001178-T1	nondikarya_rep					
+FC303ED2_013456-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Archaeosporales	Geosiphon pyriformis	
+FA853BAA_002153-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Gilbertella persicaria	
+F359FEE0_017007-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+F0DB79EE_006168-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1250	
+F2BF32B8_010657-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F4F8BFB2_001642-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 1646	
+F6DCEF1C_015340-T1	nondikarya_rep	Basidiobolomycota	Basidiobolomycetes	Basidiobolales	Basidiobolus sp. ARSEF 9912	
+FFC03817_004013-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces helicus	
+F80EF3AC_007767-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces michiganensis	
+F519C8BF_001543-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2706	
+F4C3EFF5_003077-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Dipsacomyces acuminosporus	
+F9401A9E_009822-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Dichotomocladium elegans	
+F67353AC_003240-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Batkoa obscura	
+F4317B24_005198-T1	nondikarya_rep	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	
+F48FA141_010146-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Backusella macrospora	
+F154630A_001408-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 2671	
+FE5E6180_007768-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+F359FEE0_013351-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Diversispora epigaea	
+F2BF32B8_014471-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Zopfochytrium polystomum	
+F65A18B5_002656-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	unassigned
+FBDB2FE6_009566-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Rhizophlyctis rosea	
+F0EA43F2_006180-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Entrophosporales	Entrophospora candida	
+F65A18B5_002333-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	
+FD3A14F2_005142-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Gigaspora rosea	
+FBAB06C3_004677-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Thermomucor indicae-seudaticae	
+FF473FF1_008260-T1	nondikarya_rep	NoPhylum			Pleurotus ostreatus_Saccharomyces cerevisiae fusant	basidiomycete_laccase
+FE41F6C9_013312-T1	nondikarya_rep					
+FE5E6180_001439-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+FF5E1F04_002574-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Phlyctochytrium bullatum	
+F3FD1A97_002203-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Pilaira anomala	
+F18CA942_001738-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Mycoemilia scoparia	
+FE41F6C9_005154-T1	nondikarya_rep					
+F232E018_014349-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Dentiscutata erythropus	
+F54AFF74_005098-T1	nondikarya_rep	NoPhylum			fungal sp. IPV F-433	
+FE5E6180_005853-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Entomophthora muscae	
+F18B2F03_000093-T1	nondikarya_rep	Glomeromycota	Glomeromycetes	Diversisporales	Racocetra persica	
+F7F7C035_005741-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Gongronella sp. w5	
+F4C3EFF5_003497-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Dipsacomyces acuminosporus	
+F727820F_000934-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Gaertneriomyces semiglobifer	
+F5A00E72_002621-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Synchytriales	Synchytrium endobioticum	
+F9537470_008099-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Chytridiales	Irineochytrium annulatum	
+F5C52743_010976-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Gryganskiella cystojenkinii	basidiomycete_laccase
+FBDB1CAB_008809-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	basidiomycete_laccase
+FC6ED2CC_009065-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Mucor mucedo	
+F4CFDB08_002724-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia sp. RSA 552	
+F5417863_003385-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Rhizophydiales	Kappamyces sp. JEL0829	
+F9401A9E_007422-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Dichotomocladium elegans	
+F7609CBB_012102-T1	nondikarya_rep	Chytridiomycota	Chytridiomycetes	Polychytriales	Polychytrium aggregatum	
+F6FD6BCA_006163-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Hesseltinella vesiculosa	
+FBF4A129_004442-T1	nondikarya_rep	Kickxellomycota	Kickxellomycetes	Kickxellales	Coemansia aciculifera	
+FDAC0301_007371-T1	nondikarya_rep	Entomophthoromycota	Entomophthoromycetes	Entomophthorales	Capillidium heterosporum	
+F5E080B1_009186-T1	nondikarya_rep	Basidiobolomycota	Basidiobolomycetes	Basidiobolales	Basidiobolus meristosporus	
+FFEE3698_002400-T1	nondikarya_rep	Mucoromycota	Mucoromycetes	Mucorales	Rhizomucor pusillus	
+FDFEB1F5_008054-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+F80EF3AC_007897-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces michiganensis	basidiomycete_laccase
+FA52B7CF_005883-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Fimicolochytrium jonesii	basidiomycete_laccase
+FBDB2FE6_011857-T1	focal	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Rhizophlyctis rosea	basidiomycete_laccase
+F30D4C03_009199-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Quaeritorhiza haematococci	basidiomycete_laccase
+F9B79CF9_005336-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+FE4F7BF4_004410-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+FE4F7BF4_003133-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+F95A1A44_006633-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Powellomyces hirtus	basidiomycete_laccase
+F7C34BD4_001088-T1	focal	Chytridiomycota	Chytridiomycetes	Rhizophlyctidales	Rhizophlyctis rosea	basidiomycete_laccase
+F79AC165_004854-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+F79AC165_004675-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces variabilis	basidiomycete_laccase
+F4B33F37_001755-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Powellomyces hirtus	basidiomycete_laccase
+F80EF3AC_008093-T1	focal	Chytridiomycota	Chytridiomycetes	Spizellomycetales	Geranomyces michiganensis	basidiomycete_laccase
+FC8502C1_005478-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	basidiomycete_laccase
+F4AA2B5F_002781-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella sp. NVP85	basidiomycete_laccase
+F9D4E4C8_006362-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F4317B24_003255-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F9D4E4C8_007760-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F4317B24_010475-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F4317B24_003242-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Actinomortierella ambigua	basidiomycete_laccase
+F1760C57_003332-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium sp. JEL0117	basidiomycete_laccase
+F87CC697_014832-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium globosum	basidiomycete_laccase
+F1BC9A1D_011708-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Linnemannia elongata	basidiomycete_laccase
+F1760C57_003334-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium sp. JEL0117	basidiomycete_laccase
+F9537470_010604-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Irineochytrium annulatum	basidiomycete_laccase
+F3EFA7DF_005739-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Physocladia obscura	basidiomycete_laccase
+F20F1B5E_007818-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces hyalinus	basidiomycete_laccase
+F3EFA7DF_008609-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Physocladia obscura	basidiomycete_laccase
+F87CC697_014315-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium globosum	basidiomycete_laccase
+F7609CBB_010448-T1	focal	Chytridiomycota	Chytridiomycetes	Polychytriales	Polychytrium aggregatum	basidiomycete_laccase
+FC3A2542_007559-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Obelidium mucronatum	basidiomycete_laccase
+F65A18B5_003427-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces sp. MP71	basidiomycete_laccase
+F740ECF2_004730-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella alpina	basidiomycete_laccase
+FF9F6419_006869-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Podila clonocystis	basidiomycete_laccase
+FF0D8030_000828-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium hyalinum	basidiomycete_laccase
+FF0D8030_000827-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Rhizoclosmatium hyalinum	basidiomycete_laccase
+F891E5C5_007145-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces hyalinus	basidiomycete_laccase
+F04C37E1_006839-T1	focal	Mortierellomycota	Mortierellomycetes	Mortierellales	Mortierella antarctica	basidiomycete_laccase
+F45CC3EA_005718-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces hyalinus	basidiomycete_laccase
+F88BBF7D_005963-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiales	Chytriomyces confervae	basidiomycete_laccase
+FE719DCE_001621-T1	focal	Chytridiomycota	Chytridiomycetes	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	basidiomycete_laccase
