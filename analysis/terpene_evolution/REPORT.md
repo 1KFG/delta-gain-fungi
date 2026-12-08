@@ -41,13 +41,13 @@ Nothing here has been tested at the bench. No product is assigned to any gene.
 | Same quantity before the remerge | 655 genes in 428 genomes | MEASURED (superseded) |
 | Class I or class II regex motif among the candidates | 70 of 395 (54 class I, 16 class II) | MEASURED, regex PROPOSED |
 | Class I candidates passing the seed-derived DDxx[DE] rule | 6 of 54 | MEASURED |
-| TPS-domain leads after dropping one SQHop-type gene | 5 | MEASURED |
+| TPS-domain leads after dropping one SQHop-type gene | 5 (2 inside store terpene regions, 3 outside any region) | MEASURED |
 | Seeds passing the seed-derived rule | 58 of 124 well-covered seeds | MEASURED |
 | Seeds passing the fixed DDxxD rule | 41 of 124 | MEASURED |
 | Reviewed EC 4.2.3 seeds after removing 69 non-terpene entries (AROM, chorismate synthase and similar) | 191 (from 260) | MEASURED |
 | Focused tree: nearest reviewed seed to each lead (patristic distance, substitutions per site) | 0.31 (F9AA3594), 2.39 (FE07DE89), 2.40 (F1A56572), 2.72 (F030C0CF), 3.84 (F761510C) | MEASURED, §2.5 |
 
-The five leads are in the table in §3.
+The five TPS-domain leads are in the table in §3. Two of them (FE07DE89, F1A56572) lie inside antiSMASH `terpene` regions in the BFD store, so they are not outside-region candidates. Three (F9AA3594, F030C0CF, F761510C) lie outside any store region.
 
 # 1. Candidate set
 
@@ -300,7 +300,7 @@ Reading:
 
 # 3. TPS-domain leads
 
-Five genes pass the seed-derived rule and have a TPS-type Pfam domain. Motif and coverage are from
+Five genes pass the seed-derived rule and have a TPS-type Pfam domain. Two of them lie inside store terpene regions (FE07DE89, F1A56572; §1). Motif and coverage are from
 §2.2 and §2.3. Species are from the BFD seqdb.
 
 | Gene | Species | Length (aa) | Terpene_syn_C_2 domain | Coverage | Motif (nodes 10–14) | antiSMASH result (store, 8.0.4, 2026-12-08 check) |
