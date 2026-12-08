@@ -21,8 +21,11 @@ Nothing here has been tested at the bench. No product is assigned to any gene.
 - **The motif rules are PROPOSED.** The seed-derived rule (DDxx[DE] at profile nodes 10 to 14)
   is specific but not sensitive: it holds in 58 of 124 well-covered characterized fungal seeds.
   A candidate that fails it is not shown to be non-TPS.
-- **Three of the five leads sit in genomes with no antiSMASH v5 result.** For them, "outside
-  terpene regions" means no antiSMASH run was made, not that no region exists.
+- **Region calls use the BFD antiSMASH store (8.0.4, runs to 2026-12-02), not the v5 snapshot.**
+  The v5 snapshot (2026-11-27) lacked two of the five leads' genomes. With the store, FE07DE89 and
+  F1A56572 lie inside antiSMASH `terpene` regions, so they are not outside-region candidates. Three
+  leads remain outside any region: F9AA3594 and F030C0CF (no region on their contigs) and F761510C
+  (nearest region 70 kb away). Read §3 for the lead table.
 - **The seeds are EC-annotated, not product-verified.** No TPS alignment with verified products
   was available on this machine.
 - **The tree shows sequence similarity, not product.** Three of the five leads sit 2.4 to 3.8
@@ -34,7 +37,7 @@ Nothing here has been tested at the bench. No product is assigned to any gene.
 
 | Quantity | Value | Status |
 |---|---|---|
-| Candidate genes (terpene-type Pfam hit, E < 1e-5, outside v5 terpene regions), post-remerge | 395 genes in 364 genomes | MEASURED |
+| Candidate genes (terpene-type Pfam hit, E < 1e-5, outside terpene regions in the antiSMASH store), post-remerge | 382 genes in 355 genomes (v5 snapshot: 395 in 364) | MEASURED |
 | Same quantity before the remerge | 655 genes in 428 genomes | MEASURED (superseded) |
 | Class I or class II regex motif among the candidates | 70 of 395 (54 class I, 16 class II) | MEASURED, regex PROPOSED |
 | Class I candidates passing the seed-derived DDxx[DE] rule | 6 of 54 | MEASURED |
@@ -300,19 +303,22 @@ Reading:
 Five genes pass the seed-derived rule and have a TPS-type Pfam domain. Motif and coverage are from
 §2.2 and §2.3. Species are from the BFD seqdb.
 
-| Gene | Species | Length (aa) | Terpene_syn_C_2 domain | Coverage | Motif (nodes 10–14) | v5 antiSMASH result |
+| Gene | Species | Length (aa) | Terpene_syn_C_2 domain | Coverage | Motif (nodes 10–14) | antiSMASH result (store, 8.0.4, 2026-12-08 check) |
 |---|---|---|---|---|---|---|
 | F9AA3594_007059 | *Grosmannia penicillata* | 294 | 38–234 | 0.99 | DDPFD | yes |
-| FE07DE89_001247 | *Paracoccidioides lutzii* Pb01 | 398 | 147–338 | 0.97 | DDDAD | **no** |
-| F1A56572_007291 | *P. brasiliensis* Pb18 | 364 | 113–304 | 0.96 | DDDAD | **no** |
+| FE07DE89_001247 | *Paracoccidioides lutzii* Pb01 | 398 | 147–338 | 0.97 | DDDAD | **yes (store, terpene region)** |
+| F1A56572_007291 | *P. brasiliensis* Pb18 | 364 | 113–304 | 0.96 | DDDAD | **yes (store, terpene region)** |
 | F030C0CF_010588 | *Pyricularia oryzae* | 366 | 75–285 | 0.88 | DDTID | yes |
 | F761510C_008657 | *Dothideomycetes* sp. NU332 | 376 | 87–266 | 0.82 | DDAVE | **no** |
 
 In all five leads, the motif starts 7 to 9 residues after the domain start (MEASURED 2026-12-05, from
 `results/tps_motif_position.tsv`). The F030C0CF value was corrected from 6 to 7 on 2026-12-05 (§4).
 
-Three leads (FE07DE89, F1A56572, F761510C) are in genomes that BFD holds but the v5 snapshot does not.
-FE07DE89 and F1A56572 are new in the post-remerge candidate set. F761510C was in both sets, and it is a regex
+Two leads (FE07DE89, F1A56572) are in genomes that BFD holds but the v5 snapshot does not. Their antiSMASH runs
+were written on 2026-12-02, after the snapshot. In the store, both genes lie inside `terpene` regions (region 1 on
+each contig; MEASURED 2026-12-08, `scripts/antismash_store_membership.py`). Earlier text called them outside-region
+candidates. That was wrong. They are not in the rebuilt outside-region candidate set.
+F761510C is in a genome with v5 results, and it is not in a region in the store. F761510C was in both sets, and it is a regex
 class I candidate. It failed the fixed DDxxD rule because its node-14 residue is E (DDAVE). It enters
 the lead list only under the DDxx[DE] rule (§2.3).
 
