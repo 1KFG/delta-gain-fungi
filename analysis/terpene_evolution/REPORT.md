@@ -265,6 +265,36 @@ Reading the hits:
   is near the 0.5 threshold, and its motif has the lowest pLDDT of the five.
 - The Foldseek annotations come from the database headers. They are not product assays.
 
+**Reference residues from the alignment (MEASURED 2026-12-07).** The Foldseek alignments were rerun
+with query and target positions and the aligned sequences (job 32790863, `refs/foldseek/run_foldseek_align.sbatch`).
+For each lead and each model (Boltz-2 top, AF3 top), the best PDB hit by query TM-score was taken. The
+motif residues (nodes 10, 11, 14) were mapped through the alignment (`scripts/foldseek_motif_map.py`).
+Each mapped reference residue was checked against the aligned letter. The aligned letters agree at every
+mapped position (agreement 1.0 for all ten mappings). The comparison table is written by
+`scripts/foldseek_motif_compare.py` (`results/foldseek/motif_compare_reference.tsv`).
+
+| Lead | Reference (Boltz / AF3) | Reference motif (D10/D11/X14) | Ref D10–X14 (Å) | Boltz top D10–X14 (Å) | AF3 top D10–X14 (Å) | Ref O–O (Å) | Boltz top O–O (Å) | AF3 top O–O (Å) |
+|---|---|---|---|---|---|---|---|---|
+| F9AA3594 | 8h6u_C | Asp102/Asp103/Asp106 | 6.58 | 6.03 | 6.37 | 3.39 | 4.67 | 3.65 |
+| FE07DE89 | 7w5g_A | Asp128/Asp129/Asp132 | 5.63 | 6.03 | 6.04 | 4.11 | 3.07 | 4.18 |
+| F1A56572 | 7w5g_A | Asp128/Asp129/Asp132 | 5.63 | 6.15 | 6.04 | 4.11 | 3.24 | 4.19 |
+| F030C0CF | 7w5g_A | Asp128/Asp129/Asp132 | 5.63 | 5.77 | 6.13 | 4.11 | 3.97 | 4.00 |
+| F761510C | 7ofl_B (Boltz); 4zq8_B (AF3) | Asp98/Asp99/Asp102 (Boltz); Asp108/Asn109/Glu113 (AF3) | 6.37 (Boltz); 6.42 (AF3) | 7.98 | 6.46 | 4.27 (Boltz); 4.88 (AF3) | 6.07 | 4.73 |
+
+Reading:
+
+- For F9AA3594, FE07DE89, F1A56572 and F030C0CF, the motif Asp residues map to Asp residues in the reference.
+  The reference D10–X14 distance (5.6 to 6.6 Å) lies within the range of both lead models.
+- The three leads that hit 7w5g share the same reference residues, so their reference distances are the same by
+  construction. They are not three independent comparisons.
+- The carboxylate O–O distances agree less well. The reference values are 3.4 to 4.1 Å. The lead values range from
+  3.1 to 6.1 Å across the two models, and the Boltz and AF3 values differ for FE07DE89 and F1A56572 (about 0.8 to 1 Å).
+- F761510C has no Asp at node 11 in its AF3 reference (4zq8_B: Asn109). Its Boltz reference (7ofl_B) has Asp at all three
+  positions. The AF3 model does not place the motif on a conserved Asp-Asp pair in its best reference.
+- The mapping shows that the motif residues sit at the same sequence positions and have the same residue identities
+  as the reference structures. It does not show that these residues are catalytic. The reference papers were not checked
+  for which residues are catalytic.
+
 # 3. TPS-domain leads
 
 Five genes pass the seed-derived rule and have a TPS-type Pfam domain. Motif and coverage are from
@@ -343,13 +373,11 @@ Pfam families without the motif rules above.
 # 7. Not done here
 
 - No seed alignment with product-verified sequences. The seeds are EC-annotated.
-- No comparison of the leads' motif geometry with a known TPS active site. The experimental
-  structures from the Foldseek hits (for example 8h6u and 7w5g) have their own DDxxD residues. Mapping
-  them onto the leads through the Foldseek alignment was not done, because alignment positions were
-  not exported. This is the next step.
+- The motif geometry was compared with reference residues from Foldseek hits (§2.6). Those residues are not
+  checked against published catalytic residues, so the comparison is not a test of the active site.
 - AlphaFold 3 and Boltz-2 used one shared MSA (ColabFold server). Their agreement is not independent
   evidence. No AF3 run with a separate MSA or with templates was done.
-- Foldseek was run on the Boltz-2 top models only, not on the AF3 models.
+- Foldseek was run on the Boltz-2 and AF3 top models (§2.6). Both sets used the same MSA for the structure predictions.
 - No product assignment for any gene. Foldseek annotations are database headers, not assays.
 - The phylogeny (§2.5) is a sequence tree on EC-annotated seeds. It does not test whether the five
   leads are orthologs of product-verified TPS.
