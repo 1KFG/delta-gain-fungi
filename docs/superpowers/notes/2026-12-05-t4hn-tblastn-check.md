@@ -77,3 +77,11 @@ The first version of `t4hn_tblastn_summary.py` computed query coverage from the 
 - Consequence: the tree cannot be rooted on the outgroup. The candidate joins and the reference-clade test were not computed on a rooted tree, and no membership call follows.
 - Status (owner decision, 2026-12-06): the placement is unresolved. Membership of the six candidates in the t4hn family is not established. Further work needs an outgroup from a clearly different SDR family (for example, reviewed sequences of families with known function) or more reviewed t4hn sequences.
 - Correction: `overlap_proteins.faa` holds 87 sequences. Earlier text in this note and in the synthesis report says 85.
+
+## Further outgroup attempts (2026-12-08): unresolved, no usable outgroup
+
+- FabG outgroup (job 32823775, 17 reviewed bacterial FabG, one per genus): the outgroup is monophyletic. The five t4hn references are not a clade (MRCA 83 tips, 78 non-references). Criterion not met.
+- Tropinone outgroup (job 32833325): cancelled before it ran, replaced by the Carpinus run.
+- Carpinus outgroup (job 32834873, outgroup A0A5N6KZA8, *Carpinus fangiana*, 67.7% identity to A7DWM4; plus 6 plant tropinone reductases as copies): the outgroup is one tip at the base, with nearest neighbours F1FBD2D2_000869, F65D1F27_004449 and A7DWM4. The plant tropinone copies fall inside the same 96-tip clade as the references. The five references are not a clade. Criterion not met.
+- Reading: none of these outgroups separates the t4hn references from the candidates. The candidates sit in the same broad SDR region as the references. No membership call is made.
+- Status (owner decision, 2026-12-08): unresolved; no usable outgroup. Next steps, if reopened: a bacterial SDR class clearly separate from fungal THN reductases, or a broader reference set, judged on the criterion above.
