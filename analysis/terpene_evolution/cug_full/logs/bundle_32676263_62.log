@@ -1,0 +1,135 @@
+== bundle 62 genome F2132956 (Candida_viswanathii_CV-M) start 01:19:24
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F2132956/tmp/matplotlib-b1tibn2n because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+120444 KB raw antismash dir
+F2132956 {'known_pairs': 0, 'known': 0, 'adomain': 1, 'regions': 8, 'cds': 70, 'domains': 3, 'modules': 1, 'blast_top': 0, 'faa': 9}
+== F2132956 ok 01:29:31
+== bundle 62 genome F5CC8941 (Candida_albicans_R2109-2) start 01:29:31
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F5CC8941/tmp/matplotlib-sz0p_pex because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+65872 KB raw antismash dir
+F5CC8941 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 3, 'cds': 21, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 3}
+== F5CC8941 ok 01:37:05
+== bundle 62 genome F6A541AC (Candida_tropicalis_JCH-B13) start 01:37:05
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F6A541AC/tmp/matplotlib-ky3n5mvi because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+67568 KB raw antismash dir
+F6A541AC {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 55, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== F6A541AC ok 01:42:49
+== bundle 62 genome F5D58955 (Candida_tropicalis_LG86) start 01:42:49
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F5D58955/tmp/matplotlib-02m67om6 because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+67136 KB raw antismash dir
+F5D58955 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 59, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== F5D58955 ok 01:46:35
+== bundle 62 genome F6852612 (Lizanozyma_spartinae_144-CS) start 01:46:35
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F6852612/tmp/matplotlib-1ekwa5c7 because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+58452 KB raw antismash dir
+F6852612 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 70, 'domains': 3, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== F6852612 ok 01:49:34
+== bundle 62 genome FE6E0693 (Lodderomyces_parapsilosis_S1) start 01:49:34
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FE6E0693/tmp/matplotlib-h6p6y2qu because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+61664 KB raw antismash dir
+FE6E0693 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 4, 'cds': 52, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 4}
+== FE6E0693 ok 01:52:11
+== bundle 62 genome F3201924 (Suhomyces_panamericanus_NRRL_Y-27567) start 01:52:11
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F3201924/tmp/matplotlib-9y2vgz3o because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+62424 KB raw antismash dir
+F3201924 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 4, 'cds': 45, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 4}
+== F3201924 ok 01:54:05
+== bundle 62 genome FE897233 (Lizanozyma_spartinae_228-CS) start 01:54:05
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FE897233/tmp/matplotlib-kxbvqawo because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+57860 KB raw antismash dir
+FE897233 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 73, 'domains': 3, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== FE897233 ok 01:56:02
+== bundle 62 genome FF8CEA11 (Clavispora_lusitaniae_U02) start 01:56:02
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FF8CEA11/tmp/matplotlib-r_14hgbo because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+56896 KB raw antismash dir
+FF8CEA11 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 71, 'domains': 1, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== FF8CEA11 ok 01:57:41
+== bundle 62 genome F52F7FA0 (Schwanniomyces_vanrijiae_ZIM_1030) start 01:57:41
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F52F7FA0/tmp/matplotlib-rwfw0ij_ because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+61328 KB raw antismash dir
+F52F7FA0 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 5, 'cds': 65, 'domains': 1, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== F52F7FA0 ok 01:59:21
+== bundle 62 genome FE742F24 (Candida_albicans_Ca529L) start 01:59:21
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FE742F24/tmp/matplotlib-t2tnvtih because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+65408 KB raw antismash dir
+FE742F24 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 4, 'cds': 48, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 4}
+== FE742F24 ok 02:00:35
+== bundle 62 genome FACDECFC (Suhomyces_guaymorum_NRRL_Y-27568) start 02:00:35
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FACDECFC/tmp/matplotlib-77fteak6 because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+60876 KB raw antismash dir
+FACDECFC {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 4, 'cds': 53, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 4}
+== FACDECFC ok 02:01:58
+== bundle 62 genome FC3B461C (Lodderomyces_parapsilosis_SMI828) start 02:01:58
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FC3B461C/tmp/matplotlib-ct7dc7pm because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+63604 KB raw antismash dir
+FC3B461C {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 4, 'cds': 70, 'domains': 0, 'modules': 0, 'blast_top': 0, 'faa': 5}
+== FC3B461C ok 02:03:16
+== bundle 62 genome F8DE5085 (Millerozyma_farinosa_KCTC_27753) start 02:03:16
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_F8DE5085/tmp/matplotlib-cvamdk2e because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+105000 KB raw antismash dir
+F8DE5085 {'known_pairs': 0, 'known': 0, 'adomain': 0, 'regions': 10, 'cds': 153, 'domains': 4, 'modules': 0, 'blast_top': 0, 'faa': 10}
+== F8DE5085 ok 02:05:10
+== bundle 62 genome FD61B21C (Candida_tropicalis_ZD-3) start 02:05:10
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32679435/as_FD61B21C/tmp/matplotlib-5r0rnjy1 because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+68356 KB raw antismash dir
+FD61B21C {'known_pairs': 0, 'known': 0, 'adomain': 1, 'regions': 6, 'cds': 85, 'domains': 3, 'modules': 1, 'blast_top': 0, 'faa': 7}
+== FD61B21C ok 02:06:27

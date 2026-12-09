@@ -22,6 +22,14 @@ toc-depth: 3
 - Gain and loss use one genome per genus (1,609 tips with data). They are descriptive. The tree-aware null has a p floor of 0.0005 (N = 2,000).
 :::
 
+::: {.callout-note}
+## Update 2026-12-05: BUSCO sensitivity
+
+- BUSCO ≥90 (1,282 tips): 0 of 24 co-event tests have q below 0.05 (minimum p 0.004). Run `results/gainloss/ros_busco90`, null `ros_busco90_null`.
+- `sod_cuzn` has an ARD gain rate of 0. Its null needs `--force_er sod_cuzn`, as in the unfiltered run. The first filtered array (job 32748317) failed with "no simulated vector within the prevalence window". The rerun is job 32748787, and it completed.
+- Synthesis section 3.8 compares this with the melanin and metals sets.
+:::
+
 ## 1. Findings
 
 - **Four ROS steps have a stable target on their trees: `sod_cuzn`, `sod_cu_only`, `nox_a` and `nox_b`.** A placed call is present in 21,172 (90.6%), 16,479 (70.5%), 11,919 (51.0%) and 8,848 (37.9%) of 23,376 genomes. At least one of the four is present in 21,756 genomes (93.1%). None of the four is present in 1,620 genomes (6.9%).

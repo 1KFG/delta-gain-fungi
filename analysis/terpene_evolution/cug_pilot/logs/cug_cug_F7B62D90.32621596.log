@@ -1,0 +1,7 @@
+Loading apptainer/1.5.3
+  Loading requirement: libseccomp/2.6.0 fuse/3.17.3 squashfuse/0.6.1
+    gocryptfs/2.2.1
+mkdir -p failed for path /bigdata/stajichlab/jstajich/.config/matplotlib: [Errno 30] Read-only file system: '/bigdata/stajichlab/jstajich'
+Matplotlib created a temporary cache directory at /scratch/jstajich/32621596/as_F7B62D90/tmp/matplotlib-12jpahtu because there was an issue with the default path (/bigdata/stajichlab/jstajich/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+187760 KB raw antismash dir
+F7B62D90 {'known_pairs': 68, 'known': 25, 'adomain': 29, 'regions': 39, 'cds': 677, 'domains': 216, 'modules': 47, 'blast_top': 0, 'faa': 46}
