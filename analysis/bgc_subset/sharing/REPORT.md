@@ -13,7 +13,7 @@
 - **An "enzyme family" is not a cluster.** One core protein at 50% identity and 80% coverage joins two regions. The "enzyme combination" (the set of families in a region) is nearer to a cluster, but it is still not a cluster family.
 - **Many genomes per species inflate counts.** *F. oxysporum* has 859 genomes. With one random genome per species unit, the order-level counts fall by about 15%, and the single-order share does not change (Section 6, Fig. 14).
 - **Species units are names, not ANI clusters.** Names with sp., cf., aff., uncultured or no species become one unit per genome. Taxonomic ranks are incomplete for some genomes (empty rank = unknown, ignored).
-- **Contig-edge regions are excluded** from U1 and U2 (39.0% of regions are on an edge). The check with edge regions kept was not done.
+- **Contig-edge regions are excluded** from U1 and U2 (39.0% of regions are on an edge). The check with edge regions kept was done for the two MIBiG identities only (Section 7.6); it is not possible for enzyme families.
 :::
 
 ## What the four identity types are
@@ -143,21 +143,65 @@ An UpSet with species as sets is not useful here (too many sets and too few fami
 
 *Evidence that the 160 shared families are mostly not specific to this pair: 19 are in no other order, the median is 5 other orders, and 34 are in 10 or more. 100 have a region with a multigene MIBiG hit, 53 only one-protein or weak hits, and 7 none. Species were not rarefied here (819 Hypocreales, 149 Glomerellales). Under the rarefied view of Fig. 4 the pair holds about 19.5 families. **Reading trap:** the MIBiG class comes from all carriers of a family in all orders, not from these two orders.* List: `results/hypocreales_glomerellales_shared_families.tsv`.
 
-## 7. Negative and null results
+## 7. Follow-up checks
+These checks came from the review of Sections 1 to 6. Code: [`stage_d.py`](stage_d.py), [`stage_e.py`](stage_e.py). Every check uses taxonomy only.
+
+### 7.1 Genomes per species: rarefaction with one genome per species unit
+![Figure 16. Rarefaction by order, all genomes of a unit against one random genome per unit.](figures/out/fig16_rarefaction_onegenome.png)
+
+*Evidence that the number of genomes per species changes the totals but not the conclusion. With one genome per unit (20 draws), families seen in the whole order fall by 30% in Hypocreales (3,841 to 2,679), 24% in Eurotiales (4,351 to 3,327) and 19% in Agaricales, and by 5% in Sordariales and Lecanorales. The share of families seen in one unit falls by 0 to 5 points (Hypocreales 58% to 55%; Eurotiales 53% to 51%; Glomerellales 56% to 51%). The curves still rise at the end for every order; the slope over the last 10% of units is lower with one genome (Eurotiales 4.1 to 2.9 new families per added unit). **Reading trap:** the dashed curves are the better estimate of "families per species"; the solid curves count every genome of a species.* [data](figures/out/fig16_rarefaction_onegenome.csv)
+
+### 7.2 Inside a species: accessory share
+![Figure 17. Families seen in 1 of 10 genomes, for species units with 10 or more genomes.](figures/out/fig17_accessory_within_species.png)
+
+*Evidence that even inside one species many families appear in a single genome. 233 species units have 10 or more genomes; 157 of them have 5 or more families in a random set of 10 genomes (30 draws). The median share of families seen in 1 of 10 genomes is 24% (interquartile range 17% to 34%). The median share seen in all 10 genomes is 4.6%. By genus (5 or more units each): Trichophyton 13%, Trichoderma 17%, Aspergillus 19%, Colletotrichum 20%, Penicillium 20%, Fusarium 24%, Beauveria 36%. **Reading trap:** a family seen in one genome can be a real accessory region or a gap in that assembly or annotation. This check cannot separate the two, so "unique to a species" in Sections 2 to 6 may include such gaps.* [data](results/accessory_within_species.tsv)
+
+### 7.3 How much is left unseen: Chao2 richness
+![Figure 18. Observed families and Chao2 estimate, by order and by genus.](figures/out/fig18_chao2.png)
+
+*Evidence that observed counts are far from complete. Chao2 (a lower bound from the numbers of families seen in exactly one and exactly two species units) is 1.8 to 3.3 times the observed count for the 14 orders with at least 500 observed families, for example Eurotiales 4,351 observed and 8,737 estimated, Hypocreales 3,841 and 8,819, Agaricales 2,710 and 8,617. Aspergillus is 2,701 and 5,804. Yeast orders are near 1 because they carry few of these enzymes. **Reading traps:** (1) Chao2 assumes the units are a random sample; the BFD genomes are not. (2) No interval is given. A bootstrap over units was tried and was biased low (its intervals did not contain the estimate), so it was removed.* [data](results/chao2_richness.tsv)
+
+### 7.4 Patchy families: a lead list
+![Figure 19. Share of the modal genus that carries each family, against the number of other orders with a carrier.](figures/out/fig19_patchiness.png)
+
+*Evidence that a small set of families is common in one genus and present at low frequency in unrelated orders. Of 3,530 families carried by 5 or more species units, 178 meet all of: carried by at least half of the units of their most common genus (that genus has 5 or more units); a carrier in 2 or more other orders; no other order with more than 10% of its units carrying it. 47 of the 178 have a region with a multigene MIBiG hit. Genera with most leads: Apiospora 8, Diaporthe 7, Trichoderma 6, Clonostachys 6, Calonectria 6. Examples: GCF000418 (80% of Trichoderma, Colletochlorin A cluster) and GCF000026 (62% of Fusarium, prolipyrone B / gibepyrone D). 172 of the 178 have no carrier outside the phylum of the modal genus. **Reading trap:** these are leads only. Gene loss, uneven sampling, a mislabelled genome or a merged cluster gives the same pattern as horizontal transfer, and no tree or null model was used. The thresholds are my choice; the table has all columns, so it can be refiltered.* [list](results/patchy_families.tsv)
+
+### 7.5 Enzyme combinations instead of enzyme families
+![Figure 20. Enzyme combinations shared among orders.](figures/out/fig20_upsetB_combinations.png)
+
+*Evidence that the combination of enzymes in one region behaves like the single family, with slightly less sharing. There are 25,311 combinations. In the order UpSet, 86.0% of combination counts are in one order only (families: 83% in Fig. 14). The share of combinations seen in one species unit within an order is 61% to 76%, against 53% to 72% for families (Eurotiales 62% against 53%). The median Jaccard of pairs (1,500 units) is 0.125 within a genus, 0.083 within a family, 0.045 within an order, 0.030 within a class, and 0 between species units of one phylum or of different phyla (`fig20_combination_pair_sharing.csv`). **Reading trap:** most regions carry one family, so a combination is often the same as the family; the difference is small by construction.* [data](figures/out/fig20_upsetB_combinations.csv)
+
+### 7.6 Contig-edge regions kept
+Edge regions have no enzyme-family assignment (the census excluded them), so only the two MIBiG identities can be checked. 39.0% of regions are on an edge.
+
+| Identity | Edge regions | Identities | Regions | In one species unit | In one genus | Regions in one-unit identities |
+|---|---|---|---|---|---|---|
+| Known cluster | excluded | 293 | 32,449 | 10.2% | 37.5% | 0.50% |
+| Known cluster | kept | 301 | 47,113 | 7.6% | 31.6% | 0.19% |
+| Known enzyme | excluded | 56 | 54,726 | 3.6% | 3.6% | 0.00% |
+| Known enzyme | kept | 59 | 87,606 | 6.8% | 6.8% | 0.00% |
+
+*Evidence that edge regions add 8 Known-cluster and 3 Known-enzyme accessions and shift the single-unit share by a few points, and the direction differs between the two identity types. The spread of accessions across species units does not change much (median units per Known cluster 10 to 15). **Reading trap:** the new Known-enzyme accessions are 3 of 59, so 6.8% is 4 accessions; do not read the rise as a trend.* [data](results/edge_sensitivity.tsv)
+
+### 7.7 Other MMseqs2 identity levels
+The clustering at 30% and 70% identity (80% coverage) is submitted (SLURM job 32880480) and stage E ([`stage_e.py`](stage_e.py)) runs after it. **No result yet.** This section will report, for each level, the number of protein clusters and the shares seen in one species unit, in 2+ genera, in 2+ orders and in 2+ phyla.
+
+## 8. Negative and null results
 - **No plateau.** The rarefaction curves of the six largest filamentous orders did not level off, so the singleton shares are upper bounds on how rare a family is.
 - **Two of the draft's assumptions were wrong.** The census table stores only the top genus per family, so carrier fractions were recomputed here; and the largest core-protein family (10,625 regions, 2,873 species) mostly hits a one-protein MIBiG entry (clavaric acid, BGC0001248), so it is probably not secondary metabolism (UNVERIFIED; this was reported by the plan review, not tested here).
 - **Housekeeping flag:** only 1 identity each in U1b, U2a and U2b is carried by at least 50% of the species units of two or more phyla (`results/housekeeping_flag.tsv.gz`).
+- **Chao2 bootstrap intervals were biased low** and were dropped (Section 7.3).
 - **The first stage B figures were unreadable** (UpSet labels and set-size axis); the code was changed and the figures rebuilt.
 
-## 8. What would change this, and what was not done
+## 9. What would change this, and what was not done
 - **Distance above genus** needs a tree. A BUSCO tree is being built elsewhere. With it, the sharing-against-distance curve (Fig. 6) and the span of each identity can use distance rather than rank. Wide, sparse identities remain leads, not horizontal-transfer calls, until a gain-and-loss null on that tree is run.
-- **Not done (candidates from the Fable review, ranked by value and cost):** (1) the rarefaction curves (Fig. 7) with one genome per species unit; (2) the contig-edge check; (3) accessory share within species with 10 or more genomes (233 units); (4) a richness estimate (Chao2) per order and genus to bound "unique"; (5) per-family patchiness (carrier share inside the modal genus against presence outside it) as a ranked lead list; (6) the key figures repeated with enzyme combinations; (7) other MMseqs2 identity levels (needs re-clustering). Also not done: ANI species units; Mash distance within genus (1,778 genomes have no sketch); the check with contig-edge regions kept; a BiG-SCAPE comparison at the scale of all v5 regions; sections within *Aspergillus* (no section column in BFD); a test of different MMseqs2 identity levels.
+- **Done after the Fable review:** one-genome rarefaction (7.1), accessory share within species (7.2), Chao2 (7.3), patchy-family list (7.4), enzyme combinations (7.5), contig-edge check for MIBiG identities (7.6). The test of other MMseqs2 identity levels is submitted (7.7). **Not done:** ANI species units; Mash distance within genus (1,778 genomes have no sketch); the contig-edge check for enzyme families (the census excluded edge regions); a BiG-SCAPE comparison at the scale of all v5 regions; sections within *Aspergillus* (no section column in BFD).
 
-## 9. Files
+## 10. Files
 | Path | What |
 |---|---|
 | `results/identity_stats_{U1a,U1b,U2a,U2b}.tsv.gz` | per identity: regions, genomes, units, distinct taxa per rank, span, robust span, k/N with Wilson bounds |
 | `results/span_summary.tsv`, `singleton_definitions.tsv`, `housekeeping_flag.tsv.gz`, `u2a_to_mibig.tsv.gz`, `u2a_mibig_pairs.tsv.gz`, `units.tsv.gz`, `unit_genome.tsv.gz` | summaries and the unit definitions |
-| `figures/out/fig0` to `fig15` (stage C: `fig0`, `fig10` to `fig15`) | PNG, PDF and CSV for each figure |
-| `build_sharing.py`, `stage_b.py`, `stage_c.py`, `upsetlib.py`, `run_stage_c.sbatch`, `summarize_sharing.py`, `run_build_sharing.sbatch`, `run_stage_b.sbatch` | the code |
+| `figures/out/fig0` to `fig21` (stage C: `fig0`, `fig10` to `fig15`; stage D: `fig16` to `fig20`; stage E: `fig21`) | PNG, PDF and CSV for each figure |
+| `build_sharing.py`, `stage_b.py`, `stage_c.py`, `stage_d.py`, `stage_e.py`, `upsetlib.py`, `run_stage_c.sbatch`, `summarize_sharing.py`, `run_build_sharing.sbatch`, `run_stage_b.sbatch` | the code |
 | `../PLAN_cluster_sharing.md`, `../PLAN_cluster_sharing_refined.md` | the draft plan and the reviewed plan |
