@@ -1,0 +1,11 @@
+pattern,value
+Bipolaris (n=9),41.0
+Alternaria (n=41),21.0
+Didymella (n=10),12.0
+Curvularia (n=14)|Bipolaris (n=9),9.0
+Alternaria (n=41)|Curvularia (n=14)|Bipolaris (n=9),8.0
+Curvularia (n=14),7.0
+Alternaria (n=41)|Curvularia (n=14)|Didymella (n=10)|Bipolaris (n=9),5.0
+Alternaria (n=41)|Bipolaris (n=9),4.0
+Alternaria (n=41)|Curvularia (n=14),1.5
+Alternaria (n=41)|Didymella (n=10),1.0

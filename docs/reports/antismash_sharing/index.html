@@ -185,12 +185,18 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#what-was-measured" id="toc-what-was-measured" class="nav-link active" data-scroll-target="#what-was-measured">1. What was measured</a></li>
+  <li><a href="#what-the-four-identity-types-are" id="toc-what-the-four-identity-types-are" class="nav-link active" data-scroll-target="#what-the-four-identity-types-are">What the four identity types are</a></li>
+  <li><a href="#what-was-measured" id="toc-what-was-measured" class="nav-link" data-scroll-target="#what-was-measured">1. What was measured</a></li>
   <li><a href="#shared-and-unique-three-meanings-of-singleton" id="toc-shared-and-unique-three-meanings-of-singleton" class="nav-link" data-scroll-target="#shared-and-unique-three-meanings-of-singleton">2. Shared and unique: three meanings of “singleton”</a></li>
   <li><a href="#reading-the-mibig-identities" id="toc-reading-the-mibig-identities" class="nav-link" data-scroll-target="#reading-the-mibig-identities">3. Reading the MIBiG identities</a></li>
   <li><a href="#how-far-apart-are-the-carriers-taxonomy-only" id="toc-how-far-apart-are-the-carriers-taxonomy-only" class="nav-link" data-scroll-target="#how-far-apart-are-the-carriers-taxonomy-only">4. How far apart are the carriers? (taxonomy only)</a></li>
   <li><a href="#sampling-dependence" id="toc-sampling-dependence" class="nav-link" data-scroll-target="#sampling-dependence">5. Sampling dependence</a></li>
-  <li><a href="#upset-plots" id="toc-upset-plots" class="nav-link" data-scroll-target="#upset-plots">6. UpSet plots</a></li>
+  <li><a href="#upset-plots" id="toc-upset-plots" class="nav-link" data-scroll-target="#upset-plots">6. UpSet plots</a>
+  <ul class="collapse">
+  <li><a href="#inside-an-order-genera-as-sets" id="toc-inside-an-order-genera-as-sets" class="nav-link" data-scroll-target="#inside-an-order-genera-as-sets">6.1 Inside an order: genera as sets</a></li>
+  <li><a href="#inside-a-genus-how-many-species-carry-each-family" id="toc-inside-a-genus-how-many-species-carry-each-family" class="nav-link" data-scroll-target="#inside-a-genus-how-many-species-carry-each-family">6.2 Inside a genus: how many species carry each family</a></li>
+  <li><a href="#one-pair-of-orders-hypocreales-and-glomerellales" id="toc-one-pair-of-orders-hypocreales-and-glomerellales" class="nav-link" data-scroll-target="#one-pair-of-orders-hypocreales-and-glomerellales">6.3 One pair of orders: Hypocreales and Glomerellales</a></li>
+  </ul></li>
   <li><a href="#negative-and-null-results" id="toc-negative-and-null-results" class="nav-link" data-scroll-target="#negative-and-null-results">7. Negative and null results</a></li>
   <li><a href="#what-would-change-this-and-what-was-not-done" id="toc-what-would-change-this-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</a></li>
   <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">9. Files</a></li>
@@ -253,7 +259,7 @@ What this is, and where it stops being reliable
 </div>
 </div>
 <p><strong>Shared and unique clusters in the v5 antiSMASH snapshot, their mapping to MIBiG 4.0, and how far apart the carrier species are, using taxonomy only.</strong></p>
-<p>2026-12-07. Working analysis; nothing is bench-tested.</p>
+<p>2026-12-09 (revised from 2026-12-07). Working analysis; nothing is bench-tested.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -268,15 +274,69 @@ What this is, and where it stops being reliable
 <li><strong>“Shared” means shared homologous genes, not the same compound.</strong> A shared identity does not show that two species make the same product.</li>
 <li><strong>“Unique” means “not seen elsewhere in these genomes”.</strong> It does not mean novel. MIBiG covers few clades, and the rarefaction curves of the large orders have not plateaued (Fig. 7).</li>
 <li><strong>No tree is used.</strong> Distance is the taxonomic rank of the lowest common ancestor (NCBI ranks). Above genus it is coarse. Mash distance and a BUSCO tree are not used here (a tree is being built by another tool).</li>
-<li><strong>The core-protein family (U2a) is an enzyme family, not a cluster.</strong> One protein at 50% identity and 80% coverage joins two regions. U2b (the set of families in a region) is nearer to a cluster, but it is still not a cluster family.</li>
+<li><strong>An “enzyme family” is not a cluster.</strong> One core protein at 50% identity and 80% coverage joins two regions. The “enzyme combination” (the set of families in a region) is nearer to a cluster, but it is still not a cluster family.</li>
+<li><strong>Many genomes per species inflate counts.</strong> <em>F. oxysporum</em> has 859 genomes. With one random genome per species unit, the order-level counts fall by about 15%, and the single-order share does not change (Section 6, Fig. 14).</li>
 <li><strong>Species units are names, not ANI clusters.</strong> Names with sp., cf., aff., uncultured or no species become one unit per genome. Taxonomic ranks are incomplete for some genomes (empty rank = unknown, ignored).</li>
 <li><strong>Contig-edge regions are excluded</strong> from U1 and U2 (39.0% of regions are on an edge). The check with edge regions kept was not done.</li>
 </ul>
 </div>
 </div>
+<section id="what-the-four-identity-types-are" class="level2">
+<h2 class="anchored" data-anchor-id="what-the-four-identity-types-are">What the four identity types are</h2>
+<p>Earlier versions of this report used the codes U1a, U1b, U2a and U2b. The table gives each code a plain name. The files keep the codes.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig0_identity_glossary.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 0. The four identity types, in plain words.</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Plain name</th>
+<th>Code</th>
+<th>What is counted</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Known cluster</strong></td>
+<td>U1a</td>
+<td>A region whose best MIBiG match is a multigene entry. The identity is the MIBiG accession.</td>
+<td>Is a <em>characterised</em> cluster found in several species?</td>
+</tr>
+<tr class="even">
+<td><strong>Known enzyme</strong></td>
+<td>U1b</td>
+<td>A region whose best MIBiG match is a one-protein entry.</td>
+<td>Is a <em>characterised enzyme</em> found in several species? (Weak evidence for a cluster.)</td>
+</tr>
+<tr class="odd">
+<td><strong>Enzyme family</strong></td>
+<td>U2a</td>
+<td>A family of core PKS, NRPS, terpene or DMATS proteins (50% identity, 80% coverage).</td>
+<td>Is this <em>enzyme</em> found in several species, known or not?</td>
+</tr>
+<tr class="even">
+<td><strong>Enzyme combination</strong></td>
+<td>U2b</td>
+<td>The set of enzyme families found together in one region.</td>
+<td>Is this <em>combination</em> of enzymes (nearest to a cluster) found in several species?</td>
+</tr>
+</tbody>
+</table>
+<p>Only “Known cluster” and “Known enzyme” depend on MIBiG. The two enzyme types cover all regions with a core enzyme, so they also include unknown clusters. A <strong>species unit</strong> is a species name (unnamed genomes count as one unit each). A <strong>family</strong> or <strong>order</strong> in the text is a taxonomic rank, so “enzyme family” always carries the word “enzyme”.</p>
+</section>
 <section id="what-was-measured" class="level2">
 <h2 class="anchored" data-anchor-id="what-was-measured">1. What was measured</h2>
-<p>Source tables: the v5 snapshot <code>regions_v5</code>, <code>mibig_hits_v5</code>, <code>genomes_v5</code> (24,345 genomes with a run, 840,295 regions) and the 079 core-protein census (<code>gcf_census_20261206</code>, MMseqs2 50% identity, 80% coverage, 21,532 families). Code: <a href="build_sharing.py"><code>build_sharing.py</code></a>, <a href="stage_b.py"><code>stage_b.py</code></a>, <a href="summarize_sharing.py"><code>summarize_sharing.py</code></a>; SLURM jobs 32795154 (stage A) and 32795578 (stage B).</p>
+<p>Source tables: the v5 snapshot <code>regions_v5</code>, <code>mibig_hits_v5</code>, <code>genomes_v5</code> (24,345 genomes with a run, 840,295 regions) and the 079 core-protein census (<code>gcf_census_20261206</code>, MMseqs2 50% identity, 80% coverage, 21,532 families). Code: <a href="build_sharing.py"><code>build_sharing.py</code></a>, <a href="stage_b.py"><code>stage_b.py</code></a>, <a href="summarize_sharing.py"><code>summarize_sharing.py</code></a>; SLURM jobs 32795154 (stage A), 32878376 (stage B, rerun with larger figures) and 32878462 (stage C).</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -294,26 +354,26 @@ What this is, and where it stops being reliable
 </thead>
 <tbody>
 <tr class="odd">
-<td>U1a</td>
+<td>Known cluster (U1a)</td>
 <td>best MIBiG accession, evidence class <code>known_multigene</code></td>
 <td>32,449</td>
 <td>293</td>
 </tr>
 <tr class="even">
-<td>U1b</td>
+<td>Known enzyme (U1b)</td>
 <td>best MIBiG accession, <code>known_single</code> (a one-protein entry)</td>
 <td>54,726</td>
 <td>56</td>
 </tr>
 <tr class="odd">
-<td>U2a</td>
+<td>Enzyme family (U2a)</td>
 <td>core-protein family</td>
 <td>420,834 (352,950 regions; a region can be in several families)</td>
 <td>21,532</td>
 </tr>
 <tr class="even">
-<td>U2b</td>
-<td>sorted set of U2a families in one region</td>
+<td>Enzyme combination (U2b)</td>
+<td>sorted set of enzyme families in one region</td>
 <td>352,950</td>
 <td>25,311</td>
 </tr>
@@ -344,7 +404,7 @@ What this is, and where it stops being reliable
 </thead>
 <tbody>
 <tr class="odd">
-<td>U1a</td>
+<td>Known cluster</td>
 <td>293</td>
 <td>10.2%</td>
 <td>0.5%</td>
@@ -352,7 +412,7 @@ What this is, and where it stops being reliable
 <td>21.2%</td>
 </tr>
 <tr class="even">
-<td>U1b</td>
+<td>Known enzyme</td>
 <td>56</td>
 <td>3.6%</td>
 <td>0.004%</td>
@@ -360,7 +420,7 @@ What this is, and where it stops being reliable
 <td>0.004%</td>
 </tr>
 <tr class="odd">
-<td>U2a</td>
+<td>Enzyme family</td>
 <td>21,532</td>
 <td>62.1%</td>
 <td>5.2%</td>
@@ -368,7 +428,7 @@ What this is, and where it stops being reliable
 <td>14.3%</td>
 </tr>
 <tr class="even">
-<td>U2b</td>
+<td>Enzyme combination</td>
 <td>25,311</td>
 <td>68.4%</td>
 <td>8.2%</td>
@@ -377,7 +437,7 @@ What this is, and where it stops being reliable
 </tr>
 </tbody>
 </table>
-<p>(<code>results/singleton_definitions.tsv</code>.) <strong>Most core-protein identities are seen in one species unit, but those identities hold only 5.2% of the regions (U2a).</strong> The two shares answer different questions: how many kinds are rare, and how much of the data they cover.</p>
+<p>(<code>results/singleton_definitions.tsv</code>.) <strong>Most enzyme families are seen in one species unit, but those families hold only 5.2% of the regions.</strong> The two shares answer different questions: how many kinds are rare, and how much of the data they cover.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/out/fig1_span_shares.png" class="img-fluid figure-img"></p>
@@ -396,10 +456,10 @@ What this is, and where it stops being reliable
 <section id="reading-the-mibig-identities" class="level2">
 <h2 class="anchored" data-anchor-id="reading-the-mibig-identities">3. Reading the MIBiG identities</h2>
 <ul>
-<li><strong>U1a:</strong> 29.4% of the 293 multigene accessions span a phylum or more, holding 37% of their regions. 10.2% are in one species unit.</li>
-<li><strong>U1b:</strong> 48% of the 56 one-protein accessions span a phylum and 14% span several (<code>results/span_summary.tsv</code>). These matches are enzyme homology, not cluster sharing, and are kept apart.</li>
+<li><strong>Known clusters:</strong> 29.4% of the 293 multigene accessions span a phylum or more, holding 37% of their regions. 10.2% are in one species unit.</li>
+<li><strong>Known enzymes:</strong> 48% of the 56 one-protein accessions span a phylum and 14% span several (<code>results/span_summary.tsv</code>). These matches are enzyme homology, not cluster sharing, and are kept apart.</li>
 <li><strong>Reading trap:</strong> one MIBiG accession is the best hit of many regions, so “regions with a hit” counts regions, not compounds.</li>
-<li><strong>Core-protein families against MIBiG</strong> (<code>results/u2a_to_mibig.tsv.gz</code>): 6,615 of 21,532 families (30.7%) have a region with any MIBiG best hit; 1,288 have a multigene hit; 1,733 hit more than one accession.</li>
+<li><strong>Enzyme families against MIBiG</strong> (<code>results/u2a_to_mibig.tsv.gz</code>): 6,615 of 21,532 families (30.7%) have a region with any MIBiG best hit; 1,288 have a multigene hit; 1,733 hit more than one accession.</li>
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -445,20 +505,134 @@ What this is, and where it stops being reliable
 </section>
 <section id="upset-plots" class="level2">
 <h2 class="anchored" data-anchor-id="upset-plots">6. UpSet plots</h2>
+<p>The UpSet plots are larger, with set sizes written next to the bars. A bar is the number of items in exactly that combination of sets. The dots under the bar show which sets are in it.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/out/fig3_upsetA_regions.png" class="img-fluid figure-img"></p>
 <figcaption>Figure 3. UpSet A: 840,295 regions by six evidence properties.</figcaption>
 </figure>
 </div>
-<p><em>Evidence for how the regions divide: 233,249 regions have a core-protein family found in two or more genera and no other listed property; 199,344 are only on a contig edge; 149,101 have no core gene; 25,643 have none of the six. <strong>Reading trap:</strong> a region can belong to several sets, so set sizes do not add to 840,295.</em> <a href="figures/out/fig3_upsetA_regions.pdf">PDF</a> · <a href="figures/out/fig3_upsetA_regions.csv">data</a></p>
+<p><em>Evidence for how the regions divide: 233,249 regions have an enzyme family found in two or more genera and no other listed property; 199,344 are only on a contig edge; 149,101 have no core enzyme; 25,643 have none of the six. <strong>Reading trap:</strong> a region can belong to several sets, so set sizes do not add to 840,295.</em> <a href="figures/out/fig3_upsetA_regions.pdf">PDF</a> · <a href="figures/out/fig3_upsetA_regions.csv">data</a></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="figures/out/fig4_upsetB_orders.png" class="img-fluid figure-img"></p>
-<figcaption>Figure 4. UpSet B: families shared among the 14 largest orders.</figcaption>
+<figcaption>Figure 4. UpSet B: enzyme families shared among the 14 largest orders.</figcaption>
 </figure>
 </div>
-<p><em>Evidence that most families shared within an order are not shared with another order: the largest bar is Eurotiales only (637 families), then Xylariales, Glomerellales, Agaricales, Hypocreales, Pleosporales and Helotiales (237 to 317 each); the largest cross-order bar (Hypocreales and Eurotiales) holds 31. Each order is rarefied to 149 units, 100 draws, median shown; a family counts in an order if two or more units carry it. 155 intersections occur; the top 25 hold 90.7% of the families.</em> <a href="figures/out/fig4_upsetB_orders.pdf">PDF</a> · <a href="figures/out/fig4_upsetB_orders.csv">data</a></p>
+<p><em>Evidence that most families shared within an order are not shared with another order: the largest bar is Eurotiales only (637 families), then Xylariales, Glomerellales, Agaricales, Hypocreales, Pleosporales and Helotiales (237 to 317 each); the largest cross-order bar (Hypocreales and Eurotiales) holds 31. Each order is rarefied to 149 species units, 100 draws, median shown; a family counts in an order if two or more units carry it. 155 intersections occur; the top 25 hold 90.7% of the families. <strong>Reading trap:</strong> four of the 14 orders are yeasts with 6 to 62 families in all (Pichiales, Dipodascales, Saccharomycetales, Serinales); their rows are empty by construction. Fig. 14 drops them.</em> <a href="figures/out/fig4_upsetB_orders.pdf">PDF</a> · <a href="figures/out/fig4_upsetB_orders.csv">data</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig14_upsetB_one_genome_per_unit.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 14. UpSet B without yeast orders, with and without one genome per species unit.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the order-level result does not come from the number of genomes per species. With one random genome per species unit (40 draws), the largest bar falls from 635 to 527 families and the sum of all bars from 3,118 to 2,638 (about 15% fewer). The share of families found in one order only is 83% with the standard sampling and 82% with one genome per unit. Hypocreales and Glomerellales share 19.5 families in the standard run and 17 with one genome per unit. The version without the control is <a href="figures/out/fig14_upsetB_unit_matrix.png">here</a>.</em> <a href="figures/out/fig14_upsetB_one_genome_per_unit.csv">data</a></p>
+<section id="inside-an-order-genera-as-sets" class="level3">
+<h3 class="anchored" data-anchor-id="inside-an-order-genera-as-sets">6.1 Inside an order: genera as sets</h3>
+<p>For each of four orders, the sets are the genera with at least 8 species units that are named and carry at least 5 enzyme families (top 8 by size). Each genus is rarefied to 8 species units (100 draws, median). A family counts in a genus if 2 or more of the 8 carry it.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Order</th>
+<th>Genera used</th>
+<th>Families (sum of medians)</th>
+<th>In one genus only</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hypocreales</td>
+<td>Fusarium, Trichoderma, Calonectria, Cordyceps, Epichloe, Tolypocladium, Metarhizium, Beauveria</td>
+<td>369</td>
+<td>284 (77%)</td>
+</tr>
+<tr class="even">
+<td>Agaricales</td>
+<td>Mycena, Pleurotus, Armillaria, Psilocybe, Inocybe, Pholiota</td>
+<td>156</td>
+<td>137 (88%)</td>
+</tr>
+<tr class="odd">
+<td>Eurotiales</td>
+<td>Aspergillus, Penicillium, Talaromyces, Paecilomyces</td>
+<td>262.5</td>
+<td>223 (85%)</td>
+</tr>
+<tr class="even">
+<td>Pleosporales</td>
+<td>Alternaria, Curvularia, Didymella, Bipolaris</td>
+<td>109.5</td>
+<td>81 (74%)</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig10_upset_genera_Hypocreales.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 10a. Hypocreales: families shared among genera.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig10_upset_genera_Agaricales.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 10b. Agaricales.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig10_upset_genera_Eurotiales.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 10c. Eurotiales.</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig10_upset_genera_Pleosporales.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 10d. Pleosporales.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that, at 8 species per genus, 74% to 88% of the families of these genera are found in one genus only. Inside Hypocreales the largest single-genus bar is Calonectria (86 families, of 133 in that genus); the largest bar for two or more genera together has 14 families (Cordyceps and Beauveria). <strong>Reading traps:</strong> (1) “one genus only” means “not seen in the other genera plotted here”; it does not mean specific to that genus (Fig. 13 tests that). (2) At depth 8 the rule of 2 carriers removes many rare families, so the numbers are lower bounds. (3) Hypocreales has more than 8 genera that qualify; only the 8 largest are shown. Data: <code>fig10_upset_genera_&lt;order&gt;.csv</code>; summary <code>results/within_order_genus_summary.tsv</code>.</em></p>
+</section>
+<section id="inside-a-genus-how-many-species-carry-each-family" class="level3">
+<h3 class="anchored" data-anchor-id="inside-a-genus-how-many-species-carry-each-family">6.2 Inside a genus: how many species carry each family</h3>
+<p>An UpSet with species as sets is not useful here (too many sets and too few families per species). Fig. 11 counts families by how many of 30 sampled species carry them. Fig. 12 shows the species-by-family presence table for five genera.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig11_genus_occupancy.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 11. Occupancy of enzyme families within the seven genera with 30 or more usable species units.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that most families of a genus are carried by 1 to 4 species of 30 and few by 20 or more. Examples (mean of 50 draws): Aspergillus 597 families in 1 species of 30 and 4.7 in 20 to 30; Fusarium 153 and 8.4; Colletotrichum 246 and 23. <strong>Reading trap:</strong> a family in one species is a family seen once. It can be a sequencing or assembly gap in the other species, so this is an upper bound on “private”.</em> <a href="figures/out/fig11_genus_occupancy.csv">data</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig12_presence_Fusarium.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 12a. Fusarium: presence of enzyme families by species.</figcaption>
+</figure>
+</div>
+<p><em>Evidence for blocks of species that carry the same families (dark vertical bands). Rows are ordered by the similarity of their family sets, not by a phylogeny, so a block is a statement about families and not about descent.</em> Other genera: <a href="figures/out/fig12_presence_Aspergillus.png">Aspergillus</a>, <a href="figures/out/fig12_presence_Colletotrichum.png">Colletotrichum</a>, <a href="figures/out/fig12_presence_Penicillium.png">Penicillium</a>, <a href="figures/out/fig12_presence_Trichoderma.png">Trichoderma</a>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig13_genus_shared_fraction.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 13. For each genus, the share of families that are private to the genus, shared inside the order, or also found in other orders.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the share of private families ranges widely between genera: below 5% in Fusarium (4.1%), Alternaria (1.7%) and Hypoxylon (1.5%), and 43% to 47% in Pleurotus, Aureobasidium and Morchella. 15 species per genus, 50 draws, mean. <strong>Reading trap:</strong> “also in other orders” is judged against all 7,826 species units, while the genus has 15 sampled. A well-sampled neighbour can raise this share. The Morchella, Aureobasidium and Pleurotus results come from genera with 15 to 17 usable species units and few related genera in the data, so they may reflect sampling and not biology.</em> <a href="figures/out/fig13_genus_shared_fraction.csv">data</a></p>
+</section>
+<section id="one-pair-of-orders-hypocreales-and-glomerellales" class="level3">
+<h3 class="anchored" data-anchor-id="one-pair-of-orders-hypocreales-and-glomerellales">6.3 One pair of orders: Hypocreales and Glomerellales</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig15_hypocreales_glomerellales.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 15. Enzyme families carried by 2 or more species of both Hypocreales and Glomerellales.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the 160 shared families are mostly not specific to this pair: 19 are in no other order, the median is 5 other orders, and 34 are in 10 or more. 100 have a region with a multigene MIBiG hit, 53 only one-protein or weak hits, and 7 none. Species were not rarefied here (819 Hypocreales, 149 Glomerellales). Under the rarefied view of Fig. 4 the pair holds about 19.5 families. <strong>Reading trap:</strong> the MIBiG class comes from all carriers of a family in all orders, not from these two orders.</em> List: <code>results/hypocreales_glomerellales_shared_families.tsv</code>.</p>
+</section>
 </section>
 <section id="negative-and-null-results" class="level2">
 <h2 class="anchored" data-anchor-id="negative-and-null-results">7. Negative and null results</h2>
@@ -473,7 +647,7 @@ What this is, and where it stops being reliable
 <h2 class="anchored" data-anchor-id="what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</h2>
 <ul>
 <li><strong>Distance above genus</strong> needs a tree. A BUSCO tree is being built elsewhere. With it, the sharing-against-distance curve (Fig. 6) and the span of each identity can use distance rather than rank. Wide, sparse identities remain leads, not horizontal-transfer calls, until a gain-and-loss null on that tree is run.</li>
-<li><strong>Not done:</strong> ANI species units; Mash distance within genus (1,778 genomes have no sketch); the check with contig-edge regions kept; a BiG-SCAPE comparison at the scale of all v5 regions; sections within <em>Aspergillus</em> (no section column in BFD); a test of different MMseqs2 identity levels.</li>
+<li><strong>Not done (candidates from the Fable review, ranked by value and cost):</strong> (1) the rarefaction curves (Fig. 7) with one genome per species unit; (2) the contig-edge check; (3) accessory share within species with 10 or more genomes (233 units); (4) a richness estimate (Chao2) per order and genus to bound “unique”; (5) per-family patchiness (carrier share inside the modal genus against presence outside it) as a ranked lead list; (6) the key figures repeated with enzyme combinations; (7) other MMseqs2 identity levels (needs re-clustering). Also not done: ANI species units; Mash distance within genus (1,778 genomes have no sketch); the check with contig-edge regions kept; a BiG-SCAPE comparison at the scale of all v5 regions; sections within <em>Aspergillus</em> (no section column in BFD); a test of different MMseqs2 identity levels.</li>
 </ul>
 </section>
 <section id="files" class="level2">
@@ -499,11 +673,11 @@ What this is, and where it stops being reliable
 <td>summaries and the unit definitions</td>
 </tr>
 <tr class="odd">
-<td><code>figures/out/fig1</code> to <code>fig9</code></td>
+<td><code>figures/out/fig0</code> to <code>fig15</code> (stage C: <code>fig0</code>, <code>fig10</code> to <code>fig15</code>)</td>
 <td>PNG, PDF and CSV for each figure</td>
 </tr>
 <tr class="even">
-<td><code>build_sharing.py</code>, <code>stage_b.py</code>, <code>summarize_sharing.py</code>, <code>run_build_sharing.sbatch</code>, <code>run_stage_b.sbatch</code></td>
+<td><code>build_sharing.py</code>, <code>stage_b.py</code>, <code>stage_c.py</code>, <code>upsetlib.py</code>, <code>run_stage_c.sbatch</code>, <code>summarize_sharing.py</code>, <code>run_build_sharing.sbatch</code>, <code>run_stage_b.sbatch</code></td>
 <td>the code</td>
 </tr>
 <tr class="odd">

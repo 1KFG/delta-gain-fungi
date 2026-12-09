@@ -17,7 +17,7 @@ Fungal secondary metabolism is encoded by clusters of genes. The BFD collection 
 | 5. Describe the regions | how many sit on a contig edge; what the 596,180 regions without a MIBiG hit look like by taxon, product type and size | [Contig-edge and unannotated regions](https://dgf.fungalgenomes.org/reports/antismash_regions/index.html) |
 | 6. Group regions into families | BiG-SCAPE 2.0.3 families of the regions of 67 panel genomes and of 125 *A. niger* genomes at four cut-offs | [Gene-cluster families of the 67 panel genomes](https://dgf.fungalgenomes.org/reports/antismash_gcf/index.html) |
 | 7. Find seed regions the MIBiG hits miss | protein search of 16 reference clusters in the 67 panel genomes, with five controls that already work through MIBiG hits, then the anchors across all of BFD and a chain test of three clusters in 901 genomes | [Protein search of the validated clusters](https://dgf.fungalgenomes.org/reports/antismash_validated/index.html) |
-| 8. Measure how widely clusters are shared | shared and single-species MIBiG matches and core-protein families across 24,345 genomes, rarefaction by order, and sharing against taxonomic rank (no tree) | [Shared and unique clusters](https://dgf.fungalgenomes.org/reports/antismash_sharing/index.html) |
+| 8. Measure how widely clusters are shared | shared and single-species MIBiG matches and core-protein families across 24,345 genomes, rarefaction by order, and sharing against taxonomic rank (no tree), UpSet plots among orders and among genera inside four orders, and a plain-word glossary of the four identity types | [Shared and unique clusters](https://dgf.fungalgenomes.org/reports/antismash_sharing/index.html) |
 
 ## 3. Key numbers and where they come from
 - **39.0% of the v5 regions** lie on a contig edge, and **70.9%** have no MIBiG hit (84.1% of those have one core gene): see the regions page.
@@ -25,7 +25,7 @@ Fungal secondary metabolism is encoded by clusters of genes. The BFD collection 
 - **65% of regions at similarity 75 or higher** rest on a MIBiG entry of fewer than 3 proteins, which is why the evidence class exists: see the antiSMASH page, section 5.
 - **The protein search recovers every MIBiG-seed genome of its five controls**; of the ten pairs without a seed, none reaches the cluster class for griseofulvin, notoamide or mycophenolic acid: see the validated-cluster page.
 - **75 to 81% of the BiG-SCAPE families** of the 67-genome set are singletons, against 33 to 35% in the 125-genome *A. niger* set: see the families page.
-- **62% of 21,532 core-protein families occur in one species unit, but they hold only 5.2% of the regions**; sharing falls from a median Jaccard of 0.15 within a genus to 0.05 within an order and 0 between phyla: see the sharing page.
+- **62% of 21,532 core-protein families occur in one species unit, but they hold only 5.2% of the regions**; sharing falls from a median Jaccard of 0.15 within a genus to 0.05 within an order and 0 between phyla: in four orders, 74% to 88% of the enzyme families seen in 8 species per genus occur in one genus only; see the sharing page.
 
 ## 4. Data and code
 - Per-genome tables and the v5 snapshot: HPCC `Fungi_BFD_runs/results/function/antismash/` and `results/antismash_merged/20261127/`. A copy for the EBC collaboration is on the password-protected HTTPS share (credentials are not in any repository).

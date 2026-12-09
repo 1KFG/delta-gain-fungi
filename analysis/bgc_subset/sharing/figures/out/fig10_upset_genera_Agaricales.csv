@@ -1,0 +1,21 @@
+pattern,value
+Mycena (n=30),45.0
+Pleurotus (n=17),31.0
+Armillaria (n=13),24.0
+Psilocybe (n=11),18.0
+Inocybe (n=8),10.0
+Pholiota (n=8),9.0
+Psilocybe (n=11)|Pholiota (n=8),4.0
+Mycena (n=30)|Pleurotus (n=17),2.0
+Mycena (n=30)|Pleurotus (n=17)|Armillaria (n=13)|Psilocybe (n=11)|Inocybe (n=8)|Pholiota (n=8),2.0
+Mycena (n=30)|Pleurotus (n=17)|Armillaria (n=13),1.5
+Mycena (n=30)|Pleurotus (n=17)|Armillaria (n=13)|Inocybe (n=8),1.0
+Pleurotus (n=17)|Armillaria (n=13)|Psilocybe (n=11)|Pholiota (n=8),1.0
+Mycena (n=30)|Psilocybe (n=11)|Pholiota (n=8),1.0
+Inocybe (n=8)|Pholiota (n=8),1.0
+Pleurotus (n=17)|Psilocybe (n=11)|Pholiota (n=8),1.0
+Mycena (n=30)|Armillaria (n=13)|Psilocybe (n=11),1.0
+Psilocybe (n=11)|Inocybe (n=8)|Pholiota (n=8),1.0
+Pleurotus (n=17)|Inocybe (n=8),1.0
+Mycena (n=30)|Armillaria (n=13),1.0
+Mycena (n=30)|Pleurotus (n=17)|Armillaria (n=13)|Psilocybe (n=11),0.5

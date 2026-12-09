@@ -1,0 +1,48 @@
+pattern,value
+Calonectria (n=18),86.0
+Metarhizium (n=13),49.0
+Trichoderma (n=54),40.0
+Fusarium (n=192),28.0
+Epichloe (n=14),25.0
+Tolypocladium (n=14),21.0
+Beauveria (n=12),19.0
+Cordyceps (n=15),16.0
+Cordyceps (n=15)|Beauveria (n=12),14.0
+Fusarium (n=192)|Calonectria (n=18),11.0
+Trichoderma (n=54)|Calonectria (n=18),9.0
+Epichloe (n=14)|Metarhizium (n=13),7.0
+Calonectria (n=18)|Metarhizium (n=13),4.0
+Tolypocladium (n=14)|Metarhizium (n=13),3.0
+Fusarium (n=192)|Calonectria (n=18)|Tolypocladium (n=14),2.0
+Trichoderma (n=54)|Tolypocladium (n=14),2.0
+Calonectria (n=18)|Epichloe (n=14),2.0
+Epichloe (n=14)|Tolypocladium (n=14)|Metarhizium (n=13),2.0
+Calonectria (n=18)|Cordyceps (n=15),2.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18)|Cordyceps (n=15)|Epichloe (n=14)|Tolypocladium (n=14)|Metarhizium (n=13)|Beauveria (n=12),1.0
+Trichoderma (n=54)|Calonectria (n=18)|Metarhizium (n=13),1.0
+Fusarium (n=192)|Calonectria (n=18)|Cordyceps (n=15)|Tolypocladium (n=14)|Metarhizium (n=13)|Beauveria (n=12),1.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18)|Epichloe (n=14)|Tolypocladium (n=14)|Metarhizium (n=13),1.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18),1.0
+Cordyceps (n=15)|Epichloe (n=14)|Beauveria (n=12),1.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18)|Cordyceps (n=15)|Beauveria (n=12),1.0
+Calonectria (n=18)|Tolypocladium (n=14)|Metarhizium (n=13)|Beauveria (n=12),1.0
+Fusarium (n=192)|Tolypocladium (n=14)|Metarhizium (n=13),1.0
+Calonectria (n=18)|Tolypocladium (n=14)|Metarhizium (n=13),1.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18)|Tolypocladium (n=14),1.0
+Fusarium (n=192)|Cordyceps (n=15)|Beauveria (n=12),1.0
+Fusarium (n=192)|Trichoderma (n=54),1.0
+Fusarium (n=192)|Beauveria (n=12),1.0
+Calonectria (n=18)|Tolypocladium (n=14),1.0
+Trichoderma (n=54)|Calonectria (n=18)|Cordyceps (n=15)|Epichloe (n=14)|Tolypocladium (n=14)|Beauveria (n=12),1.0
+Calonectria (n=18)|Beauveria (n=12),1.0
+Calonectria (n=18)|Cordyceps (n=15)|Beauveria (n=12),1.0
+Trichoderma (n=54)|Calonectria (n=18)|Tolypocladium (n=14),1.0
+Metarhizium (n=13)|Beauveria (n=12),1.0
+Trichoderma (n=54)|Calonectria (n=18)|Cordyceps (n=15)|Tolypocladium (n=14)|Metarhizium (n=13)|Beauveria (n=12),1.0
+Fusarium (n=192)|Calonectria (n=18)|Metarhizium (n=13),1.0
+Fusarium (n=192)|Epichloe (n=14),1.0
+Fusarium (n=192)|Trichoderma (n=54)|Calonectria (n=18)|Metarhizium (n=13),1.0
+Cordyceps (n=15)|Epichloe (n=14),1.0
+Trichoderma (n=54)|Metarhizium (n=13),1.0
+Fusarium (n=192)|Metarhizium (n=13),0.5
+Fusarium (n=192)|Trichoderma (n=54)|Metarhizium (n=13),0.5

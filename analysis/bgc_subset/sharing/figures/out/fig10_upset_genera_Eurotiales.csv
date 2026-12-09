@@ -1,0 +1,16 @@
+pattern,value
+Talaromyces (n=27),76.5
+Aspergillus (n=182),60.5
+Penicillium (n=120),46.0
+Paecilomyces (n=10),40.0
+Aspergillus (n=182)|Penicillium (n=120),8.0
+Aspergillus (n=182)|Talaromyces (n=27),5.0
+Aspergillus (n=182)|Penicillium (n=120)|Talaromyces (n=27)|Paecilomyces (n=10),4.0
+Penicillium (n=120)|Talaromyces (n=27),4.0
+Aspergillus (n=182)|Paecilomyces (n=10),4.0
+Penicillium (n=120)|Paecilomyces (n=10),4.0
+Talaromyces (n=27)|Paecilomyces (n=10),3.5
+Aspergillus (n=182)|Penicillium (n=120)|Talaromyces (n=27),2.0
+Aspergillus (n=182)|Penicillium (n=120)|Paecilomyces (n=10),2.0
+Penicillium (n=120)|Talaromyces (n=27)|Paecilomyces (n=10),2.0
+Aspergillus (n=182)|Talaromyces (n=27)|Paecilomyces (n=10),1.0
