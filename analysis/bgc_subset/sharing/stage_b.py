@@ -63,24 +63,7 @@ plt.colorbar(im, label=f"median Jaccard of core-protein families (depth {DEP} un
 plt.savefig(f"{F}/fig5_order_jaccard.png", dpi=170); plt.savefig(f"{F}/fig5_order_jaccard.pdf"); plt.close()
 
 # ---- upset helper
-def upset(pats, names, title, ylabel, fn, top=25, total=None):
-    items = sorted(pats.items(), key=lambda kv: -kv[1])[:top]; n = len(names)
-    fig = plt.figure(figsize=(max(9, top*0.42+3), 6)); gs = fig.add_gridspec(2, 2, width_ratios=[1.3, 5], height_ratios=[3, 2], hspace=.05, wspace=.05)
-    axb = fig.add_subplot(gs[0, 1]); axm = fig.add_subplot(gs[1, 1], sharex=axb); axs_ = fig.add_subplot(gs[1, 0], sharey=axm)
-    axb.bar(range(len(items)), [v for _, v in items], color="#333"); axb.set_yscale("log"); axb.set_ylabel(ylabel, fontsize=8); axb.set_title(title, fontsize=10)
-    for i, (m, v) in enumerate(items): axb.text(i, v, f"{v:,.0f}", ha="center", va="bottom", fontsize=5, rotation=90)
-    plt.setp(axb.get_xticklabels(), visible=False)
-    for i, (m, _) in enumerate(items):
-        on = [j for j in range(n) if m[j]]
-        axm.scatter([i]*n, range(n), s=18, color="#ddd"); axm.scatter([i]*len(on), on, s=18, color="#111")
-        if len(on) > 1: axm.plot([i, i], [min(on), max(on)], color="#111")
-    tot = [sum(v for m, v in pats.items() if m[j]) for j in range(n)]
-    axs_.barh(range(n), tot, color="#888"); axs_.invert_xaxis(); axs_.tick_params(labelsize=6); axs_.set_xlabel("set size", fontsize=7)
-    for j in range(n): axm.text(1.01, j, names[j], transform=axm.get_yaxis_transform(), ha="left", va="center", fontsize=7)
-    axm.set_yticks([]); axm.set_ylim(-.5, n-.5); axs_.set_yticks([]); axm.set_xticks([])
-    cut = 1 - sum(v for _, v in items)/sum(pats.values()); fig.text(.01, .01, f"top {min(top,len(pats))} of {len(pats)} intersections shown; the rest hold {cut:.1%} of the elements", fontsize=7)
-    plt.savefig(f"{F}/{fn}.png", dpi=170, bbox_inches="tight"); plt.savefig(f"{F}/{fn}.pdf", bbox_inches="tight"); plt.close()
-    pd.DataFrame([dict(pattern="|".join(nm for nm, b in zip(names, m) if b) or "none", value=v) for m, v in sorted(pats.items(), key=lambda kv: -kv[1])]).to_csv(f"{F}/{fn}.csv", index=False)
+from upsetlib import upset
 
 # ---- 3. UpSet B: families as elements, big orders as sets, rarefied to 149 units, family counts if >=2 units carry it
 bigix = [np.flatnonzero(ordr == o) for o in big]; bits = (1 << np.arange(len(big))).astype(np.int64); cnt = collections.defaultdict(list); allpats = collections.Counter(); draws = 100
@@ -90,7 +73,7 @@ for d in range(draws):
     code = M.astype(np.int64) @ bits; cc = collections.Counter(code[code > 0].tolist())
     for kx, v in cc.items(): cnt[kx].append(v)
 med = {tuple(bool(kx >> j & 1) for j in range(len(big))): float(np.median(v + [0]*(draws-len(v)))) for kx, v in cnt.items()}
-upset({m: v for m, v in med.items() if v > 0}, [f"{o}" for o in big], "UpSet B: families shared among orders (149 units per order, median of 100 draws; a family counts in an order if >=2 units carry it)", "families (median)", "fig4_upsetB_orders")
+upset({m: v for m, v in med.items() if v > 0}, [f"{o}" for o in big], "Core enzyme families shared among the 14 largest orders (149 species per order, median of 100 draws)", "families (median)", "fig4_upsetB_orders")
 
 # ---- 4. UpSet A: regions as elements, six evidence sets (all 840,295 regions)
 reg = c.sql(f"select genome record_g, record, region::int region, contig_edge, evidence_class from {rd(EXP+'/regions_v5.tsv.gz')}").df()
@@ -100,9 +83,9 @@ fam["multi_genus"] = fam.gcf_id.map(u2.n_genus) >= 2; fam["one_unit"] = fam.gcf_
 fr = fam.groupby(["genome", "record", "region"]).agg(multi_genus=("multi_genus", "max"), one_unit=("one_unit", "max")).reset_index()
 reg = reg.rename(columns={"record_g": "genome"}).merge(fr, on=["genome", "record", "region"], how="left").merge(core.rename(columns={"locustag": "genome"}), on=["genome", "record", "region"], how="left")
 reg[["multi_genus", "one_unit", "has_core"]] = reg[["multi_genus", "one_unit", "has_core"]].fillna(False).astype(bool)
-S = pd.DataFrame({"MIBiG multigene": reg.evidence_class == "known_multigene", "MIBiG one-protein": reg.evidence_class == "known_single",
-  "family in >=2 genera": reg.multi_genus, "family in one species unit": reg.one_unit, "no PKS/NRPS/terpene/DMATS core": ~reg.has_core, "contig edge": reg.contig_edge == "true"})
-pc = S.value_counts().to_dict(); upset({tuple(k): v for k, v in pc.items()}, list(S.columns), "UpSet A: regions by evidence (all 840,295 regions)", "regions", "fig3_upsetA_regions")
+S = pd.DataFrame({"Known cluster (MIBiG multigene match)": reg.evidence_class == "known_multigene", "Known enzyme (MIBiG one-protein match)": reg.evidence_class == "known_single",
+  "Core enzyme family in 2+ genera": reg.multi_genus, "Core enzyme family in 1 species": reg.one_unit, "No core enzyme (PKS/NRPS/terpene/DMATS)": ~reg.has_core, "On a contig edge": reg.contig_edge == "true"})
+pc = S.value_counts().to_dict(); upset({tuple(k): v for k, v in pc.items()}, list(S.columns), "Regions by evidence (all 840,295 regions)", "regions", "fig3_upsetA_regions")
 
 # ---- 5. MIBiG (U1a) accession x order heatmap
 acc = c.sql(f"select genome, mibig_accession acc, mibig_compounds comp from {rd(EXP+'/regions_v5.tsv.gz')} where evidence_class='known_multigene' and contig_edge='false'").df().merge(ug, on="genome")

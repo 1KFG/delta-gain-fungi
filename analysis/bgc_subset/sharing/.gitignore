@@ -2,3 +2,4 @@
 !results/
 results/*.parquet
 logs/
+mmseqs_thr/*.tsv.gz
