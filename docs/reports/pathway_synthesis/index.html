@@ -144,6 +144,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Gene-cluster families</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../antismash_sharing/index.html">
+ <span class="dropdown-text">Shared and unique clusters</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../antismash_validated/index.html">
  <span class="dropdown-text">Validated-cluster protein search</span></a>
   </li>  
@@ -235,7 +239,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 7, 2026</p>
+      <p class="date-modified">December 9, 2026</p>
     </div>
   </div>
     
@@ -567,7 +571,7 @@ Read this first
 <li><p><strong>Question.</strong> Is the co-loss of <code>t4hn_reductase</code> with four other steps an artefact of incomplete genomes? The check used BUSCO <code>fungi_odb12</code> as the completeness filter (<code>docs/superpowers/notes/2026-11-29-t4hn-busco-check.md</code>).</p></li>
 <li><p><strong>Result.</strong> At BUSCO threshold 90 (1,282 tips), the co-loss with <code>thn_synthase</code>, <code>ayg1</code> and <code>mco_abr1</code> holds under the matched null (q 0.014 each). The co-loss with <code>laccase_abr2</code> does not (q 0.22). The permutation test gives the same result at thresholds 70, 80 and a lineage-relative rule.</p></li>
 <li><p><strong>Limits.</strong> <code>t4hn_reductase</code> is family present now and is not modelled here; this result is for the earlier placed step. Absent tips have lower BUSCO (p 6.9e-05), so a small effect of incomplete genomes cannot be excluded. <code>scytalone_dehydratase</code> becomes significant after the filter (q 0.039). The filter removes all yeasts, whose low BUSCO may reflect the marker set (UNVERIFIED). Gene-prediction gaps were not tested.</p></li>
-<li><p><strong>tblastn check of the absent tips (2026-12-05).</strong> In the 102 genomes where <code>t4hn_reductase</code> is absent and another DHN step is present, tblastn finds a hit with at least 40% identity and 50% query coverage in 55 genomes. Every hit overlaps an annotated gene. The 85 proteins under these hits are not assigned to <code>t4hn_reductase</code> in the placement table (32 unassigned, 53 not in the table). Six of the 53 match a t4hn reference at 60% or more identity. The absence in the calls may not reflect a missing gene. A placement check (ML tree, 1,000 UFBoot, no outgroup) puts five of the six next to a t4hn reference, joined at UFBoot 99 to 100, in clades of 2 to 7 tips. One does not resolve. Stable clades do not show t4hn membership without an outgroup. A second tree with four SDR outgroup proteins (one non-outgroup tip removed post hoc to make the outgroup monophyletic) gives the same joins: five candidates at UFBoot 99 to 100, and FF3C82E0 at UFBoot 100 with Q9HFV6, W3XAA0 and F8WTI4. The five t4hn references are not monophyletic in that tree (their smallest clade holds 84 tips), so membership is not established. A broader SDR outgroup (40 Pfam adh_short sequences from 60 genomes, job 32761932) did not separate the outgroup from the target proteins: the outgroup is not monophyletic, and the tree cannot be rooted on it. The placement is unresolved (owner decision, 2026-12-06). No claim of t4hn membership is made. The 85 target proteins in this section are 87 in the placement file. Note: <code>docs/superpowers/notes/2026-12-05-t4hn-tblastn-check.md</code>.</p></li>
+<li><p><strong>tblastn check of the absent tips (2026-12-05).</strong> In the 102 genomes where <code>t4hn_reductase</code> is absent and another DHN step is present, tblastn finds a hit with at least 40% identity and 50% query coverage in 55 genomes. Every hit overlaps an annotated gene. The 85 proteins under these hits are not assigned to <code>t4hn_reductase</code> in the placement table (32 unassigned, 53 not in the table). Six of the 53 match a t4hn reference at 60% or more identity. The absence in the calls may not reflect a missing gene. A placement check (ML tree, 1,000 UFBoot, no outgroup) puts five of the six next to a t4hn reference, joined at UFBoot 99 to 100, in clades of 2 to 7 tips. One does not resolve. Stable clades do not show t4hn membership without an outgroup. A second tree with four SDR outgroup proteins (one non-outgroup tip removed post hoc to make the outgroup monophyletic) gives the same joins: five candidates at UFBoot 99 to 100, and FF3C82E0 at UFBoot 100 with Q9HFV6, W3XAA0 and F8WTI4. The five t4hn references are not monophyletic in that tree (their smallest clade holds 84 tips), so membership is not established. A broader SDR outgroup (40 Pfam adh_short sequences from 60 genomes, job 32761932) did not separate the outgroup from the target proteins: the outgroup is not monophyletic, and the tree cannot be rooted on it. The placement is unresolved (owner decision, 2026-12-06). Two more outgroup runs on 2026-12-08 (FabG, job 32823775; Carpinus with plant tropinone copies, job 32834873) also failed the criterion, and the owner closed the question with no usable outgroup. No claim of t4hn membership is made. The 85 target proteins in this section are 87 in the placement file. Note: <code>docs/superpowers/notes/2026-12-05-t4hn-tblastn-check.md</code>.</p></li>
 </ul>
 </section>
 <section id="busco-completeness-filter-threshold-90-gain-and-loss-sensitivity" class="level3">

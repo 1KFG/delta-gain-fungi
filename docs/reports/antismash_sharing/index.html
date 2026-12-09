@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Stajich Lab">
+<meta name="dcterms.date" content="2026-12-07">
+
+<title>How widely are antiSMASH clusters shared across fungal genomes? – DeltaGain Reports</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c6aa55ccafe579b599e1c08b0f990df4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">DeltaGain Reports</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../delta_gain/index.html"> 
+<span class="menu-text">Delta-gain funnel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../y1000_deposition/index.html"> 
+<span class="menu-text">Y1000+ deposition</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../upo_clades/index.html"> 
+<span class="menu-text">UPO clades</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mucor_secretome.html"> 
+<span class="menu-text">Mucor effectors</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pigments.html"> 
+<span class="menu-text">Fungal pigments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_corpus.html"> 
+<span class="menu-text">Pathways and corpus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_carotenoid/index.html"> 
+<span class="menu-text">Carotenoid genes</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="../bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_sharing/index.html">
+ <span class="dropdown-text">Shared and unique clusters</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_validated/index.html">
+ <span class="dropdown-text">Validated-cluster protein search</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_melanin/index.html"> 
+<span class="menu-text">Melanin genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_mycosporine/index.html"> 
+<span class="menu-text">Mycosporine genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_synthesis/index.html"> 
+<span class="menu-text">Pathway synthesis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../clock_light/index.html"> 
+<span class="menu-text">Clock and light genes</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#what-was-measured" id="toc-what-was-measured" class="nav-link active" data-scroll-target="#what-was-measured">1. What was measured</a></li>
+  <li><a href="#shared-and-unique-three-meanings-of-singleton" id="toc-shared-and-unique-three-meanings-of-singleton" class="nav-link" data-scroll-target="#shared-and-unique-three-meanings-of-singleton">2. Shared and unique: three meanings of “singleton”</a></li>
+  <li><a href="#reading-the-mibig-identities" id="toc-reading-the-mibig-identities" class="nav-link" data-scroll-target="#reading-the-mibig-identities">3. Reading the MIBiG identities</a></li>
+  <li><a href="#how-far-apart-are-the-carriers-taxonomy-only" id="toc-how-far-apart-are-the-carriers-taxonomy-only" class="nav-link" data-scroll-target="#how-far-apart-are-the-carriers-taxonomy-only">4. How far apart are the carriers? (taxonomy only)</a></li>
+  <li><a href="#sampling-dependence" id="toc-sampling-dependence" class="nav-link" data-scroll-target="#sampling-dependence">5. Sampling dependence</a></li>
+  <li><a href="#upset-plots" id="toc-upset-plots" class="nav-link" data-scroll-target="#upset-plots">6. UpSet plots</a></li>
+  <li><a href="#negative-and-null-results" id="toc-negative-and-null-results" class="nav-link" data-scroll-target="#negative-and-null-results">7. Negative and null results</a></li>
+  <li><a href="#what-would-change-this-and-what-was-not-done" id="toc-what-would-change-this-and-what-was-not-done" class="nav-link" data-scroll-target="#what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</a></li>
+  <li><a href="#files" id="toc-files" class="nav-link" data-scroll-target="#files">9. Files</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">How widely are antiSMASH clusters shared across fungal genomes?</h1>
+<p class="subtitle lead">Shared and unique clusters in the v5 snapshot, the mapping to MIBiG 4.0, and carrier distance by taxonomic rank</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Stajich Lab </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 7, 2026</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 9, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this is, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Descriptive counts, not a test, and nothing is bench-tested. <strong>Shared means shared homologous genes, not the same compound, and unique means not seen elsewhere in these genomes, not novel.</strong> No tree is used: distance is the taxonomic rank of the lowest common ancestor, which is coarse above genus. The core-protein family is an enzyme family, not a cluster. Part of the <a href="../bgc/index.html">biosynthetic gene cluster section</a>.</p>
+<p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/sharing/REPORT.md"><code>analysis/bgc_subset/sharing/REPORT.md</code></a>; this page renders it, so the two cannot drift.</p>
+</div>
+</div>
+<p><strong>Shared and unique clusters in the v5 antiSMASH snapshot, their mapping to MIBiG 4.0, and how far apart the carrier species are, using taxonomy only.</strong></p>
+<p>2026-12-07. Working analysis; nothing is bench-tested.</p>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this is, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>“Shared” means shared homologous genes, not the same compound.</strong> A shared identity does not show that two species make the same product.</li>
+<li><strong>“Unique” means “not seen elsewhere in these genomes”.</strong> It does not mean novel. MIBiG covers few clades, and the rarefaction curves of the large orders have not plateaued (Fig. 7).</li>
+<li><strong>No tree is used.</strong> Distance is the taxonomic rank of the lowest common ancestor (NCBI ranks). Above genus it is coarse. Mash distance and a BUSCO tree are not used here (a tree is being built by another tool).</li>
+<li><strong>The core-protein family (U2a) is an enzyme family, not a cluster.</strong> One protein at 50% identity and 80% coverage joins two regions. U2b (the set of families in a region) is nearer to a cluster, but it is still not a cluster family.</li>
+<li><strong>Species units are names, not ANI clusters.</strong> Names with sp., cf., aff., uncultured or no species become one unit per genome. Taxonomic ranks are incomplete for some genomes (empty rank = unknown, ignored).</li>
+<li><strong>Contig-edge regions are excluded</strong> from U1 and U2 (39.0% of regions are on an edge). The check with edge regions kept was not done.</li>
+</ul>
+</div>
+</div>
+<section id="what-was-measured" class="level2">
+<h2 class="anchored" data-anchor-id="what-was-measured">1. What was measured</h2>
+<p>Source tables: the v5 snapshot <code>regions_v5</code>, <code>mibig_hits_v5</code>, <code>genomes_v5</code> (24,345 genomes with a run, 840,295 regions) and the 079 core-protein census (<code>gcf_census_20261206</code>, MMseqs2 50% identity, 80% coverage, 21,532 families). Code: <a href="build_sharing.py"><code>build_sharing.py</code></a>, <a href="stage_b.py"><code>stage_b.py</code></a>, <a href="summarize_sharing.py"><code>summarize_sharing.py</code></a>; SLURM jobs 32795154 (stage A) and 32795578 (stage B).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Identity</th>
+<th>Definition</th>
+<th>Carrier rows (non-edge regions)</th>
+<th>Identities</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>U1a</td>
+<td>best MIBiG accession, evidence class <code>known_multigene</code></td>
+<td>32,449</td>
+<td>293</td>
+</tr>
+<tr class="even">
+<td>U1b</td>
+<td>best MIBiG accession, <code>known_single</code> (a one-protein entry)</td>
+<td>54,726</td>
+<td>56</td>
+</tr>
+<tr class="odd">
+<td>U2a</td>
+<td>core-protein family</td>
+<td>420,834 (352,950 regions; a region can be in several families)</td>
+<td>21,532</td>
+</tr>
+<tr class="even">
+<td>U2b</td>
+<td>sorted set of U2a families in one region</td>
+<td>352,950</td>
+<td>25,311</td>
+</tr>
+</tbody>
+</table>
+<p>Denominators: 24,345 genomes, 7,826 species units, 512,863 non-edge regions of 840,295 (<code>results/denominators.tsv</code>). “Span” is the lowest common ancestor rank of the carrier species units. “Robust span” is the most specific rank at which one taxon holds at least 90% of the carrier units, so that one mislabelled genome does not set the span.</p>
+</section>
+<section id="shared-and-unique-three-meanings-of-singleton" class="level2">
+<h2 class="anchored" data-anchor-id="shared-and-unique-three-meanings-of-singleton">2. Shared and unique: three meanings of “singleton”</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Identity</th>
+<th>Identities</th>
+<th>In one species unit</th>
+<th>Regions in those</th>
+<th>In one genus</th>
+<th>Regions in those</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>U1a</td>
+<td>293</td>
+<td>10.2%</td>
+<td>0.5%</td>
+<td>37.5%</td>
+<td>21.2%</td>
+</tr>
+<tr class="even">
+<td>U1b</td>
+<td>56</td>
+<td>3.6%</td>
+<td>0.004%</td>
+<td>3.6%</td>
+<td>0.004%</td>
+</tr>
+<tr class="odd">
+<td>U2a</td>
+<td>21,532</td>
+<td>62.1%</td>
+<td>5.2%</td>
+<td>75.8%</td>
+<td>14.3%</td>
+</tr>
+<tr class="even">
+<td>U2b</td>
+<td>25,311</td>
+<td>68.4%</td>
+<td>8.2%</td>
+<td>82.0%</td>
+<td>21.2%</td>
+</tr>
+</tbody>
+</table>
+<p>(<code>results/singleton_definitions.tsv</code>.) <strong>Most core-protein identities are seen in one species unit, but those identities hold only 5.2% of the regions (U2a).</strong> The two shares answer different questions: how many kinds are rare, and how much of the data they cover.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig1_span_shares.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1. Share of identities and share of regions by robust span.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that the identity share and the region share differ strongly for the core-protein identities (62% of U2a identities in one unit; 5% of regions). <strong>Reading trap:</strong> “phylum” here means at least 90% of carrier units share a phylum with no smaller shared taxon. Ascomycota dominates the sampling, so this category is weakly informative.</em> <a href="figures/out/fig1_span_shares.pdf">PDF</a> · <a href="figures/out/fig1_span_shares.csv">data</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig2_span_by_size.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 2. Carrier species units against robust span.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that identities with many carrier units are mostly spread to phylum rank or wider, and that single-unit identities are the bulk of the U2 counts. It does not show how the spread arose (inheritance, loss or transfer).</em> <a href="figures/out/fig2_span_by_size.pdf">PDF</a></p>
+</section>
+<section id="reading-the-mibig-identities" class="level2">
+<h2 class="anchored" data-anchor-id="reading-the-mibig-identities">3. Reading the MIBiG identities</h2>
+<ul>
+<li><strong>U1a:</strong> 29.4% of the 293 multigene accessions span a phylum or more, holding 37% of their regions. 10.2% are in one species unit.</li>
+<li><strong>U1b:</strong> 48% of the 56 one-protein accessions span a phylum and 14% span several (<code>results/span_summary.tsv</code>). These matches are enzyme homology, not cluster sharing, and are kept apart.</li>
+<li><strong>Reading trap:</strong> one MIBiG accession is the best hit of many regions, so “regions with a hit” counts regions, not compounds.</li>
+<li><strong>Core-protein families against MIBiG</strong> (<code>results/u2a_to_mibig.tsv.gz</code>): 6,615 of 21,532 families (30.7%) have a region with any MIBiG best hit; 1,288 have a multigene hit; 1,733 hit more than one accession.</li>
+</ul>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig9_u2a_mibig_by_size.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 9. Share of core-protein families with a multigene MIBiG hit, by number of carrier species units.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that MIBiG coverage rises with how widely a family is carried: of 13,373 single-unit families, 304 have a multigene hit and 10,468 have no hit; of 221 families in 100 or more units, 140 have a multigene hit and 10 have none (<code>fig9_u2a_mibig_by_size.csv</code>). It does not show that the unmatched families make novel compounds.</em> <a href="figures/out/fig9_u2a_mibig_by_size.pdf">PDF</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig8_mibig_by_order.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 8. Fraction of species units per order that carry each of the 40 most widespread multigene MIBiG accessions.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that most accessions concentrate in one or two orders, and a few reach several (for example alternapyrone, BGC0000012.3, in 258 species units). Cells use the number of units in the order as the denominator; orders with fewer than 10 units are not shown. Compound names are those of the best-hit MIBiG entry.</em> <a href="figures/out/fig8_mibig_by_order.pdf">PDF</a> · <a href="figures/out/fig8_mibig_by_order.csv">data</a></p>
+</section>
+<section id="how-far-apart-are-the-carriers-taxonomy-only" class="level2">
+<h2 class="anchored" data-anchor-id="how-far-apart-are-the-carriers-taxonomy-only">4. How far apart are the carriers? (taxonomy only)</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig6_pair_sharing.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 6. Shared-family Jaccard of species-unit pairs, by lowest shared rank.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that sharing of core-protein families falls quickly above genus: the median Jaccard of a pair is 0.15 within a genus and 0.05 within an order, and is 0 between phyla. With families carried by more than 5% of units removed, it is 0.10, 0.015 and 0. Based on 2,000 randomly chosen units against all others (<code>fig6_pair_sharing.csv</code>). <strong>Reading trap:</strong> the mean for “same family” (0.35) is inflated by pairs that each carry one or two families; use the median. The figure does not give a distance in time.</em> <a href="figures/out/fig6_pair_sharing.pdf">PDF</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5_order_jaccard.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5. Median Jaccard of core-protein families between 73 orders (10 species units per order, 100 draws).</figcaption>
+</figure>
+</div>
+<p><em>Evidence that most order pairs share almost no families at this depth: the median pair is 0, the 75th percentile 0.026, and 5.5% of the 2,628 pairs exceed 0.1. Orders with fewer than 10 units (121 of 194 orders) are not shown.</em> <a href="figures/out/fig5_order_jaccard.pdf">PDF</a> · <a href="figures/out/fig5_order_jaccard.csv">data</a></p>
+</section>
+<section id="sampling-dependence" class="level2">
+<h2 class="anchored" data-anchor-id="sampling-dependence">5. Sampling dependence</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig7_rarefaction.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 7. Families seen, and families seen in two or more units, against species units sampled, for the 14 orders with at least 149 units.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that “unique” depends on sampling: in the large filamentous orders 53% to 72% of families are seen in one unit only, and the curves still rise by about 3 to 6 families per added unit in the last 10% of sampling (<code>fig7_rarefaction.csv</code>). <strong>Reading trap:</strong> the yeast orders (Saccharomycetales, Dipodascales, Pichiales, Serinales) have 6 to 62 families in all, because they carry few PKS, NRPS, terpene or DMATS core genes; their singleton shares are not comparable.</em> <a href="figures/out/fig7_rarefaction.pdf">PDF</a></p>
+</section>
+<section id="upset-plots" class="level2">
+<h2 class="anchored" data-anchor-id="upset-plots">6. UpSet plots</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig3_upsetA_regions.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 3. UpSet A: 840,295 regions by six evidence properties.</figcaption>
+</figure>
+</div>
+<p><em>Evidence for how the regions divide: 233,249 regions have a core-protein family found in two or more genera and no other listed property; 199,344 are only on a contig edge; 149,101 have no core gene; 25,643 have none of the six. <strong>Reading trap:</strong> a region can belong to several sets, so set sizes do not add to 840,295.</em> <a href="figures/out/fig3_upsetA_regions.pdf">PDF</a> · <a href="figures/out/fig3_upsetA_regions.csv">data</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig4_upsetB_orders.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 4. UpSet B: families shared among the 14 largest orders.</figcaption>
+</figure>
+</div>
+<p><em>Evidence that most families shared within an order are not shared with another order: the largest bar is Eurotiales only (637 families), then Xylariales, Glomerellales, Agaricales, Hypocreales, Pleosporales and Helotiales (237 to 317 each); the largest cross-order bar (Hypocreales and Eurotiales) holds 31. Each order is rarefied to 149 units, 100 draws, median shown; a family counts in an order if two or more units carry it. 155 intersections occur; the top 25 hold 90.7% of the families.</em> <a href="figures/out/fig4_upsetB_orders.pdf">PDF</a> · <a href="figures/out/fig4_upsetB_orders.csv">data</a></p>
+</section>
+<section id="negative-and-null-results" class="level2">
+<h2 class="anchored" data-anchor-id="negative-and-null-results">7. Negative and null results</h2>
+<ul>
+<li><strong>No plateau.</strong> The rarefaction curves of the six largest filamentous orders did not level off, so the singleton shares are upper bounds on how rare a family is.</li>
+<li><strong>Two of the draft’s assumptions were wrong.</strong> The census table stores only the top genus per family, so carrier fractions were recomputed here; and the largest core-protein family (10,625 regions, 2,873 species) mostly hits a one-protein MIBiG entry (clavaric acid, BGC0001248), so it is probably not secondary metabolism (UNVERIFIED; this was reported by the plan review, not tested here).</li>
+<li><strong>Housekeeping flag:</strong> only 1 identity each in U1b, U2a and U2b is carried by at least 50% of the species units of two or more phyla (<code>results/housekeeping_flag.tsv.gz</code>).</li>
+<li><strong>The first stage B figures were unreadable</strong> (UpSet labels and set-size axis); the code was changed and the figures rebuilt.</li>
+</ul>
+</section>
+<section id="what-would-change-this-and-what-was-not-done" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-change-this-and-what-was-not-done">8. What would change this, and what was not done</h2>
+<ul>
+<li><strong>Distance above genus</strong> needs a tree. A BUSCO tree is being built elsewhere. With it, the sharing-against-distance curve (Fig. 6) and the span of each identity can use distance rather than rank. Wide, sparse identities remain leads, not horizontal-transfer calls, until a gain-and-loss null on that tree is run.</li>
+<li><strong>Not done:</strong> ANI species units; Mash distance within genus (1,778 genomes have no sketch); the check with contig-edge regions kept; a BiG-SCAPE comparison at the scale of all v5 regions; sections within <em>Aspergillus</em> (no section column in BFD); a test of different MMseqs2 identity levels.</li>
+</ul>
+</section>
+<section id="files" class="level2">
+<h2 class="anchored" data-anchor-id="files">9. Files</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Path</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>results/identity_stats_{U1a,U1b,U2a,U2b}.tsv.gz</code></td>
+<td>per identity: regions, genomes, units, distinct taxa per rank, span, robust span, k/N with Wilson bounds</td>
+</tr>
+<tr class="even">
+<td><code>results/span_summary.tsv</code>, <code>singleton_definitions.tsv</code>, <code>housekeeping_flag.tsv.gz</code>, <code>u2a_to_mibig.tsv.gz</code>, <code>u2a_mibig_pairs.tsv.gz</code>, <code>units.tsv.gz</code>, <code>unit_genome.tsv.gz</code></td>
+<td>summaries and the unit definitions</td>
+</tr>
+<tr class="odd">
+<td><code>figures/out/fig1</code> to <code>fig9</code></td>
+<td>PNG, PDF and CSV for each figure</td>
+</tr>
+<tr class="even">
+<td><code>build_sharing.py</code>, <code>stage_b.py</code>, <code>summarize_sharing.py</code>, <code>run_build_sharing.sbatch</code>, <code>run_stage_b.sbatch</code></td>
+<td>the code</td>
+</tr>
+<tr class="odd">
+<td><code>../PLAN_cluster_sharing.md</code>, <code>../PLAN_cluster_sharing_refined.md</code></td>
+<td>the draft plan and the reviewed plan</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

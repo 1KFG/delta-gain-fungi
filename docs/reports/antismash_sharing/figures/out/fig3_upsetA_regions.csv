@@ -1,0 +1,22 @@
+pattern,value
+family in >=2 genera,233249
+contig edge,199344
+no PKS/NRPS/terpene/DMATS core,149101
+no PKS/NRPS/terpene/DMATS core|contig edge,80544
+MIBiG one-protein|family in >=2 genera,43770
+MIBiG multigene|family in >=2 genera,28685
+MIBiG one-protein|contig edge,27203
+none,25643
+MIBiG multigene|contig edge,13975
+family in one species unit,13790
+MIBiG one-protein|no PKS/NRPS/terpene/DMATS core,8988
+MIBiG one-protein|no PKS/NRPS/terpene/DMATS core|contig edge,5677
+family in >=2 genera|family in one species unit,3905
+MIBiG multigene|no PKS/NRPS/terpene/DMATS core,1824
+MIBiG multigene,1374
+MIBiG one-protein|family in one species unit,884
+MIBiG multigene|no PKS/NRPS/terpene/DMATS core|contig edge,689
+MIBiG one-protein,626
+MIBiG one-protein|family in >=2 genera|family in one species unit,458
+MIBiG multigene|family in >=2 genera|family in one species unit,357
+MIBiG multigene|family in one species unit,209

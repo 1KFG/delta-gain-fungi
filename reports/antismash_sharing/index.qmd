@@ -1,0 +1,18 @@
+---
+title: "How widely are antiSMASH clusters shared across fungal genomes?"
+subtitle: "Shared and unique clusters in the v5 snapshot, the mapping to MIBiG 4.0, and carrier distance by taxonomic rank"
+date: 2026-12-07
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## What this is, and where it stops being reliable
+
+Descriptive counts, not a test, and nothing is bench-tested. **Shared means shared homologous genes, not the same compound, and unique means not seen elsewhere in these genomes, not novel.** No tree is used: distance is the taxonomic rank of the lowest common ancestor, which is coarse above genus. The core-protein family is an enzyme family, not a cluster. Part of the [biosynthetic gene cluster section](../bgc/index.html).
+
+The source of truth is [`analysis/bgc_subset/sharing/REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/bgc_subset/sharing/REPORT.md); this page renders it, so the two cannot drift.
+:::
+
+{{< include ../../analysis/bgc_subset/sharing/REPORT.md >}}
