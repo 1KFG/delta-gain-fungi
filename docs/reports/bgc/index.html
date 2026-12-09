@@ -144,6 +144,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Gene-cluster families</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../antismash_sharing/index.html">
+ <span class="dropdown-text">Shared and unique clusters</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../antismash_validated/index.html">
  <span class="dropdown-text">Validated-cluster protein search</span></a>
   </li>  
@@ -216,7 +220,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 3, 2026</p>
+      <p class="date-modified">December 9, 2026</p>
     </div>
   </div>
     
@@ -293,6 +297,11 @@ What this section is, and where it stops being reliable
 <td>protein search of 16 reference clusters in the 67 panel genomes, with five controls that already work through MIBiG hits, then the anchors across all of BFD and a chain test of three clusters in 901 genomes</td>
 <td><a href="https://dgf.fungalgenomes.org/reports/antismash_validated/index.html">Protein search of the validated clusters</a></td>
 </tr>
+<tr class="even">
+<td>8. Measure how widely clusters are shared</td>
+<td>shared and single-species MIBiG matches and core-protein families across 24,345 genomes, rarefaction by order, and sharing against taxonomic rank (no tree)</td>
+<td><a href="https://dgf.fungalgenomes.org/reports/antismash_sharing/index.html">Shared and unique clusters</a></td>
+</tr>
 </tbody>
 </table>
 </section>
@@ -304,6 +313,7 @@ What this section is, and where it stops being reliable
 <li><strong>65% of regions at similarity 75 or higher</strong> rest on a MIBiG entry of fewer than 3 proteins, which is why the evidence class exists: see the antiSMASH page, section 5.</li>
 <li><strong>The protein search recovers every MIBiG-seed genome of its five controls</strong>; of the ten pairs without a seed, none reaches the cluster class for griseofulvin, notoamide or mycophenolic acid: see the validated-cluster page.</li>
 <li><strong>75 to 81% of the BiG-SCAPE families</strong> of the 67-genome set are singletons, against 33 to 35% in the 125-genome <em>A. niger</em> set: see the families page.</li>
+<li><strong>62% of 21,532 core-protein families occur in one species unit, but they hold only 5.2% of the regions</strong>; sharing falls from a median Jaccard of 0.15 within a genus to 0.05 within an order and 0 between phyla: see the sharing page.</li>
 </ul>
 </section>
 <section id="data-and-code" class="level2">
@@ -326,7 +336,7 @@ What this section is, and where it stops being reliable
 <section id="what-is-not-done" class="level2">
 <h2 class="anchored" data-anchor-id="what-is-not-done">6. What is not done</h2>
 <ul>
-<li>Families over the whole v5 snapshot, a sequence-level measure of how unique a region is, and a protein-family census of the unannotated enzymes (proposed, not run).</li>
+<li>Distance above genus for shared clusters (needs a tree), ANI species units, families over the whole v5 snapshot with BiG-SCAPE, a sequence-level measure of how unique a region is, and a protein-family census of the unannotated enzymes (proposed, not run).</li>
 <li>Any bench confirmation of a cluster-to-compound link.</li>
 </ul>
 

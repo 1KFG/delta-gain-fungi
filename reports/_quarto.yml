@@ -44,6 +44,8 @@ website:
             text: "Contig edge and unannotated regions"
           - href: antismash_gcf/index.qmd
             text: "Gene-cluster families"
+          - href: antismash_sharing/index.qmd
+            text: "Shared and unique clusters"
           - href: antismash_validated/index.qmd
             text: "Validated-cluster protein search"
       - href: pathway_melanin/index.qmd

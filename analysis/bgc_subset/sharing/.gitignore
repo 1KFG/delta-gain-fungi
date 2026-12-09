@@ -1,0 +1,4 @@
+# results/ is ignored at the repository root; these small tables are kept (about 4 MB).
+!results/
+results/*.parquet
+logs/
