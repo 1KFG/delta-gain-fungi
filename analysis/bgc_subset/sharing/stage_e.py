@@ -19,5 +19,5 @@ fig, ax = plt.subplots(figsize=(10, 6)); x = np.arange(3)
 for col, lab, cl in [("in_1_unit", "clusters seen in 1 species unit", "#d95f02"), ("in_2plus_genera", "clusters in 2+ genera", "#7570b3"), ("in_2plus_orders", "clusters in 2+ orders", "#1b9e77"), ("in_2plus_phyla", "clusters in 2+ phyla", "#4292c6")]:
     ax.plot(x, d[col], "o-", color=cl, label=lab, lw=2.5, ms=9)
     for xi, v in zip(x, d[col]): ax.text(xi, v, f" {v:.1%}", fontsize=12, va="bottom")
-ax.set_xticks(x); ax.set_xticklabels([f"{i}% identity\n({n:,} clusters)" for i, n in zip(d.identity, d.n_clusters)], fontsize=13); ax.set_ylabel("share of protein clusters", fontsize=14); ax.tick_params(axis="y", labelsize=12); ax.legend(fontsize=12)
+ax.set_xticks(x); ax.set_xticklabels([f"{i}% identity\n({int(n):,} clusters)" for i, n in zip(d.identity, d.n_clusters)], fontsize=13); ax.set_ylabel("share of protein clusters", fontsize=14); ax.tick_params(axis="y", labelsize=12); ax.legend(fontsize=12)
 plt.tight_layout(); plt.savefig(f"{F}/fig21_identity_levels.png", dpi=130); plt.savefig(f"{F}/fig21_identity_levels.pdf"); plt.close()

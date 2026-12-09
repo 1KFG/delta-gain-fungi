@@ -184,7 +184,17 @@ Edge regions have no enzyme-family assignment (the census excluded them), so onl
 *Evidence that edge regions add 8 Known-cluster and 3 Known-enzyme accessions and shift the single-unit share by a few points, and the direction differs between the two identity types. The spread of accessions across species units does not change much (median units per Known cluster 10 to 15). **Reading trap:** the new Known-enzyme accessions are 3 of 59, so 6.8% is 4 accessions; do not read the rise as a trend.* [data](results/edge_sensitivity.tsv)
 
 ### 7.7 Other MMseqs2 identity levels
-The clustering at 30% and 70% identity (80% coverage) is submitted (SLURM job 32880480) and stage E ([`stage_e.py`](stage_e.py)) runs after it. **No result yet.** This section will report, for each level, the number of protein clusters and the shares seen in one species unit, in 2+ genera, in 2+ orders and in 2+ phyla.
+Code: [`stage_e.py`](stage_e.py). The 706,439 core proteins were clustered again at 30% and 70% identity (80% coverage; SLURM job 32880480). The 50% row uses the existing census clustering. The unit counted is the protein cluster. It includes proteins from contig-edge regions, and it is not the region-level enzyme family of the other sections, so the 50% row (34,580 clusters) differs from the 21,532 census families. I did not reconcile the two counts.
+
+| Identity | Protein clusters | In 1 species unit | Proteins in those clusters | In 2+ genera | In 2+ orders | In 2+ phyla |
+|---|---|---|---|---|---|---|
+| 30% | 16,145 | 62.3% | 2.3% | 27.9% | 21.3% | 3.2% |
+| 50% | 34,580 | 62.9% | 5.1% | 23.5% | 13.3% | 0.55% |
+| 70% | 72,209 | 67.5% | 11.4% | 14.9% | 4.9% | 0.06% |
+
+![Figure 21. Share of protein clusters seen in one species unit, in 2+ genera, 2+ orders and 2+ phyla, at three identity levels.](figures/out/fig21_identity_levels.png)
+
+*Evidence that the share of single-species clusters is stable (62% to 68%) while the sharing across genera, orders and phyla depends on the identity level: clusters in 2 or more orders fall from 21.3% at 30% identity to 4.9% at 70%, and in 2 or more phyla from 3.2% to 0.06%. This supports the statement that "shared" means homologous at a stated threshold, and that wide sharing above genus is a property of loose clusters. The median number of species units per cluster is 1 at all three levels. **Reading trap:** the proteins in single-unit clusters are only 2.3% to 11.4% of all proteins, so the high share of single-unit clusters is a share of clusters, not of proteins (the same point as in Section 2).* [data](results/mmseqs_identity_levels.tsv)
 
 ## 8. Negative and null results
 - **No plateau.** The rarefaction curves of the six largest filamentous orders did not level off, so the singleton shares are upper bounds on how rare a family is.
@@ -195,7 +205,7 @@ The clustering at 30% and 70% identity (80% coverage) is submitted (SLURM job 32
 
 ## 9. What would change this, and what was not done
 - **Distance above genus** needs a tree. A BUSCO tree is being built elsewhere. With it, the sharing-against-distance curve (Fig. 6) and the span of each identity can use distance rather than rank. Wide, sparse identities remain leads, not horizontal-transfer calls, until a gain-and-loss null on that tree is run.
-- **Done after the Fable review:** one-genome rarefaction (7.1), accessory share within species (7.2), Chao2 (7.3), patchy-family list (7.4), enzyme combinations (7.5), contig-edge check for MIBiG identities (7.6). The test of other MMseqs2 identity levels is submitted (7.7). **Not done:** ANI species units; Mash distance within genus (1,778 genomes have no sketch); the contig-edge check for enzyme families (the census excluded edge regions); a BiG-SCAPE comparison at the scale of all v5 regions; sections within *Aspergillus* (no section column in BFD).
+- **Done after the Fable review:** one-genome rarefaction (7.1), accessory share within species (7.2), Chao2 (7.3), patchy-family list (7.4), enzyme combinations (7.5), contig-edge check for MIBiG identities (7.6). The test of other MMseqs2 identity levels (7.7). **Not done:** ANI species units; Mash distance within genus (1,778 genomes have no sketch); the contig-edge check for enzyme families (the census excluded edge regions); a BiG-SCAPE comparison at the scale of all v5 regions; sections within *Aspergillus* (no section column in BFD).
 
 ## 10. Files
 | Path | What |
