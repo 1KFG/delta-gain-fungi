@@ -395,7 +395,11 @@ Pfam families without the motif rules above.
 What would settle the open questions:
 
 - A product-verified TPS seed set (from literature or from EBC's metabolite side) to re-derive the
-  motif rule, and to test whether the 48 failing candidates pass a more sensitive rule.
+  motif rule, and to test whether the 48 failing candidates pass a more sensitive rule. One
+  candidate source is Yuan et al., *Nat. Catal.* 2022 (doi 10.1038/s41929-022-00762-x): 39 fungal
+  terpenoid BGCs expressed in *A. oryzae*, 185 terpenoids reported in the abstract. I have read only
+  the abstract. Whether its supplement gives usable sequences is not checked. The plan is in
+  `PLAN.md` §3b.
 - v5-style antiSMASH runs for the three genomes without a v5 result (*Dothideomycetes* sp. NU332,
   *P. lutzii* Pb01, *P. brasiliensis* Pb18), to make the region status of their candidates testable.
 - Per-species quant_v6 counts (message 032) matched to the genome-side TPS calls (message 034).

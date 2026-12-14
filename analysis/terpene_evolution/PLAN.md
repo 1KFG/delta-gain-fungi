@@ -126,9 +126,34 @@ Corpus facts for this plan use quant_v6 only (D4). From `/bigdata/stajichlab/sha
 - Structures: trichodiene synthase (*Fusarium sporotrichioides*, class I) and aristolochene synthase (*Aspergillus terreus*, PMID 17261032, 2.2 Å, class I fold, tetramer, metal bound in one subunit). Copu9 (*Coniophora puteana*) is the first Basidiomycota class I sesquiterpene synthase structure in the search results. FlvF (*A. flavus*) has the class I fold without the canonical motifs.
 - Machine learning: TpsGPT (arXiv 2512.08772, NeurIPS 2025 workshop) fine-tunes ProtGPT2 on about 79k TPS sequences to generate candidates. Its training size differs between arXiv v1 and v2. A bioRxiv preprint (10.1101/2024.01.29.577750) uses structure plus a protein language model to predict TPS activity and substrate. Both are preprints. Neither was tested on BFD.
 
+- Heterologous expression at scale: Yuan et al., Nature Catalysis 2022, doi 10.1038/s41929-022-00762-x (Deng Z, Liu T and colleagues). Abstract read only (via Paperpile metadata, 2026-12-11). The publisher page needs a login, and Paperpile has no PDF for it (crawl status ACCESS_RESTRICTED). The abstract reports an automated, high-throughput biofoundry workflow with *Aspergillus oryzae* as the host. It refactored 39 fungal terpenoid BGCs into 208 engineered strains and obtained 185 distinct terpenoids. It names the sesterterpenoid mangicol J from an anti-inflammatory screen, and an optimized mevalonate pathway in the host. See §3b for how this could map onto the BFD work.
+
 What I did not find: a genome-wide survey of fungal class I/class II bifunctional enzymes in one pass; a dataset that links fungal TPS sequences to measured products with structures; any published use of a cluster-level language model on fungal regions. These are gaps to check with a targeted search before a claim of novelty.
 
 **State of the field (REPORTED and PROPOSED, not MEASURED):** fungal TPS structures are few, mostly class I and mostly from ascomycetes. Most fungal product assignments come from heterologous expression of single genes. Cluster-level evidence (a region plus its product) is rare. That rarity is the main limit on any learned model.
+
+### 3b. Yuan et al. 2022 as a product-verified set for BFD (PROPOSED, 2026-12-11)
+
+**Basis and limit.** Only the abstract was read. The abstract does not give the 39 BGC identifiers, source species, TPS types, or accessions. Every mapping below is PROPOSED and depends on the paper's supplementary tables, which I have not seen. I do not know whether they list protein or genomic accessions.
+
+Why it matters here: REPORT.md §7 lists "a product-verified TPS seed set" as the first thing needed. The current seeds are EC-annotated UniProt entries, and the seed-derived motif rule holds in only 58 of 124 well-covered seeds. A set of 39 BGCs with measured products would address that gap, if the supplement gives sequences.
+
+| Link | What to do | What a result would mean | What it would not show |
+|---|---|---|---|
+| L1. Seeds (Q2a, REPORT §2.3) | Pull the TPS proteins of the 39 BGCs. Re-run the motif rule and the DDxx[DE] check on them. | Sensitivity of the rule on product-verified fungal TPS, replacing the EC-annotated 58/124 | Sensitivity on TPS types the 39 BGCs do not cover. The type mix is unknown to me. |
+| L2. Leads (REPORT §2.5, §3) | Add the 39 TPS to the focused tree (`scripts/tps_focused_phylogeny.py`). Record patristic distance from each of the 5 leads to the nearest of them. | A lead within a small distance of a product-verified TPS gets a product hypothesis for assay. The 0.31 lead (F9AA3594) is the first to test. | Product identity. Three leads are 2.4 to 3.8 substitutions per site from any seed, so a near neighbour is unlikely for them. |
+| L3. BGC architecture (Q1a, Q1d) | Take each of the 39 clusters' gene-family set (TPS, prenyltransferase, P450, others). Search the 262,413 terpene regions for the same set. | How many BFD regions share an architecture with a cluster of known products | That the BFD region makes the same compound. Same architecture is not same product. |
+| L4. Clade-to-product (Q2d) | Group the 185 products by skeleton class. Test whether TPS clades track product class. | A direct test of Q2d with measured products, in place of MIBiG labels | Anything outside the 39 clusters. n is small, so state intervals. |
+| L5. Metabolomics (Q5c) | Use the 185 products as class labels for the EBC feature work. | Class-level labels backed by expression data | A compound match. Mass alone is never a match (project rule). |
+
+Checks before any of this:
+
+1. Obtain the paper through institutional access. Read the supplement for BGC and TPS identifiers and the host species of each cluster.
+2. Check whether the source genomes are in BFD. A cluster from a species absent from BFD cannot be looked up by genome. It can still be searched by sequence.
+3. Check redundancy with MIBiG (the 74 `terpene` entries hit so far). Overlap would mean the set adds fewer new labels than 39.
+4. *A. oryzae* expression can give products that differ from the native host. State this wherever a product is attached to a BFD gene.
+
+Not done: none of L1 to L5 has been run.
 
 ## 4. Plan
 
