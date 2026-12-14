@@ -10,5 +10,6 @@ report/ctrl_folds/
 report/folds_pair/
 logs/
 report/logs/
-REPORT.html
 *.npz
+
+/.quarto/
