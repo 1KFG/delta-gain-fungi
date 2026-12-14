@@ -1,0 +1,19 @@
+---
+title: "Gellin of Cladochytrium replicatum versus Mucor lusitanicus"
+subtitle: "Domain architecture, sequence and predicted structure: is the chytrid protein a Gellin homolog?"
+date: 2026-12-14
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## Where this comes from
+
+The source of truth is
+[`analysis/gellin_structure/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure)
+in the repository. This page renders its `REPORT.md`, so the two cannot drift. The sequence
+files and figure scripts linked in the text are in that folder.
+:::
+
+{{< include ../../analysis/gellin_structure/REPORT.md >}}

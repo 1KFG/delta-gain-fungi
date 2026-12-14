@@ -1,0 +1,86 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Hydrolase            PF00702.33   191 F5B74B37_009690-T1   -            450   0.00065   20.9   0.1   1   1   1.6e-07    0.0048   18.0   0.0     1   189   196   386   196   388 0.70 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FAB401D2_007691-T1   -            450   0.00065   20.9   0.1   1   1   1.6e-07    0.0048   18.0   0.0     1   189   196   386   196   388 0.70 haloacid dehalogenase-like hydrolase
+DUF3614              PF12267.14   173 FFBB52D7_007627-T1   -            450   7.6e-05   24.0   9.1   1   2   6.8e-07      0.02   16.1   1.3    27   113    68   151    55   171 0.77 Protein of unknown function (DUF3614)
+DUF3614              PF12267.14   173 FFBB52D7_007627-T1   -            450   7.6e-05   24.0   9.1   2   2   1.2e-05      0.35   12.1   1.4    17   113   310   403   306   423 0.77 Protein of unknown function (DUF3614)
+Vgb_lyase            PF24684.2    290 F475BD89_003839-T1   -            450     2e-06   27.5  34.5   1   3     3e-05      0.22   11.0   3.5    18   109     4    95     1   105 0.81 Virginiamycin B lyase family
+Vgb_lyase            PF24684.2    290 F475BD89_003839-T1   -            450     2e-06   27.5  34.5   2   3   1.2e-05     0.094   12.2   3.8    16   111   130   225   116   235 0.83 Virginiamycin B lyase family
+Vgb_lyase            PF24684.2    290 F475BD89_003839-T1   -            450     2e-06   27.5  34.5   3   3   1.2e-05     0.087   12.3   5.0    15   109   322   416   308   427 0.80 Virginiamycin B lyase family
+PBP5_C               PF07943.19    91 F475BD89_003839-T1   -            450   2.4e-06   28.4  36.1   1   5   0.00099       7.5    7.5   0.4    16    52    66   102    52   112 0.84 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 F475BD89_003839-T1   -            450   2.4e-06   28.4  36.1   2   5   0.00094         7    7.6   0.5    16    52   130   166   116   179 0.84 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 F475BD89_003839-T1   -            450   2.4e-06   28.4  36.1   3   5   0.00091       6.9    7.6   0.4    17    52   260   295   246   310 0.84 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 F475BD89_003839-T1   -            450   2.4e-06   28.4  36.1   4   5   0.00088       6.6    7.7   0.4    17    52   324   359   309   374 0.84 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 F475BD89_003839-T1   -            450   2.4e-06   28.4  36.1   5   5    0.0008         6    7.8   0.4    16    52   387   423   373   438 0.83 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 FD9A5C6B_000724-T1   -            450   9.3e-05   23.2  35.4   1   5   0.00037        11    7.0   0.4    18    53    83   118    72   132 0.81 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 FD9A5C6B_000724-T1   -            450   9.3e-05   23.2  35.4   2   5   0.00022       6.7    7.7   0.7    16    53   209   247   195   260 0.79 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 FD9A5C6B_000724-T1   -            450   9.3e-05   23.2  35.4   3   5   0.00021       6.4    7.7   0.7    16    53   273   311   259   324 0.79 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 FD9A5C6B_000724-T1   -            450   9.3e-05   23.2  35.4   4   5   0.00022       6.6    7.7   0.8    16    53   337   375   323   393 0.80 Penicillin-binding protein 5, C-terminal domain
+PBP5_C               PF07943.19    91 FD9A5C6B_000724-T1   -            450   9.3e-05   23.2  35.4   5   5   0.00043        13    6.8   0.6    17    52   402   437   387   445 0.84 Penicillin-binding protein 5, C-terminal domain
+Hydrolase            PF00702.33   191 FA45611F_000235-T1   -            450   4.3e-05   24.7   0.3   1   1   2.6e-08   0.00078   20.6   0.0     2   134   203   330   202   365 0.74 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FD50F00E_004505-T1   -            450   0.00071   20.7   0.2   1   1   8.2e-08    0.0025   19.0   0.1     1   125   175   303   175   389 0.75 haloacid dehalogenase-like hydrolase
+Methyltransf_3       PF01596.24   204 FDCCD568_002416-T1   -            450   2.9e-36  125.4   0.3   1   1   4.5e-40   4.6e-36  124.8   0.3    19   192   257   433   244   447 0.91 O-methyltransferase
+Methyltransf_24      PF13578.13   107 FDCCD568_002416-T1   -            450   1.3e-08   36.4   0.0   1   1   3.4e-12   3.5e-08   35.0   0.0     1   107   287   396   287   396 0.88 Methyltransferase domain
+PCMT                 PF01135.26   210 FDCCD568_002416-T1   -            450   5.4e-05   23.8   0.0   1   1   1.1e-08   0.00011   22.8   0.0    64   132   273   346   245   417 0.72 Protein-L-isoaspartate(D-aspartate) O-methyltransferase (PCMT)
+Methyltransf_3       PF01596.24   204 F8DF93D8_013166-T1   -            450   1.2e-31  110.3   0.4   1   1   1.2e-35   1.9e-31  109.7   0.4    19   192   257   433   243   447 0.91 O-methyltransferase
+Methyltransf_24      PF13578.13   107 F8DF93D8_013166-T1   -            450   9.2e-09   36.9   0.0   1   1   1.4e-12   2.1e-08   35.7   0.0     1   107   287   396   287   396 0.88 Methyltransferase domain
+Methyltransf_3       PF01596.24   204 F12A8562_005108-T1   -            450   2.9e-36  125.4   0.3   1   1   4.5e-40   4.6e-36  124.8   0.3    19   192   257   433   244   447 0.91 O-methyltransferase
+Methyltransf_24      PF13578.13   107 F12A8562_005108-T1   -            450   1.3e-08   36.4   0.0   1   1   3.4e-12   3.5e-08   35.0   0.0     1   107   287   396   287   396 0.88 Methyltransferase domain
+PCMT                 PF01135.26   210 F12A8562_005108-T1   -            450   5.4e-05   23.8   0.0   1   1   1.1e-08   0.00011   22.8   0.0    64   132   273   346   245   417 0.72 Protein-L-isoaspartate(D-aspartate) O-methyltransferase (PCMT)
+DUF5831              PF19149.6     72 FA11D1CA_007089-T1   -            450   1.1e-05   26.3   1.2   1   3   0.00048        15    6.7   0.0     4    26   118   140   116   163 0.87 Family of unknown function (DUF5831)
+DUF5831              PF19149.6     72 FA11D1CA_007089-T1   -            450   1.1e-05   26.3   1.2   2   3   0.00048        15    6.7   0.0     4    26   256   278   254   301 0.87 Family of unknown function (DUF5831)
+DUF5831              PF19149.6     72 FA11D1CA_007089-T1   -            450   1.1e-05   26.3   1.2   3   3    0.0005        15    6.7   0.0     4    26   401   423   399   441 0.87 Family of unknown function (DUF5831)
+Methyltransf_3       PF01596.24   204 F18FE3D0_000027-T1   -            450   2.7e-30  105.9   0.4   1   1   2.7e-34   4.1e-30  105.3   0.4    23   192   257   433   241   447 0.86 O-methyltransferase
+Methyltransf_24      PF13578.13   107 F18FE3D0_000027-T1   -            450   1.5e-08   36.3   0.0   1   1   2.3e-12   3.5e-08   35.0   0.0     1   107   287   396   287   396 0.88 Methyltransferase domain
+Methyltransf_3       PF01596.24   204 F6BBF1CA_017141-T1   -            450   1.1e-29  104.0   0.4   1   1   1.6e-33   1.6e-29  103.4   0.4    46   192   284   433   241   447 0.85 O-methyltransferase
+Methyltransf_24      PF13578.13   107 F6BBF1CA_017141-T1   -            450   1.9e-08   35.9   0.0   1   1   4.9e-12   4.9e-08   34.6   0.0     1   107   287   396   287   396 0.88 Methyltransferase domain
+DUF6750              PF20535.4    128 F6BBF1CA_017141-T1   -            450   0.00078   20.0   0.5   1   1   6.4e-05      0.64   10.6   0.0    49    90   272   313   262   318 0.93 Family of unknown function (DUF6750)
+Hydrolase            PF00702.33   191 F07B100A_012828-T1   -            450   1.7e-05   26.1   0.0   1   1   5.6e-09   0.00017   22.8   0.0     1   136   196   335   196   388 0.64 haloacid dehalogenase-like hydrolase
+WGR                  PF05406.21    79 F9D4E4C8_005863-T1   -            450   9.9e-05   23.1   0.3   1   2   1.2e-05      0.35   11.7   0.0    49    76    11    38     3    41 0.89 WGR domain
+WGR                  PF05406.21    79 F9D4E4C8_005863-T1   -            450   9.9e-05   23.1   0.3   2   2   9.1e-05       2.7    8.8   0.0    49    76   271   298   243   301 0.89 WGR domain
+WGR                  PF05406.21    79 F4317B24_009824-T1   -            450     6e-05   23.8   0.4   1   2   1.2e-05      0.35   11.7   0.0    49    76    11    38     3    41 0.89 WGR domain
+WGR                  PF05406.21    79 F4317B24_009824-T1   -            450     6e-05   23.8   0.4   2   2     5e-05       1.5    9.7   0.1    49    76   271   298   243   301 0.89 WGR domain
+NosD                 PF05048.20   212 FD969266_008455-T1   -            450   1.2e-08   35.4  28.0   1   4     5e-07    0.0037   17.4   6.6    16   150    42   176     6   190 0.75 Periplasmic copper-binding protein (NosD)
+NosD                 PF05048.20   212 FD969266_008455-T1   -            450   1.2e-08   35.4  28.0   2   4     1e-06    0.0079   16.4   5.8    15   141   130   256   117   265 0.81 Periplasmic copper-binding protein (NosD)
+NosD                 PF05048.20   212 FD969266_008455-T1   -            450   1.2e-08   35.4  28.0   3   4   4.4e-06     0.033   14.3   6.1    15   143   197   325   184   347 0.77 Periplasmic copper-binding protein (NosD)
+NosD                 PF05048.20   212 FD969266_008455-T1   -            450   1.2e-08   35.4  28.0   4   4   5.3e-06      0.04   14.1   7.3    12   129   284   400   251   435 0.59 Periplasmic copper-binding protein (NosD)
+Hydrolase            PF00702.33   191 F7842AA1_001130-T1   -            450   0.00016   22.8   0.0   1   1   1.9e-08   0.00059   21.0   0.0     1   177   181   363   181   377 0.57 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FC1B5C44_001389-T1   -            450   0.00012   23.3   0.1   1   1   1.4e-08   0.00042   21.5   0.0     1   177   181   363   181   377 0.56 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F7A4DD7C_006365-T1   -            450   3.8e-06   28.1   0.1   1   1   3.9e-10   1.2e-05   26.6   0.0     1   189   181   375   181   377 0.72 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FA0E2668_006054-T1   -            450   3.8e-06   28.1   0.1   1   1   3.9e-10   1.2e-05   26.6   0.0     1   189   181   375   181   377 0.72 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F326D04B_006203-T1   -            450   3.8e-06   28.1   0.1   1   1   3.9e-10   1.2e-05   26.6   0.0     1   189   181   375   181   377 0.72 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FC96D4A1_001083-T1   -            450   2.4e-05   25.5   0.1   1   1   2.9e-09   8.7e-05   23.7   0.0     1   177   181   363   181   377 0.57 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F50698D8_010101-T1   -            450   5.8e-05   24.3   0.1   1   1   7.3e-09   0.00022   22.4   0.0     1   177   181   363   181   377 0.57 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F48FA141_013412-T1   -            450   0.00055   21.1   0.2   1   1   3.7e-07     0.011   16.8   0.0     1   120   166   375   166   405 0.59 haloacid dehalogenase-like hydrolase
+Turandot             PF07240.18    84 F3B4DB5C_004621-T1   -            450   0.00042   20.6   0.2   1   2   0.00056        17    5.9   0.0    12    28     1    17     1    30 0.87 Stress-inducible humoral factor Turandot
+Turandot             PF07240.18    84 F3B4DB5C_004621-T1   -            450   0.00042   20.6   0.2   2   2     1e-05      0.32   11.4   0.0     7    28   369   390   362   403 0.81 Stress-inducible humoral factor Turandot
+Hydrolase            PF00702.33   191 FD9BC2BF_009885-T1   -            450   0.00015   22.9   0.0   1   1     3e-08   0.00091   20.4   0.0     1   133   196   333   196   357 0.70 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FF241265_002608-T1   -            450   0.00013   23.1   4.6   1   1   4.7e-09   0.00014   23.0   0.7     1   122   189   313   189   383 0.68 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FA81F55E_003912-T1   -            450   0.00046   21.4   2.3   1   1   1.5e-08   0.00046   21.4   2.3     1   118   182   308   182   323 0.67 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F7F7C035_004778-T1   -            450   0.00039   21.6   4.2   1   1   1.4e-08   0.00043   21.4   2.3     1   119   182   309   182   325 0.68 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FA3CC5B2_000742-T1   -            450   0.00084   20.5   0.1   1   1   1.2e-07    0.0035   18.5   0.0     1   189   200   386   200   395 0.69 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F6FD6BCA_003500-T1   -            450   2.4e-06   28.8   3.0   1   1   1.5e-10   4.6e-06   27.9   1.1     1   117   185   306   185   319 0.79 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F6CA7A1E_004708-T1   -            450   3.9e-07   31.4   0.4   1   1   2.8e-11   8.6e-07   30.3   0.4     1   191   181   380   181   380 0.75 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F9CB1E4C_005036-T1   -            450   1.2e-06   29.8   0.1   1   1   8.2e-11   2.5e-06   28.8   0.1     1   191   180   379   180   379 0.73 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FD6AACC5_000401-T1   -            450   1.2e-06   29.8   0.1   1   1   8.2e-11   2.5e-06   28.8   0.1     1   191   180   379   180   379 0.73 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F03C96BA_001970-T1   -            450   1.2e-06   29.8   0.1   1   1   8.2e-11   2.5e-06   28.8   0.1     1   191   180   379   180   379 0.73 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FA4E09D3_006843-T1   -            450   0.00029   22.0   2.4   1   1   7.1e-08    0.0022   19.2   2.3     1   168   187   357   187   427 0.66 haloacid dehalogenase-like hydrolase
+Tyr_recomb_halo_N    PF26683.1     65 F43EADC6_016900-T1   -            450    0.0005   20.8   1.0   1   1   0.00054        16    6.3   0.0    23    42   148   166   144   172 0.84 Halobacterial tyrosine recombinase N-terminal domain
+MMR_HSR1             PF01926.30   113 F44A1BA6_001350-T1   -            450   2.5e-05   25.1   0.2   1   1   4.4e-07    0.0066   17.3   0.2     6    92     2   155     1   180 0.58 50S ribosome-binding GTPase
+Dynamin_N            PF00350.30   168 F44A1BA6_001350-T1   -            450   4.1e-05   24.4   0.1   1   1   8.6e-09   0.00013   22.8   0.1     5   151     2   159     1   170 0.72 Dynamin family
+Hydrolase            PF00702.33   191 F4CCC899_007266-T1   -            450   4.6e-05   24.6   0.0   1   1     1e-08    0.0003   22.0   0.0     1   189   181   375   181   377 0.74 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F5914C48_000343-T1   -            450   1.2e-06   29.7   0.1   1   1   3.9e-09   0.00012   23.3   0.0     1   188   181   374   181   377 0.72 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FA0FA9DE_002232-T1   -            450   0.00011   23.4   1.3   1   1   3.7e-08    0.0011   20.1   0.1     1   129   184   316   184   379 0.68 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 FD954DD4_002357-T1   -            450   0.00094   20.3   0.0   1   1   9.4e-08    0.0028   18.8   0.0     1   189   179   381   179   383 0.79 haloacid dehalogenase-like hydrolase
+Hydrolase            PF00702.33   191 F64F7B7A_010569-T1   -            450   0.00094   20.3   0.0   1   1   9.4e-08    0.0028   18.8   0.0     1   189   179   381   179   383 0.79 haloacid dehalogenase-like hydrolase
+#
+# Program:         hmmscan
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SCAN
+# Query file:      cand_ctail.fa
+# Target file:     /srv/projects/db/pfam/current/Pfam-A.hmm
+# Option settings: hmmscan -o /dev/null --domtblout cand_ctail.dom -E 1e-3 --domE 1e-3 --cpu 8 /srv/projects/db/pfam/current/Pfam-A.hmm cand_ctail.fa 
+# Current dir:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/bfd
+# Date:            Fri Dec 11 23:11:47 2026
+# [ok]

@@ -1,0 +1,110 @@
+FastTree Version 2.1.11 SSE3
+Alignment: rep_plus_crep.aln
+Amino acid distances: BLOSUM45 Joins: balanced Support: SH-like 1000
+Search: Normal +NNI +SPR (2 rounds range 10) +ML-NNI opt-each=1
+TopHits: 1.00*sqrtN close=default refresh=0.80
+ML Model: Le-Gascuel 2008, CAT approximation with 20 rate categories
+      0.11 seconds: Joined    200 of    923
+      0.23 seconds: Joined    500 of    923
+      0.37 seconds: Joined    800 of    923
+Initial topology in 0.43 seconds
+Refining topology: 39 rounds ME-NNIs, 2 rounds ME-SPRs, 20 rounds ML-NNIs
+      0.47 seconds: ME NNI round 2 of 39, 901 of 924 splits, 74 changes (max delta 0.088)
+      0.58 seconds: SPR round   1 of   2, 201 of 1850 nodes
+      0.69 seconds: SPR round   1 of   2, 501 of 1850 nodes
+      0.79 seconds: SPR round   1 of   2, 801 of 1850 nodes
+      0.90 seconds: SPR round   1 of   2, 1101 of 1850 nodes
+      1.02 seconds: SPR round   1 of   2, 1401 of 1850 nodes
+      1.13 seconds: SPR round   1 of   2, 1701 of 1850 nodes
+      1.23 seconds: ME NNI round 15 of 39, 901 of 924 splits, 2 changes (max delta 0.016)
+      1.34 seconds: SPR round   2 of   2, 301 of 1850 nodes
+      1.45 seconds: SPR round   2 of   2, 601 of 1850 nodes
+      1.57 seconds: SPR round   2 of   2, 901 of 1850 nodes
+      1.67 seconds: SPR round   2 of   2, 1201 of 1850 nodes
+      1.78 seconds: SPR round   2 of   2, 1501 of 1850 nodes
+      1.90 seconds: SPR round   2 of   2, 1801 of 1850 nodes
+Total branch-length 109.824 after 1.98 sec
+      2.03 seconds: ML Lengths 101 of 924 splits
+      2.14 seconds: ML Lengths 301 of 924 splits
+      2.25 seconds: ML Lengths 501 of 924 splits
+      2.36 seconds: ML Lengths 701 of 924 splits
+      2.48 seconds: ML Lengths 901 of 924 splits
+      2.67 seconds: ML NNI round 1 of 20, 101 of 924 splits, 14 changes (max delta 3.987)
+      2.86 seconds: ML NNI round 1 of 20, 201 of 924 splits, 28 changes (max delta 7.073)
+      3.05 seconds: ML NNI round 1 of 20, 301 of 924 splits, 43 changes (max delta 7.073)
+      3.24 seconds: ML NNI round 1 of 20, 401 of 924 splits, 53 changes (max delta 7.073)
+      3.44 seconds: ML NNI round 1 of 20, 501 of 924 splits, 74 changes (max delta 7.073)
+      3.63 seconds: ML NNI round 1 of 20, 601 of 924 splits, 92 changes (max delta 13.264)
+      3.83 seconds: ML NNI round 1 of 20, 701 of 924 splits, 113 changes (max delta 13.264)
+      4.04 seconds: ML NNI round 1 of 20, 801 of 924 splits, 128 changes (max delta 13.264)
+      4.23 seconds: ML NNI round 1 of 20, 901 of 924 splits, 141 changes (max delta 13.264)
+ML-NNI round 1: LogLk = -91093.612 NNIs 149 max delta 13.26 Time 4.29
+      4.34 seconds: Site likelihoods with rate category 2 of 20
+      4.47 seconds: Site likelihoods with rate category 6 of 20
+      4.60 seconds: Site likelihoods with rate category 10 of 20
+      4.73 seconds: Site likelihoods with rate category 14 of 20
+      4.85 seconds: Site likelihoods with rate category 18 of 20
+Switched to using 20 rate categories (CAT approximation)
+Rate categories were divided by 1.036 so that average rate = 1.0
+CAT-based log-likelihoods may not be comparable across runs
+      4.98 seconds: ML NNI round 2 of 20, 1 of 924 splits
+      5.21 seconds: ML NNI round 2 of 20, 101 of 924 splits, 12 changes (max delta 2.839)
+      5.43 seconds: ML NNI round 2 of 20, 201 of 924 splits, 16 changes (max delta 2.839)
+      5.62 seconds: ML NNI round 2 of 20, 301 of 924 splits, 20 changes (max delta 9.546)
+      5.88 seconds: ML NNI round 2 of 20, 401 of 924 splits, 28 changes (max delta 9.546)
+      6.12 seconds: ML NNI round 2 of 20, 501 of 924 splits, 40 changes (max delta 9.546)
+      6.30 seconds: ML NNI round 2 of 20, 601 of 924 splits, 46 changes (max delta 9.546)
+      6.53 seconds: ML NNI round 2 of 20, 701 of 924 splits, 53 changes (max delta 9.546)
+      6.72 seconds: ML NNI round 2 of 20, 801 of 924 splits, 59 changes (max delta 9.546)
+      6.97 seconds: ML NNI round 2 of 20, 901 of 924 splits, 68 changes (max delta 9.546)
+ML-NNI round 2: LogLk = -88517.357 NNIs 69 max delta 9.55 Time 7.04
+      7.24 seconds: ML NNI round 3 of 20, 101 of 924 splits, 3 changes (max delta 1.756)
+      7.46 seconds: ML NNI round 3 of 20, 201 of 924 splits, 8 changes (max delta 1.756)
+      7.65 seconds: ML NNI round 3 of 20, 301 of 924 splits, 8 changes (max delta 1.756)
+      7.89 seconds: ML NNI round 3 of 20, 401 of 924 splits, 13 changes (max delta 4.020)
+      8.10 seconds: ML NNI round 3 of 20, 501 of 924 splits, 15 changes (max delta 4.020)
+      8.30 seconds: ML NNI round 3 of 20, 601 of 924 splits, 18 changes (max delta 4.020)
+ML-NNI round 3: LogLk = -88497.455 NNIs 18 max delta 4.02 Time 8.33
+      8.55 seconds: ML NNI round 4 of 20, 101 of 924 splits, 2 changes (max delta 1.391)
+      8.76 seconds: ML NNI round 4 of 20, 201 of 924 splits, 3 changes (max delta 1.391)
+      8.94 seconds: ML NNI round 4 of 20, 301 of 924 splits, 5 changes (max delta 3.399)
+ML-NNI round 4: LogLk = -88491.968 NNIs 5 max delta 3.40 Time 8.98
+      9.18 seconds: ML NNI round 5 of 20, 101 of 924 splits, 1 changes (max delta 0.517)
+ML-NNI round 5: LogLk = -88491.416 NNIs 1 max delta 0.52 Time 9.23
+ML-NNI round 6: LogLk = -88491.408 NNIs 0 max delta 0.00 Time 9.30
+Turning off heuristics for final round of ML NNIs (converged)
+      9.29 seconds: ML NNI round 7 of 20, 1 of 924 splits
+      9.60 seconds: ML NNI round 7 of 20, 101 of 924 splits, 0 changes
+      9.92 seconds: ML NNI round 7 of 20, 201 of 924 splits, 2 changes (max delta 0.001)
+     10.22 seconds: ML NNI round 7 of 20, 301 of 924 splits, 2 changes (max delta 0.001)
+     10.53 seconds: ML NNI round 7 of 20, 401 of 924 splits, 2 changes (max delta 0.001)
+     10.84 seconds: ML NNI round 7 of 20, 501 of 924 splits, 2 changes (max delta 0.001)
+     11.16 seconds: ML NNI round 7 of 20, 601 of 924 splits, 4 changes (max delta 0.499)
+     11.46 seconds: ML NNI round 7 of 20, 701 of 924 splits, 5 changes (max delta 0.499)
+     11.78 seconds: ML NNI round 7 of 20, 801 of 924 splits, 6 changes (max delta 0.499)
+     12.08 seconds: ML NNI round 7 of 20, 901 of 924 splits, 6 changes (max delta 0.499)
+ML-NNI round 7: LogLk = -88486.846 NNIs 6 max delta 0.50 Time 12.17 (final)
+     12.24 seconds: ML Lengths 101 of 924 splits
+     12.40 seconds: ML Lengths 301 of 924 splits
+     12.55 seconds: ML Lengths 501 of 924 splits
+     12.71 seconds: ML Lengths 701 of 924 splits
+     12.87 seconds: ML Lengths 901 of 924 splits
+Optimize all lengths: LogLk = -88486.681 Time 12.90
+     13.14 seconds: ML split tests for    100 of    923 internal splits
+     13.40 seconds: ML split tests for    200 of    923 internal splits
+     13.65 seconds: ML split tests for    300 of    923 internal splits
+     13.91 seconds: ML split tests for    400 of    923 internal splits
+     14.17 seconds: ML split tests for    500 of    923 internal splits
+     14.42 seconds: ML split tests for    600 of    923 internal splits
+     14.67 seconds: ML split tests for    700 of    923 internal splits
+     14.93 seconds: ML split tests for    800 of    923 internal splits
+     15.18 seconds: ML split tests for    900 of    923 internal splits
+     15.28 seconds: Site likelihoods with rate category 1 of 20
+     15.41 seconds: Site likelihoods with rate category 4 of 20
+     15.55 seconds: Site likelihoods with rate category 7 of 20
+     15.68 seconds: Site likelihoods with rate category 10 of 20
+     15.81 seconds: Site likelihoods with rate category 13 of 20
+     15.95 seconds: Site likelihoods with rate category 16 of 20
+     16.08 seconds: Site likelihoods with rate category 19 of 20
+Gamma(20) LogLk = -88859.115 alpha = 2.824 rescaling lengths by 1.112
+Total time: 16.17 seconds Unique: 926/999 Bad splits: 0/923
