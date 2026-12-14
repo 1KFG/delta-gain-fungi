@@ -1,0 +1,14 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Ricin_B_lectin       PF00652.29   126 ORE12156.1           -           5888   1.1e-54  184.6   0.1   1   1   1.6e-11   2.4e-07   31.7   0.0     2   115     8   126     7   141 0.82 Ricin-type beta-trefoil lectin domain
+#
+# Program:         hmmscan
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SCAN
+# Query file:      ORE12156.fa
+# Target file:     /srv/projects/db/pfam/current/Pfam-A.hmm
+# Option settings: hmmscan -o /dev/null --domtblout pfam_ORE.domtbl --cut_ga --cpu 8 /srv/projects/db/pfam/current/Pfam-A.hmm ORE12156.fa 
+# Current dir:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure
+# Date:            Fri Dec 11 22:58:02 2026
+# [ok]

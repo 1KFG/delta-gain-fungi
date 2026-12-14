@@ -1,0 +1,23 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   1  10  1.2e-137  1.2e-137  441.7   0.3     1   205     1   205     1   205 1.00 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   2  10     2e-29     2e-29   88.7   0.0     7   163   221   372   217   380 0.88 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   3  10   1.8e-25   1.8e-25   75.8   0.0     5   162   380   525   376   540 0.86 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   4  10   2.8e-05   2.8e-05    9.9   0.0     7    86   541   618   536   635 0.75 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   5  10   0.00022   0.00022    7.0   0.0     7    74   716   779   710   809 0.81 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   6  10   4.7e-18   4.7e-18   51.6   0.0     8   161   892  1038   887  1069 0.87 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   7  10   9.8e-13   9.8e-13   34.2   0.0     7   148  1086  1228  1081  1288 0.78 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   8  10   5.9e-19   5.9e-19   54.5   0.1     8   182  1446  1621  1440  1642 0.75 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8   9  10   0.00025   0.00025    6.8   0.1     9    64  1647  1699  1637  1707 0.77 -
+t                    -           5174 q                    -            205  6.3e-245  791.6  19.8  10  10   1.4e-09   1.4e-09   23.9   0.0    10   184  1820  1976  1813  1993 0.77 -
+#
+# Program:         phmmer
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      self.fa
+# Target file:     t.fa
+# Option settings: phmmer -o /dev/null --domtblout self.dom -E 1e-3 --domE 1e-3 self.fa t.fa 
+# Current dir:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/bfd
+# Date:            Fri Dec 11 23:04:12 2026
+# [ok]

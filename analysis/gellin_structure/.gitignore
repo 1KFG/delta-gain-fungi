@@ -1,0 +1,14 @@
+# Large or reproducible intermediates stay on /bigdata, not in git.
+# Rebuild: bfd/targets.faa from BFD seqdb (see bin/ and REPORT.md "Reproduce"); folds from report/pair_fold.sh and fold_foldseek.sh.
+bfd/targets.faa
+cbs27749.faa
+ref/6LCI.pdb
+boltz_out/
+folds/
+report/allfolds/
+report/ctrl_folds/
+report/folds_pair/
+logs/
+report/logs/
+REPORT.html
+*.npz

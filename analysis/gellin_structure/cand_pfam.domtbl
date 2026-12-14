@@ -1,0 +1,61 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   1   9   6.3e-08   0.00095   20.1   0.0    49   120    16    89    11    93 0.83 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   2   9   7.8e-08    0.0012   19.8   0.0     5   126   229   360   225   360 0.83 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   3   9   1.8e-11   2.7e-07   31.5   0.1     2    82   430   514   387   517 0.53 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   4   9   8.3e-08    0.0012   19.7   0.2    14   123   564   665   556   668 0.68 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   5   9     2e-05      0.31   12.0   0.0     2    52   762   812   719   837 0.54 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   6   9     1e-09   1.5e-05   25.8   0.0     3   126   897  1028   895  1028 0.85 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   7   9   1.9e-05      0.29   12.0   0.0    52   126  1098  1179  1092  1179 0.75 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   8   9   1.3e-06      0.02   15.8   0.0     5   115  1453  1573  1449  1589 0.81 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_010098-T1   -           5174   2.4e-54  183.6   3.3   9   9     2e-05       0.3   12.0   0.0    54   126  1834  1902  1825  1939 0.65 Ricin-type beta-trefoil lectin domain
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   1  15     2e-09   3.1e-05   25.3   0.0    12    88    10    84     3    85 0.89 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   2  15   2.9e-08   0.00043   21.6   0.0    13    88   225   300   219   301 0.83 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   3  15      0.56   8.5e+03   -1.8   0.0     2    54   310   362   309   375 0.74 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   4  15   1.8e-10   2.6e-06   28.7   0.1     3    76   424   491   378   499 0.86 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   5  15    0.0093   1.4e+02    3.9   0.5     2    77   584   647   579   656 0.74 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   6  15    0.0051        77    4.8   0.2     4    58   757   806   756   837 0.71 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   7  15    0.0002         3    9.3   0.0     3    86   933  1013   931  1016 0.82 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   8  15      0.78   1.2e+04   -2.2   0.0     2    76  1025  1106  1024  1116 0.55 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2   9  15   0.00081        12    7.3   0.4     4    76  1129  1200  1126  1214 0.64 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  10  15         2     3e+04   -3.8   0.1    20    43  1340  1360  1337  1368 0.67 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  11  15   0.00052       7.9    7.9   0.0    12    88  1448  1521  1441  1522 0.75 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  12  15     0.001        16    7.0   0.0     2    85  1486  1567  1485  1571 0.74 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  13  15       1.2   1.8e+04   -2.8   0.0     2    34  1586  1623  1585  1645 0.71 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  14  15       1.3     2e+04   -3.0   0.0    13    34  1742  1764  1717  1784 0.56 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_010098-T1   -           5174   2.5e-30  105.7  32.2  15  15    0.0027        41    5.6   0.0     2    58  1858  1908  1857  1933 0.76 Ricin-type beta-trefoil lectin domain-like
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   1  12   3.8e-09   5.8e-05   24.0   0.0     2   115     8   126     7   142 0.81 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   2  12   4.4e-05      0.66   10.9   0.0    16   116   215   320   201   332 0.60 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   3  12   1.7e-10   2.5e-06   28.4   0.1     4   126   362   488   359   488 0.83 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   4  12   6.5e-06     0.098   13.6   0.1    16   102   543   626   533   653 0.70 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   5  12    0.0073   1.1e+02    3.7   0.0    55   110   711   765   700   786 0.71 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   6  12    0.0065        98    3.9   0.0     3    84   744   831   742   848 0.77 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   7  12   1.5e-08   0.00022   22.1   0.0     2   116   886  1007   885  1020 0.82 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   8  12      0.03   4.5e+02    1.7   0.0    79   104  1129  1152  1107  1160 0.62 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0   9  12   0.00061       9.2    7.2   0.0     3    70  1137  1214  1135  1229 0.68 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0  10  12   1.4e-07    0.0021   18.9   0.0     3   114  1417  1541  1415  1559 0.77 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0  11  12   3.4e-07    0.0051   17.7   0.0    53   126  1813  1886  1799  1897 0.78 Ricin-type beta-trefoil lectin domain
+Ricin_B_lectin       PF00652.29   126 F750FE6D_006640-T1   -           6102   2.6e-45  154.4  14.0  12  12         2     3e+04   -6.0   3.7    53   100  2773  2815  2750  2836 0.50 Ricin-type beta-trefoil lectin domain
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   1  12   0.00027         4    8.9   0.0    13    88     7    78     3   112 0.66 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   2  12    0.0039        58    5.2   0.0    12    76   199   263   191   336 0.76 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   3  12   2.8e-06     0.042   15.2   0.0     7    88   356   430   350   431 0.74 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   4  12   3.5e-07    0.0053   18.1   0.1     2    84   396   471   395   476 0.79 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   5  12     0.023   3.5e+02    2.6   0.5    16    58   571   614   556   626 0.81 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   6  12       1.3   1.9e+04   -2.9   0.0    17    58   746   792   738   801 0.53 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   7  12   3.1e-06     0.047   15.1   0.0    15    89   887   958   881   958 0.77 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   8  12     0.029   4.4e+02    2.3   0.0     4    76  1128  1200  1125  1214 0.64 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0   9  12   6.2e-05      0.93   10.9   0.0     5    86  1409  1487  1405  1490 0.81 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0  10  12     0.052   7.8e+02    1.5   0.0     2    54  1500  1561  1499  1584 0.74 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0  11  12   0.00018       2.8    9.4   0.2     3    65  1843  1897  1841  1904 0.81 Ricin-type beta-trefoil lectin domain-like
+RicinB_lectin_2      PF14200.13    89 F750FE6D_006640-T1   -           6102   1.4e-18   68.0  29.0  12  12         2     3e+04   -4.0   2.1    21    70  2751  2795  2745  2813 0.57 Ricin-type beta-trefoil lectin domain-like
+#
+# Program:         hmmscan
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SCAN
+# Query file:      cbs27749_gellin_candidates.fa
+# Target file:     /srv/projects/db/pfam/current/Pfam-A.hmm
+# Option settings: hmmscan -o /dev/null --domtblout cand_pfam.domtbl -E 1e-3 --cpu 4 /srv/projects/db/pfam/current/Pfam-A.hmm cbs27749_gellin_candidates.fa 
+# Current dir:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure
+# Date:            Fri Dec 11 23:03:23 2026
+# [ok]
