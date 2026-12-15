@@ -1,0 +1,134 @@
+chytrid leaves in old tree: ['Crep_d1_7-150', 'Crep_d2_394-486', 'Crep_d3_623-782', 'Crep_d4_866-972', 'Crep_d5_1094-1182', 'Crep_d6_1257-1316', 'Crep_d7_1535-1672']
+
+== patristic nearest neighbours in the 999-leaf tree (top 6 each)
+Crep_d1_7-150
+   1.865  Radiomyces_spectabilis|G1of10          Muco sampled=False
+   1.874  Phascolomyces_articulosus|G1of10       Muco sampled=False
+   1.896  Fennellomyces_sp_T-0311|G1of10         Muco sampled=False
+   1.905  Zychaea_mexicana|G1of10                Muco sampled=False
+   1.942  Phycomyces_blakesleeanus|G1of10        Muco sampled=True
+   1.950  Rhizomucor_miehei|G1of10               Muco sampled=True
+Crep_d2_394-486
+   2.637  Actinomortierella_ambigua|G8of8        Mort sampled=True
+   3.102  Actinomortierella_ambigua|G5of8        Mort sampled=True
+   3.130  Podila_humilis|G5of8                   Mort sampled=True
+   3.130  Podila_verticillata|G5of8              Mort sampled=False
+   3.179  Lobosporangium_transversale|G5of8      Mort sampled=False
+   3.187  Lobosporangium_transversale|G8of8      Mort sampled=False
+Crep_d3_623-782
+   2.816  Mucor_fragilis|G3of10                  Muco sampled=False
+   2.828  Rhizopus_arrhizus|G3of10               Muco sampled=False
+   2.832  Mucor_atramentarius|G3of10             Muco sampled=False
+   2.836  Rhizopus_microsporus|G3of10            Muco sampled=True
+   2.840  Rhizopus_delemar|G3of10                Muco sampled=False
+   2.840  Mucor_ambiguus|G3of10                  Muco sampled=False
+Crep_d4_866-972
+   2.593  Mucor_fragilis|G3of10                  Muco sampled=False
+   2.606  Rhizopus_arrhizus|G3of10               Muco sampled=False
+   2.609  Mucor_atramentarius|G3of10             Muco sampled=False
+   2.614  Rhizopus_microsporus|G3of10            Muco sampled=True
+   2.617  Rhizopus_delemar|G3of10                Muco sampled=False
+   2.618  Mucor_ambiguus|G3of10                  Muco sampled=False
+Crep_d5_1094-1182
+   2.631  Radiomyces_spectabilis|G4of10          Muco sampled=False
+   2.638  Gongronella_butleri|G6of10             Muco sampled=False
+   2.638  Gongronella_sp_w5|G6of10               Muco sampled=False
+   2.642  Halteromyces_radiatus|G6of10           Muco sampled=False
+   2.680  Cunninghamella_bertholletiae|G6of10    Muco sampled=True
+   2.680  Cunninghamella_elegans|G6of10          Muco sampled=False
+Crep_d6_1257-1316
+   2.616  Mucor_fragilis|G3of10                  Muco sampled=False
+   2.628  Rhizopus_arrhizus|G3of10               Muco sampled=False
+   2.632  Mucor_atramentarius|G3of10             Muco sampled=False
+   2.636  Rhizopus_microsporus|G3of10            Muco sampled=True
+   2.639  Rhizopus_delemar|G3of10                Muco sampled=False
+   2.640  Mucor_ambiguus|G3of10                  Muco sampled=False
+Crep_d7_1535-1672
+   2.695  Actinomortierella_ambigua|G8of8        Mort sampled=True
+   3.161  Actinomortierella_ambigua|G5of8        Mort sampled=True
+   3.188  Podila_humilis|G5of8                   Mort sampled=True
+   3.188  Podila_verticillata|G5of8              Mort sampled=False
+   3.238  Lobosporangium_transversale|G5of8      Mort sampled=False
+   3.245  Lobosporangium_transversale|G8of8      Mort sampled=False
+
+== phmmer top hits (bits) against the 992 earlier domains
+Cladochytrium_replicatum|d1
+     67.9 Absidia_glauca|G1of10                  Muco sampled=False
+     67.8 Absidia_repens|G1of10                  Muco sampled=False
+     66.4 Phycomyces_nitens|G1of10               Muco sampled=False
+     66.3 Absidia_cylindrospora|G1of10           Muco sampled=True
+     65.9 Chlamydoabsidia_padenii|G1of10         Muco sampled=False
+     62.7 Halteromyces_radiatus|G1of10           Muco sampled=False
+     61.7 Radiomyces_spectabilis|G1of10          Muco sampled=False
+     58.5 Spinellus_fusiger|G1of10               Muco sampled=False
+   best sampled-species hit 66.3; best unsampled-species hit (67.9, 'Absidia_glauca|G1of10')
+Cladochytrium_replicatum|d2
+     50.3 Mucor_mucedo|G3of10                    Muco sampled=False
+     46.8 Mucor_piriformis|G3of10                Muco sampled=False
+     46.0 Thamnidium_elegans|G3of10              Muco sampled=False
+     46.0 Mucor_flavus|G3of10                    Muco sampled=False
+     46.0 Helicostylum_pulchrum|G3of10           Muco sampled=False
+     45.8 Pilaira_anomala|G3of10                 Muco sampled=False
+     42.2 Fennellomyces_sp_T-0311|G4of10         Muco sampled=False
+     42.1 Lichtheimia_corymbifera|G3of10         Muco sampled=True
+   best sampled-species hit 42.1; best unsampled-species hit (50.3, 'Mucor_mucedo|G3of10')
+Cladochytrium_replicatum|d3
+     57.1 Backusella_tuberculispora|G6of10       Muco sampled=False
+     56.7 Backusella_macrospora|G6of10           Muco sampled=False
+     55.6 Rhizopus_delemar|G6of10                Muco sampled=False
+     55.0 Fennellomyces_sp_T-0311|G6of10         Muco sampled=False
+     54.7 Mucor_indicus|G6of10                   Muco sampled=False
+     54.6 Mucor_mucedo|G6of10                    Muco sampled=False
+     54.4 Mucor_bainieri|G1of10                  Muco sampled=False
+     54.3 Mucor_fragilis|G6of10                  Muco sampled=False
+   best sampled-species hit 54.1; best unsampled-species hit (57.1, 'Backusella_tuberculispora|G6of10')
+Cladochytrium_replicatum|d4
+     55.5 Lobosporangium_transversale|G2of8      Mort sampled=False
+     52.9 Linnemannia_hyalina|G2of8              Mort sampled=False
+     51.9 Linnemannia_fluviae|G2of8              Mort sampled=False
+     51.6 Linnemannia_elongata|G2of8             Mort sampled=False
+     51.5 Linnemannia_gamsii|G2of8               Mort sampled=False
+     51.4 Linnemannia_amoeboidea|G2of8           Mort sampled=False
+     51.0 Mortierella_alpina|G2of8               Mort sampled=True
+     50.8 Entomortierella_parvispora|G2of8       Mort sampled=True
+   best sampled-species hit 51.0; best unsampled-species hit (55.5, 'Lobosporangium_transversale|G2of8')
+Cladochytrium_replicatum|d5
+     32.1 Lichtheimia_ramosa|G1of10              Muco sampled=False
+     32.0 Cunninghamella_echinulata|G1of10       Muco sampled=False
+     31.4 Apophysomyces_trapeziformis|G10of10    Muco sampled=False
+     30.9 Cunninghamella_blakesleeana|G6of10     Muco sampled=False
+     30.9 Apophysomyces_variabilis|G10of10       Muco sampled=False
+     30.9 Apophysomyces_ossiformis|G10of10       Muco sampled=False
+     30.9 Apophysomyces_elegans|G10of10          Muco sampled=True
+     30.5 Rhizopus_delemar|G6of10                Muco sampled=False
+   best sampled-species hit 30.9; best unsampled-species hit (32.1, 'Lichtheimia_ramosa|G1of10')
+Cladochytrium_replicatum|d6
+     26.5 Phycomyces_nitens|G10of10              Muco sampled=False
+     25.3 Lichtheimia_ramosa|G8of10              Muco sampled=False
+     24.7 Zychaea_mexicana|G6of10                Muco sampled=False
+     22.8 Rhizopus_stolonifer|G1of10             Muco sampled=False
+     21.9 Lichtheimia_corymbifera|G8of10         Muco sampled=True
+     21.8 Rhizopus_arrhizus|G7of10               Muco sampled=False
+     21.6 Rhizopus_delemar|G7of10                Muco sampled=False
+     21.2 Lichtheimia_sp_PT1902|G8of10           Muco sampled=False
+   best sampled-species hit 21.9; best unsampled-species hit (26.5, 'Phycomyces_nitens|G10of10')
+Cladochytrium_replicatum|d7
+     42.1 Actinomortierella_ambigua|G8of8        Mort sampled=True
+     41.9 Cokeromyces_recurvatus|G3of10          Muco sampled=False
+     41.6 Mucor_indicus|G1of10                   Muco sampled=False
+     41.4 Rhizopus_arrhizus|G4of10               Muco sampled=False
+     41.0 Radiomyces_spectabilis|G1of10          Muco sampled=False
+     40.9 Absidia_repens|G3of10                  Muco sampled=False
+     40.3 Rhizopus_stolonifer|G4of10             Muco sampled=False
+     40.2 Mucor_sp_M7501|G1of10                  Muco sampled=False
+   best sampled-species hit 42.1; best unsampled-species hit (41.9, 'Cokeromyces_recurvatus|G3of10')
+Cladochytrium_replicatum|dX_227-355
+     23.7 Gongronella_sp_w5|G3of10               Muco sampled=False
+     23.7 Gongronella_butleri|G3of10             Muco sampled=False
+     17.7 Mucor_indicus|G3of10                   Muco sampled=False
+     16.4 Cunninghamella_echinulata|G6of10       Muco sampled=False
+     15.9 Mucor_ardhlaengiktus|G6of10            Muco sampled=False
+     15.8 Mucor_hiemalis|G3of10                  Muco sampled=False
+     15.6 Mucor_racemosus|G1of10                 Muco sampled=False
+     15.2 Mucor_irregularis|G3of10               Muco sampled=False
+   best sampled-species hit 15.1; best unsampled-species hit (23.7, 'Gongronella_sp_w5|G3of10')
