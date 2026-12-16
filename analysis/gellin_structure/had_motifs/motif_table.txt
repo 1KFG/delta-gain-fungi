@@ -1,0 +1,24 @@
+8wbk reference length 237 ; motif I Asp (mutated to Asn in 8wbo, D18N) is residue 8 in this chain numbering; local sequence LFDVQGTLT
+
+Positions where 8wbk, 1zrm and 3qnm all carry the same polar/charged residue (structure-aligned):
+8wbk_pos res | 1zrm 3qnm | chytrid(Tlast,T8) | Mucor(Tlast,T8)
+   8 D | D D | D D | D D
+  12 T | T T | S S | T T
+ 124 N | N N | D D | H H
+ 154 K | K K | A A | S S
+ 183 D | D D | S S | I I
+ 223 S | S S | G - | G G
+
+conserved reference positions: 6; chytrid identical at 1 (Tlast) / 1 (T8); Mucor identical at 2 (Tlast) / 2 (T8)
+
+motif I region (8wbk 6 to 15 ):
+   6 ref L 1zrm A 3qnm F | chytrid V/V | Mucor A/A
+   7 ref F 1zrm F 3qnm F | chytrid F/F | Mucor F/F
+   8 ref D 1zrm D 3qnm D | chytrid D/D | Mucor D/D
+   9 ref V 1zrm L 3qnm L | chytrid V/V | Mucor V/V
+  10 ref Q 1zrm Y 3qnm D | chytrid L/L | Mucor V/V
+  11 ref G 1zrm G 3qnm D | chytrid -/- | Mucor D/D
+  12 ref T 1zrm T 3qnm T | chytrid S/S | Mucor T/T
+  13 ref L 1zrm L 3qnm I | chytrid V/V | Mucor I/I
+  14 ref T 1zrm F 3qnm W | chytrid V/V | Mucor V/V
+  15 ref D 1zrm D 3qnm A | chytrid N/N | Mucor N/N

@@ -13,3 +13,34 @@ report/logs/
 *.npz
 
 /.quarto/
+
+# Added with the transcript, gap, motif and tree checks
+transcript_check/ncbi/
+transcript_check/ncbi_pkg.zip
+transcript_check/sra/
+transcript_check/*.out
+gap_scan/folds/
+gap_scan/gll_targets/
+gap_scan/*.out
+had_motifs/*.pdb
+had_motifs/refs/
+had_motifs/rr/
+had_motifs/q/
+had_motifs/tmp*/
+tree8/*.ufboot
+tree8/*.ckp.gz
+tree8/*.mldist
+tree8/*.bionj
+tree8/*.uniqueseq.phy
+tree8/*.model.gz
+tree8/*.splits.nex
+tree8/want_prot.fa
+tree8/*.out
+tree8_v1_293/*.ufboot
+tree8_v1_293/*.ckp.gz
+tree8_v1_293/*.mldist
+tree8_v1_293/*.bionj
+tree8_v1_293/*.uniqueseq.phy
+tree8_v1_293/*.model.gz
+tree8_v1_293/*.splits.nex
+report/REPORT_v2_before_checks.md
