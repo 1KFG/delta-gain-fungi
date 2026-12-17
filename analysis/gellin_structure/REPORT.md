@@ -29,7 +29,7 @@ A working computational comparison of two proteins. **Terms.** *Gellin*: a very 
 | Feature | Mucor `F750FE6D_010098-T1` | Chytrid `F3B19FD7_013580-T1` |
 |---|---|---|
 | Length | 5,174 aa | 5,075 aa |
-| Gll domains (hmmsearch, i-E ≤ 1e-3 unless noted) | 10, residues 7–1958; E 1.7e-13 to 3.4e-53 | 6 at E ≤ 4.3e-5, plus d6 at E = 0.029; residues 7–1672. A degenerate 8th domain lies at 227–355 (12.5 bits; §[Gap scan](#gap-scan)) |
+| Gll domains (hmmsearch, i-E ≤ 1e-3 unless noted) | 10, residues 7–1958; E 1.7e-13 to 3.4e-53 | 6 at E ≤ 4.3e-5, plus d6 at E = 0.029; residues 7–1672. A degenerate 8th domain lies at 227–355 (12.5 bits; §[Gap scan](#gap-scan)). On the corrected protein d6 is 1257–1346 and d7 is 1425–1562 (§[Corrected protein](#corrected-folds)) |
 | Linker | 1959–4934 (2,976 aa); mean 60-aa entropy 3.22; top residues T 17 %, S 14 %, V 12 %, E 11 % | 1673–4817 (3,145 aa); mean entropy 3.00; V 24 %, E 22 %, T 16 % |
 | HAD-like domain | ~4935–5131 (197 aa) | ~4818–5038 (221 aa) |
 | Gene | 12 CDS exons; CDS GC 46.1 % (genome 46.5 ± 2.9 %) | 18 CDS exons; CDS GC 53.7 % (genome 52.7 ± 3.4 %). RNA-seq splices out 110 residues the model keeps (§[Gene model](#gene-model)) |
@@ -136,7 +136,32 @@ BFD holds no RNA-seq evidence for this genome, so I checked the model against pu
 | Intron only JGI has | 80,487–80,615 (129 bp): 31 spliced reads against about 272× coverage. Mostly retained, so BFD is better supported here |
 | 6.5-kb internal exon (81,327–87,812) | Even coverage (362–550×), but 13 % of its reads (3,312 of 25,463) are spliced with many different junctions about 700 bp apart. This looks like mis-mapping in the repeat, but I did not show that. Both gene models leave this exon unspliced |
 
-**What this shows.** The gene is expressed, and the Gll array, linker and HAD-like region lie on one gene model supported by reads at the introns. It does not rule out a fusion of two genes in the linker, because the 6.5-kb exon is unresolved. **What it does not show:** that the protein sequence is right in the linker. Domains d1–d6 lie upstream of the corrected intron, so their coordinates and sequences stand. d7 and the HAD-like domain are downstream, so their numbering shifts by about 110. JGI's protein is 154 aa shorter in total, and I did not check whether its other differences fall in d7 or the HAD-like region. I did not re-run the structures on a corrected protein. One RNA-seq run from one culture condition is all I used.
+**What this shows.** The gene is expressed, and the Gll array, linker and HAD-like region lie on one gene model supported by reads at the introns. It does not rule out a fusion of two genes in the linker, because the 6.5-kb exon is unresolved. **What it does not show:** that the protein sequence is right in the linker. Domains d1–d6 lie upstream of the corrected intron, so their coordinates and sequences stand. d7 and the HAD-like domain are downstream, so their numbering shifts by about 110. The corrected protein equals JGI's protein except for 43 aa (corrected residues 1525–1567) and 1 aa at the junction, so the only other difference between the two gene models lies inside d7 (next subsection). I refolded the affected regions; I did not fold the full-length protein. One RNA-seq run from one culture condition is all I used.
+
+### Corrected protein: domain calls and folds {#corrected-folds}
+
+I built the corrected protein by removing the 330-bp intron from the BFD coding sequence (`bin/corrected_chytrid.py`). It has 4,965 aa and no stop codon. Translating the unedited coding sequence gives exactly the BFD protein used in this report. Aligned to JGI `KAI8801330.1` (4,921 aa), the corrected protein is identical at every aligned residue. It has two extra stretches: 1 aa at residue 1319 (JGI's intron there is 333 bp, not 330) and 43 aa at residues 1525–1567 (the JGI-only intron of 129 bp).
+
+**Gll profile on the corrected protein** (bit scores; E-values are not comparable, because the earlier search used 9.5 M proteins and this one a single protein). d1–d5 are unchanged (54.1, 37.2, 70.0, 52.8 and 32.3 bits, against 54.0, 37.2, 69.9, 52.8 and 32.3). **d6 grows** from 1257–1316 (23.1 bits) to 1257–1346 (25.6 bits): the 110 inserted residues had cut it off. It is still a weak call. d7 moves to 1425–1562 with the same score (47.4 against 47.3 bits) and the same sequence. The HAD-like last 300 aa are also unchanged.
+
+I folded the affected units with ESMFold and compared them with Foldseek (jobs 33208233 and 33208258, partition `exfab`; `corrected_fold/`).
+
+| Unit | aa | Mean pLDDT (share of residues ≥ 0.7) | Comparison |
+|---|---|---|---|
+| d6, corrected (1257–1346) | 90 | 0.85 (92 %) | Median TM 0.54 to the 10 Mucor domains; best non-self hit chytrid d2, TM 0.82 |
+| d6, old fragment (1257–1316) | 60 | 0.89 (100 %) | Median TM 0.37 to the 10 Mucor domains |
+| d7, BFD and corrected (1425–1562) | 138 | 0.80 (85 %) | Median TM 0.80 to the 10 Mucor domains; best PDB hit an earthworm R-type lectin (2zqo), TM 0.80 |
+| d7 as JGI models it (first 100 aa) | 100 | 0.73 (63 %) | Median TM 0.58 to the 10 Mucor domains; TM 0.68 to the 138-aa d7 |
+| JGI 138-aa window (100 aa of d7 plus the next 38 aa of JGI sequence) | 138 | 0.67 (52 %) | TM 0.93 to the 138-aa BFD d7 |
+| 43-aa BFD-only segment (1525–1567), alone | 43 | 0.52 (0 %) | No fold; best TM 0.24 |
+| 110-aa removed block, alone | 110 | 0.51 | No Gll-like fold; best TM 0.18 |
+| Corrected gap (1317–1424), alone | 108 | 0.31 | Disordered |
+
+All TM values are normalised by the longer chain (the smaller Foldseek value). The three junction windows (corrected 311 aa, BFD 423 aa, JGI 274 aa) have mean pLDDT 0.75, 0.77 and 0.75, and all three match botulinum hemagglutinin HA33 (a ricin-B-like fold) as their best PDB hit (TM 0.39–0.55, normalised by the window).
+
+**What this shows.** (1) The 30 residues that join d6 are predicted with confidence (pLDDT 0.80 in the window, 0.85 for the 90-aa domain), so a longer d6 is plausible. It is still shorter than the 138–160 aa Gll domains, and its median TM to Mucor domains rises from 0.37 to 0.54 partly because the longer piece scores higher. (2) JGI's model removes 38 aa from d7. ESMFold gives the 100-aa version lower confidence (0.73) than the 138-aa domain (0.80). **It does not settle which model is right:** a 138-aa JGI window folds like the BFD d7 (TM 0.93) at lower confidence (0.67), although its last 38 residues share only 7 of 38 residues with the BFD sequence (alignment score −4, inside the range of shuffled sequences, whose maximum was 20 in 500 shuffles). RNA-seq is the stronger evidence here: 31 spliced reads against about 272× coverage, so most transcripts keep the 43 aa. (3) The removed block and the corrected gap are disordered or low-confidence, so no Gll domain is lost when the 110 aa are removed.
+
+**Limits.** These are single-sequence ESMFold models of pieces. A confident fold does not show that a domain is a Gellin Gll domain (§[Negative results](#negative-results)). I did not fold the full-length corrected protein, and I did not rebuild the tree with the 90-aa d6 (its placement was unresolved at UFBoot 54).
 
 ## Predicted structure
 
@@ -235,7 +260,7 @@ The chytrid keeps 1 of 6 and Mucor 2 of 6. In both proteins the motif I region r
 - No test of the HGT, contamination or rate hypotheses for d1.
 - The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.
 - No sequence-level motif alignment of the HAD-like domain; motifs were read from structure alignments to three references.
-- No structure prediction on the RNA-seq-corrected chytrid protein, and no resolution of the 6.5-kb internal exon.
+- No full-length structure of the RNA-seq-corrected chytrid protein (windows and domains only), no tree with the corrected 90-aa d6, and no resolution of the 6.5-kb internal exon.
 - RNA-seq came from one run (`SRR11555543`); I did not check which condition or tissue it covers.
 - No bench work.
 - ESMFold ran on an RTX 6000 Ada GPU (compute capability 8.9) through a local patch (`bin/esmfold_batch_sm89.py`), on evidence from one probe protein and the 6LCI comparison. It is not validated on all GPU types.
@@ -255,5 +280,6 @@ The chytrid keeps 1 of 6 and Mucor 2 of 6. In both proteins the motif I region r
 | Transcript check | [`transcript_check/rnaseq_map.sh`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/transcript_check/rnaseq_map.sh), job 33071339 (HISAT2); outputs `flagstat.txt`, `hisat2_summary.txt`, `idxstats.txt`, `locus.bam` |
 | Gap scan | [`bin/gap_scan.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/gap_scan.py), [`gap_scan/gap_fold.sh`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/gap_scan/gap_fold.sh), job 33067973; results `gap_scan/gap_scan.tsv`, `fs_vs_gll.tsv`, `fs_vs_pdb.tsv` |
 | HAD motifs | [`bin/had_motifs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/had_motifs.py); `had_motifs/motif_table.txt` |
+| Corrected protein | [`bin/corrected_chytrid.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/corrected_chytrid.py), [`corrected_fold/fold.sh`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/corrected_fold/fold.sh) (job 33208233), [`corrected_fold/domain_fold.sh`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/corrected_fold/domain_fold.sh) (job 33208258); `corrected_fold/Crep_corrected.faa` |
 | Gene tree | [`bin/tree8_ggtree.R`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_ggtree.R) (Figures 5 and 5b), [`bin/tree8_select.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_select.py), [`tree8/run_tree.sh`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/run_tree.sh) (job 33117915), [`bin/tree8_neighbours.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_neighbours.py), [`bin/tree8_plot.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_plot.py); `tree8/gll8.treefile`, `tree8/domains.tsv`, `tree8/position_monophyly.tsv`, `tree8/neighbours.txt` |
 | Figures | [`bin/make_figs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/make_figs.py) |
