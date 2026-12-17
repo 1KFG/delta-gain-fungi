@@ -196,9 +196,12 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#position-assignment" id="toc-position-assignment" class="nav-link" data-scroll-target="#position-assignment">Position assignment</a></li>
   <li><a href="#identity-baselines" id="toc-identity-baselines" class="nav-link" data-scroll-target="#identity-baselines">Identity baselines</a></li>
   <li><a href="#where-chytrid-d1-sits" id="toc-where-chytrid-d1-sits" class="nav-link" data-scroll-target="#where-chytrid-d1-sits">Where chytrid d1 sits</a></li>
+  <li><a href="#gene-tree" id="toc-gene-tree" class="nav-link" data-scroll-target="#gene-tree">Gene tree of sampled Gll domains</a></li>
   </ul></li>
+  <li><a href="#gene-model" id="toc-gene-model" class="nav-link" data-scroll-target="#gene-model">Gene model: transcript check</a></li>
   <li><a href="#predicted-structure" id="toc-predicted-structure" class="nav-link" data-scroll-target="#predicted-structure">Predicted structure</a>
   <ul class="collapse">
+  <li><a href="#gap-scan" id="toc-gap-scan" class="nav-link" data-scroll-target="#gap-scan">Gap scan</a></li>
   <li><a href="#c-terminal-had-like-domain" id="toc-c-terminal-had-like-domain" class="nav-link" data-scroll-target="#c-terminal-had-like-domain">C-terminal HAD-like domain</a></li>
   </ul></li>
   <li><a href="#negative-results" id="toc-negative-results" class="nav-link" data-scroll-target="#negative-results">Negative results</a></li>
@@ -239,7 +242,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 14, 2026</p>
+      <p class="date-modified">December 16, 2026</p>
     </div>
   </div>
     
@@ -275,6 +278,7 @@ What this is, and where it stops being reliable
 <div class="callout-body-container callout-body">
 <p>A working computational comparison of two proteins. <strong>Terms.</strong> <em>Gellin</em>: a very large Mucoromycota protein (4,135–9,414 aa) with ten N-terminal ricin-B-like “Gll” domains, a long repetitive linker and a C-terminal HAD-like domain, as described in the source paper excerpt supplied to this project. <em>BFD</em>: the lab’s database of 23,680 fungal genomes. <em>pLDDT</em>: ESMFold’s per-residue confidence, here on a 0–1 scale. <em>TM-score</em>: structural similarity; above 0.5 means the same fold. The proteins compared are <code>F3B19FD7_013580-T1</code> (<em>Cladochytrium replicatum</em> JEL 714, Chytridiomycota, 5,075 aa) and <code>F750FE6D_010098-T1</code> (<em>Mucor lusitanicus</em> CBS 277.49, Mucoromycota, 5,174 aa; identical to KAF1799416.1 over its first 2,300 aa). The chytrid protein is one gene in one genome: only 1 of the 83 Chytridiomycota genomes searched has a Gellin-like protein, and its evolutionary origin is not tested here. Nothing here was tested at the bench. All structures are single-sequence ESMFold predictions of individual domains and 300-aa windows. <strong>No full-length or inter-domain model was made</strong>, and the Boltz-2 multi-repeat models from earlier runs (pTM 0.23–0.47) are not used as evidence.</p>
 <p><strong>Short answer.</strong> The two proteins share the same ordered architecture: an N-terminal array of ricin-B-like Gll domains, a ~3,000-aa low-complexity linker, and a C-terminal HAD-like domain. That supports homology at the family and architecture level. It does not establish that the chytrid Gll domains are position-for-position orthologs of Mucor G1–G10: only chytrid domain 1 is placed confidently (as G1). Predicted structure alone cannot separate Gellin Gll domains from other ricin-B repeats, and the position test loses power at large evolutionary distance (§<a href="#negative-results">Negative results</a>).</p>
+<p><strong>Checks added after the first version.</strong> (1) <em>Transcript check:</em> public RNA-seq from the same strain supports the chytrid gene (all 17 shared introns have spliced reads), but the BFD model keeps a 330-bp intron that the reads splice out, so the BFD protein carries about 110 extra residues between d6 and d7 (§<a href="#gene-model">Gene model</a>). (2) <em>Gap scan:</em> one extra, degenerate Gll domain lies at residues 227–355; the other 11 gaps hold none. (3) <em>HAD motifs:</em> both proteins keep the motif I Asp; the chytrid keeps 1 of 6 reference-conserved polar positions and Mucor 2 of 6. (4) <em>Gene tree:</em> in a 401-domain maximum-likelihood tree, chytrid d1 joins the Mucorales G1 clade at UFBoot 90; no other chytrid domain is placed above UFBoot 58 (§<a href="#gene-tree">Gene tree</a>).</p>
 </div>
 </div>
 <section id="question-and-answer" class="level2">
@@ -299,15 +303,21 @@ What this is, and where it stops being reliable
 <td>Does it have the same architecture?</td>
 <td>Yes</td>
 <td>Gll array 7–1672, linker 1673–4817, HAD-like 4818–5038 (chytrid); Gll array 7–1958, linker 1959–4934, HAD-like 4935–5131 (Mucor)</td>
-<td>Good for the chytrid (HAD-region pLDDT 0.89–0.92); moderate for Mucor (0.74–0.82). Calls rest on windows (§<a href="#c-terminal-had-like-domain">C-terminal HAD-like domain</a>). The gene model has no transcript support check</td>
+<td>Good for the chytrid (HAD-region pLDDT 0.89–0.92); moderate for Mucor (0.74–0.82). Calls rest on windows (§<a href="#c-terminal-had-like-domain">C-terminal HAD-like domain</a>). The chytrid gene model is supported by RNA-seq except for one 330-bp intron (§<a href="#gene-model">Gene model</a>)</td>
 </tr>
 <tr class="odd">
 <td>Are the chytrid Gll domains orthologous to Mucor G1–G10 by position?</td>
 <td>Only domain 1 (as G1)</td>
-<td>Profile, tree and identity agree for d1. d2–d7 do not map one-to-one, but the test also fails for Mortierellomycota domains, so this is uninformative (§<a href="#position-assignment">Position assignment</a>)</td>
-<td>d1: moderate. d2–d7: untested</td>
+<td>Profile, sequence search and the 401-domain tree agree for d1 (tree: UFBoot 90). d2–d7 and the extra domain do not map one-to-one (best UFBoot 28–58), but the profile test also fails for Mortierellomycota domains (§<a href="#position-assignment">Position assignment</a>, §<a href="#gene-tree">Gene tree</a>)</td>
+<td>d1: moderate. d2–d7: unresolved</td>
 </tr>
 <tr class="even">
+<td>Is the chytrid gene model real and complete?</td>
+<td>The gene is transcribed; the BFD model is wrong in one place</td>
+<td>RNA-seq (113 M read pairs, strain JEL 714): all 17 BFD introns shared with JGI have exact-junction reads (49–646); one 330-bp intron (79,423–79,752) is spliced in 307 reads but kept as coding by BFD (§<a href="#gene-model">Gene model</a>)</td>
+<td>Good for the 17 introns; the 6.5-kb internal exon is unresolved</td>
+</tr>
+<tr class="odd">
 <td>Does structure alone separate Gellin domains from other ricin-B repeats?</td>
 <td>No</td>
 <td>Chytrid–Mucor TM overlaps within-Mucor paralog TM and non-gellin ricin controls (Fig. 3)</td>
@@ -326,11 +336,6 @@ What this is, and where it stops being reliable
 </div>
 <p><em>Gll boxes are hmmsearch hits of a Gll profile built from 7 Mucor domains (<code>bfd/gll.hmm</code>); the label under each box is the best-scoring position profile (§<a href="#position-assignment">Position assignment</a>). Pale blue = best profile score below 50 bits. The HAD-like box is placed from Foldseek hits of 300-aa windows, not from Pfam, which finds no HAD or <code>Hydrolase</code> hit in either tail even at E &lt; 1. The green line is 60-aa Shannon entropy: both linkers are low-complexity, the chytrid one slightly more (mean 3.00 versus 3.22). <strong>This figure shows that the order Gll → linker → HAD-like is the same, not that the chytrid has ten domains</strong>; its 7 include two weak calls (d2, d5) and one marginal one (d6, E = 0.029). <a href="figures/out/fig1_architecture.pdf">PDF</a></em></p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Feature</th>
@@ -347,7 +352,7 @@ What this is, and where it stops being reliable
 <tr class="even">
 <td>Gll domains (hmmsearch, i-E ≤ 1e-3 unless noted)</td>
 <td>10, residues 7–1958; E 1.7e-13 to 3.4e-53</td>
-<td>6 at E ≤ 4.3e-5, plus d6 at E = 0.029; residues 7–1672</td>
+<td>6 at E ≤ 4.3e-5, plus d6 at E = 0.029; residues 7–1672. A degenerate 8th domain lies at 227–355 (12.5 bits; §<a href="#gap-scan">Gap scan</a>)</td>
 </tr>
 <tr class="odd">
 <td>Linker</td>
@@ -362,7 +367,7 @@ What this is, and where it stops being reliable
 <tr class="odd">
 <td>Gene</td>
 <td>12 CDS exons; CDS GC 46.1 % (genome 46.5 ± 2.9 %)</td>
-<td>18 CDS exons; CDS GC 53.7 % (genome 52.7 ± 3.4 %)</td>
+<td>18 CDS exons; CDS GC 53.7 % (genome 52.7 ± 3.4 %). RNA-seq splices out 110 residues the model keeps (§<a href="#gene-model">Gene model</a>)</td>
 </tr>
 </tbody>
 </table>
@@ -550,6 +555,174 @@ What this is, and where it stops being reliable
 <p>“Mortierellomycota G1” means domain 1 of the 8-domain proteins. If rates were equal, I would expect the chytrid to be about equally distant from both groups. It is closer to Mucorales (median 155) than Mucorales are to Mortierellomycota (114). This fits horizontal transfer from a Mucorales-like donor, but it also fits a faster-evolving Mortierellomycota lineage, which would push Mortierellomycota away from both. Contamination is a third option. <strong>None of these is tested here.</strong> One observation works against transfer of the whole protein: d2 and d7 sit nearest Mortierellomycota domains in the tree, though these are long branches. The gene itself looks native. CDS GC is 53.7 %, 0.29 SD above the chytrid genome mean and about 2.5 SD above the Mucor genome mean (46.5 ± 2.9 %), which argues against a Mucorales contaminant contig. There are 18 exons, and the gene lies on contig <code>JAHLKD010000102.1</code> (74,920–91,250) among other predicted genes. I did not classify the neighbouring genes by taxon.</p>
 <p>Only 1 of the 83 Chytridiomycota genomes searched has a gellin-like protein by the criteria in §<a href="#not-done-here">Not done here</a>. BFD holds 90; 7 had no protein file.</p>
 </section>
+<section id="gene-tree" class="level3">
+<h3 class="anchored" data-anchor-id="gene-tree">Gene tree of sampled Gll domains</h3>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig4_gll_tree.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 4. Maximum-likelihood tree of 401 Gll domains.</figcaption>
+</figure>
+</div>
+<p><em>Rooted on 9 non-gellin ricin-B repeats from <code>FC41EFBB_001843-T1</code> (a monophyletic group on a long branch, about 3.2 substitutions per site; the root is weakly informed). Orange bold = chytrid; grey = Mucorales; green = Mortierellomycota; blue = outgroup. Tip labels read phylum, species, protein number, domain order/domains in protein. <strong>This figure is evidence for how well position clades are recovered and where the chytrid domains fall, not for orthology of d2–d7.</strong> <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/gll8.treefile">Tree file</a></em></p>
+<p><strong>Sampling.</strong> The first tree (999 leaves, one gellin per species, FastTree) was too large to read and had no outgroup. This tree has 401 domains from 26 species. Mucorales: 13 genera (one species each, all gellin-like proteins from that species’ best genome, so both copies where present), plus <em>Mucor mucedo</em>, <em>Backusella tuberculispora</em>, <em>Phycomyces nitens</em>, <em>Radiomyces spectabilis</em>, <em>Gongronella butleri</em> and <em>Cokeromyces recurvatus</em>. Mortierellomycota: 7 species. Chytrid: all 8 domains. I added the 9 extra species after a sequence search of the chytrid domains against all 992 earlier domains (phmmer, <code>bin/tree8_neighbours.py</code>) showed they scored as high as or higher than the sampled species. The genera were chosen by hand, not from a species tree. Alignment: mafft L-INS-i. Tree: IQ-TREE 2.2.2.6, model Q.yeast+R7 chosen by BIC, 1,000 ultrafast bootstraps, one run, seed 20261215 (job 33117915). An earlier 293-domain run with 17 species (<code>tree8_v1_293/</code>) put d1 next to the G1 and G2 clades at UFBoot 49, so the d1 support depends on the sampling.</p>
+<p><strong>Mucorales positions.</strong> Among the 26 ten-domain proteins, nine of ten positions each form a clade that holds no leaf of another position. G6 does not: it splits into four clades (15, 6, 3 and 2 leaves).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Position</th>
+<th>Clade of all 26 leaves: size (UFBoot)</th>
+<th>Largest clade free of other positions (UFBoot)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>G1</td>
+<td>32 (76)</td>
+<td>26 (90)</td>
+</tr>
+<tr class="even">
+<td>G2</td>
+<td>33 (99)</td>
+<td>26 (33)</td>
+</tr>
+<tr class="odd">
+<td>G3</td>
+<td>33 (93)</td>
+<td>26 (93)</td>
+</tr>
+<tr class="even">
+<td>G4</td>
+<td>31 (20)</td>
+<td>26 (100)</td>
+</tr>
+<tr class="odd">
+<td>G5</td>
+<td>33 (100)</td>
+<td>26 (100)</td>
+</tr>
+<tr class="even">
+<td>G6</td>
+<td>392 (30)</td>
+<td>15 (53), plus clades of 6, 3 and 2</td>
+</tr>
+<tr class="odd">
+<td>G7</td>
+<td>33 (100)</td>
+<td>26 (100)</td>
+</tr>
+<tr class="even">
+<td>G8</td>
+<td>32 (98)</td>
+<td>26 (98)</td>
+</tr>
+<tr class="odd">
+<td>G9</td>
+<td>29 (100)</td>
+<td>26 (100)</td>
+</tr>
+<tr class="even">
+<td>G10</td>
+<td>33 (98)</td>
+<td>26 (98)</td>
+</tr>
+</tbody>
+</table>
+<p>The two columns differ because 9-domain proteins (positions unknown) fall among the 10-domain leaves; they are counted in the first column and ignored in the second. G2 and G4 swap between high and low support depending on the column, so I treat those two as unsettled.</p>
+<p><strong>Chytrid domains.</strong> The table gives the smallest clade that joins each chytrid domain to non-chytrid leaves, and the best sequence match by phmmer against the 992 earlier domains.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Chytrid domain</th>
+<th>Tree: joins</th>
+<th>UFBoot</th>
+<th>Best phmmer hit (bits)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>d1</td>
+<td>the G1 clade (not inside it)</td>
+<td><strong>90</strong></td>
+<td>Mucorales G1 (58–68)</td>
+</tr>
+<tr class="even">
+<td>d2, d4, d6, d7</td>
+<td>one clade of G4, G5, G9 leaves (95 leaves)</td>
+<td>54</td>
+<td>d2: G3 (42–50); d4: Mortierellomycota G2 (51–55); d6: weak (22–27); d7: mixed (41–42)</td>
+</tr>
+<tr class="odd">
+<td>d3</td>
+<td>the G2 clade</td>
+<td>33</td>
+<td>Mucorales G6 (54–57)</td>
+</tr>
+<tr class="even">
+<td>d5</td>
+<td>a clade of G7 and G10 leaves</td>
+<td>28</td>
+<td>weak (30–32)</td>
+</tr>
+<tr class="odd">
+<td>dX (227–355)</td>
+<td>a 127-leaf clade of G4, G5, G8, G9 leaves</td>
+<td>45</td>
+<td>Mucorales G3, weak (15–24)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Reading.</strong> Chytrid d1 is the only domain placed at a supported node (90), and it agrees with the profile test and with the sequence search. d1 lies outside the clade of the 26 Mucorales G1 leaves, not inside a Mucorales subgroup. That does not look like a transfer from one Mucorales lineage, but with one species per genus and no species tree I cannot test it. d1 has a long branch (1.00 substitutions per site, against a Mucorales median of 0.13), so long-branch attraction is possible. For d2–d7 and dX the supports are 28–58 and the tree disagrees with the sequence search (d2: tree G4/G5/G9, search G3; d3: tree G2, search G6; d4: tree G4/G5/G9, search Mortierellomycota). <strong>These placements are not resolved.</strong> 6LCI (the NMR structure) falls inside the G1 clade, so it is Gll-like and is not a valid outgroup; I left it out of the rooting.</p>
+</section>
+</section>
+<section id="gene-model" class="level2">
+<h2 class="anchored" data-anchor-id="gene-model">Gene model: transcript check</h2>
+<p>BFD holds no RNA-seq evidence for this genome, so I checked the model against public reads. NCBI lists the same assembly (<code>GCA_025526935.1</code>, JGI Clarep1, strain JEL 714). ENA has one RNA-seq run for the strain, <code>SRR11555543</code> (113,003,163 read pairs). I mapped it to the BFD scaffolds with HISAT2 (job 33071339; 90.6 % overall alignment; both mates matched the ENA count). Files: <code>transcript_check/</code>.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Check</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>JGI’s annotation of the same locus</td>
+<td><code>KAI8801330.1</code>: 4,921 aa, 20 CDS exons, same span (74,920–91,250, + strand). BFD: 5,075 aa, 18 exons. The sequences differ. 16 of 20 JGI exons and 17 of 19 JGI introns are identical to BFD’s</td>
+</tr>
+<tr class="even">
+<td>BFD introns with spliced reads</td>
+<td>17 of 17, 49–646 reads each (exact junction). Mean coverage 206–712× per exon</td>
+</tr>
+<tr class="odd">
+<td>Intron BFD keeps as coding</td>
+<td>79,423–79,752 (330 bp, GT…AG): 307 spliced reads. JGI’s version of it (79,423–79,755, 333 bp, GT…AG) has 12. The 330-bp intron is in frame, so the BFD protein has about <strong>110 extra residues at 1319–1428</strong>, in the d6–d7 gap. Residue numbers after it (d7, linker, HAD-like) are about 110 too high in this report</td>
+</tr>
+<tr class="even">
+<td>Intron only JGI has</td>
+<td>80,487–80,615 (129 bp): 31 spliced reads against about 272× coverage. Mostly retained, so BFD is better supported here</td>
+</tr>
+<tr class="odd">
+<td>6.5-kb internal exon (81,327–87,812)</td>
+<td>Even coverage (362–550×), but 13 % of its reads (3,312 of 25,463) are spliced with many different junctions about 700 bp apart. This looks like mis-mapping in the repeat, but I did not show that. Both gene models leave this exon unspliced</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What this shows.</strong> The gene is expressed, and the Gll array, linker and HAD-like region lie on one gene model supported by reads at the introns. It does not rule out a fusion of two genes in the linker, because the 6.5-kb exon is unresolved. <strong>What it does not show:</strong> that the protein sequence is right in the linker. Domains d1–d6 lie upstream of the corrected intron, so their coordinates and sequences stand. d7 and the HAD-like domain are downstream, so their numbering shifts by about 110. JGI’s protein is 154 aa shorter in total, and I did not check whether its other differences fall in d7 or the HAD-like region. I did not re-run the structures on a corrected protein. One RNA-seq run from one culture condition is all I used.</p>
 </section>
 <section id="predicted-structure" class="level2">
 <h2 class="anchored" data-anchor-id="predicted-structure">Predicted structure</h2>
@@ -583,6 +756,41 @@ What this is, and where it stops being reliable
 </figure>
 </div>
 <p><em>Foldseek TM-score normalised by the longer chain (<code>report/fs_pair_allvall.tsv</code>). <strong>Read the short domains with care:</strong> d2, d4, d5 and d6 (60–107 aa) score high only against the shortest Mucor domain (G5, 107 aa), because the longer-chain normalisation rewards similar length. This is a length effect, not evidence that they are G5. The three long chytrid domains (d1, d3, d7; 138–160 aa) score 0.63–0.86 against every Mucor domain, lowest against G5, with no position preference: d1 scores 0.82 against G1 and 0.85 against G2 and G3. d2, d5 and d6 (60–93 aa) are too short to hold a full beta-trefoil fold, so their TM-scores describe fragments. <a href="figures/out/fig2_tm_heatmap.pdf">PDF</a></em></p>
+<section id="gap-scan" class="level3">
+<h3 class="anchored" data-anchor-id="gap-scan">Gap scan</h3>
+<p>The BFD search found 7 chytrid Gll domains, so I scanned the gaps for a missed one. I took the 12 gaps of at least 40 aa between domains (6 per protein) and scored them against the Gll profile. As a null, I scored 74 windows of 150 aa from the linkers (<code>gap_scan/null_windows.fa</code>). I then folded the gaps with ESMFold and compared them with the Gll domains, PDB and CATH with Foldseek (job 33067973; <code>gap_scan/</code>).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Window</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Null (74 linker windows)</td>
+<td>Best profile score 2.6 bits; 95th percentile 1.5</td>
+</tr>
+<tr class="even">
+<td>Chytrid gap 151–393 (243 aa)</td>
+<td>12.5 bits (E 6.7e-5) at gap positions 77–205, which is residues 227–355</td>
+</tr>
+<tr class="odd">
+<td>Residues 227–355 (129 aa)</td>
+<td>pLDDT 0.81. TM 0.79 to Mucor d4 (longer-chain normalised). Best PDB hit: a CBM42 ricin-B-like structure (3kmv; TM 0.71)</td>
+</tr>
+<tr class="even">
+<td>The other 11 gaps (5 chytrid, 6 Mucor)</td>
+<td>Profile score at most 1.1 bits; pLDDT 0.31–0.55; best TM to any Gll domain 0.18–0.49</td>
+</tr>
+</tbody>
+</table>
+<p>One extra domain, <code>dX</code>, is probably a degenerate Gll domain. The chytrid protein then has 8 Gll-like domains. <strong>Limits:</strong> I chose the 227–355 window after seeing the profile hit, so it is a post hoc call; a TM of 0.79 supports a ricin-B fold, not Gll identity (§<a href="#negative-results">Negative results</a>); and its placement in the tree is unresolved (UFBoot 45). The 1317–1534 gap contains the 110 residues that RNA-seq removes (§<a href="#gene-model">Gene model</a>). It scored 0 bits and folded at pLDDT 0.43, so the removal does not change that result.</p>
+</section>
 <section id="c-terminal-had-like-domain" class="level3">
 <h3 class="anchored" data-anchor-id="c-terminal-had-like-domain">C-terminal HAD-like domain</h3>
 <p>Pfam finds no <code>Hydrolase</code> or HAD hit in the last 1,400 aa of either protein even at E &lt; 1. Foldseek finds the fold.</p>
@@ -629,7 +837,62 @@ What this is, and where it stops being reliable
 </tr>
 </tbody>
 </table>
-<p>The HAD-like call is firm for the chytrid and moderate for Mucor. The whole-window pLDDT includes linker; over the HAD region alone it is 0.89–0.92 (chytrid) and 0.74–0.82 (Mucor). Chytrid and Mucor last-300 windows align to each other at TM 0.63 (T8 vs T8: 0.61), above the 0.5 same-fold threshold. In both proteins the first motif region reads F-D-V-V-D-T (Mucor) and F-D-V-L-S-V (chytrid). A typical HAD motif I reads DxDx(T/V): the first Asp is present in both, the second is not. <strong>This does not show loss of catalysis.</strong> The closest PDB hits (dehalogenase-type HADs) are active enzymes, and some HAD subfamilies use a single nucleophilic Asp. I did not align the motif residues to those structures, or motifs II–IV, so I make no claim about catalytic residues.</p>
+<p>The HAD-like call is firm for the chytrid and moderate for Mucor. The whole-window pLDDT includes linker; over the HAD region alone it is 0.89–0.92 (chytrid) and 0.74–0.82 (Mucor). Chytrid and Mucor last-300 windows align to each other at TM 0.63 (T8 vs T8: 0.61), above the 0.5 same-fold threshold. <strong>Motif alignment.</strong> I aligned the Tlast and T8 windows of both proteins to three active HAD enzymes (8wbk, 1zrm, 3qnm) by structure (Foldseek, <code>bin/had_motifs.py</code>, <code>had_motifs/motif_table.txt</code>). Six positions in 8wbk carry the same polar or charged residue in all three references. The table reads the residue each gellin window has at those positions.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>8wbk position (role)</th>
+<th>References (8wbk, 1zrm, 3qnm)</th>
+<th>Chytrid</th>
+<th>Mucor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>8 (motif I Asp)</td>
+<td>D, D, D</td>
+<td>D</td>
+<td>D</td>
+</tr>
+<tr class="even">
+<td>12 (motif I Thr)</td>
+<td>T, T, T</td>
+<td>S</td>
+<td>T</td>
+</tr>
+<tr class="odd">
+<td>124</td>
+<td>N, N, N</td>
+<td>D</td>
+<td>H</td>
+</tr>
+<tr class="even">
+<td>154</td>
+<td>K, K, K</td>
+<td>A</td>
+<td>S</td>
+</tr>
+<tr class="odd">
+<td>183</td>
+<td>D, D, D</td>
+<td>S</td>
+<td>I</td>
+</tr>
+<tr class="even">
+<td>223</td>
+<td>S, S, S</td>
+<td>G</td>
+<td>G</td>
+</tr>
+</tbody>
+</table>
+<p>The chytrid keeps 1 of 6 and Mucor 2 of 6. In both proteins the motif I region reads F-D-V-…: the first Asp is present, the second Asp of a classical DxDx(T/V) is not. Of the three references only 3qnm has an Asp at that position (8wbk has Gln, 1zrm Tyr). Positions 124, 154 and 183 are not conserved in either gellin. <strong>This is consistent with a HAD-like fold without the usual catalytic residues in both proteins, but it is weak evidence:</strong> three references define “conserved”, the residues come from ESMFold models aligned by structure so a register error would change them, and I did not align motifs II–IV against Pfam PF00702 with a sequence alignment. I make no claim about catalytic activity.</p>
 </section>
 </section>
 <section id="negative-results" class="level2">
@@ -637,7 +900,9 @@ What this is, and where it stops being reliable
 <ol type="1">
 <li><strong>Predicted structure does not separate Gellin Gll domains from other ricin-B repeats.</strong> Non-gellin ricin units from <em>Entomortierella parvispora</em> <code>FC41EFBB_001843-T1</code> (a protein with no Gll profile hit) score a median TM of 0.73 against the Mucor domains (n = 30), against 0.79 for Mucor paralogs (n = 45) and 0.65 for chytrid–Mucor pairs (n = 70; 0.80 for the three long chytrid domains, n = 30). The difference between 0.80 and 0.73 is small, the pairs are not independent, and I ran no test on it.</li>
 <li><strong>Domain position is not recoverable from structure.</strong> Within Mucor, G1–G10 score TM 0.59–0.92 against one another. A chytrid domain can match any of them equally well.</li>
-<li><strong>The position test has no power beyond Mucorales.</strong> Chytrid d2–d7 do not map one-to-one onto G2–G10: profile scores are close between positions, tree neighbours are mixed, and d2 and d7 sit nearest Mortierellomycota domains. Mortierellomycota domains fail the same test (§<a href="#position-assignment">Position assignment</a>). So the data cannot tell conserved positions from independent duplication in the chytrid. A test at this distance needs profiles that include Mortierellomycota and chytrid sequences, or a gene tree with support.</li>
+<li><strong>The position test has no power beyond Mucorales, and the tree does not fix this.</strong> Chytrid d2–d7 do not map one-to-one onto G2–G10: profile scores are close between positions, and in the 401-domain tree their supports are 28–58 and disagree with the sequence search for d2, d3 and d4 (§<a href="#gene-tree">Gene tree</a>). Mortierellomycota domains fail the same profile test (§<a href="#position-assignment">Position assignment</a>). So the data cannot tell conserved positions from independent duplication in the chytrid.</li>
+<li><strong>No gap holds a second hidden domain.</strong> Of 12 gaps scanned, only chytrid residues 227–355 scored above the linker null; the other 11 have no Gll-like fold (§<a href="#gap-scan">Gap scan</a>).</li>
+<li><strong>The BFD gene model is not fully right.</strong> RNA-seq splices out a 330-bp intron the model keeps (§<a href="#gene-model">Gene model</a>).</li>
 <li><strong>Chytrid d1 is more similar to Mucorales G1 than Mortierellomycota domain 1 is</strong> (median score 155 versus 114). This is unexpected if evolutionary rates are equal. I could not resolve why (§<a href="#where-chytrid-d1-sits">Where chytrid d1 sits</a>).</li>
 </ol>
 <div class="quarto-figure quarto-figure-center">
@@ -657,6 +922,8 @@ What this is, and where it stops being reliable
 <li><strong>Self-hit E-values.</strong> The Gll profile came from Mucor domains, so the Mucor E-values (down to 3.4e-53) are self-hits. They cannot be compared with the chytrid E-values.</li>
 <li><strong>Window names.</strong> <code>T8</code> and <code>Tlast</code> are defined in §<a href="#c-terminal-had-like-domain">C-terminal HAD-like domain</a>; <code>d1</code>–<code>d10</code> are Gll domains in order along the protein, and <code>G1</code>–<code>G10</code> are the Mucor position profiles.</li>
 <li><strong>Gll counts depend on the cutoff.</strong> The Mucor protein has 10 domains at E ≤ 1e-3, but three are weak by Pfam (it finds 9 <code>Ricin_B_lectin</code> hits at relaxed threshold). The chytrid count of 7 includes d6 at E = 0.029.</li>
+<li><strong>Two chytrid numberings.</strong> <code>d1</code>–<code>d7</code> are the 7 profile hits in order. The extra domain at 227–355 is called <code>dX</code> so that <code>d2</code>–<code>d7</code> keep their names; in protein order it is the second domain. Residue numbers after 1319 in the BFD protein are about 110 higher than in the RNA-seq-corrected protein.</li>
+<li><strong>Two position-clade columns.</strong> The tree table counts 9-domain Mucorales proteins in one column and ignores them in the other (§<a href="#gene-tree">Gene tree</a>). Support values for G2 and G4 differ between them.</li>
 <li><strong>GellinA/B.</strong> The two Mucor Gellins in the source table cannot be mapped to BFD proteins: the JGI Mucci2 ids (182800, 158559) are not in BFD or in the JGI site. <code>F750FE6D_010098-T1</code> and its paralog <code>F750FE6D_006640-T1</code> (46 % identical over 2,300 aa) are the likely pair, but which is A and which is B is not known.</li>
 </ul>
 </section>
@@ -665,23 +932,25 @@ What this is, and where it stops being reliable
 <ul>
 <li><strong>A second chytrid gellin.</strong> More Chytridiomycota genomes with this architecture would favour vertical descent over a single transfer. None other was found among the genomes searched, but a fragmented gene model would be missed by the ≥ 3,000 aa filter.</li>
 <li><strong>Neighbouring genes.</strong> If the genes flanking <code>F3B19FD7_013580</code> are all fungal and chytrid-like and intron positions in the gellin differ from the Mucor gene, a contig-level contamination becomes less likely. Matching intron positions would instead argue for descent.</li>
-<li><strong>A species tree with the gellin tree reconciled.</strong> Placing chytrid d1 inside Mucorales on the domain tree with high support would favour transfer.</li>
+<li><strong>A reconciled gellin and species tree.</strong> Placing chytrid d1 inside one Mucorales lineage on the domain tree with high support would favour transfer. Today d1 is sister to the whole G1 clade at UFBoot 90.</li>
 <li><strong>AlphaFold 3 on the full Gll array with MSAs.</strong> If inter-domain packing in the chytrid matches Mucor, that is evidence beyond single-domain folds.</li>
-<li><strong>Motifs I–IV of the HAD-like domain</strong>, read from a structural alignment to 1zrm and 8wbk. Conserved loss of catalytic residues in both would be a shared derived feature.</li>
-<li><strong>Transcript evidence for the chytrid gene model.</strong> If RNA-seq shows the Gll array, linker and HAD-like domain on one transcript, a fusion of neighbouring predicted genes is ruled out. Nothing here checks this, and a fusion would also create the shared architecture.</li>
-<li><strong>Mortierellomycota and chytrid sequences in the position profiles.</strong> This would test whether d2–d7 have positional partners.</li>
+<li><strong>A sequence alignment of both HAD-like domains to Pfam PF00702</strong> for motifs II–IV, with more reference HADs. The present call rests on three references and a structure alignment.</li>
+<li><strong>Long-read or spliced-read evidence across the 6.5-kb exon.</strong> The short reads show spliced reads there that I could not resolve. A full-length transcript would settle whether the Gll array, linker and HAD-like domain lie on one transcript and rule out a fusion.</li>
+<li><strong>A tree with more taxa, both gellin copies in every species and a second outgroup, with bootstrap support above 95 for d2–d7.</strong> Alternatively, an approximately-unbiased test of d2–d7 at their alternative placements. The present supports are 28–58.</li>
+<li><strong>A species tree.</strong> The Mucorales genera were chosen by hand; a species tree would let me test whether d1 is nested in a Mucorales lineage or sister to the whole G1 clade.</li>
 </ul>
 </section>
 <section id="not-done-here" class="level2">
 <h2 class="anchored" data-anchor-id="not-done-here">Not done here</h2>
 <ul>
 <li>No full-length or inter-domain model. Boltz-2 models of 3-repeat segments (job 32969563) are low confidence (pTM 0.23–0.47) and are not used.</li>
-<li>No scan of the gaps between chytrid Gll domains (243 aa between d1 and d2, 218 aa between d6 and d7) for degenerate domains. A missed domain would shift the position mapping.</li>
 <li>No null set for the Gll profile from non-gellin ricin-B proteins.</li>
-<li>No bootstrap on the Gll tree, and no test that each position forms a clade (only a nearest-neighbour check, 860/880 = 98 % agreement in the earlier analysis).</li>
+<li>The tree has 401 domains from 26 species (13 Mucorales genera plus 6 species chosen from chytrid neighbours, 7 Mortierellomycota species), one IQ-TREE run, one outgroup protein, and no alignment-trimming or model-sensitivity test. UFBoot values are not independent of each other.</li>
 <li>No test of the HGT, contamination or rate hypotheses for d1.</li>
 <li>The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.</li>
-<li>No motif alignment of the HAD-like domain beyond motif I.</li>
+<li>No sequence-level motif alignment of the HAD-like domain; motifs were read from structure alignments to three references.</li>
+<li>No structure prediction on the RNA-seq-corrected chytrid protein, and no resolution of the 6.5-kb internal exon.</li>
+<li>RNA-seq came from one run (<code>SRR11555543</code>); I did not check which condition or tissue it covers.</li>
 <li>No bench work.</li>
 <li>ESMFold ran on an RTX 6000 Ada GPU (compute capability 8.9) through a local patch (<code>bin/esmfold_batch_sm89.py</code>), on evidence from one probe protein and the 6LCI comparison. It is not validated on all GPU types.</li>
 </ul>
@@ -727,6 +996,22 @@ What this is, and where it stops being reliable
 <tr class="even">
 <td>Gene context</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/gene_context.py"><code>bin/gene_context.py</code></a></td>
+</tr>
+<tr class="odd">
+<td>Transcript check</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/transcript_check/rnaseq_map.sh"><code>transcript_check/rnaseq_map.sh</code></a>, job 33071339 (HISAT2); outputs <code>flagstat.txt</code>, <code>hisat2_summary.txt</code>, <code>idxstats.txt</code>, <code>locus.bam</code></td>
+</tr>
+<tr class="even">
+<td>Gap scan</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/gap_scan.py"><code>bin/gap_scan.py</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/gap_scan/gap_fold.sh"><code>gap_scan/gap_fold.sh</code></a>, job 33067973; results <code>gap_scan/gap_scan.tsv</code>, <code>fs_vs_gll.tsv</code>, <code>fs_vs_pdb.tsv</code></td>
+</tr>
+<tr class="odd">
+<td>HAD motifs</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/had_motifs.py"><code>bin/had_motifs.py</code></a>; <code>had_motifs/motif_table.txt</code></td>
+</tr>
+<tr class="even">
+<td>Gene tree</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_select.py"><code>bin/tree8_select.py</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/run_tree.sh"><code>tree8/run_tree.sh</code></a> (job 33117915), <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_neighbours.py"><code>bin/tree8_neighbours.py</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/tree8_plot.py"><code>bin/tree8_plot.py</code></a>; <code>tree8/gll8.treefile</code>, <code>tree8/domains.tsv</code>, <code>tree8/position_monophyly.tsv</code>, <code>tree8/neighbours.txt</code></td>
 </tr>
 <tr class="odd">
 <td>Figures</td>
