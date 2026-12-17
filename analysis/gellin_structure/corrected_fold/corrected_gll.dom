@@ -1,0 +1,21 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   1   8   8.8e-19   8.8e-19   54.1   0.3     4   140     7   150     3   158 0.84 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   2   8   0.00058   0.00058    6.0   0.0    17   146   231   354   222   357 0.76 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   3   8   1.4e-13   1.4e-13   37.2   0.0     2    90   394   486   393   514 0.78 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   4   8   1.1e-23   1.1e-23   70.0   0.0     2   146   623   782   622   784 0.86 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   5   8   2.1e-18   2.1e-18   52.8   0.0     2   108   866   972   865   988 0.90 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   6   8   4.4e-12   4.4e-12   32.3   0.0    16   114  1094  1182  1075  1199 0.79 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   7   8   5.1e-10   5.1e-10   25.6   0.0     2    93  1257  1346  1256  1385 0.83 -
+Crep_corrected       -           4965 Gll                  -            149  1.2e-106  339.2   0.4   8   8     1e-16     1e-16   47.4   0.0     3   146  1425  1562  1423  1565 0.80 -
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      bfd/gll.hmm
+# Target file:     corrected_fold/_c.fa
+# Option settings: hmmsearch -o /dev/null --domtblout corrected_fold/corrected_gll.dom -E 1 bfd/gll.hmm corrected_fold/_c.fa 
+# Current dir:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure
+# Date:            Wed Dec 16 20:48:24 2026
+# [ok]
