@@ -1,4 +1,4 @@
-# bin/ — how each result in `../REPORT.md` was produced
+# bin/ — how each result in `../REPORT_gellin_family_distribution.md` was produced
 
 Run order and where the outputs land. All paths are absolute (no `BASH_SOURCE`, which breaks under SLURM).
 
