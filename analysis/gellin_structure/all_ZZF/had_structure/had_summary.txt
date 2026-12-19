@@ -1,0 +1,14 @@
+windows Counter({'Tlast': 88, 'T8': 88, 'CTL': 84})
+
+best hit to the 3 HAD references (qtm = TM normalised by the 300-aa window):
+  Tlast: n=88 median qtm 0.58, 90th pct 0.65, max 0.67; median alntm 0.78; median pLDDT 0.68
+  T8: n=88 median qtm 0.53, 90th pct 0.60, max 0.62; median alntm 0.78; median pLDDT 0.63
+  CTL: n=84 median qtm 0.10, 90th pct 0.12, max 0.16; median alntm 0.38; median pLDDT 0.55
+
+proteins called HAD-like at a threshold (either C-terminal window), and the same rule applied to linker control windows (false-positive rate):
+  qtm>=0.3 & E<=0.001: 47/88 proteins; control windows called: 0/84
+  qtm>=0.4 & E<=0.001: 47/88 proteins; control windows called: 0/84
+  qtm>=0.5 & E<=0.001: 47/88 proteins; control windows called: 0/84
+
+proteins by best C-terminal qtm to a reference:
+   {'0-0.3': 41, '0.3-0.4': 0, '0.4-0.5': 0, '0.5-0.6': 4, '0.6-1.01': 43}
