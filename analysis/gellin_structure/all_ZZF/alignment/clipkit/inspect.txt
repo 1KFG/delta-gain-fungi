@@ -1,0 +1,14 @@
+seqs 87 cols 31439 seqs with >=1 Gll domain 86 Gll domains 678
+columns containing Gll residues in >=1 seq: 2531 ; in >=50% seqs: 1206
+occupancy of Gll columns (median seqs/87): 66
+occupancy of non-Gll columns (median): 3.0
+
+method  cols  frac_gap  Gll_residues_kept(%)  cols_Gll_dominated(%)  min/median residues per seq
+gappy.faa                      5026 0.260  96.1  26.1  1707/4163  
+gappy02.faa                    1676 0.052  80.6  61.8  846/1642  
+gappy08.faa                    7452 0.395  98.5  18.0  1789/5508  
+kpic-gappy.faa                10069 0.520  95.2  12.9  1757/5698  
+kpic.faa                      16916 0.699  95.8   7.7  1873/5711  
+smart-gap.faa                 22479 0.759  99.7   6.0  2014/5803  
+family_trim_occ05.faa          5026 0.260  96.1  26.1  1707/4163  
+family_trim_occ08.faa          1676 0.052  80.6  61.8  846/1642  

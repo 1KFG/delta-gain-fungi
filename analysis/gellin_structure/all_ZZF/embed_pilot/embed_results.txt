@@ -1,0 +1,22 @@
+n pos 917 negA 2242 ambB 795
+pos by subphylum: {np.str_('Mucoromycotina'): 705, np.str_('Chytridiomycotina'): 24, np.str_('Mortierellomycotina'): 170, np.str_('Pezizomycotina'): 18}
+negA by subphylum (top): [(np.str_('Pezizomycotina'), 388), (np.str_('Neocallimastigomycotina'), 387), (np.str_('Agaricomycotina'), 383), (np.str_('Mortierellomycotina'), 374), (np.str_('Mucoromycotina'), 264), (np.str_('Chytridiomycotina'), 251)]
+
+Test 1: leave-genus-out, reference = all other Gll domains
+  all positives vs negA: AUROC embedding 1.000;  Gll-HMM score 1.000 (circular)
+
+Test 2: leave-lineage-out. Reference = Mucoromycotina Gll domains only; query = Gll domains of another lineage
+  Mortierellomycotina (n=170): AUROC vs negA 0.997; Gll-HMM score 1.000 (circular); median max-cos 0.992 vs negA 0.978
+  Chytridiomycotina (n=24): AUROC vs negA 0.987; Gll-HMM score 0.999 (circular); median max-cos 0.992 vs negA 0.978
+  Mucoromycotina leave-genus-out (n=705): AUROC vs negA 1.000
+
+Negatives from the same lineages (hardest case), reference = all positives of other genera:
+  Mucoromycotina: pos n=705 vs negA n=264: AUROC 1.000
+  Mortierellomycotina: pos n=170 vs negA n=374: AUROC 1.000
+  Chytridiomycotina: pos n=24 vs negA n=251: AUROC 0.998
+
+Test 3 (descriptive): ambB = proteins with 1-2 Gll hits, unlabelled
+  ambB n=795: median max-cos 0.987; negA median 0.980, pos median 0.998
+  ambB above the 95th percentile of negA (0.988): 352 (0.44); above the 5th percentile of positives (0.993): 29 (0.04)
+  by subphylum, fraction of ambB above negA 95th pct: {np.str_('Mucoromycotina'): '291/594', np.str_('Glomeromycotina'): '29/74', np.str_('Pezizomycotina'): '1/73', np.str_('Agaricomycotina'): '13/28', np.str_('Mortierellomycotina'): '12/20', np.str_('Pucciniomycotina'): '6/6'}
+  negA domains above the 95th pct of negA by definition: 5%; negA above the 5th percentile of positives: 0 of 2242

@@ -1,0 +1,163 @@
+SUBPHYLUM	GENUS	SPECIES	STRAIN	ASMID	LOCUSTAG	busco_complete_pct	contig_count	n_genomes_in_genus	rank	protein_id	aa_length
+Mortierellomycotina	Actinomortierella	Actinomortierella wolfii	NRRL 6351	GCA_016098105.1_UCR_MwolfiiNRRL6351_1.0	FAB251FE	95.2	752	5	1	FAB251FE_002134-T1	5591
+Mortierellomycotina	Actinomortierella	Actinomortierella wolfii	NRRL 6351	GCA_016098105.1_UCR_MwolfiiNRRL6351_1.0	FAB251FE	95.2	752	5	2	FAB251FE_007211-T1	4849
+Mortierellomycotina	Actinomortierella	Actinomortierella wolfii	NRRL 6351	GCA_016098105.1_UCR_MwolfiiNRRL6351_1.0	FAB251FE	95.2	752	5	3	FAB251FE_002347-T1	4390
+Mortierellomycotina	Benniella	Benniella sp.	AD185	GCA_033807495.1_MorAD185_1_1	F75D53DE	96.3	51	1	1	F75D53DE_008325-T1	13002
+Mortierellomycotina	Benniella	Benniella sp.	AD185	GCA_033807495.1_MorAD185_1_1	F75D53DE	96.3	51	1	2	F75D53DE_014346-T1	11856
+Mortierellomycotina	Benniella	Benniella sp.	AD185	GCA_033807495.1_MorAD185_1_1	F75D53DE	96.3	51	1	3	F75D53DE_008410-T1	10820
+Mortierellomycotina	Cryptocalciella	Cryptocalciella humilis	pcr120	GCA_057980025.1_ASM5798002v1	F6C0647F	95.9	55	1	1	F6C0647F_007539-T1	14263
+Mortierellomycotina	Cryptocalciella	Cryptocalciella humilis	pcr120	GCA_057980025.1_ASM5798002v1	F6C0647F	95.9	55	1	2	F6C0647F_007578-T1	12254
+Mortierellomycotina	Cryptocalciella	Cryptocalciella humilis	pcr120	GCA_057980025.1_ASM5798002v1	F6C0647F	95.9	55	1	3	F6C0647F_010445-T1	11138
+Mortierellomycotina	Dissophora	Dissophora globulifera	REB-010B	GCA_016097935.1_UCR_MglobuREB-010B_1.0	F45BE378	93.8	1827	4	1	F45BE378_005268-T1	5626
+Mortierellomycotina	Dissophora	Dissophora globulifera	REB-010B	GCA_016097935.1_UCR_MglobuREB-010B_1.0	F45BE378	93.8	1827	4	2	F45BE378_007786-T1	4035
+Mortierellomycotina	Dissophora	Dissophora globulifera	REB-010B	GCA_016097935.1_UCR_MglobuREB-010B_1.0	F45BE378	93.8	1827	4	3	F45BE378_006223-T1	3972
+Mortierellomycotina	Entomortierella	Entomortierella parvispora	E1425	GCA_020891255.1_Epvsp_1.0	F8E71BEC	95.7	20	6	1	F8E71BEC_003075-T1	8303
+Mortierellomycotina	Entomortierella	Entomortierella parvispora	E1425	GCA_020891255.1_Epvsp_1.0	F8E71BEC	95.7	20	6	2	F8E71BEC_008186-T1	5530
+Mortierellomycotina	Entomortierella	Entomortierella parvispora	E1425	GCA_020891255.1_Epvsp_1.0	F8E71BEC	95.7	20	6	3	F8E71BEC_007204-T1	4587
+Mortierellomycotina	Gamsiella	Gamsiella multidivaricata	RSA 2152	GCF_025024155.1_Mormul1	FB220B5F	93.9	210	2	1	FB220B5F_011332-T1	11342
+Mortierellomycotina	Gamsiella	Gamsiella multidivaricata	RSA 2152	GCF_025024155.1_Mormul1	FB220B5F	93.9	210	2	2	FB220B5F_001721-T1	8682
+Mortierellomycotina	Gamsiella	Gamsiella multidivaricata	RSA 2152	GCF_025024155.1_Mormul1	FB220B5F	93.9	210	2	3	FB220B5F_009396-T1	6602
+Mortierellomycotina	Gryganskiella	Gryganskiella cystojenkinii	1230	GCA_015852425.1_UCR_Mcyst1230_1.0	F5C52743	93.9	1950	1	1	F5C52743_009992-T1	5516
+Mortierellomycotina	Gryganskiella	Gryganskiella cystojenkinii	1230	GCA_015852425.1_UCR_Mcyst1230_1.0	F5C52743	93.9	1950	1	2	F5C52743_001857-T1	4468
+Mortierellomycotina	Gryganskiella	Gryganskiella cystojenkinii	1230	GCA_015852425.1_UCR_Mcyst1230_1.0	F5C52743	93.9	1950	1	3	F5C52743_010157-T1	4336
+Mortierellomycotina	Haplosporangium	Haplosporangium gracile	Z 33	GCA_015499985.1_UCR_McamNRRL2610_1.0	F67CED83	94.8	2022	5	1	F67CED83_006250-T1	5542
+Mortierellomycotina	Haplosporangium	Haplosporangium gracile	Z 33	GCA_015499985.1_UCR_McamNRRL2610_1.0	F67CED83	94.8	2022	5	2	F67CED83_004898-T1	4364
+Mortierellomycotina	Haplosporangium	Haplosporangium gracile	Z 33	GCA_015499985.1_UCR_McamNRRL2610_1.0	F67CED83	94.8	2022	5	3	F67CED83_000975-T1	4158
+Mortierellomycotina	Linnemannia	Linnemannia elongata	AG-77	GCA_001651415.1_Mortierella_elongata_AG-77_v2.0	F77A1D79	96.0	322	21	1	F77A1D79_007352-T1	6275
+Mortierellomycotina	Linnemannia	Linnemannia elongata	AG-77	GCA_001651415.1_Mortierella_elongata_AG-77_v2.0	F77A1D79	96.0	322	21	2	F77A1D79_006564-T1	5543
+Mortierellomycotina	Linnemannia	Linnemannia elongata	AG-77	GCA_001651415.1_Mortierella_elongata_AG-77_v2.0	F77A1D79	96.0	322	21	3	F77A1D79_006198-T1	4453
+Mortierellomycotina	Lobosporangium	Lobosporangium transversale	NRRL 3116	GCF_002105155.1_Lobtra1	F1D081EF	94.7	137	2	1	F1D081EF_010336-T1	6813
+Mortierellomycotina	Lobosporangium	Lobosporangium transversale	NRRL 3116	GCF_002105155.1_Lobtra1	F1D081EF	94.7	137	2	2	F1D081EF_005090-T1	5664
+Mortierellomycotina	Lobosporangium	Lobosporangium transversale	NRRL 3116	GCF_002105155.1_Lobtra1	F1D081EF	94.7	137	2	3	F1D081EF_004717-T1	4371
+Mortierellomycotina	Lunasporangiospora	Lunasporangiospora selenospora	KOD1015	GCA_015680635.1_UCR_MselenKOD1015_1.0	F07749BD	84.6	5237	1	1	F07749BD_000323-T1	5459
+Mortierellomycotina	Lunasporangiospora	Lunasporangiospora selenospora	KOD1015	GCA_015680635.1_UCR_MselenKOD1015_1.0	F07749BD	84.6	5237	1	2	F07749BD_000029-T1	5356
+Mortierellomycotina	Lunasporangiospora	Lunasporangiospora selenospora	KOD1015	GCA_015680635.1_UCR_MselenKOD1015_1.0	F07749BD	84.6	5237	1	3	F07749BD_001359-T1	4666
+Mortierellomycotina	Modicella	Modicella reniformis	MES-2147	GCA_015849295.1_UCR_MrenMES-2147_1.0	F8122E67	76.3	6303	1	1	F8122E67_006378-T1	4594
+Mortierellomycotina	Modicella	Modicella reniformis	MES-2147	GCA_015849295.1_UCR_MrenMES-2147_1.0	F8122E67	76.3	6303	1	2	F8122E67_006444-T1	3929
+Mortierellomycotina	Modicella	Modicella reniformis	MES-2147	GCA_015849295.1_UCR_MrenMES-2147_1.0	F8122E67	76.3	6303	1	3	F8122E67_000011-T1	3913
+Mortierellomycotina	Mortierella	Mortierella alpina		GCA_977091265.1_gzMorAlpi1	F942E519	96.1	22	34	1	F942E519_009502-T1	9779
+Mortierellomycotina	Mortierella	Mortierella alpina		GCA_977091265.1_gzMorAlpi1	F942E519	96.1	22	34	2	F942E519_000933-T1	8282
+Mortierellomycotina	Mortierella	Mortierella alpina		GCA_977091265.1_gzMorAlpi1	F942E519	96.1	22	34	3	F942E519_009510-T1	8252
+Mortierellomycotina	Podila	Podila verticillata	NRRL 6337	GCA_000739165.1_Mort_vert_NRRL_6337_V1	F44A1BA6	95.1	56	16	1	F44A1BA6_006162-T1	5580
+Mortierellomycotina	Podila	Podila verticillata	NRRL 6337	GCA_000739165.1_Mort_vert_NRRL_6337_V1	F44A1BA6	95.1	56	16	2	F44A1BA6_009158-T1	5527
+Mortierellomycotina	Podila	Podila verticillata	NRRL 6337	GCA_000739165.1_Mort_vert_NRRL_6337_V1	F44A1BA6	95.1	56	16	3	F44A1BA6_011497-T1	5389
+Mucoromycotina	Absidia	Absidia repens	NRRL 1336	GCA_002105175.1_Absrep1	FEBF3DD9	97.9	88	7	1	FEBF3DD9_013965-T1	7673
+Mucoromycotina	Absidia	Absidia repens	NRRL 1336	GCA_002105175.1_Absrep1	FEBF3DD9	97.9	88	7	2	FEBF3DD9_003885-T1	5387
+Mucoromycotina	Absidia	Absidia repens	NRRL 1336	GCA_002105175.1_Absrep1	FEBF3DD9	97.9	88	7	3	FEBF3DD9_006458-T1	4693
+Mucoromycotina	Actinomucor	Actinomucor elegans	JCM 22485	GCA_001599635.1_JCM_22485_assembly_v001	F7B78768	97.9	150	2	1	F7B78768_001508-T1	6106
+Mucoromycotina	Actinomucor	Actinomucor elegans	JCM 22485	GCA_001599635.1_JCM_22485_assembly_v001	F7B78768	97.9	150	2	2	F7B78768_004878-T1	5325
+Mucoromycotina	Actinomucor	Actinomucor elegans	JCM 22485	GCA_001599635.1_JCM_22485_assembly_v001	F7B78768	97.9	150	2	3	F7B78768_004282-T1	4713
+Mucoromycotina	Apophysomyces	Apophysomyces variabilis	NCCPF 102052	GCA_002749535.1_ASM274953v1	F50698D8	98.1	184	7	1	F50698D8_010101-T1	5828
+Mucoromycotina	Apophysomyces	Apophysomyces variabilis	NCCPF 102052	GCA_002749535.1_ASM274953v1	F50698D8	98.1	184	7	2	F50698D8_007560-T1	5305
+Mucoromycotina	Apophysomyces	Apophysomyces variabilis	NCCPF 102052	GCA_002749535.1_ASM274953v1	F50698D8	98.1	184	7	3	F50698D8_000679-T1	4675
+Mucoromycotina	Backusella	Backusella mclennaniae	UoMAU11	GCA_024139405.1_ASM2413940v1	F75422C7	98.0	1713	14	1	F75422C7_011450-T1	5919
+Mucoromycotina	Backusella	Backusella mclennaniae	UoMAU11	GCA_024139405.1_ASM2413940v1	F75422C7	98.0	1713	14	2	F75422C7_010275-T1	5230
+Mucoromycotina	Backusella	Backusella mclennaniae	UoMAU11	GCA_024139405.1_ASM2413940v1	F75422C7	98.0	1713	14	3	F75422C7_006096-T1	4679
+Mucoromycotina	Benjaminiella	Benjaminiella poitrasii	RSA 903	GCA_025766325.1_Benpoi1	F1E30E74	98.2	20	1	1	F1E30E74_006279-T1	5373
+Mucoromycotina	Benjaminiella	Benjaminiella poitrasii	RSA 903	GCA_025766325.1_Benpoi1	F1E30E74	98.2	20	1	2	F1E30E74_002498-T1	5326
+Mucoromycotina	Benjaminiella	Benjaminiella poitrasii	RSA 903	GCA_025766325.1_Benpoi1	F1E30E74	98.2	20	1	3	F1E30E74_005593-T1	4704
+Mucoromycotina	Bifiguratus	Bifiguratus adelaidae	AZ0501	GCA_002261195.1_ASM226119v1	F22945DF	95.9	435	1	1	F22945DF_006490-T1	5383
+Mucoromycotina	Bifiguratus	Bifiguratus adelaidae	AZ0501	GCA_002261195.1_ASM226119v1	F22945DF	95.9	435	1	2	F22945DF_004458-T1	4377
+Mucoromycotina	Bifiguratus	Bifiguratus adelaidae	AZ0501	GCA_002261195.1_ASM226119v1	F22945DF	95.9	435	1	3	F22945DF_007696-T1	4121
+Mucoromycotina	Blakeslea	Blakeslea trispora	NRRL 2456	GCA_025331445.1_Blatri1	F3B4DB5C	95.8	328	1	1	F3B4DB5C_003201-T1	5991
+Mucoromycotina	Blakeslea	Blakeslea trispora	NRRL 2456	GCA_025331445.1_Blatri1	F3B4DB5C	95.8	328	1	2	F3B4DB5C_004109-T1	5318
+Mucoromycotina	Blakeslea	Blakeslea trispora	NRRL 2456	GCA_025331445.1_Blatri1	F3B4DB5C	95.8	328	1	3	F3B4DB5C_004621-T1	5099
+Mucoromycotina	Chlamydoabsidia	Chlamydoabsidia padenii	NRRL 2977	GCA_025330725.1_Chlpad1	FD9BC2BF	97.0	111	1	1	FD9BC2BF_009885-T1	6263
+Mucoromycotina	Chlamydoabsidia	Chlamydoabsidia padenii	NRRL 2977	GCA_025330725.1_Chlpad1	FD9BC2BF	97.0	111	1	2	FD9BC2BF_004776-T1	5342
+Mucoromycotina	Chlamydoabsidia	Chlamydoabsidia padenii	NRRL 2977	GCA_025330725.1_Chlpad1	FD9BC2BF	97.0	111	1	3	FD9BC2BF_007286-T1	4702
+Mucoromycotina	Choanephora	Choanephora cucurbitarum	NRRL 2744	GCA_025331435.1_Chocucu1	F280C406	93.5	588	3	1	F280C406_007329-T1	5987
+Mucoromycotina	Choanephora	Choanephora cucurbitarum	NRRL 2744	GCA_025331435.1_Chocucu1	F280C406	93.5	588	3	2	F280C406_005604-T1	5403
+Mucoromycotina	Choanephora	Choanephora cucurbitarum	NRRL 2744	GCA_025331435.1_Chocucu1	F280C406	93.5	588	3	3	F280C406_001235-T1	5319
+Mucoromycotina	Circinella	Circinella umbellata	NRRL1351	GCA_025093555.1_Cirumb1	F08FC5A1	98.0	294	2	1	F08FC5A1_011142-T1	5253
+Mucoromycotina	Circinella	Circinella umbellata	NRRL1351	GCA_025093555.1_Cirumb1	F08FC5A1	98.0	294	2	2	F08FC5A1_002200-T1	4689
+Mucoromycotina	Circinella	Circinella umbellata	NRRL1351	GCA_025093555.1_Cirumb1	F08FC5A1	98.0	294	2	3	F08FC5A1_008094-T1	4163
+Mucoromycotina	Cokeromyces	Cokeromyces recurvatus	NRRL 2243	GCF_025118155.1_Cokrec1	FE0889C4	97.4	75	2	1	FE0889C4_000081-T1	5324
+Mucoromycotina	Cokeromyces	Cokeromyces recurvatus	NRRL 2243	GCF_025118155.1_Cokrec1	FE0889C4	97.4	75	2	2	FE0889C4_004784-T1	5024
+Mucoromycotina	Cokeromyces	Cokeromyces recurvatus	NRRL 2243	GCF_025118155.1_Cokrec1	FE0889C4	97.4	75	2	3	FE0889C4_008572-T1	4702
+Mucoromycotina	Cunninghamella	Cunninghamella blakesleeana	AS 3.970	GCA_017871115.1_ASM1787111v1	FAC60CBF	98.0	12	11	1	FAC60CBF_007898-T1	7191
+Mucoromycotina	Cunninghamella	Cunninghamella blakesleeana	AS 3.970	GCA_017871115.1_ASM1787111v1	FAC60CBF	98.0	12	11	2	FAC60CBF_008811-T1	5436
+Mucoromycotina	Cunninghamella	Cunninghamella blakesleeana	AS 3.970	GCA_017871115.1_ASM1787111v1	FAC60CBF	98.0	12	11	3	FAC60CBF_006886-T1	4701
+Mucoromycotina	Dichotomocladium	Dichotomocladium elegans	RSA 919	GCA_025716815.1_Dicele1	F9401A9E	97.6	177	1	1	F9401A9E_007884-T1	5274
+Mucoromycotina	Dichotomocladium	Dichotomocladium elegans	RSA 919	GCA_025716815.1_Dicele1	F9401A9E	97.6	177	1	2	F9401A9E_010386-T1	4690
+Mucoromycotina	Dichotomocladium	Dichotomocladium elegans	RSA 919	GCA_025716815.1_Dicele1	F9401A9E	97.6	177	1	3	F9401A9E_007315-T1	4127
+Mucoromycotina	Endogone	Endogone sp. FLAS-F59071	FLAS-F59071	GCA_003990785.1_Endsp1	FEC49E8E	78.5	10609	1	1	FEC49E8E_002831-T1	4120
+Mucoromycotina	Endogone	Endogone sp. FLAS-F59071	FLAS-F59071	GCA_003990785.1_Endsp1	FEC49E8E	78.5	10609	1	2	FEC49E8E_003850-T1	3888
+Mucoromycotina	Endogone	Endogone sp. FLAS-F59071	FLAS-F59071	GCA_003990785.1_Endsp1	FEC49E8E	78.5	10609	1	3	FEC49E8E_000072-T1	3883
+Mucoromycotina	Fennellomyces	Fennellomyces sp. T-0311	T-0311	GCA_025266875.1_Fenlin1	FF241265	97.9	233	1	1	FF241265_002608-T1	8853
+Mucoromycotina	Fennellomyces	Fennellomyces sp. T-0311	T-0311	GCA_025266875.1_Fenlin1	FF241265	97.9	233	1	2	FF241265_004288-T1	5181
+Mucoromycotina	Fennellomyces	Fennellomyces sp. T-0311	T-0311	GCA_025266875.1_Fenlin1	FF241265	97.9	233	1	3	FF241265_000003-T1	4679
+Mucoromycotina	Gilbertella	Gilbertella persicaria	SHK1000	GCA_054601915.1_FAM010_1.0	FA853BAA	98.0	60	3	1	FA853BAA_009578-T1	14459
+Mucoromycotina	Gilbertella	Gilbertella persicaria	SHK1000	GCA_054601915.1_FAM010_1.0	FA853BAA	98.0	60	3	2	FA853BAA_004635-T1	6010
+Mucoromycotina	Gilbertella	Gilbertella persicaria	SHK1000	GCA_054601915.1_FAM010_1.0	FA853BAA	98.0	60	3	3	FA853BAA_009041-T1	5320
+Mucoromycotina	Gongronella	Gongronella sp. w5	w5	GCA_001650995.1_ASM165099v1	F7F7C035	97.1	127	2	1	F7F7C035_004778-T1	5644
+Mucoromycotina	Gongronella	Gongronella sp. w5	w5	GCA_001650995.1_ASM165099v1	F7F7C035	97.1	127	2	2	F7F7C035_010013-T1	5358
+Mucoromycotina	Gongronella	Gongronella sp. w5	w5	GCA_001650995.1_ASM165099v1	F7F7C035	97.1	127	2	3	F7F7C035_000001-T1	4704
+Mucoromycotina	Halteromyces	Halteromyces radiatus	CBS 162.75	GCF_025201355.1_Halrad1	FA3CC5B2	98.0	22	1	1	FA3CC5B2_000742-T1	6914
+Mucoromycotina	Halteromyces	Halteromyces radiatus	CBS 162.75	GCF_025201355.1_Halrad1	FA3CC5B2	98.0	22	1	2	FA3CC5B2_005407-T1	5484
+Mucoromycotina	Halteromyces	Halteromyces radiatus	CBS 162.75	GCF_025201355.1_Halrad1	FA3CC5B2	98.0	22	1	3	FA3CC5B2_009884-T1	5388
+Mucoromycotina	Helicostylum	Helicostylum pulchrum	KT1b	GCA_040366295.1_Hpulcur_1.0	FAC0D8D0	97.9	89	2	1	FAC0D8D0_009356-T1	6067
+Mucoromycotina	Helicostylum	Helicostylum pulchrum	KT1b	GCA_040366295.1_Hpulcur_1.0	FAC0D8D0	97.9	89	2	2	FAC0D8D0_013344-T1	5448
+Mucoromycotina	Helicostylum	Helicostylum pulchrum	KT1b	GCA_040366295.1_Hpulcur_1.0	FAC0D8D0	97.9	89	2	3	FAC0D8D0_010002-T1	5340
+Mucoromycotina	Hesseltinella	Hesseltinella vesiculosa	NRRL 3301	GCA_002104935.1_Hesve2	F6FD6BCA	96.9	112	1	1	F6FD6BCA_003500-T1	6111
+Mucoromycotina	Hesseltinella	Hesseltinella vesiculosa	NRRL 3301	GCA_002104935.1_Hesve2	F6FD6BCA	96.9	112	1	2	F6FD6BCA_000006-T1	5354
+Mucoromycotina	Hesseltinella	Hesseltinella vesiculosa	NRRL 3301	GCA_002104935.1_Hesve2	F6FD6BCA	96.9	112	1	3	F6FD6BCA_000770-T1	4709
+Mucoromycotina	Jimgerdemannia	Jimgerdemannia flammicorona	AD002	GCA_003990765.1_Jimfl_AD_1	F268574B	74.1	26180	3	1	F268574B_001394-T1	5139
+Mucoromycotina	Jimgerdemannia	Jimgerdemannia flammicorona	AD002	GCA_003990765.1_Jimfl_AD_1	F268574B	74.1	26180	3	2	F268574B_004183-T1	4587
+Mucoromycotina	Jimgerdemannia	Jimgerdemannia flammicorona	AD002	GCA_003990765.1_Jimfl_AD_1	F268574B	74.1	26180	3	3	F268574B_001521-T1	4213
+Mucoromycotina	Lichtheimia	Lichtheimia ramosa	JMRC FSU 6197	GCA_000945115.1_Lramosa_hybrid_454_Illumina	F9CB1E4C	98.5	74	19	1	F9CB1E4C_005036-T1	6702
+Mucoromycotina	Lichtheimia	Lichtheimia ramosa	JMRC FSU 6197	GCA_000945115.1_Lramosa_hybrid_454_Illumina	F9CB1E4C	98.5	74	19	2	F9CB1E4C_010629-T1	5245
+Mucoromycotina	Lichtheimia	Lichtheimia ramosa	JMRC FSU 6197	GCA_000945115.1_Lramosa_hybrid_454_Illumina	F9CB1E4C	98.5	74	19	3	F9CB1E4C_008868-T1	4861
+Mucoromycotina	Mucor	Mucor ardhlaengiktus	CBS 210.80	GCA_060309335.1_CBS210.80v1	FE45FA48	98.5	34	52	1	FE45FA48_017703-T1	6075
+Mucoromycotina	Mucor	Mucor ardhlaengiktus	CBS 210.80	GCA_060309335.1_CBS210.80v1	FE45FA48	98.5	34	52	2	FE45FA48_003762-T1	5790
+Mucoromycotina	Mucor	Mucor ardhlaengiktus	CBS 210.80	GCA_060309335.1_CBS210.80v1	FE45FA48	98.5	34	52	3	FE45FA48_013757-T1	5320
+Mucoromycotina	Mycotypha	Mycotypha africana	NRRL 2978	GCF_025528875.1_Mycafr1	F5387F0C	97.4	40	1	1	F5387F0C_006972-T1	5316
+Mucoromycotina	Mycotypha	Mycotypha africana	NRRL 2978	GCF_025528875.1_Mycafr1	F5387F0C	97.4	40	1	2	F5387F0C_009201-T1	4734
+Mucoromycotina	Mycotypha	Mycotypha africana	NRRL 2978	GCF_025528875.1_Mycafr1	F5387F0C	97.4	40	1	3	F5387F0C_001820-T1	4116
+Mucoromycotina	Parasitella	Parasitella parasitica	NRRL 2501	GCA_025201805.1_Parpar1	F19A1D49	97.8	348	2	1	F19A1D49_003160-T1	6134
+Mucoromycotina	Parasitella	Parasitella parasitica	NRRL 2501	GCA_025201805.1_Parpar1	F19A1D49	97.8	348	2	2	F19A1D49_005210-T1	5334
+Mucoromycotina	Parasitella	Parasitella parasitica	NRRL 2501	GCA_025201805.1_Parpar1	F19A1D49	97.8	348	2	3	F19A1D49_008903-T1	4705
+Mucoromycotina	Phascolomyces	Phascolomyces articulosus	RSA 2281	GCA_025677815.1_Phaart1	FA4E09D3	97.3	144	1	1	FA4E09D3_006843-T1	7724
+Mucoromycotina	Phascolomyces	Phascolomyces articulosus	RSA 2281	GCA_025677815.1_Phaart1	FA4E09D3	97.3	144	1	2	FA4E09D3_006574-T1	5225
+Mucoromycotina	Phascolomyces	Phascolomyces articulosus	RSA 2281	GCA_025677815.1_Phaart1	FA4E09D3	97.3	144	1	3	FA4E09D3_012126-T1	4689
+Mucoromycotina	Phycomyces	Phycomyces blakesleeanus	NRRL 1555	GCF_001638985.1_Phybl2	F4690449	98.3	80	5	1	F4690449_007187-T1	9350
+Mucoromycotina	Phycomyces	Phycomyces blakesleeanus	NRRL 1555	GCF_001638985.1_Phybl2	F4690449	98.3	80	5	2	F4690449_003721-T1	5318
+Mucoromycotina	Phycomyces	Phycomyces blakesleeanus	NRRL 1555	GCF_001638985.1_Phybl2	F4690449	98.3	80	5	3	F4690449_013961-T1	4694
+Mucoromycotina	Pilaira	Pilaira anomala	RSA1997	GCA_025716855.1_Pilano1	F3FD1A97	97.2	343	1	1	F3FD1A97_000980-T1	9175
+Mucoromycotina	Pilaira	Pilaira anomala	RSA1997	GCA_025716855.1_Pilano1	F3FD1A97	97.2	343	1	2	F3FD1A97_007012-T1	6205
+Mucoromycotina	Pilaira	Pilaira anomala	RSA1997	GCA_025716855.1_Pilano1	F3FD1A97	97.2	343	1	3	F3FD1A97_002993-T1	6151
+Mucoromycotina	Pilobolus	Pilobolus umbonatus	NRRL 6349	GCA_025528865.1_Pilumb1	F068107F	97.5	492	1	1	F068107F_000695-T1	6125
+Mucoromycotina	Pilobolus	Pilobolus umbonatus	NRRL 6349	GCA_025528865.1_Pilumb1	F068107F	97.5	492	1	2	F068107F_009475-T1	5269
+Mucoromycotina	Pilobolus	Pilobolus umbonatus	NRRL 6349	GCA_025528865.1_Pilumb1	F068107F	97.5	492	1	3	F068107F_002736-T1	5251
+Mucoromycotina	Radiomyces	Radiomyces spectabilis	NRRL 2753	GCF_025331425.1_Radspe1	FA45611F	98.3	36	1	1	FA45611F_000235-T1	6419
+Mucoromycotina	Radiomyces	Radiomyces spectabilis	NRRL 2753	GCF_025331425.1_Radspe1	FA45611F	98.3	36	1	2	FA45611F_007482-T1	5319
+Mucoromycotina	Radiomyces	Radiomyces spectabilis	NRRL 2753	GCF_025331425.1_Radspe1	FA45611F	98.3	36	1	3	FA45611F_005740-T1	4681
+Mucoromycotina	Rhizomucor	Rhizomucor miehei	CAU432	GCA_000611695.1_RhzM_1.0	FD50F00E	98.1	277	5	1	FD50F00E_004505-T1	6432
+Mucoromycotina	Rhizomucor	Rhizomucor miehei	CAU432	GCA_000611695.1_RhzM_1.0	FD50F00E	98.1	277	5	2	FD50F00E_007326-T1	5284
+Mucoromycotina	Rhizomucor	Rhizomucor miehei	CAU432	GCA_000611695.1_RhzM_1.0	FD50F00E	98.1	277	5	3	FD50F00E_003738-T1	4675
+Mucoromycotina	Rhizopus	Rhizopus microsporus	B9738	GCA_000697275.1_RhiMicB9738-1.0	F19C9321	98.7	3224	112	1	F19C9321_017242-T1	6144
+Mucoromycotina	Rhizopus	Rhizopus microsporus	B9738	GCA_000697275.1_RhiMicB9738-1.0	F19C9321	98.7	3224	112	2	F19C9321_005442-T1	5885
+Mucoromycotina	Rhizopus	Rhizopus microsporus	B9738	GCA_000697275.1_RhiMicB9738-1.0	F19C9321	98.7	3224	112	3	F19C9321_013684-T1	5332
+Mucoromycotina	Saksenaea	Saksenaea oblongispora	B3353	GCA_000697495.1_SakOblB3353-1.0	F4CCC899	98.0	910	2	1	F4CCC899_007266-T1	5884
+Mucoromycotina	Saksenaea	Saksenaea oblongispora	B3353	GCA_000697495.1_SakOblB3353-1.0	F4CCC899	98.0	910	2	2	F4CCC899_005012-T1	5292
+Mucoromycotina	Saksenaea	Saksenaea oblongispora	B3353	GCA_000697495.1_SakOblB3353-1.0	F4CCC899	98.0	910	2	3	F4CCC899_006264-T1	4674
+Mucoromycotina	Spinellus	Spinellus fusiger	NRRL 22323	GCA_025094145.1_Spifus1	FA0FA9DE	94.3	215	1	1	FA0FA9DE_002232-T1	5496
+Mucoromycotina	Spinellus	Spinellus fusiger	NRRL 22323	GCA_025094145.1_Spifus1	FA0FA9DE	94.3	215	1	2	FA0FA9DE_004939-T1	5284
+Mucoromycotina	Spinellus	Spinellus fusiger	NRRL 22323	GCA_025094145.1_Spifus1	FA0FA9DE	94.3	215	1	3	FA0FA9DE_003190-T1	4677
+Mucoromycotina	Sporodiniella	Sporodiniella umbellata	MES 1446	GCA_025677835.1_Spoumb1	F315D669	95.2	245	1	1	F315D669_002393-T1	5803
+Mucoromycotina	Sporodiniella	Sporodiniella umbellata	MES 1446	GCA_025677835.1_Spoumb1	F315D669	95.2	245	1	2	F315D669_008636-T1	4727
+Mucoromycotina	Sporodiniella	Sporodiniella umbellata	MES 1446	GCA_025677835.1_Spoumb1	F315D669	95.2	245	1	3	F315D669_005864-T1	4713
+Mucoromycotina	Syncephalastrum	Syncephalastrum contaminatum	UoMD18-1	GCA_013461545.1_ASM1346154v1	FAC8BA67	97.8	170	9	1	FAC8BA67_007700-T1	5150
+Mucoromycotina	Syncephalastrum	Syncephalastrum contaminatum	UoMD18-1	GCA_013461545.1_ASM1346154v1	FAC8BA67	97.8	170	9	2	FAC8BA67_004955-T1	4688
+Mucoromycotina	Syncephalastrum	Syncephalastrum contaminatum	UoMD18-1	GCA_013461545.1_ASM1346154v1	FAC8BA67	97.8	170	9	3	FAC8BA67_009251-T1	4484
+Mucoromycotina	Thamnidium	Thamnidium elegans	KKP 4289	GCA_056882155.1_ASM5688215v1	FD954DD4	97.9	24	3	1	FD954DD4_000536-T1	7339
+Mucoromycotina	Thamnidium	Thamnidium elegans	KKP 4289	GCA_056882155.1_ASM5688215v1	FD954DD4	97.9	24	3	2	FD954DD4_004472-T1	6663
+Mucoromycotina	Thamnidium	Thamnidium elegans	KKP 4289	GCA_056882155.1_ASM5688215v1	FD954DD4	97.9	24	3	3	FD954DD4_002357-T1	6075
+Mucoromycotina	Thermomucor	Thermomucor indicae-seudaticae	HACC 243	GCA_000787465.1_ASM78746v1	FBAB06C3	97.3	1712	1	1	FBAB06C3_001432-T1	5299
+Mucoromycotina	Thermomucor	Thermomucor indicae-seudaticae	HACC 243	GCA_000787465.1_ASM78746v1	FBAB06C3	97.3	1712	1	2	FBAB06C3_007327-T1	5009
+Mucoromycotina	Thermomucor	Thermomucor indicae-seudaticae	HACC 243	GCA_000787465.1_ASM78746v1	FBAB06C3	97.3	1712	1	3	FBAB06C3_000588-T1	4679
+Mucoromycotina	Umbelopsis	Umbelopsis vinacea		GCA_977110975.1_gzUmbVina2	FB7A610E	99.2	22	15	1	FB7A610E_009182-T1	5411
+Mucoromycotina	Umbelopsis	Umbelopsis vinacea		GCA_977110975.1_gzUmbVina2	FB7A610E	99.2	22	15	2	FB7A610E_007571-T1	4368
+Mucoromycotina	Umbelopsis	Umbelopsis vinacea		GCA_977110975.1_gzUmbVina2	FB7A610E	99.2	22	15	3	FB7A610E_001718-T1	4016
+Mucoromycotina	Zychaea	Zychaea mexicana		GCA_982397305.1_T17-F	FD0C72C1	98.2	462	2	1	FD0C72C1_006861-T1	5255
+Mucoromycotina	Zychaea	Zychaea mexicana		GCA_982397305.1_T17-F	FD0C72C1	98.2	462	2	2	FD0C72C1_011198-T1	4682
+Mucoromycotina	Zychaea	Zychaea mexicana		GCA_982397305.1_T17-F	FD0C72C1	98.2	462	2	3	FD0C72C1_001845-T1	4122

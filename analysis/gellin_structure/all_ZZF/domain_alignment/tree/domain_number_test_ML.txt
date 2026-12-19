@@ -1,0 +1,5 @@
+tips absent from tree (identical sequence removed by IQ-TREE): []
+[any other protein] tips 678; nearest neighbour has the same N-terminal domain number: 599 (0.883); null median 77 (0.114), 95th pct 94; permutations >= observed 0/1000; same number from the C-terminal end: 584 (0.861)
+   same-number neighbours / tips, by domain number: {1: '82/86', 2: '78/86', 3: '78/86', 4: '75/84', 5: '74/84', 6: '67/79', 7: '54/63', 8: '53/61', 9: '30/39', 10: '8/10'}
+[other genera only] tips 678; nearest neighbour has the same N-terminal domain number: 566 (0.835); null median 75 (0.111), 95th pct 92; permutations >= observed 0/1000; same number from the C-terminal end: 455 (0.671)
+   same-number neighbours / tips, by domain number: {1: '84/86', 2: '76/86', 3: '79/86', 4: '78/84', 5: '72/84', 6: '61/79', 7: '45/63', 8: '46/61', 9: '25/39', 10: '0/10'}

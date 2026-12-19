@@ -1,0 +1,627 @@
+IQ-TREE 3.0.1 built May 14 2025
+
+Input file name: gappy02.phy_names.faa
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 12345
+
+REFERENCES
+----------
+
+To cite IQ-TREE 3 please use:
+
+Thomas K.F. Wong, Nhan Ly-Trong, Huaiyan Ren, Hector Banos, Andrew J. Roger,
+Edward Susko, Chris Bielow, Nicola De Maio, Nick Goldman, Matthew W. Hahn,
+Gavin Huttley, Robert Lanfear, Bui Quang Minh (2025)
+IQ-TREE 3: Phylogenomic Inference Software using Complex Evolutionary Models.
+Submitted.
+
+Please also cite the following paper(s) for the feature(s) that you used:
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 87 sequences with 1676 amino-acid sites
+Number of constant sites: 17 (= 1.01432% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 17 (= 1.01432% of all sites)
+Number of parsimony informative sites: 1620
+Number of distinct site patterns: 1675
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: Q.YEAST+F+R5
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+Q.YEAST+F+R5    -130403.492  261202.984 +    0.142  261256.338 +    0.181  262276.969 +    0.714
+Q.YEAST+F+I+R5  -130400.694  261199.389 +    0.858  261253.319 +    0.819  262278.798 +    0.286
+Q.INSECT+F+R5   -130557.065  261510.130 - 2.86e-68  261563.484 - 3.65e-68  262584.114 - 1.44e-67
+Q.INSECT+F+I+R5 -130554.387  261506.774 - 1.53e-67  261560.703 - 1.46e-67  262586.182 - 5.11e-68
+Q.PFAM+F+R5     -130609.823  261615.646 -  3.5e-91  261669.000 - 4.46e-91  262689.631 - 1.76e-90
+Q.PFAM+F+I+R5   -130606.897  261611.794 -  2.4e-90  261665.724 - 2.29e-90  262691.203 - 8.01e-91
+LG+F+R5         -130636.651  261669.301 - 7.82e-103  261722.655 - 9.96e-103  262743.286 - 3.93e-102
+LG+F+I+R5       -130632.984  261663.969 - 1.13e-101  261717.898 - 1.07e-101  262743.377 - 3.75e-102
+Q.YEAST+R5      -131092.005  262542.011 - 2.44e-292  262585.086 - 5.29e-290  263512.937 - 2.93e-269
+Q.YEAST+I+R5    -131089.884  262539.769 - 7.48e-292  262583.354 - 1.26e-289  263516.119 - 5.97e-270
+Q.PLANT+F+I+R5  -131060.235  262518.470 - 3.15e-287  262572.400 - 3.01e-287  263597.879 - 1.05e-287
+Q.PLANT+F+R5    -131064.697  262525.394 - 9.89e-289  262578.748 - 1.26e-288  263599.379 - 4.97e-288
+JTTDCMUT+F+I+R5 -131101.910  262601.821 - 2.51e-305  262655.751 - 2.39e-305  263681.230 - 8.36e-306
+JTTDCMUT+F+R5   -131106.250  262608.500 - 8.89e-307  262661.854 - 1.13e-306  263682.484 - 4.47e-306
+JTT+F+I+R5      -131136.054  262670.108 - 3.72e-320  262724.038 - 3.55e-320  263749.517 - 1.24e-320
+JTT+F+R5        -131141.189  262678.379 - 5.98e-322  262731.733 - 7.56e-322  263752.363 - 2.99e-321
+Q.INSECT+R5     -131328.242  263014.485 -        0  263057.559 -        0  263985.410 -        0
+Q.INSECT+I+R5   -131326.264  263012.527 -        0  263056.112 -        0  263988.877 -        0
+RTREV+F+I+R5    -131291.335  262980.670 -        0  263034.600 -        0  264060.079 -        0
+RTREV+F+R5      -131295.319  262986.638 -        0  263039.992 -        0  264060.623 -        0
+WAG+F+I+R5      -131368.982  263135.964 -        0  263189.893 -        0  264215.372 -        0
+WAG+F+R5        -131374.664  263145.329 -        0  263198.683 -        0  264219.314 -        0
+LG+R5           -131515.119  263388.238 -        0  263431.313 -        0  264359.163 -        0
+LG+I+R5         -131512.173  263384.346 -        0  263427.931 -        0  264360.696 -        0
+Q.PFAM+R5       -131516.692  263391.385 -        0  263434.459 -        0  264362.310 -        0
+Q.PFAM+I+R5     -131514.161  263388.322 -        0  263431.908 -        0  264364.672 -        0
+LG+I+R4         -131524.911  263405.822 -        0  263448.390 -        0  264371.324 -        0
+LG+R4           -131529.375  263412.750 -        0  263454.814 -        0  264372.828 -        0
+LG+R6           -131514.622  263391.245 -        0  263435.344 -        0  264373.019 -        0
+LG+I+R6         -131511.723  263387.445 -        0  263432.061 -        0  264374.643 -        0
+LG+I+G4         -131623.486  263592.972 -        0  263633.055 -        0  264531.353 -        0
+LG+I+R3         -131612.791  263577.581 -        0  263619.145 -        0  264532.234 -        0
+LG+R3           -131630.128  263610.257 -        0  263651.323 -        0  264559.486 -        0
+LG+G4           -131644.877  263633.755 -        0  263673.350 -        0  264566.711 -        0
+DAYHOFF+F+I+R5  -131643.178  263684.356 -        0  263738.286 -        0  264763.765 -        0
+DAYHOFF+F+R5    -131649.089  263694.177 -        0  263747.531 -        0  264768.162 -        0
+DCMUT+F+I+R5    -131647.834  263693.668 -        0  263747.597 -        0  264773.076 -        0
+DCMUT+F+R5      -131654.001  263704.003 -        0  263757.357 -        0  264777.988 -        0
+VT+F+R5         -131677.591  263751.182 -        0  263804.536 -        0  264825.166 -        0
+VT+F+I+R5       -131674.567  263747.135 -        0  263801.064 -        0  264826.543 -        0
+MTINV+F+R5      -131694.427  263784.855 -        0  263838.209 -        0  264858.839 -        0
+MTINV+F+I+R5    -131691.800  263781.599 -        0  263835.529 -        0  264861.008 -        0
+WAG+I+R5        -131957.599  264275.197 -        0  264318.783 -        0  265251.547 -        0
+WAG+R5          -131963.441  264284.882 -        0  264327.956 -        0  265255.807 -        0
+LG+I+R2         -132024.914  264397.828 -        0  264438.401 -        0  265341.633 -        0
+LG+R2           -132073.958  264493.915 -        0  264533.998 -        0  265432.296 -        0
+Q.PLANT+I+R5    -132182.252  264724.503 -        0  264768.089 -        0  265700.853 -        0
+Q.PLANT+R5      -132186.305  264730.611 -        0  264773.685 -        0  265701.536 -        0
+CPREV+F+I+R5    -132187.547  264773.095 -        0  264827.024 -        0  265852.504 -        0
+CPREV+F+R5      -132193.835  264783.670 -        0  264837.024 -        0  265857.655 -        0
+MTZOA+F+R5      -132281.132  264958.263 -        0  265011.617 -        0  266032.248 -        0
+MTZOA+F+I+R5    -132277.841  264953.682 -        0  265007.612 -        0  266033.091 -        0
+MTMET+F+R5      -132331.098  265058.196 -        0  265111.550 -        0  266132.180 -        0
+MTMET+F+I+R5    -132328.149  265054.299 -        0  265108.228 -        0  266133.707 -        0
+JTTDCMUT+R5     -132433.082  265224.163 -        0  265267.238 -        0  266195.089 -        0
+JTTDCMUT+I+R5   -132429.721  265219.442 -        0  265263.027 -        0  266195.792 -        0
+MTREV+F+I+R5    -132412.892  265223.785 -        0  265277.715 -        0  266303.194 -        0
+MTREV+F+R5      -132418.352  265232.704 -        0  265286.058 -        0  266306.689 -        0
+JTT+I+R5        -132506.397  265372.793 -        0  265416.379 -        0  266349.143 -        0
+JTT+R5          -132510.785  265379.569 -        0  265422.644 -        0  266350.495 -        0
+VT+R5           -132524.416  265406.831 -        0  265449.906 -        0  266377.757 -        0
+VT+I+R5         -132522.012  265404.023 -        0  265447.608 -        0  266380.373 -        0
+Q.MAMMAL+F+R5   -132552.334  265500.667 -        0  265554.021 -        0  266574.652 -        0
+Q.MAMMAL+F+I+R5 -132549.221  265496.441 -        0  265550.371 -        0  266575.850 -        0
+RTREV+R5        -132636.300  265630.600 -        0  265673.674 -        0  266601.525 -        0
+RTREV+I+R5      -132632.864  265625.728 -        0  265669.313 -        0  266602.078 -        0
+DAYHOFF+I+R5    -132926.370  266212.740 -        0  266256.326 -        0  267189.090 -        0
+DAYHOFF+R5      -132931.819  266221.639 -        0  266264.714 -        0  267192.564 -        0
+DCMUT+I+R5      -132934.723  266229.446 -        0  266273.032 -        0  267205.796 -        0
+DCMUT+R5        -132940.938  266239.877 -        0  266282.952 -        0  267210.802 -        0
+CPREV+I+R5      -133097.024  266554.047 -        0  266597.632 -        0  267530.397 -        0
+CPREV+R5        -133101.629  266561.258 -        0  266604.332 -        0  267532.183 -        0
+BLOSUM62+F+R5   -133078.954  266553.907 -        0  266607.261 -        0  267627.892 -        0
+BLOSUM62+F+I+R5 -133075.959  266549.918 -        0  266603.848 -        0  267629.327 -        0
+PMB+F+R5        -133114.250  266624.499 -        0  266677.853 -        0  267698.484 -        0
+PMB+F+I+R5      -133111.293  266620.587 -        0  266674.517 -        0  267699.996 -        0
+Q.BIRD+F+R5     -133469.784  267335.568 -        0  267388.922 -        0  268409.553 -        0
+Q.BIRD+F+I+R5   -133467.009  267332.018 -        0  267385.948 -        0  268411.427 -        0
+FLU+F+R5        -133504.511  267405.023 -        0  267458.377 -        0  268479.008 -        0
+FLU+F+I+R5      -133502.649  267403.298 -        0  267457.228 -        0  268482.707 -        0
+HIVB+F+I+R5     -133582.498  267562.996 -        0  267616.926 -        0  268642.405 -        0
+HIVB+F+R5       -133589.285  267574.571 -        0  267627.925 -        0  268648.556 -        0
+MTVER+F+I+R5    -133656.727  267711.454 -        0  267765.383 -        0  268790.862 -        0
+MTVER+F+R5      -133661.205  267718.411 -        0  267771.765 -        0  268792.396 -        0
+MTART+F+I+R5    -133774.368  267946.736 -        0  268000.666 -        0  269026.145 -        0
+MTART+F+R5      -133779.363  267954.726 -        0  268008.080 -        0  269028.711 -        0
+Q.MAMMAL+I+R5   -133928.165  268216.329 -        0  268259.915 -        0  269192.679 -        0
+Q.MAMMAL+R5     -133933.085  268224.170 -        0  268267.245 -        0  269195.096 -        0
+PMB+R5          -133978.514  268315.028 -        0  268358.103 -        0  269285.954 -        0
+PMB+I+R5        -133976.113  268312.226 -        0  268355.811 -        0  269288.576 -        0
+BLOSUM62+R5     -134056.363  268470.726 -        0  268513.801 -        0  269441.652 -        0
+BLOSUM62+I+R5   -134053.912  268467.824 -        0  268511.409 -        0  269444.173 -        0
+LG+I            -134228.915  268801.830 -        0  268841.425 -        0  269734.786 -        0
+LG              -134396.896  269135.793 -        0  269174.904 -        0  270063.325 -        0
+FLU+R5          -134635.903  269629.806 -        0  269672.881 -        0  270600.732 -        0
+FLU+I+R5        -134634.202  269628.405 -        0  269671.990 -        0  270604.754 -        0
+MTMAM+F+I+R5    -134632.321  269662.643 -        0  269716.572 -        0  270742.052 -        0
+MTMAM+F+R5      -134636.391  269668.781 -        0  269722.135 -        0  270742.766 -        0
+Q.BIRD+I+R5     -134997.069  270354.137 -        0  270397.723 -        0  271330.487 -        0
+Q.BIRD+R5       -135001.303  270360.606 -        0  270403.681 -        0  271331.531 -        0
+HIVB+I+R5       -135817.914  271995.829 -        0  272039.414 -        0  272972.178 -        0
+HIVB+R5         -135822.042  272002.084 -        0  272045.159 -        0  272973.010 -        0
+FLAVI+F+I+R5    -136331.718  273061.436 -        0  273115.365 -        0  274140.845 -        0
+FLAVI+F+R5      -136337.425  273070.851 -        0  273124.205 -        0  274144.836 -        0
+MTZOA+R5        -137241.195  274840.389 -        0  274883.464 -        0  275811.315 -        0
+MTZOA+I+R5      -137241.442  274842.885 -        0  274886.470 -        0  275819.235 -        0
+HIVW+F+I+R5     -137800.401  275998.802 -        0  276052.731 -        0  277078.211 -        0
+HIVW+F+R5       -137806.952  276009.903 -        0  276063.257 -        0  277083.888 -        0
+FLAVI+R5        -138618.155  277594.310 -        0  277637.385 -        0  278565.236 -        0
+FLAVI+I+R5      -138615.335  277590.670 -        0  277634.255 -        0  278567.020 -        0
+MTMET+R5        -138741.498  277840.997 -        0  277884.072 -        0  278811.922 -        0
+MTMET+I+R5      -138741.541  277843.082 -        0  277886.667 -        0  278819.432 -        0
+MTREV+R5        -138758.090  277874.179 -        0  277917.254 -        0  278845.105 -        0
+MTREV+I+R5      -138757.442  277874.883 -        0  277918.468 -        0  278851.233 -        0
+MTINV+R5        -139506.924  279371.849 -        0  279414.924 -        0  280342.775 -        0
+MTINV+I+R5      -139506.880  279373.760 -        0  279417.345 -        0  280350.110 -        0
+MTVER+R5        -139538.001  279434.002 -        0  279477.076 -        0  280404.927 -        0
+MTVER+I+R5      -139538.530  279437.061 -        0  279480.646 -        0  280413.411 -        0
+MTART+R5        -140408.371  281174.741 -        0  281217.816 -        0  282145.667 -        0
+MTART+I+R5      -140409.511  281179.021 -        0  281222.606 -        0  282155.371 -        0
+HIVW+R5         -141167.955  282693.909 -        0  282736.984 -        0  283664.835 -        0
+HIVW+I+R5       -141166.273  282692.546 -        0  282736.131 -        0  283668.895 -        0
+MTMAM+R5        -141751.201  283860.402 -        0  283903.477 -        0  284831.328 -        0
+MTMAM+I+R5      -141751.404  283862.808 -        0  283906.393 -        0  284839.158 -        0
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.YEAST+F+R5
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0619
+  pi(R) = 0.0466
+  pi(N) = 0.0373
+  pi(D) = 0.0483
+  pi(C) = 0.0060
+  pi(Q) = 0.0502
+  pi(E) = 0.0772
+  pi(G) = 0.0578
+  pi(H) = 0.0254
+  pi(I) = 0.0611
+  pi(L) = 0.0836
+  pi(K) = 0.0739
+  pi(M) = 0.0070
+  pi(F) = 0.0374
+  pi(P) = 0.0197
+  pi(S) = 0.0859
+  pi(T) = 0.0765
+  pi(W) = 0.0246
+  pi(Y) = 0.0341
+  pi(V) = 0.0857
+
+Model of rate heterogeneity: FreeRate with 5 categories
+Site proportion and rates:  (0.0804,0.1271) (0.1763,0.3919) (0.3261,0.7953) (0.3254,1.3743) (0.0917,2.3349)
+
+ Category  Relative_rate  Proportion
+  1         0.1271         0.0804
+  2         0.3919         0.1763
+  3         0.7953         0.3261
+  4         1.3743         0.3254
+  5         2.3349         0.0917
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -130398.3074 (s.e. 1324.0103)
+Unconstrained log-likelihood (without tree): -12441.5147
+Number of free parameters (#branches + #model parameters): 198
+Akaike information criterion (AIC) score: 261192.6147
+Corrected Akaike information criterion (AICc) score: 261245.9688
+Bayesian information criterion (BIC) score: 262266.5995
+
+Total tree length (sum of branch lengths): 31.0838
+Sum of internal branch lengths: 13.8316 (44.4978% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'F3B19FD7_013580_Cladochytrium_replicatum' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++--F3B19FD7_013580_Cladochytrium_replicatum
+|
++---F3B19FD7_002675_Cladochytrium_replicatum
+|
+|       +---------------F3B19FD7_011026_Cladochytrium_replicatum
++-------| (100/100)
+        |                 +---F8CE6C00_006403_Nowakowskiella_sp_JEL0078
+        |  +--------------| (100/100)
+        |  |              +--F58B3FB2_008053_Nowakowskiella_sp_JEL0407
+        +--| (96.9/100)
+           |                              +--FEBF3DD9_013965_Absidia_repens
+           |                           +--| (100/100)
+           |                           |  +--FE9C2CC8_008874_Absidia_cylindrospora
+           |                        +--| (99.6/100)
+           |                        |  +--FD9BC2BF_009885_Chlamydoabsidia_padenii
+           |                     +--| (100/100)
+           |                     |  +--FA3CC5B2_000742_Halteromyces_radiatus
+           |                  +--| (99.4/100)
+           |                  |  |     +**FEACB2E7_010859_Cunninghamella_blakesleeana
+           |                  |  +-----| (100/100)
+           |                  |        +**F5FA80F9_009236_Cunninghamella_blakesleeana
+           |              +---| (100/100)
+           |              |   |     +--FA81F55E_003912_Gongronella_butleri
+           |              |   |  +--| (100/100)
+           |              |   |  |  +--F7F7C035_004778_Gongronella_sp_w5
+           |              |   +--| (100/100)
+           |              |      +--F6FD6BCA_003500_Hesseltinella_vesiculosa
+           |         +----| (100/100)
+           |         |    |                          +**FD969266_008455_Actinomucor_elegans
+           |         |    |                       +--| (100/100)
+           |         |    |                       |  +--F7B78768_009921_Actinomucor_elegans
+           |         |    |                    +--| (97.4/82)
+           |         |    |                    |  |  +--F3B4DB5C_004621_Blakeslea_trispora
+           |         |    |                    |  +--| (100/100)
+           |         |    |                    |     +--FA853BAA_009578_Gilbertella_persicaria
+           |         |    |                 +--| (85.8/80)
+           |         |    |                 |  |     +--F19A1D49_006142_Parasitella_parasitica
+           |         |    |                 |  |  +--| (100/100)
+           |         |    |                 |  |  |  +--F46179D1_011781_Parasitella_parasitica
+           |         |    |                 |  +--| (62.9/72)
+           |         |    |                 |     |  +--F1E30E74_004200_Benjaminiella_poitrasii
+           |         |    |                 |     +--| (100/100)
+           |         |    |                 |        |   +**F492C8F5_004223_Cokeromyces_recurvatus
+           |         |    |                 |        +---| (100/100)
+           |         |    |                 |            +**FE0889C4_004784_Cokeromyces_recurvatus
+           |         |    |              +--| (99.2/99)
+           |         |    |              |  |        +--FB7A4188_012253_Helicostylum_pulchrum
+           |         |    |              |  |     +--| (100/100)
+           |         |    |              |  |     |  |  +**FD954DD4_000536_Thamnidium_elegans
+           |         |    |              |  |     |  +--| (99.9/100)
+           |         |    |              |  |     |     +--FF68AEF2_001941_Thamnidium_elegans
+           |         |    |              |  |  +--| (100/100)
+           |         |    |              |  |  |  +--F3FD1A97_000980_Pilaira_anomala
+           |         |    |              |  +--| (100/100)
+           |         |    |              |     |  +--FC18B5E3_009364_Mucor_saturninus
+           |         |    |              |     +--| (100/100)
+           |         |    |              |        +--F87CA122_011990_Mucor_piriformis
+           |         |    |           +--| (42.9/93)
+           |         |    |           |  +-----F315D669_005074_Sporodiniella_umbellata
+           |         |    |        +--| (27.9/71)
+           |         |    |        |  +----F068107F_009540_Pilobolus_umbonatus
+           |         |    |     +--| (92.5/97)
+           |         |    |     |  |  +--F77E1DD6_007363_Backusella_psychrophila
+           |         |    |     |  +--| (100/100)
+           |         |    |     |     +--F99DBA88_003788_Backusella_australiensis
+           |         |    |  +--| (100/100)
+           |         |    |  |  +---------F5387F0C_002740_Mycotypha_africana
+           |         |    +--| (23.7/29)
+           |         |       |        +**F326D04B_009154_Apophysomyces_sp_BC1034
+           |         |       |     +--| (100/100)
+           |         |       |     |  +**F7A4DD7C_010363_Apophysomyces_sp_BC1015
+           |         |       |  +--| (95.9/96)
+           |         |       |  |  |  +----FA45611F_000235_Radiomyces_spectabilis
+           |         |       |  |  +--| (100/100)
+           |         |       |  |     |        +--F5914C48_000343_Saksenaea_vasiformis
+           |         |       |  |     |     +--| (100/100)
+           |         |       |  |     |     |  +--F4CCC899_007266_Saksenaea_oblongispora
+           |         |       |  |     |  +--| (78.3/98)
+           |         |       |  |     |  |  |      +--FF239598_004189_Phycomyces_nitens
+           |         |       |  |     |  |  |   +--| (100/100)
+           |         |       |  |     |  |  |   |  +--F888095F_003152_Phycomyces_blakesleeanus
+           |         |       |  |     |  |  +---| (100/100)
+           |         |       |  |     |  |      +---FA0FA9DE_002232_Spinellus_fusiger
+           |         |       |  |     +--| (86.5/98)
+           |         |       |  |        |              +--F3B4DB5C_003201_Blakeslea_trispora
+           |         |       |  |        |           +--| (100/100)
+           |         |       |  |        |           |  |  +--F813C207_008860_Choanephora_infundibulifera
+           |         |       |  |        |           |  +--| (100/100)
+           |         |       |  |        |           |     +**F280C406_007329_Choanephora_cucurbitarum
+           |         |       |  |        |        +--| (100/100)
+           |         |       |  |        |        |  +--F1BB34D6_006333_Gilbertella_persicaria
+           |         |       |  |        |     +--| (97.5/100)
+           |         |       |  |        |     |  |  +--FAC0D8D0_009356_Helicostylum_pulchrum
+           |         |       |  |        |     |  +--| (100/100)
+           |         |       |  |        |     |     +--F3FD1A97_002993_Pilaira_anomala
+           |         |       |  |        |  +--| (98.4/100)
+           |         |       |  |        |  |  |     +**F0D02DBB_003541_Rhizopus_delemar
+           |         |       |  |        |  |  |  +--| (100/100)
+           |         |       |  |        |  |  |  |  +**F0EE2082_003113_Rhizopus_delemar
+           |         |       |  |        |  |  +--| (100/100)
+           |         |       |  |        |  |     +--F315D669_002393_Sporodiniella_umbellata
+           |         |       |  |        +--| (100/100)
+           |         |       |  |           +---F068107F_000695_Pilobolus_umbonatus
+           |         |       +--| (84.9/69)
+           |         |          |                    +--F23D806B_011867_Circinella_minor
+           |         |          |                 +--| (100/100)
+           |         |          |                 |  +--FA4E09D3_006843_Phascolomyces_articulosus
+           |         |          |              +--| (100/100)
+           |         |          |              |  +--F30D9B92_004826_Zychaea_mexicana
+           |         |          |           +--| (100/100)
+           |         |          |           |  +--FF241265_002608_Fennellomyces_sp_T-0311
+           |         |          |        +--| (98.6/83)
+           |         |          |        |  |      +--F6CA7A1E_004708_Lichtheimia_corymbifera
+           |         |          |        |  |   +--| (98.8/100)
+           |         |          |        |  |   |  +--FD0C72C1_011498_Zychaea_mexicana
+           |         |          |        |  +---| (100/100)
+           |         |          |        |      +--F03C96BA_001970_Lichtheimia_ramosa
+           |         |          |     +--| (64.5/69)
+           |         |          |     |  |      +--F821907F_009056_Rhizomucor_pusillus
+           |         |          |     |  |  +---| (100/100)
+           |         |          |     |  |  |   +--FFEE3698_000053_Rhizomucor_pusillus
+           |         |          |     |  +--| (98.7/99)
+           |         |          |     |     +---FBAB06C3_002984_Thermomucor_indicae-seudaticae
+           |         |          |  +--| (25.6/29)
+           |         |          |  |  |     +**FE4B8CC9_003360_Syncephalastrum_racemosum
+           |         |          |  |  +-----| (100/100)
+           |         |          |  |        +**F00A5B1D_008808_Syncephalastrum_racemosum
+           |         |          +--| (100/100)
+           |         |             +-------F9401A9E_000438_Dichotomocladium_elegans
+           |      +--| (93.3/96)
+           |      |  +------------FEC49E8E_007656_Endogone_sp_FLAS-F59071
+           |   +--| (27.9/88)
+           |   |  |                     +--F9D4E4C8_005863_Actinomortierella_ambigua
+           |   |  |                  +--| (100/100)
+           |   |  |                  |  +--F4317B24_009824_Actinomortierella_ambigua
+           |   |  +------------------| (100/100)
+           |   |                     |     +--F75D53DE_007308_Benniella_sp
+           |   |                     |  +--| (100/100)
+           |   |                     |  |  +--FFF712FD_006756_Mortierella_sp_GBAus27b
+           |   |                     +--| (98.5/100)
+           |   |                        |  +--F6C0647F_005905_Cryptocalciella_humilis
+           |   |                        +--| (99.9/100)
+           |   |                           |                 +--F67CED83_007075_Haplosporangium_gracile
+           |   |                           |              +--| (100/100)
+           |   |                           |              |  +--F859F2E5_006304_Linnemannia_fluviae
+           |   |                           |           +--| (60.3/46)
+           |   |                           |           |  |  +--F07749BD_003989_Lunasporangiospora_selenospora
+           |   |                           |           |  +--| (75.5/73)
+           |   |                           |           |     |  +--F648B82F_004971_Podila_humilis
+           |   |                           |           |     +--| (100/100)
+           |   |                           |           |        +--F648B82F_005158_Podila_humilis
+           |   |                           |        +--| (40.8/50)
+           |   |                           |        |  |  +--FB74883D_007867_Linnemannia_amoeboidea
+           |   |                           |        |  +--| (100/100)
+           |   |                           |        |     +--F942E519_000933_Mortierella_alpina
+           |   |                           |     +--| (95.2/92)
+           |   |                           |     |  |  +--F8E71BEC_003075_Entomortierella_parvispora
+           |   |                           |     |  +--| (100/100)
+           |   |                           |     |     +--F5C52743_010931_Gryganskiella_cystojenkinii
+           |   |                           |  +--| (91.3/46)
+           |   |                           |  |  |  +--F45BE378_003083_Dissophora_globulifera
+           |   |                           |  |  +--| (100/100)
+           |   |                           |  |     +--F878EA74_001646_Dissophora_globulifera
+           |   |                           +--| (56/51)
+           |   |                              |     +**F1D081EF_010336_Lobosporangium_transversale
+           |   |                              |  +--| (100/100)
+           |   |                              |  |  +--FB8B1FA9_006880_Lobosporangium_transversale
+           |   |                              +--| (98.5/84)
+           |   |                                 |  +--FE414613_009503_Entomortierella_lignicola
+           |   |                                 +--| (100/100)
+           |   |                                    +--FA482AEE_009503_Haplosporangium_sp_Z_27
+           +---| (85.8/99)
+               +------------------------------------------F43C8248_006593_Linderina_pennispora
+
+Tree in newick format:
+
+(F3B19FD7_013580_Cladochytrium_replicatum:0.2575432015,F3B19FD7_002675_Cladochytrium_replicatum:0.3267731534,(F3B19FD7_011026_Cladochytrium_replicatum:1.3383941345,((F8CE6C00_006403_Nowakowskiella_sp_JEL0078:0.3817993921,F58B3FB2_008053_Nowakowskiella_sp_JEL0407:0.2820709359)100/100:1.2659023090,(((((((((FEBF3DD9_013965_Absidia_repens:0.0226286093,FE9C2CC8_008874_Absidia_cylindrospora:0.0192331925)100/100:0.0889104584,FD9BC2BF_009885_Chlamydoabsidia_padenii:0.0885323186)99.6/100:0.0569333570,FA3CC5B2_000742_Halteromyces_radiatus:0.0961686685)100/100:0.1681912135,(FEACB2E7_010859_Cunninghamella_blakesleeana:0.0000021907,F5FA80F9_009236_Cunninghamella_blakesleeana:0.0000021907)100/100:0.5003400940)99.4/100:0.1096860055,((FA81F55E_003912_Gongronella_butleri:0.0059555257,F7F7C035_004778_Gongronella_sp_w5:0.0049758488)100/100:0.2277695408,F6FD6BCA_003500_Hesseltinella_vesiculosa:0.2189788121)100/100:0.3101368314)100/100:0.3748352263,(((((((((FD969266_008455_Actinomucor_elegans:0.0000019024,F7B78768_009921_Actinomucor_elegans:0.0031719095)100/100:0.1809421964,(F3B4DB5C_004621_Blakeslea_trispora:0.3149512890,FA853BAA_009578_Gilbertella_persicaria:0.0974921120)100/100:0.1279180029)97.4/82:0.0363804988,((F19A1D49_006142_Parasitella_parasitica:0.0475164395,F46179D1_011781_Parasitella_parasitica:0.0597246077)100/100:0.1187940334,(F1E30E74_004200_Benjaminiella_poitrasii:0.2312172104,(F492C8F5_004223_Cokeromyces_recurvatus:0.0000021907,FE0889C4_004784_Cokeromyces_recurvatus:0.0000021907)100/100:0.3276925600)100/100:0.1484090964)62.9/72:0.0224881827)85.8/80:0.0311360329,(((FB7A4188_012253_Helicostylum_pulchrum:0.0299607497,(FD954DD4_000536_Thamnidium_elegans:0.0005862704,FF68AEF2_001941_Thamnidium_elegans:0.0011807549)99.9/100:0.0285855011)100/100:0.0535336489,F3FD1A97_000980_Pilaira_anomala:0.0966408745)100/100:0.0691005404,(FC18B5E3_009364_Mucor_saturninus:0.0525130225,F87CA122_011990_Mucor_piriformis:0.0688384482)100/100:0.1114089141)100/100:0.0788433284)99.2/99:0.0637618689,F315D669_005074_Sporodiniella_umbellata:0.5420605169)42.9/93:0.0338597468,F068107F_009540_Pilobolus_umbonatus:0.4867801841)27.9/71:0.0581386881,(F77E1DD6_007363_Backusella_psychrophila:0.0471694812,F99DBA88_003788_Backusella_australiensis:0.0408866873)100/100:0.3158836788)92.5/97:0.0905497350,F5387F0C_002740_Mycotypha_africana:0.8657227532)100/100:0.2223965663,(((F326D04B_009154_Apophysomyces_sp_BC1034:0.0000021907,F7A4DD7C_010363_Apophysomyces_sp_BC1015:0.0000021907)100/100:0.3111467413,(FA45611F_000235_Radiomyces_spectabilis:0.4505047887,(((F5914C48_000343_Saksenaea_vasiformis:0.0630815894,F4CCC899_007266_Saksenaea_oblongispora:0.0527494167)100/100:0.3256930356,((FF239598_004189_Phycomyces_nitens:0.0389829083,F888095F_003152_Phycomyces_blakesleeanus:0.0342905776)100/100:0.1634837806,FA0FA9DE_002232_Spinellus_fusiger:0.3327590891)100/100:0.3341621310)78.3/98:0.0531986188,(((((F3B4DB5C_003201_Blakeslea_trispora:0.0820556229,(F813C207_008860_Choanephora_infundibulifera:0.0031383979,F280C406_007329_Choanephora_cucurbitarum:0.0004057147)100/100:0.0638355566)100/100:0.1157697057,F1BB34D6_006333_Gilbertella_persicaria:0.0723674518)100/100:0.1330152142,(FAC0D8D0_009356_Helicostylum_pulchrum:0.0690100400,F3FD1A97_002993_Pilaira_anomala:0.0884096682)100/100:0.1245333984)97.5/100:0.0525838190,((F0D02DBB_003541_Rhizopus_delemar:0.0000021907,F0EE2082_003113_Rhizopus_delemar:0.0000021907)100/100:0.1573416699,F315D669_002393_Sporodiniella_umbellata:0.2745795789)100/100:0.1342290329)98.4/100:0.0692996707,F068107F_000695_Pilobolus_umbonatus:0.3862348149)100/100:0.2537125075)86.5/98:0.0422327191)100/100:0.0961939842)95.9/96:0.0574526507,(((((((F23D806B_011867_Circinella_minor:0.1175566810,FA4E09D3_006843_Phascolomyces_articulosus:0.0765492791)100/100:0.0739936332,F30D9B92_004826_Zychaea_mexicana:0.1362593897)100/100:0.0868321062,FF241265_002608_Fennellomyces_sp_T-0311:0.1653398465)100/100:0.2023649304,((F6CA7A1E_004708_Lichtheimia_corymbifera:0.0139105871,FD0C72C1_011498_Zychaea_mexicana:0.0172959970)98.8/100:0.0313046705,F03C96BA_001970_Lichtheimia_ramosa:0.0387373888)100/100:0.3712853507)98.6/83:0.0707923592,((F821907F_009056_Rhizomucor_pusillus:0.0085871083,FFEE3698_000053_Rhizomucor_pusillus:0.0022922246)100/100:0.3716692465,FBAB06C3_002984_Thermomucor_indicae-seudaticae:0.3626659336)98.7/99:0.0721517937)64.5/69:0.0372097202,(FE4B8CC9_003360_Syncephalastrum_racemosum:0.0000021907,F00A5B1D_008808_Syncephalastrum_racemosum:0.0000021907)100/100:0.5356780147)25.6/29:0.0205342189,F9401A9E_000438_Dichotomocladium_elegans:0.7033114257)100/100:0.1802634322)84.9/69:0.0494497881)23.7/29:0.0811744093)100/100:0.4405231107,FEC49E8E_007656_Endogone_sp_FLAS-F59071:1.0788382814)93.3/96:0.1974421343,((F9D4E4C8_005863_Actinomortierella_ambigua:0.0053110505,F4317B24_009824_Actinomortierella_ambigua:0.0039690839)100/100:0.3113455373,((F75D53DE_007308_Benniella_sp:0.1661311971,FFF712FD_006756_Mortierella_sp_GBAus27b:0.1548206125)100/100:0.0839155098,(F6C0647F_005905_Cryptocalciella_humilis:0.1532198104,((((((F67CED83_007075_Haplosporangium_gracile:0.0443737177,F859F2E5_006304_Linnemannia_fluviae:0.0400168751)100/100:0.1245487105,(F07749BD_003989_Lunasporangiospora_selenospora:0.2450804565,(F648B82F_004971_Podila_humilis:0.0169556421,F648B82F_005158_Podila_humilis:0.0340230692)100/100:0.2138201390)75.5/73:0.0376059411)60.3/46:0.0192062330,(FB74883D_007867_Linnemannia_amoeboidea:0.0204979766,F942E519_000933_Mortierella_alpina:0.0651310588)100/100:0.1348246215)40.8/50:0.0148028268,(F8E71BEC_003075_Entomortierella_parvispora:0.0987341715,F5C52743_010931_Gryganskiella_cystojenkinii:0.0912382653)100/100:0.1405090063)95.2/92:0.0242582529,(F45BE378_003083_Dissophora_globulifera:0.0071100503,F878EA74_001646_Dissophora_globulifera:0.0100982226)100/100:0.1888025707)91.3/46:0.0180133540,((F1D081EF_010336_Lobosporangium_transversale:0.0000021907,FB8B1FA9_006880_Lobosporangium_transversale:0.0025230031)100/100:0.1932174557,(FE414613_009503_Entomortierella_lignicola:0.0102385022,FA482AEE_009503_Haplosporangium_sp_Z_27:0.0052856559)100/100:0.2870013093)98.5/84:0.0395052547)56/51:0.0198902798)99.9/100:0.0556511793)98.5/100:0.1083468834)100/100:1.6241678810)27.9/88:0.1484727650,F43C8248_006593_Linderina_pennispora:3.5458438172)85.8/99:0.3320252276)96.9/100:0.3127910710)100/100:0.6980217180);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -130398.733652
+Robinson-Foulds distance between ML tree and consensus tree: 4
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--F3B19FD7_013580_Cladochytrium_replicatum
+|
++--F3B19FD7_002675_Cladochytrium_replicatum
+|
+|       +---------------F3B19FD7_011026_Cladochytrium_replicatum
++-------| (100)
+        |                 +---F8CE6C00_006403_Nowakowskiella_sp_JEL0078
+        |  +--------------| (100)
+        |  |              +--F58B3FB2_008053_Nowakowskiella_sp_JEL0407
+        +--| (100)
+           |                                 +--FEBF3DD9_013965_Absidia_repens
+           |                              +--| (100)
+           |                              |  +--FE9C2CC8_008874_Absidia_cylindrospora
+           |                           +--| (100)
+           |                           |  +--FD9BC2BF_009885_Chlamydoabsidia_padenii
+           |                        +--| (100)
+           |                        |  +--FA3CC5B2_000742_Halteromyces_radiatus
+           |                     +--| (100)
+           |                     |  |     +--FEACB2E7_010859_Cunninghamella_blakesleeana
+           |                     |  +-----| (100)
+           |                     |        +--F5FA80F9_009236_Cunninghamella_blakesleeana
+           |                +----| (100)
+           |                |    |     +--FA81F55E_003912_Gongronella_butleri
+           |                |    |  +--| (100)
+           |                |    |  |  +--F7F7C035_004778_Gongronella_sp_w5
+           |                |    +--| (100)
+           |                |       +--F6FD6BCA_003500_Hesseltinella_vesiculosa
+           |             +--| (60)
+           |             |  |        +--F326D04B_009154_Apophysomyces_sp_BC1034
+           |             |  |     +--| (100)
+           |             |  |     |  +--F7A4DD7C_010363_Apophysomyces_sp_BC1015
+           |             |  |  +--| (96)
+           |             |  |  |  |  +----FA45611F_000235_Radiomyces_spectabilis
+           |             |  |  |  +--| (100)
+           |             |  |  |     |        +--F5914C48_000343_Saksenaea_vasiformis
+           |             |  |  |     |     +--| (100)
+           |             |  |  |     |     |  +--F4CCC899_007266_Saksenaea_oblongispora
+           |             |  |  |     |  +--| (98)
+           |             |  |  |     |  |  |      +--FF239598_004189_Phycomyces_nitens
+           |             |  |  |     |  |  |   +--| (100)
+           |             |  |  |     |  |  |   |  +--F888095F_003152_Phycomyces_blakesleeanus
+           |             |  |  |     |  |  +---| (100)
+           |             |  |  |     |  |      +---FA0FA9DE_002232_Spinellus_fusiger
+           |             |  |  |     +--| (98)
+           |             |  |  |        |              +--F3B4DB5C_003201_Blakeslea_trispora
+           |             |  |  |        |           +--| (100)
+           |             |  |  |        |           |  |  +--F813C207_008860_Choanephora_infundibulifera
+           |             |  |  |        |           |  +--| (100)
+           |             |  |  |        |           |     +--F280C406_007329_Choanephora_cucurbitarum
+           |             |  |  |        |        +--| (100)
+           |             |  |  |        |        |  +--F1BB34D6_006333_Gilbertella_persicaria
+           |             |  |  |        |     +--| (100)
+           |             |  |  |        |     |  |  +--FAC0D8D0_009356_Helicostylum_pulchrum
+           |             |  |  |        |     |  +--| (100)
+           |             |  |  |        |     |     +--F3FD1A97_002993_Pilaira_anomala
+           |             |  |  |        |  +--| (100)
+           |             |  |  |        |  |  |     +--F0D02DBB_003541_Rhizopus_delemar
+           |             |  |  |        |  |  |  +--| (100)
+           |             |  |  |        |  |  |  |  +--F0EE2082_003113_Rhizopus_delemar
+           |             |  |  |        |  |  +--| (100)
+           |             |  |  |        |  |     +--F315D669_002393_Sporodiniella_umbellata
+           |             |  |  |        +--| (100)
+           |             |  |  |           +---F068107F_000695_Pilobolus_umbonatus
+           |             |  +--| (69)
+           |             |     |                    +--F23D806B_011867_Circinella_minor
+           |             |     |                 +--| (100)
+           |             |     |                 |  +--FA4E09D3_006843_Phascolomyces_articulosus
+           |             |     |              +--| (100)
+           |             |     |              |  +--F30D9B92_004826_Zychaea_mexicana
+           |             |     |           +--| (100)
+           |             |     |           |  +--FF241265_002608_Fennellomyces_sp_T-0311
+           |             |     |        +--| (83)
+           |             |     |        |  |      +--F6CA7A1E_004708_Lichtheimia_corymbifera
+           |             |     |        |  |   +--| (100)
+           |             |     |        |  |   |  +--FD0C72C1_011498_Zychaea_mexicana
+           |             |     |        |  +---| (100)
+           |             |     |        |      +--F03C96BA_001970_Lichtheimia_ramosa
+           |             |     |     +--| (69)
+           |             |     |     |  |      +--F821907F_009056_Rhizomucor_pusillus
+           |             |     |     |  |  +---| (100)
+           |             |     |     |  |  |   +--FFEE3698_000053_Rhizomucor_pusillus
+           |             |     |     |  +--| (99)
+           |             |     |     |     +---FBAB06C3_002984_Thermomucor_indicae-seudaticae
+           |             |     |  +--| (60)
+           |             |     |  |  +-------F9401A9E_000438_Dichotomocladium_elegans
+           |             |     +--| (100)
+           |             |        |     +--FE4B8CC9_003360_Syncephalastrum_racemosum
+           |             |        +-----| (100)
+           |             |              +--F00A5B1D_008808_Syncephalastrum_racemosum
+           |        +----| (100)
+           |        |    |                       +--FD969266_008455_Actinomucor_elegans
+           |        |    |                    +--| (100)
+           |        |    |                    |  +--F7B78768_009921_Actinomucor_elegans
+           |        |    |                 +--| (82)
+           |        |    |                 |  |  +--F3B4DB5C_004621_Blakeslea_trispora
+           |        |    |                 |  +--| (100)
+           |        |    |                 |     +--FA853BAA_009578_Gilbertella_persicaria
+           |        |    |              +--| (80)
+           |        |    |              |  |     +--F19A1D49_006142_Parasitella_parasitica
+           |        |    |              |  |  +--| (100)
+           |        |    |              |  |  |  +--F46179D1_011781_Parasitella_parasitica
+           |        |    |              |  +--| (72)
+           |        |    |              |     |  +--F1E30E74_004200_Benjaminiella_poitrasii
+           |        |    |              |     +--| (100)
+           |        |    |              |        |   +--F492C8F5_004223_Cokeromyces_recurvatus
+           |        |    |              |        +---| (100)
+           |        |    |              |            +--FE0889C4_004784_Cokeromyces_recurvatus
+           |        |    |           +--| (99)
+           |        |    |           |  |        +--FB7A4188_012253_Helicostylum_pulchrum
+           |        |    |           |  |     +--| (100)
+           |        |    |           |  |     |  |  +--FD954DD4_000536_Thamnidium_elegans
+           |        |    |           |  |     |  +--| (100)
+           |        |    |           |  |     |     +--FF68AEF2_001941_Thamnidium_elegans
+           |        |    |           |  |  +--| (100)
+           |        |    |           |  |  |  +--F3FD1A97_000980_Pilaira_anomala
+           |        |    |           |  +--| (100)
+           |        |    |           |     |  +--FC18B5E3_009364_Mucor_saturninus
+           |        |    |           |     +--| (100)
+           |        |    |           |        +--F87CA122_011990_Mucor_piriformis
+           |        |    |        +--| (93)
+           |        |    |        |  +-----F315D669_005074_Sporodiniella_umbellata
+           |        |    |     +--| (71)
+           |        |    |     |  +----F068107F_009540_Pilobolus_umbonatus
+           |        |    |  +--| (97)
+           |        |    |  |  |  +--F77E1DD6_007363_Backusella_psychrophila
+           |        |    |  |  +--| (100)
+           |        |    |  |     +--F99DBA88_003788_Backusella_australiensis
+           |        |    +--| (100)
+           |        |       +---------F5387F0C_002740_Mycotypha_africana
+           |     +--| (96)
+           |     |  +------------FEC49E8E_007656_Endogone_sp_FLAS-F59071
+           |  +--| (88)
+           |  |  |                     +--F9D4E4C8_005863_Actinomortierella_ambigua
+           |  |  |                  +--| (100)
+           |  |  |                  |  +--F4317B24_009824_Actinomortierella_ambigua
+           |  |  +------------------| (100)
+           |  |                     |     +--F75D53DE_007308_Benniella_sp
+           |  |                     |  +--| (100)
+           |  |                     |  |  +--FFF712FD_006756_Mortierella_sp_GBAus27b
+           |  |                     +--| (100)
+           |  |                        |  +--F6C0647F_005905_Cryptocalciella_humilis
+           |  |                        +--| (100)
+           |  |                           |                 +--F67CED83_007075_Haplosporangium_gracile
+           |  |                           |              +--| (100)
+           |  |                           |              |  +--F859F2E5_006304_Linnemannia_fluviae
+           |  |                           |           +--| (46)
+           |  |                           |           |  |  +--F07749BD_003989_Lunasporangiospora_selenospora
+           |  |                           |           |  +--| (73)
+           |  |                           |           |     |  +--F648B82F_004971_Podila_humilis
+           |  |                           |           |     +--| (100)
+           |  |                           |           |        +--F648B82F_005158_Podila_humilis
+           |  |                           |        +--| (50)
+           |  |                           |        |  |  +--FB74883D_007867_Linnemannia_amoeboidea
+           |  |                           |        |  +--| (100)
+           |  |                           |        |     +--F942E519_000933_Mortierella_alpina
+           |  |                           |     +--| (92)
+           |  |                           |     |  |  +--F8E71BEC_003075_Entomortierella_parvispora
+           |  |                           |     |  +--| (100)
+           |  |                           |     |     +--F5C52743_010931_Gryganskiella_cystojenkinii
+           |  |                           |  +--| (46)
+           |  |                           |  |  |  +--F45BE378_003083_Dissophora_globulifera
+           |  |                           |  |  +--| (100)
+           |  |                           |  |     +--F878EA74_001646_Dissophora_globulifera
+           |  |                           +--| (51)
+           |  |                              |     +--F1D081EF_010336_Lobosporangium_transversale
+           |  |                              |  +--| (100)
+           |  |                              |  |  +--FB8B1FA9_006880_Lobosporangium_transversale
+           |  |                              +--| (84)
+           |  |                                 |  +--FE414613_009503_Entomortierella_lignicola
+           |  |                                 +--| (100)
+           |  |                                    +--FA482AEE_009503_Haplosporangium_sp_Z_27
+           +--| (99)
+              +------------------------------------------F43C8248_006593_Linderina_pennispora
+
+
+Consensus tree in newick format: 
+
+(F3B19FD7_013580_Cladochytrium_replicatum:0.2585582695,F3B19FD7_002675_Cladochytrium_replicatum:0.3251294160,(F3B19FD7_011026_Cladochytrium_replicatum:1.3298996150,((F8CE6C00_006403_Nowakowskiella_sp_JEL0078:0.3782881455,F58B3FB2_008053_Nowakowskiella_sp_JEL0407:0.2855958337)100:1.2774372470,((((((((((FEBF3DD9_013965_Absidia_repens:0.0226525694,FE9C2CC8_008874_Absidia_cylindrospora:0.0191661323)100:0.0887944071,FD9BC2BF_009885_Chlamydoabsidia_padenii:0.0884288038)100:0.0564592393,FA3CC5B2_000742_Halteromyces_radiatus:0.0966134209)100:0.1674274888,(FEACB2E7_010859_Cunninghamella_blakesleeana:0.0000027542,F5FA80F9_009236_Cunninghamella_blakesleeana:0.0000021641)100:0.5008657348)100:0.1096696126,((FA81F55E_003912_Gongronella_butleri:0.0059676294,F7F7C035_004778_Gongronella_sp_w5:0.0049561260)100:0.2271835197,F6FD6BCA_003500_Hesseltinella_vesiculosa:0.2192403328)100:0.3106342633)100:0.4464862496,(((F326D04B_009154_Apophysomyces_sp_BC1034:0.0000021659,F7A4DD7C_010363_Apophysomyces_sp_BC1015:0.0000021641)100:0.3097457771,(FA45611F_000235_Radiomyces_spectabilis:0.4487931991,(((F5914C48_000343_Saksenaea_vasiformis:0.0630270609,F4CCC899_007266_Saksenaea_oblongispora:0.0526591795)100:0.3254334544,((FF239598_004189_Phycomyces_nitens:0.0389775745,F888095F_003152_Phycomyces_blakesleeanus:0.0342074001)100:0.1631566704,FA0FA9DE_002232_Spinellus_fusiger:0.3324823553)100:0.3336341161)98:0.0537233134,(((((F3B4DB5C_003201_Blakeslea_trispora:0.0819252102,(F813C207_008860_Choanephora_infundibulifera:0.0031375756,F280C406_007329_Choanephora_cucurbitarum:0.0004017733)100:0.0637965249)100:0.1156429454,F1BB34D6_006333_Gilbertella_persicaria:0.0722458433)100:0.1329774914,(FAC0D8D0_009356_Helicostylum_pulchrum:0.0689303416,F3FD1A97_002993_Pilaira_anomala:0.0882908961)100:0.1242283191)100:0.0525435280,((F0D02DBB_003541_Rhizopus_delemar:0.0000021641,F0EE2082_003113_Rhizopus_delemar:0.0000021641)100:0.1570834443,F315D669_002393_Sporodiniella_umbellata:0.2742135798)100:0.1339241650)100:0.0689532418,F068107F_000695_Pilobolus_umbonatus:0.3862102975)100:0.2530274388)98:0.0428168269)100:0.0970300137)96:0.0559078297,(((((((F23D806B_011867_Circinella_minor:0.1174764210,FA4E09D3_006843_Phascolomyces_articulosus:0.0763878066)100:0.0738087087,F30D9B92_004826_Zychaea_mexicana:0.1362352181)100:0.0868071011,FF241265_002608_Fennellomyces_sp_T-0311:0.1650521708)100:0.2033880133,((F6CA7A1E_004708_Lichtheimia_corymbifera:0.0138938584,FD0C72C1_011498_Zychaea_mexicana:0.0172822545)100:0.0310863954,F03C96BA_001970_Lichtheimia_ramosa:0.0388859674)100:0.3694148534)83:0.0705934511,((F821907F_009056_Rhizomucor_pusillus:0.0085561062,FFEE3698_000053_Rhizomucor_pusillus:0.0023123389)100:0.3714484336,FBAB06C3_002984_Thermomucor_indicae-seudaticae:0.3631523064)99:0.0719100809)69:0.0248870011,F9401A9E_000438_Dichotomocladium_elegans:0.7150589595)60:0.0241502895,(FE4B8CC9_003360_Syncephalastrum_racemosum:0.0000021641,F00A5B1D_008808_Syncephalastrum_racemosum:0.0000021641)100:0.5300755118)100:0.1896208359)69:0.0465553361)60:0.0678161633,((((((((FD969266_008455_Actinomucor_elegans:0.0000028502,F7B78768_009921_Actinomucor_elegans:0.0031688081)100:0.1808262606,(F3B4DB5C_004621_Blakeslea_trispora:0.3145954923,FA853BAA_009578_Gilbertella_persicaria:0.0974434126)100:0.1276364514)82:0.0361945087,((F19A1D49_006142_Parasitella_parasitica:0.0473602024,F46179D1_011781_Parasitella_parasitica:0.0597747557)100:0.1185422753,(F1E30E74_004200_Benjaminiella_poitrasii:0.2309084824,(F492C8F5_004223_Cokeromyces_recurvatus:0.0000021641,FE0889C4_004784_Cokeromyces_recurvatus:0.0000021641)100:0.3273882008)100:0.1484061512)72:0.0228182278)80:0.0307459264,(((FB7A4188_012253_Helicostylum_pulchrum:0.0299204061,(FD954DD4_000536_Thamnidium_elegans:0.0005854357,FF68AEF2_001941_Thamnidium_elegans:0.0011798323)100:0.0285624724)100:0.0536513363,F3FD1A97_000980_Pilaira_anomala:0.0963516890)100:0.0691832832,(FC18B5E3_009364_Mucor_saturninus:0.0523901914,F87CA122_011990_Mucor_piriformis:0.0688258950)100:0.1112245351)100:0.0788292853)99:0.0645908944,F315D669_005074_Sporodiniella_umbellata:0.5408616236)93:0.0341087032,F068107F_009540_Pilobolus_umbonatus:0.4857635683)71:0.0575539048,(F77E1DD6_007363_Backusella_psychrophila:0.0468923163,F99DBA88_003788_Backusella_australiensis:0.0410826004)100:0.3156323716)97:0.0885699341,F5387F0C_002740_Mycotypha_africana:0.8662914400)100:0.1671847704)100:0.4597727428,FEC49E8E_007656_Endogone_sp_FLAS-F59071:1.0685999755)96:0.2023752834,((F9D4E4C8_005863_Actinomortierella_ambigua:0.0053126500,F4317B24_009824_Actinomortierella_ambigua:0.0039604755)100:0.3116537751,((F75D53DE_007308_Benniella_sp:0.1659332475,FFF712FD_006756_Mortierella_sp_GBAus27b:0.1547064673)100:0.0839443035,(F6C0647F_005905_Cryptocalciella_humilis:0.1530747495,((((((F67CED83_007075_Haplosporangium_gracile:0.0443579088,F859F2E5_006304_Linnemannia_fluviae:0.0399760205)100:0.1244482562,(F07749BD_003989_Lunasporangiospora_selenospora:0.2448017021,(F648B82F_004971_Podila_humilis:0.0169516704,F648B82F_005158_Podila_humilis:0.0339899349)100:0.2135809027)73:0.0376659682)46:0.0191878685,(FB74883D_007867_Linnemannia_amoeboidea:0.0205148586,F942E519_000933_Mortierella_alpina:0.0650517763)100:0.1346960465)50:0.0147756006,(F8E71BEC_003075_Entomortierella_parvispora:0.0986577093,F5C52743_010931_Gryganskiella_cystojenkinii:0.0911575970)100:0.1404124826)92:0.0242666281,(F45BE378_003083_Dissophora_globulifera:0.0071022301,F878EA74_001646_Dissophora_globulifera:0.0100916762)100:0.1886210329)46:0.0179381479,((F1D081EF_010336_Lobosporangium_transversale:0.0000025501,FB8B1FA9_006880_Lobosporangium_transversale:0.0025208575)100:0.1930468283,(FE414613_009503_Entomortierella_lignicola:0.0102437127,FA482AEE_009503_Haplosporangium_sp_Z_27:0.0052708550)100:0.2868093844)84:0.0395355252)51:0.0199315006)100:0.0555966853)100:0.1074542573)100:1.6290903391)88:0.1500411598,F43C8248_006593_Linderina_pennispora:3.5727361035)99:0.3220358947)100:0.3031919122)100:0.7023249893);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t gappy02.treefile -m "Q.YEAST+F+R5{0.0804161,0.127118,0.176339,0.391926,0.326137,0.795276,0.325434,1.37431,0.0916745,2.33488}" --length 1676
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s gappy02.phy_names.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s gappy02.phy_names.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sat Dec 19 09:26:05 2026
+Total CPU time used: 21290.53359 seconds (5h:54m:50s)
+Total wall-clock time used: 1363.110028 seconds (0h:22m:43s)
+
