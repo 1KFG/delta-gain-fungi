@@ -1,0 +1,41 @@
+true Gll domains in the 87 calibration proteins: 678 | with an overlapping window: 673
+best-window score of true domains: median 0.9946, 5th pct 0.9897, 1st pct 0.9873; threshold = 0.9897
+linker control windows (calib, >=300 aa past the last Gll domain): n=3940, median 0.9541, 99th pct 0.9775, max 0.9829; above threshold: 0 (0.0000)
+
+scan proteins: 42230; windows at/above threshold: 67 of 1536626 (0.00004)
+proteins by number of separated windows >= threshold: {0: 42186, 1: 38, 2: 2, 3: 2, 4: 0, 5: 0} ; >=6: 2
+phmmer columns: ['query', 'protein_id', 'LOCUSTAG', 'SUBPHYLUM', 'GENUS', 'SPECIES', 'aa', 'ricin_domains_pfam', 'evalue', 'score']
+
+scan proteins with >=3 separated windows, by subphylum:
+subphylum
+Chytridiomycotina    4
+
+of these, with Gll >=3 hmmsearch domains already: 4 ; with 1-2 Gll domains: 0 ; with none: 0
+
+=== sensitivity to the threshold (separated windows >= 3) ===
+thr 0.9897: windows 67, proteins with >=1 window 44, with >=3: 4 (already Gll>=3: 4; new: 0)
+thr 0.9873: windows 102, proteins with >=1 window 60, with >=3: 5 (already Gll>=3: 5; new: 0)
+thr 0.985: windows 195, proteins with >=1 window 123, with >=3: 7 (already Gll>=3: 5; new: 2)
+thr 0.98: windows 5251, proteins with >=1 window 2641, with >=3: 428 (already Gll>=3: 5; new: 423)
+thr 0.975: windows 49127, proteins with >=1 window 17834, with >=3: 4880 (already Gll>=3: 5; new: 4875)
+
+=== proteins with any window >= 0.9897 ===
+                     n      mx          subphylum           genus    aa  n_gll
+protein                                                                       
+F58B3FB2_008053-T1  10  0.9946  Chytridiomycotina  Nowakowskiella  2550      5
+F8CE6C00_006403-T1   7  0.9941  Chytridiomycotina  Nowakowskiella  2175      6
+F3B19FD7_011026-T1   4  0.9927  Chytridiomycotina   Cladochytrium  2400      3
+F3B19FD7_002675-T1   3  0.9927  Chytridiomycotina   Cladochytrium  2925      5
+F3B19FD7_013580-T1   3  0.9946  Chytridiomycotina   Cladochytrium  5175      5
+F9C71CB2_013137-T1   2  0.9917    Glomeromycotina     Rhizophagus  8025      2
+F232E018_007530-T1   1  0.9897    Glomeromycotina    Dentiscutata  3600      1
+F2DB102C_024047-T1   1  0.9902    Glomeromycotina     Rhizophagus  3225      1
+F3A2FF18_025446-T1   1  0.9917    Glomeromycotina          Oehlia  4200      1
+F2186B22_000810-T1   1  0.9927    Glomeromycotina    Dentiscutata  5100      1
+F15AB5E1_006293-T1   1  0.9912    Glomeromycotina     Rhizophagus  3225      1
+F07E82A1_001833-T1   1  0.9912    Glomeromycotina     Rhizophagus  8250      1
+single-window proteins by subphylum: {'Glomeromycotina': 38} ; n_gll of those: {1: 35, 0: 3}
+
+=== Linderina pennispora F43C8248_006593-T1 (phmmer-only member, no Gll hit) ===
+calib windows 58 max score 0.9644 windows >= 0.9897: 0 ; >= 0.98: 0 ; top5 [0.9526 0.9546 0.958  0.9614 0.9644]
+scan windows 58 max score 0.9644 windows >= 0.9897: 0 ; >= 0.98: 0 ; top5 [0.9526 0.9546 0.958  0.9614 0.9644]
