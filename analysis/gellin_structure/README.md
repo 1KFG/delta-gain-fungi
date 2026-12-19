@@ -30,4 +30,3 @@ Figures: [`figures/out/`](figures/out/) (earlier report) and [`all_ZZF/figures/g
 - `tblastn` of the *C. replicatum* protein against the *C. tenue* genome (GCA_026954515.1).
 - Contig-level check of the two *Penicillium* sp. W3 proteins.
 - Structure-based check of the Gll alignment (AlphaFold or ESMFold models superposed on a ricin-B structure).
-- Known problems in the earlier report: the link to `fig5_gll_ggtree_circular.png` is broken (file missing), and its HAD statement covers two proteins; the domain report extends it to 87.
