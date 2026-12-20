@@ -313,6 +313,20 @@ I mapped the four 8WBK structure-derived sites that share an alignment column in
 
 *Green: the residue matches the 8WBK reference; red: it differs; grey: gap. **This figure is evidence for how conserved the putative active-site residues are among gellins,** not for activity.*
 
+### Gll domains across species: the 678-domain tree {#species-tree}
+
+The Gll-tree session built a second tree from 678 Gll domains of 87 gellins (51 genera), by `hmmalign` to the same Gll profile and IQ-TREE. This is a different data set from the 401-domain tree above; the two trees were made independently and are not merged here. The figures below come from that session's report (`all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md`, §9), and its summary is on the [Gellins summary page](https://dgf.fungalgenomes.org/reports/gellin_family/). Its F-F call uses columns 113–114 of its own alignment, which is the same `SFFARR` site as the one marked in Figures 6 and 7 here (112–113 in my alignment; the one-column difference is unexplained).
+
+![Figure A. Ring view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png)
+
+*Rings, inside to outside: subphylum, domain number, F-F call. **This figure is evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.** The tree has no outgroup. The midpoint root is for display only. [PDF](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf)*
+
+![Figure B. Unrooted view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png)
+
+*Tip colour is domain number, shape is subphylum, and a red ring marks F-F. **This figure is evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
+
+More views of the same tree, linked and not embedded: the rectangular trees per subphylum ([Chytridiomycotina](all_ZZF/figures/gll_domain_tree/C_rect_Chytridiomycotina.pdf), [Mortierellomycotina](all_ZZF/figures/gll_domain_tree/C_rect_Mortierellomycotina.pdf), Mucoromycotina in three parts: [1](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part1of3.pdf), [2](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part2of3.pdf), [3](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part3of3.pdf)) and the [architecture of all 87 proteins, one panel per genus](all_ZZF/figures/gellin_architecture_by_genus.pdf) (51 genera, 9 pages; a hatched box means "no HAD-like hit in the model", not "no domain").
+
 ## Negative results {#negative-results}
 
 1. **Predicted structure does not separate Gellin Gll domains from other ricin-B repeats.** Non-gellin ricin units from *Entomortierella parvispora* `FC41EFBB_001843-T1` (a protein with no Gll profile hit) score a median TM of 0.73 against the Mucor domains (n = 30), against 0.79 for Mucor paralogs (n = 45) and 0.65 for chytrid–Mucor pairs (n = 70; 0.80 for the three long chytrid domains, n = 30). The difference between 0.80 and 0.73 is small, the pairs are not independent, and I ran no test on it.

@@ -219,6 +219,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#alignment-improvement" id="toc-alignment-improvement" class="nav-link" data-scroll-target="#alignment-improvement">Alignment improvement</a></li>
   <li><a href="#diphe" id="toc-diphe" class="nav-link" data-scroll-target="#diphe">Di-phenylalanine and Q-x-W</a></li>
   <li><a href="#had-conservation" id="toc-had-conservation" class="nav-link" data-scroll-target="#had-conservation">HAD motif conservation</a></li>
+  <li><a href="#species-tree" id="toc-species-tree" class="nav-link" data-scroll-target="#species-tree">Gll domains across species: the 678-domain tree</a></li>
   </ul></li>
   <li><a href="#negative-results" id="toc-negative-results" class="nav-link" data-scroll-target="#negative-results">Negative results</a></li>
   <li><a href="#reading-traps" id="toc-reading-traps" class="nav-link" data-scroll-target="#reading-traps">Reading traps</a></li>
@@ -1207,6 +1208,25 @@ Limits of this section
 </figure>
 </div>
 <p><em>Green: the residue matches the 8WBK reference; red: it differs; grey: gap. <strong>This figure is evidence for how conserved the putative active-site residues are among gellins,</strong> not for activity.</em></p>
+</section>
+<section id="species-tree" class="level3">
+<h3 class="anchored" data-anchor-id="species-tree">Gll domains across species: the 678-domain tree</h3>
+<p>The Gll-tree session built a second tree from 678 Gll domains of 87 gellins (51 genera), by <code>hmmalign</code> to the same Gll profile and IQ-TREE. This is a different data set from the 401-domain tree above; the two trees were made independently and are not merged here. The figures below come from that session’s report (<code>all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md</code>, §9), and its summary is on the <a href="https://dgf.fungalgenomes.org/reports/gellin_family/">Gellins summary page</a>. Its F-F call uses columns 113–114 of its own alignment, which is the same <code>SFFARR</code> site as the one marked in Figures 6 and 7 here (112–113 in my alignment; the one-column difference is unexplained).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png" class="img-fluid figure-img"></p>
+<figcaption>Figure A. Ring view of the 678-domain Gll tree.</figcaption>
+</figure>
+</div>
+<p><em>Rings, inside to outside: subphylum, domain number, F-F call. <strong>This figure is evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.</strong> The tree has no outgroup. The midpoint root is for display only. <a href="all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png" class="img-fluid figure-img"></p>
+<figcaption>Figure B. Unrooted view of the 678-domain Gll tree.</figcaption>
+</figure>
+</div>
+<p><em>Tip colour is domain number, shape is subphylum, and a red ring marks F-F. <strong>This figure is evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.</strong> It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. <a href="all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf">PDF</a></em></p>
+<p>More views of the same tree, linked and not embedded: the rectangular trees per subphylum (<a href="all_ZZF/figures/gll_domain_tree/C_rect_Chytridiomycotina.pdf">Chytridiomycotina</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mortierellomycotina.pdf">Mortierellomycotina</a>, Mucoromycotina in three parts: <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part1of3.pdf">1</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part2of3.pdf">2</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part3of3.pdf">3</a>) and the <a href="all_ZZF/figures/gellin_architecture_by_genus.pdf">architecture of all 87 proteins, one panel per genus</a> (51 genera, 9 pages; a hatched box means “no HAD-like hit in the model”, not “no domain”).</p>
 </section>
 </section>
 <section id="negative-results" class="level2">
