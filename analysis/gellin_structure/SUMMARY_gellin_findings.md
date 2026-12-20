@@ -228,12 +228,12 @@ Linked, not embedded:
 
 ## Numbers that differ between reports
 
-- **Chytrid genomes with a gellin-like protein: 1 of 83 or 3 of 83.** The chytrid report counts 1, with the criteria length ≥ 3,000 aa and ≥ 4 Gll hits. The family report counts 3 genomes (5 proteins), with ≥ 3 Gll hits and no length rule. The family report is the later and wider search.
+- **Chytrid genomes with a gellin-like protein: 3 of 83.** The chytrid report said 1 of 83 (criteria: length ≥ 3,000 aa and ≥ 4 Gll hits). It now cites the family report: 5 proteins in 3 genomes (≥ 3 Gll hits, no length rule). The family report is the later and wider search.
 - **Gll domains in `F3B19FD7_013580`: 7 plus dX, or 5.** The chytrid report counts 6 hits at E ≤ 4.3e-5, plus d6 at E = 0.029, plus dX from a gap scan. The family and domain reports count 5 hits at i-E ≤ 1e-3. The two searches used different database sizes for the E-value (9.5 M proteins and 253,877,499), so the same domain has a different E-value in each.
 - **HAD-like: 46 of 87, 26 of 87 and 6 of 87.** These are three methods on the same proteins: structure, profile search of the last 800 aa, and profile search of the full length. The domain report §7 once said the structure call was made for 2 proteins only. That sentence is corrected (2026-12-20); §10 covers all 87.
 - **HAD score counts add to 88, not 87.** "43 at 0.6 or higher, 4 at 0.5–0.6, 41 with no hit" includes the *Mucor* control protein (domain report §10).
 - **Divergent scan: 4 or 5 chytrid proteins with ≥ 3 windows.** At the threshold 0.9897 it is 4; at 0.985 it is 5 (family report §5). The summary table of the family report is corrected to say 4 of 5 (2026-12-20).
-- **Chytrid support in the 401-domain tree: "58" or 54.** The chytrid report's text gives a range of 28–58. Its table shows 28, 33, 45 and 54.
+- **Chytrid support in the 401-domain tree: 28–54.** The chytrid report text said 28–58. Its table shows 28, 33, 45 and 54, and the text now says 28–54.
 - **Size of BFD.** The chytrid report says 23,680 genomes. The Gll search used 23,412 proteomes. The Pfam census counts 24,354 genomes. The reports do not explain the differences.
 - **Mortierellomycotina genomes with a member: 42 or 95 of 100.** 42 is from phmmer, a stricter filter. 95 is from the Gll profile. The family report says to use the profile count.
 - **Taxon names.** The chytrid report uses phylum names (Mucoromycota, Mortierellomycota). The other reports use subphylum names (Mucoromycotina, Mortierellomycotina). The groups meant are the same in these reports.
@@ -243,7 +243,7 @@ Linked, not embedded:
 - **A `tblastn` of `F3B19FD7_013580` against the *C. tenue* genome** (`GCA_026954515.1`). A hit would mean annotation missed the gene.
 - **A rebuilt Gll profile** from Mucoromycotina, Mortierellomycotina and chytrid domains, with a non-gellin ricin-B negative set. It would settle the single-domain hits and the weak chytrid domains.
 - **Gene-model checks of the 41 proteins with no HAD-like hit,** and folding of their whole C-terminal region. Truncated models would lower the count of true absences.
-- **A rooted domain tree with more taxa and a second outgroup,** with UFBoot ≥ 95 for the chytrid domains. Present supports are 28–58 (401-domain tree) and 44–72 for 17 of 24 domains (678-domain tree).
+- **A rooted domain tree with more taxa and a second outgroup,** with UFBoot ≥ 95 for the chytrid domains. Present supports are 28–54 (401-domain tree) and 44–72 for 17 of 24 domains (678-domain tree).
 - **A truth set of divergent gellins** for the embedding scan. The only test case today is one protein, and the scan missed it.
 - **Contig-level checks of the two *Penicillium* sp. W3 proteins** (read coverage, neighbouring genes, GC).
 - **A structure-based alignment check** (models of selected domains superposed on a ricin-B structure) to measure the accuracy of the profile alignment.
