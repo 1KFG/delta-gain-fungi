@@ -22,6 +22,16 @@ def graft(T,x,target_leaves):
     T=copy.deepcopy(T); leaf=[t for t in T.get_terminals() if t.name==x][0]; bl=leaf.branch_length or 0.1
     T.prune(leaf)
     L={t.name:t for t in T.get_terminals()}
+    # the tree is unrooted: find the smallest split side that holds all target leaves; if that side is a complement, re-root on it
+    allL=set(L); tg=set(target_leaves); best=None
+    for c in T.find_clades():
+        if c.is_terminal(): continue
+        S={t.name for t in c.get_terminals()}
+        for side,kind in ((S,'clade'),(allL-S,'compl')):
+            if tg<=side and 0<len(side)<len(allL) and (best is None or len(side)<best[0]): best=(len(side),kind,S)
+    if best is None: return None
+    if best[1]=='compl':
+        T.root_with_outgroup(*[L[n] for n in best[2]]); L={t.name:t for t in T.get_terminals()}
     tgt=T.common_ancestor([L[n] for n in target_leaves]) if len(target_leaves)>1 else L[target_leaves[0]]
     if tgt==T.root: return None
     par=parent_of(T,tgt); i=par.clades.index(tgt)
@@ -33,7 +43,7 @@ def nwk(T):
 leaves=[t.name for t in T0.get_terminals()]
 groups={f'G{k}':[n for n in leaves if pos(n)==k] for k in range(1,11)}
 groups['Mort_clade']=[n for n in leaves if meta[n]['phylum']=='Mortierellomycota']
-groups['Outgroup']=[n for n in leaves if meta[n]['phylum']=='outgroup']
+# 'Outgroup' is not a clade in the ML tree (E. parvispora domains sit inside the G6 clade), so no outgroup stem candidate is tested
 out=[]
 for x in chy:
     cands=[('ML',copy.deepcopy(T0))]

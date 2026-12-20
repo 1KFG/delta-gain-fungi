@@ -3,7 +3,7 @@
 #SBATCH -N 1 -n 1 -c 16
 #SBATCH --mem=16G
 #SBATCH -t 2:00:00
-#SBATCH -J gll9_au
+#SBATCH -J gll9_auB
 #SBATCH -o /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/tree9/au_%x_%j.out
 set -euo pipefail
 module load iqtree/2.2.2.6
