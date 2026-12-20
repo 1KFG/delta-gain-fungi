@@ -2,6 +2,12 @@
 
 **Run 2 (current, 15 references) is the first section. Run 1 (13 references) follows and is superseded; its results are archived as `results/*_v13refs` (git-ignored).** All outputs are PROVISIONAL. A hit is a laccase-family hit, not a melanin call. Worktree: `/bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_laccase` (branch `pathway-census-laccase-agaricomycotina`, PR #43); all paths below are relative to its `analysis/pathway_census`.
 
+## Owner ruling, 2026-12-05 (applied)
+
+The owner ruled that the Chytridiomycetes and Mortierellomycetes target calls are non-target. `step5/placement_by_class.py` now sets `clade_call = nontarget_owner_2026-12-05` for target proteins in those two classes (35 proteins). The raw placement output (`results/step5/melanin_laccase/laccase_agaricomycotina/placements_detail.tsv`) is unchanged.
+
+Current target: 18,676 proteins in 1,657 genomes (Agaricomycetes 18,670 in 1,654 of 1,844 searched genomes; Geminibasidiomycetes 2; Tremellomycetes 1; 3 with no class assigned). The counts in the run sections below (18,711, 18,725 and others) are from before this ruling.
+
 ## Run 2: 15 references (owner ruling 2026-12-02: add Russulales references under a relaxed rule)
 - **Owner decisions, 2026-12-02:** (1) the target is the Agaricomycete-side clade; *Cryptococcus* LAC1 and LAC2 stay non-target leaves, covered by `laccase_diphenol` (accepted; no longer only PROPOSED). (2) Boletales stays placement-only: no reference is added for it.
 - References: the 13 of run 1 plus two Russulales laccases, A0A2S0X9K6 (*Peniophora lycii* Laccase A, PMID 27400399 cited by the entry) and A0A873P8Q8 (*Amylostereum areolatum* Laccase 1; the entry cites its paper by title only, so PMID 33266512 is tied by title and `verified: false`). Both are unreviewed (TrEMBL), full length (528, 523), EC 1.10.3.2, protein existence 2 (transcript level). Relaxed rule: UniProt has no reviewed laccase of Boletales and only a 10-residue reviewed fragment for Russulales (B3A0L4). **Boletales has no reference** (all 15 of its UniProt laccase entries are homology-inferred). Both PMIDs describe gene identification and cloning; neither gives an assay of the named protein (PubMed abstracts only; full texts not read).
