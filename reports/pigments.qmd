@@ -10,7 +10,7 @@ toc-depth: 3
 ::: {.callout-important}
 ## Where the results are
 
-This page holds the curated knowledge bases: the evidence tiers, the curation notes and the earlier mycosporine candidate search. It was written on 2026-11-21 and slimmed on 2026-12-02. The search and tree-placement results for 23,376 searched BFD genomes are in three reports: [carotenoid](pathway_carotenoid/index.html), [DHN and L-DOPA melanin](pathway_melanin/index.html) and [mycosporine](pathway_mycosporine/index.html). All results are `PROVISIONAL`, no hit is a called pathway gene, and nothing was tested at the bench.
+This page holds the curated knowledge bases: the evidence tiers, the curation notes and the earlier mycosporine candidate search. It was written on 2026-11-21 and slimmed on 2026-12-02. The search and tree-placement results for 23,376 searched BFD genomes are in three reports: [carotenoid](pathway_carotenoid/index.html), [DHN and L-DOPA melanin](pathway_melanin/index.html) and [mycosporine](pathway_mycosporine/index.html). The [synthesis report](pathway_synthesis/index.html) reads the melanin, laccase, ROS and metal results together and lists where they disagree. All results are `PROVISIONAL`, no hit is a called pathway gene, and nothing was tested at the bench.
 :::
 
 {{< include ../analysis/pathway_census/PIGMENTS.md >}}

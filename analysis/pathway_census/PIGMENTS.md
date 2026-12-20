@@ -7,7 +7,7 @@ Status: evidence page for the curated tables. Written 2026-11-21 before the cens
 
 This chapter describes the **curated knowledge bases** for four fungal pigment and pigment-like pathways: carotenoid, DHN melanin, L-DOPA melanin and mycosporine. It describes what each table holds and how strong the evidence is for each step.
 
-**Gene counts are in the three pathway reports, not here.** The search and the tree placement have been run on the 23,376 searched BFD genomes: carotenoid ([report](pathway_carotenoid/index.html)), DHN and L-DOPA melanin ([report](pathway_melanin/index.html)) and mycosporine ([report](pathway_mycosporine/index.html)). All results are `PROVISIONAL`: the pathway files carry `verified: false`, no hit is a called pathway gene, and none was tested at the bench. This page makes no claim of the form "fungi have X genes".
+**Gene counts are in the three pathway reports, not here.** The search and the tree placement have been run on the 23,376 searched BFD genomes: carotenoid ([report](pathway_carotenoid/index.html)), DHN and L-DOPA melanin ([report](pathway_melanin/index.html)) and mycosporine ([report](pathway_mycosporine/index.html)). The [synthesis report](pathway_synthesis/index.html) reads the melanin, laccase, ROS and metal results together. All results are `PROVISIONAL`: the pathway files carry `verified: false`, no hit is a called pathway gene, and none was tested at the bench. This page makes no claim of the form "fungi have X genes".
 
 **Nothing here was tested at the bench.** The curators read PubMed abstracts and database records. They did not read full texts, except where a table says so.
 

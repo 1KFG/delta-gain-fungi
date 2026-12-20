@@ -1,5 +1,7 @@
 # pathway_census: pathway gene census for BFD genomes
 
+> Several scripts and configs name paths in worktrees that were removed on 2026-12-20. See [`ARCHIVED_WORKTREES.md`](ARCHIVED_WORKTREES.md) and `bin/restore_archived_worktree.sh`.
+
 Shared package that counts the genes of one biosynthetic pathway in every BFD genome. Carotenoid is
 the pilot pathway. No real-data run exists yet; all tests use synthetic fixtures. The real-data
 checklist is in `docs/superpowers/plans/2026-11-20-pilot-lessons.md`.
