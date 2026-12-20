@@ -169,7 +169,19 @@ Reading. The numbers are a meaningful label across genera: domain 1 of one genus
 
 ![Ring view, comparable to Figure 5 of the chytrid-vs-Mucor report. Rings, inside to outside: subphylum, domain number, F-F call at match columns 113-114. This is evidence that domains cluster by number, not by genus, and that F-F sits almost only in the d1 clade.](figures/gll_domain_tree/A_ring_678_domains.png)
 
-![Unrooted view. Tip colour is domain number, shape is subphylum, red ring is F-F. This is evidence that the 24 chytrid domains do not form their own clade: they sit inside or next to the Mucoromycotina clusters of the same number, with several on long branches.](figures/gll_domain_tree/B_unrooted_678_domains.png)
+![Unrooted view. Tip colour is domain number, shape is subphylum, red ring is F-F. This is evidence that the 24 chytrid domains are scattered over the tree and sit on long branches. It is not evidence for where each one belongs: see the next paragraph.](figures/gll_domain_tree/B_unrooted_678_domains.png)
+
+**Check of the chytrid placements (2026-12-20; `bin/10_chytrid_placement_in_domain_tree.R`, `domain_alignment/tree/chytrid_placement.tsv`).** I first wrote that the chytrid domains sit next to Mucoromycotina clusters of the same number. The tree does not support that. For each of the 24 chytrid domains I took the smallest clade that joins it to a non-chytrid domain.
+- Only 7 of 24 join non-chytrid domains at UFBoot ≥ 95: the four d1 domains (as one group with one non-chytrid d1; UFBoot 97), Nowakowskiella F8CE6C00_006403 domain 2 (97), and the two *Cladochytrium* last domains (98).
+- 17 of 24 join at UFBoot 44–72. These placements are not resolved.
+- The nearest non-chytrid domain has the same number as the chytrid domain in 9 of 24 cases. For all 678 domains the figure is 599 (88.3%); chytrid domains do not follow the rule.
+- Chytrid terminal branches have a median of 0.28 substitutions per site (range 0.11–1.67). The median for all other domains is 0.02. Long branches make long-branch attraction possible for every chytrid placement.
+
+**Cross-check with the tree9 work (PR #69, other session).** The chytrid protein F3B19FD7_013580 here is the *Cladochytrium replicatum* protein of the chytrid-vs-Mucor report. That report and its tree9 rebuild with the corrected 90-aa d6 reach the same conclusion: only d1 is placed with support, and the AU tests (`tree9/auB_placement_au.tsv`, my reading of the table) do not reject 4 of 10 graft positions for d1, 8 of 10 for d2 and 10 of 10 for d5. Three points differ in method and must not be merged:
+- My domain numbers are the order of the hits at i-E ≤ 1e-3 (a chytrid protein has 3 to 6). The other report uses d1–d7 and dX by sequence position. F3B19FD7_013580 has 5 hits here and 7 plus dX there. My "d5" at 1535–1672 is its "d7" at 1425–1562: the two coordinates differ by 110, the extra residues of the 330-bp intron that BFD keeps and the corrected model removes. So a chytrid "dN" in my figures is not the same label as in that report.
+- My set has no domain for the weak d6 (E 0.029 there, above my 1e-3 cutoff), so the corrected 90-aa d6 is not in my tree.
+- Its outgroup is non-gellin ricin-B repeats. Mine has no outgroup, so my root is midpoint only.
+I did not test whether the other 4 chytrid proteins have the same intron problem. I did not rebuild my tree with the corrected 013580 model.
 
 Zoomed rectangular views with every tip labelled (genus, protein number, domain number / domains in protein): [Chytridiomycotina (24)](figures/gll_domain_tree/C_rect_Chytridiomycotina.pdf), [Mortierellomycotina (123)](figures/gll_domain_tree/C_rect_Mortierellomycotina.pdf), and Mucoromycotina (531) in three parts: [1](figures/gll_domain_tree/C_rect_Mucoromycotina_part1of3.pdf), [2](figures/gll_domain_tree/C_rect_Mucoromycotina_part2of3.pdf), [3](figures/gll_domain_tree/C_rect_Mucoromycotina_part3of3.pdf). Each zoom is a sub-tree of the midpoint-rooted tree, so branch lengths match but the clades shown are cut from it.
 
