@@ -40,9 +40,9 @@ cons=np.zeros(ncol); top=[]
 for c in range(ncol):
     cnt=collections.Counter(char[n][c] for n in nonout if char[n][c]!='-'); tot=sum(cnt.values())
     cons[c]=(cnt.most_common(1)[0][1]/len(nonout)) if tot else 0; top.append(cnt.most_common(1)[0][0] if tot else '-')
-d3='Cladochytrium_replicatum|d3'
-ffc=[c for c in range(ncol-1) if char[d3][c]=='F' and char[d3][c+1]=='F']
-ffc=[c for c in ffc if cons[c]>0.5][0]
+# Nguyen et al. 2021 di-phenylalanine (GllA-1 F124/F125, 'ESFFARRE'): in Mucor G1 the 'SFFARR' stretch starts at match column 111 (1-based), so FF = columns 112-113 (0-based 111,112)
+ffc=111
+assert ''.join(char['Mucor_lusitanicus_010098|G1of10'][110:116])=='SFFARR'
 fracF=lambda c:sum(char[n][c]=='F' for n in nonout)/len(nonout)
 print('FF columns (profile match columns, 0-based):',ffc,ffc+1,'F fraction %.2f / %.2f'%(fracF(ffc),fracF(ffc+1)),'consensus',top[ffc],top[ffc+1])
 qxw=[]
@@ -156,7 +156,7 @@ for ax,(title,(pre,L,had)) in zip(axs,prot.items()):
     ax.set_xlim(-50,5300); ax.set_ylim(-1.5,1.4); ax.set_yticks([]); ax.set_title(title,loc='left',fontsize=9)
     for s in ('top','right','left'): ax.spines[s].set_visible(False)
 axs[1].set_xlabel('residue')
-hl=[Line2D([],[],marker='D',ls='',color='#cc0000',label='FF at the conserved site (open: only one F)'),
+hl=[Line2D([],[],marker='D',ls='',color='#cc0000',label='FF at the Nguyen et al. site, GllA-1 F124/F125 (open: only one F)'),
     Line2D([],[],marker='^',ls='',color='#0044cc',label='Q-x-W (filled: both; open: one)'),
     Patch(color='#0072B2',label='Gll domain'),Patch(color='#D55E00',label='HAD-like domain'),Patch(color='#7a1fa2',label='HAD structure-mapped site')]
 fig.legend(handles=hl,loc='lower center',ncol=5,fontsize=8,frameon=False)
