@@ -1,6 +1,6 @@
 # Fungal pigments: carotenoid, melanin and mycosporine pathways in the fungal genome census
 
-Status: evidence page for the curated tables. Written 2026-11-21 before the census runs; slimmed on 2026-12-02 so that it holds only what the pathway reports do not: the evidence tiers, the curation notes and the candidate search of section 3.5. Search and placement results are in the pathway reports. Code and tables: `analysis/pathway_census/`.
+Status: evidence page for the curated tables. Written 2026-11-21 before the census runs; slimmed on 2026-12-02 so that it holds only what the pathway reports do not: the evidence tiers, the curation notes and the candidate search of section 3.5. Search and placement results are in the pathway reports. Code and tables: `analysis/pathway_census/`. Updated 2026-12-20: cross-references only (synthesis report, steps that are no longer placed, later owner decisions). The table counts were re-counted on that date and still match (section 2 and the counts in section 3).
 
 ::: {.callout-note}
 ## What this chapter is, what it is not, and where it stops being reliable
@@ -13,7 +13,7 @@ This chapter describes the **curated knowledge bases** for four fungal pigment a
 
 **Two evidence readings exist.** Under the strict quote rule used in the tables, no carotenoid route and no complete DHN route is above tier T3. Under the alternative context reading, two links (carG, Q9P885; SDH1, P56221) stay at T1a and the route tiers rise. The owner chose the strict reading on 2026-11-22; the context reading stays recorded as the alternative (`docs/superpowers/notes/2026-11-22-owner-decisions.md`).
 
-Labels: MEASURED = counted from the committed tables on 2026-11-21. REPORTED = taken from a message of the EBC agent, not re-measured. UNVERIFIED = not checked. General biology that is not in the tables is marked *background* and was not verified here.
+Labels: MEASURED = counted from the committed tables on 2026-11-21 (the table, tier and verification counts were re-counted on 2026-12-20 and did not change). REPORTED = taken from a message of the EBC agent, not re-measured. UNVERIFIED = not checked. General biology that is not in the tables is marked *background* and was not verified here.
 :::
 
 ## 1. Why these four pathways
@@ -73,6 +73,8 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 
 **Open items:** the vermelone dehydration link on P56221 (SDH1) is T3 under the strict reading; two routes have no product compound; the *Colletotrichum* and *Glomerella* organism key needs an owner decision. Q9HFV6 has no UniProt gene name. The 2026-11-22 gene-name rule applies to it, and the owner chose the working name 4HNR.
 
+**Census status of two steps.** In the census, `t4hn_reductase` and `ayg1` are "family present", not placed steps, and are not modelled in gain and loss ([melanin report](pathway_melanin/index.html)).
+
 ### 3.3 L-DOPA and other melanins
 
 **Steps (MEASURED):** tyrosinase, an exogenous-substrate laccase, the tyrosine-degradation enzymes HPPD and HmgA (the pyomelanin branch), an Asp-melanin pair (aspulvinone E synthase and a short tyrosinase-like protein), and a "dopachrome onward" step with no fungal enzyme identified.
@@ -84,6 +86,8 @@ An independent script (`bin/verify_kb.py`) re-fetches each accession, gene name,
 | Links | 2 | 3 | 2 | 20 | 2 |
 
 This is the weakest of the carotenoid and melanin tables: 20 of 29 links are T3. Two T1a links remain after the strict rule.
+
+**Census status of the steps.** `tyrosinase` is no longer a placed step in the census (family present). The L-DOPA side then rests on `laccase_diphenol` and the two Asp-melanin steps, and the laccase counts depend on the tree used (Run 2 laccase tree, owner decision 2026-12-05). See the [melanin report](pathway_melanin/index.html) and the [synthesis report](pathway_synthesis/index.html), which states why no single laccase count is quoted.
 
 **Census results:** see the [melanin report](pathway_melanin/index.html). Not repeated here.
 
@@ -140,7 +144,7 @@ The comparison of these pathways with the metabolite corpus (EBC `quant_v5`) fai
 
 ## 6. Owner decisions on the curated tables
 
-Decided on 2026-11-22 (`docs/superpowers/notes/2026-11-22-owner-decisions.md`): the strict reading of the quote rule, and a gene-name rule for references whose UniProt entry has none (with working names for four accessions). Still open: whether a GenBank-only *Phaffia* reference may be tied to its paper by the record's citation, and the per-pathway items in section 3. The decisions made during the census runs are in the "Owner decisions" sections of the three pathway reports. The census was run before every item was settled, so every result is `PROVISIONAL`.
+Decided on 2026-11-22 (`docs/superpowers/notes/2026-11-22-owner-decisions.md`): the strict reading of the quote rule, and a gene-name rule for references whose UniProt entry has none (with working names for four accessions). Still open: whether a GenBank-only *Phaffia* reference may be tied to its paper by the record's citation, and the per-pathway items in section 3. The decisions made during the census runs are in the "Owner decisions" sections of the three pathway reports (carotenoid: 2026-11-23; mycosporine: section 9; melanin: includes the Run 2 laccase tree of 2026-12-05). The [synthesis report](pathway_synthesis/index.html) records two later rulings: the 254 dual Fet3/ABR1 proteins removed from `mco_abr1` (2026-11-29) and the Chytridiomycetes and Mortierellomycetes laccase target calls set to non-target (2026-12-05). The census was run before every item was settled, so every result is `PROVISIONAL`.
 
 ## 7. Not done here
 
@@ -149,4 +153,4 @@ Decided on 2026-11-22 (`docs/superpowers/notes/2026-11-22-owner-decisions.md`): 
 - No corpus comparison for fungal carotenoids, melanin or MAAs (gate failed).
 - No fungal MAA gene list beyond *Phaffia rhodozyma*.
 - No reading of the trees from the candidate search for mycosporine genes in other fungi (section 3.5), and no horizontal gene transfer call.
-- No antiSMASH cluster call for these pathways. The antiSMASH work for the EBC pilot (see the BGC subset note) does not target pigment clusters.
+- No antiSMASH cluster call for these pathways. The antiSMASH work for the EBC pilot (see the BGC subset note and the [BGC overview](bgc/index.html)) does not target pigment clusters; the six BGC page sources do not mention melanin, carotenoid or pigment (checked 2026-12-20 by text search).
