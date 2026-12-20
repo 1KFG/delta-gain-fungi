@@ -204,6 +204,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes" id="toc-carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#carotenoid-biosynthesis-genes-in-23376-bfd-fungal-genomes">Carotenoid biosynthesis genes in 23,376 BFD fungal genomes</a></li>
   <li><a href="#dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes" id="toc-dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#dhn-and-l-dopa-melanin-genes-in-23376-bfd-fungal-genomes">DHN and L-DOPA melanin genes in 23,376 BFD fungal genomes</a></li>
   <li><a href="#mycosporine-genes-in-23376-bfd-fungal-genomes" id="toc-mycosporine-genes-in-23376-bfd-fungal-genomes" class="nav-link" data-scroll-target="#mycosporine-genes-in-23376-bfd-fungal-genomes">Mycosporine genes in 23,376 BFD fungal genomes</a></li>
+  <li><a href="#pigment-antioxidant-and-metal-pathways-in-23376-fungal-genomes-synthesis" id="toc-pigment-antioxidant-and-metal-pathways-in-23376-fungal-genomes-synthesis" class="nav-link" data-scroll-target="#pigment-antioxidant-and-metal-pathways-in-23376-fungal-genomes-synthesis">Pigment, antioxidant and metal pathways in 23,376 fungal genomes: synthesis</a></li>
   <li><a href="#circadian-clock-and-light-sensing-proteins-in-arthrobotrys-and-other-orbiliomycetes" id="toc-circadian-clock-and-light-sensing-proteins-in-arthrobotrys-and-other-orbiliomycetes" class="nav-link" data-scroll-target="#circadian-clock-and-light-sensing-proteins-in-arthrobotrys-and-other-orbiliomycetes">Circadian-clock and light-sensing proteins in <em>Arthrobotrys</em> and other Orbiliomycetes</a></li>
   <li><a href="#biosynthetic-gene-clusters-in-the-bfd-genomes-overview" id="toc-biosynthetic-gene-clusters-in-the-bfd-genomes-overview" class="nav-link" data-scroll-target="#biosynthetic-gene-clusters-in-the-bfd-genomes-overview">Biosynthetic gene clusters in the BFD genomes: overview</a></li>
   <li><a href="#antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used" id="toc-antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used" class="nav-link" data-scroll-target="#antismash-on-the-bfd-genomes-a-lite-run-and-how-it-was-used">antiSMASH on the BFD genomes: a lite run and how it was used</a></li>
@@ -233,7 +234,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 19, 2026</p>
+      <p class="date-modified">December 20, 2026</p>
     </div>
   </div>
     
@@ -280,7 +281,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="fungal-pigments-carotenoid-melanin-and-mycosporine-pathways" class="level3">
 <h3 class="anchored" data-anchor-id="fungal-pigments-carotenoid-melanin-and-mycosporine-pathways"><a href="pigments.html">Fungal pigments: carotenoid, melanin and mycosporine pathways</a></h3>
-<p>The evidence page for the four curated pigment knowledge bases: steps, evidence tiers per pathway, review errors that were caught, and an earlier DIAMOND candidate search for mycosporine genes. The census results are in the carotenoid, melanin and mycosporine reports; all are <code>PROVISIONAL</code>. Under the strict evidence rule no carotenoid route and no complete DHN route is above tier T3. The fungal mycosporine references come from one species, <em>Phaffia rhodozyma</em>.</p>
+<p>The evidence page for the four curated pigment knowledge bases: steps, evidence tiers per pathway, review errors that were caught, and an earlier DIAMOND candidate search for mycosporine genes. The census results are in the carotenoid, melanin and mycosporine reports, and the synthesis report reads the melanin, laccase, ROS and metal results together; all are <code>PROVISIONAL</code>. Under the strict evidence rule no carotenoid route and no complete DHN route is above tier T3. The fungal mycosporine references come from one species, <em>Phaffia rhodozyma</em>.</p>
 <p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/pathway_census/PIGMENTS.md"><code>analysis/pathway_census/PIGMENTS.md</code></a></p>
 </section>
 <section id="pathway-knowledge-base-and-the-metabolite-corpus" class="level3">
@@ -302,6 +303,11 @@ ul.task-list li input[type="checkbox"] {
 <h3 class="anchored" data-anchor-id="mycosporine-genes-in-23376-bfd-fungal-genomes"><a href="pathway_mycosporine/index.html">Mycosporine genes in 23,376 BFD fungal genomes</a></h3>
 <p>Search, tree placement and gain and loss for three mycosporine steps (<code>ddgs</code>, <code>omt</code>, <code>atp_grasp_ligase</code>). No step has a verified fungal reference. Every output is stamped <code>PROVISIONAL</code>.</p>
 <p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine"><code>analysis/pathway_census/reports/mycosporine/</code></a></p>
+</section>
+<section id="pigment-antioxidant-and-metal-pathways-in-23376-fungal-genomes-synthesis" class="level3">
+<h3 class="anchored" data-anchor-id="pigment-antioxidant-and-metal-pathways-in-23376-fungal-genomes-synthesis"><a href="pathway_synthesis/index.html">Pigment, antioxidant and metal pathways in 23,376 fungal genomes: synthesis</a></h3>
+<p>Joins the DHN and L-DOPA melanin, ROS, metal and laccase-family analyses on one genome set, with a BUSCO check and a focused multicopper-oxidase tree. It lists what held, what was revised and where the analyses disagree. The placed calls depend on the tree they were placed on, and three laccase placements give three different counts, so no single laccase count is quoted. All results are <code>PROVISIONAL</code>.</p>
+<p>Source: <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/synthesis"><code>analysis/pathway_census/reports/synthesis/</code></a></p>
 </section>
 <section id="circadian-clock-and-light-sensing-proteins-in-arthrobotrys-and-other-orbiliomycetes" class="level3">
 <h3 class="anchored" data-anchor-id="circadian-clock-and-light-sensing-proteins-in-arthrobotrys-and-other-orbiliomycetes"><a href="clock_light/index.html">Circadian-clock and light-sensing proteins in <em>Arthrobotrys</em> and other Orbiliomycetes</a></h3>

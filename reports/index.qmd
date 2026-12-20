@@ -81,7 +81,7 @@ Source: [`analysis/gellin_structure/`](https://github.com/1KFG/delta-gain-fungi/
 
 The evidence page for the four curated pigment knowledge bases: steps, evidence tiers per pathway,
 review errors that were caught, and an earlier DIAMOND candidate search for mycosporine genes.
-The census results are in the carotenoid, melanin and mycosporine reports; all are `PROVISIONAL`.
+The census results are in the carotenoid, melanin and mycosporine reports, and the synthesis report reads the melanin, laccase, ROS and metal results together; all are `PROVISIONAL`.
 Under the strict evidence rule no carotenoid route and no complete DHN route is above tier T3. The
 fungal mycosporine references come from one species, *Phaffia rhodozyma*.
 
@@ -125,6 +125,15 @@ Search, tree placement and gain and loss for three mycosporine steps (`ddgs`, `o
 `atp_grasp_ligase`). No step has a verified fungal reference. Every output is stamped `PROVISIONAL`.
 
 Source: [`analysis/pathway_census/reports/mycosporine/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/mycosporine)
+
+### [Pigment, antioxidant and metal pathways in 23,376 fungal genomes: synthesis](pathway_synthesis/index.html)
+
+Joins the DHN and L-DOPA melanin, ROS, metal and laccase-family analyses on one genome set, with a
+BUSCO check and a focused multicopper-oxidase tree. It lists what held, what was revised and where the
+analyses disagree. The placed calls depend on the tree they were placed on, and three laccase
+placements give three different counts, so no single laccase count is quoted. All results are `PROVISIONAL`.
+
+Source: [`analysis/pathway_census/reports/synthesis/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/pathway_census/reports/synthesis)
 
 ### [Circadian-clock and light-sensing proteins in *Arthrobotrys* and other Orbiliomycetes](clock_light/index.html)
 
