@@ -384,6 +384,6 @@ I mapped the four 8WBK structure-derived sites that share an alignment column in
 | 6.5-kb exon | `bin/exon65.py` |
 | Tree rebuild (corrected d6) | `tree9/run_tree.sh`, `tree9/hmm_to_fasta.py`; alignments `tree9/A.aln`, `B.aln`; trees `tree9/gll9A.treefile`, `gll9B.treefile` (jobs 33266839, 33266840) |
 | AU placement tests | `bin/placement_au.py`, `bin/placement_au_A.sbatch`, `bin/placement_au_B.sbatch`; `tree9/auA_placement_au.tsv`, `auB_placement_au.tsv` |
-| FoldMason | `foldmason/run.sh` (`foldmason easy-msa`, version 4.dd3c235, job 33267354), `foldmason/fm_aa.fa` |
+| FoldMason | `bin/foldmason_vs_hmmalign.py` (comparison; input `foldmason/fm_hmmalign.sto`), `foldmason/run.sh` (`foldmason easy-msa`, version 4.dd3c235, job 33267354), `foldmason/fm_aa.fa` |
 | FF, Q-x-W and HAD figures | `bin/motif_figs.py` (Figures 6–8), `bin/difphe_scan.py`, `bin/had_propagate.py`; `motif_figs/gll_motifs.tsv` |
 | Figures | [`bin/make_figs.py`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/make_figs.py) |
