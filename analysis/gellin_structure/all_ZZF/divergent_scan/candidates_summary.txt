@@ -1,0 +1,13 @@
+proteins with at least one window >= 0.985: 123
+           protein             subphylum          genus  aa_approx  n_gll_hmm  win_ge_0.9897  win_ge_0.985  max_score  pfam_ricin_copies  best_phmmer_E
+F8CE6C00_006403-T1     Chytridiomycotina Nowakowskiella       2175          6              6             9     0.9941                  1            0.0
+F58B3FB2_008053-T1     Chytridiomycotina Nowakowskiella       2550          5              7             8     0.9946                  0            0.0
+F3B19FD7_013580-T1     Chytridiomycotina  Cladochytrium       5175          5              3             8     0.9946                  0            0.0
+F3B19FD7_011026-T1     Chytridiomycotina  Cladochytrium       2400          3              3             5     0.9927                  0            0.0
+F3B19FD7_002675-T1     Chytridiomycotina  Cladochytrium       2925          5              2             5     0.9927                  0            0.0
+F9A17E9D_006175-T1       Zoopagomycotina      Zoophagus       2175          0              0             4     0.9873                  0            NaN
+F5655B54_000038-T1 Hyaloraphidiomycotina Hyaloraphidium       4875          0              0             3     0.9868                  0            NaN
+F9C71CB2_013137-T1       Glomeromycotina    Rhizophagus       8025          2              2             2     0.9917                  2            NaN
+F80EF3AC_005228-T1     Chytridiomycotina    Geranomyces       2175          0              0             2     0.9883                  1            NaN
+
+Glomeromycotina proteins with >=1 window >= 0.9897:  39 of 44 ; Pfam ricin copies among them: median 1.0

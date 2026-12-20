@@ -26,7 +26,7 @@ BLAST. (3) An absent protein in a genome means absent from the BFD gene models, 
 | Which genomes have gellin-like proteins? | Mucoromycotina and Mortierellomycotina overwhelmingly; chytrids only in Cladochytriales | Gll profile: 612 + 105 of 724 proteins; 5 chytrid proteins in 3 genomes | Strong for counts, moderate for "only" (annotated proteomes) |
 | Does *Cladochytrium tenue* have one? | Not in its proteome | 0 hits for three queries in BFD and NCBI copies; no Gll domain in any F2B5954F protein | Moderate (genome not searched) |
 | Do Dikarya ricin proteins match the gellins? | Only through short single-domain proteins, plus two *Penicillium* sp. W3 proteins | 42,227 proteins searched; 0 hits at ≥ 2,000 aa outside *Penicillium* W3 | Moderate |
-| Are there divergent gellins in other lineages with no profile hit? | Not yet known | Embedding scan of 42,230 proteins ≥ 2,000 aa is running (section 5) | Pending |
+| Are there divergent gellins in other lineages with no profile hit? | None found, but the method missed the one known divergent member | Embedding scan of 42,230 proteins ≥ 2,000 aa: only the 5 known chytrid proteins have ≥ 3 windows; *Linderina* (profile-negative) not recovered (section 5) | Weak |
 
 ## 1. Pfam ricin-B is common and not specific
 
@@ -121,14 +121,26 @@ Contig gene lists for both proteins already exist in [`gellin_a_20261211`](/bigd
 All five chytrid proteins are the *Cladochytrium replicatum* and *Nowakowskiella* family: `F3B19FD7_013580` (5 domains), `_002675` (5), `_011026` (3), `F8CE6C00_006403` (6),
 `F58B3FB2_008053` (5). *C. tenue* has no protein with a Gll hit. 428 of the 724 (59 %) also carry a Pfam ricin-B hit. Files: `gll_domains_all.tsv`, `gll_proteins_annot.tsv`.
 
-## 5. Search for divergent gellins outside the Mucoromycotina and Mortierellomycotina (in progress)
+## 5. Search for divergent gellins outside the Mucoromycotina and Mortierellomycotina
 
-Question: are there gellin-like proteins in other lineages with no profile hit? Design (`divergent_scan/`; job 33340156):
-1. Pool: all 42,230 proteins ≥ 2,000 aa from 406 genomes in lineages other than Mucoromycotina, Mortierellomycotina, Microsporidiomycotina and Dikarya (Kickxellomycotina 12,381; Chytridiomycotina 10,537; Neocallimastigomycotina 7,448; Glomeromycotina 6,777; others). 37 genomes have no protein file. I did not scan Dikarya (1.64 million proteins ≥ 2,000 aa) or Microsporidia, or any protein < 2,000 aa.
-2. Each protein is cut into 150-aa windows (step 75), embedded with ESM2-650M, and each window is scored by its highest cosine similarity to the 917 reference Gll domains from other genera.
-3. The 87 known gellins are scanned the same way (leave-genus-out) to calibrate a threshold and to check recall, including the *Linderina* protein that has no Gll-profile hit.
-4. Candidates will be proteins with several well-separated windows above the threshold that are not already known (Gll ≥ 3 domains or phmmer E ≤ 1e-10). Results will be added here.
+Question: are there gellin-like proteins in other lineages that the Gll profile does not detect? Method (`divergent_scan/`; job 33340156, 1 h 26 min on one GPU; scripts `build_targets.py`, `scan_windows.py`, `analyse_scan.py`).
 
+1. Pool: all 42,230 proteins ≥ 2,000 aa from 406 genomes in lineages other than Mucoromycotina, Mortierellomycotina, Microsporidiomycotina and Dikarya (Kickxellomycotina 12,381; Chytridiomycotina 10,537; Neocallimastigomycotina 7,448; Glomeromycotina 6,777; others). 37 genomes have no protein file. Not scanned: Dikarya (1.64 million proteins ≥ 2,000 aa), Microsporidia, and every protein < 2,000 aa.
+2. Each protein was cut into 150-aa windows (step 75; 1,536,626 windows), embedded with ESM2-650M and scored by the highest cosine similarity to 917 reference Gll domains from other genera.
+3. Calibration on the 87 known gellins, with their own genus left out. 673 of their 678 Gll domains overlap a window by ≥ 75 aa. The threshold is the 5th percentile of the best-window score of those domains: **0.9897**, so recall is about 95% by construction. None of 3,940 linker windows of the known gellins (≥ 300 aa past the last Gll domain) reaches it (99th percentile 0.9775, maximum 0.9829).
+4. A candidate needs ≥ 3 windows at least 150 aa apart at or above the threshold.
+
+| Result | Number |
+|---|---|
+| Windows at or above 0.9897 | 67 of 1,536,626 (0.004%), in 44 proteins |
+| Proteins with ≥ 3 separated windows | 4, all chytrid proteins already known (Nowakowskiella F8CE6C00_006403 and F58B3FB2_008053; Cladochytrium F3B19FD7_013580 and _011026). The fifth known chytrid, F3B19FD7_002675, has 2 windows (5 at 0.985) |
+| Other proteins with a window ≥ 0.9897 | 39: 38 with one window, all Glomeromycotina (35 with one Gll hit, 3 with none), and one with two windows |
+| The protein with two windows | *Rhizophagus* F9C71CB2_013137, 8,025 aa: two N-terminal ricin-B/Gll domains (3–155, 201–320), then three C2 domains (334–428, 779–871, 1233–1330). This is not a gellin architecture (no array, no linker) |
+
+**Reading.** No gellin-like array was found outside the known chytrid proteins. The result is limited in two ways.
+- **The method did not recover the one known divergent member.** *Linderina pennispora* F43C8248_006593 (4,401 aa; phmmer E 2.8e-13; no Gll profile hit) has a best window of 0.9644, which is below the linker 99th percentile (0.9775). So the scan's sensitivity to profile-negative members is 0 of 1 in the only test available, and a negative scan result does not show that divergent gellins are absent.
+- **A single high window is weak evidence.** Generic ricin-B domains from proteins with no Gll hit reach 0.9892 at their 99th percentile and 0.9911 at their maximum (embedding pilot, set A). Windows between about 0.985 and 0.99 cannot be told from generic ricin-B domains. At 0.985, 123 proteins have a window and 7 have ≥ 3 (5 known; two new, both with no Pfam ricin hit: *Zoophagus* F9A17E9D_006175, 2,175 aa, max 0.9873; *Hyaloraphidium* F5655B54_000038, 4,875 aa, max 0.9868). At 0.98, 428 proteins have ≥ 3, which is not informative. I found no principled threshold between these.
+The scan added nothing the Gll profile had not already found in these lineages. Tables: `divergent_scan/candidates_ge_0.985.tsv`, `analyse_scan_output.txt`, `candidates_summary.txt`.
 
 ## Negative results
 
@@ -165,7 +177,7 @@ Question: are there gellin-like proteins in other lineages with no profile hit? 
 | `ricin_domains.parquet`, `ricin_proteins_annot.parquet` | Pfam ricin census | [`bin/01_ricin_census.sh`](bin/01_ricin_census.sh) |
 | [`dikarya_ricin/`](dikarya_ricin/) | Dikarya control (`ph.tbl`, `ph_hits_annot.tsv`) | [`bin/04_dikarya_ricin_phmmer.sh`](bin/04_dikarya_ricin_phmmer.sh) |
 | [`gll_bfd_wide/`](gll_bfd_wide/) | Gll search (`shards/`, `gll_domains_all.tsv`, `gll_proteins_annot.tsv`) | job 33311600; [`bin/05_gll_extract.sh`](bin/05_gll_extract.sh) |
-| [`divergent_scan/`](divergent_scan/) | embedding scan scripts (results pending) | job 33340156 |
+| [`divergent_scan/`](divergent_scan/) | embedding scan scripts, calibration output, candidate tables (window scores, 1.5 million rows, not committed) | job 33340156 |
 | [`alignment/selected.tsv`](alignment/selected.tsv) | the 87 proteins chosen for the alignment | session; see the companion report |
 | [`../GCA_026954515/`](../GCA_026954515/) | *C. tenue* searches | [`bin/02_ctenue_search.sh`](bin/02_ctenue_search.sh) |
 
