@@ -1,0 +1,19 @@
+---
+title: "Gellins: Gll-domain proteins across fungal genomes"
+subtitle: "Where they occur, how the domains and the C-terminal HAD-like domain are arranged, and what the trees do and do not show"
+date: 2026-12-20
+date-modified: today
+author: "Stajich Lab"
+toc-depth: 3
+---
+
+::: {.callout-note}
+## Where this comes from
+
+The source of truth is
+[`analysis/gellin_structure/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure)
+in the repository. This page renders its `SUMMARY_gellin_findings.md`, so the two cannot drift.
+The four detailed reports, the trees, the alignments and the scripts are linked from the text.
+:::
+
+{{< include ../../analysis/gellin_structure/SUMMARY_gellin_findings.md >}}

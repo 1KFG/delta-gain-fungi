@@ -6,7 +6,7 @@ Giant ricin-B-like "gellin" proteins (Mucoromycota): a ten-domain β-trefoil "Gl
 
 | Report | Question | Read it for |
 |---|---|---|
-| [`REPORT_chytrid_vs_mucor_gellin_architecture.md`](REPORT_chytrid_vs_mucor_gellin_architecture.md) | Does the chytrid *Cladochytrium replicatum* protein share the Mucor gellin architecture, structure and gene model? | Single-protein structures (ESMFold, Foldseek), the 401-domain tree, RNA-seq check of the chytrid gene model, position profiles G1–G10 |
+| [`REPORT.md`](REPORT.md) | Does the chytrid *Cladochytrium replicatum* protein share the Mucor gellin architecture, structure and gene model? | Single-protein structures (ESMFold, Foldseek), the 401-domain tree, RNA-seq check of the chytrid gene model, position profiles G1–G10 |
 | [`all_ZZF/REPORT_gellin_family_distribution.md`](all_ZZF/REPORT_gellin_family_distribution.md) | Where does the family occur in BFD, and is Pfam ricin-B a marker for it? | Pfam ricin-B census, phmmer search of 796 genomes, Dikarya control, Gll profile search of all 23,412 proteomes, divergent-gellin embedding scan |
 | [`all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md`](all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md) | How do the Gll domains align and group, is the di-phenylalanine motif conserved, and which proteins have the HAD-like domain? | Full-length and domain alignments, aligner comparison, trees, domain-number test, F-F scoring, HAD by profile and by structure, embedding pilot, per-genus architecture PDF |
 | [`GLL_HMM.md`](GLL_HMM.md) | What is the Gll profile and what are its limits? | Provenance, no cutoffs or negative set, known gaps, rerun command |
