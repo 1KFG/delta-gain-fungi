@@ -249,7 +249,7 @@ Chytrid d2, d4, d5, d6 and d7 fall in the same G4+G5+G7+G9+G10 neighbourhood in 
 
 ### Placement tests (AU) {#placement-au}
 
-For each chytrid domain I removed it from the ML tree and regrafted it on the stem of G1–G10 and of the Mortierellomycota clade. I then ran an approximately-unbiased test on the 12 trees (`bin/placement_au.py`; branch lengths re-optimised, model fixed). The outgroup is not tested, because it is not a clade.
+For each chytrid domain I removed it from the ML tree and regrafted it on the stem of G1–G10 and on the stem of the smallest clade that holds all Mortierellomycota leaves ("Mort" below). I then ran an approximately-unbiased test on the 12 trees (`bin/placement_au.py`; branch lengths re-optimised, model fixed). The outgroup is not tested, because it is not a clade.
 
 | Domain | Positions not rejected (p-AU ≥ 0.05), tree B | Same, tree A |
 |---|---|---|
@@ -264,7 +264,7 @@ For each chytrid domain I removed it from the ML tree and regrafted it on the st
 
 **What this supports.** No chytrid domain is placed at one Mucorales position by either alignment. d4 is the most constrained. For d1, d3 and dX, other positions fit as well as the ML position. This agrees with the UFBoot values and with the negative result on position.
 
-**Caveats.** Each alternative is one manual regraft, not a tree search. The d2 Mortierellomycota graft changed from p-AU 0.14 to 0.87 when I changed how the script picks the stem; I have not checked whether the branch moved. The first version of the test could not graft onto G1, because the tree has no root there; the fix re-roots on the opposite clade. Jobs 33358360 and 33358361; results in `tree9/auA_placement_au.tsv` and `auB_placement_au.tsv`.
+**Caveats.** Each alternative is one manual regraft, not a tree search. **"Mort" is not a Mortierellomycota position.** The Mortierellomycota domains do not form a clade in tree B. The smallest clade that holds all of them has 239 leaves from four groups (Chytridiomycota, Mortierellomycota, Mucoromycota, outgroup). For d2, grafting on that stem gives the same log-likelihood as the ML tree (−54,023.32 in both), so it is a near-ML position and says nothing about Mortierellomycota. The first version of the script used a larger clade (267 leaves) and gave p-AU 0.14; the second gave 0.87. The change is explained by the stem choice, not by a bug in the test. Read the "Mort" rows as "broad mixed clade". The first version of the test could not graft onto G1, because the tree has no root there; the fix re-roots on the opposite clade. Jobs 33358360 and 33358361; results in `tree9/auA_placement_au.tsv` and `auB_placement_au.tsv`.
 
 ### Alignment improvement {#alignment-improvement}
 
@@ -275,6 +275,8 @@ The mafft alignment is 46 % gaps and the trimmed profile alignment is 10 %. Both
 3. **Not done:** a second outgroup, more taxa, per-position partitions and a model-sensitivity test.
 
 **FoldMason.** FoldMason aligns many structures at once. It converts each structure to a string in the 3Di structural alphabet, builds a guide tree and aligns all strings together (`foldmason easy-msa <structure folder> <prefix> <tmp>`; `--report-mode 1` adds a per-column LDDT report). I ran version 4.dd3c235 on 22 ESMFold domain models: chytrid d1–d7 and dX, Mucor G1–G10, three *E. parvispora* domains and 6LCI_A (`foldmason/`). The run took 4 s. The alignment has 224 columns and a gap fraction of 0.39. That is higher than the profile alignment, because the *E. parvispora* and 6LCI models carry long N-terminal tails. The three conserved Q-x-W columns come out in the same place as in the profile alignment. **Not done:** a column-by-column comparison with the hmmalign alignment, and a tree on the FoldMason alignment. I do not claim that FoldMason improves the tree.
+
+**FoldMason versus hmmalign.** I realigned the 22 sequences to the Gll profile with `hmmalign` and compared residue pairs (two residues in one column). FoldMason has 25,649 aligned pairs, hmmalign has 23,082, and 14,094 are shared (F1 0.58 over all pairs). Per sequence pair, the median F1 is 0.70 (range 0.00–0.93; n = 231); chytrid–Mucor pairs have a median of 0.74 (n = 80) and Mucor–Mucor pairs 0.79 (n = 45). At the Nguyen FF site, the two methods put the same residue opposite Mucor F124 for 13 of 21 other domains and for F125 for 13 of 21. They differ for chytrid d1 (FoldMason: T and G; hmmalign: L and F) and d7, for Mucor G3, G7 and G8, and for the three *E. parvispora* domains. Neither method gives FF to any chytrid domain. The two alignments disagree on about 40 % of aligned pairs, so a tree on the FoldMason alignment could differ. I did not test which alignment is more correct.
 
 ### Di-phenylalanine and Q-x-W {#diphe}
 
@@ -353,7 +355,7 @@ I mapped the four 8WBK structure-derived sites that share an alignment column in
 - No null set for the Gll profile from non-gellin ricin-B proteins.
 - The tree has 401 domains from 26 species (13 Mucorales genera plus 6 species chosen from chytrid neighbours, 7 Mortierellomycota species), one IQ-TREE run, one outgroup protein, and no alignment-trimming or model-sensitivity test. UFBoot values are not independent of each other.
 - No test of the HGT, contamination or rate hypotheses for d1.
-- No column-by-column comparison of the FoldMason alignment with the hmmalign alignment; no tree on the FoldMason alignment; the FoldMason test has 22 structures. The AU placement test skips the outgroup and uses one manual regraft per position; the d2 Mortierellomycota graft is unchecked.
+- No tree on the FoldMason alignment, and the FoldMason test has 22 structures. The FoldMason and hmmalign alignments agree on 58 % of residue pairs (F1); I did not test which is more correct. The AU placement test skips the outgroup and uses one manual regraft per position. Its "Mort" candidate is a broad mixed clade.
 - The one-column offset between the Fig. 7 alignment and the other session's `gll_domains_87.match.afa` at the FF site is unexplained.
 - The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.
 - No sequence-level motif alignment of the HAD-like domain; motifs were read from structure alignments to three references.
