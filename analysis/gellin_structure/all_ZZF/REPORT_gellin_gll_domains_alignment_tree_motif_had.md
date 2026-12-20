@@ -69,7 +69,7 @@ Reading. `gappy -g 0.5` keeps 96.1% of Gll residues, but 73.9% of its columns ar
 
 The MAFFT alignment above is a **full-length protein alignment**. A second alignment uses only the Gll domains. `domain_alignment/` holds it:
 the 678 domains (hmmsearch i-E ≤ 1e-3) in the 87 proteins were cut out (`extract_align_domains.py`) and aligned to `gll.hmm` with
-`hmmalign --trim` (HMMER 3.4). The HMM has 149 match states. The file `gll_domains_87.hmmalign.sto` has 402 columns: 149 match and 253 insert columns.
+`hmmalign --trim` (HMMER 3.4). The exact command line was not saved. On 2026-12-20 I re-ran `hmmalign [--trim] --amino domain_alignment/gll.hmm domain_alignment/gll_domains_87.faa` on one domain (`F87CA122_011990_Mucor_piriformis/7-160`) with HMMER 3.3.2 and 3.4. Both gave 147 residues in the 149 match columns and SFFARR at column 112, as in `gll_domains_87.match.afa`. Another session aligning the same domain gets SFFARR at column 111 and 146 residues; the cause is not found. The HMM has 149 match states. The file `gll_domains_87.hmmalign.sto` has 402 columns: 149 match and 253 insert columns.
 `gll_domains_87.match.afa` keeps the 149 match columns.
 
 | Check | Result |
