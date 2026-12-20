@@ -1,5 +1,5 @@
 #!/usr/bin/python3.12
-"""Motif tables and figures 6-8 for REPORT_chytrid_vs_mucor_gellin_architecture.md. Run from analysis/gellin_structure after:
+"""Motif tables and figures 6-8 for REPORT.md. Run from analysis/gellin_structure after:
   hmmalign --amino -o motif_figs/domains_notrim.sto bfd/gll.hmm tree9/domains.fa   (no --trim, so every residue keeps its index)
   bin/had_propagate.py (had_motifs/tails.aln, tail_motifs.tsv)
 Writes motif_figs/gll_motifs.tsv, figures/out/fig6_architecture_motifs.*, fig7_gll_alignment.*, fig8_had_sites.*"""
