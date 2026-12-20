@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.31">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Stajich Lab">
+<meta name="dcterms.date" content="2026-12-20">
+
+<title>Gellins: Gll-domain proteins across fungal genomes – DeltaGain Reports</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e1a5c8363afafaef2c763b6775fbf3ca.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-c6aa55ccafe579b599e1c08b0f990df4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">DeltaGain Reports</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Overview</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../delta_gain/index.html"> 
+<span class="menu-text">Delta-gain funnel</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../y1000_deposition/index.html"> 
+<span class="menu-text">Y1000+ deposition</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../upo_clades/index.html"> 
+<span class="menu-text">UPO clades</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mucor_secretome.html"> 
+<span class="menu-text">Mucor effectors</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../gellin_family/index.html" aria-current="page"> 
+<span class="menu-text">Gellins (summary)</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../gellin_structure/index.html"> 
+<span class="menu-text">Gellin structure</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pigments.html"> 
+<span class="menu-text">Fungal pigments</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_corpus.html"> 
+<span class="menu-text">Pathways and corpus</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_carotenoid/index.html"> 
+<span class="menu-text">Carotenoid genes</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-biosynthetic-gene-clusters" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Biosynthetic gene clusters</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-biosynthetic-gene-clusters">    
+        <li>
+    <a class="dropdown-item" href="../bgc/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_lite/index.html">
+ <span class="dropdown-text">antiSMASH on BFD genomes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_regions/index.html">
+ <span class="dropdown-text">Contig edge and unannotated regions</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_gcf/index.html">
+ <span class="dropdown-text">Gene-cluster families</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_sharing/index.html">
+ <span class="dropdown-text">Shared and unique clusters</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../antismash_validated/index.html">
+ <span class="dropdown-text">Validated-cluster protein search</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_melanin/index.html"> 
+<span class="menu-text">Melanin genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_mycosporine/index.html"> 
+<span class="menu-text">Mycosporine genes</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pathway_synthesis/index.html"> 
+<span class="menu-text">Pathway synthesis</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../clock_light/index.html"> 
+<span class="menu-text">Clock and light genes</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#short-answer" id="toc-short-answer" class="nav-link active" data-scroll-target="#short-answer">Short answer</a></li>
+  <li><a href="#what-a-gellin-is-and-how-many-bfd-has" id="toc-what-a-gellin-is-and-how-many-bfd-has" class="nav-link" data-scroll-target="#what-a-gellin-is-and-how-many-bfd-has">1. What a gellin is, and how many BFD has</a></li>
+  <li><a href="#chytrids-and-other-lineages" id="toc-chytrids-and-other-lineages" class="nav-link" data-scroll-target="#chytrids-and-other-lineages">2. Chytrids and other lineages</a>
+  <ul class="collapse">
+  <li><a href="#the-cladochytrium-replicatum-protein-in-the-chytrid-report" id="toc-the-cladochytrium-replicatum-protein-in-the-chytrid-report" class="nav-link" data-scroll-target="#the-cladochytrium-replicatum-protein-in-the-chytrid-report">The <em>Cladochytrium replicatum</em> protein in the chytrid report</a></li>
+  </ul></li>
+  <li><a href="#the-had-like-domain" id="toc-the-had-like-domain" class="nav-link" data-scroll-target="#the-had-like-domain">3. The HAD-like domain</a></li>
+  <li><a href="#the-di-phenylalanine-motif" id="toc-the-di-phenylalanine-motif" class="nav-link" data-scroll-target="#the-di-phenylalanine-motif">4. The di-phenylalanine motif</a></li>
+  <li><a href="#domain-numbers-and-the-gll-domain-tree" id="toc-domain-numbers-and-the-gll-domain-tree" class="nav-link" data-scroll-target="#domain-numbers-and-the-gll-domain-tree">5. Domain numbers and the Gll domain tree</a>
+  <ul class="collapse">
+  <li><a href="#chytrid-domains-do-not-follow-the-rule" id="toc-chytrid-domains-do-not-follow-the-rule" class="nav-link" data-scroll-target="#chytrid-domains-do-not-follow-the-rule">Chytrid domains do not follow the rule</a></li>
+  <li><a href="#two-sets-of-domain-labels-for-the-same-chytrid-protein" id="toc-two-sets-of-domain-labels-for-the-same-chytrid-protein" class="nav-link" data-scroll-target="#two-sets-of-domain-labels-for-the-same-chytrid-protein">Two sets of domain labels for the same chytrid protein</a></li>
+  </ul></li>
+  <li><a href="#divergent-gellins-outside-the-known-lineages" id="toc-divergent-gellins-outside-the-known-lineages" class="nav-link" data-scroll-target="#divergent-gellins-outside-the-known-lineages">6. Divergent gellins outside the known lineages</a></li>
+  <li><a href="#the-gll-profile" id="toc-the-gll-profile" class="nav-link" data-scroll-target="#the-gll-profile">7. The Gll profile</a></li>
+  <li><a href="#figures" id="toc-figures" class="nav-link" data-scroll-target="#figures">Figures</a></li>
+  <li><a href="#trees-and-data-files" id="toc-trees-and-data-files" class="nav-link" data-scroll-target="#trees-and-data-files">Trees and data files</a></li>
+  <li><a href="#negative-results" id="toc-negative-results" class="nav-link" data-scroll-target="#negative-results">Negative results</a></li>
+  <li><a href="#numbers-that-differ-between-reports" id="toc-numbers-that-differ-between-reports" class="nav-link" data-scroll-target="#numbers-that-differ-between-reports">Numbers that differ between reports</a></li>
+  <li><a href="#what-would-change-these-conclusions" id="toc-what-would-change-these-conclusions" class="nav-link" data-scroll-target="#what-would-change-these-conclusions">What would change these conclusions</a></li>
+  <li><a href="#not-done-here" id="toc-not-done-here" class="nav-link" data-scroll-target="#not-done-here">Not done here</a></li>
+  <li><a href="#reports-behind-this-page" id="toc-reports-behind-this-page" class="nav-link" data-scroll-target="#reports-behind-this-page">Reports behind this page</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Gellins: Gll-domain proteins across fungal genomes</h1>
+<p class="subtitle lead">Where they occur, how the domains and the C-terminal HAD-like domain are arranged, and what the trees do and do not show</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Stajich Lab </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Published</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">December 20, 2026</p>
+    </div>
+  </div>
+  
+    <div>
+    <div class="quarto-title-meta-heading">Modified</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date-modified">December 19, 2026</p>
+    </div>
+  </div>
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Where this comes from
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The source of truth is <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure"><code>analysis/gellin_structure/</code></a> in the repository. This page renders its <code>SUMMARY_gellin_findings.md</code>, so the two cannot drift. The four detailed reports, the trees, the alignments and the scripts are linked from the text.</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+What this page is, and where it stops being reliable
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This page is a summary of four working reports on the “gellin” protein family. It adds no new analysis. Every number is copied from one of the reports listed in <a href="#reports-behind-this-page">Reports behind this page</a>.</p>
+<p><strong>Terms.</strong> <em>Gellin</em>: a very large protein with an N-terminal array of ricin-B-like “Gll” domains, a long low-complexity linker and a C-terminal HAD-like domain (Nguyen et al.&nbsp;2021, Curr Biol 31:271). <em>Gll profile</em>: the profile HMM used here to find Gll domains. <em>Gellin-like</em>: the working definition in these reports, a protein with three or more Gll profile hits. <em>BFD</em>: the lab database of fungal genomes. <em>UFBoot</em>: ultrafast bootstrap support from IQ-TREE.</p>
+<p><strong>Data.</strong> The Gll profile search covered 23,412 BFD proteomes (about 253.9 M proteins). The detailed comparisons use 87 selected proteins and their 678 Gll domains.</p>
+<p><strong>Limits.</strong></p>
+<ol type="1">
+<li>All work is computational. Nothing was tested at the bench.</li>
+<li>The Gll profile was built from 7 domains of one <em>Mucor</em> protein. It has no negative set and no curated cutoff.</li>
+<li>A protein that is absent from a genome here is absent from the BFD gene models. That does not show it is absent from the genome.</li>
+<li>Gene models were checked with RNA-seq for one protein only (<code>F3B19FD7_013580</code>). That check found one error.</li>
+<li>Structure results are single-sequence ESMFold models of single domains and 300-aa windows. No full-length model was made.</li>
+<li>The 678-domain tree and the 87-protein tree have no outgroup. Their roots carry no evidence.</li>
+<li>The reports do not agree on every count. <a href="#numbers-that-differ-between-reports">Numbers that differ between reports</a> lists each case.</li>
+</ol>
+</div>
+</div>
+<section id="short-answer" class="level2">
+<h2 class="anchored" data-anchor-id="short-answer">Short answer</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Answer</th>
+<th>Evidence</th>
+<th>Strength</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>(a) What is a gellin, and how widespread is it?</td>
+<td>A protein with a Gll domain array, a linker and (in the published description) a C-terminal HAD-like domain. 724 BFD proteins in 373 genomes have ≥ 3 Gll domains</td>
+<td>Gll profile search of 23,412 proteomes, i-E ≤ 1e-3 (family report §4)</td>
+<td>Strong for the counts. The ≥ 3 rule is a working definition, not a tested cutoff</td>
+</tr>
+<tr class="even">
+<td>(b) Is it limited to Mucoromycotina and Mortierellomycotina?</td>
+<td>Almost. 717 of the 724 proteins are in those two subphyla. 5 are in chytrids (3 genomes). 2 are in one <em>Penicillium</em> genome and are unexplained</td>
+<td>612 + 105 + 5 + 2 = 724 (family report §4)</td>
+<td>Strong for the counts. Moderate for “only”: annotated proteomes were searched, not genomes</td>
+</tr>
+<tr class="odd">
+<td>(c) Is the C-terminal HAD-like domain present in all?</td>
+<td>No.&nbsp;46 of 87 selected proteins have a HAD-like fold in the model. 0 of 20 Mortierellomycotina proteins have one</td>
+<td>ESMFold windows compared with 3 HAD enzymes by Foldseek; 0 of 84 linker control windows hit (domain report §10)</td>
+<td>Moderate. No hit in a model does not prove the domain is absent</td>
+</tr>
+<tr class="even">
+<td>(d) Is the di-phenylalanine motif conserved?</td>
+<td>In domain 1 of Mucoromycotina: 59 of 61. In chytrids: 2 of 5. In Mortierellomycotina: 0 of 20</td>
+<td>Residues at profile match columns 113–114 (domain report §8)</td>
+<td>Moderate. This is a call from one profile alignment</td>
+</tr>
+<tr class="odd">
+<td>(e) Do domain numbers d1 … d10 mean the same thing across genera?</td>
+<td>Mostly, for d1–d5. Not for chytrid domains</td>
+<td>The nearest domain in another genus has the same number for 566 of 678 domains (83.5%); shuffled numbers give about 11% (domain report §9)</td>
+<td>Moderate. It does not show one-to-one orthology</td>
+</tr>
+<tr class="even">
+<td>(f) Where do chytrid domains belong in the tree?</td>
+<td>Not resolved, except domain 1</td>
+<td>678-domain tree: 7 of 24 chytrid domains join non-chytrid domains at UFBoot ≥ 95. 401-domain tree: <em>C. replicatum</em> d1 joins the Mucorales G1 clade at UFBoot 90 (domain report §9; chytrid report §Gene tree)</td>
+<td>Weak. All chytrid domains sit on long branches</td>
+</tr>
+<tr class="odd">
+<td>(g) Are there divergent gellins outside the known lineages?</td>
+<td>None found. The scan missed the one known divergent protein</td>
+<td>Embedding scan of 42,230 proteins ≥ 2,000 aa from 406 genomes; sensitivity 0 of 1 (family report §5)</td>
+<td>Weak. A negative scan does not show absence</td>
+</tr>
+<tr class="even">
+<td>(h) Is the Gll profile accurate, and does it need a version 2?</td>
+<td>Accuracy was not measured. No version 2 was built</td>
+<td>No truth set exists. The profile alignment agrees with five aligners at F1 0.83–0.90 (domain report §5–6). Two reports list a rebuilt profile as work that would change the conclusions</td>
+<td>Not established</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="what-a-gellin-is-and-how-many-bfd-has" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-gellin-is-and-how-many-bfd-has">1. What a gellin is, and how many BFD has</h2>
+<p><strong>The Gll profile finds 724 proteins with three or more Gll domains in 373 of 23,412 BFD proteomes</strong> (family report §4).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Subphylum</th>
+<th>Proteins with ≥ 3 Gll domains</th>
+<th>Genomes</th>
+<th>Most domains in one protein</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mucoromycotina</td>
+<td>612</td>
+<td>274</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>Mortierellomycotina</td>
+<td>105</td>
+<td>95</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>Chytridiomycotina</td>
+<td>5</td>
+<td>3</td>
+<td>6</td>
+</tr>
+<tr class="even">
+<td>Pezizomycotina (<em>Penicillium</em> sp. W3)</td>
+<td>2</td>
+<td>1</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The search gave 5,398 proteins with ≥ 1 Gll domain in 1,029 genomes (family report §4).</li>
+<li>A single hit is not informative. 4,573 proteins have exactly one domain, and their median length is 181 aa (GLL_HMM.md, callout).</li>
+<li>Pfam ricin-B is not a marker for this family. 49,688 BFD proteins carry a Pfam ricin-B domain (in 12,089 of 24,354 genomes). 428 of the 724 gellin-like proteins (59%) carry one, so 41% do not (family report §1 and §4).</li>
+<li>The array is not always ten domains. Mucoromycotina proteins have up to 10, Mortierellomycotina up to 8, and chytrid proteins 3 to 6 at this cutoff (family report §4).</li>
+</ul>
+</section>
+<section id="chytrids-and-other-lineages" class="level2">
+<h2 class="anchored" data-anchor-id="chytrids-and-other-lineages">2. Chytrids and other lineages</h2>
+<p><strong>Five chytrid proteins in three genomes are gellin-like. All are in <em>Cladochytrium replicatum</em> and <em>Nowakowskiella</em></strong> (family report §4).</p>
+<ul>
+<li>The proteins are <code>F3B19FD7_013580</code> (5 domains), <code>F3B19FD7_002675</code> (5) and <code>F3B19FD7_011026</code> (3) from <em>C. replicatum</em>, and <code>F8CE6C00_006403</code> (6) and <code>F58B3FB2_008053</code> (5) from two <em>Nowakowskiella</em> genomes.</li>
+<li><em>Cladochytrium tenue</em> has no hit. Three queries gave 0 hits against the BFD and NCBI proteomes. The genome sequence was not searched (family report §3).</li>
+<li>A phmmer search of 796 genomes found the same five chytrid proteins in 3 of 83 Chytridiomycotina genomes (family report §2).</li>
+<li>One Kickxellomycotina protein, <em>Linderina pennispora</em> <code>F43C8248_006593</code> (4,401 aa), matches one phmmer query at E 2.8e-13. It has no Gll profile hit. It was not examined further (family report §2).</li>
+<li>Two <em>Penicillium</em> sp. W3 proteins have 10 and 8 Gll domains (<code>FEC17BD2_006398</code>, <code>FEC17BD2_002046</code>). The reports did not test whether this is contamination, horizontal transfer or a mis-assigned genome (family report §3).</li>
+<li>No other Dikarya protein ≥ 2,000 aa matched, among the 42,227 Agaricomycotina and Pezizomycotina proteins with a Pfam ricin hit that were searched (family report §3).</li>
+</ul>
+<section id="the-cladochytrium-replicatum-protein-in-the-chytrid-report" class="level3">
+<h3 class="anchored" data-anchor-id="the-cladochytrium-replicatum-protein-in-the-chytrid-report">The <em>Cladochytrium replicatum</em> protein in the chytrid report</h3>
+<p>The chytrid protein of <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/REPORT.md">REPORT.md</a> is <code>F3B19FD7_013580</code> (<em>Cladochytrium replicatum</em> JEL 714, 5,075 aa in BFD). It is the same protein as <code>F3B19FD7_013580</code> in the other reports.</p>
+<ul>
+<li><strong>The order of parts is the same as in the <em>Mucor lusitanicus</em> gellin</strong>: a Gll array (residues 7–1672), a linker (1673–4817) and a HAD-like domain (4818–5038) (chytrid report §Domain architecture).</li>
+<li><strong>BFD keeps a 330-bp intron that RNA-seq shows is spliced.</strong> 307 reads splice it out. The BFD protein therefore has about 110 extra residues at 1319–1428. The corrected protein has 4,965 aa. All 17 BFD introns that JGI shares have exact-junction reads (49–646 each). One 6.5-kb internal exon is unresolved (chytrid report §Gene model).</li>
+<li>The other four chytrid proteins were not checked for the same problem (domain report §9).</li>
+</ul>
+</section>
+</section>
+<section id="the-had-like-domain" class="level2">
+<h2 class="anchored" data-anchor-id="the-had-like-domain">3. The HAD-like domain</h2>
+<p><strong>A HAD-like fold was found in 46 of 87 selected proteins (53%), not in all</strong> (domain report §10).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Called HAD-like</th>
+<th>No reference hit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mucoromycotina (61)</td>
+<td>43</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td>Mortierellomycotina (20)</td>
+<td>0</td>
+<td>20</td>
+</tr>
+<tr class="odd">
+<td>Chytridiomycotina (5)</td>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Kickxellomycotina (1)</td>
+<td>0</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The criterion is a Foldseek TM-score ≥ 0.5 (normalised by the 300-aa window) and E ≤ 1e-3 to one of three HAD enzymes, in either C-terminal window. None of the 84 linker control windows hit (best control TM 0.16).</li>
+<li>A sequence search with 11 Pfam HAD profiles found a hit in 26 of 87 proteins (last 800 aa) and in 6 of 87 (full length). The database had 87 sequences, so these E-values are lenient (domain report §7).</li>
+<li>The 41 proteins with no hit have lower model confidence (median window pLDDT 0.49 versus 0.78) and are shorter (median 2,802 aa versus 6,351 aa). The result for them is “no HAD-like fold in the last 350 aa of the model”. Truncated gene models were not ruled out.</li>
+<li>13 of the 20 Mortierellomycotina windows have a PARP/ARTD-like structure as their best PDB hit. This was not examined further.</li>
+<li>In the two-protein comparison, both proteins keep the motif I Asp. The chytrid keeps 1 of 6 reference-conserved polar positions and <em>Mucor</em> 2 of 6. The report makes no claim about catalytic activity (chytrid report §C-terminal HAD-like domain).</li>
+</ul>
+</section>
+<section id="the-di-phenylalanine-motif" class="level2">
+<h2 class="anchored" data-anchor-id="the-di-phenylalanine-motif">4. The di-phenylalanine motif</h2>
+<p>Nguyen et al.&nbsp;2021 report that two phenylalanines (F124, F125) in the <em>Mucor</em> GllA-1 domain are needed for membrane localisation in yeast. In the profile alignment the pair is at match columns 113–114 (domain report §8).</p>
+<ul>
+<li><strong>Domain 1 has F-F in 59 of 61 Mucoromycotina proteins, 2 of 5 chytrid proteins and 0 of 20 Mortierellomycotina proteins.</strong></li>
+<li>The two chytrid proteins with F-F are the <em>Nowakowskiella</em> proteins. The <em>C. replicatum</em> domains have L-F.</li>
+<li>In all 20 Mortierellomycotina proteins, domain 1 has no residue at those columns. This is an alignment call. The loops were not inspected by structure.</li>
+<li>Domain 2 has a different di-aromatic pair in 56 of 86 proteins and F-F in 1.</li>
+<li>The reports did not test membrane binding. They did not score the second motif that the paper describes in Gll-6.</li>
+</ul>
+</section>
+<section id="domain-numbers-and-the-gll-domain-tree" class="level2">
+<h2 class="anchored" data-anchor-id="domain-numbers-and-the-gll-domain-tree">5. Domain numbers and the Gll domain tree</h2>
+<p>The domain number is the order of the Gll hits along the protein (d1 is nearest the N-terminus). The test asks whether the nearest domain in the tree, in a different protein, has the same number (domain report §9).</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Neighbours allowed</th>
+<th>Same number</th>
+<th>Shuffled numbers: median (95th percentile)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Any other protein</td>
+<td>599 of 678 (88.3%)</td>
+<td>77 (94)</td>
+</tr>
+<tr class="even">
+<td>Other genera only</td>
+<td>566 of 678 (83.5%)</td>
+<td>75 (92)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The agreement is high for d1–d5 (72–84 of 84–86 domains) and lower for d6–d9 (25–61 of 39–79). For d10 it is 0 of 10.</li>
+<li><strong>The numbers are a useful label across genera for d1–d5. They do not show one-to-one orthology of every position.</strong></li>
+<li>Within Mucorales, per-position profiles (G1–G10) placed 10 of 10 <em>Mucor</em> domains correctly. The same test fails for Mortierellomycota domains, so it cannot assign positions beyond Mucorales (chytrid report §Position assignment).</li>
+</ul>
+<section id="chytrid-domains-do-not-follow-the-rule" class="level3">
+<h3 class="anchored" data-anchor-id="chytrid-domains-do-not-follow-the-rule">Chytrid domains do not follow the rule</h3>
+<p><strong>In the 678-domain tree, only 7 of 24 chytrid domains join non-chytrid domains at UFBoot ≥ 95</strong> (domain report §9, check dated 2026-12-20; <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/chytrid_placement.tsv"><code>chytrid_placement.tsv</code></a>).</p>
+<ul>
+<li>The 7 are four domain-1 domains (one group with one non-chytrid d1; UFBoot 97), <em>Nowakowskiella</em> <code>F8CE6C00_006403</code> domain 2 (97), and the last domain of two <em>Cladochytrium</em> proteins (98).</li>
+<li>The other 17 of 24 join at UFBoot 44–72. These placements are not resolved.</li>
+<li>The nearest non-chytrid domain has the same number as the chytrid domain in 9 of 24 cases. For all 678 domains the figure is 599 (88.3%).</li>
+<li>Chytrid terminal branches have a median of 0.28 substitutions per site (range 0.11–1.67). The median for all other domains is 0.02. Long-branch attraction is possible for every chytrid placement.</li>
+<li>An earlier version of the domain report said that chytrid domains sit next to Mucoromycotina clusters of the same number. The tree does not support that statement. <strong>This page does not assign any chytrid domain to a specific Mucoromycotina position.</strong></li>
+</ul>
+<p>The 401-domain tree of the chytrid report gives the same answer for <code>F3B19FD7_013580</code>. Its d1 joins the Mucorales G1 clade at UFBoot 90. The other domains join at UFBoot 28–54 (chytrid report §Gene tree, table). An earlier 293-domain run placed d1 at UFBoot 49, so the d1 support depends on the sampling. The domain report also reads the tree9 AU tests as not rejecting 4 of 10 alternative positions for d1, 8 of 10 for d2 and 10 of 10 for d5 (domain report §9). None of the four reports describes the tree9 methods; the files are linked below.</p>
+</section>
+<section id="two-sets-of-domain-labels-for-the-same-chytrid-protein" class="level3">
+<h3 class="anchored" data-anchor-id="two-sets-of-domain-labels-for-the-same-chytrid-protein">Two sets of domain labels for the same chytrid protein</h3>
+<p>The labels for <code>F3B19FD7_013580</code> differ between the reports. Do not compare a “dN” across them.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Chytrid report (REPORT.md)</th>
+<th>678-domain tree (domain report)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Labels</td>
+<td>d1–d7 by position, plus dX at residues 227–355</td>
+<td>Order of the hits at i-E ≤ 1e-3</td>
+</tr>
+<tr class="even">
+<td>Number of domains</td>
+<td>7 plus dX</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>Last domain</td>
+<td>d7 (1535–1672 in BFD; 1425–1562 in the corrected protein)</td>
+<td>“d5” (1535–1672 in BFD)</td>
+</tr>
+<tr class="even">
+<td>Weak d6 (E 0.029)</td>
+<td>Included</td>
+<td>Not included (above the cutoff)</td>
+</tr>
+<tr class="odd">
+<td>Outgroup</td>
+<td>9 non-gellin ricin-B repeats</td>
+<td>None; midpoint root for display only</td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="divergent-gellins-outside-the-known-lineages" class="level2">
+<h2 class="anchored" data-anchor-id="divergent-gellins-outside-the-known-lineages">6. Divergent gellins outside the known lineages</h2>
+<p>The scan cut 42,230 proteins ≥ 2,000 aa (406 genomes outside Mucoromycotina, Mortierellomycotina, Microsporidiomycotina and Dikarya) into 1,536,626 windows. It scored each window by ESM2 embedding similarity to 917 reference Gll domains. The threshold was 0.9897. A candidate needed ≥ 3 separated windows (family report §5).</p>
+<ul>
+<li>67 of 1,536,626 windows reached the threshold, in 44 proteins.</li>
+<li>4 proteins had ≥ 3 windows. All 4 are known chytrid gellin-like proteins. The fifth known chytrid protein had 2 windows.</li>
+<li><strong>The scan found no new gellin-like array. It also failed to recover <em>Linderina</em> <code>F43C8248_006593</code>, the one known protein with no Gll profile hit</strong> (best window 0.9644). Its sensitivity to profile-negative members is 0 of 1.</li>
+<li>At a lower threshold (0.985), two more proteins have ≥ 3 windows: <em>Zoophagus</em> <code>F9A17E9D_006175</code> and <em>Hyaloraphidium</em> <code>F5655B54_000038</code>. Windows in that range cannot be told from generic ricin-B domains, so these are not calls.</li>
+<li>Dikarya, Microsporidia and all proteins &lt; 2,000 aa were not scanned.</li>
+</ul>
+</section>
+<section id="the-gll-profile" class="level2">
+<h2 class="anchored" data-anchor-id="the-gll-profile">7. The Gll profile</h2>
+<p>The profile (<code>NAME Gll</code>, 149 match states) was built from 7 <em>Mucor</em> domains. The build command is not recorded (GLL_HMM.md).</p>
+<ul>
+<li><strong>Accuracy is not measured.</strong> No structure-based truth set exists for these domains (domain report §6).</li>
+<li>Agreement with other aligners: F1 0.83–0.90 against five aligners over the 678 domains. This is agreement, not accuracy.</li>
+<li>Q-x-W motifs: 98% of the 1,512 motifs fall in three match columns (42, 86, 134). Every aligner gives the same result, so this check is weak.</li>
+<li>The alignment check is circular. The 678 domains were found by the same profile that aligns them.</li>
+<li>Detection is weaker in chytrids. The weakest <em>C. replicatum</em> domain calls reach E 4.3e-5 and 0.029 (chytrid report §Question and answer).</li>
+<li><strong>The reports differ on a version 2.</strong> The domain report §6 says no check showed a case that needs one. The family report, the domain report (“What would change these conclusions”) and GLL_HMM.md all name a profile rebuilt from Mucoromycotina, Mortierellomycotina and chytrid domains, with a non-gellin ricin-B negative set, as work that would settle the single-domain hits and the weak chytrid domains. No version 2 exists.</li>
+</ul>
+</section>
+<section id="figures" class="level2">
+<h2 class="anchored" data-anchor-id="figures">Figures</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig1_architecture.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 1. Domain architecture of the <em>Mucor</em> and <em>C. replicatum</em> proteins.</figcaption>
+</figure>
+</div>
+<p><em>Source: chytrid report, Figure 1. <strong>Evidence that the order Gll array → linker → HAD-like domain is the same in both proteins.</strong> It is not evidence that the chytrid protein has ten domains: its 7 calls include two weak ones (d2, d5) and one marginal one (d6, E = 0.029). Coordinates are those of the BFD protein, which keeps the 330-bp intron. <a href="figures/out/fig1_architecture.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5_gll_ggtree_circular.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5. The 401-domain Gll tree, with position and phylum rings.</figcaption>
+</figure>
+</div>
+<p><em>Source: chytrid report, Figure 5. Rooted on 9 non-gellin ricin-B repeats. Black dots: UFBoot ≥ 95. <strong>Evidence that the Mucorales position blocks are contiguous (G6 breaks into several blocks) and that all eight chytrid tips sit on long terminal branches (1.00–2.37 substitutions per site; Mucorales median 0.18).</strong> It is not evidence for the chytrid placements, whose supports are low. <a href="figures/out/fig5_gll_ggtree_circular.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig5b_gll_ggtree_rect.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 5b. The same 401-domain tree with every tip labelled.</figcaption>
+</figure>
+</div>
+<p><em>Source: chytrid report, Figure 5b. Same tree and rooting as Figure 5. <strong>Use it to look up one tip, not to read placements.</strong> Chytrid tips are labelled d1–d7 and dX. <a href="figures/out/fig5b_gll_ggtree_rect.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig6_architecture_motifs.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 6. Motif positions on the two proteins.</figcaption>
+</figure>
+</div>
+<p><em>No source report has a caption for this figure; this caption describes what the figure draws (script <code>bin/motif_figs.py</code>, commit f958a63 of the other gellin session). It shows the</em> Mucor <em>protein (5,174 aa) and the corrected chytrid protein (4,965 aa; labels d1–d7 and dX by position, as in REPORT.md). Red diamonds mark the F-F site of Nguyen et al.&nbsp;2021 (GllA-1 F124/F125, in the stretch SFFARR); triangles mark Q-x-W motifs; purple bars mark structure-mapped HAD sites. <strong>Evidence for where the motifs lie along each protein.</strong> A filled symbol means the full motif is present, an open symbol that only part of it is. At the F-F site, </em>Mucor* domain G1 has F-F (filled) and G2 has one F (open). The chytrid d1 and d3 each have one F (open: LF and FA). Calls come from one profile alignment and were not checked by structure. An earlier version of this figure boxed the N-terminal WFFIK pair instead of the Nguyen site; it was replaced. <a href="figures/out/fig6_architecture_motifs.pdf">PDF</a>*</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig7_gll_alignment.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 7. Gll domains of three proteins aligned to the Gll profile.</figcaption>
+</figure>
+</div>
+<p><em>No source report has a caption for this figure; this caption describes what the figure draws. Rows: the 8 corrected chytrid domains, the 10</em> Mucor <em>domains and 6</em> Entomortierella parvispora *domains, at the profile match columns. Boxes mark three Q-x-W sites and the F-F site of Nguyen et al.&nbsp;2021 (red box, columns 112–113 in this figure’s numbering). **Evidence that the Q-x-W columns line up across the three proteins, that the SFFARR stretch of* Mucor *G1 sits in the red box, and that short chytrid domains (dX, d5, d6) do not cover the whole profile.<strong> At the red box, <em>Mucor</em> G1 reads F-F, chytrid d1 reads L-F and chytrid d3 reads F-A. All 6 <em>E. parvispora</em> domains have a gap there. It is not evidence that the alignment is correct: there is no truth set (section 7). </strong>Column numbers differ by one between this figure and the domain report.** This figure puts SFFARR at columns 111–116, so F-F is at 112–113. The domain report puts F-F at 113–114 in its own 678-domain alignment (SFFARR starts at column 112 in 10 of 10 domains that contain it). The other gellin session attributes the shift to different profiles, but <code>bfd/gll.hmm</code> and <code>all_ZZF/gll_bfd_wide/gll.hmm</code> are byte-identical (<code>cmp</code>), so that is not the cause. The cause is not found. The residues are the same. The four reports do not name the* E. parvispora <em>protein shown. <a href="figures/out/fig7_gll_alignment.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figures/out/fig8_had_sites.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 8. Residues at four reference HAD sites.</figcaption>
+</figure>
+</div>
+<p><em>No source report has a caption for this figure; this caption describes what the figure draws. One row per protein; columns are four sites of the 8wbk reference enzyme (motif I Asp 8, motif I Thr/Ser 12, D183, S223). Green = same residue as the reference. <strong>Evidence for which reference residues each protein has at structure-mapped positions.</strong> It is not evidence for or against catalytic activity. The residues come from predicted models, so an alignment register error would change them. The reports give no counts for this figure, so this page gives none. <a href="figures/out/fig8_had_sites.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png" class="img-fluid figure-img"></p>
+<figcaption>Figure A. Ring view of the 678-domain Gll tree.</figcaption>
+</figure>
+</div>
+<p><em>Source: domain report §9. Rings, inside to outside: subphylum, domain number, F-F call at match columns 113–114. <strong>Evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.</strong> The tree has no outgroup. The midpoint root is for display only. <a href="all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png" class="img-fluid figure-img"></p>
+<figcaption>Figure B. Unrooted view of the 678-domain Gll tree.</figcaption>
+</figure>
+</div>
+<p><em>Source: domain report §9. Tip colour is domain number, shape is subphylum, red ring is F-F. <strong>Evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.</strong> It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. <a href="all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf">PDF</a></em></p>
+<p>Linked, not embedded:</p>
+<ul>
+<li><a href="all_ZZF/figures/gellin_architecture_by_genus.pdf">Architecture of all 87 proteins, one panel per genus</a> (51 genera, 9 pages). The scale is common to a page, not to the file. A hatched box means “no HAD-like hit in the model”, not “no domain”.</li>
+<li>Zoomed views of the 678-domain tree with every tip labelled: <a href="all_ZZF/figures/gll_domain_tree/C_rect_Chytridiomycotina.pdf">Chytridiomycotina (24 domains)</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mortierellomycotina.pdf">Mortierellomycotina (123)</a>, Mucoromycotina (531) in three parts: <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part1of3.pdf">1</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part2of3.pdf">2</a>, <a href="all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part3of3.pdf">3</a>. Each zoom is a sub-tree cut from the midpoint-rooted tree.</li>
+</ul>
+</section>
+<section id="trees-and-data-files" class="level2">
+<h2 class="anchored" data-anchor-id="trees-and-data-files">Trees and data files</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>What</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>678-domain tree (IQ-TREE, Q.YEAST+R7, 149 columns, no outgroup)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/gll_domains.treefile"><code>gll_domains.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/gll_domains.contree"><code>gll_domains.contree</code></a></td>
+</tr>
+<tr class="even">
+<td>Tip labels and domain numbers for that tree</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/domain_index.tsv"><code>domain_index.tsv</code></a></td>
+</tr>
+<tr class="odd">
+<td>Chytrid placements in that tree (24 rows)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/chytrid_placement.tsv"><code>chytrid_placement.tsv</code></a></td>
+</tr>
+<tr class="even">
+<td>87-protein full-length tree (1,676 columns, no outgroup)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/tree/gappy02.treefile"><code>gappy02.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/tree/gappy02.contree"><code>gappy02.contree</code></a></td>
+</tr>
+<tr class="odd">
+<td>401-domain tree (26 species, rooted on non-gellin ricin-B repeats)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/gll8.treefile"><code>tree8/gll8.treefile</code></a></td>
+</tr>
+<tr class="even">
+<td>tree9 (rebuild with the corrected d6; two alignments, A and B)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.treefile"><code>gll9A.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.contree"><code>gll9A.contree</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.treefile"><code>gll9B.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.contree"><code>gll9B.contree</code></a></td>
+</tr>
+<tr class="odd">
+<td>tree9 AU tests of chytrid placements</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/auB_placement_au.tsv"><code>auB_placement_au.tsv</code></a></td>
+</tr>
+<tr class="even">
+<td>Gll profile HMM (frozen copy used for the BFD-wide search)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll.hmm"><code>all_ZZF/gll_bfd_wide/gll.hmm</code></a>; original <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bfd/gll.hmm"><code>bfd/gll.hmm</code></a></td>
+</tr>
+<tr class="odd">
+<td>Gll hits over all of BFD</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_proteins_annot.tsv"><code>gll_proteins_annot.tsv</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_domains_all.tsv"><code>gll_domains_all.tsv</code></a></td>
+</tr>
+<tr class="even">
+<td>The 87 selected proteins</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/selected.tsv"><code>alignment/selected.tsv</code></a></td>
+</tr>
+<tr class="odd">
+<td>678-domain alignment (profile alignment; 149 match columns)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.hmmalign.sto"><code>gll_domains_87.hmmalign.sto</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.match.afa"><code>gll_domains_87.match.afa</code></a>; folder <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure/all_ZZF/domain_alignment"><code>domain_alignment/</code></a></td>
+</tr>
+<tr class="even">
+<td>Full-length alignment trim used for the 87-protein tree</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/clipkit/gappy02.faa"><code>clipkit/gappy02.faa</code></a></td>
+</tr>
+<tr class="odd">
+<td>Di-phenylalanine calls</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/diphe_scores.tsv"><code>diphe_scores.tsv</code></a> (per domain), <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/diphe_by_protein.tsv"><code>diphe_by_protein.tsv</code></a></td>
+</tr>
+<tr class="even">
+<td>HAD-like calls by structure</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/had_structure/had_window_scores.tsv"><code>had_window_scores.tsv</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/had_structure/had_summary.txt"><code>had_summary.txt</code></a></td>
+</tr>
+<tr class="odd">
+<td>HAD profile search</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure/all_ZZF/had_check"><code>had_check/</code></a></td>
+</tr>
+<tr class="even">
+<td>Divergent-gellin scan candidates (threshold 0.985)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/divergent_scan/candidates_ge_0.985.tsv"><code>candidates_ge_0.985.tsv</code></a></td>
+</tr>
+<tr class="odd">
+<td>phmmer family hits (6,839 rows)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/phmmer_hits_annot.tsv"><code>phmmer_hits_annot.tsv</code></a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="negative-results" class="level2">
+<h2 class="anchored" data-anchor-id="negative-results">Negative results</h2>
+<ol type="1">
+<li><strong>Pfam ricin-B does not mark the family.</strong> 41% of the 724 gellin-like proteins have no Pfam ricin-B hit, and 4 of the 5 chytrid proteins have none (family report §2, §4).</li>
+<li><strong>No homologue in the <em>C. tenue</em> proteome.</strong> 0 hits for three queries (family report §3).</li>
+<li><strong>No new gellin-like array in the divergent scan,</strong> and the scan missed the one known profile-negative protein (family report §5).</li>
+<li><strong>No HAD-like hit in 41 of 87 proteins,</strong> including all 20 Mortierellomycotina proteins. This is a result on models, not proof of absence (domain report §10).</li>
+<li><strong>The HAD profile search misses about half of the structure calls:</strong> 26 of 87 against 46 of 87 (domain report §7, §10).</li>
+<li><strong>No F-F pair in Mortierellomycotina domain 1</strong> (0 of 20) (domain report §8).</li>
+<li><strong>Chytrid domain placements are not resolved.</strong> 17 of 24 join at UFBoot 44–72 in the 678-domain tree (domain report §9).</li>
+<li><strong>Predicted structure does not separate Gll domains from other ricin-B repeats.</strong> Non-gellin ricin-B units score a median TM of 0.73 against the <em>Mucor</em> domains (n = 30), against 0.79 for <em>Mucor</em> paralogs (n = 45) (chytrid report §Negative results).</li>
+<li><strong>Position assignment (G1–G10) fails beyond Mucorales</strong> (chytrid report §Position assignment).</li>
+<li><strong>The aligners do not differ in a way that matters here.</strong> Agreement with the profile is 0.883–0.898 for the top three (domain report §5).</li>
+<li><strong>The BFD gene model of <code>F3B19FD7_013580</code> has one error</strong> (the 330-bp intron) (chytrid report §Gene model).</li>
+</ol>
+</section>
+<section id="numbers-that-differ-between-reports" class="level2">
+<h2 class="anchored" data-anchor-id="numbers-that-differ-between-reports">Numbers that differ between reports</h2>
+<ul>
+<li><strong>Chytrid genomes with a gellin-like protein: 1 of 83 or 3 of 83.</strong> The chytrid report counts 1, with the criteria length ≥ 3,000 aa and ≥ 4 Gll hits. The family report counts 3 genomes (5 proteins), with ≥ 3 Gll hits and no length rule. The family report is the later and wider search.</li>
+<li><strong>Gll domains in <code>F3B19FD7_013580</code>: 7 plus dX, or 5.</strong> The chytrid report counts 6 hits at E ≤ 4.3e-5, plus d6 at E = 0.029, plus dX from a gap scan. The family and domain reports count 5 hits at i-E ≤ 1e-3. The two searches used different database sizes for the E-value (9.5 M proteins and 253,877,499), so the same domain has a different E-value in each.</li>
+<li><strong>HAD-like: 46 of 87, 26 of 87 and 6 of 87.</strong> These are three methods on the same proteins: structure, profile search of the last 800 aa, and profile search of the full length. The domain report §7 once said the structure call was made for 2 proteins only. That sentence is corrected (2026-12-20); §10 covers all 87.</li>
+<li><strong>HAD score counts add to 88, not 87.</strong> “43 at 0.6 or higher, 4 at 0.5–0.6, 41 with no hit” includes the <em>Mucor</em> control protein (domain report §10).</li>
+<li><strong>Divergent scan: 4 or 5 chytrid proteins with ≥ 3 windows.</strong> At the threshold 0.9897 it is 4; at 0.985 it is 5 (family report §5). The summary table of the family report is corrected to say 4 of 5 (2026-12-20).</li>
+<li><strong>Chytrid support in the 401-domain tree: “58” or 54.</strong> The chytrid report’s text gives a range of 28–58. Its table shows 28, 33, 45 and 54.</li>
+<li><strong>Size of BFD.</strong> The chytrid report says 23,680 genomes. The Gll search used 23,412 proteomes. The Pfam census counts 24,354 genomes. The reports do not explain the differences.</li>
+<li><strong>Mortierellomycotina genomes with a member: 42 or 95 of 100.</strong> 42 is from phmmer, a stricter filter. 95 is from the Gll profile. The family report says to use the profile count.</li>
+<li><strong>Taxon names.</strong> The chytrid report uses phylum names (Mucoromycota, Mortierellomycota). The other reports use subphylum names (Mucoromycotina, Mortierellomycotina). The groups meant are the same in these reports.</li>
+</ul>
+</section>
+<section id="what-would-change-these-conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="what-would-change-these-conclusions">What would change these conclusions</h2>
+<ul>
+<li><strong>A <code>tblastn</code> of <code>F3B19FD7_013580</code> against the <em>C. tenue</em> genome</strong> (<code>GCA_026954515.1</code>). A hit would mean annotation missed the gene.</li>
+<li><strong>A rebuilt Gll profile</strong> from Mucoromycotina, Mortierellomycotina and chytrid domains, with a non-gellin ricin-B negative set. It would settle the single-domain hits and the weak chytrid domains.</li>
+<li><strong>Gene-model checks of the 41 proteins with no HAD-like hit,</strong> and folding of their whole C-terminal region. Truncated models would lower the count of true absences.</li>
+<li><strong>A rooted domain tree with more taxa and a second outgroup,</strong> with UFBoot ≥ 95 for the chytrid domains. Present supports are 28–58 (401-domain tree) and 44–72 for 17 of 24 domains (678-domain tree).</li>
+<li><strong>A truth set of divergent gellins</strong> for the embedding scan. The only test case today is one protein, and the scan missed it.</li>
+<li><strong>Contig-level checks of the two <em>Penicillium</em> sp. W3 proteins</strong> (read coverage, neighbouring genes, GC).</li>
+<li><strong>A structure-based alignment check</strong> (models of selected domains superposed on a ricin-B structure) to measure the accuracy of the profile alignment.</li>
+<li><strong>Long-read transcript evidence across the 6.5-kb exon</strong> of <code>F3B19FD7_013580</code>, to rule out a fusion of two genes in the linker.</li>
+</ul>
+</section>
+<section id="not-done-here" class="level2">
+<h2 class="anchored" data-anchor-id="not-done-here">Not done here</h2>
+<ul>
+<li>No bench work.</li>
+<li>No full-length or inter-domain structure model.</li>
+<li>No RNA-seq check of any gene model except <code>F3B19FD7_013580</code>. The other four chytrid proteins are unchecked.</li>
+<li>No rebuild of the 678-domain tree with the corrected <code>F3B19FD7_013580</code> protein.</li>
+<li>No test of horizontal transfer, contamination or rate differences for the chytrid proteins or the <em>Penicillium</em> proteins.</li>
+<li>No search of the <em>C. tenue</em> genome sequence.</li>
+<li>No scan of Dikarya, Microsporidia or proteins &lt; 2,000 aa for divergent gellins.</li>
+<li>No Glomeromycotina protein among the 87.</li>
+<li>No scoring of the Gll-6 hydrophobic motif from the paper.</li>
+<li>No membrane-binding or HAD activity test.</li>
+<li>No version 2 of the Gll profile and no negative set for it.</li>
+<li>No written description, in the four reports, of Figures 6–8 or of the tree9 methods.</li>
+</ul>
+</section>
+<section id="reports-behind-this-page" class="level2">
+<h2 class="anchored" data-anchor-id="reports-behind-this-page">Reports behind this page</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Report</th>
+<th>Question it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/REPORT.md"><code>REPORT.md</code></a> (“chytrid report”)</td>
+<td>Does the <em>C. replicatum</em> protein <code>F3B19FD7_013580</code> share the architecture, domain structure and a supported gene model with the <em>Mucor lusitanicus</em> gellin?</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/REPORT_gellin_family_distribution.md"><code>all_ZZF/REPORT_gellin_family_distribution.md</code></a> (“family report”)</td>
+<td>Which BFD genomes have gellin-like proteins, is Pfam ricin-B a marker, and are there divergent members elsewhere?</td>
+</tr>
+<tr class="odd">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md"><code>all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md</code></a> (“domain report”)</td>
+<td>How do the 678 Gll domains of 87 proteins align and group, is the F-F motif conserved, and which proteins have the HAD-like domain?</td>
+</tr>
+<tr class="even">
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/GLL_HMM.md"><code>GLL_HMM.md</code></a></td>
+<td>What is the Gll profile, what does it detect, and where does it stop being reliable?</td>
+</tr>
+</tbody>
+</table>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+        const codeEl = trigger.previousElementSibling.cloneNode(true);
+        for (const childEl of codeEl.children) {
+          if (isCodeAnnotation(childEl)) {
+            childEl.remove();
+          }
+        }
+        return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

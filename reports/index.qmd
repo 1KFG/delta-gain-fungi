@@ -57,6 +57,14 @@ This analysis has moved to the MorenoLab repository. This page now carries a sho
 summary and a link to the new location. The full analysis is lab-only until the paper is
 published.
 
+### [Gellins: Gll-domain proteins across fungal genomes](gellin_family/index.html)
+
+The summary page for the gellin work: how widespread the Gll-domain array is across the BFD genomes, the
+C-terminal HAD-like domain, the di-phenylalanine motif, the domain trees, and the limits of each result.
+It links the figures, the trees and the four detailed reports. The page that follows is one of those reports.
+
+Source: [`analysis/gellin_structure/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure)
+
 ### [Gellin of *Cladochytrium replicatum* versus *Mucor lusitanicus*](gellin_structure/index.html)
 
 A test of whether a 5,075-aa chytrid protein is a homolog of the Mucoromycota "Gellin": architecture, sequence and

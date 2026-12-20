@@ -8,7 +8,7 @@ Results of searching it over all of BFD are in [`all_ZZF/REPORT_gellin_family_di
 
 `bfd/gll.hmm` was built from **7 domains of one Mucor protein**, with no negative (non-gellin ricin-B) set and no curated
 cutoff. It detects Gll domains in other Mucoromycotina well, in Mortierellomycotina moderately and in the chytrid
-Cladochytriales weakly (best domain per protein i-E 8.2e-10 to 2.7e-18; the weaker domains reach 4.3e-5 per `REPORT_chytrid_vs_mucor_gellin_architecture.md`). A **single** hit is not diagnostic: 4,573 proteins with exactly one domain
+Cladochytriales weakly (best domain per protein i-E 8.2e-10 to 2.7e-18; the weaker domains reach 4.3e-5 per `REPORT.md`). A **single** hit is not diagnostic: 4,573 proteins with exactly one domain
 at i-E ≤ 1e-3 have a median length of 181 aa. Treat three or more domains in one protein as the working definition of a gellin-like array.
 Nothing here was tested at the bench.
 :::
@@ -41,9 +41,9 @@ Pfam's `Ricin_B_lectin` and `RicinB_lectin_2` miss 41 % of the ≥ 3-domain prot
 
 ## Known gaps
 
-1. **Mucor-only training set.** Mucor E-values are self-hits; they cannot be compared with chytrid E-values (also noted in [`REPORT_chytrid_vs_mucor_gellin_architecture.md`](REPORT_chytrid_vs_mucor_gellin_architecture.md), Gll counts section).
+1. **Mucor-only training set.** Mucor E-values are self-hits; they cannot be compared with chytrid E-values (also noted in [`REPORT.md`](REPORT.md), Gll counts section).
 2. **No null set.** The report's own "not done" list says the same. Proteins with one or two domains (4,674 proteins) are mostly short single ricin-B proteins.
-3. **Position assignment fails beyond Mucorales** (`REPORT_chytrid_vs_mucor_gellin_architecture.md`, "Position assignment"): Mortierellomycota domains 2–5 all land on G3.
+3. **Position assignment fails beyond Mucorales** (`REPORT.md`, "Position assignment"): Mortierellomycota domains 2–5 all land on G3.
 4. **Two *Penicillium* proteins** hit as arrays (see `all_ZZF/REPORT_gellin_family_distribution.md`); I did not check whether they are contamination.
 
 ## How to rerun
@@ -64,4 +64,4 @@ Pass `--domtblout` to a file and send stdout to `/dev/null`; the BFD-wide script
 | [`bfd/gll_domains_rep.aln`](bfd/gll_domains_rep.aln), [`bfd/gll_domains_rep.nwk`](bfd/gll_domains_rep.nwk) | 401-domain representative alignment and tree used in the *C. replicatum* vs *Mucor* report |
 | [`bfd/pos/`](bfd/pos/) | Per-position profiles G1–G10 (Mucorales only, Mucor species left out) |
 | [`bfd/gellin_candidates.tsv`](bfd/gellin_candidates.tsv) | 501 BFD gellin candidates from the earlier (smaller) search |
-| [`REPORT_chytrid_vs_mucor_gellin_architecture.md`](REPORT_chytrid_vs_mucor_gellin_architecture.md) | The *C. replicatum* vs *Mucor lusitanicus* comparison that defines the Gll array + linker + HAD-like architecture |
+| [`REPORT.md`](REPORT.md) | The *C. replicatum* vs *Mucor lusitanicus* comparison that defines the Gll array + linker + HAD-like architecture |

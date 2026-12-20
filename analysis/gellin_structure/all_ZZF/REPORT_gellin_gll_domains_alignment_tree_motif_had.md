@@ -17,7 +17,7 @@ easy-to-find members; no Glomeromycotina protein is included. (2) There is **no 
 domain alignment is judged only against a profile built from 7 *Mucor* domains. (3) The trees are unrooted; there is no outgroup. (4) The HAD-like and
 di-phenylalanine calls come from single ESMFold windows and from one profile alignment. (5) The embedding pilot cannot show better sensitivity than the profile,
 because its positives and negatives were defined by the profile. The earlier report on the *C. replicatum* and *Mucor* proteins is
-[`../REPORT_chytrid_vs_mucor_gellin_architecture.md`](../REPORT_chytrid_vs_mucor_gellin_architecture.md).
+[`../REPORT.md`](../REPORT.md).
 :::
 
 ## Question and answer
@@ -69,7 +69,7 @@ Reading. `gappy -g 0.5` keeps 96.1% of Gll residues, but 73.9% of its columns ar
 
 The MAFFT alignment above is a **full-length protein alignment**. A second alignment uses only the Gll domains. `domain_alignment/` holds it:
 the 678 domains (hmmsearch i-E ≤ 1e-3) in the 87 proteins were cut out (`extract_align_domains.py`) and aligned to `gll.hmm` with
-`hmmalign --trim` (HMMER 3.4). The HMM has 149 match states. The file `gll_domains_87.hmmalign.sto` has 402 columns: 149 match and 253 insert columns.
+`hmmalign --trim` (HMMER 3.4). The exact command line was not saved. On 2026-12-20 I re-ran `hmmalign [--trim] --amino domain_alignment/gll.hmm domain_alignment/gll_domains_87.faa` on one domain (`F87CA122_011990_Mucor_piriformis/7-160`) with HMMER 3.3.2 and 3.4. Both gave 147 residues in the 149 match columns and SFFARR at column 112, as in `gll_domains_87.match.afa`. Another session aligning the same domain gets SFFARR at column 111 and 146 residues; the cause is not found. The HMM has 149 match states. The file `gll_domains_87.hmmalign.sto` has 402 columns: 149 match and 253 insert columns.
 `gll_domains_87.match.afa` keeps the 149 match columns.
 
 | Check | Result |
@@ -132,7 +132,7 @@ The BFD Pfam table has **no** HAD-family hit for any of the 87 proteins (i-E ≤
 | Last 800 aa of each protein | 26 of 87 (Hydrolase 25, Hydrolase_like 2; best i-E 8e-9) |
 
 The searched database has 87 sequences, so these E-values are lenient: at BFD size (about 2.5 × 10⁸ proteins) most would not be significant. The C-terminal hits lie about 70–270 residues from the protein end, which matches where the earlier report placed the HAD-like domain. The full-length search found fewer proteins because the whole-sequence score is diluted by the 3,000-aa linker.
-**Answer: a HAD profile hit exists in at most 26 of 87 proteins (30%); for the other 61 the profiles detect nothing at this threshold. This does not show that the other 61 lack the domain.** The earlier report found the domain by Foldseek on ESMFold windows, because sequence profiles are weak here. That structure-based call has been made for 2 proteins only.
+**Answer: a HAD profile hit exists in at most 26 of 87 proteins (30%); for the other 61 the profiles detect nothing at this threshold. This does not show that the other 61 lack the domain.** The earlier report found the domain by Foldseek on ESMFold windows, because sequence profiles are weak here. The structure-based call for all 87 proteins is in section 10 (46 of 87 HAD-like).
 Not done: ESMFold and Foldseek on the C-terminal window of all 87 proteins.
 
 ## 8. Di-phenylalanine motif (Nguyen et al. 2021)
@@ -146,7 +146,7 @@ Scoring (`bin/07_score_diphe.py`; output `domain_alignment/diphe_scores.tsv`, `d
 | d1 | 86 | 61 | 0 | 3 | 0 | 20 | 2 |
 | d2 | 86 | 1 | 56 | 3 | 2 | 21 | 3 |
 | d3 | 86 | 0 | 1 | 3 | 36 | 44 | 2 |
-| d4–d10 | 405 | 0 | 0 | 2 | 189 | 191 | 23 |
+| d4–d10 | 420 | 0 | 0 | 2 | 181 | 191 | 46 |
 
 Domain 1 by subphylum: Mucoromycotina 59 of 61 have F-F; Chytridiomycotina 2 of 5 (the two *Nowakowskiella* proteins; the *C. replicatum* domains have L-F); Mortierellomycotina 0 of 20, all 20 *deleted*. In the Mortierellomycotina d1 loop the two aromatic residues are absent (the loop reads D-G-D-[gap]-A-T-R) and no other aromatic sits nearby.
 By protein, 62 of 86 have at least one F-F or di-aromatic domain, and all 62 have F-F in domain 1 (61) or in domain 2 (1). All 20 Mortierellomycotina and 3 of 5 chytrid proteins have none; 1 of 61 Mucoromycotina has none.

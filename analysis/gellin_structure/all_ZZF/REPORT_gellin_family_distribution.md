@@ -10,7 +10,7 @@ toc-depth: 3
 ::: {.callout-note}
 ## What this is, and where it stops being reliable
 
-A computational survey of one protein family (the giant ricin-B-like "gellin" proteins, see [`../REPORT_chytrid_vs_mucor_gellin_architecture.md`](../REPORT_chytrid_vs_mucor_gellin_architecture.md) and
+A computational survey of one protein family (the giant ricin-B-like "gellin" proteins, see [`../REPORT.md`](../REPORT.md) and
 [`../GLL_HMM.md`](../GLL_HMM.md)) over the BFD proteomes. Nothing here was tested at the bench, and no gene model was inspected.
 Three limits matter. (1) The Gll profile was built from 7 domains of one Mucor protein, has no negative set and no cutoff,
 so only proteins with **three or more** domains are treated as gellin-like. (2) The phmmer family search used four query
@@ -26,7 +26,7 @@ BLAST. (3) An absent protein in a genome means absent from the BFD gene models, 
 | Which genomes have gellin-like proteins? | Mucoromycotina and Mortierellomycotina overwhelmingly; chytrids only in Cladochytriales | Gll profile: 612 + 105 of 724 proteins; 5 chytrid proteins in 3 genomes | Strong for counts, moderate for "only" (annotated proteomes) |
 | Does *Cladochytrium tenue* have one? | Not in its proteome | 0 hits for three queries in BFD and NCBI copies; no Gll domain in any F2B5954F protein | Moderate (genome not searched) |
 | Do Dikarya ricin proteins match the gellins? | Only through short single-domain proteins, plus two *Penicillium* sp. W3 proteins | 42,227 proteins searched; 0 hits at ≥ 2,000 aa outside *Penicillium* W3 | Moderate |
-| Are there divergent gellins in other lineages with no profile hit? | None found, but the method missed the one known divergent member | Embedding scan of 42,230 proteins ≥ 2,000 aa: only the 5 known chytrid proteins have ≥ 3 windows; *Linderina* (profile-negative) not recovered (section 5) | Weak |
+| Are there divergent gellins in other lineages with no profile hit? | None found, but the method missed the one known divergent member | Embedding scan of 42,230 proteins ≥ 2,000 aa: only 4 of the 5 known chytrid proteins have ≥ 3 windows (the fifth has 2); *Linderina* (profile-negative) not recovered (section 5) | Weak |
 
 ## 1. Pfam ricin-B is common and not specific
 
@@ -164,7 +164,7 @@ The scan added nothing the Gll profile had not already found in these lineages. 
 
 ## Corrections to what I said earlier in this session
 
-- I called `FC41EFBB_001843` the "Ento gellin" and "*Entomophthora*". It is an *Entomortierella parvispora* protein with no Gll profile hit; the earlier report uses it as a **non-gellin** ricin-B control ([`../REPORT_chytrid_vs_mucor_gellin_architecture.md`](../REPORT_chytrid_vs_mucor_gellin_architecture.md), caveats).
+- I called `FC41EFBB_001843` the "Ento gellin" and "*Entomophthora*". It is an *Entomortierella parvispora* protein with no Gll profile hit; the earlier report uses it as a **non-gellin** ricin-B control ([`../REPORT.md`](../REPORT.md), caveats).
 - I first described the *C. replicatum* candidates as unannotated with no demonstrated link to gellins. The Gll profile gives them 3–5 domains each, and the earlier report had already compared `_013580` with the *Mucor* gellin.
 
 ## Files and how they were made
