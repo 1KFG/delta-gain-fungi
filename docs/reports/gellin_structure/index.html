@@ -259,7 +259,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 19, 2026</p>
+      <p class="date-modified">December 21, 2026</p>
     </div>
   </div>
     
@@ -295,7 +295,7 @@ What this is, and where it stops being reliable
 <div class="callout-body-container callout-body">
 <p>A working computational comparison of two proteins. <strong>Terms.</strong> <em>Gellin</em>: a very large Mucoromycota protein (4,135–9,414 aa) with ten N-terminal ricin-B-like “Gll” domains, a long repetitive linker and a C-terminal HAD-like domain, as described in the source paper excerpt supplied to this project. <em>BFD</em>: the lab’s database of 23,680 fungal genomes. <em>pLDDT</em>: ESMFold’s per-residue confidence, here on a 0–1 scale. <em>TM-score</em>: structural similarity; above 0.5 means the same fold. The proteins compared are <code>F3B19FD7_013580-T1</code> (<em>Cladochytrium replicatum</em> JEL 714, Chytridiomycota, 5,075 aa) and <code>F750FE6D_010098-T1</code> (<em>Mucor lusitanicus</em> CBS 277.49, Mucoromycota, 5,174 aa; identical to KAF1799416.1 over its first 2,300 aa). This chytrid protein is one of 5 chytrid proteins with at least 3 Gll domains. They occur in 3 of the 83 Chytridiomycota genomes searched (family report); only this one is compared here, and its evolutionary origin is not tested here. Nothing here was tested at the bench. All structures are single-sequence ESMFold predictions of individual domains and 300-aa windows. <strong>No full-length or inter-domain model was made</strong>, and the Boltz-2 multi-repeat models from earlier runs (pTM 0.23–0.47) are not used as evidence.</p>
 <p><strong>Short answer.</strong> The two proteins share the same ordered architecture: an N-terminal array of ricin-B-like Gll domains, a ~3,000-aa low-complexity linker, and a C-terminal HAD-like domain. That supports homology at the family and architecture level. It does not establish that the chytrid Gll domains are position-for-position orthologs of Mucor G1–G10: only chytrid domain 1 is placed confidently (as G1). Predicted structure alone cannot separate Gellin Gll domains from other ricin-B repeats, and the position test loses power at large evolutionary distance (§<a href="#negative-results">Negative results</a>).</p>
-<p><strong>Checks added after the first version.</strong> (1) <em>Transcript check:</em> public RNA-seq from the same strain supports the chytrid gene (all 17 shared introns have spliced reads), but the BFD model keeps a 330-bp intron that the reads splice out, so the BFD protein carries about 110 extra residues between d6 and d7 (§<a href="#gene-model">Gene model</a>). (2) <em>Gap scan:</em> one extra, degenerate Gll domain lies at residues 227–355; the other 11 gaps hold none. (3) <em>HAD motifs:</em> both proteins keep the motif I Asp; the chytrid keeps 1 of 6 reference-conserved polar positions and Mucor 2 of 6. (4) <em>Gene tree:</em> in a 401-domain maximum-likelihood tree, chytrid d1 joins the Mucorales G1 clade at UFBoot 90; no other chytrid domain is placed above UFBoot 54 (§<a href="#gene-tree">Gene tree</a>).</p>
+<p><strong>Checks added after the first version.</strong> (1) <em>Transcript check:</em> public RNA-seq from the same strain supports the chytrid gene (all 17 shared introns have spliced reads), but the BFD model keeps a 330-bp intron that the reads splice out, so the BFD protein carries about 110 extra residues between d6 and d7 (§<a href="#gene-model">Gene model</a>). (2) <em>Gap scan:</em> one extra, degenerate Gll domain lies at residues 227–355; the other 11 gaps hold none. (3) <em>HAD motifs:</em> both proteins keep the motif I Asp; the chytrid keeps 1 of 6 reference-conserved polar positions and Mucor 2 of 6. (4) <em>Gene tree:</em> in a 401-domain maximum-likelihood tree, chytrid d1 joins the Mucorales G1 clade at UFBoot 90; no other chytrid domain is placed above UFBoot 54 (§<a href="#gene-tree">Gene tree</a>). (5) <em>Internal exon:</em> the 6.5-kb exon (protein residues 1827–3988) is a tandem repeat with a 702-bp unit; its spliced-read calls look like repeat mis-mapping, so whether it is one exon stays unresolved without long reads (§<a href="#exon65">The 6.5-kb internal exon</a>).</p>
 </div>
 </div>
 <section id="question-and-answer" class="level2">
@@ -1120,8 +1120,15 @@ Limits of this section
 <li><strong>Structure-based alignment (FoldMason).</strong> Tested on 22 structures only (below).</li>
 <li><strong>Not done:</strong> a second outgroup, more taxa, per-position partitions and a model-sensitivity test.</li>
 </ol>
-<p><strong>FoldMason.</strong> FoldMason aligns many structures at once. It converts each structure to a string in the 3Di structural alphabet, builds a guide tree and aligns all strings together (<code>foldmason easy-msa &lt;structure folder&gt; &lt;prefix&gt; &lt;tmp&gt;</code>; <code>--report-mode 1</code> adds a per-column LDDT report). I ran version 4.dd3c235 on 22 ESMFold domain models: chytrid d1–d7 and dX, Mucor G1–G10, three <em>E. parvispora</em> domains and 6LCI_A (<code>foldmason/</code>). The run took 4 s. The alignment has 224 columns and a gap fraction of 0.39. That is higher than the profile alignment, because the <em>E. parvispora</em> and 6LCI models carry long N-terminal tails. The three conserved Q-x-W columns come out in the same place as in the profile alignment. <strong>Not done:</strong> a column-by-column comparison with the hmmalign alignment, and a tree on the FoldMason alignment. I do not claim that FoldMason improves the tree.</p>
+<p><strong>FoldMason.</strong> FoldMason aligns many structures at once. It converts each structure to a string in the 3Di structural alphabet, builds a guide tree and aligns all strings together (<code>foldmason easy-msa &lt;structure folder&gt; &lt;prefix&gt; &lt;tmp&gt;</code>; <code>--report-mode 1</code> adds a per-column LDDT report). I ran version 4.dd3c235 on 22 ESMFold domain models: chytrid d1–d7 and dX, Mucor G1–G10, three <em>E. parvispora</em> domains and 6LCI_A (<code>foldmason/</code>). The run took 4 s. The alignment has 224 columns and a gap fraction of 0.39. That is higher than the profile alignment, because the <em>E. parvispora</em> and 6LCI models carry long N-terminal tails. The three conserved Q-x-W columns come out in the same place as in the profile alignment. I do not claim that FoldMason improves the tree.</p>
 <p><strong>FoldMason versus hmmalign.</strong> I realigned the 22 sequences to the Gll profile with <code>hmmalign</code> and compared residue pairs (two residues in one column). FoldMason has 25,649 aligned pairs, hmmalign has 23,082, and 14,094 are shared (F1 0.58 over all pairs). Per sequence pair, the median F1 is 0.70 (range 0.00–0.93; n = 231); chytrid–Mucor pairs have a median of 0.74 (n = 80) and Mucor–Mucor pairs 0.79 (n = 45). At the Nguyen FF site, the two methods put the same residue opposite Mucor F124 for 13 of 21 other domains and for F125 for 13 of 21. They differ for chytrid d1 (FoldMason: T and G; hmmalign: L and F) and d7, for Mucor G3, G7 and G8, and for the three <em>E. parvispora</em> domains. Neither method gives FF to any chytrid domain. The two alignments disagree on about 40 % of aligned pairs, so a tree on the FoldMason alignment could differ. I did not test which alignment is more correct.</p>
+<p><strong>Tree on a FoldMason alignment of all 401 domains.</strong> To test whether a structure-based alignment changes the tree, I folded all 401 domains with ESMFold (68–174 aa; 401 of 401 folded; job 33415187), aligned the 401 models with FoldMason <code>easy-msa</code> (303 columns, gap fraction 0.51), trimmed columns with more than 50 % gaps (154 columns, gap fraction 0.13) and built the tree with the same model as before (Q.yeast+R7, 1,000 UFBoot; job 33415212; <code>fm401/</code>). The log-likelihood is −56,236; it is not comparable with trees A and B, because the alignments differ.</p>
+<ul>
+<li><strong>Mucor positions.</strong> G1–G9 are clades at UFBoot 95, 99, 99, 100, 100, 86 (G6), 100, 100 and 100; G10 is 47. Tree B had G4 at 43 and G6 at 97.</li>
+<li><strong>Distance from the sequence-based trees.</strong> The normalised Robinson–Foulds distance (n = 398 splits per tree) between this tree and tree B is 0.38. Between my two sequence-based trees, A and B, it is 0.34.</li>
+<li><strong>Chytrid domains.</strong> In this tree most chytrid domains pair with each other, not with a Mucor position: d4 with d6, d2 with d4 and d6, d1 with d5, and d7 with dX (sister UFBoot 62–98). The first clade that holds a Mucor domain has 34–36 leaves: d1, d5, d7 and dX join G8 (UFBoot 53), d2, d4 and d6 join G7 (48), and d3 joins G2 (50). No chytrid placement is above UFBoot 53.</li>
+</ul>
+<p><strong>Reading.</strong> The structure-based alignment gives a tree no more resolved than tree B for the chytrid domains. It differs from tree B by about as much as tree A does. The pairing of chytrid domains with each other could be real, or it could come from the models: ESMFold models of divergent domains from one protein may look alike. I have not tested the two explanations apart, and I have not run the AU test on this tree.</p>
 </section>
 <section id="diphe" class="level3">
 <h3 class="anchored" data-anchor-id="diphe">Di-phenylalanine and Q-x-W</h3>
@@ -1281,7 +1288,7 @@ Limits of this section
 <li>No null set for the Gll profile from non-gellin ricin-B proteins.</li>
 <li>The tree has 401 domains from 26 species (13 Mucorales genera plus 6 species chosen from chytrid neighbours, 7 Mortierellomycota species), one IQ-TREE run, one outgroup protein, and no alignment-trimming or model-sensitivity test. UFBoot values are not independent of each other.</li>
 <li>No test of the HGT, contamination or rate hypotheses for d1.</li>
-<li>No tree on the FoldMason alignment, and the FoldMason test has 22 structures. The FoldMason and hmmalign alignments agree on 58 % of residue pairs (F1); I did not test which is more correct. The AU placement test skips the outgroup and uses one manual regraft per position. Its “Mort” candidate is a broad mixed clade.</li>
+<li>The FoldMason tree (401 domains) has no AU placement test, and I did not test whether the chytrid–chytrid pairing comes from the structure models. The FoldMason and hmmalign alignments agree on 58 % of residue pairs (22-structure test; F1); I did not test which is more correct. The AU placement test skips the outgroup and uses one manual regraft per position. Its “Mort” candidate is a broad mixed clade.</li>
 <li>The one-column offset between the Fig. 7 alignment and the other session’s <code>gll_domains_87.match.afa</code> at the FF site is unexplained.</li>
 <li>The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.</li>
 <li>No sequence-level motif alignment of the HAD-like domain; motifs were read from structure alignments to three references.</li>
@@ -1366,14 +1373,18 @@ Limits of this section
 <td><code>bin/placement_au.py</code>, <code>bin/placement_au_A.sbatch</code>, <code>bin/placement_au_B.sbatch</code>; <code>tree9/auA_placement_au.tsv</code>, <code>auB_placement_au.tsv</code></td>
 </tr>
 <tr class="odd">
+<td>FoldMason tree, all 401 domains</td>
+<td><code>fm401/fold.sh</code>, <code>fm401/msa_tree.sh</code> (jobs 33415187, 33415212); <code>fm401/fm401_aa.fa</code>, <code>fm401_trim.aln</code>, <code>fm401.treefile</code>, <code>fm401.contree</code>, <code>fm401/id_map.tsv</code></td>
+</tr>
+<tr class="even">
 <td>FoldMason</td>
 <td><code>bin/foldmason_vs_hmmalign.py</code> (comparison; input <code>foldmason/fm_hmmalign.sto</code>), <code>foldmason/run.sh</code> (<code>foldmason easy-msa</code>, version 4.dd3c235, job 33267354), <code>foldmason/fm_aa.fa</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>FF, Q-x-W and HAD figures</td>
 <td><code>bin/motif_figs.py</code> (Figures 6–8), <code>bin/difphe_scan.py</code>, <code>bin/had_propagate.py</code>; <code>motif_figs/gll_motifs.tsv</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Figures</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bin/make_figs.py"><code>bin/make_figs.py</code></a></td>
 </tr>

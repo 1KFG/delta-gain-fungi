@@ -1,0 +1,1735 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: fm401_trim.aln
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261217
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 401 sequences with 154 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 153
+Number of distinct site patterns: 154
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.yeast+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.0277,0.0951) (0.0713,0.2186) (0.0800,0.3939) (0.1339,0.6465) (0.2019,0.8789) (0.2305,1.1707) (0.2547,1.6351)
+
+ Category  Relative_rate  Proportion
+  1         0.0951         0.0277
+  2         0.2186         0.0713
+  3         0.3939         0.0800
+  4         0.6465         0.1339
+  5         0.8789         0.2019
+  6         1.1707         0.2305
+  7         1.6351         0.2547
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -56236.1687 (s.e. 1620.5831)
+Unconstrained log-likelihood (without tree): -775.6907
+Number of free parameters (#branches + #model parameters): 797
+Akaike information criterion (AIC) score: 114066.3375
+Corrected Akaike information criterion (AICc) score: 1386078.3375
+Bayesian information criterion (BIC) score: 116486.7887
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 797
+Sample size (n, alignment length): 154
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 141.6108
+Sum of internal branch lengths: 58.9076 (41.5982% of tree length)
+
+WARNING: 15 near-zero internal branches (<0.0065) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Mucor_lusitanicus_010098__G1of10' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++**Mucor_lusitanicus_010098__G1of10
+|
++**OUT_6LCI_A__1
+|
+|                                      +------------------Cladochytrium_replicatum__d3
+|                                   +--| (50)
+|                                   |  |            +--Rhizomucor_miehei__G2of9
+|                                   |  |         +--| (94)
+|                                   |  |         |  |  +--Lichtheimia_corymbifera__G2of10
+|                                   |  |         |  +--| (87)
+|                                   |  |         |     +--Syncephalastrum_contaminatum__G2of9
+|                                   |  |      +--| (45)
+|                                   |  |      |  |                 +--Backusella_circina_007041__G2of9
+|                                   |  |      |  |              +--| (99)
+|                                   |  |      |  |              |  +--Backusella_tuberculispora_004040__G2of10
+|                                   |  |      |  |           +--| (27)
+|                                   |  |      |  |           |  +---Pilobolus_umbonatus_000695__G2of10
+|                                   |  |      |  |        +--| (52)
+|                                   |  |      |  |        |  |  +--Backusella_circina_008542__G2of10
+|                                   |  |      |  |        |  +--| (100)
+|                                   |  |      |  |        |     +--Backusella_tuberculispora_012930__G2of10
+|                                   |  |      |  |     +--| (99)
+|                                   |  |      |  |     |  |     +--Mucor_lusitanicus_006640__G2of10
+|                                   |  |      |  |     |  |  +--| (77)
+|                                   |  |      |  |     |  |  |  +--Mucor_mucedo_003581__G2of10
+|                                   |  |      |  |     |  +--| (96)
+|                                   |  |      |  |     |     |  +--Choanephora_cucurbitarum_007329__G2of9
+|                                   |  |      |  |     |     +--| (85)
+|                                   |  |      |  |     |        |     +**Rhizopus_microsporus_000598__G2of10
+|                                   |  |      |  |     |        |  +--| (81)
+|                                   |  |      |  |     |        |  |  +--Rhizopus_microsporus_005701__G2of10
+|                                   |  |      |  |     |        +--| (100)
+|                                   |  |      |  |     |           |  +**Rhizopus_microsporus_001166__G1of9
+|                                   |  |      |  |     |           +--| (100)
+|                                   |  |      |  |     |              +**Rhizopus_microsporus_003318__G1of9
+|                                   |  |      |  |  +--| (78)
+|                                   |  |      |  |  |  +---Radiomyces_spectabilis__G2of10
+|                                   |  |      |  +--| (63)
+|                                   |  |      |     |  +--Apophysomyces_elegans__G2of10
+|                                   |  |      |     +--| (100)
+|                                   |  |      |        +--Saksenaea_oblongispora_007266__G2of10
+|                                   |  +------| (99)
+|                                   |         |  +--Saksenaea_oblongispora_010465__G2of10
+|                                   |         +--| (87)
+|                                   |            |           +--Absidia_cylindrospora__G2of10
+|                                   |            |        +--| (87)
+|                                   |            |        |  +---Gongronella_butleri__G2of9
+|                                   |            |     +--| (94)
+|                                   |            |     |  +----Cunninghamella_bertholletiae__G2of10
+|                                   |            |  +--| (90)
+|                                   |            |  |  |     +--Phycomyces_blakesleeanus_009947__G2of10
+|                                   |            |  |  +-----| (100)
+|                                   |            |  |        +--Phycomyces_nitens_004189__G2of10
+|                                   |            +--| (64)
+|                                   |               |        +**Phycomyces_blakesleeanus_009386__G2of10
+|                                   |               |     +--| (100)
+|                                   |               |     |  +**Phycomyces_blakesleeanus_016900__G2of10
+|                                   |               |  +--| (100)
+|                                   |               |  |  +--Phycomyces_nitens_002154__G2of10
+|                                   |               +--| (74)
+|                                   |                  |           +--Choanephora_cucurbitarum_005604__G2of10
+|                                   |                  |        +--| (71)
+|                                   |                  |        |  +--Mucor_lusitanicus_010098__G2of10
+|                                   |                  |     +--| (65)
+|                                   |                  |     |  |  +--Cokeromyces_recurvatus__G2of10
+|                                   |                  |     |  +--| (79)
+|                                   |                  |     |     +--Mucor_mucedo_002194__G2of10
+|                                   |                  |  +--| (80)
+|                                   |                  |  |  +--Pilobolus_umbonatus_009540__G2of10
+|                                   |                  +--| (100)
+|                                   |                     +--Rhizopus_microsporus_009805__G2of10
+|                                +--| (28)
+|                                |  |        +--------------------------Cladochytrium_replicatum__dX_227-355
+|                                |  |     +--| (63)
+|                                |  |     |  +-----------------Cladochytrium_replicatum__d7
+|                                |  |  +--| (48)
+|                                |  |  |  |  +-------Cladochytrium_replicatum__d1
+|                                |  |  |  +--| (68)
+|                                |  |  |     +-----------Cladochytrium_replicatum__d5
+|                                |  +--| (53)
+|                                |     |                 +--Absidia_cylindrospora__G8of10
+|                                |     |              +--| (83)
+|                                |     |              |  +--Gongronella_butleri__G8of9
+|                                |     |           +--| (78)
+|                                |     |           |  +----Cunninghamella_bertholletiae__G8of10
+|                                |     |        +--| (90)
+|                                |     |        |  |                  +**Phycomyces_nitens_002154__G8of10
+|                                |     |        |  |              +---| (100)
+|                                |     |        |  |              |   |  +**Phycomyces_blakesleeanus_009386__G8of10
+|                                |     |        |  |              |   +--| (96)
+|                                |     |        |  |              |      +**Phycomyces_blakesleeanus_016900__G8of10
+|                                |     |        |  |           +--| (62)
+|                                |     |        |  |           |  +--Saksenaea_oblongispora_010465__G8of10
+|                                |     |        |  |        +--| (26)
+|                                |     |        |  |        |  +--Radiomyces_spectabilis__G8of10
+|                                |     |        |  |     +--| (44)
+|                                |     |        |  |     |  |       +--Phycomyces_nitens_004189__G8of10
+|                                |     |        |  |     |  |  +----| (100)
+|                                |     |        |  |     |  |  |    +--Phycomyces_blakesleeanus_009947__G8of10
+|                                |     |        |  |     |  +--| (90)
+|                                |     |        |  |     |     |  +--Saksenaea_oblongispora_007266__G8of10
+|                                |     |        |  |     |     +--| (100)
+|                                |     |        |  |     |        +--Apophysomyces_elegans__G8of10
+|                                |     |        |  |  +--| (75)
+|                                |     |        |  |  |  |     +--Rhizomucor_miehei__G8of9
+|                                |     |        |  |  |  |  +--| (71)
+|                                |     |        |  |  |  |  |  +--Syncephalastrum_contaminatum__G8of9
+|                                |     |        |  |  |  +--| (97)
+|                                |     |        |  |  |     +--Lichtheimia_corymbifera__G8of10
+|                                |     |        |  +--| (94)
+|                                |     |        |     |     +-----Cokeromyces_recurvatus__G8of10
+|                                |     |        |     |  +--| (54)
+|                                |     |        |     |  |  |     +--Rhizopus_microsporus_009805__G8of10
+|                                |     |        |     |  |  |  +--| (49)
+|                                |     |        |     |  |  |  |  +--Choanephora_cucurbitarum_005604__G8of10
+|                                |     |        |     |  |  +--| (27)
+|                                |     |        |     |  |     |  +--Mucor_lusitanicus_010098__G8of10
+|                                |     |        |     |  |     +--| (52)
+|                                |     |        |     |  |        +--Mucor_mucedo_002194__G8of10
+|                                |     |        |     +--| (99)
+|                                |     |        |        +--Pilobolus_umbonatus_009540__G8of10
+|                                |     +--------| (100)
+|                                |              |           +--Backusella_circina_008542__G8of10
+|                                |              |        +--| (100)
+|                                |              |        |  +--Backusella_tuberculispora_012930__G8of10
+|                                |              |     +--| (76)
+|                                |              |     |  +---Backusella_tuberculispora_004040__G8of10
+|                                |              |  +--| (56)
+|                                |              |  |  |     +--Mucor_mucedo_003581__G8of10
+|                                |              |  |  |  +--| (35)
+|                                |              |  |  |  |  |  +--Choanephora_cucurbitarum_007329__G8of9
+|                                |              |  |  |  |  +--| (29)
+|                                |              |  |  |  |     +--Mucor_lusitanicus_006640__G8of10
+|                                |              |  |  +--| (33)
+|                                |              |  |     |  +**Rhizopus_microsporus_000598__G8of10
+|                                |              |  |     +--| (100)
+|                                |              |  |        +**Rhizopus_microsporus_001166__G7of9
+|                                |              +--| (81)
+|                                |                 +---Pilobolus_umbonatus_000695__G8of10
+|                             +--| (95)
+|                             |  |                                            +--Mucor_lusitanicus_006640__G10of10
+|                             |  |                                         +--| (68)
+|                             |  |                                         |  |     +--Backusella_circina_008542__G10of10
+|                             |  |                                         |  |  +--| (100)
+|                             |  |                                         |  |  |  +--Backusella_tuberculispora_012930__G10of10
+|                             |  |                                         |  +--| (93)
+|                             |  |                                         |     |  +---Backusella_circina_007041__G9of9
+|                             |  |                                         |     +--| (92)
+|                             |  |                                         |        +--Backusella_tuberculispora_004040__G10of10
+|                             |  |                                      +--| (32)
+|                             |  |                                      |  |      +**Rhizopus_microsporus_001166__G9of9
+|                             |  |                                      |  |  +---| (100)
+|                             |  |                                      |  |  |   |  +**Rhizopus_microsporus_000598__G10of10
+|                             |  |                                      |  |  |   +--| (99)
+|                             |  |                                      |  |  |      +**Rhizopus_microsporus_003318__G9of9
+|                             |  |                                      |  +--| (79)
+|                             |  |                                      |     +--Choanephora_cucurbitarum_007329__G9of9
+|                             |  |                                   +--| (65)
+|                             |  |                                   |  +--Mucor_mucedo_003581__G10of10
+|                             |  |                                +--| (83)
+|                             |  |                                |  +--Pilobolus_umbonatus_000695__G10of10
+|                             |  |                             +--| (76)
+|                             |  |                             |  |  +--Saksenaea_oblongispora_007266__G10of10
+|                             |  |                             |  +--| (100)
+|                             |  |                             |     +--Apophysomyces_elegans__G10of10
+|                             |  |                          +--| (31)
+|                             |  |                          |  |        +--Choanephora_cucurbitarum_005604__G10of10
+|                             |  |                          |  |     +--| (57)
+|                             |  |                          |  |     |  |  +--Cokeromyces_recurvatus__G10of10
+|                             |  |                          |  |     |  +--| (62)
+|                             |  |                          |  |     |     +--Mucor_lusitanicus_010098__G10of10
+|                             |  |                          |  |  +--| (44)
+|                             |  |                          |  |  |  +--Rhizopus_microsporus_009805__G10of10
+|                             |  |                          |  +--| (100)
+|                             |  |                          |     +--Mucor_mucedo_002194__G10of10
+|                             |  |                       +--| (66)
+|                             |  |                       |  |      +--Phycomyces_nitens_004189__G10of10
+|                             |  |                       |  |  +---| (100)
+|                             |  |                       |  |  |   +--Phycomyces_blakesleeanus_009947__G10of10
+|                             |  |                       |  +--| (64)
+|                             |  |                       |     +--Saksenaea_oblongispora_010465__G10of10
+|                             |  |                    +--| (63)
+|                             |  |                    |  |        +**Phycomyces_blakesleeanus_009386__G10of10
+|                             |  |                    |  |     +--| (100)
+|                             |  |                    |  |     |  +**Phycomyces_blakesleeanus_016900__G10of10
+|                             |  |                    |  |  +--| (100)
+|                             |  |                    |  |  |  +--Phycomyces_nitens_002154__G10of10
+|                             |  |                    |  +--| (48)
+|                             |  |                    |     +-----Pilobolus_umbonatus_009540__G10of10
+|                             |  |                 +--| (47)
+|                             |  |                 |  |            +--Absidia_cylindrospora__G10of10
+|                             |  |                 |  |     +------| (100)
+|                             |  |                 |  |     |      |  +--Cunninghamella_bertholletiae__G10of10
+|                             |  |                 |  |     |      +--| (93)
+|                             |  |                 |  |     |         +-------Gongronella_butleri__G9of9
+|                             |  |                 |  |  +--| (92)
+|                             |  |                 |  |  |  +--Radiomyces_spectabilis__G10of10
+|                             |  |                 |  +--| (50)
+|                             |  |                 |     |  +------Lichtheimia_corymbifera__G10of10
+|                             |  |                 |     +--| (74)
+|                             |  |                 |        +------Syncephalastrum_contaminatum__G9of9
+|                             |  |           +-----| (97)
+|                             |  |           |     +------Rhizomucor_miehei__G9of9
+|                             |  |        +--| (70)
+|                             |  |        |  |                                +--Mucor_mucedo_003581__G9of10
+|                             |  |        |  |                             +--| (96)
+|                             |  |        |  |                             |  +--Mucor_lusitanicus_006640__G9of10
+|                             |  |        |  |                          +--| (61)
+|                             |  |        |  |                          |  |     +--Backusella_tuberculispora_004040__G9of10
+|                             |  |        |  |                          |  |  +--| (100)
+|                             |  |        |  |                          |  |  |  +--Backusella_circina_007041__G8of9
+|                             |  |        |  |                          |  +--| (45)
+|                             |  |        |  |                          |     |  +--Backusella_circina_008542__G9of10
+|                             |  |        |  |                          |     +--| (100)
+|                             |  |        |  |                          |        +--Backusella_tuberculispora_012930__G9of10
+|                             |  |        |  |                       +--| (70)
+|                             |  |        |  |                       |  |  +--Pilobolus_umbonatus_000695__G9of10
+|                             |  |        |  |                       |  +--| (32)
+|                             |  |        |  |                       |     |      +**Rhizopus_microsporus_000598__G9of10
+|                             |  |        |  |                       |     |   +--| (100)
+|                             |  |        |  |                       |     |   |  +**Rhizopus_microsporus_003318__G8of9
+|                             |  |        |  |                       |     +---| (100)
+|                             |  |        |  |                       |         +--Rhizopus_microsporus_001166__G8of9
+|                             |  |        |  |      +----------------| (100)
+|                             |  |        |  |      |                |                          +----Cokeromyces_recurvatus__G9of10
+|                             |  |        |  |      |                |                       +--| (57)
+|                             |  |        |  |      |                |                       |  +--Mucor_lusitanicus_010098__G9of10
+|                             |  |        |  |      |                |                    +--| (56)
+|                             |  |        |  |      |                |                    |  |  +--Choanephora_cucurbitarum_005604__G9of10
+|                             |  |        |  |      |                |                    |  +--| (89)
+|                             |  |        |  |      |                |                    |     +--Mucor_mucedo_002194__G9of10
+|                             |  |        |  |      |                |                 +--| (67)
+|                             |  |        |  |      |                |                 |  +--Rhizopus_microsporus_009805__G9of10
+|                             |  |        |  |      |                |              +--| (100)
+|                             |  |        |  |      |                |              |  +--Pilobolus_umbonatus_009540__G9of10
+|                             |  |        |  |      |                |           +--| (49)
+|                             |  |        |  |      |                |           |  +----Lichtheimia_corymbifera__G9of10
+|                             |  |        |  |      |                |        +--| (58)
+|                             |  |        |  |      |                |        |  |       +--Cunninghamella_bertholletiae__G9of10
+|                             |  |        |  |      |                |        |  |  +----| (100)
+|                             |  |        |  |      |                |        |  |  |    +--Absidia_cylindrospora__G9of10
+|                             |  |        |  |      |                |        |  +--| (59)
+|                             |  |        |  |      |                |        |     +--Saksenaea_oblongispora_010465__G9of10
+|                             |  |        |  |      |                |     +--| (44)
+|                             |  |        |  |      |                |     |  |  +--Phycomyces_nitens_002154__G9of10
+|                             |  |        |  |      |                |     |  +--| (100)
+|                             |  |        |  |      |                |     |     |  +**Phycomyces_blakesleeanus_009386__G9of10
+|                             |  |        |  |      |                |     |     +--| (100)
+|                             |  |        |  |      |                |     |        +**Phycomyces_blakesleeanus_016900__G9of10
+|                             |  |        |  |      |                |  +--| (30)
+|                             |  |        |  |      |                |  |  |     +----Apophysomyces_elegans__G9of10
+|                             |  |        |  |      |                |  |  |  +--| (89)
+|                             |  |        |  |      |                |  |  |  |  +--Saksenaea_oblongispora_007266__G9of10
+|                             |  |        |  |      |                |  |  +--| (49)
+|                             |  |        |  |      |                |  |     |   +--Phycomyces_blakesleeanus_009947__G9of10
+|                             |  |        |  |      |                |  |     +---| (100)
+|                             |  |        |  |      |                |  |         +--Phycomyces_nitens_004189__G9of10
+|                             |  |        |  |      |                +--| (66)
+|                             |  |        |  |      |                   +-----Radiomyces_spectabilis__G9of10
+|                             |  |        |  |  +---| (89)
+|                             |  |        |  |  |   |                                          +**Rhizopus_microsporus_000598__G5of10
+|                             |  |        |  |  |   |                                       +**| (81)
+|                             |  |        |  |  |   |                                       |  +**Rhizopus_microsporus_005701__G5of10
+|                             |  |        |  |  |   |                                    +**| (17)
+|                             |  |        |  |  |   |                                    |  +**Rhizopus_microsporus_003318__G4of9
+|                             |  |        |  |  |   |                                 +--| (100)
+|                             |  |        |  |  |   |                                 |  +**Rhizopus_microsporus_001166__G4of9
+|                             |  |        |  |  |   |                              +--| (78)
+|                             |  |        |  |  |   |                              |  +--Choanephora_cucurbitarum_007329__G5of9
+|                             |  |        |  |  |   |                           +--| (80)
+|                             |  |        |  |  |   |                           |  |  +--Mucor_lusitanicus_006640__G5of10
+|                             |  |        |  |  |   |                           |  +--| (71)
+|                             |  |        |  |  |   |                           |     +--Mucor_mucedo_003581__G5of10
+|                             |  |        |  |  |   |                        +--| (45)
+|                             |  |        |  |  |   |                        |  |     +--Backusella_circina_007041__G5of9
+|                             |  |        |  |  |   |                        |  |  +--| (58)
+|                             |  |        |  |  |   |                        |  |  |  +--Backusella_tuberculispora_004040__G5of10
+|                             |  |        |  |  |   |                        |  +--| (53)
+|                             |  |        |  |  |   |                        |     |  +--Backusella_circina_008542__G5of10
+|                             |  |        |  |  |   |                        |     +--| (100)
+|                             |  |        |  |  |   |                        |        +--Backusella_tuberculispora_012930__G5of10
+|                             |  |        |  |  |   |                     +--| (100)
+|                             |  |        |  |  |   |                     |  +--Pilobolus_umbonatus_000695__G5of10
+|                             |  |        |  |  |   |                  +--| (61)
+|                             |  |        |  |  |   |                  |  +--Radiomyces_spectabilis__G5of10
+|                             |  |        |  |  |   |               +--| (39)
+|                             |  |        |  |  |   |               |  |     +--Phycomyces_blakesleeanus_009947__G5of10
+|                             |  |        |  |  |   |               |  |  +--| (100)
+|                             |  |        |  |  |   |               |  |  |  +--Phycomyces_nitens_004189__G5of10
+|                             |  |        |  |  |   |               |  +--| (38)
+|                             |  |        |  |  |   |               |     |  +--Apophysomyces_elegans__G5of10
+|                             |  |        |  |  |   |               |     +--| (97)
+|                             |  |        |  |  |   |               |        +--Saksenaea_oblongispora_007266__G5of10
+|                             |  |        |  |  |   |            +--| (71)
+|                             |  |        |  |  |   |            |  |  +--Saksenaea_oblongispora_010465__G5of10
+|                             |  |        |  |  |   |            |  +--| (37)
+|                             |  |        |  |  |   |            |     |     +---Rhizomucor_miehei__G5of9
+|                             |  |        |  |  |   |            |     |  +--| (60)
+|                             |  |        |  |  |   |            |     |  |  +---Lichtheimia_corymbifera__G5of10
+|                             |  |        |  |  |   |            |     +--| (99)
+|                             |  |        |  |  |   |            |        +--Syncephalastrum_contaminatum__G5of9
+|                             |  |        |  |  |   |         +--| (83)
+|                             |  |        |  |  |   |         |  |      +--Phycomyces_nitens_002154__G5of10
+|                             |  |        |  |  |   |         |  |  +---| (100)
+|                             |  |        |  |  |   |         |  |  |   |  +**Phycomyces_blakesleeanus_009386__G5of10
+|                             |  |        |  |  |   |         |  |  |   +--| (100)
+|                             |  |        |  |  |   |         |  |  |      +**Phycomyces_blakesleeanus_016900__G5of10
+|                             |  |        |  |  |   |         |  +--| (27)
+|                             |  |        |  |  |   |         |     |     +--Absidia_cylindrospora__G5of10
+|                             |  |        |  |  |   |         |     |  +--| (76)
+|                             |  |        |  |  |   |         |     |  |  +--Cunninghamella_bertholletiae__G5of10
+|                             |  |        |  |  |   |         |     +--| (98)
+|                             |  |        |  |  |   |         |        +---Gongronella_butleri__G5of9
+|                             |  |        |  |  |   +---------| (100)
+|                             |  |        |  |  |             |           +----Choanephora_cucurbitarum_005604__G5of10
+|                             |  |        |  |  |             |        +--| (89)
+|                             |  |        |  |  |             |        |  |  +--Mucor_lusitanicus_010098__G5of10
+|                             |  |        |  |  |             |        |  +--| (65)
+|                             |  |        |  |  |             |        |     +--Mucor_mucedo_002194__G5of10
+|                             |  |        |  |  |             |     +--| (75)
+|                             |  |        |  |  |             |     |  +--Rhizopus_microsporus_009805__G5of10
+|                             |  |        |  |  |             |  +--| (44)
+|                             |  |        |  |  |             |  |  +--Pilobolus_umbonatus_009540__G5of10
+|                             |  |        |  |  |             +--| (95)
+|                             |  |        |  |  |                +---Cokeromyces_recurvatus__G5of10
+|                             |  |        |  +--| (28)
+|                             |  |        |     |                                      +--Choanephora_cucurbitarum_007329__G7of9
+|                             |  |        |     |                                   +--| (85)
+|                             |  |        |     |                                   |  |  +--Backusella_circina_007041__G7of9
+|                             |  |        |     |                                   |  +--| (99)
+|                             |  |        |     |                                   |     +--Backusella_tuberculispora_004040__G7of10
+|                             |  |        |     |                                +--| (47)
+|                             |  |        |     |                                |  |     +--Mucor_mucedo_003581__G7of10
+|                             |  |        |     |                                |  |  +--| (50)
+|                             |  |        |     |                                |  |  |  |  +--Backusella_circina_008542__G7of10
+|                             |  |        |     |                                |  |  |  +--| (100)
+|                             |  |        |     |                                |  |  |     +--Backusella_tuberculispora_012930__G7of10
+|                             |  |        |     |                                |  +--| (65)
+|                             |  |        |     |                                |     +--Mucor_lusitanicus_006640__G7of10
+|                             |  |        |     |                             +--| (99)
+|                             |  |        |     |                             |  |        +**Rhizopus_microsporus_000598__G7of10
+|                             |  |        |     |                             |  |     +--| (100)
+|                             |  |        |     |                             |  |     |  +**Rhizopus_microsporus_003318__G6of9
+|                             |  |        |     |                             |  |  +--| (100)
+|                             |  |        |     |                             |  |  |  +**Rhizopus_microsporus_001166__G6of9
+|                             |  |        |     |                             |  +--| (73)
+|                             |  |        |     |                             |     +---Pilobolus_umbonatus_000695__G7of10
+|                             |  |        |     |                          +--| (45)
+|                             |  |        |     |                          |  |     +--Saksenaea_oblongispora_010465__G7of10
+|                             |  |        |     |                          |  |  +--| (68)
+|                             |  |        |     |                          |  |  |  |     +**Phycomyces_blakesleeanus_009386__G7of10
+|                             |  |        |     |                          |  |  |  |  +--| (100)
+|                             |  |        |     |                          |  |  |  |  |  +**Phycomyces_blakesleeanus_016900__G7of10
+|                             |  |        |     |                          |  |  |  +--| (100)
+|                             |  |        |     |                          |  |  |     +--Phycomyces_nitens_002154__G7of10
+|                             |  |        |     |                          |  +--| (47)
+|                             |  |        |     |                          |     +--Radiomyces_spectabilis__G7of10
+|                             |  |        |     |                       +--| (51)
+|                             |  |        |     |                       |  |     +--Apophysomyces_elegans__G7of10
+|                             |  |        |     |                       |  |  +--| (100)
+|                             |  |        |     |                       |  |  |  +--Saksenaea_oblongispora_007266__G7of10
+|                             |  |        |     |                       |  +--| (82)
+|                             |  |        |     |                       |     |  +--Phycomyces_blakesleeanus_009947__G7of10
+|                             |  |        |     |                       |     +--| (100)
+|                             |  |        |     |                       |        +--Phycomyces_nitens_004189__G7of10
+|                             |  |        |     |                    +--| (93)
+|                             |  |        |     |                    |  |        +--Lichtheimia_corymbifera__G7of10
+|                             |  |        |     |                    |  |     +--| (74)
+|                             |  |        |     |                    |  |     |  +--Rhizomucor_miehei__G7of9
+|                             |  |        |     |                    |  |  +--| (77)
+|                             |  |        |     |                    |  |  |  +--Syncephalastrum_contaminatum__G7of9
+|                             |  |        |     |                    |  +--| (91)
+|                             |  |        |     |                    |     |     +--Absidia_cylindrospora__G7of10
+|                             |  |        |     |                    |     |  +--| (46)
+|                             |  |        |     |                    |     |  |  +--Cunninghamella_bertholletiae__G7of10
+|                             |  |        |     |                    |     +--| (100)
+|                             |  |        |     |                    |        +--Gongronella_butleri__G7of9
+|                             |  |        |     |                 +--| (17)
+|                             |  |        |     |                 |  +--Choanephora_cucurbitarum_005604__G7of10
+|                             |  |        |     |              +--| (17)
+|                             |  |        |     |              |  +--Cokeromyces_recurvatus__G7of10
+|                             |  |        |     |           +--| (19)
+|                             |  |        |     |           |  |  +--Mucor_lusitanicus_010098__G7of10
+|                             |  |        |     |           |  +--| (60)
+|                             |  |        |     |           |     |  +---Pilobolus_umbonatus_009540__G7of10
+|                             |  |        |     |           |     +--| (69)
+|                             |  |        |     |           |        +--Rhizopus_microsporus_009805__G7of10
+|                             |  |        |     |  +--------| (100)
+|                             |  |        |     |  |        +--Mucor_mucedo_002194__G7of10
+|                             |  |        |     +--| (48)
+|                             |  |        |        |         +-------Cladochytrium_replicatum__d4
+|                             |  |        |        |      +--| (62)
+|                             |  |        |        |      |  +--------------------Cladochytrium_replicatum__d6
+|                             |  |        |        +------| (98)
+|                             |  |        |               +-------------Cladochytrium_replicatum__d2
+|                             |  |     +--| (73)
+|                             |  |     |  |                                                       +--OUT_EparNG__r7
+|                             |  |     |  |                                                    +--| (100)
+|                             |  |     |  |                                                    |  +**OUT_EparNG__r8
+|                             |  |     |  |                                                 +--| (93)
+|                             |  |     |  |                                                 |  +--OUT_EparNG__r9
+|                             |  |     |  |                                              +**| (44)
+|                             |  |     |  |                                              |  +--OUT_EparNG__r6
+|                             |  |     |  |                                           +--| (84)
+|                             |  |     |  |                                           |  |  +**OUT_EparNG__r1
+|                             |  |     |  |                                           |  +**| (28)
+|                             |  |     |  |                                           |     +**OUT_EparNG__r2
+|                             |  |     |  |                                        +--| (66)
+|                             |  |     |  |                                        |  +**OUT_EparNG__r5
+|                             |  |     |  |                  +---------------------| (100)
+|                             |  |     |  |                  |                     |  +**OUT_EparNG__r3
+|                             |  |     |  |                  |                     +**| (92)
+|                             |  |     |  |                  |                        +**OUT_EparNG__r4
+|                             |  |     |  |               +--| (54)
+|                             |  |     |  |               |  +**Cunninghamella_bertholletiae__G6of10
+|                             |  |     |  |            +--| (53)
+|                             |  |     |  |            |  |  +--Absidia_cylindrospora__G6of10
+|                             |  |     |  |            |  +--| (89)
+|                             |  |     |  |            |     +--Gongronella_butleri__G6of9
+|                             |  |     |  |         +--| (65)
+|                             |  |     |  |         |  |           +--Mucor_lusitanicus_010098__G6of10
+|                             |  |     |  |         |  |        +--| (62)
+|                             |  |     |  |         |  |        |  |  +--Cokeromyces_recurvatus__G6of10
+|                             |  |     |  |         |  |        |  +--| (42)
+|                             |  |     |  |         |  |        |     +--Choanephora_cucurbitarum_005604__G6of10
+|                             |  |     |  |         |  |     +--| (52)
+|                             |  |     |  |         |  |     |  +--Rhizopus_microsporus_009805__G6of10
+|                             |  |     |  |         |  |  +--| (59)
+|                             |  |     |  |         |  |  |  +--Mucor_mucedo_002194__G6of10
+|                             |  |     |  |         |  +--| (83)
+|                             |  |     |  |         |     +--Pilobolus_umbonatus_009540__G6of10
+|                             |  |     |  |      +--| (55)
+|                             |  |     |  |      |  |  +--Saksenaea_oblongispora_010465__G6of10
+|                             |  |     |  |      |  +--| (68)
+|                             |  |     |  |      |     |        +**Phycomyces_blakesleeanus_009386__G6of10
+|                             |  |     |  |      |     |     +--| (100)
+|                             |  |     |  |      |     |     |  +**Phycomyces_blakesleeanus_016900__G6of10
+|                             |  |     |  |      |     |  +--| (99)
+|                             |  |     |  |      |     |  |  +--Phycomyces_nitens_002154__G6of10
+|                             |  |     |  |      |     +--| (69)
+|                             |  |     |  |      |        |  +--Radiomyces_spectabilis__G6of10
+|                             |  |     |  |      |        +--| (69)
+|                             |  |     |  |      |           |     +--Apophysomyces_elegans__G6of10
+|                             |  |     |  |      |           |  +--| (100)
+|                             |  |     |  |      |           |  |  +--Saksenaea_oblongispora_007266__G6of10
+|                             |  |     |  |      |           +--| (53)
+|                             |  |     |  |      |              |              +--Mucor_lusitanicus_006640__G6of10
+|                             |  |     |  |      |              |           +--| (85)
+|                             |  |     |  |      |              |           |  +--Mucor_mucedo_003581__G6of10
+|                             |  |     |  |      |              |        +--| (68)
+|                             |  |     |  |      |              |        |  |        +**Rhizopus_microsporus_000598__G6of10
+|                             |  |     |  |      |              |        |  |     +**| (99)
+|                             |  |     |  |      |              |        |  |     |  +**Rhizopus_microsporus_001166__G5of9
+|                             |  |     |  |      |              |        |  |  +--| (100)
+|                             |  |     |  |      |              |        |  |  |  +--Rhizopus_microsporus_005701__G6of10
+|                             |  |     |  |      |              |        |  +--| (48)
+|                             |  |     |  |      |              |        |     +--Choanephora_cucurbitarum_007329__G6of9
+|                             |  |     |  |      |              |     +--| (54)
+|                             |  |     |  |      |              |     |  +--Pilobolus_umbonatus_000695__G6of10
+|                             |  |     |  |      |              |  +--| (95)
+|                             |  |     |  |      |              |  |  |     +--Backusella_circina_008542__G6of10
+|                             |  |     |  |      |              |  |  |  +--| (88)
+|                             |  |     |  |      |              |  |  |  |  +--Backusella_tuberculispora_012930__G6of10
+|                             |  |     |  |      |              |  |  +--| (88)
+|                             |  |     |  |      |              |  |     |  +--Backusella_circina_007041__G6of9
+|                             |  |     |  |      |              |  |     +--| (100)
+|                             |  |     |  |      |              |  |        +--Backusella_tuberculispora_004040__G6of10
+|                             |  |     |  |      |              +--| (57)
+|                             |  |     |  |      |                 |  +--Phycomyces_blakesleeanus_009947__G6of10
+|                             |  |     |  |      |                 +--| (100)
+|                             |  |     |  |      |                    +--Phycomyces_nitens_004189__G6of10
+|                             |  |     |  |  +---| (86)
+|                             |  |     |  |  |   |  +--Syncephalastrum_contaminatum__G6of9
+|                             |  |     |  |  |   +--| (78)
+|                             |  |     |  |  |      |  +--Lichtheimia_corymbifera__G6of10
+|                             |  |     |  |  |      +--| (51)
+|                             |  |     |  |  |         +--Rhizomucor_miehei__G6of9
+|                             |  |     |  +--| (66)
+|                             |  |     |     |                                +--Mucor_lusitanicus_006640__G4of10
+|                             |  |     |     |                             +--| (55)
+|                             |  |     |     |                             |  +--Choanephora_cucurbitarum_007329__G4of9
+|                             |  |     |     |                          +--| (37)
+|                             |  |     |     |                          |  |  +----Pilobolus_umbonatus_000695__G4of10
+|                             |  |     |     |                          |  +--| (35)
+|                             |  |     |     |                          |     |     +**Rhizopus_microsporus_003318__G3of9
+|                             |  |     |     |                          |     |  +**| (100)
+|                             |  |     |     |                          |     |  |  +**Rhizopus_microsporus_005701__G4of10
+|                             |  |     |     |                          |     +--| (100)
+|                             |  |     |     |                          |        |  +**Rhizopus_microsporus_000598__G4of10
+|                             |  |     |     |                          |        +--| (100)
+|                             |  |     |     |                          |           +**Rhizopus_microsporus_001166__G3of9
+|                             |  |     |     |                       +--| (25)
+|                             |  |     |     |                       |  |     +--Backusella_tuberculispora_012930__G4of10
+|                             |  |     |     |                       |  |  +--| (100)
+|                             |  |     |     |                       |  |  |  +--Backusella_circina_008542__G4of10
+|                             |  |     |     |                       |  +--| (13)
+|                             |  |     |     |                       |     |  +---Backusella_circina_007041__G4of9
+|                             |  |     |     |                       |     +--| (87)
+|                             |  |     |     |                       |        +--Backusella_tuberculispora_004040__G4of10
+|                             |  |     |     |                    +--| (100)
+|                             |  |     |     |                    |  +--Mucor_mucedo_003581__G4of10
+|                             |  |     |     |                 +--| (36)
+|                             |  |     |     |                 |  |      +--Phycomyces_blakesleeanus_009947__G4of10
+|                             |  |     |     |                 |  +------| (100)
+|                             |  |     |     |                 |         +--Phycomyces_nitens_004189__G4of10
+|                             |  |     |     |              +--| (72)
+|                             |  |     |     |              |  |     +--Apophysomyces_elegans__G4of10
+|                             |  |     |     |              |  |  +--| (100)
+|                             |  |     |     |              |  |  |  +--Saksenaea_oblongispora_007266__G4of10
+|                             |  |     |     |              |  +--| (54)
+|                             |  |     |     |              |     +-----Radiomyces_spectabilis__G4of10
+|                             |  |     |     |           +--| (64)
+|                             |  |     |     |           |  |     +----Rhizomucor_miehei__G4of9
+|                             |  |     |     |           |  |  +--| (70)
+|                             |  |     |     |           |  |  |  +---Syncephalastrum_contaminatum__G4of9
+|                             |  |     |     |           |  +--| (98)
+|                             |  |     |     |           |     +--Lichtheimia_corymbifera__G4of10
+|                             |  |     |     |        +--| (29)
+|                             |  |     |     |        |  |  +---Saksenaea_oblongispora_010465__G4of10
+|                             |  |     |     |        |  +--| (10)
+|                             |  |     |     |        |     |        +**Phycomyces_blakesleeanus_009386__G4of10
+|                             |  |     |     |        |     |     +--| (100)
+|                             |  |     |     |        |     |     |  +**Phycomyces_blakesleeanus_016900__G4of10
+|                             |  |     |     |        |     |  +--| (100)
+|                             |  |     |     |        |     |  |  +--Phycomyces_nitens_002154__G4of10
+|                             |  |     |     |        |     +--| (27)
+|                             |  |     |     |        |        |           +---Pilobolus_umbonatus_009540__G4of10
+|                             |  |     |     |        |        |        +--| (70)
+|                             |  |     |     |        |        |        |  +--Cokeromyces_recurvatus__G4of10
+|                             |  |     |     |        |        |     +--| (56)
+|                             |  |     |     |        |        |     |  |  +--Mucor_lusitanicus_010098__G4of10
+|                             |  |     |     |        |        |     |  +--| (64)
+|                             |  |     |     |        |        |     |     +--Mucor_mucedo_002194__G4of10
+|                             |  |     |     |        |        |  +--| (60)
+|                             |  |     |     |        |        |  |  +---Rhizopus_microsporus_009805__G4of10
+|                             |  |     |     |        |        +--| (91)
+|                             |  |     |     |        |           +--Choanephora_cucurbitarum_005604__G4of10
+|                             |  |     |     +--------| (100)
+|                             |  |     |              |     +--Absidia_cylindrospora__G4of10
+|                             |  |     |              |  +--| (86)
+|                             |  |     |              |  |  +--Cunninghamella_bertholletiae__G4of10
+|                             |  |     |              +--| (99)
+|                             |  |     |                 +---Gongronella_butleri__G4of9
+|                             |  |  +--| (51)
+|                             |  |  |  |                     +--Choanephora_cucurbitarum_005604__G3of10
+|                             |  |  |  |                  +--| (30)
+|                             |  |  |  |                  |  |  +--Pilobolus_umbonatus_009540__G3of10
+|                             |  |  |  |                  |  +--| (76)
+|                             |  |  |  |                  |     +--Rhizopus_microsporus_009805__G3of10
+|                             |  |  |  |               +--| (61)
+|                             |  |  |  |               |  |  +--Mucor_lusitanicus_010098__G3of10
+|                             |  |  |  |               |  +--| (56)
+|                             |  |  |  |               |     +--Mucor_mucedo_002194__G3of10
+|                             |  |  |  |            +--| (99)
+|                             |  |  |  |            |  +--Cokeromyces_recurvatus__G3of10
+|                             |  |  |  |         +--| (23)
+|                             |  |  |  |         |  +--Saksenaea_oblongispora_010465__G3of10
+|                             |  |  |  |      +--| (45)
+|                             |  |  |  |      |  |        +--Absidia_cylindrospora__G3of10
+|                             |  |  |  |      |  |     +--| (87)
+|                             |  |  |  |      |  |     |  +--Cunninghamella_bertholletiae__G3of10
+|                             |  |  |  |      |  |  +--| (92)
+|                             |  |  |  |      |  |  |  +--Gongronella_butleri__G3of9
+|                             |  |  |  |      |  +--| (41)
+|                             |  |  |  |      |     |         +--Phycomyces_blakesleeanus_009947__G3of10
+|                             |  |  |  |      |     |     +---| (100)
+|                             |  |  |  |      |     |     |   +**Phycomyces_nitens_004189__G3of10
+|                             |  |  |  |      |     |  +--| (89)
+|                             |  |  |  |      |     |  |  |  +--Saksenaea_oblongispora_007266__G3of10
+|                             |  |  |  |      |     |  |  +--| (100)
+|                             |  |  |  |      |     |  |     +--Apophysomyces_elegans__G3of10
+|                             |  |  |  |      |     +--| (32)
+|                             |  |  |  |      |        |     +**Phycomyces_blakesleeanus_009386__G3of10
+|                             |  |  |  |      |        |  +--| (100)
+|                             |  |  |  |      |        |  |  +**Phycomyces_blakesleeanus_016900__G3of10
+|                             |  |  |  |      |        +--| (100)
+|                             |  |  |  |      |           +--Phycomyces_nitens_002154__G3of10
+|                             |  |  |  |   +--| (60)
+|                             |  |  |  |   |  |              +--Mucor_lusitanicus_006640__G3of10
+|                             |  |  |  |   |  |           +--| (70)
+|                             |  |  |  |   |  |           |  +---Pilobolus_umbonatus_000695__G3of10
+|                             |  |  |  |   |  |        +--| (54)
+|                             |  |  |  |   |  |        |  |  +--Mucor_mucedo_003581__G3of10
+|                             |  |  |  |   |  |        |  +--| (43)
+|                             |  |  |  |   |  |        |     +--Choanephora_cucurbitarum_007329__G3of9
+|                             |  |  |  |   |  |     +--| (96)
+|                             |  |  |  |   |  |     |  |  +**Rhizopus_microsporus_001166__G2of9
+|                             |  |  |  |   |  |     |  +--| (100)
+|                             |  |  |  |   |  |     |     |     +**Rhizopus_microsporus_000598__G3of10
+|                             |  |  |  |   |  |     |     |  +**| (62)
+|                             |  |  |  |   |  |     |     |  |  +**Rhizopus_microsporus_003318__G2of9
+|                             |  |  |  |   |  |     |     +--| (65)
+|                             |  |  |  |   |  |     |        +**Rhizopus_microsporus_005701__G3of10
+|                             |  |  |  |   |  |  +--| (66)
+|                             |  |  |  |   |  |  |  |  +--Backusella_tuberculispora_012930__G3of10
+|                             |  |  |  |   |  |  |  +--| (100)
+|                             |  |  |  |   |  |  |     +--Backusella_circina_008542__G3of10
+|                             |  |  |  |   |  +--| (100)
+|                             |  |  |  |   |     |  +--Backusella_tuberculispora_004040__G3of10
+|                             |  |  |  |   |     +--| (96)
+|                             |  |  |  |   |        +--Backusella_circina_007041__G3of9
+|                             |  |  |  +---| (99)
+|                             |  |  |      |     +---Radiomyces_spectabilis__G3of10
+|                             |  |  |      |  +--| (47)
+|                             |  |  |      |  |  |  +--Lichtheimia_corymbifera__G3of10
+|                             |  |  |      |  |  +--| (87)
+|                             |  |  |      |  |     +--Rhizomucor_miehei__G3of9
+|                             |  |  |      +--| (76)
+|                             |  |  |         +--Syncephalastrum_contaminatum__G3of9
+|                             |  +--| (84)
+|                             |     |                        +--Lobosporangium_transversale__G5of6
+|                             |     |                     +--| (70)
+|                             |     |                     |  +--Linnemannia_hyalina__G5of6
+|                             |     |                  +--| (82)
+|                             |     |                  |  |     +--Mortierella_alpina_000332__G5of6
+|                             |     |                  |  |  +--| (100)
+|                             |     |                  |  |  |  +**Mortierella_alpina_001323__G5of6
+|                             |     |                  |  +--| (47)
+|                             |     |                  |     |        +**Podila_humilis_004971__G5of7
+|                             |     |                  |     |     +**| (100)
+|                             |     |                  |     |     |  +**Podila_verticillata__G5of7
+|                             |     |                  |     |  +--| (100)
+|                             |     |                  |     |  |  |  +--Podila_humilis_005158__G1of8
+|                             |     |                  |     |  |  +--| (87)
+|                             |     |                  |     |  |     +--Podila_humilis_005158__G6of8
+|                             |     |                  |     +--| (72)
+|                             |     |                  |        +--Entomortierella_parvispora__G5of6
+|                             |     |               +--| (98)
+|                             |     |               |  +--Actinomortierella_ambigua__G5of8
+|                             |     |            +--| (66)
+|                             |     |            |  |  +--Actinomortierella_ambigua__G2of8
+|                             |     |            |  +--| (100)
+|                             |     |            |     |              +--Mortierella_alpina_001323__G2of6
+|                             |     |            |     |           +--| (96)
+|                             |     |            |     |           |  +**Mortierella_alpina_000332__G2of6
+|                             |     |            |     |        +--| (52)
+|                             |     |            |     |        |  |     +**Podila_humilis_004971__G2of7
+|                             |     |            |     |        |  |  +**| (99)
+|                             |     |            |     |        |  |  |  +**Podila_verticillata__G2of7
+|                             |     |            |     |        |  +--| (96)
+|                             |     |            |     |        |     +--Podila_humilis_005158__G3of8
+|                             |     |            |     |     +--| (39)
+|                             |     |            |     |     |  +--Entomortierella_parvispora__G2of6
+|                             |     |            |     |  +--| (25)
+|                             |     |            |     |  |  +--Lobosporangium_transversale__G2of6
+|                             |     |            |     +--| (30)
+|                             |     |            |        +--Linnemannia_hyalina__G2of6
+|                             |     |         +--| (57)
+|                             |     |         |  |                   +--Entomortierella_parvispora__G6of6
+|                             |     |         |  |                +--| (88)
+|                             |     |         |  |                |  |     +**Mortierella_alpina_000332__G6of6
+|                             |     |         |  |                |  |  +--| (100)
+|                             |     |         |  |                |  |  |  +**Mortierella_alpina_001323__G6of6
+|                             |     |         |  |                |  +--| (56)
+|                             |     |         |  |                |     +--Linnemannia_hyalina__G6of6
+|                             |     |         |  |             +--| (99)
+|                             |     |         |  |             |  |  +--Lobosporangium_transversale__G6of6
+|                             |     |         |  |             |  +--| (74)
+|                             |     |         |  |             |     +---Actinomortierella_ambigua__G6of8
+|                             |     |         |  |          +--| (61)
+|                             |     |         |  |          |  +**Podila_humilis_005158__G7of8
+|                             |     |         |  |     +----| (98)
+|                             |     |         |  |     |    |  +**Podila_humilis_004971__G6of7
+|                             |     |         |  |     |    +**| (95)
+|                             |     |         |  |     |       +**Podila_verticillata__G6of7
+|                             |     |         |  |  +--| (94)
+|                             |     |         |  |  |  +---------Actinomortierella_ambigua__G8of8
+|                             |     |         |  +--| (61)
+|                             |     |         |     |      +--Actinomortierella_ambigua__G1of8
+|                             |     |         |     |   +--| (92)
+|                             |     |         |     |   |  |     +--Mortierella_alpina_000332__G1of6
+|                             |     |         |     |   |  |  +--| (81)
+|                             |     |         |     |   |  |  |  +**Mortierella_alpina_001323__G1of6
+|                             |     |         |     |   |  +--| (92)
+|                             |     |         |     |   |     |           +**Podila_humilis_004971__G1of7
+|                             |     |         |     |   |     |        +--| (100)
+|                             |     |         |     |   |     |        |  +**Podila_verticillata__G1of7
+|                             |     |         |     |   |     |     +--| (100)
+|                             |     |         |     |   |     |     |  +--Podila_humilis_005158__G2of8
+|                             |     |         |     |   |     |  +--| (60)
+|                             |     |         |     |   |     |  |  +--Entomortierella_parvispora__G1of6
+|                             |     |         |     |   |     +**| (50)
+|                             |     |         |     |   |        +--Linnemannia_hyalina__G1of6
+|                             |     |         |     +---| (100)
+|                             |     |         |         +--Lobosporangium_transversale__G1of6
+|                             |     |      +--| (81)
+|                             |     |      |  |         +--Actinomortierella_ambigua__G7of8
+|                             |     |      |  +---------| (100)
+|                             |     |      |            |  +--Podila_humilis_005158__G8of8
+|                             |     |      |            +--| (100)
+|                             |     |      |               |  +**Podila_humilis_004971__G7of7
+|                             |     |      |               +**| (99)
+|                             |     |      |                  +**Podila_verticillata__G7of7
+|                             |     |   +--| (54)
+|                             |     |   |  |              +--Entomortierella_parvispora__G3of6
+|                             |     |   |  |           +--| (58)
+|                             |     |   |  |           |  +--Lobosporangium_transversale__G3of6
+|                             |     |   |  |        +--| (73)
+|                             |     |   |  |        |  |  +--Mortierella_alpina_000332__G3of6
+|                             |     |   |  |        |  +--| (100)
+|                             |     |   |  |        |     +--Mortierella_alpina_001323__G3of6
+|                             |     |   |  |     +--| (80)
+|                             |     |   |  |     |  |  +--Linnemannia_hyalina__G3of6
+|                             |     |   |  |     |  +--| (73)
+|                             |     |   |  |     |     |  +**Podila_humilis_004971__G3of7
+|                             |     |   |  |     |     +--| (100)
+|                             |     |   |  |     |        +**Podila_humilis_005158__G4of8
+|                             |     |   |  +-----| (100)
+|                             |     |   |        +--Actinomortierella_ambigua__G3of8
+|                             |     +---| (100)
+|                             |         |         +--Lobosporangium_transversale__G4of6
+|                             |         |      +--| (91)
+|                             |         |      |  |           +--Podila_humilis_005158__G5of8
+|                             |         |      |  |        +--| (100)
+|                             |         |      |  |        |  |  +**Podila_humilis_004971__G4of7
+|                             |         |      |  |        |  +**| (100)
+|                             |         |      |  |        |     +**Podila_verticillata__G4of7
+|                             |         |      |  |     +**| (40)
+|                             |         |      |  |     |  |  +**Mortierella_alpina_000332__G4of6
+|                             |         |      |  |     |  +--| (100)
+|                             |         |      |  |     |     +**Mortierella_alpina_001323__G4of6
+|                             |         |      |  |  +--| (68)
+|                             |         |      |  |  |  +--Entomortierella_parvispora__G4of6
+|                             |         |      |  +--| (95)
+|                             |         |      |     +--Linnemannia_hyalina__G4of6
+|                             |         +------| (100)
+|                             |                +--Actinomortierella_ambigua__G4of8
+|                          +--| (45)
+|                          |  +--Radiomyces_spectabilis__G1of10
+|                       +--| (77)
+|                       |  |           +--Backusella_tuberculispora_004040__G1of10
+|                       |  |        +--| (100)
+|                       |  |        |  +--Backusella_circina_007041__G1of9
+|                       |  |     +--| (76)
+|                       |  |     |  |  +--Backusella_circina_008542__G1of10
+|                       |  |     |  +--| (92)
+|                       |  |     |     +--Backusella_tuberculispora_012930__G1of10
+|                       |  |  +--| (72)
+|                       |  |  |  |           +--Mucor_lusitanicus_006640__G1of10
+|                       |  |  |  |        +--| (70)
+|                       |  |  |  |        |  +--Mucor_mucedo_003581__G1of10
+|                       |  |  |  |     +--| (61)
+|                       |  |  |  |     |  |  +**Rhizopus_microsporus_000598__G1of10
+|                       |  |  |  |     |  +--| (100)
+|                       |  |  |  |     |     +--Rhizopus_microsporus_005701__G1of10
+|                       |  |  |  |  +--| (91)
+|                       |  |  |  |  |  +--Choanephora_cucurbitarum_007329__G1of9
+|                       |  |  |  +--| (80)
+|                       |  |  |     +---Pilobolus_umbonatus_000695__G1of10
+|                       |  +--| (51)
+|                       |     |  +--Saksenaea_oblongispora_007266__G1of10
+|                       |     +--| (78)
+|                       |        +--Apophysomyces_elegans__G1of10
+|                    +--| (85)
+|                    |  |     +--Phycomyces_blakesleeanus_009386__G1of10
+|                    |  |  +--| (100)
+|                    |  |  |  +**Phycomyces_blakesleeanus_016900__G1of10
+|                    |  +--| (99)
+|                    |     +**Phycomyces_nitens_002154__G1of10
+|                 +--| (21)
+|                 |  |  +--Saksenaea_oblongispora_010465__G1of10
+|                 |  +--| (25)
+|                 |     |     +--Lichtheimia_corymbifera__G1of10
+|                 |     |  +--| (77)
+|                 |     |  |  +--Rhizomucor_miehei__G1of9
+|                 |     +--| (100)
+|                 |        +---Syncephalastrum_contaminatum__G1of9
+|              +--| (38)
+|              |  |  +--Phycomyces_blakesleeanus_009947__G1of10
+|              |  +--| (100)
+|              |     +--Phycomyces_nitens_004189__G1of10
+|           +--| (95)
+|           |  |     +--Absidia_cylindrospora__G1of10
+|           |  |  +--| (85)
+|           |  |  |  +---Cunninghamella_bertholletiae__G1of10
+|           |  +--| (95)
+|           |     +---Gongronella_butleri__G1of9
+|        +--| (87)
+|        |  +--Pilobolus_umbonatus_009540__G1of10
+|     +--| (87)
+|     |  |  +--Rhizopus_microsporus_009805__G1of10
+|     |  +--| (75)
+|     |     +--Choanephora_cucurbitarum_005604__G1of10
+|  +--| (94)
+|  |  +--Cokeromyces_recurvatus__G1of10
++--| (100)
+   +--Mucor_mucedo_002194__G1of10
+
+Tree in newick format:
+
+(Mucor_lusitanicus_010098__G1of10:0.0000027550,OUT_6LCI_A__1:0.0000010568,(((((((((((((Cladochytrium_replicatum__d3:1.9974313279,(((Rhizomucor_miehei__G2of9:0.2442941444,(Lichtheimia_corymbifera__G2of10:0.3011084396,Syncephalastrum_contaminatum__G2of9:0.3312809980)87:0.1103587053)94:0.1162871346,((((((Backusella_circina_007041__G2of9:0.2544287503,Backusella_tuberculispora_004040__G2of10:0.1598592366)99:0.1516900662,Pilobolus_umbonatus_000695__G2of10:0.4714885498)27:0.0138700065,(Backusella_circina_008542__G2of10:0.1762542823,Backusella_tuberculispora_012930__G2of10:0.1029963836)100:0.1688251730)52:0.0286719627,((Mucor_lusitanicus_006640__G2of10:0.2118872852,Mucor_mucedo_003581__G2of10:0.1549264664)77:0.0718813021,(Choanephora_cucurbitarum_007329__G2of9:0.2885674959,((Rhizopus_microsporus_000598__G2of10:0.0000029839,Rhizopus_microsporus_005701__G2of10:0.0078761492)81:0.0382681875,(Rhizopus_microsporus_001166__G1of9:0.0000022246,Rhizopus_microsporus_003318__G1of9:0.0000020647)100:0.1192717218)100:0.1789429542)85:0.0847953327)96:0.1228067293)99:0.2228219127,Radiomyces_spectabilis__G2of10:0.4124529797)78:0.0987672445,(Apophysomyces_elegans__G2of10:0.0801991466,Saksenaea_oblongispora_007266__G2of10:0.0554231506)100:0.3997820068)63:0.0708247986)45:0.0397260908,(Saksenaea_oblongispora_010465__G2of10:0.1276509966,((((Absidia_cylindrospora__G2of10:0.2215333345,Gongronella_butleri__G2of9:0.4039960099)87:0.0465383319,Cunninghamella_bertholletiae__G2of10:0.5326184938)94:0.0866279097,(Phycomyces_blakesleeanus_009947__G2of10:0.1309701252,Phycomyces_nitens_004189__G2of10:0.0896917709)100:0.6394633604)90:0.1334190926,(((Phycomyces_blakesleeanus_009386__G2of10:0.0000010568,Phycomyces_blakesleeanus_016900__G2of10:0.0000010568)100:0.0623910255,Phycomyces_nitens_002154__G2of10:0.0623920291)100:0.1872324001,((((Choanephora_cucurbitarum_005604__G2of10:0.2577721309,Mucor_lusitanicus_010098__G2of10:0.1218180760)71:0.0478310982,(Cokeromyces_recurvatus__G2of10:0.2813247643,Mucor_mucedo_002194__G2of10:0.1226503797)79:0.0651710158)65:0.0416999073,Pilobolus_umbonatus_009540__G2of10:0.2927188546)80:0.0691807245,Rhizopus_microsporus_009805__G2of10:0.1425620379)100:0.2937713498)74:0.0372552225)64:0.0335563547)87:0.0961266666)99:0.7049697670)50:0.1367040568,(((Cladochytrium_replicatum__dX_227-355:2.7097020653,Cladochytrium_replicatum__d7:1.8296041700)63:0.2329051834,(Cladochytrium_replicatum__d1:0.8595010481,Cladochytrium_replicatum__d5:1.2053765384)68:0.1653791192)48:0.0366046099,((((Absidia_cylindrospora__G8of10:0.1975310511,Gongronella_butleri__G8of9:0.3127960208)83:0.1245827718,Cunninghamella_bertholletiae__G8of10:0.5814497221)78:0.1107694096,((((((Phycomyces_nitens_002154__G8of10:0.0000025324,(Phycomyces_blakesleeanus_009386__G8of10:0.0000010568,Phycomyces_blakesleeanus_016900__G8of10:0.0000010568)96:0.0142446979)100:0.4746417201,Saksenaea_oblongispora_010465__G8of10:0.1671198850)62:0.0632800836,Radiomyces_spectabilis__G8of10:0.2774133221)26:0.0183222328,((Phycomyces_nitens_004189__G8of10:0.0344854356,Phycomyces_blakesleeanus_009947__G8of10:0.0586515169)100:0.5344118924,(Saksenaea_oblongispora_007266__G8of10:0.1208931636,Apophysomyces_elegans__G8of10:0.2502531012)100:0.1760740259)90:0.0908170740)44:0.0723946926,((Rhizomucor_miehei__G8of9:0.1687542551,Syncephalastrum_contaminatum__G8of9:0.3414828157)71:0.0879713019,Lichtheimia_corymbifera__G8of10:0.2091644915)97:0.1356859172)75:0.0635489712,((Cokeromyces_recurvatus__G8of10:0.6984239841,((Rhizopus_microsporus_009805__G8of10:0.2278704995,Choanephora_cucurbitarum_005604__G8of10:0.2902696037)49:0.0458524446,(Mucor_lusitanicus_010098__G8of10:0.1022853027,Mucor_mucedo_002194__G8of10:0.1438791849)52:0.0426664835)27:0.0105088739)54:0.0464637480,Pilobolus_umbonatus_009540__G8of10:0.2550452542)99:0.1757663445)94:0.1359385043)90:0.1371524381,((((Backusella_circina_008542__G8of10:0.0990076146,Backusella_tuberculispora_012930__G8of10:0.0756415317)100:0.2335291445,Backusella_tuberculispora_004040__G8of10:0.4223864137)76:0.0747526370,((Mucor_mucedo_003581__G8of10:0.1878478553,(Choanephora_cucurbitarum_007329__G8of9:0.2172492350,Mucor_lusitanicus_006640__G8of10:0.1824771597)29:0.0400661602)35:0.0799725447,(Rhizopus_microsporus_000598__G8of10:0.0000010568,Rhizopus_microsporus_001166__G7of9:0.0000010568)100:0.2704735179)33:0.0669107531)56:0.0544322630,Pilobolus_umbonatus_000695__G8of10:0.4905694252)81:0.1596382343)100:0.9207126837)53:0.0366069613)28:0.0212349184,((((((((((((((Mucor_lusitanicus_006640__G10of10:0.1159181574,((Backusella_circina_008542__G10of10:0.1208978744,Backusella_tuberculispora_012930__G10of10:0.1784579911)100:0.2041344123,(Backusella_circina_007041__G9of9:0.4066232000,Backusella_tuberculispora_004040__G10of10:0.1719769807)92:0.0924977338)93:0.1101703732)68:0.0578810526,((Rhizopus_microsporus_001166__G9of9:0.0000020180,(Rhizopus_microsporus_000598__G10of10:0.0000020192,Rhizopus_microsporus_003318__G9of9:0.0000024734)99:0.0176632830)100:0.4119327539,Choanephora_cucurbitarum_007329__G9of9:0.3314364862)79:0.1020256790)32:0.0435824744,Mucor_mucedo_003581__G10of10:0.3069592087)65:0.0643094047,Pilobolus_umbonatus_000695__G10of10:0.3489933460)83:0.0657748800,(Saksenaea_oblongispora_007266__G10of10:0.2419468375,Apophysomyces_elegans__G10of10:0.1865491010)100:0.2494264251)76:0.1240799907,(((Choanephora_cucurbitarum_005604__G10of10:0.3328171541,(Cokeromyces_recurvatus__G10of10:0.3712031247,Mucor_lusitanicus_010098__G10of10:0.1934657905)62:0.0462940000)57:0.0907874083,Rhizopus_microsporus_009805__G10of10:0.2778529252)44:0.0490742000,Mucor_mucedo_002194__G10of10:0.1903432064)100:0.2843827536)31:0.0220047190,((Phycomyces_nitens_004189__G10of10:0.0087002666,Phycomyces_blakesleeanus_009947__G10of10:0.0602670170)100:0.4420925801,Saksenaea_oblongispora_010465__G10of10:0.2687185511)64:0.0774682717)66:0.1019271186,(((Phycomyces_blakesleeanus_009386__G10of10:0.0000010568,Phycomyces_blakesleeanus_016900__G10of10:0.0000010568)100:0.1323498462,Phycomyces_nitens_002154__G10of10:0.0613561741)100:0.3396083721,Pilobolus_umbonatus_009540__G10of10:0.6195294114)48:0.0537385479)63:0.0564963684,(((Absidia_cylindrospora__G10of10:0.2143127815,(Cunninghamella_bertholletiae__G10of10:0.3380543284,Gongronella_butleri__G9of9:0.8689934144)93:0.2575490125)100:0.7714154422,Radiomyces_spectabilis__G10of10:0.3938153676)92:0.2346608861,(Lichtheimia_corymbifera__G10of10:0.7484825674,Syncephalastrum_contaminatum__G9of9:0.7885429670)74:0.1747661522)50:0.1011815083)47:0.1360466765,Rhizomucor_miehei__G9of9:0.7464696353)97:0.6185115741,((((((Mucor_mucedo_003581__G9of10:0.3670460065,Mucor_lusitanicus_006640__G9of10:0.1938860380)96:0.1833087346,((Backusella_tuberculispora_004040__G9of10:0.3738059313,Backusella_circina_007041__G8of9:0.3940265392)100:0.3560939863,(Backusella_circina_008542__G9of10:0.1209271941,Backusella_tuberculispora_012930__G9of10:0.0519217821)100:0.2726064106)45:0.0404446345)61:0.1006881679,(Pilobolus_umbonatus_000695__G9of10:0.3203103279,((Rhizopus_microsporus_000598__G9of10:0.0000010568,Rhizopus_microsporus_003318__G8of9:0.0000010568)100:0.0250465345,Rhizopus_microsporus_001166__G8of9:0.0150690815)100:0.4975254161)32:0.0552072522)70:0.2989575812,(((((((((Cokeromyces_recurvatus__G9of10:0.5296946769,Mucor_lusitanicus_010098__G9of10:0.0312802635)57:0.0596602446,(Choanephora_cucurbitarum_005604__G9of10:0.3186954886,Mucor_mucedo_002194__G9of10:0.0916406555)89:0.0660598485)56:0.0717110767,Rhizopus_microsporus_009805__G9of10:0.1934757111)67:0.1027021917,Pilobolus_umbonatus_009540__G9of10:0.2899574952)100:0.3892270757,Lichtheimia_corymbifera__G9of10:0.5622922684)49:0.1177922018,((Cunninghamella_bertholletiae__G9of10:0.2448940109,Absidia_cylindrospora__G9of10:0.3297578651)100:0.5141178334,Saksenaea_oblongispora_010465__G9of10:0.1745229660)59:0.0371560353)58:0.1482755951,(Phycomyces_nitens_002154__G9of10:0.0232631989,(Phycomyces_blakesleeanus_009386__G9of10:0.0000010568,Phycomyces_blakesleeanus_016900__G9of10:0.0000010568)100:0.0485123460)100:0.3321470722)44:0.0961280212,((Apophysomyces_elegans__G9of10:0.5203702873,Saksenaea_oblongispora_007266__G9of10:0.2427071420)89:0.1384954767,(Phycomyces_blakesleeanus_009947__G9of10:0.0386933150,Phycomyces_nitens_004189__G9of10:0.0650700203)100:0.4071082957)49:0.1217971075)30:0.0597009591,Radiomyces_spectabilis__G9of10:0.6648763281)66:0.1855346592)100:1.7557408930,((((((((((((Rhizopus_microsporus_000598__G5of10:0.0000020689,Rhizopus_microsporus_005701__G5of10:0.0000010568)81:0.0000029425,Rhizopus_microsporus_003318__G4of9:0.0000020294)17:0.0000021978,Rhizopus_microsporus_001166__G4of9:0.0000010568)100:0.3150315709,Choanephora_cucurbitarum_007329__G5of9:0.3197274509)78:0.0565939111,(Mucor_lusitanicus_006640__G5of10:0.0538802994,Mucor_mucedo_003581__G5of10:0.1856118779)71:0.0580967699)80:0.0700116867,((Backusella_circina_007041__G5of9:0.2513050747,Backusella_tuberculispora_004040__G5of10:0.0617808635)58:0.0609774743,(Backusella_circina_008542__G5of10:0.0984293703,Backusella_tuberculispora_012930__G5of10:0.1702709862)100:0.2054223427)53:0.0490539728)45:0.0499674547,Pilobolus_umbonatus_000695__G5of10:0.2010644672)100:0.2688866637,Radiomyces_spectabilis__G5of10:0.3448082204)61:0.0837065556,((Phycomyces_blakesleeanus_009947__G5of10:0.0226960589,Phycomyces_nitens_004189__G5of10:0.1090371885)100:0.3452490209,(Apophysomyces_elegans__G5of10:0.2443429742,Saksenaea_oblongispora_007266__G5of10:0.1724652768)97:0.2356961678)38:0.0597971398)39:0.0959586564,(Saksenaea_oblongispora_010465__G5of10:0.3726301047,((Rhizomucor_miehei__G5of9:0.4102408096,Lichtheimia_corymbifera__G5of10:0.4757401729)60:0.1218301624,Syncephalastrum_contaminatum__G5of9:0.3629387615)99:0.2892539070)37:0.0308398408)71:0.1563043137,((Phycomyces_nitens_002154__G5of10:0.0707547747,(Phycomyces_blakesleeanus_009386__G5of10:0.0000023956,Phycomyces_blakesleeanus_016900__G5of10:0.0000025113)100:0.1619697553)100:0.4799916720,((Absidia_cylindrospora__G5of10:0.2297551645,Cunninghamella_bertholletiae__G5of10:0.2663214444)76:0.0666753567,Gongronella_butleri__G5of9:0.4736041805)98:0.2658435827)27:0.0590252696)83:0.2429111184,((((Choanephora_cucurbitarum_005604__G5of10:0.5274046701,(Mucor_lusitanicus_010098__G5of10:0.1472557314,Mucor_mucedo_002194__G5of10:0.2105023283)65:0.0270084716)89:0.1104684548,Rhizopus_microsporus_009805__G5of10:0.3196249185)75:0.0893986450,Pilobolus_umbonatus_009540__G5of10:0.2435887967)44:0.0144849676,Cokeromyces_recurvatus__G5of10:0.4659039184)95:0.2163490711)100:1.0132929490)89:0.4307404619,(((((((((((Choanephora_cucurbitarum_007329__G7of9:0.1417283014,(Backusella_circina_007041__G7of9:0.2945008304,Backusella_tuberculispora_004040__G7of10:0.1441182885)99:0.1020084915)85:0.0490220519,((Mucor_mucedo_003581__G7of10:0.0955508605,(Backusella_circina_008542__G7of10:0.0809066605,Backusella_tuberculispora_012930__G7of10:0.0784549718)100:0.1680698796)50:0.0177910185,Mucor_lusitanicus_006640__G7of10:0.0662520747)65:0.0471107846)47:0.0374905641,(((Rhizopus_microsporus_000598__G7of10:0.0000010568,Rhizopus_microsporus_003318__G6of9:0.0000010568)100:0.0075414035,Rhizopus_microsporus_001166__G6of9:0.0000022890)100:0.1107393848,Pilobolus_umbonatus_000695__G7of10:0.4529992489)73:0.0487398825)99:0.1394019610,((Saksenaea_oblongispora_010465__G7of10:0.2412723065,((Phycomyces_blakesleeanus_009386__G7of10:0.0000010568,Phycomyces_blakesleeanus_016900__G7of10:0.0000010568)100:0.0838710387,Phycomyces_nitens_002154__G7of10:0.0503309667)100:0.3224055186)68:0.0657518392,Radiomyces_spectabilis__G7of10:0.3401668212)47:0.0281386050)45:0.0172103175,((Apophysomyces_elegans__G7of10:0.2147694617,Saksenaea_oblongispora_007266__G7of10:0.1466065862)100:0.2544343813,(Phycomyces_blakesleeanus_009947__G7of10:0.0465206365,Phycomyces_nitens_004189__G7of10:0.0305359519)100:0.3067967837)82:0.0794360955)51:0.0357306216,(((Lichtheimia_corymbifera__G7of10:0.3591823482,Rhizomucor_miehei__G7of9:0.1949038620)74:0.0784463286,Syncephalastrum_contaminatum__G7of9:0.3124072781)77:0.0926566573,((Absidia_cylindrospora__G7of10:0.1904659635,Cunninghamella_bertholletiae__G7of10:0.3026289988)46:0.0535597734,Gongronella_butleri__G7of9:0.3167161723)100:0.3241740956)91:0.1170227073)93:0.3133554721,Choanephora_cucurbitarum_005604__G7of10:0.1825639748)17:0.0630964365,Cokeromyces_recurvatus__G7of10:0.2199503469)17:0.0777863179,(Mucor_lusitanicus_010098__G7of10:0.0714717560,(Pilobolus_umbonatus_009540__G7of10:0.4502944084,Rhizopus_microsporus_009805__G7of10:0.1857438672)69:0.0762685182)60:0.0502369069)19:0.0385830146,Mucor_mucedo_002194__G7of10:0.1286545057)100:0.9349543843,((Cladochytrium_replicatum__d4:0.8383154518,Cladochytrium_replicatum__d6:2.1061241457)62:0.3723385568,Cladochytrium_replicatum__d2:1.4119796826)98:0.7396059639)48:0.0368045593)28:0.0505490156)70:0.2242174887,((((((((((((OUT_EparNG__r7:0.0163094979,OUT_EparNG__r8:0.0000010568)100:0.0136635757,OUT_EparNG__r9:0.0470876240)93:0.0619714935,OUT_EparNG__r6:0.0479235018)44:0.0000021935,(OUT_EparNG__r1:0.0000010568,OUT_EparNG__r2:0.0000022927)28:0.0000024596)84:0.0214834056,OUT_EparNG__r5:0.0000027617)66:0.0213250722,(OUT_EparNG__r3:0.0000021632,OUT_EparNG__r4:0.0000021264)92:0.0000025068)100:2.2364010260,Cunninghamella_bertholletiae__G6of10:0.0000028682)54:0.2141850747,(Absidia_cylindrospora__G6of10:0.1276715414,Gongronella_butleri__G6of9:0.1659426258)89:0.0848010321)53:0.1427119400,((((Mucor_lusitanicus_010098__G6of10:0.0727617881,(Cokeromyces_recurvatus__G6of10:0.1834387939,Choanephora_cucurbitarum_005604__G6of10:0.2337860223)42:0.0320603323)62:0.0727156983,Rhizopus_microsporus_009805__G6of10:0.2396152320)52:0.0113484133,Mucor_mucedo_002194__G6of10:0.1009425126)59:0.0511645071,Pilobolus_umbonatus_009540__G6of10:0.1921877579)83:0.1851546206)65:0.1038818128,(Saksenaea_oblongispora_010465__G6of10:0.1288051636,(((Phycomyces_blakesleeanus_009386__G6of10:0.0000022153,Phycomyces_blakesleeanus_016900__G6of10:0.0000026307)100:0.0309239619,Phycomyces_nitens_002154__G6of10:0.0503163625)99:0.3087596489,(Radiomyces_spectabilis__G6of10:0.2415156475,((Apophysomyces_elegans__G6of10:0.1492254757,Saksenaea_oblongispora_007266__G6of10:0.0888698409)100:0.1929572945,(((((Mucor_lusitanicus_006640__G6of10:0.1074888026,Mucor_mucedo_003581__G6of10:0.0838781793)85:0.0580234888,(((Rhizopus_microsporus_000598__G6of10:0.0000010568,Rhizopus_microsporus_001166__G5of9:0.0000010568)99:0.0000010566,Rhizopus_microsporus_005701__G6of10:0.0074860081)100:0.2104256679,Choanephora_cucurbitarum_007329__G6of9:0.2908468358)48:0.0094844137)68:0.0385271236,Pilobolus_umbonatus_000695__G6of10:0.3847981978)54:0.0311038369,((Backusella_circina_008542__G6of10:0.0878478336,Backusella_tuberculispora_012930__G6of10:0.1736065384)88:0.1028778345,(Backusella_circina_007041__G6of9:0.2160951113,Backusella_tuberculispora_004040__G6of10:0.0880980767)100:0.1702531315)88:0.0696257320)95:0.1179923510,(Phycomyces_blakesleeanus_009947__G6of10:0.0433851201,Phycomyces_nitens_004189__G6of10:0.0169442937)100:0.3476349319)57:0.0450959215)53:0.0302874239)69:0.0707400736)69:0.0631819262)68:0.0603477008)55:0.0594556760,(Syncephalastrum_contaminatum__G6of9:0.2968475380,(Lichtheimia_corymbifera__G6of10:0.2368269490,Rhizomucor_miehei__G6of9:0.2517409376)51:0.0496809939)78:0.0649953819)86:0.4221793242,(((((((((Mucor_lusitanicus_006640__G4of10:0.2879274140,Choanephora_cucurbitarum_007329__G4of9:0.2346613980)55:0.0769386540,(Pilobolus_umbonatus_000695__G4of10:0.5918145880,((Rhizopus_microsporus_003318__G3of9:0.0000028412,Rhizopus_microsporus_005701__G4of10:0.0000010568)100:0.0000020833,(Rhizopus_microsporus_000598__G4of10:0.0000023791,Rhizopus_microsporus_001166__G3of9:0.0000021447)100:0.0077927394)100:0.2847173172)35:0.0387388359)37:0.0746754035,((Backusella_tuberculispora_012930__G4of10:0.2123859658,Backusella_circina_008542__G4of10:0.1614715702)100:0.2596049715,(Backusella_circina_007041__G4of9:0.4642233179,Backusella_tuberculispora_004040__G4of10:0.2055245720)87:0.1275992253)13:0.0223793842)25:0.0488224764,Mucor_mucedo_003581__G4of10:0.1809060606)100:0.2680968910,(Phycomyces_blakesleeanus_009947__G4of10:0.0696318768,Phycomyces_nitens_004189__G4of10:0.0458178438)100:0.7291922763)36:0.0100981924,((Apophysomyces_elegans__G4of10:0.2319799163,Saksenaea_oblongispora_007266__G4of10:0.2583397579)100:0.2454228981,Radiomyces_spectabilis__G4of10:0.6170434707)54:0.0680449639)72:0.0911327251,((Rhizomucor_miehei__G4of9:0.5103538171,Syncephalastrum_contaminatum__G4of9:0.4921821161)70:0.0690170592,Lichtheimia_corymbifera__G4of10:0.3807686062)98:0.2149303183)64:0.0940493442,(Saksenaea_oblongispora_010465__G4of10:0.4506038753,(((Phycomyces_blakesleeanus_009386__G4of10:0.0000010568,Phycomyces_blakesleeanus_016900__G4of10:0.0000010568)100:0.0836676755,Phycomyces_nitens_002154__G4of10:0.0887208714)100:0.3811782403,((((Pilobolus_umbonatus_009540__G4of10:0.4570130182,Cokeromyces_recurvatus__G4of10:0.3405241855)70:0.1004298520,(Mucor_lusitanicus_010098__G4of10:0.1463939875,Mucor_mucedo_002194__G4of10:0.1828742802)64:0.0514438337)56:0.0226980017,Rhizopus_microsporus_009805__G4of10:0.4641613337)60:0.0671904638,Choanephora_cucurbitarum_005604__G4of10:0.2837022985)91:0.3943817509)27:0.1149971536)10:0.0190825057)29:0.2342093568,((Absidia_cylindrospora__G4of10:0.1685684588,Cunninghamella_bertholletiae__G4of10:0.3605261077)86:0.1912391775,Gongronella_butleri__G4of9:0.4721398204)99:0.2380552589)100:0.9700953530)66:0.2265989355)73:0.1473867150,(((((((Choanephora_cucurbitarum_005604__G3of10:0.1035334952,(Pilobolus_umbonatus_009540__G3of10:0.2307611263,Rhizopus_microsporus_009805__G3of10:0.1786741910)76:0.0904463276)30:0.0277008953,(Mucor_lusitanicus_010098__G3of10:0.1054561914,Mucor_mucedo_002194__G3of10:0.1476677383)56:0.0348838364)61:0.0447918606,Cokeromyces_recurvatus__G3of10:0.2076253373)99:0.1919211465,Saksenaea_oblongispora_010465__G3of10:0.1763283222)23:0.0461432511,(((Absidia_cylindrospora__G3of10:0.1147200198,Cunninghamella_bertholletiae__G3of10:0.3880232864)87:0.0808151243,Gongronella_butleri__G3of9:0.3118257498)92:0.1110961866,(((Phycomyces_blakesleeanus_009947__G3of10:0.0357001793,Phycomyces_nitens_004189__G3of10:0.0000029891)100:0.4128844112,(Saksenaea_oblongispora_007266__G3of10:0.0744966544,Apophysomyces_elegans__G3of10:0.1219303816)100:0.2244053072)89:0.1240433070,((Phycomyces_blakesleeanus_009386__G3of10:0.0000010568,Phycomyces_blakesleeanus_016900__G3of10:0.0000010568)100:0.0097974246,Phycomyces_nitens_002154__G3of10:0.0634226943)100:0.2354733335)32:0.0162172908)41:0.0836908059)45:0.0381137674,(((((Mucor_lusitanicus_006640__G3of10:0.0485352828,Pilobolus_umbonatus_000695__G3of10:0.4306599033)70:0.0317108000,(Mucor_mucedo_003581__G3of10:0.1065704309,Choanephora_cucurbitarum_007329__G3of9:0.2089379583)43:0.0313854804)54:0.0283387753,(Rhizopus_microsporus_001166__G2of9:0.0000024611,((Rhizopus_microsporus_000598__G3of10:0.0000010568,Rhizopus_microsporus_003318__G2of9:0.0000010568)62:0.0000028854,Rhizopus_microsporus_005701__G3of10:0.0000010568)65:0.0074957146)100:0.1660500688)96:0.0969456123,(Backusella_tuberculispora_012930__G3of10:0.0760538769,Backusella_circina_008542__G3of10:0.1490298114)100:0.1887753385)66:0.0397740158,(Backusella_tuberculispora_004040__G3of10:0.1410416292,Backusella_circina_007041__G3of9:0.1941014668)96:0.1117211138)100:0.2992892873)60:0.0925855782,((Radiomyces_spectabilis__G3of10:0.4624445211,(Lichtheimia_corymbifera__G3of10:0.2515464126,Rhizomucor_miehei__G3of9:0.1823938855)87:0.1389168981)47:0.0846381774,Syncephalastrum_contaminatum__G3of9:0.3255131936)76:0.1135769917)99:0.4183961201)51:0.0906894497,((((((((Lobosporangium_transversale__G5of6:0.1128370570,Linnemannia_hyalina__G5of6:0.1105116758)70:0.0638117296,((Mortierella_alpina_000332__G5of6:0.1767003148,Mortierella_alpina_001323__G5of6:0.0010234263)100:0.1442014816,(((Podila_humilis_004971__G5of7:0.0000023969,Podila_verticillata__G5of7:0.0000010568)100:0.0000021297,(Podila_humilis_005158__G1of8:0.0076312943,Podila_humilis_005158__G6of8:0.0155053268)87:0.0153014896)100:0.1352492956,Entomortierella_parvispora__G5of6:0.2048436442)72:0.0879796115)47:0.0488615014)82:0.0774315389,Actinomortierella_ambigua__G5of8:0.2237695434)98:0.2232432885,(Actinomortierella_ambigua__G2of8:0.0678627607,(((((Mortierella_alpina_001323__G2of6:0.0154083064,Mortierella_alpina_000332__G2of6:0.0000020287)96:0.0076416421,((Podila_humilis_004971__G2of7:0.0000010568,Podila_verticillata__G2of7:0.0000010568)99:0.0000010566,Podila_humilis_005158__G3of8:0.0077565477)96:0.0340986796)52:0.0168690137,Entomortierella_parvispora__G2of6:0.0837262577)39:0.0163613524,Lobosporangium_transversale__G2of6:0.0956644386)25:0.0228271249,Linnemannia_hyalina__G2of6:0.0332202238)30:0.0659875093)100:0.3831312551)66:0.0580457242,((((((Entomortierella_parvispora__G6of6:0.0812707730,((Mortierella_alpina_000332__G6of6:0.0000020508,Mortierella_alpina_001323__G6of6:0.0000026684)100:0.1648216965,Linnemannia_hyalina__G6of6:0.1773904259)56:0.0413272348)88:0.0815519669,(Lobosporangium_transversale__G6of6:0.1163227500,Actinomortierella_ambigua__G6of8:0.4347821344)74:0.0372119096)99:0.1713490443,Podila_humilis_005158__G7of8:0.0000028465)61:0.0079784121,(Podila_humilis_004971__G6of7:0.0000010568,Podila_verticillata__G6of7:0.0000022460)95:0.0000021600)98:0.5393220895,Actinomortierella_ambigua__G8of8:1.0371613654)94:0.2921481269,((Actinomortierella_ambigua__G1of8:0.2334082773,((Mortierella_alpina_000332__G1of6:0.0077816301,Mortierella_alpina_001323__G1of6:0.0000010568)81:0.0180348001,((((Podila_humilis_004971__G1of7:0.0000010568,Podila_verticillata__G1of7:0.0000010568)100:0.0122462608,Podila_humilis_005158__G2of8:0.0354925568)100:0.1569768496,Entomortierella_parvispora__G1of6:0.2088860618)60:0.0206640564,Linnemannia_hyalina__G1of6:0.3385776303)50:0.0053757878)92:0.0698941966)92:0.0901183869,Lobosporangium_transversale__G1of6:0.1114792104)100:0.4209467911)61:0.0930471163)57:0.0970315708,(Actinomortierella_ambigua__G7of8:0.2612813540,(Podila_humilis_005158__G8of8:0.0419039299,(Podila_humilis_004971__G7of7:0.0000010568,Podila_verticillata__G7of7:0.0000010568)99:0.0000022677)100:0.2220368331)100:1.0072998860)81:0.1220089176,((((Entomortierella_parvispora__G3of6:0.1790115328,Lobosporangium_transversale__G3of6:0.1689277165)58:0.0141030691,(Mortierella_alpina_000332__G3of6:0.0069188047,Mortierella_alpina_001323__G3of6:0.0146250295)100:0.1243225378)73:0.0207955827,(Linnemannia_hyalina__G3of6:0.0527240023,(Podila_humilis_004971__G3of7:0.0000010568,Podila_humilis_005158__G4of8:0.0000010568)100:0.2227686165)73:0.0267969605)80:0.0707225548,Actinomortierella_ambigua__G3of8:0.3894234934)100:0.6752582904)54:0.0402774760,((Lobosporangium_transversale__G4of6:0.1112829824,((((Podila_humilis_005158__G5of8:0.0074861246,(Podila_humilis_004971__G4of7:0.0000026146,Podila_verticillata__G4of7:0.0000010568)100:0.0000020297)100:0.0825344604,(Mortierella_alpina_000332__G4of6:0.0000010568,Mortierella_alpina_001323__G4of6:0.0000010568)100:0.1215923117)40:0.0000026988,Entomortierella_parvispora__G4of6:0.1264185879)68:0.0311476448,Linnemannia_hyalina__G4of6:0.0766806593)95:0.1042635698)91:0.1273957532,Actinomortierella_ambigua__G4of8:0.1506788861)100:0.7240704331)100:0.4927123208)84:0.3294746574)95:0.3760449196,Radiomyces_spectabilis__G1of10:0.3108475832)45:0.0972875920,((((Backusella_tuberculispora_004040__G1of10:0.1876266151,Backusella_circina_007041__G1of9:0.2481708424)100:0.2573483239,(Backusella_circina_008542__G1of10:0.3525155595,Backusella_tuberculispora_012930__G1of10:0.1854243567)92:0.1131797427)76:0.1294801545,((((Mucor_lusitanicus_006640__G1of10:0.1356868269,Mucor_mucedo_003581__G1of10:0.0938384873)70:0.0420137092,(Rhizopus_microsporus_000598__G1of10:0.0000010568,Rhizopus_microsporus_005701__G1of10:0.0072365742)100:0.2565418387)61:0.0661878882,Choanephora_cucurbitarum_007329__G1of9:0.1866122398)91:0.0993456244,Pilobolus_umbonatus_000695__G1of10:0.4776764521)80:0.1197531170)72:0.1019540573,(Saksenaea_oblongispora_007266__G1of10:0.2291906620,Apophysomyces_elegans__G1of10:0.1041034338)78:0.1104261341)51:0.0453009386)77:0.1119108409,((Phycomyces_blakesleeanus_009386__G1of10:0.0168432662,Phycomyces_blakesleeanus_016900__G1of10:0.0000029675)100:0.1712425428,Phycomyces_nitens_002154__G1of10:0.0000023509)99:0.2111952534)85:0.1275491582,(Saksenaea_oblongispora_010465__G1of10:0.1566702079,((Lichtheimia_corymbifera__G1of10:0.2675951838,Rhizomucor_miehei__G1of9:0.1062962747)77:0.0722252138,Syncephalastrum_contaminatum__G1of9:0.4186219609)100:0.3558520853)25:0.0418042294)21:0.0377032947,(Phycomyces_blakesleeanus_009947__G1of10:0.1077876500,Phycomyces_nitens_004189__G1of10:0.0077658622)100:0.3331138405)38:0.0940249761,((Absidia_cylindrospora__G1of10:0.0344856064,Cunninghamella_bertholletiae__G1of10:0.4386076328)85:0.0973073509,Gongronella_butleri__G1of9:0.4886472400)95:0.1787821014)95:0.0912757122,Pilobolus_umbonatus_009540__G1of10:0.1524915875)87:0.0644769313,(Rhizopus_microsporus_009805__G1of10:0.0681509179,Choanephora_cucurbitarum_005604__G1of10:0.1521686875)75:0.0537701157)87:0.0362465862,Cokeromyces_recurvatus__G1of10:0.3429631955)94:0.0785665383,Mucor_mucedo_002194__G1of10:0.0956605276)100:0.0947982124);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -56238.076100
+Robinson-Foulds distance between ML tree and consensus tree: 44
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Mucor_lusitanicus_010098__G1of10
+|
++--OUT_6LCI_A__1
+|
+|                                       +-------------------Cladochytrium_replicatum__d3
+|                                    +--| (50)
+|                                    |  |            +--Rhizomucor_miehei__G2of9
+|                                    |  |         +--| (94)
+|                                    |  |         |  |  +--Lichtheimia_corymbifera__G2of10
+|                                    |  |         |  +--| (87)
+|                                    |  |         |     +--Syncephalastrum_contaminatum__G2of9
+|                                    |  |      +--| (45)
+|                                    |  |      |  |                 +--Backusella_circina_007041__G2of9
+|                                    |  |      |  |              +--| (99)
+|                                    |  |      |  |              |  +--Backusella_tuberculispora_004040__G2of10
+|                                    |  |      |  |           +--| (27)
+|                                    |  |      |  |           |  +---Pilobolus_umbonatus_000695__G2of10
+|                                    |  |      |  |        +--| (52)
+|                                    |  |      |  |        |  |  +--Backusella_circina_008542__G2of10
+|                                    |  |      |  |        |  +--| (100)
+|                                    |  |      |  |        |     +--Backusella_tuberculispora_012930__G2of10
+|                                    |  |      |  |     +--| (99)
+|                                    |  |      |  |     |  |     +--Mucor_lusitanicus_006640__G2of10
+|                                    |  |      |  |     |  |  +--| (77)
+|                                    |  |      |  |     |  |  |  +--Mucor_mucedo_003581__G2of10
+|                                    |  |      |  |     |  +--| (96)
+|                                    |  |      |  |     |     |  +--Choanephora_cucurbitarum_007329__G2of9
+|                                    |  |      |  |     |     +--| (85)
+|                                    |  |      |  |     |        |     +--Rhizopus_microsporus_000598__G2of10
+|                                    |  |      |  |     |        |  +--| (81)
+|                                    |  |      |  |     |        |  |  +--Rhizopus_microsporus_005701__G2of10
+|                                    |  |      |  |     |        +--| (100)
+|                                    |  |      |  |     |           |  +--Rhizopus_microsporus_001166__G1of9
+|                                    |  |      |  |     |           +--| (100)
+|                                    |  |      |  |     |              +--Rhizopus_microsporus_003318__G1of9
+|                                    |  |      |  |  +--| (78)
+|                                    |  |      |  |  |  +---Radiomyces_spectabilis__G2of10
+|                                    |  |      |  +--| (63)
+|                                    |  |      |     |   +--Apophysomyces_elegans__G2of10
+|                                    |  |      |     +---| (100)
+|                                    |  |      |         +--Saksenaea_oblongispora_007266__G2of10
+|                                    |  +------| (99)
+|                                    |         |  +--Saksenaea_oblongispora_010465__G2of10
+|                                    |         +--| (87)
+|                                    |            |           +--Absidia_cylindrospora__G2of10
+|                                    |            |        +--| (87)
+|                                    |            |        |  +---Gongronella_butleri__G2of9
+|                                    |            |     +--| (94)
+|                                    |            |     |  +----Cunninghamella_bertholletiae__G2of10
+|                                    |            |  +--| (90)
+|                                    |            |  |  |     +--Phycomyces_blakesleeanus_009947__G2of10
+|                                    |            |  |  +-----| (100)
+|                                    |            |  |        +--Phycomyces_nitens_004189__G2of10
+|                                    |            +--| (64)
+|                                    |               |        +--Phycomyces_blakesleeanus_009386__G2of10
+|                                    |               |     +--| (100)
+|                                    |               |     |  +--Phycomyces_blakesleeanus_016900__G2of10
+|                                    |               |  +--| (100)
+|                                    |               |  |  +--Phycomyces_nitens_002154__G2of10
+|                                    |               +--| (74)
+|                                    |                  |           +--Choanephora_cucurbitarum_005604__G2of10
+|                                    |                  |        +--| (71)
+|                                    |                  |        |  +--Mucor_lusitanicus_010098__G2of10
+|                                    |                  |     +--| (65)
+|                                    |                  |     |  |  +--Cokeromyces_recurvatus__G2of10
+|                                    |                  |     |  +--| (79)
+|                                    |                  |     |     +--Mucor_mucedo_002194__G2of10
+|                                    |                  |  +--| (80)
+|                                    |                  |  |  +--Pilobolus_umbonatus_009540__G2of10
+|                                    |                  +--| (100)
+|                                    |                     +--Rhizopus_microsporus_009805__G2of10
+|                                 +--| (28)
+|                                 |  |        +--------------------------Cladochytrium_replicatum__dX_227-355
+|                                 |  |     +--| (63)
+|                                 |  |     |  +-----------------Cladochytrium_replicatum__d7
+|                                 |  |  +--| (48)
+|                                 |  |  |  |  +-------Cladochytrium_replicatum__d1
+|                                 |  |  |  +--| (68)
+|                                 |  |  |     +----------Cladochytrium_replicatum__d5
+|                                 |  +--| (53)
+|                                 |     |                +--Absidia_cylindrospora__G8of10
+|                                 |     |             +--| (83)
+|                                 |     |             |  +--Gongronella_butleri__G8of9
+|                                 |     |          +--| (78)
+|                                 |     |          |  +----Cunninghamella_bertholletiae__G8of10
+|                                 |     |       +--| (90)
+|                                 |     |       |  |                  +--Phycomyces_nitens_002154__G8of10
+|                                 |     |       |  |              +---| (100)
+|                                 |     |       |  |              |   |  +--Phycomyces_blakesleeanus_009386__G8of10
+|                                 |     |       |  |              |   +--| (96)
+|                                 |     |       |  |              |      +--Phycomyces_blakesleeanus_016900__G8of10
+|                                 |     |       |  |           +--| (62)
+|                                 |     |       |  |           |  +--Saksenaea_oblongispora_010465__G8of10
+|                                 |     |       |  |        +--| (26)
+|                                 |     |       |  |        |  +--Radiomyces_spectabilis__G8of10
+|                                 |     |       |  |     +--| (44)
+|                                 |     |       |  |     |  |       +--Phycomyces_nitens_004189__G8of10
+|                                 |     |       |  |     |  |  +----| (100)
+|                                 |     |       |  |     |  |  |    +--Phycomyces_blakesleeanus_009947__G8of10
+|                                 |     |       |  |     |  +--| (90)
+|                                 |     |       |  |     |     |  +--Saksenaea_oblongispora_007266__G8of10
+|                                 |     |       |  |     |     +--| (100)
+|                                 |     |       |  |     |        +--Apophysomyces_elegans__G8of10
+|                                 |     |       |  |  +--| (75)
+|                                 |     |       |  |  |  |     +--Rhizomucor_miehei__G8of9
+|                                 |     |       |  |  |  |  +--| (71)
+|                                 |     |       |  |  |  |  |  +--Syncephalastrum_contaminatum__G8of9
+|                                 |     |       |  |  |  +--| (97)
+|                                 |     |       |  |  |     +--Lichtheimia_corymbifera__G8of10
+|                                 |     |       |  +--| (94)
+|                                 |     |       |     |     +------Cokeromyces_recurvatus__G8of10
+|                                 |     |       |     |  +--| (54)
+|                                 |     |       |     |  |  |     +--Rhizopus_microsporus_009805__G8of10
+|                                 |     |       |     |  |  |  +--| (49)
+|                                 |     |       |     |  |  |  |  +--Choanephora_cucurbitarum_005604__G8of10
+|                                 |     |       |     |  |  +--| (27)
+|                                 |     |       |     |  |     |  +--Mucor_lusitanicus_010098__G8of10
+|                                 |     |       |     |  |     +--| (52)
+|                                 |     |       |     |  |        +--Mucor_mucedo_002194__G8of10
+|                                 |     |       |     +--| (99)
+|                                 |     |       |        +--Pilobolus_umbonatus_009540__G8of10
+|                                 |     +-------| (100)
+|                                 |             |                 +--Backusella_circina_008542__G8of10
+|                                 |             |              +--| (100)
+|                                 |             |              |  +--Backusella_tuberculispora_012930__G8of10
+|                                 |             |           +--| (76)
+|                                 |             |           |  +---Backusella_tuberculispora_004040__G8of10
+|                                 |             |        +--| (39)
+|                                 |             |        |  +--Mucor_mucedo_003581__G8of10
+|                                 |             |     +--| (50)
+|                                 |             |     |  |           +**Rhizopus_microsporus_000598__G8of10
+|                                 |             |     |  |        +**|
+|                                 |             |     |  |        |  +**Rhizopus_microsporus_003318__G7of9
+|                                 |             |     |  |     +--|
+|                                 |             |     |  |     |  +**Rhizopus_microsporus_005701__G8of10
+|                                 |             |     |  |  +--| (100)
+|                                 |             |     |  |  |  +--Rhizopus_microsporus_001166__G7of9
+|                                 |             |     |  +--| (43)
+|                                 |             |     |     +--Mucor_lusitanicus_006640__G8of10
+|                                 |             |  +--| (56)
+|                                 |             |  |  +--Choanephora_cucurbitarum_007329__G8of9
+|                                 |             +--| (81)
+|                                 |                +---Pilobolus_umbonatus_000695__G8of10
+|                             +---| (95)
+|                             |   |                                           +--Mucor_lusitanicus_006640__G10of10
+|                             |   |                                        +--| (68)
+|                             |   |                                        |  |     +--Backusella_circina_008542__G10of10
+|                             |   |                                        |  |  +--| (100)
+|                             |   |                                        |  |  |  +--Backusella_tuberculispora_012930__G10of10
+|                             |   |                                        |  +--| (93)
+|                             |   |                                        |     |  +---Backusella_circina_007041__G9of9
+|                             |   |                                        |     +--| (92)
+|                             |   |                                        |        +--Backusella_tuberculispora_004040__G10of10
+|                             |   |                                     +--| (65)
+|                             |   |                                     |  |         +--Rhizopus_microsporus_001166__G9of9
+|                             |   |                                     |  |     +---| (100)
+|                             |   |                                     |  |     |   |     +**Rhizopus_microsporus_000598__G10of10
+|                             |   |                                     |  |     |   |  +--|
+|                             |   |                                     |  |     |   |  |  +**Rhizopus_microsporus_005701__G10of10
+|                             |   |                                     |  |     |   +--| (99)
+|                             |   |                                     |  |     |      +--Rhizopus_microsporus_003318__G9of9
+|                             |   |                                     |  |  +--| (79)
+|                             |   |                                     |  |  |  +--Choanephora_cucurbitarum_007329__G9of9
+|                             |   |                                     |  +--| (41)
+|                             |   |                                     |     +--Mucor_mucedo_003581__G10of10
+|                             |   |                                  +--| (83)
+|                             |   |                                  |  +--Pilobolus_umbonatus_000695__G10of10
+|                             |   |                               +--| (76)
+|                             |   |                               |  |  +--Saksenaea_oblongispora_007266__G10of10
+|                             |   |                               |  +--| (100)
+|                             |   |                               |     +--Apophysomyces_elegans__G10of10
+|                             |   |                            +--| (31)
+|                             |   |                            |  |        +--Choanephora_cucurbitarum_005604__G10of10
+|                             |   |                            |  |     +--| (57)
+|                             |   |                            |  |     |  |  +--Cokeromyces_recurvatus__G10of10
+|                             |   |                            |  |     |  +--| (62)
+|                             |   |                            |  |     |     +--Mucor_lusitanicus_010098__G10of10
+|                             |   |                            |  |  +--| (44)
+|                             |   |                            |  |  |  +--Rhizopus_microsporus_009805__G10of10
+|                             |   |                            |  +--| (100)
+|                             |   |                            |     +--Mucor_mucedo_002194__G10of10
+|                             |   |                         +--| (66)
+|                             |   |                         |  |      +--Phycomyces_nitens_004189__G10of10
+|                             |   |                         |  |  +---| (100)
+|                             |   |                         |  |  |   +--Phycomyces_blakesleeanus_009947__G10of10
+|                             |   |                         |  +--| (64)
+|                             |   |                         |     +--Saksenaea_oblongispora_010465__G10of10
+|                             |   |                      +--| (63)
+|                             |   |                      |  |        +--Phycomyces_blakesleeanus_009386__G10of10
+|                             |   |                      |  |     +--| (100)
+|                             |   |                      |  |     |  +--Phycomyces_blakesleeanus_016900__G10of10
+|                             |   |                      |  |  +--| (100)
+|                             |   |                      |  |  |  +--Phycomyces_nitens_002154__G10of10
+|                             |   |                      |  +--| (48)
+|                             |   |                      |     +-----Pilobolus_umbonatus_009540__G10of10
+|                             |   |                   +--| (47)
+|                             |   |                   |  |            +--Absidia_cylindrospora__G10of10
+|                             |   |                   |  |     +------| (100)
+|                             |   |                   |  |     |      |  +--Cunninghamella_bertholletiae__G10of10
+|                             |   |                   |  |     |      +--| (93)
+|                             |   |                   |  |     |         +-------Gongronella_butleri__G9of9
+|                             |   |                   |  |  +--| (92)
+|                             |   |                   |  |  |  +--Radiomyces_spectabilis__G10of10
+|                             |   |                   |  +--| (50)
+|                             |   |                   |     |  +------Lichtheimia_corymbifera__G10of10
+|                             |   |                   |     +--| (74)
+|                             |   |                   |        +-------Syncephalastrum_contaminatum__G9of9
+|                             |   |              +----| (97)
+|                             |   |              |    +------Rhizomucor_miehei__G9of9
+|                             |   |           +--| (35)
+|                             |   |           |  |                           +--Mucor_mucedo_003581__G9of10
+|                             |   |           |  |                        +--| (96)
+|                             |   |           |  |                        |  +--Mucor_lusitanicus_006640__G9of10
+|                             |   |           |  |                     +--| (61)
+|                             |   |           |  |                     |  |     +--Backusella_tuberculispora_004040__G9of10
+|                             |   |           |  |                     |  |  +--| (100)
+|                             |   |           |  |                     |  |  |  +---Backusella_circina_007041__G8of9
+|                             |   |           |  |                     |  +--| (45)
+|                             |   |           |  |                     |     |  +--Backusella_circina_008542__G9of10
+|                             |   |           |  |                     |     +--| (100)
+|                             |   |           |  |                     |        +--Backusella_tuberculispora_012930__G9of10
+|                             |   |           |  |                  +--| (70)
+|                             |   |           |  |                  |  |  +--Pilobolus_umbonatus_000695__G9of10
+|                             |   |           |  |                  |  +--| (32)
+|                             |   |           |  |                  |     |          +**Rhizopus_microsporus_000598__G9of10
+|                             |   |           |  |                  |     |       +--|
+|                             |   |           |  |                  |     |       |  +**Rhizopus_microsporus_005701__G9of10
+|                             |   |           |  |                  |     |    +--| (100)
+|                             |   |           |  |                  |     |    |  +--Rhizopus_microsporus_003318__G8of9
+|                             |   |           |  |                  |     +----| (100)
+|                             |   |           |  |                  |          +--Rhizopus_microsporus_001166__G8of9
+|                             |   |           |  |  +---------------| (100)
+|                             |   |           |  |  |               |                          +----Cokeromyces_recurvatus__G9of10
+|                             |   |           |  |  |               |                       +--| (57)
+|                             |   |           |  |  |               |                       |  +--Mucor_lusitanicus_010098__G9of10
+|                             |   |           |  |  |               |                    +--| (56)
+|                             |   |           |  |  |               |                    |  |  +--Choanephora_cucurbitarum_005604__G9of10
+|                             |   |           |  |  |               |                    |  +--| (89)
+|                             |   |           |  |  |               |                    |     +--Mucor_mucedo_002194__G9of10
+|                             |   |           |  |  |               |                 +--| (67)
+|                             |   |           |  |  |               |                 |  +--Rhizopus_microsporus_009805__G9of10
+|                             |   |           |  |  |               |              +--| (100)
+|                             |   |           |  |  |               |              |  +--Pilobolus_umbonatus_009540__G9of10
+|                             |   |           |  |  |               |           +--| (49)
+|                             |   |           |  |  |               |           |  +----Lichtheimia_corymbifera__G9of10
+|                             |   |           |  |  |               |        +--| (58)
+|                             |   |           |  |  |               |        |  |       +--Cunninghamella_bertholletiae__G9of10
+|                             |   |           |  |  |               |        |  |  +----| (100)
+|                             |   |           |  |  |               |        |  |  |    +--Absidia_cylindrospora__G9of10
+|                             |   |           |  |  |               |        |  +--| (59)
+|                             |   |           |  |  |               |        |     +--Saksenaea_oblongispora_010465__G9of10
+|                             |   |           |  |  |               |     +--| (44)
+|                             |   |           |  |  |               |     |  |  +--Phycomyces_nitens_002154__G9of10
+|                             |   |           |  |  |               |     |  +--| (100)
+|                             |   |           |  |  |               |     |     |  +--Phycomyces_blakesleeanus_009386__G9of10
+|                             |   |           |  |  |               |     |     +--| (100)
+|                             |   |           |  |  |               |     |        +--Phycomyces_blakesleeanus_016900__G9of10
+|                             |   |           |  |  |               |  +--| (30)
+|                             |   |           |  |  |               |  |  |     +----Apophysomyces_elegans__G9of10
+|                             |   |           |  |  |               |  |  |  +--| (89)
+|                             |   |           |  |  |               |  |  |  |  +--Saksenaea_oblongispora_007266__G9of10
+|                             |   |           |  |  |               |  |  +--| (49)
+|                             |   |           |  |  |               |  |     |   +--Phycomyces_blakesleeanus_009947__G9of10
+|                             |   |           |  |  |               |  |     +---| (100)
+|                             |   |           |  |  |               |  |         +--Phycomyces_nitens_004189__G9of10
+|                             |   |           |  |  |               +--| (66)
+|                             |   |           |  |  |                  +-----Radiomyces_spectabilis__G9of10
+|                             |   |           |  +--| (89)
+|                             |   |           |     |                                              +--Rhizopus_microsporus_000598__G5of10
+|                             |   |           |     |                                           +--| (81)
+|                             |   |           |     |                                           |  +--Rhizopus_microsporus_005701__G5of10
+|                             |   |           |     |                                        +--| (76)
+|                             |   |           |     |                                        |  +--Rhizopus_microsporus_001166__G4of9
+|                             |   |           |     |                                     +--| (100)
+|                             |   |           |     |                                     |  +--Rhizopus_microsporus_003318__G4of9
+|                             |   |           |     |                                  +--| (78)
+|                             |   |           |     |                                  |  +--Choanephora_cucurbitarum_007329__G5of9
+|                             |   |           |     |                               +--| (80)
+|                             |   |           |     |                               |  |  +--Mucor_lusitanicus_006640__G5of10
+|                             |   |           |     |                               |  +--| (71)
+|                             |   |           |     |                               |     +--Mucor_mucedo_003581__G5of10
+|                             |   |           |     |                            +--| (45)
+|                             |   |           |     |                            |  |     +--Backusella_circina_007041__G5of9
+|                             |   |           |     |                            |  |  +--| (58)
+|                             |   |           |     |                            |  |  |  +--Backusella_tuberculispora_004040__G5of10
+|                             |   |           |     |                            |  +--| (53)
+|                             |   |           |     |                            |     |  +--Backusella_circina_008542__G5of10
+|                             |   |           |     |                            |     +--| (100)
+|                             |   |           |     |                            |        +--Backusella_tuberculispora_012930__G5of10
+|                             |   |           |     |                         +--| (100)
+|                             |   |           |     |                         |  +--Pilobolus_umbonatus_000695__G5of10
+|                             |   |           |     |                      +--| (61)
+|                             |   |           |     |                      |  +--Radiomyces_spectabilis__G5of10
+|                             |   |           |     |                   +--| (39)
+|                             |   |           |     |                   |  |     +--Phycomyces_blakesleeanus_009947__G5of10
+|                             |   |           |     |                   |  |  +--| (100)
+|                             |   |           |     |                   |  |  |  +--Phycomyces_nitens_004189__G5of10
+|                             |   |           |     |                   |  +--| (38)
+|                             |   |           |     |                   |     |  +--Apophysomyces_elegans__G5of10
+|                             |   |           |     |                   |     +--| (97)
+|                             |   |           |     |                   |        +--Saksenaea_oblongispora_007266__G5of10
+|                             |   |           |     |                +--| (71)
+|                             |   |           |     |                |  |  +--Saksenaea_oblongispora_010465__G5of10
+|                             |   |           |     |                |  +--| (37)
+|                             |   |           |     |                |     |     +---Rhizomucor_miehei__G5of9
+|                             |   |           |     |                |     |  +--| (60)
+|                             |   |           |     |                |     |  |  +---Lichtheimia_corymbifera__G5of10
+|                             |   |           |     |                |     +--| (99)
+|                             |   |           |     |                |        +--Syncephalastrum_contaminatum__G5of9
+|                             |   |           |     |             +--| (38)
+|                             |   |           |     |             |  |     +--Absidia_cylindrospora__G5of10
+|                             |   |           |     |             |  |  +--| (76)
+|                             |   |           |     |             |  |  |  +--Cunninghamella_bertholletiae__G5of10
+|                             |   |           |     |             |  +--| (98)
+|                             |   |           |     |             |     +---Gongronella_butleri__G5of9
+|                             |   |           |     |          +--| (83)
+|                             |   |           |     |          |  |   +--Phycomyces_nitens_002154__G5of10
+|                             |   |           |     |          |  +---| (100)
+|                             |   |           |     |          |      |  +--Phycomyces_blakesleeanus_009386__G5of10
+|                             |   |           |     |          |      +--| (100)
+|                             |   |           |     |          |         +--Phycomyces_blakesleeanus_016900__G5of10
+|                             |   |           |     +----------| (100)
+|                             |   |           |                |           +----Choanephora_cucurbitarum_005604__G5of10
+|                             |   |           |                |        +--| (89)
+|                             |   |           |                |        |  |  +--Mucor_lusitanicus_010098__G5of10
+|                             |   |           |                |        |  +--| (65)
+|                             |   |           |                |        |     +--Mucor_mucedo_002194__G5of10
+|                             |   |           |                |     +--| (75)
+|                             |   |           |                |     |  +--Rhizopus_microsporus_009805__G5of10
+|                             |   |           |                |  +--| (44)
+|                             |   |           |                |  |  +--Pilobolus_umbonatus_009540__G5of10
+|                             |   |           |                +--| (95)
+|                             |   |           |                   +---Cokeromyces_recurvatus__G5of10
+|                             |   |        +--| (70)
+|                             |   |        |  |                            +--Choanephora_cucurbitarum_007329__G7of9
+|                             |   |        |  |                         +--| (85)
+|                             |   |        |  |                         |  |  +--Backusella_circina_007041__G7of9
+|                             |   |        |  |                         |  +--| (99)
+|                             |   |        |  |                         |     +--Backusella_tuberculispora_004040__G7of10
+|                             |   |        |  |                      +--| (47)
+|                             |   |        |  |                      |  |     +--Mucor_mucedo_003581__G7of10
+|                             |   |        |  |                      |  |  +--| (50)
+|                             |   |        |  |                      |  |  |  |  +--Backusella_circina_008542__G7of10
+|                             |   |        |  |                      |  |  |  +--| (100)
+|                             |   |        |  |                      |  |  |     +--Backusella_tuberculispora_012930__G7of10
+|                             |   |        |  |                      |  +--| (65)
+|                             |   |        |  |                      |     +--Mucor_lusitanicus_006640__G7of10
+|                             |   |        |  |                   +--| (99)
+|                             |   |        |  |                   |  |           +**Rhizopus_microsporus_000598__G7of10
+|                             |   |        |  |                   |  |        +--|
+|                             |   |        |  |                   |  |        |  +**Rhizopus_microsporus_005701__G7of10
+|                             |   |        |  |                   |  |     +--| (100)
+|                             |   |        |  |                   |  |     |  +--Rhizopus_microsporus_003318__G6of9
+|                             |   |        |  |                   |  |  +--| (100)
+|                             |   |        |  |                   |  |  |  +--Rhizopus_microsporus_001166__G6of9
+|                             |   |        |  |                   |  +--| (73)
+|                             |   |        |  |                   |     +---Pilobolus_umbonatus_000695__G7of10
+|                             |   |        |  |                +--| (45)
+|                             |   |        |  |                |  |     +--Saksenaea_oblongispora_010465__G7of10
+|                             |   |        |  |                |  |  +--| (68)
+|                             |   |        |  |                |  |  |  |     +--Phycomyces_blakesleeanus_009386__G7of10
+|                             |   |        |  |                |  |  |  |  +--| (100)
+|                             |   |        |  |                |  |  |  |  |  +--Phycomyces_blakesleeanus_016900__G7of10
+|                             |   |        |  |                |  |  |  +--| (100)
+|                             |   |        |  |                |  |  |     +--Phycomyces_nitens_002154__G7of10
+|                             |   |        |  |                |  +--| (47)
+|                             |   |        |  |                |     +--Radiomyces_spectabilis__G7of10
+|                             |   |        |  |             +--| (51)
+|                             |   |        |  |             |  |     +--Apophysomyces_elegans__G7of10
+|                             |   |        |  |             |  |  +--| (100)
+|                             |   |        |  |             |  |  |  +--Saksenaea_oblongispora_007266__G7of10
+|                             |   |        |  |             |  +--| (82)
+|                             |   |        |  |             |     |  +--Phycomyces_blakesleeanus_009947__G7of10
+|                             |   |        |  |             |     +--| (100)
+|                             |   |        |  |             |        +--Phycomyces_nitens_004189__G7of10
+|                             |   |        |  |          +--| (93)
+|                             |   |        |  |          |  |        +--Lichtheimia_corymbifera__G7of10
+|                             |   |        |  |          |  |     +--| (74)
+|                             |   |        |  |          |  |     |  +--Rhizomucor_miehei__G7of9
+|                             |   |        |  |          |  |  +--| (77)
+|                             |   |        |  |          |  |  |  +--Syncephalastrum_contaminatum__G7of9
+|                             |   |        |  |          |  +--| (91)
+|                             |   |        |  |          |     |     +--Absidia_cylindrospora__G7of10
+|                             |   |        |  |          |     |  +--| (46)
+|                             |   |        |  |          |     |  |  +--Cunninghamella_bertholletiae__G7of10
+|                             |   |        |  |          |     +--| (100)
+|                             |   |        |  |          |        +--Gongronella_butleri__G7of9
+|                             |   |        |  |  +-------| (100)
+|                             |   |        |  |  |       |           +--Mucor_lusitanicus_010098__G7of10
+|                             |   |        |  |  |       |        +--| (60)
+|                             |   |        |  |  |       |        |  |  +---Pilobolus_umbonatus_009540__G7of10
+|                             |   |        |  |  |       |        |  +--| (69)
+|                             |   |        |  |  |       |        |     +--Rhizopus_microsporus_009805__G7of10
+|                             |   |        |  |  |       |     +--| (48)
+|                             |   |        |  |  |       |     |  +--Mucor_mucedo_002194__G7of10
+|                             |   |        |  |  |       |  +--| (62)
+|                             |   |        |  |  |       |  |  +--Cokeromyces_recurvatus__G7of10
+|                             |   |        |  |  |       +--| (66)
+|                             |   |        |  |  |          +--Choanephora_cucurbitarum_005604__G7of10
+|                             |   |        |  +--| (48)
+|                             |   |        |     |         +-------Cladochytrium_replicatum__d4
+|                             |   |        |     |      +--| (62)
+|                             |   |        |     |      |  +--------------------Cladochytrium_replicatum__d6
+|                             |   |        |     +------| (98)
+|                             |   |        |            +-------------Cladochytrium_replicatum__d2
+|                             |   |     +--| (73)
+|                             |   |     |  |                                                           +--OUT_EparNG__r7
+|                             |   |     |  |                                                        +--| (100)
+|                             |   |     |  |                                                        |  +--OUT_EparNG__r8
+|                             |   |     |  |                                                     +--| (93)
+|                             |   |     |  |                                                     |  +--OUT_EparNG__r9
+|                             |   |     |  |                                                  +--| (44)
+|                             |   |     |  |                                                  |  +--OUT_EparNG__r6
+|                             |   |     |  |                                               +--| (31)
+|                             |   |     |  |                                               |  +--OUT_EparNG__r1
+|                             |   |     |  |                                            +--| (84)
+|                             |   |     |  |                                            |  +--OUT_EparNG__r2
+|                             |   |     |  |                                         +--| (66)
+|                             |   |     |  |                                         |  +--OUT_EparNG__r5
+|                             |   |     |  |                   +---------------------| (100)
+|                             |   |     |  |                   |                     |  +--OUT_EparNG__r3
+|                             |   |     |  |                   |                     +--| (92)
+|                             |   |     |  |                   |                        +--OUT_EparNG__r4
+|                             |   |     |  |                +--| (54)
+|                             |   |     |  |                |  +--Cunninghamella_bertholletiae__G6of10
+|                             |   |     |  |             +--| (53)
+|                             |   |     |  |             |  |  +--Absidia_cylindrospora__G6of10
+|                             |   |     |  |             |  +--| (89)
+|                             |   |     |  |             |     +--Gongronella_butleri__G6of9
+|                             |   |     |  |          +--| (65)
+|                             |   |     |  |          |  |           +--Mucor_lusitanicus_010098__G6of10
+|                             |   |     |  |          |  |        +--| (62)
+|                             |   |     |  |          |  |        |  |  +--Cokeromyces_recurvatus__G6of10
+|                             |   |     |  |          |  |        |  +--| (42)
+|                             |   |     |  |          |  |        |     +--Choanephora_cucurbitarum_005604__G6of10
+|                             |   |     |  |          |  |     +--| (52)
+|                             |   |     |  |          |  |     |  +--Rhizopus_microsporus_009805__G6of10
+|                             |   |     |  |          |  |  +--| (59)
+|                             |   |     |  |          |  |  |  +--Mucor_mucedo_002194__G6of10
+|                             |   |     |  |          |  +--| (83)
+|                             |   |     |  |          |     +--Pilobolus_umbonatus_009540__G6of10
+|                             |   |     |  |       +--| (55)
+|                             |   |     |  |       |  |  +--Saksenaea_oblongispora_010465__G6of10
+|                             |   |     |  |       |  +--| (68)
+|                             |   |     |  |       |     |        +--Phycomyces_blakesleeanus_009386__G6of10
+|                             |   |     |  |       |     |     +--| (100)
+|                             |   |     |  |       |     |     |  +--Phycomyces_blakesleeanus_016900__G6of10
+|                             |   |     |  |       |     |  +--| (99)
+|                             |   |     |  |       |     |  |  +--Phycomyces_nitens_002154__G6of10
+|                             |   |     |  |       |     +--| (69)
+|                             |   |     |  |       |        |  +--Radiomyces_spectabilis__G6of10
+|                             |   |     |  |       |        +--| (69)
+|                             |   |     |  |       |           |     +--Apophysomyces_elegans__G6of10
+|                             |   |     |  |       |           |  +--| (100)
+|                             |   |     |  |       |           |  |  +--Saksenaea_oblongispora_007266__G6of10
+|                             |   |     |  |       |           +--| (53)
+|                             |   |     |  |       |              |              +--Mucor_lusitanicus_006640__G6of10
+|                             |   |     |  |       |              |           +--| (85)
+|                             |   |     |  |       |              |           |  +--Mucor_mucedo_003581__G6of10
+|                             |   |     |  |       |              |        +--| (68)
+|                             |   |     |  |       |              |        |  |           +**Rhizopus_microsporus_000598__G6of10
+|                             |   |     |  |       |              |        |  |        +--|
+|                             |   |     |  |       |              |        |  |        |  +**Rhizopus_microsporus_003318__G5of9
+|                             |   |     |  |       |              |        |  |     +--| (99)
+|                             |   |     |  |       |              |        |  |     |  +--Rhizopus_microsporus_001166__G5of9
+|                             |   |     |  |       |              |        |  |  +--| (100)
+|                             |   |     |  |       |              |        |  |  |  +--Rhizopus_microsporus_005701__G6of10
+|                             |   |     |  |       |              |        |  +--| (48)
+|                             |   |     |  |       |              |        |     +--Choanephora_cucurbitarum_007329__G6of9
+|                             |   |     |  |       |              |     +--| (54)
+|                             |   |     |  |       |              |     |  +--Pilobolus_umbonatus_000695__G6of10
+|                             |   |     |  |       |              |  +--| (95)
+|                             |   |     |  |       |              |  |  |     +--Backusella_circina_008542__G6of10
+|                             |   |     |  |       |              |  |  |  +--| (88)
+|                             |   |     |  |       |              |  |  |  |  +--Backusella_tuberculispora_012930__G6of10
+|                             |   |     |  |       |              |  |  +--| (88)
+|                             |   |     |  |       |              |  |     |  +--Backusella_circina_007041__G6of9
+|                             |   |     |  |       |              |  |     +--| (100)
+|                             |   |     |  |       |              |  |        +--Backusella_tuberculispora_004040__G6of10
+|                             |   |     |  |       |              +--| (57)
+|                             |   |     |  |       |                 |  +--Phycomyces_blakesleeanus_009947__G6of10
+|                             |   |     |  |       |                 +--| (100)
+|                             |   |     |  |       |                    +--Phycomyces_nitens_004189__G6of10
+|                             |   |     |  |  +----| (86)
+|                             |   |     |  |  |    |  +--Syncephalastrum_contaminatum__G6of9
+|                             |   |     |  |  |    +--| (78)
+|                             |   |     |  |  |       |  +--Lichtheimia_corymbifera__G6of10
+|                             |   |     |  |  |       +--| (51)
+|                             |   |     |  |  |          +--Rhizomucor_miehei__G6of9
+|                             |   |     |  +--| (66)
+|                             |   |     |     |                                       +--Mucor_lusitanicus_006640__G4of10
+|                             |   |     |     |                                    +--| (55)
+|                             |   |     |     |                                    |  +--Choanephora_cucurbitarum_007329__G4of9
+|                             |   |     |     |                                 +--| (37)
+|                             |   |     |     |                                 |  |  +-----Pilobolus_umbonatus_000695__G4of10
+|                             |   |     |     |                                 |  +--| (35)
+|                             |   |     |     |                                 |     |     +--Rhizopus_microsporus_003318__G3of9
+|                             |   |     |     |                                 |     |  +--| (100)
+|                             |   |     |     |                                 |     |  |  +--Rhizopus_microsporus_005701__G4of10
+|                             |   |     |     |                                 |     +--| (100)
+|                             |   |     |     |                                 |        |  +--Rhizopus_microsporus_000598__G4of10
+|                             |   |     |     |                                 |        +--| (100)
+|                             |   |     |     |                                 |           +--Rhizopus_microsporus_001166__G3of9
+|                             |   |     |     |                              +--| (26)
+|                             |   |     |     |                              |  +--Mucor_mucedo_003581__G4of10
+|                             |   |     |     |                           +--| (43)
+|                             |   |     |     |                           |  |  +---Backusella_circina_007041__G4of9
+|                             |   |     |     |                           |  +--| (87)
+|                             |   |     |     |                           |     +--Backusella_tuberculispora_004040__G4of10
+|                             |   |     |     |                        +--| (100)
+|                             |   |     |     |                        |  |  +--Backusella_tuberculispora_012930__G4of10
+|                             |   |     |     |                        |  +--| (100)
+|                             |   |     |     |                        |     +--Backusella_circina_008542__G4of10
+|                             |   |     |     |                     +--| (36)
+|                             |   |     |     |                     |  |      +--Phycomyces_blakesleeanus_009947__G4of10
+|                             |   |     |     |                     |  +------| (100)
+|                             |   |     |     |                     |         +--Phycomyces_nitens_004189__G4of10
+|                             |   |     |     |                  +--| (72)
+|                             |   |     |     |                  |  |     +--Apophysomyces_elegans__G4of10
+|                             |   |     |     |                  |  |  +--| (100)
+|                             |   |     |     |                  |  |  |  +--Saksenaea_oblongispora_007266__G4of10
+|                             |   |     |     |                  |  +--| (54)
+|                             |   |     |     |                  |     +-----Radiomyces_spectabilis__G4of10
+|                             |   |     |     |               +--| (64)
+|                             |   |     |     |               |  |     +----Rhizomucor_miehei__G4of9
+|                             |   |     |     |               |  |  +--| (70)
+|                             |   |     |     |               |  |  |  +----Syncephalastrum_contaminatum__G4of9
+|                             |   |     |     |               |  +--| (98)
+|                             |   |     |     |               |     +--Lichtheimia_corymbifera__G4of10
+|                             |   |     |     |            +--| (53)
+|                             |   |     |     |            |  |  +---Saksenaea_oblongispora_010465__G4of10
+|                             |   |     |     |            |  +--| (26)
+|                             |   |     |     |            |     |      +--Absidia_cylindrospora__G4of10
+|                             |   |     |     |            |     |   +--| (86)
+|                             |   |     |     |            |     |   |  +--Cunninghamella_bertholletiae__G4of10
+|                             |   |     |     |            |     +---| (99)
+|                             |   |     |     |            |         +---Gongronella_butleri__G4of9
+|                             |   |     |     |         +--| (44)
+|                             |   |     |     |         |  |     +--Phycomyces_blakesleeanus_009386__G4of10
+|                             |   |     |     |         |  |  +--| (100)
+|                             |   |     |     |         |  |  |  +--Phycomyces_blakesleeanus_016900__G4of10
+|                             |   |     |     |         |  +--| (100)
+|                             |   |     |     |         |     +--Phycomyces_nitens_002154__G4of10
+|                             |   |     |     +---------| (100)
+|                             |   |     |               |           +---Pilobolus_umbonatus_009540__G4of10
+|                             |   |     |               |        +--| (70)
+|                             |   |     |               |        |  +--Cokeromyces_recurvatus__G4of10
+|                             |   |     |               |     +--| (56)
+|                             |   |     |               |     |  |  +--Mucor_lusitanicus_010098__G4of10
+|                             |   |     |               |     |  +--| (64)
+|                             |   |     |               |     |     +--Mucor_mucedo_002194__G4of10
+|                             |   |     |               |  +--| (60)
+|                             |   |     |               |  |  +---Rhizopus_microsporus_009805__G4of10
+|                             |   |     |               +--| (91)
+|                             |   |     |                  +--Choanephora_cucurbitarum_005604__G4of10
+|                             |   |  +--| (51)
+|                             |   |  |  |                     +--Choanephora_cucurbitarum_005604__G3of10
+|                             |   |  |  |                  +--| (30)
+|                             |   |  |  |                  |  |  +--Pilobolus_umbonatus_009540__G3of10
+|                             |   |  |  |                  |  +--| (76)
+|                             |   |  |  |                  |     +--Rhizopus_microsporus_009805__G3of10
+|                             |   |  |  |               +--| (61)
+|                             |   |  |  |               |  |  +--Mucor_lusitanicus_010098__G3of10
+|                             |   |  |  |               |  +--| (56)
+|                             |   |  |  |               |     +--Mucor_mucedo_002194__G3of10
+|                             |   |  |  |            +--| (99)
+|                             |   |  |  |            |  +--Cokeromyces_recurvatus__G3of10
+|                             |   |  |  |         +--| (23)
+|                             |   |  |  |         |  +--Saksenaea_oblongispora_010465__G3of10
+|                             |   |  |  |      +--| (45)
+|                             |   |  |  |      |  |        +--Absidia_cylindrospora__G3of10
+|                             |   |  |  |      |  |     +--| (87)
+|                             |   |  |  |      |  |     |  +--Cunninghamella_bertholletiae__G3of10
+|                             |   |  |  |      |  |  +--| (92)
+|                             |   |  |  |      |  |  |  +--Gongronella_butleri__G3of9
+|                             |   |  |  |      |  +--| (41)
+|                             |   |  |  |      |     |         +--Phycomyces_blakesleeanus_009947__G3of10
+|                             |   |  |  |      |     |     +---| (100)
+|                             |   |  |  |      |     |     |   +--Phycomyces_nitens_004189__G3of10
+|                             |   |  |  |      |     |  +--| (89)
+|                             |   |  |  |      |     |  |  |  +--Saksenaea_oblongispora_007266__G3of10
+|                             |   |  |  |      |     |  |  +--| (100)
+|                             |   |  |  |      |     |  |     +--Apophysomyces_elegans__G3of10
+|                             |   |  |  |      |     +--| (32)
+|                             |   |  |  |      |        |     +--Phycomyces_blakesleeanus_009386__G3of10
+|                             |   |  |  |      |        |  +--| (100)
+|                             |   |  |  |      |        |  |  +--Phycomyces_blakesleeanus_016900__G3of10
+|                             |   |  |  |      |        +--| (100)
+|                             |   |  |  |      |           +--Phycomyces_nitens_002154__G3of10
+|                             |   |  |  |   +--| (60)
+|                             |   |  |  |   |  |                 +--Mucor_lusitanicus_006640__G3of10
+|                             |   |  |  |   |  |              +--| (70)
+|                             |   |  |  |   |  |              |  +---Pilobolus_umbonatus_000695__G3of10
+|                             |   |  |  |   |  |           +--| (43)
+|                             |   |  |  |   |  |           |  +--Mucor_mucedo_003581__G3of10
+|                             |   |  |  |   |  |        +--| (54)
+|                             |   |  |  |   |  |        |  +--Choanephora_cucurbitarum_007329__G3of9
+|                             |   |  |  |   |  |     +--| (96)
+|                             |   |  |  |   |  |     |  |  +--Rhizopus_microsporus_001166__G2of9
+|                             |   |  |  |   |  |     |  +--| (100)
+|                             |   |  |  |   |  |     |     |     +--Rhizopus_microsporus_000598__G3of10
+|                             |   |  |  |   |  |     |     |  +--| (62)
+|                             |   |  |  |   |  |     |     |  |  +--Rhizopus_microsporus_003318__G2of9
+|                             |   |  |  |   |  |     |     +--| (65)
+|                             |   |  |  |   |  |     |        +--Rhizopus_microsporus_005701__G3of10
+|                             |   |  |  |   |  |  +--| (66)
+|                             |   |  |  |   |  |  |  |  +--Backusella_tuberculispora_012930__G3of10
+|                             |   |  |  |   |  |  |  +--| (100)
+|                             |   |  |  |   |  |  |     +--Backusella_circina_008542__G3of10
+|                             |   |  |  |   |  +--| (100)
+|                             |   |  |  |   |     |  +--Backusella_tuberculispora_004040__G3of10
+|                             |   |  |  |   |     +--| (96)
+|                             |   |  |  |   |        +--Backusella_circina_007041__G3of9
+|                             |   |  |  +---| (99)
+|                             |   |  |      |     +---Radiomyces_spectabilis__G3of10
+|                             |   |  |      |  +--| (47)
+|                             |   |  |      |  |  |  +--Lichtheimia_corymbifera__G3of10
+|                             |   |  |      |  |  +--| (87)
+|                             |   |  |      |  |     +--Rhizomucor_miehei__G3of9
+|                             |   |  |      +--| (76)
+|                             |   |  |         +--Syncephalastrum_contaminatum__G3of9
+|                             |   +--| (84)
+|                             |      |                        +--Lobosporangium_transversale__G5of6
+|                             |      |                     +--| (70)
+|                             |      |                     |  +--Linnemannia_hyalina__G5of6
+|                             |      |                  +--| (82)
+|                             |      |                  |  |     +--Mortierella_alpina_000332__G5of6
+|                             |      |                  |  |  +--| (100)
+|                             |      |                  |  |  |  +--Mortierella_alpina_001323__G5of6
+|                             |      |                  |  +--| (47)
+|                             |      |                  |     |        +--Podila_humilis_004971__G5of7
+|                             |      |                  |     |     +--| (100)
+|                             |      |                  |     |     |  +--Podila_verticillata__G5of7
+|                             |      |                  |     |  +--| (100)
+|                             |      |                  |     |  |  |  +--Podila_humilis_005158__G1of8
+|                             |      |                  |     |  |  +--| (87)
+|                             |      |                  |     |  |     +--Podila_humilis_005158__G6of8
+|                             |      |                  |     +--| (72)
+|                             |      |                  |        +--Entomortierella_parvispora__G5of6
+|                             |      |               +--| (98)
+|                             |      |               |  +--Actinomortierella_ambigua__G5of8
+|                             |      |            +--| (66)
+|                             |      |            |  |        +--Actinomortierella_ambigua__G2of8
+|                             |      |            |  |     +--| (32)
+|                             |      |            |  |     |  +--Linnemannia_hyalina__G2of6
+|                             |      |            |  |  +--| (60)
+|                             |      |            |  |  |  |        +--Mortierella_alpina_001323__G2of6
+|                             |      |            |  |  |  |     +--| (96)
+|                             |      |            |  |  |  |     |  +--Mortierella_alpina_000332__G2of6
+|                             |      |            |  |  |  |  +--| (52)
+|                             |      |            |  |  |  |  |  |     +--Podila_humilis_004971__G2of7
+|                             |      |            |  |  |  |  |  |  +--| (99)
+|                             |      |            |  |  |  |  |  |  |  +--Podila_verticillata__G2of7
+|                             |      |            |  |  |  |  |  +--| (96)
+|                             |      |            |  |  |  |  |     +--Podila_humilis_005158__G3of8
+|                             |      |            |  |  |  +--| (39)
+|                             |      |            |  |  |     +--Entomortierella_parvispora__G2of6
+|                             |      |            |  +--| (100)
+|                             |      |            |     +--Lobosporangium_transversale__G2of6
+|                             |      |         +--| (57)
+|                             |      |         |  |                   +--Entomortierella_parvispora__G6of6
+|                             |      |         |  |                +--| (88)
+|                             |      |         |  |                |  |     +--Mortierella_alpina_000332__G6of6
+|                             |      |         |  |                |  |  +--| (100)
+|                             |      |         |  |                |  |  |  +--Mortierella_alpina_001323__G6of6
+|                             |      |         |  |                |  +--| (56)
+|                             |      |         |  |                |     +--Linnemannia_hyalina__G6of6
+|                             |      |         |  |             +--| (99)
+|                             |      |         |  |             |  |  +--Lobosporangium_transversale__G6of6
+|                             |      |         |  |             |  +--| (74)
+|                             |      |         |  |             |     +---Actinomortierella_ambigua__G6of8
+|                             |      |         |  |          +--| (61)
+|                             |      |         |  |          |  +--Podila_humilis_005158__G7of8
+|                             |      |         |  |     +----| (98)
+|                             |      |         |  |     |    |  +--Podila_humilis_004971__G6of7
+|                             |      |         |  |     |    +--| (95)
+|                             |      |         |  |     |       +--Podila_verticillata__G6of7
+|                             |      |         |  |  +--| (94)
+|                             |      |         |  |  |  +---------Actinomortierella_ambigua__G8of8
+|                             |      |         |  +--| (61)
+|                             |      |         |     |      +--Actinomortierella_ambigua__G1of8
+|                             |      |         |     |   +--| (92)
+|                             |      |         |     |   |  |     +--Mortierella_alpina_000332__G1of6
+|                             |      |         |     |   |  |  +--| (81)
+|                             |      |         |     |   |  |  |  +--Mortierella_alpina_001323__G1of6
+|                             |      |         |     |   |  +--| (92)
+|                             |      |         |     |   |     |           +--Podila_humilis_004971__G1of7
+|                             |      |         |     |   |     |        +--| (100)
+|                             |      |         |     |   |     |        |  +--Podila_verticillata__G1of7
+|                             |      |         |     |   |     |     +--| (100)
+|                             |      |         |     |   |     |     |  +--Podila_humilis_005158__G2of8
+|                             |      |         |     |   |     |  +--| (60)
+|                             |      |         |     |   |     |  |  +--Entomortierella_parvispora__G1of6
+|                             |      |         |     |   |     +--| (50)
+|                             |      |         |     |   |        +--Linnemannia_hyalina__G1of6
+|                             |      |         |     +---| (100)
+|                             |      |         |         +--Lobosporangium_transversale__G1of6
+|                             |      |      +--| (81)
+|                             |      |      |  |         +--Actinomortierella_ambigua__G7of8
+|                             |      |      |  +---------| (100)
+|                             |      |      |            |  +--Podila_humilis_005158__G8of8
+|                             |      |      |            +--| (100)
+|                             |      |      |               |  +--Podila_humilis_004971__G7of7
+|                             |      |      |               +--| (99)
+|                             |      |      |                  +--Podila_verticillata__G7of7
+|                             |      |   +--| (54)
+|                             |      |   |  |              +--Entomortierella_parvispora__G3of6
+|                             |      |   |  |           +--| (58)
+|                             |      |   |  |           |  +--Lobosporangium_transversale__G3of6
+|                             |      |   |  |        +--| (73)
+|                             |      |   |  |        |  |  +--Mortierella_alpina_000332__G3of6
+|                             |      |   |  |        |  +--| (100)
+|                             |      |   |  |        |     +--Mortierella_alpina_001323__G3of6
+|                             |      |   |  |     +--| (80)
+|                             |      |   |  |     |  |  +--Linnemannia_hyalina__G3of6
+|                             |      |   |  |     |  +--| (73)
+|                             |      |   |  |     |     |     +**Podila_humilis_004971__G3of7
+|                             |      |   |  |     |     |  +--|
+|                             |      |   |  |     |     |  |  +**Podila_verticillata__G3of7
+|                             |      |   |  |     |     +--| (100)
+|                             |      |   |  |     |        +--Podila_humilis_005158__G4of8
+|                             |      |   |  +-----| (100)
+|                             |      |   |        +--Actinomortierella_ambigua__G3of8
+|                             |      +---| (100)
+|                             |          |         +--Lobosporangium_transversale__G4of6
+|                             |          |      +--| (91)
+|                             |          |      |  |           +--Podila_humilis_005158__G5of8
+|                             |          |      |  |        +--| (100)
+|                             |          |      |  |        |  |  +--Podila_humilis_004971__G4of7
+|                             |          |      |  |        |  +--| (100)
+|                             |          |      |  |        |     +--Podila_verticillata__G4of7
+|                             |          |      |  |     +--| (40)
+|                             |          |      |  |     |  |  +--Mortierella_alpina_000332__G4of6
+|                             |          |      |  |     |  +--| (100)
+|                             |          |      |  |     |     +--Mortierella_alpina_001323__G4of6
+|                             |          |      |  |  +--| (68)
+|                             |          |      |  |  |  +--Entomortierella_parvispora__G4of6
+|                             |          |      |  +--| (95)
+|                             |          |      |     +--Linnemannia_hyalina__G4of6
+|                             |          +------| (100)
+|                             |                 +--Actinomortierella_ambigua__G4of8
+|                          +--| (45)
+|                          |  +--Radiomyces_spectabilis__G1of10
+|                       +--| (77)
+|                       |  |           +--Backusella_tuberculispora_004040__G1of10
+|                       |  |        +--| (100)
+|                       |  |        |  +--Backusella_circina_007041__G1of9
+|                       |  |     +--| (76)
+|                       |  |     |  |  +--Backusella_circina_008542__G1of10
+|                       |  |     |  +--| (92)
+|                       |  |     |     +--Backusella_tuberculispora_012930__G1of10
+|                       |  |  +--| (72)
+|                       |  |  |  |           +--Mucor_lusitanicus_006640__G1of10
+|                       |  |  |  |        +--| (70)
+|                       |  |  |  |        |  +--Mucor_mucedo_003581__G1of10
+|                       |  |  |  |     +--| (61)
+|                       |  |  |  |     |  |  +--Rhizopus_microsporus_000598__G1of10
+|                       |  |  |  |     |  +--| (100)
+|                       |  |  |  |     |     +--Rhizopus_microsporus_005701__G1of10
+|                       |  |  |  |  +--| (91)
+|                       |  |  |  |  |  +--Choanephora_cucurbitarum_007329__G1of9
+|                       |  |  |  +--| (80)
+|                       |  |  |     +---Pilobolus_umbonatus_000695__G1of10
+|                       |  +--| (51)
+|                       |     |  +--Saksenaea_oblongispora_007266__G1of10
+|                       |     +--| (78)
+|                       |        +--Apophysomyces_elegans__G1of10
+|                    +--| (85)
+|                    |  |     +--Phycomyces_blakesleeanus_009386__G1of10
+|                    |  |  +--| (100)
+|                    |  |  |  +--Phycomyces_blakesleeanus_016900__G1of10
+|                    |  +--| (99)
+|                    |     +--Phycomyces_nitens_002154__G1of10
+|                 +--| (27)
+|                 |  |        +--Absidia_cylindrospora__G1of10
+|                 |  |     +--| (85)
+|                 |  |     |  +---Cunninghamella_bertholletiae__G1of10
+|                 |  |  +--| (95)
+|                 |  |  |  +----Gongronella_butleri__G1of9
+|                 |  +--| (55)
+|                 |     |     +--Lichtheimia_corymbifera__G1of10
+|                 |     |  +--| (77)
+|                 |     |  |  +--Rhizomucor_miehei__G1of9
+|                 |     +--| (100)
+|                 |        +--Syncephalastrum_contaminatum__G1of9
+|              +--| (33)
+|              |  +--Saksenaea_oblongispora_010465__G1of10
+|           +--| (95)
+|           |  |  +--Phycomyces_blakesleeanus_009947__G1of10
+|           |  +--| (100)
+|           |     +--Phycomyces_nitens_004189__G1of10
+|        +--| (87)
+|        |  +--Pilobolus_umbonatus_009540__G1of10
+|     +--| (87)
+|     |  |  +--Rhizopus_microsporus_009805__G1of10
+|     |  +--| (75)
+|     |     +--Choanephora_cucurbitarum_005604__G1of10
+|  +--| (94)
+|  |  +--Cokeromyces_recurvatus__G1of10
++--| (100)
+   +--Mucor_mucedo_002194__G1of10
+
+
+Consensus tree in newick format: 
+
+(Mucor_lusitanicus_010098__G1of10:0.0000022142,OUT_6LCI_A__1:0.0000025962,(((((((((((((Cladochytrium_replicatum__d3:1.9549967477,(((Rhizomucor_miehei__G2of9:0.2424629854,(Lichtheimia_corymbifera__G2of10:0.2986999530,Syncephalastrum_contaminatum__G2of9:0.3299491732)87:0.1093827332)94:0.1161837966,((((((Backusella_circina_007041__G2of9:0.2530424651,Backusella_tuberculispora_004040__G2of10:0.1587945706)99:0.1508358792,Pilobolus_umbonatus_000695__G2of10:0.4685455797)27:0.0139188932,(Backusella_circina_008542__G2of10:0.1752092780,Backusella_tuberculispora_012930__G2of10:0.1025276473)100:0.1678692878)52:0.0287091082,((Mucor_lusitanicus_006640__G2of10:0.2106740125,Mucor_mucedo_003581__G2of10:0.1539925092)77:0.0715471113,(Choanephora_cucurbitarum_007329__G2of9:0.2868067605,((Rhizopus_microsporus_000598__G2of10:0.0000025962,Rhizopus_microsporus_005701__G2of10:0.0078316500)81:0.0380333824,(Rhizopus_microsporus_001166__G1of9:0.0000025962,Rhizopus_microsporus_003318__G1of9:0.0000025962)100:0.1185223455)100:0.1779980764)85:0.0841856386)96:0.1218181653)99:0.2209550887,Radiomyces_spectabilis__G2of10:0.4104289804)78:0.0968408964,(Apophysomyces_elegans__G2of10:0.0796240715,Saksenaea_oblongispora_007266__G2of10:0.0551082219)100:0.3989833972)63:0.0689778963)45:0.0368806419,(Saksenaea_oblongispora_010465__G2of10:0.1268544753,((((Absidia_cylindrospora__G2of10:0.2202162025,Gongronella_butleri__G2of9:0.4012280324)87:0.0460349955,Cunninghamella_bertholletiae__G2of10:0.5292834963)94:0.0864236419,(Phycomyces_blakesleeanus_009947__G2of10:0.1300939961,Phycomyces_nitens_004189__G2of10:0.0891680426)100:0.6345762532)90:0.1324684934,(((Phycomyces_blakesleeanus_009386__G2of10:0.0000025962,Phycomyces_blakesleeanus_016900__G2of10:0.0000025962)100:0.0620190364,Phycomyces_nitens_002154__G2of10:0.0619025447)100:0.1862919724,((((Choanephora_cucurbitarum_005604__G2of10:0.2561032891,Mucor_lusitanicus_010098__G2of10:0.1210036245)71:0.0474796315,(Cokeromyces_recurvatus__G2of10:0.2794174060,Mucor_mucedo_002194__G2of10:0.1218212427)79:0.0646922053)65:0.0415437245,Pilobolus_umbonatus_009540__G2of10:0.2905899311)80:0.0686724401,Rhizopus_microsporus_009805__G2of10:0.1417098652)100:0.2912699129)74:0.0370633889)64:0.0332175897)87:0.0998783949)99:0.7066197370)50:0.1287119620,(((Cladochytrium_replicatum__dX_227-355:2.6620462170,Cladochytrium_replicatum__d7:1.8194305077)63:0.2255451260,(Cladochytrium_replicatum__d1:0.8739878037,Cladochytrium_replicatum__d5:1.1676262286)68:0.1635333731)48:0.0371333709,((((Absidia_cylindrospora__G8of10:0.1909338717,Gongronella_butleri__G8of9:0.3157483713)83:0.1220054262,Cunninghamella_bertholletiae__G8of10:0.5683503776)78:0.1006652794,((((((Phycomyces_nitens_002154__G8of10:0.0000026075,(Phycomyces_blakesleeanus_009386__G8of10:0.0000025962,Phycomyces_blakesleeanus_016900__G8of10:0.0000025962)96:0.0141688292)100:0.4664314029,Saksenaea_oblongispora_010465__G8of10:0.1727015971)62:0.0621022498,Radiomyces_spectabilis__G8of10:0.2762950507)26:0.0149443750,((Phycomyces_nitens_004189__G8of10:0.0327671502,Phycomyces_blakesleeanus_009947__G8of10:0.0597959502)100:0.5362072396,(Saksenaea_oblongispora_007266__G8of10:0.1205636410,Apophysomyces_elegans__G8of10:0.2490274222)100:0.1721112985)90:0.0906108219)44:0.0724432294,((Rhizomucor_miehei__G8of9:0.1668853059,Syncephalastrum_contaminatum__G8of9:0.3420872029)71:0.0864023615,Lichtheimia_corymbifera__G8of10:0.2103861189)97:0.1398802910)75:0.0778626579,((Cokeromyces_recurvatus__G8of10:0.7023349247,((Rhizopus_microsporus_009805__G8of10:0.2289633323,Choanephora_cucurbitarum_005604__G8of10:0.2895772654)49:0.0466450915,(Mucor_lusitanicus_010098__G8of10:0.1045685957,Mucor_mucedo_002194__G8of10:0.1395665126)52:0.0418728264)27:0.0000023250)54:0.0452691274,Pilobolus_umbonatus_009540__G8of10:0.2581573438)99:0.1567798525)94:0.1381623999)90:0.1889995304,((((((Backusella_circina_008542__G8of10:0.0885201884,Backusella_tuberculispora_012930__G8of10:0.0856683703)100:0.2107652882,Backusella_tuberculispora_004040__G8of10:0.4187979795)76:0.1553159589,Mucor_mucedo_003581__G8of10:0.1332647919)39:0.0718457289,((((Rhizopus_microsporus_000598__G8of10:0.0000000000,Rhizopus_microsporus_003318__G7of9:0.0000000000):0.0000000000,Rhizopus_microsporus_005701__G8of10:0.0000000000):0.0000025962,Rhizopus_microsporus_001166__G7of9:0.0000025962)100:0.2924266376,Mucor_lusitanicus_006640__G8of10:0.1666053114)43:0.0532493990)50:0.1012608402,Choanephora_cucurbitarum_007329__G8of9:0.1465033938)56:0.0747579283,Pilobolus_umbonatus_000695__G8of10:0.4779232866)81:0.1188244769)100:0.8784253371)53:0.0331058351)28:0.0205193896,((((((((((((((Mucor_lusitanicus_006640__G10of10:0.1181866894,((Backusella_circina_008542__G10of10:0.1206537330,Backusella_tuberculispora_012930__G10of10:0.1766738703)100:0.2027658716,(Backusella_circina_007041__G9of9:0.4035404821,Backusella_tuberculispora_004040__G10of10:0.1706330806)92:0.0914676904)93:0.1068016410)68:0.0604283493,(((Rhizopus_microsporus_001166__G9of9:0.0000026305,((Rhizopus_microsporus_000598__G10of10:0.0000000000,Rhizopus_microsporus_005701__G10of10:0.0000000000):0.0000025962,Rhizopus_microsporus_003318__G9of9:0.0000025962)99:0.0175522508)100:0.4010806150,Choanephora_cucurbitarum_007329__G9of9:0.3371967298)79:0.0808612768,Mucor_mucedo_003581__G10of10:0.3066348882)41:0.0333576000)65:0.0781531925,Pilobolus_umbonatus_000695__G10of10:0.3529061122)83:0.0629514002,(Saksenaea_oblongispora_007266__G10of10:0.2517929935,Apophysomyces_elegans__G10of10:0.1739968544)100:0.2595067910)76:0.1196770078,(((Choanephora_cucurbitarum_005604__G10of10:0.3286114121,(Cokeromyces_recurvatus__G10of10:0.3684997725,Mucor_lusitanicus_010098__G10of10:0.1914333705)62:0.0486464176)57:0.0891526023,Rhizopus_microsporus_009805__G10of10:0.2762517631)44:0.0529531616,Mucor_mucedo_002194__G10of10:0.1865949280)100:0.2832839667)31:0.0186628941,((Phycomyces_nitens_004189__G10of10:0.0086579426,Phycomyces_blakesleeanus_009947__G10of10:0.0599280810)100:0.4521575929,Saksenaea_oblongispora_010465__G10of10:0.2598564330)64:0.0846304003)66:0.0893271447,(((Phycomyces_blakesleeanus_009386__G10of10:0.0000025962,Phycomyces_blakesleeanus_016900__G10of10:0.0000025962)100:0.1323619544,Phycomyces_nitens_002154__G10of10:0.0602906545)100:0.3438135487,Pilobolus_umbonatus_009540__G10of10:0.6097369218)48:0.0466356778)63:0.0585572709,(((Absidia_cylindrospora__G10of10:0.2123024169,(Cunninghamella_bertholletiae__G10of10:0.3353798292,Gongronella_butleri__G9of9:0.8618992368)93:0.2557828839)100:0.7700428334,Radiomyces_spectabilis__G10of10:0.3876813449)92:0.2221780031,(Lichtheimia_corymbifera__G10of10:0.7391904077,Syncephalastrum_contaminatum__G9of9:0.7814672235)74:0.1833573062)50:0.1041867843)47:0.1377289823,Rhizomucor_miehei__G9of9:0.7396340952)97:0.5504890922,(((((Mucor_mucedo_003581__G9of10:0.3658044995,Mucor_lusitanicus_006640__G9of10:0.1917760245)96:0.1839115522,((Backusella_tuberculispora_004040__G9of10:0.3711707649,Backusella_circina_007041__G8of9:0.3913486988)100:0.3530894976,(Backusella_circina_008542__G9of10:0.1207697025,Backusella_tuberculispora_012930__G9of10:0.0509976431)100:0.2718935080)45:0.0394753109)61:0.1008560116,(Pilobolus_umbonatus_000695__G9of10:0.3160185534,(((Rhizopus_microsporus_000598__G9of10:0.0000000000,Rhizopus_microsporus_005701__G9of10:0.0000000000):0.0000025962,Rhizopus_microsporus_003318__G8of9:0.0000025962)100:0.0241038034,Rhizopus_microsporus_001166__G8of9:0.0157479441)100:0.4950799010)32:0.0549580873)70:0.2931615085,(((((((((Cokeromyces_recurvatus__G9of10:0.5263403978,Mucor_lusitanicus_010098__G9of10:0.0310466020)57:0.0594056268,(Choanephora_cucurbitarum_005604__G9of10:0.3167860046,Mucor_mucedo_002194__G9of10:0.0912144419)89:0.0655340690)56:0.0711482073,Rhizopus_microsporus_009805__G9of10:0.1924002676)67:0.1019637832,Pilobolus_umbonatus_009540__G9of10:0.2884343329)100:0.3874538537,Lichtheimia_corymbifera__G9of10:0.5579056443)49:0.1166993834,((Cunninghamella_bertholletiae__G9of10:0.2433079733,Absidia_cylindrospora__G9of10:0.3277485366)100:0.5097065864,Saksenaea_oblongispora_010465__G9of10:0.1739534750)59:0.0370688016)58:0.1467327187,(Phycomyces_nitens_002154__G9of10:0.0227387811,(Phycomyces_blakesleeanus_009386__G9of10:0.0000025962,Phycomyces_blakesleeanus_016900__G9of10:0.0000025962)100:0.0486415159)100:0.3311123411)44:0.0960761201,((Apophysomyces_elegans__G9of10:0.5165385574,Saksenaea_oblongispora_007266__G9of10:0.2416965868)89:0.1371704782,(Phycomyces_blakesleeanus_009947__G9of10:0.0384923810,Phycomyces_nitens_004189__G9of10:0.0646865982)100:0.4053206779)49:0.1189219823)30:0.0637666479,Radiomyces_spectabilis__G9of10:0.6577789501)66:0.1873300028)100:1.6026042694,(((((((((((((Rhizopus_microsporus_000598__G5of10:0.0000020264,Rhizopus_microsporus_005701__G5of10:0.0000025962)81:0.0000020264,Rhizopus_microsporus_001166__G4of9:0.0000025962)76:0.0000020264,Rhizopus_microsporus_003318__G4of9:0.0000025962)100:0.3131392784,Choanephora_cucurbitarum_007329__G5of9:0.3178075318)78:0.0571286994,(Mucor_lusitanicus_006640__G5of10:0.0539196195,Mucor_mucedo_003581__G5of10:0.1843223800)71:0.0573417071)80:0.0701676215,((Backusella_circina_007041__G5of9:0.2499439274,Backusella_tuberculispora_004040__G5of10:0.0614766762)58:0.0598415052,(Backusella_circina_008542__G5of10:0.0980446925,Backusella_tuberculispora_012930__G5of10:0.1690777811)100:0.2047863473)53:0.0487390025)45:0.0502311192,Pilobolus_umbonatus_000695__G5of10:0.1988202873)100:0.2700646802,Radiomyces_spectabilis__G5of10:0.3395014248)61:0.0821184981,((Phycomyces_blakesleeanus_009947__G5of10:0.0228253163,Phycomyces_nitens_004189__G5of10:0.1082067296)100:0.3438424193,(Apophysomyces_elegans__G5of10:0.2432203756,Saksenaea_oblongispora_007266__G5of10:0.1712463427)97:0.2369801752)38:0.0603213792)39:0.0957541673,(Saksenaea_oblongispora_010465__G5of10:0.3721087635,((Rhizomucor_miehei__G5of9:0.4089609737,Lichtheimia_corymbifera__G5of10:0.4731088117)60:0.1219687806,Syncephalastrum_contaminatum__G5of9:0.3603118351)99:0.2844837224)37:0.0340060932)71:0.1554956587,((Absidia_cylindrospora__G5of10:0.2258398813,Cunninghamella_bertholletiae__G5of10:0.2663038763)76:0.0721524168,Gongronella_butleri__G5of9:0.4656201505)98:0.2886965379)38:0.0668300055,(Phycomyces_nitens_002154__G5of10:0.0676837263,(Phycomyces_blakesleeanus_009386__G5of10:0.0000025962,Phycomyces_blakesleeanus_016900__G5of10:0.0000025962)100:0.1634898827)100:0.4637419803)83:0.1799842380,((((Choanephora_cucurbitarum_005604__G5of10:0.5249905195,(Mucor_lusitanicus_010098__G5of10:0.1464055580,Mucor_mucedo_002194__G5of10:0.2083655251)65:0.0263344054)89:0.1054942608,Rhizopus_microsporus_009805__G5of10:0.3222956112)75:0.0890664230,Pilobolus_umbonatus_009540__G5of10:0.2404603647)44:0.0125336627,Cokeromyces_recurvatus__G5of10:0.4628924420)95:0.2431674067)100:1.0825172344)89:0.3650115876)35:0.1168192944,((((((((Choanephora_cucurbitarum_007329__G7of9:0.1408473666,(Backusella_circina_007041__G7of9:0.2929935982,Backusella_tuberculispora_004040__G7of10:0.1431367215)99:0.1013260496)85:0.0503645306,((Mucor_mucedo_003581__G7of10:0.0949846603,(Backusella_circina_008542__G7of10:0.0804290013,Backusella_tuberculispora_012930__G7of10:0.0780917539)100:0.1671680043)50:0.0177893105,Mucor_lusitanicus_006640__G7of10:0.0658722463)65:0.0456938862)47:0.0367470443,((((Rhizopus_microsporus_000598__G7of10:0.0000000000,Rhizopus_microsporus_005701__G7of10:0.0000000000):0.0000025962,Rhizopus_microsporus_003318__G6of9:0.0000025962)100:0.0074991836,Rhizopus_microsporus_001166__G6of9:0.0000025962)100:0.1104057659,Pilobolus_umbonatus_000695__G7of10:0.4449633511)73:0.0482814381)99:0.1377524540,((Saksenaea_oblongispora_010465__G7of10:0.2395213372,((Phycomyces_blakesleeanus_009386__G7of10:0.0000025962,Phycomyces_blakesleeanus_016900__G7of10:0.0000025962)100:0.0831472105,Phycomyces_nitens_002154__G7of10:0.0503909761)100:0.3212875153)68:0.0660926616,Radiomyces_spectabilis__G7of10:0.3391447609)47:0.0274581283)45:0.0180714100,((Apophysomyces_elegans__G7of10:0.2138366090,Saksenaea_oblongispora_007266__G7of10:0.1452892268)100:0.2549762971,(Phycomyces_blakesleeanus_009947__G7of10:0.0456019753,Phycomyces_nitens_004189__G7of10:0.0310439458)100:0.3036754268)82:0.0778474401)51:0.0332513466,(((Lichtheimia_corymbifera__G7of10:0.3584018070,Rhizomucor_miehei__G7of9:0.1921636558)74:0.0780707399,Syncephalastrum_contaminatum__G7of9:0.3096891220)77:0.0913023865,((Absidia_cylindrospora__G7of10:0.1903092048,Cunninghamella_bertholletiae__G7of10:0.2999717883)46:0.0532277648,Gongronella_butleri__G7of9:0.3149418364)100:0.3208447362)91:0.1176854950)93:0.1920780319,((((Mucor_lusitanicus_010098__G7of10:0.0715081517,(Pilobolus_umbonatus_009540__G7of10:0.4450612027,Rhizopus_microsporus_009805__G7of10:0.1864963572)69:0.0749454059)60:0.0500714872,Mucor_mucedo_002194__G7of10:0.1693207775)48:0.0703478181,Cokeromyces_recurvatus__G7of10:0.2168473598)62:0.0648229580,Choanephora_cucurbitarum_005604__G7of10:0.1853562270)66:0.1363082127)100:0.8611507012,((Cladochytrium_replicatum__d4:0.7945706335,Cladochytrium_replicatum__d6:2.1386990331)62:0.3656553720,Cladochytrium_replicatum__d2:1.4603040881)98:0.6936839574)48:0.1027795178)70:0.2023011826,(((((((((((((OUT_EparNG__r7:0.0161798956,OUT_EparNG__r8:0.0000025962)100:0.0135685503,OUT_EparNG__r9:0.0467343887)93:0.0615100413,OUT_EparNG__r6:0.0475341672)44:0.0000027858,OUT_EparNG__r1:0.0000025962)31:0.0000026305,OUT_EparNG__r2:0.0000025962)84:0.0213205457,OUT_EparNG__r5:0.0000025962)66:0.0211644676,(OUT_EparNG__r3:0.0000025962,OUT_EparNG__r4:0.0000025962)92:0.0000025962)100:2.2152641454,Cunninghamella_bertholletiae__G6of10:0.0000021928)54:0.2137795228,(Absidia_cylindrospora__G6of10:0.1266406233,Gongronella_butleri__G6of9:0.1650254828)89:0.0836018764)53:0.1425636553,((((Mucor_lusitanicus_010098__G6of10:0.0724373014,(Cokeromyces_recurvatus__G6of10:0.1825712985,Choanephora_cucurbitarum_005604__G6of10:0.2325483346)42:0.0316333223)62:0.0722267949,Rhizopus_microsporus_009805__G6of10:0.2381897505)52:0.0113544050,Mucor_mucedo_002194__G6of10:0.1003539196)59:0.0508907768,Pilobolus_umbonatus_009540__G6of10:0.1911736364)83:0.1835117861)65:0.1041410929,(Saksenaea_oblongispora_010465__G6of10:0.1275022661,(((Phycomyces_blakesleeanus_009386__G6of10:0.0000025962,Phycomyces_blakesleeanus_016900__G6of10:0.0000025962)100:0.0309133806,Phycomyces_nitens_002154__G6of10:0.0498877378)99:0.3065722190,(Radiomyces_spectabilis__G6of10:0.2397791366,((Apophysomyces_elegans__G6of10:0.1481933122,Saksenaea_oblongispora_007266__G6of10:0.0885268216)100:0.1917894771,(((((Mucor_lusitanicus_006640__G6of10:0.1069802056,Mucor_mucedo_003581__G6of10:0.0833549572)85:0.0576925812,((((Rhizopus_microsporus_000598__G6of10:0.0000000000,Rhizopus_microsporus_003318__G5of9:0.0000000000):0.0000025962,Rhizopus_microsporus_001166__G5of9:0.0000025962)99:0.0000025962,Rhizopus_microsporus_005701__G6of10:0.0074418512)100:0.2090390798,Choanephora_cucurbitarum_007329__G6of9:0.2890811347)48:0.0093683799)68:0.0382738297,Pilobolus_umbonatus_000695__G6of10:0.3825478093)54:0.0309872720,((Backusella_circina_008542__G6of10:0.0873494484,Backusella_tuberculispora_012930__G6of10:0.1725145528)88:0.1022680135,(Backusella_circina_007041__G6of9:0.2148426397,Backusella_tuberculispora_004040__G6of10:0.0875257062)100:0.1691921963)88:0.0692890297)95:0.1173492043,(Phycomyces_blakesleeanus_009947__G6of10:0.0431182447,Phycomyces_nitens_004189__G6of10:0.0168488165)100:0.3453081861)57:0.0447654884)53:0.0302195678)69:0.0706856134)69:0.0625694722)68:0.0599936942)55:0.0488430135,(Syncephalastrum_contaminatum__G6of9:0.2958484333,(Lichtheimia_corymbifera__G6of10:0.2352262471,Rhizomucor_miehei__G6of9:0.2521200837)51:0.0510384287)78:0.0708705546)86:0.4904413509,(((((((((((Mucor_lusitanicus_006640__G4of10:0.2796332481,Choanephora_cucurbitarum_007329__G4of9:0.2384877733)55:0.0763493849,(Pilobolus_umbonatus_000695__G4of10:0.5873013793,((Rhizopus_microsporus_003318__G3of9:0.0000025962,Rhizopus_microsporus_005701__G4of10:0.0000025962)100:0.0000025962,(Rhizopus_microsporus_000598__G4of10:0.0000025962,Rhizopus_microsporus_001166__G3of9:0.0000025962)100:0.0077436931)100:0.2833346302)35:0.0397556337)37:0.0753596002,Mucor_mucedo_003581__G4of10:0.2118236865)26:0.0216482141,(Backusella_circina_007041__G4of9:0.4569160089,Backusella_tuberculispora_004040__G4of10:0.2090934131)87:0.1255105870)43:0.0449993079,(Backusella_tuberculispora_012930__G4of10:0.2100301213,Backusella_circina_008542__G4of10:0.1604297787)100:0.2383062150)100:0.2542041732,(Phycomyces_blakesleeanus_009947__G4of10:0.0649985344,Phycomyces_nitens_004189__G4of10:0.0498229442)100:0.7295969762)36:0.0181137241,((Apophysomyces_elegans__G4of10:0.2304775734,Saksenaea_oblongispora_007266__G4of10:0.2562255652)100:0.2543113152,Radiomyces_spectabilis__G4of10:0.6068464240)54:0.0530034673)72:0.0891616508,((Rhizomucor_miehei__G4of9:0.4952240263,Syncephalastrum_contaminatum__G4of9:0.4963483739)70:0.0689721876,Lichtheimia_corymbifera__G4of10:0.3768948399)98:0.2129910367)64:0.0928683329,(Saksenaea_oblongispora_010465__G4of10:0.4142919851,((Absidia_cylindrospora__G4of10:0.1764373332,Cunninghamella_bertholletiae__G4of10:0.3527760341)86:0.1800775799,Gongronella_butleri__G4of9:0.4822337062)99:0.4365407114)26:0.0765634774)53:0.1142013668,((Phycomyces_blakesleeanus_009386__G4of10:0.0000025962,Phycomyces_blakesleeanus_016900__G4of10:0.0000025962)100:0.0826825245,Phycomyces_nitens_002154__G4of10:0.0890014306)100:0.3900571941)44:0.1014848490,((((Pilobolus_umbonatus_009540__G4of10:0.4539882349,Cokeromyces_recurvatus__G4of10:0.3382572276)70:0.1011618460,(Mucor_lusitanicus_010098__G4of10:0.1478812014,Mucor_mucedo_002194__G4of10:0.1795267897)64:0.0489105940)56:0.0262576028,Rhizopus_microsporus_009805__G4of10:0.4631216622)60:0.0433603453,Choanephora_cucurbitarum_005604__G4of10:0.2972746422)91:0.2995670094)100:0.9900874713)66:0.1702417277)73:0.1271520374,(((((((Choanephora_cucurbitarum_005604__G3of10:0.1031189046,(Pilobolus_umbonatus_009540__G3of10:0.2293089357,Rhizopus_microsporus_009805__G3of10:0.1779226667)76:0.0899006476)30:0.0276429442,(Mucor_lusitanicus_010098__G3of10:0.1048352300,Mucor_mucedo_002194__G3of10:0.1468610497)56:0.0344372760)61:0.0447033701,Cokeromyces_recurvatus__G3of10:0.2064868375)99:0.1886147021,Saksenaea_oblongispora_010465__G3of10:0.1779226280)23:0.0467219054,(((Absidia_cylindrospora__G3of10:0.1159474735,Cunninghamella_bertholletiae__G3of10:0.3838357127)87:0.0791965278,Gongronella_butleri__G3of9:0.3113441043)92:0.1086963833,(((Phycomyces_blakesleeanus_009947__G3of10:0.0355217924,Phycomyces_nitens_004189__G3of10:0.0000026821)100:0.4101118527,(Saksenaea_oblongispora_007266__G3of10:0.0740256011,Apophysomyces_elegans__G3of10:0.1212645921)100:0.2227876275)89:0.1217314513,((Phycomyces_blakesleeanus_009386__G3of10:0.0000025962,Phycomyces_blakesleeanus_016900__G3of10:0.0000025962)100:0.0098047915,Phycomyces_nitens_002154__G3of10:0.0630208424)100:0.2340417330)32:0.0164223366)41:0.0817005346)45:0.0362221697,((((((Mucor_lusitanicus_006640__G3of10:0.0423025059,Pilobolus_umbonatus_000695__G3of10:0.4426083379)70:0.0302600610,Mucor_mucedo_003581__G3of10:0.1154516188)43:0.0396815355,Choanephora_cucurbitarum_007329__G3of9:0.2096692435)54:0.0204656189,(Rhizopus_microsporus_001166__G2of9:0.0000025962,((Rhizopus_microsporus_000598__G3of10:0.0000025962,Rhizopus_microsporus_003318__G2of9:0.0000025962)62:0.0000025962,Rhizopus_microsporus_005701__G3of10:0.0000025962)65:0.0074591753)100:0.1600478884)96:0.0956266087,(Backusella_tuberculispora_012930__G3of10:0.0761385339,Backusella_circina_008542__G3of10:0.1478564540)100:0.1854161031)66:0.0426940824,(Backusella_tuberculispora_004040__G3of10:0.1423047550,Backusella_circina_007041__G3of9:0.1905910534)96:0.1118783352)100:0.2949594274)60:0.0866119260,((Radiomyces_spectabilis__G3of10:0.4598378688,(Lichtheimia_corymbifera__G3of10:0.2518339223,Rhizomucor_miehei__G3of9:0.1797981546)87:0.1372144661)47:0.0881600048,Syncephalastrum_contaminatum__G3of9:0.3211576889)76:0.1145296400)99:0.4263154923)51:0.0771004974,((((((((Lobosporangium_transversale__G5of6:0.1095809321,Linnemannia_hyalina__G5of6:0.1124922002)70:0.0619849414,((Mortierella_alpina_000332__G5of6:0.1749704082,Mortierella_alpina_001323__G5of6:0.0016957927)100:0.1433497514,(((Podila_humilis_004971__G5of7:0.0000025962,Podila_verticillata__G5of7:0.0000025962)100:0.0000021550,(Podila_humilis_005158__G1of8:0.0075895401,Podila_humilis_005158__G6of8:0.0154224958)87:0.0152196419)100:0.1337508617,Entomortierella_parvispora__G5of6:0.2040381591)72:0.0880306067)47:0.0509660707)82:0.0768565241,Actinomortierella_ambigua__G5of8:0.2219446202)98:0.2318672488,(((Actinomortierella_ambigua__G2of8:0.1314621317,Linnemannia_hyalina__G2of6:0.0348869752)32:0.0230370659,(((Mortierella_alpina_001323__G2of6:0.0153216623,Mortierella_alpina_000332__G2of6:0.0000025962)96:0.0075537317,((Podila_humilis_004971__G2of7:0.0000025962,Podila_verticillata__G2of7:0.0000025962)99:0.0000025962,Podila_humilis_005158__G3of8:0.0077124112)96:0.0341952747)52:0.0168833528,Entomortierella_parvispora__G2of6:0.0806792815)39:0.0128166804)60:0.0848299543,Lobosporangium_transversale__G2of6:0.0150325496)100:0.3752562566)66:0.0585323441,((((((Entomortierella_parvispora__G6of6:0.0808081347,((Mortierella_alpina_000332__G6of6:0.0000025962,Mortierella_alpina_001323__G6of6:0.0000025962)100:0.1638025803,Linnemannia_hyalina__G6of6:0.1763732432)56:0.0410963368)88:0.0810739781,(Lobosporangium_transversale__G6of6:0.1157855788,Actinomortierella_ambigua__G6of8:0.4320900460)74:0.0368693034)99:0.1703159917,Podila_humilis_005158__G7of8:0.0000028597)61:0.0079333914,(Podila_humilis_004971__G6of7:0.0000025962,Podila_verticillata__G6of7:0.0000025962)95:0.0000026584)98:0.5498453920,Actinomortierella_ambigua__G8of8:1.0203289432)94:0.2916528626,((Actinomortierella_ambigua__G1of8:0.2313061412,((Mortierella_alpina_000332__G1of6:0.0077354731,Mortierella_alpina_001323__G1of6:0.0000025962)81:0.0181145662,((((Podila_humilis_004971__G1of7:0.0000025962,Podila_verticillata__G1of7:0.0000025962)100:0.0121789544,Podila_humilis_005158__G2of8:0.0352777590)100:0.1559828080,Entomortierella_parvispora__G1of6:0.2077127098)60:0.0206089260,Linnemannia_hyalina__G1of6:0.3364766126)50:0.0052001919)92:0.0702457878)92:0.0853746069,Lobosporangium_transversale__G1of6:0.1156687147)100:0.4125081709)61:0.0923379128)57:0.0769105998,(Actinomortierella_ambigua__G7of8:0.2602019562,(Podila_humilis_005158__G8of8:0.0416430859,(Podila_humilis_004971__G7of7:0.0000025962,Podila_verticillata__G7of7:0.0000025962)99:0.0000022406)100:0.2212314677)100:1.0138883906)81:0.1090598962,((((Entomortierella_parvispora__G3of6:0.1777471302,Lobosporangium_transversale__G3of6:0.1684009163)58:0.0140484604,(Mortierella_alpina_000332__G3of6:0.0068814821,Mortierella_alpina_001323__G3of6:0.0145454128)100:0.1236071788)73:0.0208861410,(Linnemannia_hyalina__G3of6:0.0527511954,((Podila_humilis_004971__G3of7:0.0000000000,Podila_verticillata__G3of7:0.0000000000):0.0000025962,Podila_humilis_005158__G4of8:0.0000025962)100:0.2212349827)73:0.0263186099)80:0.0677443432,Actinomortierella_ambigua__G3of8:0.3899370818)100:0.6742105518)54:0.0494741646,((Lobosporangium_transversale__G4of6:0.1115087971,((((Podila_humilis_005158__G5of8:0.0074481267,(Podila_humilis_004971__G4of7:0.0000025962,Podila_verticillata__G4of7:0.0000025962)100:0.0000025962)100:0.0822398989,(Mortierella_alpina_000332__G4of6:0.0000025962,Mortierella_alpina_001323__G4of6:0.0000025962)100:0.1207887459)40:0.0000025858,Entomortierella_parvispora__G4of6:0.1258058457)68:0.0309317154,Linnemannia_hyalina__G4of6:0.0763479546)95:0.1028474064)91:0.1204370644,Actinomortierella_ambigua__G4of8:0.1568441210)100:0.7115206756)100:0.4744567501)84:0.3323599638)95:0.4023125235,Radiomyces_spectabilis__G1of10:0.3174866705)45:0.0969528729,((((Backusella_tuberculispora_004040__G1of10:0.1848794527,Backusella_circina_007041__G1of9:0.2480108129)100:0.2551058510,(Backusella_circina_008542__G1of10:0.3511806188,Backusella_tuberculispora_012930__G1of10:0.1837941733)92:0.1128340241)76:0.1341431648,((((Mucor_lusitanicus_006640__G1of10:0.1350377802,Mucor_mucedo_003581__G1of10:0.0933199124)70:0.0408191886,(Rhizopus_microsporus_000598__G1of10:0.0000025962,Rhizopus_microsporus_005701__G1of10:0.0071934854)100:0.2569492735)61:0.0640897154,Choanephora_cucurbitarum_007329__G1of9:0.1881366317)91:0.0995126511,Pilobolus_umbonatus_000695__G1of10:0.4747481254)80:0.1154520951)72:0.0959761597,(Saksenaea_oblongispora_007266__G1of10:0.2251655861,Apophysomyces_elegans__G1of10:0.1061059619)78:0.1092873983)51:0.0352076473)77:0.1597340291,((Phycomyces_blakesleeanus_009386__G1of10:0.0167537312,Phycomyces_blakesleeanus_016900__G1of10:0.0000025962)100:0.1711461166,Phycomyces_nitens_002154__G1of10:0.0000024579)99:0.1690626401)85:0.1318140978,(((Absidia_cylindrospora__G1of10:0.0558554233,Cunninghamella_bertholletiae__G1of10:0.4076781770)85:0.0826207632,Gongronella_butleri__G1of9:0.5054152412)95:0.1214623549,((Lichtheimia_corymbifera__G1of10:0.2615703975,Rhizomucor_miehei__G1of9:0.1085255298)77:0.0930761660,Syncephalastrum_contaminatum__G1of9:0.3892768021)100:0.3040447637)55:0.0864048435)27:0.0381859150,Saksenaea_oblongispora_010465__G1of10:0.1670265259)33:0.0708131973,(Phycomyces_blakesleeanus_009947__G1of10:0.1066863684,Phycomyces_nitens_004189__G1of10:0.0086224434)100:0.3226845045)95:0.1199354730,Pilobolus_umbonatus_009540__G1of10:0.1392805815)87:0.0655130731,(Rhizopus_microsporus_009805__G1of10:0.0758660871,Choanephora_cucurbitarum_005604__G1of10:0.1421336255)75:0.0543140378)87:0.0350266431,Cokeromyces_recurvatus__G1of10:0.3412260301)94:0.0796711805,Mucor_mucedo_002194__G1of10:0.1082981543)100:0.0790034967);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t fm401.treefile -m "Q.yeast+R7{0.0277358,0.095066,0.071323,0.218627,0.0800325,0.393925,0.133855,0.646466,0.201871,0.878915,0.230463,1.17068,0.254719,1.63508}" --length 154
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s fm401_trim.aln --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s fm401_trim.aln --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 09:11:24 2026
+Total CPU time used: 33736.37423 seconds (9h:22m:16s)
+Total wall-clock time used: 2421.976656 seconds (0h:40m:21s)
+
