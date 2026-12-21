@@ -104,6 +104,7 @@ The domain number is the order of the Gll hits along the protein (d1 is nearest 
 
 - The agreement is high for d1–d5 (72–84 of 84–86 domains) and lower for d6–d9 (25–61 of 39–79). For d10 it is 0 of 10.
 - **The numbers are a useful label across genera for d1–d5. They do not show one-to-one orthology of every position.**
+- **A tree built on a structure alignment gives no clearer chytrid placement.** I folded all 401 domains (ESMFold), aligned the models with FoldMason (303 columns, gap fraction 0.51; 154 columns and 0.13 after removing columns with more than 50 % gaps) and built an IQ-TREE tree with the same model (Figure 9; REPORT.md §Alignment improvement). Mucor positions G1–G9 are clades (UFBoot 86–100); G10 is 47. Chytrid domains mostly pair with each other (d4 with d6, d1 with d5, d7 with dX). None joins a Mucor position above UFBoot 53. The tree differs from the hmmalign tree B by a normalised Robinson–Foulds distance of 0.38 (n = 398 splits); trees A and B differ by 0.34. I did not run an AU test on it. I did not test whether the chytrid–chytrid pairing is real or comes from similar-looking ESMFold models.
 - Within Mucorales, per-position profiles (G1–G10) placed 10 of 10 *Mucor* domains correctly. The same test fails for Mortierellomycota domains, so it cannot assign positions beyond Mucorales (chytrid report §Position assignment).
 
 ### Chytrid domains do not follow the rule
@@ -165,6 +166,10 @@ The profile (`NAME Gll`, 149 match states) was built from 7 *Mucor* domains. The
 
 *Source: chytrid report, Figure 5b. Same tree and rooting as Figure 5. **Use it to look up one tip, not to read placements.** Chytrid tips are labelled d1–d7 and dX. [PDF](figures/out/fig5b_gll_ggtree_rect.pdf)*
 
+![Figure 9. The 401-domain Gll tree built on a FoldMason structure alignment.](figures/out/fig9_fm401_ggtree_circular.png)
+
+*Source: gellin structure report (REPORT.md), tree on a FoldMason alignment; script `bin/fm401_ggtree.R`. Same domains, rings and rooting as Figure 5; chytrid tips on neighbouring branches share one label. Black dots: UFBoot ≥ 95. **Evidence that a structure-based alignment does not give the chytrid domains a better-supported position: no chytrid domain joins a Mucor position above UFBoot 53, and chytrid domains tend to pair with each other.** It is not evidence that the chytrid domains are related to each other more closely than to Mucor domains, because I did not test whether the models cause the pairing. [PDF](figures/out/fig9_fm401_ggtree_circular.pdf)*
+
 ![Figure 6. Motif positions on the two proteins.](figures/out/fig6_architecture_motifs.png)
 
 *No source report has a caption for this figure; this caption describes what the figure draws (script `bin/motif_figs.py`, commit f958a63 of the other gellin session). It shows the* Mucor *protein (5,174 aa) and the corrected chytrid protein (4,965 aa; labels d1–d7 and dX by position, as in REPORT.md). Red diamonds mark the F-F site of Nguyen et al. 2021 (GllA-1 F124/F125, in the stretch SFFARR); triangles mark Q-x-W motifs; purple bars mark structure-mapped HAD sites. **Evidence for where the motifs lie along each protein.** A filled symbol means the full motif is present, an open symbol that only part of it is. At the F-F site, *Mucor* domain G1 has F-F (filled) and G2 has one F (open). The chytrid d1 and d3 each have one F (open: LF and FA). Calls come from one profile alignment and were not checked by structure. An earlier version of this figure boxed the N-terminal WFFIK pair instead of the Nguyen site; it was replaced. [PDF](figures/out/fig6_architecture_motifs.pdf)*
@@ -199,6 +204,7 @@ Linked, not embedded:
 | Chytrid placements in that tree (24 rows) | [`chytrid_placement.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/tree/chytrid_placement.tsv) |
 | 87-protein full-length tree (1,676 columns, no outgroup) | [`gappy02.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/tree/gappy02.treefile), [`gappy02.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/tree/gappy02.contree) |
 | 401-domain tree (26 species, rooted on non-gellin ricin-B repeats) | [`tree8/gll8.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/gll8.treefile) |
+| 401-domain tree on a FoldMason structure alignment (154 columns) | [`fm401/fm401.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/fm401/fm401.treefile), [`fm401/fm401.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/fm401/fm401.contree) (tip ids: `fm401/id_map.tsv`) |
 | tree9 (rebuild with the corrected d6; two alignments, A and B) | [`gll9A.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.treefile), [`gll9A.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.contree), [`gll9B.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.treefile), [`gll9B.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.contree) |
 | tree9 AU tests of chytrid placements | [`auB_placement_au.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/auB_placement_au.tsv) |
 | Gll profile HMM (frozen copy used for the BFD-wide search) | [`all_ZZF/gll_bfd_wide/gll.hmm`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll.hmm); original [`bfd/gll.hmm`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bfd/gll.hmm) |
@@ -255,6 +261,7 @@ Linked, not embedded:
 - No full-length or inter-domain structure model.
 - No RNA-seq check of any gene model except `F3B19FD7_013580`. The other four chytrid proteins are unchecked.
 - No rebuild of the 678-domain tree with the corrected `F3B19FD7_013580` protein.
+- No AU placement test on the FoldMason tree, and no test of whether the chytrid–chytrid pairing in it comes from the structure models.
 - No test of horizontal transfer, contamination or rate differences for the chytrid proteins or the *Penicillium* proteins.
 - No search of the *C. tenue* genome sequence.
 - No scan of Dikarya, Microsporidia or proteins < 2,000 aa for divergent gellins.
