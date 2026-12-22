@@ -36,23 +36,25 @@ ring <- function(tree, file, title, w=12, h=12){
   d1 <- md[tree$tip.label,"Subphylum",drop=FALSE]; colnames(d1) <- "Subphylum"
   d2 <- md[tree$tip.label,"Domain",drop=FALSE];    colnames(d2) <- "Domain number"
   d3 <- md[tree$tip.label,"Motif",drop=FALSE];     colnames(d3) <- "F-F motif (cols 113-114)"
-  p <- gheatmap(p, d1, offset=0.02*H, width=0.06, colnames=FALSE, color=NA) + scale_fill_manual(values=pcol, name="Subphylum", drop=FALSE) + new_scale_fill()
-  p <- gheatmap(p, d2, offset=0.11*H, width=0.06, colnames=FALSE, color=NA) + scale_fill_manual(values=dcol, breaks=paste0("d",1:10), name="Domain number\n(order along protein)") + new_scale_fill()
-  p <- gheatmap(p, d3, offset=0.20*H, width=0.06, colnames=FALSE, color="grey85") + scale_fill_manual(values=mcol, name="F-F motif\n(match cols 113-114)", drop=FALSE)
+  p <- gheatmap(p, d1, offset=0.02*H, width=0.06, colnames=FALSE, color=NA) + scale_fill_manual(values=pcol, name="Subphylum\n(inner ring)", drop=FALSE, guide=guide_legend(order=3)) + new_scale_fill()
+  p <- gheatmap(p, d2, offset=0.11*H, width=0.06, colnames=FALSE, color=NA) + scale_fill_manual(values=dcol, breaks=paste0("d",1:10), name="Domain number\n(middle ring)", guide=guide_legend(order=2)) + new_scale_fill()
+  p <- gheatmap(p, d3, offset=0.20*H, width=0.06, colnames=FALSE, color="grey85") + scale_fill_manual(values=mcol, name="F-F motif, match cols 113-114\n(outer ring)", drop=FALSE, guide=guide_legend(order=1))
   p <- p + labs(title=title, subtitle="Black dots: UFBoot >= 95. Rings, inside to outside: subphylum, domain number, F-F call. No outgroup: midpoint root, for display only.") +
        theme(plot.title=element_text(size=13), plot.subtitle=element_text(size=8), legend.position="right")
   ggsave(paste0(out,file,".pdf"), p, width=w, height=h, bg="white"); ggsave(paste0(out,file,".png"), p, width=w, height=h, dpi=150, bg="white")
 }
-ring(trr, "A_ring_678_domains", "Gll domains (678) from 87 gellin-like proteins, IQ-TREE ML")
+ring(trr, "A_ring_678_domains", "Figure 10. Gll domains (678) from 87 gellin-like proteins, IQ-TREE ML")
 
 # ---- B: unrooted (equal-angle), tips coloured by domain number, shape by subphylum
 tu <- ladderize(tr)
 pb <- ggtree(tu, layout="equal_angle", size=0.15)
-pb$data <- left_join(pb$data, md %>% select(tip,Subphylum,Domain,Motif), by=c("label"="tip"))
+pb$data <- left_join(pb$data, md %>% select(tip,Subphylum,Domain,Motif,genus,lab), by=c("label"="tip"))
 pb <- pb + geom_tippoint(aes(colour=Domain, shape=Subphylum), size=1.6, na.rm=TRUE) +
   geom_point2(aes(subset=isTip & Motif=="F-F"), shape=21, size=2.8, stroke=0.4, fill=NA, colour="#d62728") +
+  geom_point2(aes(subset=isTip & genus=="Nowakowskiella"), shape=0, size=3.4, stroke=0.7, colour="black") +
+  geom_text(aes(subset=isTip & Subphylum=="Chytridiomycotina", label=lab), size=2.0, hjust=-0.08, colour="black", check_overlap=TRUE) +
   scale_colour_manual(values=dcol, breaks=paste0("d",1:10), name="Domain number") + scale_shape_manual(values=c(Mucoromycotina=16, Mortierellomycotina=17, Chytridiomycotina=15), name="Subphylum") +
-  labs(title="Gll domains (678): unrooted tree", subtitle="Tip colour = domain number; shape = subphylum; red ring = F-F at match columns 113-114.") + theme(plot.subtitle=element_text(size=8))
+  labs(title="Figure 11. Gll domains (678): unrooted tree", subtitle="Tip colour = domain number; shape = subphylum; red ring = F-F at match columns 113-114. Chytrid tips are labelled; open black squares mark the 11 Nowakowskiella domains.") + theme(plot.subtitle=element_text(size=8))
 ggsave(paste0(out,"B_unrooted_678_domains.pdf"), pb, width=11, height=10, bg="white"); ggsave(paste0(out,"B_unrooted_678_domains.png"), pb, width=11, height=10, dpi=150, bg="white")
 
 # ---- C: rectangular zooms with every tip labelled (sub-trees of the midpoint-rooted tree, in plot order)

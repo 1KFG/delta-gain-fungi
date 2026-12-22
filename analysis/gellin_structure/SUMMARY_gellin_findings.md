@@ -199,15 +199,15 @@ The profile (`NAME Gll`, 149 match states) was built from 7 *Mucor* domains. The
 
 ![Figure 8. Residues at four reference HAD sites.](figures/out/fig8_had_sites.png)
 
-*No source report has a caption for this figure; this caption describes what the figure draws. One row per protein; columns are four sites of the 8wbk reference enzyme (motif I Asp 8, motif I Thr/Ser 12, D183, S223). Green = same residue as the reference. **Evidence for which reference residues each protein has at structure-mapped positions.** It is not evidence for or against catalytic activity. The residues come from predicted models, so an alignment register error would change them. The reports give no counts for this figure, so this page gives none. [PDF](figures/out/fig8_had_sites.pdf)*
+*No source report has a caption for this figure; this caption describes what the figure draws. One row per protein (45 tails: 33 Mucorales, 9 Mortierellomycota, 3 chytrid, including the two *Nowakowskiella* proteins, whose tails align weakly and match none of the four reference residues; REPORT.md §HAD motif conservation); columns are four sites of the 8wbk reference enzyme (motif I Asp 8, motif I Thr/Ser 12, D183, S223). Green = same residue as the reference. **Evidence for which reference residues each protein has at structure-mapped positions.** It is not evidence for or against catalytic activity. The residues come from predicted models, so an alignment register error would change them. The reports give no counts for this figure, so this page gives none. [PDF](figures/out/fig8_had_sites.pdf)*
 
-![Figure A. Ring view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png)
+![Figure 10. Ring view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png)
 
-*Source: domain report §9. Rings, inside to outside: subphylum, domain number, F-F call at match columns 113–114. **Evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.** The tree has no outgroup. The midpoint root is for display only. [PDF](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf)*
+*Source: domain report §9. Rings, inside to outside: subphylum, domain number, F-F call at match columns 113–114; the legend lists them in the reverse order, outer ring first. **Evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.** The tree has no outgroup. The midpoint root is for display only. [PDF](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf)*
 
-![Figure B. Unrooted view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png)
+![Figure 11. Unrooted view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png)
 
-*Source: domain report §9. Tip colour is domain number, shape is subphylum, red ring is F-F. **Evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
+*Source: domain report §9. Tip colour is domain number, shape is subphylum, red ring is F-F. Chytrid tips are labelled; open black squares mark the 11 *Nowakowskiella* domains. **Evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
 
 Linked, not embedded:
 

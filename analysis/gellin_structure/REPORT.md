@@ -317,7 +317,9 @@ In total 31 of 391 domains have FF at this site. **No *C. replicatum* domain has
 
 I mapped the four 8WBK structure-derived sites that share an alignment column in the chytrid and Mucor tails onto the last 300 aa of 43 gellins (33 Mucorales, 9 Mortierellomycota, 1 chytrid; `bin/had_propagate.py`). Motif I Asp (site 8): D in 24 of 33 Mucorales tails and in the chytrid; 0 of 9 Mortierellomycota. Motif I Thr/Ser (site 12): T in 24 of 33 Mucorales and 7 of 9 Mortierellomycota; the chytrid has S. D183 (reference D): 0 of 33 Mucorales; the chytrid has S. S223: the chytrid has G; Mucorales are mostly G (20 of 33). The tail alignment is uncertain, so the counts are suggestive. Two further reference sites (124, 154) do not share a column and are excluded.
 
-![Figure 8. HAD sites across 43 gellin tails.](figures/out/fig8_had_sites.png)
+**Nowakowskiella tails (added).** I added the last 300 aa of the two *Nowakowskiella* proteins to the same alignment with `mafft --add --keeplength` (`bin/had_add_tails.py`), which leaves the 43 existing rows and columns unchanged (the script checks that it reproduces the 43-row table). Neither tail matches the 8WBK residue at any of the four sites. *Nowakowskiella* sp. JEL0078 (`F8CE6C00_006403`): gap, gap, I, D. *Nowakowskiella* sp. JEL0407 (`F58B3FB2_008053`): V, V, gap, gap. The two tails share 238 and 144 aligned columns with the *Mucor* tail (the *C. replicatum* tail: 262), and `--keeplength` drops inserted residues, so 295 and 258 of the 300 residues are kept. Treat these two rows as weakly aligned. Figure 8 includes them (45 tails: 33 Mucorales, 9 Mortierellomycota, 3 chytrid).
+
+![Figure 8. HAD sites across 45 gellin tails.](figures/out/fig8_had_sites.png)
 
 *Green: the residue matches the 8WBK reference; red: it differs; grey: gap. **This figure is evidence for how conserved the putative active-site residues are among gellins,** not for activity.*
 
@@ -325,13 +327,13 @@ I mapped the four 8WBK structure-derived sites that share an alignment column in
 
 The Gll-tree session built a second tree from 678 Gll domains of 87 gellins (51 genera), by `hmmalign` to the same Gll profile and IQ-TREE. This is a different data set from the 401-domain tree above; the two trees were made independently and are not merged here. The figures below come from that session's report (`all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md`, §9), and its summary is on the [Gellins summary page](https://dgf.fungalgenomes.org/reports/gellin_family/). Its F-F call uses columns 113–114 of its own alignment, which is the same `SFFARR` site as the one marked in Figures 6 and 7 here (112–113 in my alignment; the one-column difference is unexplained).
 
-![Figure A. Ring view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png)
+![Figure 10. Ring view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.png)
 
-*Rings, inside to outside: subphylum, domain number, F-F call. **This figure is evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.** The tree has no outgroup. The midpoint root is for display only. [PDF](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf)*
+*Rings, inside to outside: subphylum, domain number, F-F call; the legend lists them in the reverse order, outer ring first. **This figure is evidence that domains group by number and not by genus, and that F-F sits almost only in the d1 group.** The tree has no outgroup. The midpoint root is for display only. [PDF](all_ZZF/figures/gll_domain_tree/A_ring_678_domains.pdf)*
 
-![Figure B. Unrooted view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png)
+![Figure 11. Unrooted view of the 678-domain Gll tree.](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.png)
 
-*Tip colour is domain number, shape is subphylum, and a red ring marks F-F. **This figure is evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
+*Tip colour is domain number, shape is subphylum, and a red ring marks F-F. Chytrid tips are labelled; open black squares mark the 11 *Nowakowskiella* domains. **This figure is evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
 
 More views of the same tree, linked and not embedded: the rectangular trees per subphylum ([Chytridiomycotina](all_ZZF/figures/gll_domain_tree/C_rect_Chytridiomycotina.pdf), [Mortierellomycotina](all_ZZF/figures/gll_domain_tree/C_rect_Mortierellomycotina.pdf), Mucoromycotina in three parts: [1](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part1of3.pdf), [2](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part2of3.pdf), [3](all_ZZF/figures/gll_domain_tree/C_rect_Mucoromycotina_part3of3.pdf)) and the [architecture of all 87 proteins, one panel per genus](all_ZZF/figures/gellin_architecture_by_genus.pdf) (51 genera, 9 pages; a hatched box means "no HAD-like hit in the model", not "no domain").
 
