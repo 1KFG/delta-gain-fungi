@@ -286,6 +286,23 @@ The mafft alignment is 46 % gaps and the trimmed profile alignment is 10 %. Both
 
 **Reading.** The structure-based alignment gives a tree no more resolved than tree B for the chytrid domains. It differs from tree B by about as much as tree A does. The pairing of chytrid domains with each other could be real, or it could come from the models: ESMFold models of divergent domains from one protein may look alike. I have not tested the two explanations apart, and I have not run the AU test on this tree.
 
+### Trimmed tree with four chytrid proteins {#fm-small}
+
+To test the chytrid placements with more chytrid sequences and fewer Mucorales, I built a 111-domain data set (`fm_small/`): 6 Mucorales proteins (*Mucor lusitanicus* `F750FE6D_010098`, *Absidia cylindrospora*, *Lichtheimia corymbifera*, *Cunninghamella bertholletiae*, *Apophysomyces elegans*, *Cokeromyces recurvatus*; one 10-domain protein per species), 2 Mortierellomycota proteins (*Linnemannia hyalina*, *Actinomortierella ambigua*), 27 chytrid domains, the 9 outgroup repeats and 6LCI. The chytrid domains are the 8 of *C. replicatum* `F3B19FD7_013580` and 19 new ones from `F3B19FD7_002675` (5), `F3B19FD7_011026` (3), *Nowakowskiella* sp. JEL0078 `F8CE6C00_006403` (6) and JEL0407 `F58B3FB2_008053` (5). The new domains use the HMM-hit coordinates of the 87-protein domain table (not corrected for gene-model errors; none of the four proteins was checked against RNA-seq). I folded the 19 new domains with ESMFold on CPU (job 33442891; 19 of 19 folded) and reused the other models from `fm401/`. I built two trees with the same model and trimming (Q.yeast+R7, 1,000 UFBoot, `trimal -gt 0.5`; job 33442892): one on a FoldMason alignment (238 columns, gap fraction 0.42; 139 columns and 0.15 after trimming; lnL −20,753) and one on an `hmmalign` alignment as a control (149 columns; 140 and 0.16 after trimming; lnL −21,174). The lnL values are not comparable.
+
+| Position | FoldMason tree | hmmalign tree |
+|---|---|---|
+| G2, G3, G4, G5, G7, G9, G10 | 98–100, exact clades | 98–100, exact clades |
+| G6 | 93 | 97 |
+| G8 | 71 (not exact) | 98 |
+| G1 | 80 (not exact) | 92 (not exact) |
+
+- **Chytrid domains pair by domain number across proteins.** The same-number domains of `013580` and `002675` are sisters at UFBoot 100 (d1), 99 (d2), 100 (d3) and 93 (d4) in the FoldMason tree, and at 100, 100, 96 and 84 in the hmmalign tree. `013580` d7 pairs with `002675` d5 (100 and 99). `011026` d1–d3 pair with the d2–d4 pairs (UFBoot 83–100). The two *Nowakowskiella* proteins pair with each other (d1 with d1, 70–87; d3 of JEL0078 with d2 of JEL0407, 100), and a clade with *Nowakowskiella* d3 (JEL0407) and the *Cladochytrium* d3 domains holds them at 96 (FoldMason) and 93 (hmmalign). The pairing is present in the sequence-based tree, so it does not depend on the ESMFold models.
+- **No chytrid group joins a Mucor position with support.** The smallest clade that holds a Mucor domain together with most chytrid domains has 38 leaves (UFBoot 52; G4, G5, G9 and 20 chytrid domains) in the FoldMason tree and 47 leaves (UFBoot 25; the same positions plus the outgroup) in the hmmalign tree. Two exceptions: JEL0078 d2 pairs with G2 (UFBoot 96 in the FoldMason tree, 65 in the hmmalign tree), and `013580` d5 and dX sit next to G7 (UFBoot 53 and 39 in the FoldMason tree, 29 and 28 in the hmmalign tree).
+- **Reading.** Chytrid domains of the same number in different proteins and in two genera form pairs at UFBoot 84–100 in both trees. This is consistent with these chytrid domains arising by duplication in the chytrid lineage before the *Cladochytrium*–*Nowakowskiella* split, or by gene conversion; I did not test which. It does not show that the chytrid domains are closer to each other than to Mucor domains, because the clade with 20 chytrid domains also holds G4, G5 and G9 at UFBoot 25–52. The one supported link to a Mucor position, JEL0078 d2 with G2, appears in one of two alignments.
+
+**Limits.** 6 Mucorales species is a small sample; the rarefaction below shows that it does not lower support for most positions. Domain boundaries come from HMM hits. I ran no AU placement test on these trees. FoldMason gives G8 less support than `hmmalign` (71 against 98), so the structure alignment is not better here.
+
 ### Mucorales sampling and position support {#rarefaction}
 
 I asked whether more Mucorales species would raise the support for the G1–G10 positions. I subsampled the 401-domain data set (tree B alignment, 143 columns, not re-trimmed per subset; Q.yeast+R7, 1,000 UFBoot) to *k* = 4, 6, 8 and 12 Mucorales species, 3 random draws each, plus all 16 species once (13 trees; one 10-domain protein per species, the lowest protein id). Every tree also holds 2 Mortierellomycota proteins, the 8 *C. replicatum* `013580` domains, the outgroup repeats and 6LCI (`bin/rarefy_prep.py`, `rarefy/run.sh`, `bin/rarefy_summary.py`, `bin/rarefy_chytrid.py`).
@@ -398,6 +415,7 @@ More views of the same tree, linked and not embedded: the rectangular trees per 
 - The tree has 401 domains from 26 species (13 Mucorales genera plus 6 species chosen from chytrid neighbours, 7 Mortierellomycota species), one IQ-TREE run, one outgroup protein, and no alignment-trimming or model-sensitivity test. UFBoot values are not independent of each other.
 - No test of the HGT, contamination or rate hypotheses for d1.
 - The rarefaction (4–16 Mucorales species) uses the hmmalign alignment only, 3 draws per *k*, and no re-trimming per subset.
+- The trimmed tree with four chytrid proteins (`fm_small/`) has no AU placement test, no gene-model check for `002675`, `011026` or the two *Nowakowskiella* proteins, and uses HMM-hit domain boundaries.
 - The FoldMason tree (401 domains) has no AU placement test, and I did not test whether the chytrid–chytrid pairing comes from the structure models. The FoldMason and hmmalign alignments agree on 58 % of residue pairs (22-structure test; F1); I did not test which is more correct. The AU placement test skips the outgroup and uses one manual regraft per position. Its "Mort" candidate is a broad mixed clade.
 - The one-column offset between the Fig. 7 alignment and the other session's `gll_domains_87.match.afa` at the FF site is unexplained.
 - The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.
@@ -427,6 +445,8 @@ More views of the same tree, linked and not embedded: the rectangular trees per 
 | 6.5-kb exon | `bin/exon65.py` |
 | Tree rebuild (corrected d6) | `tree9/run_tree.sh`, `tree9/hmm_to_fasta.py`; alignments `tree9/A.aln`, `B.aln`; trees `tree9/gll9A.treefile`, `gll9B.treefile` (jobs 33266839, 33266840) |
 | AU placement tests | `bin/placement_au.py`, `bin/placement_au_A.sbatch`, `bin/placement_au_B.sbatch`; `tree9/auA_placement_au.tsv`, `auB_placement_au.tsv` |
+| Trimmed tree, four chytrid proteins (111 domains) | `bin/fm_small_prep.py`, `fm_small/fold_cpu.sh`, `fm_small/msa_tree.sh` (jobs 33442891, 33442892), `bin/fm_small_summary.py`; `fm_small/fm_trim.aln`, `fm.treefile`, `fm.contree`, `hm_trim.aln`, `hm.treefile`, `hm.contree` |
+| Rarefaction of Mucorales sampling | `bin/rarefy_prep.py`, `rarefy/run.sh` (array 33443029), `bin/rarefy_summary.py`, `bin/rarefy_chytrid.py`; `rarefy/*.tsv` |
 | FoldMason tree, all 401 domains | `fm401/fold.sh`, `fm401/msa_tree.sh` (jobs 33415187, 33415212); `fm401/fm401_aa.fa`, `fm401_trim.aln`, `fm401.treefile`, `fm401.contree`, `fm401/id_map.tsv` |
 | FoldMason | `bin/foldmason_vs_hmmalign.py` (comparison; input `foldmason/fm_hmmalign.sto`), `foldmason/run.sh` (`foldmason easy-msa`, version 4.dd3c235, job 33267354), `foldmason/fm_aa.fa` |
 | FF, Q-x-W and HAD figures | `bin/motif_figs.py` (Figures 6–8), `bin/difphe_scan.py`, `bin/had_propagate.py`; `motif_figs/gll_motifs.tsv` |

@@ -1,0 +1,589 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: fm_trim.aln
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261217
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 111 sequences with 139 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 138
+Number of distinct site patterns: 139
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.yeast+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.0359,0.0993) (0.0691,0.2864) (0.0191,0.4577) (0.0677,0.5222) (0.1894,0.6581) (0.3317,1.0753) (0.2871,1.5715)
+
+ Category  Relative_rate  Proportion
+  1         0.0993         0.0359
+  2         0.2864         0.0691
+  3         0.4577         0.0191
+  4         0.5222         0.0677
+  5         0.6581         0.1894
+  6         1.0753         0.3317
+  7         1.5715         0.2871
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -20753.2635 (s.e. 546.1887)
+Unconstrained log-likelihood (without tree): -685.8919
+Number of free parameters (#branches + #model parameters): 231
+Akaike information criterion (AIC) score: 41968.5270
+Corrected Akaike information criterion (AICc) score: 149152.5270
+Bayesian information criterion (BIC) score: 42646.3905
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 231
+Sample size (n, alignment length): 139
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 72.4182
+Sum of internal branch lengths: 33.9349 (46.8597% of tree length)
+
+WARNING: 4 near-zero internal branches (<0.0072) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Absidia_cylindrospora__G1of10' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--Absidia_cylindrospora__G1of10
+|
+|     +--Cokeromyces_recurvatus__G1of10
+|  +--| (99)
+|  |  |  +**Mucor_lusitanicus_010098__G1of10
+|  |  +--| (100)
+|  |     +**OUT_6LCI_A__1
++--| (98)
+|  |                                                       +--Cladochytrium_replicatum_002675__d3of5
+|  |                                                   +---| (100)
+|  |                                                   |   +--Cladochytrium_replicatum__d3
+|  |                                         +---------| (100)
+|  |                                         |         +--Cladochytrium_replicatum_011026__d2of3
+|  |                                      +--| (78)
+|  |                                      |  +--Nowakowskiella_JEL0078_006403__d4of6
+|  |                                +-----| (96)
+|  |                                |     +--Nowakowskiella_JEL0407_008053__d3of5
+|  |                             +--| (50)
+|  |                             |  |           +--Nowakowskiella_JEL0078_006403__d6of6
+|  |                             |  |     +-----| (100)
+|  |                             |  |     |     +--Nowakowskiella_JEL0407_008053__d5of5
+|  |                             |  +-----| (87)
+|  |                             |        |         +-----Cladochytrium_replicatum_002675__d5of5
+|  |                             |        |  +------| (100)
+|  |                             |        |  |      +--Cladochytrium_replicatum__d7
+|  |                             |        +--| (47)
+|  |                             |           +--------------Cladochytrium_replicatum__d6
+|  |                          +--| (55)
+|  |                          |  |         +--------Cladochytrium_replicatum_011026__d3of3
+|  |                          |  |      +--| (83)
+|  |                          |  |      |  |  +--Cladochytrium_replicatum_002675__d4of5
+|  |                          |  |      |  +--| (93)
+|  |                          |  |      |     +--Cladochytrium_replicatum__d4
+|  |                          |  |  +---| (97)
+|  |                          |  |  |   |   +--Nowakowskiella_JEL0078_006403__d5of6
+|  |                          |  |  |   +---| (100)
+|  |                          |  |  |       +--Nowakowskiella_JEL0407_008053__d4of5
+|  |                          |  +--| (65)
+|  |                          |     |         +--Nowakowskiella_JEL0078_006403__d3of6
+|  |                          |     +---------| (100)
+|  |                          |               +--Nowakowskiella_JEL0407_008053__d2of5
+|  |                       +--| (52)
+|  |                       |  |                          +-----Lichtheimia_corymbifera__G5of10
+|  |                       |  |                       +--| (64)
+|  |                       |  |                       |  +---Apophysomyces_elegans__G5of10
+|  |                       |  |                   +---| (79)
+|  |                       |  |                   |   |   +--Absidia_cylindrospora__G5of10
+|  |                       |  |                   |   +---| (100)
+|  |                       |  |                   |       +--Cunninghamella_bertholletiae__G5of10
+|  |                       |  |                +--| (56)
+|  |                       |  |                |  +--Mucor_lusitanicus_010098__G5of10
+|  |                       |  |     +----------| (100)
+|  |                       |  |     |          +--Cokeromyces_recurvatus__G5of10
+|  |                       |  |  +--| (79)
+|  |                       |  |  |  |                  +-------Apophysomyces_elegans__G9of10
+|  |                       |  |  |  |               +--| (52)
+|  |                       |  |  |  |               |  |  +--Mucor_lusitanicus_010098__G9of10
+|  |                       |  |  |  |               |  +--| (90)
+|  |                       |  |  |  |               |     +---Cokeromyces_recurvatus__G9of10
+|  |                       |  |  |  |            +--| (57)
+|  |                       |  |  |  |            |  |  +--Absidia_cylindrospora__G9of10
+|  |                       |  |  |  |            |  +--| (99)
+|  |                       |  |  |  |            |     +--Cunninghamella_bertholletiae__G9of10
+|  |                       |  |  |  +------------| (100)
+|  |                       |  |  |               +-----Lichtheimia_corymbifera__G9of10
+|  |                       |  +--| (58)
+|  |                       |     |              +----Apophysomyces_elegans__G4of10
+|  |                       |     |           +--| (55)
+|  |                       |     |           |  |  +----Lichtheimia_corymbifera__G4of10
+|  |                       |     |           |  +--| (51)
+|  |                       |     |           |     |    +--Absidia_cylindrospora__G4of10
+|  |                       |     |           |     +----| (100)
+|  |                       |     |           |          +----Cunninghamella_bertholletiae__G4of10
+|  |                       |     |  +--------| (100)
+|  |                       |     |  |        |  +--Cokeromyces_recurvatus__G4of10
+|  |                       |     |  |        +--| (99)
+|  |                       |     |  |           +--Mucor_lusitanicus_010098__G4of10
+|  |                       |     +--| (43)
+|  |                       |        |            +--Cladochytrium_replicatum_002675__d2of5
+|  |                       |        |        +---| (99)
+|  |                       |        |        |   +--Cladochytrium_replicatum__d2
+|  |                       |        +--------| (100)
+|  |                       |                 +--Cladochytrium_replicatum_011026__d1of3
+|  |                    +--| (27)
+|  |                    |  |     +------------Cladochytrium_replicatum__d5
+|  |                    |  |  +--| (53)
+|  |                    |  |  |  |         +---Apophysomyces_elegans__G7of10
+|  |                    |  |  |  |      +--| (79)
+|  |                    |  |  |  |      |  |  +--Lichtheimia_corymbifera__G7of10
+|  |                    |  |  |  |      |  +--| (73)
+|  |                    |  |  |  |      |     |  +--Absidia_cylindrospora__G7of10
+|  |                    |  |  |  |      |     +--| (100)
+|  |                    |  |  |  |      |        +--Cunninghamella_bertholletiae__G7of10
+|  |                    |  |  |  +------| (98)
+|  |                    |  |  |         |  +--Cokeromyces_recurvatus__G7of10
+|  |                    |  |  |         +--| (88)
+|  |                    |  |  |            +--Mucor_lusitanicus_010098__G7of10
+|  |                    |  +--| (39)
+|  |                    |     +---------------------Cladochytrium_replicatum__dX_227-355
+|  |                 +--| (78)
+|  |                 |  |         +---Apophysomyces_elegans__G6of10
+|  |                 |  |      +--| (76)
+|  |                 |  |      |  |     +--Absidia_cylindrospora__G6of10
+|  |                 |  |      |  |  +--| (94)
+|  |                 |  |      |  |  |  +--Cunninghamella_bertholletiae__G6of10
+|  |                 |  |      |  +--| (67)
+|  |                 |  |      |     +----Lichtheimia_corymbifera__G6of10
+|  |                 |  |  +---| (93)
+|  |                 |  |  |   |   +--Cokeromyces_recurvatus__G6of10
+|  |                 |  |  |   +---| (100)
+|  |                 |  |  |       +--Mucor_lusitanicus_010098__G6of10
+|  |                 |  +--| (59)
+|  |                 |     |            +--Apophysomyces_elegans__G10of10
+|  |                 |     |         +--| (83)
+|  |                 |     |         |  +---------Lichtheimia_corymbifera__G10of10
+|  |                 |     |      +--| (57)
+|  |                 |     |      |  |      +--Absidia_cylindrospora__G10of10
+|  |                 |     |      |  +------| (100)
+|  |                 |     |      |         +----Cunninghamella_bertholletiae__G10of10
+|  |                 |     +------| (100)
+|  |                 |            |  +--Mucor_lusitanicus_010098__G10of10
+|  |                 |            +--| (97)
+|  |                 |               +-----Cokeromyces_recurvatus__G10of10
+|  |              +--| (63)
+|  |              |  |               +--Actinomortierella_ambigua__G4of8
+|  |              |  |        +------| (100)
+|  |              |  |        |      +--Linnemannia_hyalina__G4of6
+|  |              |  |     +--| (53)
+|  |              |  |     |  |      +--Actinomortierella_ambigua__G3of8
+|  |              |  |     |  |  +---| (99)
+|  |              |  |     |  |  |   +--Linnemannia_hyalina__G3of6
+|  |              |  |     |  +--| (59)
+|  |              |  |     |     +------Actinomortierella_ambigua__G1of8
+|  |              |  +-----| (74)
+|  |              |        |           +--Actinomortierella_ambigua__G2of8
+|  |              |        |        +--| (100)
+|  |              |        |        |  +--Linnemannia_hyalina__G2of6
+|  |              |        |     +--| (82)
+|  |              |        |     |  |  +--Actinomortierella_ambigua__G5of8
+|  |              |        |     |  +--| (92)
+|  |              |        |     |     +--Linnemannia_hyalina__G5of6
+|  |              |        |  +--| (50)
+|  |              |        |  |  |          +--Linnemannia_hyalina__G6of6
+|  |              |        |  |  |     +----| (97)
+|  |              |        |  |  |     |    +---Actinomortierella_ambigua__G6of8
+|  |              |        |  |  |  +--| (75)
+|  |              |        |  |  |  |  +---------Actinomortierella_ambigua__G8of8
+|  |              |        |  |  +--| (56)
+|  |              |        |  |     +-------Actinomortierella_ambigua__G7of8
+|  |              |        +--| (36)
+|  |              |           +---------Linnemannia_hyalina__G1of6
+|  |           +--| (36)
+|  |           |  |        +---Apophysomyces_elegans__G3of10
+|  |           |  |     +--| (66)
+|  |           |  |     |  |     +--Absidia_cylindrospora__G3of10
+|  |           |  |     |  |  +--| (87)
+|  |           |  |     |  |  |  +--Cunninghamella_bertholletiae__G3of10
+|  |           |  |     |  +--| (69)
+|  |           |  |     |     |  +--Cokeromyces_recurvatus__G3of10
+|  |           |  |     |     +--| (96)
+|  |           |  |     |        +--Mucor_lusitanicus_010098__G3of10
+|  |           |  |  +--| (98)
+|  |           |  |  |  +----Lichtheimia_corymbifera__G3of10
+|  |           |  +--| (41)
+|  |           |     |           +--Absidia_cylindrospora__G8of10
+|  |           |     |        +--| (44)
+|  |           |     |        |  +-----Cunninghamella_bertholletiae__G8of10
+|  |           |     +--------| (71)
+|  |           |              |        +--Apophysomyces_elegans__G8of10
+|  |           |              |     +--| (51)
+|  |           |              |     |  |                                               +--OUT_EparNG__r7
+|  |           |              |     |  |                                            +--| (73)
+|  |           |              |     |  |                                            |  +**OUT_EparNG__r8
+|  |           |              |     |  |                                         +--| (60)
+|  |           |              |     |  |                                         |  +**OUT_EparNG__r1
+|  |           |              |     |  |                                      +**| (32)
+|  |           |              |     |  |                                      |  +--OUT_EparNG__r6
+|  |           |              |     |  |                                   +**| (28)
+|  |           |              |     |  |                                   |  +**OUT_EparNG__r5
+|  |           |              |     |  |                                +--| (48)
+|  |           |              |     |  |                                |  |  +**OUT_EparNG__r2
+|  |           |              |     |  |                                |  +**| (71)
+|  |           |              |     |  |                                |     |  +**OUT_EparNG__r3
+|  |           |              |     |  |                                |     +**| (91)
+|  |           |              |     |  |                                |        +**OUT_EparNG__r4
+|  |           |              |     |  +--------------------------------| (100)
+|  |           |              |     |                                   +--OUT_EparNG__r9
+|  |           |              |  +--| (31)
+|  |           |              |  |  |  +-----Cokeromyces_recurvatus__G8of10
+|  |           |              |  |  +--| (75)
+|  |           |              |  |     +--Mucor_lusitanicus_010098__G8of10
+|  |           |              +--| (58)
+|  |           |                 +--Lichtheimia_corymbifera__G8of10
+|  |        +--| (51)
+|  |        |  |              +--Absidia_cylindrospora__G2of10
+|  |        |  |           +--| (97)
+|  |        |  |           |  +----Cunninghamella_bertholletiae__G2of10
+|  |        |  |        +--| (91)
+|  |        |  |        |  +----Apophysomyces_elegans__G2of10
+|  |        |  |     +--| (91)
+|  |        |  |     |  +---Lichtheimia_corymbifera__G2of10
+|  |        |  |  +--| (99)
+|  |        |  |  |  |  +--Cokeromyces_recurvatus__G2of10
+|  |        |  |  |  +--| (85)
+|  |        |  |  |     +--Mucor_lusitanicus_010098__G2of10
+|  |        |  +--| (96)
+|  |        |     +--------------Nowakowskiella_JEL0078_006403__d2of6
+|  |     +--| (80)
+|  |     |  |       +----Nowakowskiella_JEL0078_006403__d1of6
+|  |     |  |    +--| (87)
+|  |     |  |    |  +----Nowakowskiella_JEL0407_008053__d1of5
+|  |     |  +----| (98)
+|  |     |       |  +--Cladochytrium_replicatum_002675__d1of5
+|  |     |       +--| (100)
+|  |     |          +--Cladochytrium_replicatum__d1
+|  |  +--| (92)
+|  |  |  +---Lichtheimia_corymbifera__G1of10
+|  +--| (62)
+|     +---Apophysomyces_elegans__G1of10
+|
++---Cunninghamella_bertholletiae__G1of10
+
+Tree in newick format:
+
+(Absidia_cylindrospora__G1of10:0.0602327607,((Cokeromyces_recurvatus__G1of10:0.1390025206,(Mucor_lusitanicus_010098__G1of10:0.0000010097,OUT_6LCI_A__1:0.0000010097)100:0.1061262451)99:0.1868943319,(((((((((((((((Cladochytrium_replicatum_002675__d3of5:0.0690206040,Cladochytrium_replicatum__d3:0.0900355693)100:0.4395166192,Cladochytrium_replicatum_011026__d2of3:0.2811020093)100:1.0319713980,Nowakowskiella_JEL0078_006403__d4of6:0.0824617640)78:0.1539401060,Nowakowskiella_JEL0407_008053__d3of5:0.1899768745)96:0.5749716079,((Nowakowskiella_JEL0078_006403__d6of6:0.1925348292,Nowakowskiella_JEL0407_008053__d5of5:0.3181973661)100:0.5790972188,((Cladochytrium_replicatum_002675__d5of5:0.6293179465,Cladochytrium_replicatum__d7:0.2115041880)100:0.7543959270,Cladochytrium_replicatum__d6:1.4720153714)47:0.1127207632)87:0.6397847972)50:0.1608362776,(((Cladochytrium_replicatum_011026__d3of3:0.9326709184,(Cladochytrium_replicatum_002675__d4of5:0.2530119332,Cladochytrium_replicatum__d4:0.2769603941)93:0.2632570934)83:0.2277360966,(Nowakowskiella_JEL0078_006403__d5of6:0.2382978631,Nowakowskiella_JEL0407_008053__d4of5:0.2179151555)100:0.4139782379)97:0.4358396937,(Nowakowskiella_JEL0078_006403__d3of6:0.1821304795,Nowakowskiella_JEL0407_008053__d2of5:0.1152410221)100:0.9698405063)65:0.1753777878)55:0.1891291819,((((((Lichtheimia_corymbifera__G5of10:0.6446232727,Apophysomyces_elegans__G5of10:0.4195068759)64:0.1686330839,(Absidia_cylindrospora__G5of10:0.2128289010,Cunninghamella_bertholletiae__G5of10:0.3119407231)100:0.3853282940)79:0.4209343098,Mucor_lusitanicus_010098__G5of10:0.2016790524)56:0.1431092222,Cokeromyces_recurvatus__G5of10:0.3123428575)100:1.0767334200,(((Apophysomyces_elegans__G9of10:0.8247331313,(Mucor_lusitanicus_010098__G9of10:0.1418548316,Cokeromyces_recurvatus__G9of10:0.4191061224)90:0.2926621072)52:0.1333801363,(Absidia_cylindrospora__G9of10:0.2227819026,Cunninghamella_bertholletiae__G9of10:0.1889140977)99:0.3327717056)57:0.1369666535,Lichtheimia_corymbifera__G9of10:0.6163429555)100:1.3056343170)79:0.2268814370,(((Apophysomyces_elegans__G4of10:0.5506575961,(Lichtheimia_corymbifera__G4of10:0.5370174647,(Absidia_cylindrospora__G4of10:0.0478657171,Cunninghamella_bertholletiae__G4of10:0.5301547880)100:0.5494866587)51:0.1252268754)55:0.1504038253,(Cokeromyces_recurvatus__G4of10:0.3582377155,Mucor_lusitanicus_010098__G4of10:0.2023848266)99:0.3032652037)100:0.8920238875,((Cladochytrium_replicatum_002675__d2of5:0.3212215744,Cladochytrium_replicatum__d2:0.1927918304)99:0.4081700312,Cladochytrium_replicatum_011026__d1of3:0.2520018671)100:0.8760734334)43:0.0921193531)58:0.2302307537)52:0.2011858493,((Cladochytrium_replicatum__d5:1.2869995268,((Apophysomyces_elegans__G7of10:0.4732335199,(Lichtheimia_corymbifera__G7of10:0.2977793455,(Absidia_cylindrospora__G7of10:0.2457194299,Cunninghamella_bertholletiae__G7of10:0.2285044910)100:0.3027880666)73:0.1129519528)79:0.1580266934,(Cokeromyces_recurvatus__G7of10:0.2422570981,Mucor_lusitanicus_010098__G7of10:0.1083035163)88:0.1812622611)98:0.7458156742)53:0.1389906487,Cladochytrium_replicatum__dX_227-355:2.1093306392)39:0.0779614000)27:0.0696471449,(((Apophysomyces_elegans__G6of10:0.3943049063,((Absidia_cylindrospora__G6of10:0.2589239123,Cunninghamella_bertholletiae__G6of10:0.1170523994)94:0.1503944393,Lichtheimia_corymbifera__G6of10:0.4959211437)67:0.1086524901)76:0.1703062078,(Cokeromyces_recurvatus__G6of10:0.2150358497,Mucor_lusitanicus_010098__G6of10:0.0838713511)100:0.4421026130)93:0.3951867192,(((Apophysomyces_elegans__G10of10:0.2030993853,Lichtheimia_corymbifera__G10of10:1.0013106887)83:0.2406863708,(Absidia_cylindrospora__G10of10:0.2711018507,Cunninghamella_bertholletiae__G10of10:0.5227924035)100:0.7405331092)57:0.0895205942,(Mucor_lusitanicus_010098__G10of10:0.1043859973,Cokeromyces_recurvatus__G10of10:0.6434451345)97:0.3217203114)100:0.6963080714)59:0.1900687001)78:0.1936551607,(((Actinomortierella_ambigua__G4of8:0.0854443771,Linnemannia_hyalina__G4of6:0.2057545434)100:0.7322317245,((Actinomortierella_ambigua__G3of8:0.3783030192,Linnemannia_hyalina__G3of6:0.1394579805)99:0.4439419757,Actinomortierella_ambigua__G1of8:0.7167142395)59:0.0656402469)53:0.1033499022,((((Actinomortierella_ambigua__G2of8:0.1069634599,Linnemannia_hyalina__G2of6:0.0688268487)100:0.3245715797,(Actinomortierella_ambigua__G5of8:0.1898035902,Linnemannia_hyalina__G5of6:0.2214670389)92:0.1355045327)82:0.1026419180,(((Linnemannia_hyalina__G6of6:0.2351750939,Actinomortierella_ambigua__G6of8:0.3945432986)97:0.5015475551,Actinomortierella_ambigua__G8of8:0.9817001330)75:0.2012943223,Actinomortierella_ambigua__G7of8:0.8222526505)56:0.1604929731)50:0.0925591075,Linnemannia_hyalina__G1of6:0.9780184761)36:0.0554749554)74:0.6475571547)63:0.2161040526,(((Apophysomyces_elegans__G3of10:0.3996904912,((Absidia_cylindrospora__G3of10:0.1232422802,Cunninghamella_bertholletiae__G3of10:0.3309645589)87:0.1221502063,(Cokeromyces_recurvatus__G3of10:0.2409258671,Mucor_lusitanicus_010098__G3of10:0.1497155924)96:0.1546713551)69:0.0702889487)66:0.0699751652,Lichtheimia_corymbifera__G3of10:0.5079895178)98:0.2457254250,((Absidia_cylindrospora__G8of10:0.1972933258,Cunninghamella_bertholletiae__G8of10:0.5986046714)44:0.0208748380,(((Apophysomyces_elegans__G8of10:0.2573406783,((((((OUT_EparNG__r7:0.0206397942,OUT_EparNG__r8:0.0000025727)73:0.0507860056,OUT_EparNG__r1:0.0000029019)60:0.0882666271,OUT_EparNG__r6:0.0102000333)32:0.0000023948,OUT_EparNG__r5:0.0000029044)28:0.0000010097,(OUT_EparNG__r2:0.0000024495,(OUT_EparNG__r3:0.0000010097,OUT_EparNG__r4:0.0000010097)91:0.0000021899)71:0.0000020043)48:0.0398024870,OUT_EparNG__r9:0.0245802653)100:3.2156227210)51:0.2435923998,(Cokeromyces_recurvatus__G8of10:0.6306618320,Mucor_lusitanicus_010098__G8of10:0.1169964857)75:0.0644566487)31:0.0654054328,Lichtheimia_corymbifera__G8of10:0.2555496216)58:0.1136344875)71:0.9023964010)41:0.1698141105)36:0.0713141242,(((((Absidia_cylindrospora__G2of10:0.1776017529,Cunninghamella_bertholletiae__G2of10:0.4892112594)97:0.1970258636,Apophysomyces_elegans__G2of10:0.4902072004)91:0.1529239055,Lichtheimia_corymbifera__G2of10:0.4276577726)91:0.2293000368,(Cokeromyces_recurvatus__G2of10:0.2404211333,Mucor_lusitanicus_010098__G2of10:0.2009570770)85:0.1633446029)99:0.2888938936,Nowakowskiella_JEL0078_006403__d2of6:1.4338349125)96:0.3333296697)51:0.0963320234,((Nowakowskiella_JEL0078_006403__d1of6:0.5023804783,Nowakowskiella_JEL0407_008053__d1of5:0.5275624656)87:0.2030004503,(Cladochytrium_replicatum_002675__d1of5:0.2994156291,Cladochytrium_replicatum__d1:0.1873318527)100:0.3183411470)98:0.5467497263)80:0.1126146174,Lichtheimia_corymbifera__G1of10:0.4242013186)92:0.1342651472,Apophysomyces_elegans__G1of10:0.4299334724)62:0.1011742482)98:0.2788565270,Cunninghamella_bertholletiae__G1of10:0.3936230404);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -20753.265849
+Robinson-Foulds distance between ML tree and consensus tree: 2
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--Absidia_cylindrospora__G1of10
+|
+|     +--Cokeromyces_recurvatus__G1of10
+|  +--| (99)
+|  |  |  +--Mucor_lusitanicus_010098__G1of10
+|  |  +--| (100)
+|  |     +--OUT_6LCI_A__1
++--| (98)
+|  |                                                       +--Cladochytrium_replicatum_002675__d3of5
+|  |                                                   +---| (100)
+|  |                                                   |   +--Cladochytrium_replicatum__d3
+|  |                                         +---------| (100)
+|  |                                         |         +--Cladochytrium_replicatum_011026__d2of3
+|  |                                      +--| (78)
+|  |                                      |  +--Nowakowskiella_JEL0078_006403__d4of6
+|  |                                +-----| (96)
+|  |                                |     +--Nowakowskiella_JEL0407_008053__d3of5
+|  |                             +--| (50)
+|  |                             |  |           +--Nowakowskiella_JEL0078_006403__d6of6
+|  |                             |  |     +-----| (100)
+|  |                             |  |     |     +--Nowakowskiella_JEL0407_008053__d5of5
+|  |                             |  +-----| (87)
+|  |                             |        |         +-----Cladochytrium_replicatum_002675__d5of5
+|  |                             |        |  +------| (100)
+|  |                             |        |  |      +--Cladochytrium_replicatum__d7
+|  |                             |        +--| (47)
+|  |                             |           +--------------Cladochytrium_replicatum__d6
+|  |                          +--| (55)
+|  |                          |  |         +--------Cladochytrium_replicatum_011026__d3of3
+|  |                          |  |      +--| (83)
+|  |                          |  |      |  |  +--Cladochytrium_replicatum_002675__d4of5
+|  |                          |  |      |  +--| (93)
+|  |                          |  |      |     +--Cladochytrium_replicatum__d4
+|  |                          |  |  +---| (97)
+|  |                          |  |  |   |   +--Nowakowskiella_JEL0078_006403__d5of6
+|  |                          |  |  |   +---| (100)
+|  |                          |  |  |       +--Nowakowskiella_JEL0407_008053__d4of5
+|  |                          |  +--| (65)
+|  |                          |     |         +--Nowakowskiella_JEL0078_006403__d3of6
+|  |                          |     +---------| (100)
+|  |                          |               +--Nowakowskiella_JEL0407_008053__d2of5
+|  |                       +--| (52)
+|  |                       |  |                          +-----Lichtheimia_corymbifera__G5of10
+|  |                       |  |                       +--| (64)
+|  |                       |  |                       |  +---Apophysomyces_elegans__G5of10
+|  |                       |  |                   +---| (79)
+|  |                       |  |                   |   |   +--Absidia_cylindrospora__G5of10
+|  |                       |  |                   |   +---| (100)
+|  |                       |  |                   |       +--Cunninghamella_bertholletiae__G5of10
+|  |                       |  |                +--| (56)
+|  |                       |  |                |  +--Mucor_lusitanicus_010098__G5of10
+|  |                       |  |     +----------| (100)
+|  |                       |  |     |          +--Cokeromyces_recurvatus__G5of10
+|  |                       |  |  +--| (79)
+|  |                       |  |  |  |                  +-------Apophysomyces_elegans__G9of10
+|  |                       |  |  |  |               +--| (52)
+|  |                       |  |  |  |               |  |  +--Mucor_lusitanicus_010098__G9of10
+|  |                       |  |  |  |               |  +--| (90)
+|  |                       |  |  |  |               |     +---Cokeromyces_recurvatus__G9of10
+|  |                       |  |  |  |            +--| (57)
+|  |                       |  |  |  |            |  |  +--Absidia_cylindrospora__G9of10
+|  |                       |  |  |  |            |  +--| (99)
+|  |                       |  |  |  |            |     +--Cunninghamella_bertholletiae__G9of10
+|  |                       |  |  |  +------------| (100)
+|  |                       |  |  |               +-----Lichtheimia_corymbifera__G9of10
+|  |                       |  +--| (58)
+|  |                       |     |              +----Apophysomyces_elegans__G4of10
+|  |                       |     |           +--| (55)
+|  |                       |     |           |  |  +----Lichtheimia_corymbifera__G4of10
+|  |                       |     |           |  +--| (51)
+|  |                       |     |           |     |    +--Absidia_cylindrospora__G4of10
+|  |                       |     |           |     +----| (100)
+|  |                       |     |           |          +----Cunninghamella_bertholletiae__G4of10
+|  |                       |     |  +--------| (100)
+|  |                       |     |  |        |  +--Cokeromyces_recurvatus__G4of10
+|  |                       |     |  |        +--| (99)
+|  |                       |     |  |           +--Mucor_lusitanicus_010098__G4of10
+|  |                       |     +--| (43)
+|  |                       |        |            +--Cladochytrium_replicatum_002675__d2of5
+|  |                       |        |        +---| (99)
+|  |                       |        |        |   +--Cladochytrium_replicatum__d2
+|  |                       |        +--------| (100)
+|  |                       |                 +--Cladochytrium_replicatum_011026__d1of3
+|  |                    +--| (27)
+|  |                    |  |     +------------Cladochytrium_replicatum__d5
+|  |                    |  |  +--| (53)
+|  |                    |  |  |  |         +---Apophysomyces_elegans__G7of10
+|  |                    |  |  |  |      +--| (79)
+|  |                    |  |  |  |      |  |  +--Lichtheimia_corymbifera__G7of10
+|  |                    |  |  |  |      |  +--| (73)
+|  |                    |  |  |  |      |     |  +--Absidia_cylindrospora__G7of10
+|  |                    |  |  |  |      |     +--| (100)
+|  |                    |  |  |  |      |        +--Cunninghamella_bertholletiae__G7of10
+|  |                    |  |  |  +------| (98)
+|  |                    |  |  |         |  +--Cokeromyces_recurvatus__G7of10
+|  |                    |  |  |         +--| (88)
+|  |                    |  |  |            +--Mucor_lusitanicus_010098__G7of10
+|  |                    |  +--| (39)
+|  |                    |     +---------------------Cladochytrium_replicatum__dX_227-355
+|  |                 +--| (78)
+|  |                 |  |         +---Apophysomyces_elegans__G6of10
+|  |                 |  |      +--| (76)
+|  |                 |  |      |  |     +--Absidia_cylindrospora__G6of10
+|  |                 |  |      |  |  +--| (94)
+|  |                 |  |      |  |  |  +--Cunninghamella_bertholletiae__G6of10
+|  |                 |  |      |  +--| (67)
+|  |                 |  |      |     +----Lichtheimia_corymbifera__G6of10
+|  |                 |  |  +---| (93)
+|  |                 |  |  |   |   +--Cokeromyces_recurvatus__G6of10
+|  |                 |  |  |   +---| (100)
+|  |                 |  |  |       +--Mucor_lusitanicus_010098__G6of10
+|  |                 |  +--| (59)
+|  |                 |     |            +--Apophysomyces_elegans__G10of10
+|  |                 |     |         +--| (83)
+|  |                 |     |         |  +---------Lichtheimia_corymbifera__G10of10
+|  |                 |     |      +--| (57)
+|  |                 |     |      |  |      +--Absidia_cylindrospora__G10of10
+|  |                 |     |      |  +------| (100)
+|  |                 |     |      |         +----Cunninghamella_bertholletiae__G10of10
+|  |                 |     +------| (100)
+|  |                 |            |  +--Mucor_lusitanicus_010098__G10of10
+|  |                 |            +--| (97)
+|  |                 |               +-----Cokeromyces_recurvatus__G10of10
+|  |              +--| (63)
+|  |              |  |               +--Actinomortierella_ambigua__G4of8
+|  |              |  |        +------| (100)
+|  |              |  |        |      +--Linnemannia_hyalina__G4of6
+|  |              |  |     +--| (53)
+|  |              |  |     |  |      +--Actinomortierella_ambigua__G3of8
+|  |              |  |     |  |  +---| (99)
+|  |              |  |     |  |  |   +--Linnemannia_hyalina__G3of6
+|  |              |  |     |  +--| (59)
+|  |              |  |     |     +------Actinomortierella_ambigua__G1of8
+|  |              |  +-----| (74)
+|  |              |        |           +--Actinomortierella_ambigua__G2of8
+|  |              |        |        +--| (100)
+|  |              |        |        |  +--Linnemannia_hyalina__G2of6
+|  |              |        |     +--| (82)
+|  |              |        |     |  |  +--Actinomortierella_ambigua__G5of8
+|  |              |        |     |  +--| (92)
+|  |              |        |     |     +--Linnemannia_hyalina__G5of6
+|  |              |        |  +--| (50)
+|  |              |        |  |  |          +--Linnemannia_hyalina__G6of6
+|  |              |        |  |  |     +----| (97)
+|  |              |        |  |  |     |    +---Actinomortierella_ambigua__G6of8
+|  |              |        |  |  |  +--| (75)
+|  |              |        |  |  |  |  +---------Actinomortierella_ambigua__G8of8
+|  |              |        |  |  +--| (56)
+|  |              |        |  |     +-------Actinomortierella_ambigua__G7of8
+|  |              |        +--| (36)
+|  |              |           +---------Linnemannia_hyalina__G1of6
+|  |           +--| (36)
+|  |           |  |        +---Apophysomyces_elegans__G3of10
+|  |           |  |     +--| (66)
+|  |           |  |     |  |     +--Absidia_cylindrospora__G3of10
+|  |           |  |     |  |  +--| (87)
+|  |           |  |     |  |  |  +--Cunninghamella_bertholletiae__G3of10
+|  |           |  |     |  +--| (69)
+|  |           |  |     |     |  +--Cokeromyces_recurvatus__G3of10
+|  |           |  |     |     +--| (96)
+|  |           |  |     |        +--Mucor_lusitanicus_010098__G3of10
+|  |           |  |  +--| (98)
+|  |           |  |  |  +----Lichtheimia_corymbifera__G3of10
+|  |           |  +--| (41)
+|  |           |     |           +--Absidia_cylindrospora__G8of10
+|  |           |     |        +--| (44)
+|  |           |     |        |  +-----Cunninghamella_bertholletiae__G8of10
+|  |           |     +--------| (71)
+|  |           |              |        +--Apophysomyces_elegans__G8of10
+|  |           |              |     +--| (51)
+|  |           |              |     |  |                                            +--OUT_EparNG__r7
+|  |           |              |     |  |                                         +--| (73)
+|  |           |              |     |  |                                         |  +--OUT_EparNG__r8
+|  |           |              |     |  |                                      +--| (60)
+|  |           |              |     |  |                                      |  +--OUT_EparNG__r1
+|  |           |              |     |  |                                   +--| (32)
+|  |           |              |     |  |                                   |  +--OUT_EparNG__r6
+|  |           |              |     |  |                                +--| (48)
+|  |           |              |     |  |                                |  |     +--OUT_EparNG__r2
+|  |           |              |     |  |                                |  |  +--| (71)
+|  |           |              |     |  |                                |  |  |  |  +--OUT_EparNG__r3
+|  |           |              |     |  |                                |  |  |  +--| (91)
+|  |           |              |     |  |                                |  |  |     +--OUT_EparNG__r4
+|  |           |              |     |  |                                |  +--| (33)
+|  |           |              |     |  |                                |     +--OUT_EparNG__r5
+|  |           |              |     |  +--------------------------------| (100)
+|  |           |              |     |                                   +--OUT_EparNG__r9
+|  |           |              |  +--| (31)
+|  |           |              |  |  |  +-----Cokeromyces_recurvatus__G8of10
+|  |           |              |  |  +--| (75)
+|  |           |              |  |     +--Mucor_lusitanicus_010098__G8of10
+|  |           |              +--| (58)
+|  |           |                 +--Lichtheimia_corymbifera__G8of10
+|  |        +--| (51)
+|  |        |  |              +--Absidia_cylindrospora__G2of10
+|  |        |  |           +--| (97)
+|  |        |  |           |  +----Cunninghamella_bertholletiae__G2of10
+|  |        |  |        +--| (91)
+|  |        |  |        |  +----Apophysomyces_elegans__G2of10
+|  |        |  |     +--| (91)
+|  |        |  |     |  +---Lichtheimia_corymbifera__G2of10
+|  |        |  |  +--| (99)
+|  |        |  |  |  |  +--Cokeromyces_recurvatus__G2of10
+|  |        |  |  |  +--| (85)
+|  |        |  |  |     +--Mucor_lusitanicus_010098__G2of10
+|  |        |  +--| (96)
+|  |        |     +--------------Nowakowskiella_JEL0078_006403__d2of6
+|  |     +--| (80)
+|  |     |  |       +----Nowakowskiella_JEL0078_006403__d1of6
+|  |     |  |    +--| (87)
+|  |     |  |    |  +----Nowakowskiella_JEL0407_008053__d1of5
+|  |     |  +----| (98)
+|  |     |       |  +--Cladochytrium_replicatum_002675__d1of5
+|  |     |       +--| (100)
+|  |     |          +--Cladochytrium_replicatum__d1
+|  |  +--| (92)
+|  |  |  +---Lichtheimia_corymbifera__G1of10
+|  +--| (62)
+|     +---Apophysomyces_elegans__G1of10
+|
++---Cunninghamella_bertholletiae__G1of10
+
+
+Consensus tree in newick format: 
+
+(Absidia_cylindrospora__G1of10:0.0602202522,((Cokeromyces_recurvatus__G1of10:0.1389500407,(Mucor_lusitanicus_010098__G1of10:0.0000027698,OUT_6LCI_A__1:0.0000027698)100:0.1060722489)99:0.1868016323,(((((((((((((((Cladochytrium_replicatum_002675__d3of5:0.0690198581,Cladochytrium_replicatum__d3:0.0899964732)100:0.4393331227,Cladochytrium_replicatum_011026__d2of3:0.2810784197)100:1.0316315187,Nowakowskiella_JEL0078_006403__d4of6:0.0824487865)78:0.1538937332,Nowakowskiella_JEL0407_008053__d3of5:0.1899483986)96:0.5746919353,((Nowakowskiella_JEL0078_006403__d6of6:0.1925775740,Nowakowskiella_JEL0407_008053__d5of5:0.3180041833)100:0.5788215558,((Cladochytrium_replicatum_002675__d5of5:0.6291390565,Cladochytrium_replicatum__d7:0.2114114798)100:0.7537467207,Cladochytrium_replicatum__d6:1.4712395137)47:0.1130972353)87:0.6396449490)50:0.1608479374,(((Cladochytrium_replicatum_011026__d3of3:0.9323365347,(Cladochytrium_replicatum_002675__d4of5:0.2529686244,Cladochytrium_replicatum__d4:0.2768548781)93:0.2631670118)83:0.2277027077,(Nowakowskiella_JEL0078_006403__d5of6:0.2382473176,Nowakowskiella_JEL0407_008053__d4of5:0.2178376919)100:0.4138863480)97:0.4356945949,(Nowakowskiella_JEL0078_006403__d3of6:0.1820818069,Nowakowskiella_JEL0407_008053__d2of5:0.1152005724)100:0.9694974744)65:0.1753942942)55:0.1890943121,((((((Lichtheimia_corymbifera__G5of10:0.6444263033,Apophysomyces_elegans__G5of10:0.4193663039)64:0.1686485077,(Absidia_cylindrospora__G5of10:0.2127975232,Cunninghamella_bertholletiae__G5of10:0.3118399673)100:0.3851920968)79:0.4208620611,Mucor_lusitanicus_010098__G5of10:0.2016293181)56:0.1430859082,Cokeromyces_recurvatus__G5of10:0.3122937659)100:1.0763553363,(((Apophysomyces_elegans__G9of10:0.8245353285,(Mucor_lusitanicus_010098__G9of10:0.1418458600,Cokeromyces_recurvatus__G9of10:0.4189668544)90:0.2925756103)52:0.1333869526,(Absidia_cylindrospora__G9of10:0.2227560151,Cunninghamella_bertholletiae__G9of10:0.1888397240)99:0.3327067946)57:0.1369361436,Lichtheimia_corymbifera__G9of10:0.6162303386)100:1.3051775931)79:0.2269147923,(((Apophysomyces_elegans__G4of10:0.5505334061,(Lichtheimia_corymbifera__G4of10:0.5368719496,(Absidia_cylindrospora__G4of10:0.0479211139,Cunninghamella_bertholletiae__G4of10:0.5299599358)100:0.5493185389)51:0.1252434536)55:0.1503909016,(Cokeromyces_recurvatus__G4of10:0.3581581910,Mucor_lusitanicus_010098__G4of10:0.2023154542)99:0.3032312676)100:0.8917019999,((Cladochytrium_replicatum_002675__d2of5:0.3211843582,Cladochytrium_replicatum__d2:0.1927128881)99:0.4080203148,Cladochytrium_replicatum_011026__d1of3:0.2520230294)100:0.8757389150)43:0.0922462689)58:0.2301875573)52:0.2011622691,((Cladochytrium_replicatum__d5:1.2862998869,((Apophysomyces_elegans__G7of10:0.4730438515,(Lichtheimia_corymbifera__G7of10:0.2976689150,(Absidia_cylindrospora__G7of10:0.2456465779,Cunninghamella_bertholletiae__G7of10:0.2284149005)100:0.3026746590)73:0.1129231713)79:0.1579393980,(Cokeromyces_recurvatus__G7of10:0.2421779556,Mucor_lusitanicus_010098__G7of10:0.1082633587)88:0.1812848859)98:0.7453636004)53:0.1391524867,Cladochytrium_replicatum__dX_227-355:2.1084920876)39:0.0779411438)27:0.0696452214,(((Apophysomyces_elegans__G6of10:0.3941651753,((Absidia_cylindrospora__G6of10:0.2588522983,Cunninghamella_bertholletiae__G6of10:0.1169942424)94:0.1503300574,Lichtheimia_corymbifera__G6of10:0.4957276660)67:0.1086282284)76:0.1702531762,(Cokeromyces_recurvatus__G6of10:0.2149711590,Mucor_lusitanicus_010098__G6of10:0.0838300832)100:0.4419258094)93:0.3950369849,(((Apophysomyces_elegans__G10of10:0.2030295060,Lichtheimia_corymbifera__G10of10:1.0008386425)83:0.2405975049,(Absidia_cylindrospora__G10of10:0.2710348396,Cunninghamella_bertholletiae__G10of10:0.5225274323)100:0.7401931399)57:0.0894984428,(Mucor_lusitanicus_010098__G10of10:0.1043973460,Cokeromyces_recurvatus__G10of10:0.6431188044)97:0.3215986143)100:0.6959865520)59:0.1900253448)78:0.1935905228,(((Actinomortierella_ambigua__G4of8:0.0854682775,Linnemannia_hyalina__G4of6:0.2056204105)100:0.7319072575,((Actinomortierella_ambigua__G3of8:0.3781706328,Linnemannia_hyalina__G3of6:0.1393763764)99:0.4437083438,Actinomortierella_ambigua__G1of8:0.7162839029)59:0.0657224429)53:0.1033877388,((((Actinomortierella_ambigua__G2of8:0.1069416556,Linnemannia_hyalina__G2of6:0.0687879811)100:0.3244582167,(Actinomortierella_ambigua__G5of8:0.1897303597,Linnemannia_hyalina__G5of6:0.2213733352)92:0.1354332969)82:0.1026063332,(((Linnemannia_hyalina__G6of6:0.2351752665,Actinomortierella_ambigua__G6of8:0.3942852653)97:0.5012321502,Actinomortierella_ambigua__G8of8:0.9811085889)75:0.2013272964,Actinomortierella_ambigua__G7of8:0.8218248809)56:0.1604668776)50:0.0925190015,Linnemannia_hyalina__G1of6:0.9775528601)36:0.0554420357)74:0.6472558741)63:0.2160158166,(((Apophysomyces_elegans__G3of10:0.3995152986,((Absidia_cylindrospora__G3of10:0.1231973523,Cunninghamella_bertholletiae__G3of10:0.3307769191)87:0.1220925818,(Cokeromyces_recurvatus__G3of10:0.2408065248,Mucor_lusitanicus_010098__G3of10:0.1496315934)96:0.1545969017)69:0.0702278770)66:0.0699441907,Lichtheimia_corymbifera__G3of10:0.5077388499)98:0.2456613659,((Absidia_cylindrospora__G8of10:0.1971636736,Cunninghamella_bertholletiae__G8of10:0.5983079502)44:0.0209360732,(((Apophysomyces_elegans__G8of10:0.2490652079,(((((OUT_EparNG__r7:0.0206286037,OUT_EparNG__r8:0.0000027698)73:0.0507599491,OUT_EparNG__r1:0.0000027698)60:0.0882215814,OUT_EparNG__r6:0.0101936883)32:0.0000028714,((OUT_EparNG__r2:0.0000027698,(OUT_EparNG__r3:0.0000027698,OUT_EparNG__r4:0.0000027698)91:0.0000027698)71:0.0000027837,OUT_EparNG__r5:0.0000027698)33:0.0000027837)48:0.0396403750,OUT_EparNG__r9:0.0246976184)100:3.2111577383)51:0.2506959227,(Cokeromyces_recurvatus__G8of10:0.6304941671,Mucor_lusitanicus_010098__G8of10:0.1168322665)75:0.0644366387)31:0.0655149767,Lichtheimia_corymbifera__G8of10:0.2553787841)58:0.1135719034)71:0.9019026569)41:0.1696868855)36:0.0713140335,(((((Absidia_cylindrospora__G2of10:0.1775537861,Cunninghamella_bertholletiae__G2of10:0.4889311674)97:0.1969161220,Apophysomyces_elegans__G2of10:0.4899615378)91:0.1528707781,Lichtheimia_corymbifera__G2of10:0.4274533087)91:0.2291582404,(Cokeromyces_recurvatus__G2of10:0.2403307200,Mucor_lusitanicus_010098__G2of10:0.2008340358)85:0.1633218568)99:0.2886774786,Nowakowskiella_JEL0078_006403__d2of6:1.4330277528)96:0.3331603946)51:0.0963332254,((Nowakowskiella_JEL0078_006403__d1of6:0.5021533743,Nowakowskiella_JEL0407_008053__d1of5:0.5272457334)87:0.2029953520,(Cladochytrium_replicatum_002675__d1of5:0.2992991135,Cladochytrium_replicatum__d1:0.1872332441)100:0.3181661985)98:0.5465219382)80:0.1125557286,Lichtheimia_corymbifera__G1of10:0.4239995077)92:0.1342055927,Apophysomyces_elegans__G1of10:0.4297304324)62:0.1011421608)98:0.2787333016,Cunninghamella_bertholletiae__G1of10:0.3934171447);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t fm.treefile -m "Q.yeast+R7{0.0359041,0.0992946,0.0690797,0.286374,0.0191027,0.457735,0.0676859,0.522226,0.18936,0.658076,0.331735,1.07531,0.287133,1.5715}" --length 139
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s fm_trim.aln --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s fm_trim.aln --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 23:45:56 2026
+Total CPU time used: 8605.643097 seconds (2h:23m:25s)
+Total wall-clock time used: 591.353538 seconds (0h:9m:51s)
+
