@@ -1,0 +1,46 @@
+gellin proteins 86 domains 678 subphyla {'Mucoromycotina': 531, 'Chytridiomycotina': 24, 'Mortierellomycotina': 123}
+Dikarya ricin-B proteins 42226 | with a Gll-like domain at i-E<=1 (Z=1e9): 2404 genera 251
+Pfam trefoil-clan families used as decoys: 41 AbfB Agglutinin Agglutinin_C Beta-tre_PLH30 Beta_trefoil_fun Beta_trefoil_Wo Botulinum_HA-17 BTD CARDS-D2_trefoil CARDS_D3 CCL2-like CDtoxinA CFAP161 CysR_MRC2_N DUF569 DUF5888 DUF7907 DUF7908 DUF7909 DUF7910 ECU07_1090_N Fascin FGF FRG1 IL1 IL33_bt Inhibitor_I48 Inhibitor_I66 Ins145_P3_rec Kunitz_legume Lectin_C_term Lipoprotein_11 MIR MytiLec NTNH_C PGA60_trefoil PIR1-like_C RicinB_lectin_2 Ricin_B_lectin RNaseT2L_C Toxin_R_bind_C
+decoy clusters per run: {'fold0': 16, 'fold1': 18, 'fold2': 18, 'fold3': 16, 'fold4': 18, 'noChytri': 20, 'noMortie': 20}
+test	length_aa	min_margin_bits	gellin_found	gellin_found_and_kept	decoy_found	decoy_found_and_kept	domain1_called_d1	other_gellin_called_d1	decoy_called_d1
+genus folds	full	0	678/678	678/678	1282/2404	8/2404	84/86	17/592	2/2404
+genus folds	full	5	678/678	678/678	1282/2404	8/2404	84/86	17/592	2/2404
+genus folds	full	10	678/678	678/678	1282/2404	7/2404	84/86	17/592	2/2404
+genus folds	100	0	669/669	669/669	730/2081	7/2081	80/83	19/586	2/2081
+genus folds	100	5	669/669	668/669	730/2081	6/2081	79/83	19/586	2/2081
+genus folds	100	10	669/669	666/669	730/2081	6/2081	79/83	19/586	2/2081
+genus folds	75	0	639/673	638/673	440/2396	9/2396	79/83	23/590	0/2396
+genus folds	75	5	639/673	636/673	440/2396	7/2396	78/83	23/590	0/2396
+genus folds	75	10	639/673	610/673	440/2396	5/2396	75/83	18/590	0/2396
+genus folds	50	0	380/678	377/678	39/2404	2/2404	57/86	9/592	1/2404
+genus folds	50	5	380/678	370/678	39/2404	2/2404	56/86	9/592	1/2404
+genus folds	50	10	380/678	341/678	39/2404	0/2404	53/86	9/592	0/2404
+no Chytridiomycotina in training	full	0	24/24	24/24	0/0	0/0	4/5	0/19	0/0
+no Chytridiomycotina in training	full	5	24/24	24/24	0/0	0/0	4/5	0/19	0/0
+no Chytridiomycotina in training	full	10	24/24	23/24	0/0	0/0	4/5	0/19	0/0
+no Chytridiomycotina in training	100	0	21/22	21/22	0/0	0/0	2/5	2/17	0/0
+no Chytridiomycotina in training	100	5	21/22	19/22	0/0	0/0	2/5	2/17	0/0
+no Chytridiomycotina in training	100	10	21/22	18/22	0/0	0/0	2/5	2/17	0/0
+no Chytridiomycotina in training	75	0	15/24	15/24	0/0	0/0	0/5	0/19	0/0
+no Chytridiomycotina in training	75	5	15/24	14/24	0/0	0/0	0/5	0/19	0/0
+no Chytridiomycotina in training	75	10	15/24	13/24	0/0	0/0	0/5	0/19	0/0
+no Chytridiomycotina in training	50	0	4/24	4/24	0/0	0/0	0/5	0/19	0/0
+no Chytridiomycotina in training	50	5	4/24	4/24	0/0	0/0	0/5	0/19	0/0
+no Chytridiomycotina in training	50	10	4/24	4/24	0/0	0/0	0/5	0/19	0/0
+no Mortierellomycotina in training	full	0	123/123	123/123	0/0	0/0	2/20	0/103	0/0
+no Mortierellomycotina in training	full	5	123/123	114/123	0/0	0/0	2/20	0/103	0/0
+no Mortierellomycotina in training	full	10	123/123	102/123	0/0	0/0	2/20	0/103	0/0
+no Mortierellomycotina in training	100	0	119/119	103/119	0/0	0/0	0/18	0/101	0/0
+no Mortierellomycotina in training	100	5	119/119	96/119	0/0	0/0	0/18	0/101	0/0
+no Mortierellomycotina in training	100	10	119/119	79/119	0/0	0/0	0/18	0/101	0/0
+no Mortierellomycotina in training	75	0	92/119	82/119	0/0	0/0	0/18	2/101	0/0
+no Mortierellomycotina in training	75	5	92/119	67/119	0/0	0/0	0/18	2/101	0/0
+no Mortierellomycotina in training	75	10	92/119	36/119	0/0	0/0	0/18	0/101	0/0
+no Mortierellomycotina in training	50	0	33/123	30/123	0/0	0/0	0/20	1/103	0/0
+no Mortierellomycotina in training	50	5	33/123	18/123	0/0	0/0	0/20	1/103	0/0
+no Mortierellomycotina in training	50	10	33/123	7/123	0/0	0/0	0/20	0/103	0/0
+final decoy profiles: fungal 20 + Pfam 41
+Swiss-Prot proteins 569213 GllAll i-E<=1e-3 (Z=1e9): 8
+ kept with margin >= 0 : 5
+ kept with margin >= 5 : 5
+ kept with margin >= 10 : 5
