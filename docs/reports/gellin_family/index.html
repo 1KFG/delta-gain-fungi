@@ -248,7 +248,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 19, 2026</p>
+      <p class="date-modified">December 21, 2026</p>
     </div>
   </div>
     
@@ -524,6 +524,7 @@ What this page is, and where it stops being reliable
 <ul>
 <li>The agreement is high for d1–d5 (72–84 of 84–86 domains) and lower for d6–d9 (25–61 of 39–79). For d10 it is 0 of 10.</li>
 <li><strong>The numbers are a useful label across genera for d1–d5. They do not show one-to-one orthology of every position.</strong></li>
+<li><strong>A tree built on a structure alignment gives no clearer chytrid placement.</strong> I folded all 401 domains (ESMFold), aligned the models with FoldMason (303 columns, gap fraction 0.51; 154 columns and 0.13 after removing columns with more than 50 % gaps) and built an IQ-TREE tree with the same model (Figure 9; REPORT.md §Alignment improvement). Mucor positions G1–G9 are clades (UFBoot 86–100); G10 is 47. Chytrid domains mostly pair with each other (d4 with d6, d1 with d5, d7 with dX). None joins a Mucor position above UFBoot 53. The tree differs from the hmmalign tree B by a normalised Robinson–Foulds distance of 0.38 (n = 398 splits); trees A and B differ by 0.34. I did not run an AU test on it. I did not test whether the chytrid–chytrid pairing is real or comes from similar-looking ESMFold models.</li>
 <li>Within Mucorales, per-position profiles (G1–G10) placed 10 of 10 <em>Mucor</em> domains correctly. The same test fails for Mortierellomycota domains, so it cannot assign positions beyond Mucorales (chytrid report §Position assignment).</li>
 </ul>
 <section id="chytrid-domains-do-not-follow-the-rule" class="level3">
@@ -632,6 +633,13 @@ What this page is, and where it stops being reliable
 <p><em>Source: chytrid report, Figure 5b. Same tree and rooting as Figure 5. <strong>Use it to look up one tip, not to read placements.</strong> Chytrid tips are labelled d1–d7 and dX. <a href="figures/out/fig5b_gll_ggtree_rect.pdf">PDF</a></em></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
+<p><img src="figures/out/fig9_fm401_ggtree_circular.png" class="img-fluid figure-img"></p>
+<figcaption>Figure 9. The 401-domain Gll tree built on a FoldMason structure alignment.</figcaption>
+</figure>
+</div>
+<p><em>Source: gellin structure report (REPORT.md), tree on a FoldMason alignment; script <code>bin/fm401_ggtree.R</code>. Same domains, rings and rooting as Figure 5; chytrid tips on neighbouring branches share one label. Black dots: UFBoot ≥ 95. <strong>Evidence that a structure-based alignment does not give the chytrid domains a better-supported position: no chytrid domain joins a Mucor position above UFBoot 53, and chytrid domains tend to pair with each other.</strong> It is not evidence that the chytrid domains are related to each other more closely than to Mucor domains, because I did not test whether the models cause the pairing. <a href="figures/out/fig9_fm401_ggtree_circular.pdf">PDF</a></em></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
 <p><img src="figures/out/fig6_architecture_motifs.png" class="img-fluid figure-img"></p>
 <figcaption>Figure 6. Motif positions on the two proteins.</figcaption>
 </figure>
@@ -702,50 +710,54 @@ What this page is, and where it stops being reliable
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree8/gll8.treefile"><code>tree8/gll8.treefile</code></a></td>
 </tr>
 <tr class="even">
+<td>401-domain tree on a FoldMason structure alignment (154 columns)</td>
+<td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/fm401/fm401.treefile"><code>fm401/fm401.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/fm401/fm401.contree"><code>fm401/fm401.contree</code></a> (tip ids: <code>fm401/id_map.tsv</code>)</td>
+</tr>
+<tr class="odd">
 <td>tree9 (rebuild with the corrected d6; two alignments, A and B)</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.treefile"><code>gll9A.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.contree"><code>gll9A.contree</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.treefile"><code>gll9B.treefile</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.contree"><code>gll9B.contree</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>tree9 AU tests of chytrid placements</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/auB_placement_au.tsv"><code>auB_placement_au.tsv</code></a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Gll profile HMM (frozen copy used for the BFD-wide search)</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll.hmm"><code>all_ZZF/gll_bfd_wide/gll.hmm</code></a>; original <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bfd/gll.hmm"><code>bfd/gll.hmm</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Gll hits over all of BFD</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_proteins_annot.tsv"><code>gll_proteins_annot.tsv</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_domains_all.tsv"><code>gll_domains_all.tsv</code></a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>The 87 selected proteins</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/selected.tsv"><code>alignment/selected.tsv</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>678-domain alignment (profile alignment; 149 match columns)</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.hmmalign.sto"><code>gll_domains_87.hmmalign.sto</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.match.afa"><code>gll_domains_87.match.afa</code></a>; folder <a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure/all_ZZF/domain_alignment"><code>domain_alignment/</code></a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Full-length alignment trim used for the 87-protein tree</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/clipkit/gappy02.faa"><code>clipkit/gappy02.faa</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>Di-phenylalanine calls</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/diphe_scores.tsv"><code>diphe_scores.tsv</code></a> (per domain), <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/diphe_by_protein.tsv"><code>diphe_by_protein.tsv</code></a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>HAD-like calls by structure</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/had_structure/had_window_scores.tsv"><code>had_window_scores.tsv</code></a>, <a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/had_structure/had_summary.txt"><code>had_summary.txt</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>HAD profile search</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure/all_ZZF/had_check"><code>had_check/</code></a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>Divergent-gellin scan candidates (threshold 0.985)</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/divergent_scan/candidates_ge_0.985.tsv"><code>candidates_ge_0.985.tsv</code></a></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>phmmer family hits (6,839 rows)</td>
 <td><a href="https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/phmmer_hits_annot.tsv"><code>phmmer_hits_annot.tsv</code></a></td>
 </tr>
@@ -802,6 +814,7 @@ What this page is, and where it stops being reliable
 <li>No full-length or inter-domain structure model.</li>
 <li>No RNA-seq check of any gene model except <code>F3B19FD7_013580</code>. The other four chytrid proteins are unchecked.</li>
 <li>No rebuild of the 678-domain tree with the corrected <code>F3B19FD7_013580</code> protein.</li>
+<li>No AU placement test on the FoldMason tree, and no test of whether the chytrid–chytrid pairing in it comes from the structure models.</li>
 <li>No test of horizontal transfer, contamination or rate differences for the chytrid proteins or the <em>Penicillium</em> proteins.</li>
 <li>No search of the <em>C. tenue</em> genome sequence.</li>
 <li>No scan of Dikarya, Microsporidia or proteins &lt; 2,000 aa for divergent gellins.</li>
