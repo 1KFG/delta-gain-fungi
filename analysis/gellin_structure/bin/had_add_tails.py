@@ -6,7 +6,7 @@ six structure-mapped Mucor sites (window positions of F750FE6D_010098; had_propa
 had_motifs/tail_motifs.tsv with the extra rows appended. Checks that the 43 old rows are reproduced exactly."""
 import subprocess,sys,csv
 from Bio import SeqIO,AlignIO
-EXTRA={'F8CE6C00_006403-T1':'Nowakowskiella sp. JEL0078','F58B3FB2_008053-T1':'Nowakowskiella sp. JEL0407'}
+EXTRA={'F3B19FD7_002675-T1':'Cladochytrium replicatum','F3B19FD7_011026-T1':'Cladochytrium replicatum','F8CE6C00_006403-T1':'Nowakowskiella sp. JEL0078','F58B3FB2_008053-T1':'Nowakowskiella sp. JEL0407'}
 SRC='all_ZZF/had_check/full.faa'
 MUCSITES=[69,73,149,186,216,248]   # windows positions of sites 8,12,124,154,183,223 in the Mucor tail
 aln={r.id:str(r.seq) for r in AlignIO.read('had_motifs/tails.aln','fasta')}
