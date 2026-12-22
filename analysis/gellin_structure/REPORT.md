@@ -301,6 +301,14 @@ To test the chytrid placements with more chytrid sequences and fewer Mucorales, 
 - **No chytrid group joins a Mucor position with support.** The smallest clade that holds a Mucor domain together with most chytrid domains has 38 leaves (UFBoot 52; G4, G5, G9 and 20 chytrid domains) in the FoldMason tree and 47 leaves (UFBoot 25; the same positions plus the outgroup) in the hmmalign tree. Two exceptions: JEL0078 d2 pairs with G2 (UFBoot 96 in the FoldMason tree, 65 in the hmmalign tree), and `013580` d5 and dX sit next to G7 (UFBoot 53 and 39 in the FoldMason tree, 29 and 28 in the hmmalign tree).
 - **Reading.** Chytrid domains of the same number in different proteins and in two genera form pairs at UFBoot 84–100 in both trees. This is consistent with these chytrid domains arising by duplication in the chytrid lineage before the *Cladochytrium*–*Nowakowskiella* split, or by gene conversion; I did not test which. It does not show that the chytrid domains are closer to each other than to Mucor domains, because the clade with 20 chytrid domains also holds G4, G5 and G9 at UFBoot 25–52. The one supported link to a Mucor position, JEL0078 d2 with G2, appears in one of two alignments.
 
+![Figure 12. The 111-domain trimmed tree on a FoldMason structure alignment.](figures/out/fig12_fm_small_foldmason.png)
+
+*Script `bin/fm_small_ggtree.R`; tree `fm_small/fm.contree`. Midpoint root, for display only (the 9 outgroup repeats are not a clade). Black dots: UFBoot ≥ 95. Chytrid labels are bold and coloured by protein; tip fill is the Mucor position. **Evidence that same-number chytrid domains from different proteins and genera group together (for example the `013580` and `002675` d3 domains, and both *Nowakowskiella* d1 domains with the *Cladochytrium* d1 domains).** It is not evidence for where the chytrid groups belong relative to the Mucor positions: the clade holding most of them also holds G4, G5 and G9 at UFBoot 52, and *Nowakowskiella* JEL0078 d2 beside G2 (UFBoot 96) is the one supported link. [PNG](figures/out/fig12_fm_small_foldmason.png), [PDF](figures/out/fig12_fm_small_foldmason.pdf)*
+
+![Figure 13. The same 111 domains on an hmmalign alignment.](figures/out/fig13_fm_small_hmmalign.png)
+
+*Script `bin/fm_small_ggtree.R`; tree `fm_small/hm.contree`. Same domains, rooting and colours as Figure 12. **Evidence that the chytrid pairing in Figure 12 does not depend on the structure models.** Here the group containing most chytrid domains has UFBoot 25 and JEL0078 d2 sits beside G2 at UFBoot 65, so this tree supports the Mucor placement less than Figure 12 does. [PNG](figures/out/fig13_fm_small_hmmalign.png), [PDF](figures/out/fig13_fm_small_hmmalign.pdf)*
+
 **Limits.** 6 Mucorales species is a small sample; the rarefaction below shows that it does not lower support for most positions. Domain boundaries come from HMM hits. I ran no AU placement test on these trees. FoldMason gives G8 less support than `hmmalign` (71 against 98), so the structure alignment is not better here.
 
 ### Mucorales sampling and position support {#rarefaction}
@@ -445,7 +453,7 @@ More views of the same tree, linked and not embedded: the rectangular trees per 
 | 6.5-kb exon | `bin/exon65.py` |
 | Tree rebuild (corrected d6) | `tree9/run_tree.sh`, `tree9/hmm_to_fasta.py`; alignments `tree9/A.aln`, `B.aln`; trees `tree9/gll9A.treefile`, `gll9B.treefile` (jobs 33266839, 33266840) |
 | AU placement tests | `bin/placement_au.py`, `bin/placement_au_A.sbatch`, `bin/placement_au_B.sbatch`; `tree9/auA_placement_au.tsv`, `auB_placement_au.tsv` |
-| Trimmed tree, four chytrid proteins (111 domains) | `bin/fm_small_prep.py`, `fm_small/fold_cpu.sh`, `fm_small/msa_tree.sh` (jobs 33442891, 33442892), `bin/fm_small_summary.py`; `fm_small/fm_trim.aln`, `fm.treefile`, `fm.contree`, `hm_trim.aln`, `hm.treefile`, `hm.contree` |
+| Trimmed tree, four chytrid proteins (111 domains) | `bin/fm_small_prep.py`, `fm_small/fold_cpu.sh`, `fm_small/msa_tree.sh` (jobs 33442891, 33442892), `bin/fm_small_summary.py`, `bin/fm_small_ggtree.R` (Figures 12, 13); `fm_small/fm_trim.aln`, `fm.treefile`, `fm.contree`, `hm_trim.aln`, `hm.treefile`, `hm.contree` |
 | Rarefaction of Mucorales sampling | `bin/rarefy_prep.py`, `rarefy/run.sh` (array 33443029), `bin/rarefy_summary.py`, `bin/rarefy_chytrid.py`; `rarefy/*.tsv` |
 | FoldMason tree, all 401 domains | `fm401/fold.sh`, `fm401/msa_tree.sh` (jobs 33415187, 33415212); `fm401/fm401_aa.fa`, `fm401_trim.aln`, `fm401.treefile`, `fm401.contree`, `fm401/id_map.tsv` |
 | FoldMason | `bin/foldmason_vs_hmmalign.py` (comparison; input `foldmason/fm_hmmalign.sto`), `foldmason/run.sh` (`foldmason easy-msa`, version 4.dd3c235, job 33267354), `foldmason/fm_aa.fa` |

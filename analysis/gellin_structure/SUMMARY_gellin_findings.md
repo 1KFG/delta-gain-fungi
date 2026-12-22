@@ -211,6 +211,14 @@ The profile (`NAME Gll`, 149 match states) was built from 7 *Mucor* domains. The
 
 *Source: domain report §9. Tip colour is domain number, shape is subphylum, red ring is F-F. Chytrid tips are labelled; open black squares mark the 11 *Nowakowskiella* domains. **Evidence that the 24 chytrid domains are scattered over the tree and sit on long branches.** It is not evidence for where each one belongs: 17 of 24 join other domains at UFBoot 44–72. [PDF](all_ZZF/figures/gll_domain_tree/B_unrooted_678_domains.pdf)*
 
+![Figure 12. The 111-domain trimmed tree on a FoldMason structure alignment.](figures/out/fig12_fm_small_foldmason.png)
+
+*Script `bin/fm_small_ggtree.R`; tree `fm_small/fm.contree`. Midpoint root, for display only (the 9 outgroup repeats are not a clade). Black dots: UFBoot ≥ 95. Chytrid labels are bold and coloured by protein; tip fill is the Mucor position. **Evidence that same-number chytrid domains from different proteins and genera group together (for example the `013580` and `002675` d3 domains, and both *Nowakowskiella* d1 domains with the *Cladochytrium* d1 domains).** It is not evidence for where the chytrid groups belong relative to the Mucor positions: the clade holding most of them also holds G4, G5 and G9 at UFBoot 52, and *Nowakowskiella* JEL0078 d2 beside G2 (UFBoot 96) is the one supported link. [PNG](figures/out/fig12_fm_small_foldmason.png), [PDF](figures/out/fig12_fm_small_foldmason.pdf)*
+
+![Figure 13. The same 111 domains on an hmmalign alignment.](figures/out/fig13_fm_small_hmmalign.png)
+
+*Script `bin/fm_small_ggtree.R`; tree `fm_small/hm.contree`. Same domains, rooting and colours as Figure 12. **Evidence that the chytrid pairing in Figure 12 does not depend on the structure models.** Here the group containing most chytrid domains has UFBoot 25 and JEL0078 d2 sits beside G2 at UFBoot 65, so this tree supports the Mucor placement less than Figure 12 does. [PNG](figures/out/fig13_fm_small_hmmalign.png), [PDF](figures/out/fig13_fm_small_hmmalign.pdf)*
+
 Linked, not embedded:
 
 - [Architecture of all 87 proteins, one panel per genus](all_ZZF/figures/gellin_architecture_by_genus.pdf) (51 genera, 9 pages). The scale is common to a page, not to the file. A hatched box means "no HAD-like hit in the model", not "no domain".
