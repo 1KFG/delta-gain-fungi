@@ -9,6 +9,7 @@ Giant ricin-B-like "gellin" proteins (Mucoromycota): a ten-domain β-trefoil "Gl
 | [`REPORT.md`](REPORT.md) | Does the chytrid *Cladochytrium replicatum* protein share the Mucor gellin architecture, structure and gene model? | Single-protein structures (ESMFold, Foldseek), the 401-domain tree, RNA-seq check of the chytrid gene model, position profiles G1–G10 |
 | [`all_ZZF/REPORT_gellin_family_distribution.md`](all_ZZF/REPORT_gellin_family_distribution.md) | Where does the family occur in BFD, and is Pfam ricin-B a marker for it? | Pfam ricin-B census, phmmer search of 796 genomes, Dikarya control, Gll profile search of all 23,412 proteomes, divergent-gellin embedding scan |
 | [`all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md`](all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md) | How do the Gll domains align and group, is the di-phenylalanine motif conserved, and which proteins have the HAD-like domain? | Full-length and domain alignments, aligner comparison, trees, domain-number test, F-F scoring, HAD by profile and by structure, embedding pilot, per-genus architecture PDF |
+| [`tblastn_fn/REPORT_tblastn_false_negatives.md`](tblastn_fn/REPORT_tblastn_false_negatives.md) | Are gellins missing from chytrid and blastoclad genomes, or only from their gene models? | TBLASTN and six-frame search of 170 raw assemblies, per-genome calls, contigs removed by BFD cleaning |
 | [`GLL_HMM.md`](GLL_HMM.md) | What is the Gll profile and what are its limits? | Provenance, no cutoffs or negative set, known gaps, rerun command |
 
 Figures: [`figures/out/`](figures/out/) (earlier report) and [`all_ZZF/figures/gellin_architecture_by_genus.pdf`](all_ZZF/figures/gellin_architecture_by_genus.pdf) (51 genera, 9 pages).
@@ -27,6 +28,6 @@ Figures: [`figures/out/`](figures/out/) (earlier report) and [`all_ZZF/figures/g
 - Gll-6 β7–β8 hydrophobic motif: not defined in the paper text; needs Figure 3E or the supplement.
 - Gene-model checks (RNA-seq or alternative models) of the 41 proteins with no HAD-like hit; fold their whole C-terminal region.
 - Rebuild the Gll profile with Mucoromycotina, Mortierellomycotina and chytrid domains plus a non-gellin ricin-B negative set.
-- `tblastn` of the *C. replicatum* protein against the *C. tenue* genome (GCA_026954515.1).
+- Read-level search for a gellin in *C. tenue* (GCA_026954515.1). The genome `tblastn` is done: no hit, but the assembly is incomplete (`tblastn_fn/`).
 - Contig-level check of the two *Penicillium* sp. W3 proteins.
 - Structure-based check of the Gll alignment (AlphaFold or ESMFold models superposed on a ricin-B structure).

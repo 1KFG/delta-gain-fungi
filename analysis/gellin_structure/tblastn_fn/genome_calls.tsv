@@ -1,0 +1,171 @@
+LOCUSTAG	ASMID	PHYLUM	ORDER	SPECIES	STRAIN	why	n50	busco_c	busco_cf	has_models	prot_max_gll	arrays_annotated	arrays_not_or_partly_annotated	gll_type_domains	ricin_type_domains	gll_type_domains_at_contig_edge	max_domains_one_locus	best_tblastn_E	evidence	call
+FCDD8027	GCA_059548115.1_ASM5954811v1	Basidiobolomycota	Basidiobolales	Basidiobolus sp. ARSEF 9891	ARSEF 9891	genus_sample	24422	96.4	97.5	1	0	0	0	0	0	0	0		none	absence_supported
+F5BE82F7	GCA_000151295.1_A_macrogynus_V3	Blastocladiomycota	Blastocladiales	Allomyces macrogynus	ATCC 38327	focal	1114524	81.6	84.9	1	0	0	0	0	0	0	0		none	absence_supported
+FAFF0595	GCA_027604645.1_ASM2760464v1	Blastocladiomycota	Blastocladiales	Allomyces javanicus	California 12	focal	105096	76.6	80.3	1	0	0	0	0	0	0	0		none	absence_supported
+FA629528	GCA_027604705.1_ASM2760470v1	Blastocladiomycota	Blastocladiales	Allomyces arbusculus	Burma 1F	focal	317448	81.8	85.1	1	0	0	0	0	0	0	0		none	absence_supported
+F293FA0F	GCA_025349905.2_Blabri1	Blastocladiomycota	Blastocladiales	Blastocladiella britannica	JEL711	focal	24305	67.0	73.1	1	0	0	0	0	0	0	0		none	inconclusive
+FB31CF16	GCA_025594325.1_blem_2022	Blastocladiomycota	Blastocladiales	Blastocladiella emersonii	ATCC 22665	focal	2021495	79.7	83.5	1	0	0	0	0	0	0	0		none	absence_supported
+FA566070	GCA_002102555.1_Catan2	Blastocladiomycota	Blastocladiales	Catenaria anguillulae	PL171	focal	217825	76.0	79.7	1	0	0	0	0	0	0	0		none	inconclusive
+F16BFE7F	GCA_059628475.1_ASM5962847v1	Blastocladiomycota	Blastocladiales	Catenaria anguillulae	Ca-30	focal	11316	51.7	64.3	1	0	0	0	0	0	0	0		none	inconclusive
+FC97BE5F	GCA_026928455.1_CoeloLatAmber_1.0_UCR	Blastocladiomycota	Blastocladiales	Coelomomyces lativittatus	CIRM-AVA-1-Amber	focal	7135	42.7	53.8	1	0	0	0	0	0	0	0		none	inconclusive
+F85E09F7	GCA_026937105.1_CoeloLatOrange_1.0_UCR	Blastocladiomycota	Blastocladiales	Coelomomyces lativittatus	CIRM-AVA-1-Orange	focal	6646	33.1	45.5	1	0	0	0	0	0	0	0		none	inconclusive
+F214AE99	GCA_026937265.1_CoeloLatMeio_1.0_UCR	Blastocladiomycota	Blastocladiales	Coelomomyces lativittatus	CIRM-AVA-1-Meiospore	focal	7495	40.1	52.2	1	0	0	0	0	0	0	0		none	inconclusive
+FD4B4AC6	GCA_025602915.1_Parsed1	Blastocladiomycota	Physodermatales	Paraphysoderma sedebokerense	JEL821	focal	253141	88.9	90.9	1	0	0	0	0	0	0	0		none	absence_supported
+F3182D22	GCA_048544345.1_ASM4854434v1	Blastocladiomycota	Physodermatales	Paraphysoderma sedebokerense	PS1	focal	14136	78.0	86.3	1	0	0	0	0	0	0	0		none	absence_supported
+FEB5CE7F	GCA_051201325.1_ASM5120132v1	Blastocladiomycota	Physodermatales	Paraphysoderma sedebokerense	FD61	focal	5161	57.7	74.6	1	0	0	0	0	0	0	0		none	inconclusive
+F0237152	GCA_060697205.1_ASM6069720v1	Blastocladiomycota	Physodermatales	Paraphysoderma sedebokerense	EPG02	focal	713406	88.3	90.5	0	0	0	0	0	0	0	0		none	absence_supported
+F5C4F326	GCA_051624525.1_ASM5162452v1	Blastocladiomycota	Blastocladiales	Sorochytrium milnesiophthora	CZEUM2018	focal	487982	84.3	88.0	1	0	0	0	0	0	0	0		none	absence_supported
+F61BA062	GCA_002006685.2_Batr_sala_V2	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP13	focal	915035	90.7	93.0	1	0	0	0	0	0	0	0		none	absence_supported
+FB53F6ED	GCA_003595275.1_ASM359527v1	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	RTP6	focal	1511395	89.5	91.0	1	0	0	0	0	0	0	0		none	absence_supported
+F34FC768	GCA_020617195.1_AMFP15.2.pb	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP15-2	focal	80563	90.2	92.6	1	0	0	0	0	0	0	0		none	absence_supported
+FD4D3043	GCA_020617715.1_AMFP15.1.pb	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP15-1	focal	81323	89.7	92.3	1	0	0	0	0	0	0	0		none	absence_supported
+FB87DCA2	GCA_020617725.1_AMFP15.3.pb	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP15-3	focal	75182	89.5	92.2	1	0	0	0	0	0	0	0		none	absence_supported
+F50DC5D1	GCA_020617735.1_ASM2061773v1	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP18-2	focal	203216	90.8	93.0	1	0	0	0	0	0	0	0		none	absence_supported
+F0B48BD3	GCA_021556665.1_ASM2155666v1	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP14-2	focal	122518	68.0	71.7	1	0	0	0	0	0	0	0		none	inconclusive
+F274F54C	GCA_021556675.1_ASM2155667v1	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP13-1	focal	346311	87.8	90.7	1	0	0	0	0	0	0	0		none	absence_supported
+FD3A621F	GCA_029704095.1_UCR_BdCLFT071_1.0	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	CLFT071	focal	953307	89.4	90.7	1	0	0	0	0	0	0	0		none	absence_supported
+F5EFA742	GCA_036289345.1_UCR_BdCLFT067_1.0	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	CLFT067	focal	1138468	89.4	90.7	1	0	0	0	0	0	0	0		none	absence_supported
+F591A93A	GCA_036783925.1_UCR_BdCLFT044_1.0	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	CLFT044	focal	1102615	89.8	91.1	1	0	0	0	0	0	0	0		none	absence_supported
+FA229E3D	GCA_044508915.1_AMFP19_1_pb	Chytridiomycota	Rhizophydiales	Batrachochytrium salamandrivorans	AMFP19-1	focal	222901	90.6	92.8	1	0	0	0	0	0	0	0		none	absence_supported
+FCC698BD	GCA_048537975.1_CMM_BatrDend_JEL423_V3	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	JEL423	focal	1775023	89.1	90.6	1	0	0	0	0	0	0	0		none	absence_supported
+F70639FB	GCA_982397245.1_T46-F	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis		focal				0	0	0	0	0	0	0	0		none	inconclusive
+F2ADAE73	GCF_000203795.2_v1.1	Chytridiomycota	Rhizophydiales	Batrachochytrium dendrobatidis	JAM81	focal	1484462	89.3	90.9	1	0	0	0	0	0	0	0		none	absence_supported
+FFC03817	GCA_003614705.1_Blyhe1	Chytridiomycota	Chytridiomycetes incertae sedis	Blyttiomyces helicus	Perch Fen	focal	6669	40.8	56.0	1	0	0	0	0	5	0	2	1.68e-05	none	inconclusive
+FE719DCE	GCA_027604625.1_ASM2760462v1	Chytridiomycota	Chytridiomycetes incertae sedis	Blyttiomyces sp. JEL0837	JEL0837	focal	13286	83.2	90.1	1	0	0	0	0	0	0	0		none	absence_supported
+F22B2D3A	GCA_027604185.1_ASM2760418v1	Chytridiomycota	Rhizophydiales	Boothiomyces macroporosus	PLAUS21	focal	109397	79.1	81.5	1	0	0	0	0	0	0	0		none	absence_supported
+F18DB08B	GCA_027604245.1_ASM2760424v1	Chytridiomycota	Rhizophydiales	Boothiomyces sp. JEL0838	JEL0838	focal	116125	62.9	64.7	1	0	0	0	0	0	0	0		none	inconclusive
+F2D1A5D6	GCA_027604345.1_ASM2760434v1	Chytridiomycota	Rhizophydiales	Boothiomyces sp. JEL0866	JEL0866	focal	115383	67.2	69.6	1	0	0	0	0	0	0	0		none	inconclusive
+FFFB0CD2	GCA_027604605.1_ASM2760460v1	Chytridiomycota	Rhizophlyctidales	Borealophlyctis nickersoniae	WJD170	focal	16855	93.0	96.1	1	0	0	0	0	0	0	0		none	absence_supported
+F3F252DC	GCA_003615045.1_Caupr1	Chytridiomycota	Caulochytriales	Caulochytrium protostelioides	ATCC 52028	focal	93184	74.1	77.8	1	0	0	0	0	0	0	0		none	inconclusive
+F4D866EA	GCA_025449115.1_Chylag1	Chytridiomycota	Chytridiales	Chytridium lagenaria	Arg66	focal	216171	88.6	91.4	1	0	0	0	0	0	0	0		none	absence_supported
+F88BBF7D	GCA_006535975.1_ASM653597v1	Chytridiomycota	Chytridiales	Chytriomyces confervae	CBS 675.73	focal	44341	81.3	86.5	1	0	0	0	0	0	0	0		none	absence_supported
+F65A18B5	GCA_025201725.1_Chytri1	Chytridiomycota	Chytridiales	Chytriomyces sp. MP71	MP71	focal	46364	83.1	87.5	1	0	0	0	0	5	0	2	0.001	none	absence_supported
+F9BFD60F	GCA_025435555.1_Chyhya1	Chytridiomycota	Chytridiales	Chytriomyces cf. hyalinus JEL632	JEL632	focal	312457	84.9	87.9	1	0	0	0	0	0	0	0		none	absence_supported
+F02BEDAE	GCA_027604085.1_ASM2760408v1	Chytridiomycota	Chytridiales	Chytriomyces hyalinus	JEL0345	focal	42664	75.0	78.9	1	0	0	0	1	1	0	1		isolated_domain	inconclusive
+F891E5C5	GCA_027604105.1_ASM2760410v1	Chytridiomycota	Chytridiales	Chytriomyces hyalinus	ARG121	focal	53550	78.1	82.6	1	0	0	0	0	1	0	1		none	absence_supported
+F20F1B5E	GCA_027604165.1_ASM2760416v1	Chytridiomycota	Chytridiales	Chytriomyces hyalinus	ARG085	focal	51430	77.3	81.9	1	0	0	0	0	0	0	0		none	absence_supported
+F45CC3EA	GCA_027604745.1_ASM2760474v1	Chytridiomycota	Chytridiales	Chytriomyces hyalinus	JEL0176	focal	29162	75.2	81.4	1	0	0	0	0	0	0	0		none	absence_supported
+F3B19FD7	GCA_025526935.1_Clarep1_1	Chytridiomycota	Cladochytriales	Cladochytrium replicatum	JEL 714	focal	394289	90.1	92.5	1	5	3	0	19	0	0	7	3.65e-57	gellin_annotated	gellin_annotated
+F2B5954F	GCA_026954515.1_ASM2695451v1	Chytridiomycota	Cladochytriales	Cladochytrium tenue	CCIBt4013	focal	5929	57.5	69.9	1	0	0	0	0	0	0	0		none	inconclusive
+F9D9D89B	GCA_027604065.1_ASM2760406v1	Chytridiomycota	Lobulomycetales	Clydaea vesicula	JEL0476	focal	26321	77.5	83.6	1	0	0	0	0	0	0	0		none	absence_supported
+F8027CAE	GCA_027604005.1_ASM2760400v1	Chytridiomycota	Chytridiales	Dinochytrium kinnereticum	KLL_TL_06062013	focal	41967	80.7	86.2	1	0	0	0	0	0	0	0		none	absence_supported
+F277D783	GCA_025526915.1_Enthel1	Chytridiomycota	Chytridiales	Entophlyctis helioformis	JEL805	focal	103717	88.2	90.3	1	0	0	0	0	0	0	0		none	absence_supported
+F09F2859	GCA_027603655.1_ASM2760365v1	Chytridiomycota	Chytridiales	Entophlyctis luteolus	JEL0120	focal	17235	76.5	84.0	1	0	0	0	1	1	1	1		isolated_domain	absence_supported
+FED79EE9	GCA_027604545.1_ASM2760454v1	Chytridiomycota	Chytridiales	Entophlyctis sp. JEL0112	JEL0112	focal	49636	83.2	87.7	1	0	0	0	1	1	1	1		isolated_domain	absence_supported
+F8D640A0	GCA_027604725.1_ASM2760472v1	Chytridiomycota	Chytridiales	Entophlyctis luteolus	JEL0129	focal	70060	84.1	88.1	1	0	0	0	1	1	1	1		isolated_domain	absence_supported
+FA52B7CF	GCF_025526975.1_Fimjon1	Chytridiomycota	Spizellomycetales	Fimicolochytrium jonesii	JEL569	focal	799348	96.5	97.2	1	0	0	0	0	0	0	0		none	absence_supported
+F727820F	GCA_025558075.1_Gaesem1	Chytridiomycota	Spizellomycetales	Gaertneriomyces semiglobifer	Barr 43	focal	575746	93.3	94.6	1	0	0	0	0	0	0	0		none	absence_supported
+F70AE161	GCA_027603645.1_ASM2760364v1	Chytridiomycota	Spizellomycetales	Gaertneriomyces sp. JEL0708	JEL0708	focal	558018	95.3	96.2	1	0	0	0	0	0	0	0		none	absence_supported
+FE4F7BF4	GCA_025399175.1_Gervar1	Chytridiomycota	Spizellomycetales	Geranomyces variabilis	JEL 559	focal	231969	97.3	98.0	1	0	0	0	0	0	0	0		none	absence_supported
+F79AC165	GCA_027600685.1_ASM2760068v1	Chytridiomycota	Spizellomycetales	Geranomyces variabilis	JEL0566	focal	397283	97.2	97.9	1	0	0	0	0	0	0	0		none	absence_supported
+FDFEB1F5	GCA_027601485.1_ASM2760148v1	Chytridiomycota	Spizellomycetales	Geranomyces variabilis	JEL0567	focal	473289	97.3	98.0	1	0	0	0	0	0	0	0		none	absence_supported
+F80EF3AC	GCA_027602005.1_ASM2760200v1	Chytridiomycota	Spizellomycetales	Geranomyces michiganensis	JEL0563	focal	269724	97.4	98.1	1	0	0	0	0	0	0	0		none	absence_supported
+F3C69CF2	GCA_027602705.1_ASM2760270v1	Chytridiomycota	Spizellomycetales	Geranomyces variabilis	JEL0379	focal	225234	97.5	98.0	1	0	0	0	0	0	0	0		none	absence_supported
+F9B79CF9	GCA_027603065.1_ASM2760306v1	Chytridiomycota	Spizellomycetales	Geranomyces variabilis	JEL0389	focal	475954	97.1	97.6	1	0	0	0	0	0	0	0		none	absence_supported
+FE908126	GCA_025399215.1_Glopol1	Chytridiomycota	Rhizophydiales	Globomyces pollinis-pini	Arg68	focal	51103	85.3	89.3	0	0	0	0	0	0	0	0		none	absence_supported
+FF51C85C	GCA_027595885.1_ASM2759588v1	Chytridiomycota	Rhizophydiales	Globomyces sp. JEL0801	JEL0801	focal				0	0	0	0	0	0	0	0		none	inconclusive
+FCDBFCBD	GCA_025526955.1_Gorhay1	Chytridiomycota	Rhizophydiales	Gorgonomyces haynaldii	MP57	focal	597596	83.2	86.2	1	0	0	0	0	0	0	0		none	absence_supported
+F37F92FF	GCA_000235945.1_HOMPOL_1.0	Chytridiomycota	Rhizophydiales	Homolaphlyctis polyrhiza	JEL142	focal	60052	82.8	89.2	1	0	0	0	0	0	0	0		none	absence_supported
+F9537470	GCA_027600665.1_ASM2760066v1	Chytridiomycota	Chytridiales	Irineochytrium annulatum	JEL0729	focal	18740	85.2	89.9	1	0	0	0	0	2	0	1		none	absence_supported
+FD82D3E5	GCA_027604405.1_ASM2760440v1	Chytridiomycota	Rhizophydiales	Kappamyces sp. JEL0680	JEL0680	focal	9708	56.3	64.4	1	0	0	0	0	1	0	1		none	inconclusive
+F5417863	GCA_027604465.1_ASM2760446v1	Chytridiomycota	Rhizophydiales	Kappamyces sp. JEL0829	JEL0829	focal	100276	64.4	67.0	1	0	0	0	0	0	0	0		none	inconclusive
+FF74C8A6	GCA_027604685.1_ASM2760468v1	Chytridiomycota	Lobulomycetales	Lobulomyces angularis	JEL0522	focal	47820	82.5	87.3	1	0	0	0	0	0	0	0		none	absence_supported
+F8CE6C00	GCA_026955015.1_ASM2695501v1	Chytridiomycota	Cladochytriales	Nowakowskiella sp. JEL0078	JEL0078	focal	3714	54.2	65.2	1	6	1	0	10	1	10	9	0.0	gellin_annotated	gellin_annotated
+F58B3FB2	GCA_027600645.1_ASM2760064v1	Chytridiomycota	Cladochytriales	Nowakowskiella sp. JEL0407	JEL0407	focal	52666	68.5	72.4	1	5	1	0	12	1	10	9	0.0	gellin_annotated	gellin_annotated
+FC3A2542	GCA_025765595.1_Obemuc1	Chytridiomycota	Chytridiales	Obelidium mucronatum	JEL802	focal	189008	86.4	89.3	1	0	0	0	0	0	0	0		none	absence_supported
+F5A4E39E	GCA_025602905.1_Triarc1	Chytridiomycota	Chytridiales	Phlyctochytrium arcticum	BR59	focal	855893	96.1	97.3	1	0	0	0	0	0	0	0		none	absence_supported
+FF5E1F04	GCA_027597005.1_ASM2759700v1	Chytridiomycota	Chytridiales	Phlyctochytrium bullatum	JEL0754	focal	34591	85.7	90.1	1	0	0	0	0	0	0	0		none	absence_supported
+FBA0BA73	GCA_027600675.1_ASM2760067v1	Chytridiomycota	Chytridiales	Phlyctochytrium planicorne	JEL0388	focal	79920	83.2	86.2	1	0	0	0	0	0	0	0		none	absence_supported
+F3EFA7DF	GCA_027596945.1_ASM2759694v1	Chytridiomycota	Chytridiales	Physocladia obscura	JEL0513	focal	12248	78.1	86.1	1	0	0	0	0	1	0	1		none	absence_supported
+F5C6AA96	GCA_027596195.1_ASM2759619v1	Chytridiomycota	Chytridiales	Podochytrium sp. JEL0797	JEL0797	focal	21008	76.5	81.7	1	0	0	0	0	0	0	0		none	absence_supported
+F7609CBB	GCF_025602895.1_Polagg1_1	Chytridiomycota	Polychytriales	Polychytrium aggregatum	JEL109	focal	389128	98.5	99.2	1	0	0	0	0	0	0	0		none	absence_supported
+FEF8F4D3	GCA_027604665.2_UCR_PsJEL0888_ONT_1.0	Chytridiomycota	Rhizophydiales	Polyrhizophydium stewartii	JEL0888	focal	350379	90.2	91.8	1	0	0	0	0	0	0	0		none	absence_supported
+F4B33F37	GCA_006536005.1_ASM653600v1	Chytridiomycota	Spizellomycetales	Powellomyces hirtus	CBS 809.83	focal	157542	97.7	98.2	1	0	0	0	0	0	0	0		none	absence_supported
+F95A1A44	GCA_025526995.1_Powhir1	Chytridiomycota	Spizellomycetales	Powellomyces hirtus	BR81	focal	1016081	97.9	98.3	1	0	0	0	0	0	0	0		none	absence_supported
+F30D4C03	GCA_027596845.1_ASM2759684v1	Chytridiomycota	Chytridiomycetes incertae sedis	Quaeritorhiza haematococci	JEL0916	focal	13268	78.3	88.0	1	0	0	0	0	0	0	0		none	absence_supported
+F87CC697	GCA_002104985.1_Rhihy1	Chytridiomycota	Chytridiales	Rhizoclosmatium globosum	JEL800	focal	292246	87.3	90.1	1	0	0	0	0	0	0	0		none	absence_supported
+FF0D8030	GCA_027596175.1_ASM2759617v1	Chytridiomycota	Chytridiales	Rhizoclosmatium hyalinum	JEL0917	focal	4327	31.2	42.0	1	0	0	0	1	0	0	1	0.000146	isolated_domain	inconclusive
+F1760C57	GCA_027604365.1_ASM2760436v1	Chytridiomycota	Chytridiales	Rhizoclosmatium sp. JEL0117	JEL0117	focal	41021	80.8	84.0	1	0	0	0	1	0	0	1		isolated_domain	absence_supported
+F7C34BD4	GCA_002214945.1_ASM221494v1	Chytridiomycota	Rhizophlyctidales	Rhizophlyctis rosea	NBRC 105426	focal	48171	92.0	94.5	1	0	0	0	0	0	0	0		none	absence_supported
+FBDB2FE6	GCA_027596075.1_ASM2759607v1	Chytridiomycota	Rhizophlyctidales	Rhizophlyctis rosea	JEL0764	focal	106056	93.9	95.3	1	0	0	0	0	0	0	0		none	absence_supported
+F3DEA9E7	GCA_027596135.1_ASM2759613v1	Chytridiomycota	Rhizophlyctidales	Rhizophlyctis rosea	JEL0318	focal	22106	87.6	93.4	1	0	0	0	0	0	0	0		none	absence_supported
+F91F9F0F	GCA_027596065.1_ASM2759606v1	Chytridiomycota	Chytridiales	Siphonaria sp. JEL0065	JEL0065	focal				0	0	0	0	0	2	0	1		none	inconclusive
+F1D7B4F9	GCA_006535965.1_ASM653596v1	Chytridiomycota	Spizellomycetales	Spizellomyces sp. palustris	CBS 455.65	focal	219277	98.6	99.0	1	1	0	0	1	0	0	1	2.06e-05	isolated_domain	absence_supported
+F931F230	GCF_000182565.1_S_punctatus_V1	Chytridiomycota	Spizellomycetales	Spizellomyces punctatus	DAOM BR117	focal	1465700	97.9	99.1	1	1	0	0	1	0	0	1	0.000103	isolated_domain	absence_supported
+F811B56E	GCA_001399855.1_ASM139985v1	Chytridiomycota	Synchytriales	Synchytrium endobioticum	18 T1	focal	13545	12.6	13.6	0	0	0	0	0	0	0	0		none	inconclusive
+FD6728B3	GCA_006535955.1_ASM653595v1	Chytridiomycota	Synchytriales	Synchytrium endobioticum	MB42	focal	44086	89.4	92.3	1	0	0	0	0	0	0	0		none	absence_supported
+F5A00E72	GCA_006536045.1_ASM653604v1	Chytridiomycota	Synchytriales	Synchytrium endobioticum	LEV6574	focal	41201	88.8	91.4	1	0	0	0	0	0	0	0		none	absence_supported
+F3253B6A	GCF_006535985.1_ASM653598v1	Chytridiomycota	Synchytriales	Synchytrium microbalum	JEL517	focal	518601	95.3	96.2	1	0	0	0	0	0	0	0		none	absence_supported
+FB9DECEF	GCA_027603945.1_ASM2760394v1	Chytridiomycota	Rhizophydiales	Terramyces sp. JEL0728	JEL0728	focal	101760	81.0	83.2	1	0	0	0	0	0	0	0		none	absence_supported
+FB3027F8	GCA_027596035.1_ASM2759603v1	Chytridiomycota	Spizellomycetales	Thoreauomyces humboldtii	JEL0095	focal	24106	94.4	96.2	1	0	0	0	0	0	0	0		none	absence_supported
+F2BF32B8	GCA_025765615.1_Clapol1_1	Chytridiomycota	Chytridiales	Zopfochytrium polystomum	WB228	focal	222082	88.0	90.5	1	0	0	0	0	3	0	1		none	absence_supported
+F797C73E	GCA_054661495.1_Zygophlyctis_sp._KS116_1.0	Chytridiomycota	Zygophlyctidales	Zygophlyctis sp. KS116	KS116	focal	29643	76.4	80.6	1	0	0	0	0	0	0	0		none	absence_supported
+FB649BE5	GCA_023347005.1_ASM2334700v1	Chytridiomycota	Chytridiomycetes incertae sedis	Chytridiomycetes sp.	concoct_11	focal	27168	56.5	60.2	1	0	0	0	0	0	0	0		none	inconclusive
+FCAB5F5E	GCA_023347045.1_ASM2334704v1	Chytridiomycota	Chytridiomycetes incertae sedis	Chytridiomycetes sp.	concoct_116	focal				0	0	0	0	0	0	0	0		none	inconclusive
+FFD05F24	GCA_027604305.1_ASM2760430v1	Chytridiomycota	Chytridiales	Chytridiales sp. JEL 0842	JEL 0842	focal	76893	84.7	88.4	1	0	0	0	0	0	0	0		none	absence_supported
+F57A2A8C	GCA_046254935.1_ASM4625493v1	Chytridiomycota	Lobulomycetales	Lobulomycetales sp.	SGEUK-03	focal	15102	57.0	62.6	1	0	0	0	0	0	0	0		none	inconclusive
+FD25439E	GCA_062043716.1_Rhizophydiales_sp._PSC023chy_1.0	Chytridiomycota	Rhizophydiales	Rhizophydiales sp. PSC023	PSC023	focal	20429	72.1	77.9	0	0	0	0	0	0	0	0		none	inconclusive
+F28648A7	GCA_062043556.1_Ancylistes_closterii_1.0	Entomophthoromycota	Entomophthorales	Ancylistes closterii	KS117	genus_sample	126719	78.1	84.0	0	0	0	0	0	0	0	0		none	absence_supported
+F67353AC	GCA_030770535.1_ASM3077053v1	Entomophthoromycota	Entomophthorales	Batkoa obscura	7217	genus_sample	1064193	78.5	82.2	1	0	0	0	0	0	0	0		none	absence_supported
+FDAC0301	GCA_016630905.1_ASM1663090v1	Entomophthoromycota	Entomophthorales	Capillidium heterosporum	CGMCC 3.15857	genus_sample	1676544	74.4	79.1	1	0	0	0	0	0	0	0		none	inconclusive
+FBB08B1E	GCA_000697335.1_ConIncB7586-1.0	Entomophthoromycota	Entomophthorales	Conidiobolus incongruus	B7586	genus_sample	17177	80.2	83.5	1	0	0	0	0	0	0	0		none	absence_supported
+FE5E6180	GCA_014839935.2_UCR_Emusc_Berkeley_Nanopore.2	Entomophthoromycota	Entomophthorales	Entomophthora muscae	Berkeley	genus_sample	329569	80.3	83.2	1	0	0	0	0	0	0	0		none	absence_supported
+FCF75579	GCA_022478985.1_UCR_MCPNR19_1.0	Entomophthoromycota	Entomophthorales	Massospora cicadina	MCPNR19	genus_sample	139493	71.7	76.1	1	0	0	0	0	0	0	0		none	inconclusive
+FC345CF7	GCA_025603075.1_Conth1	Entomophthoromycota	Entomophthorales	Neoconidiobolus thromboides	FSU 785	genus_sample	91688	77.6	81.8	1	0	0	0	0	0	0	0		none	absence_supported
+F7D7056F	GCA_910592055.1_Acaulospora_colombiana_CL356	Glomeromycota	Diversisporales	Acaulospora colombiana	CL356	genus_sample	9918	79.1	86.1	1	1	0	0	2	0	0	2	3.7e-07	isolated_domain	absence_supported
+F9F7649B	GCA_910591945.1_Ambispora_gerdemannii_MT106	Glomeromycota	Archaeosporales	Ambispora gerdemannii	MT106	genus_sample	12600	90.8	93.0	1	1	0	0	5	0	0	2	9.95e-05	isolated_domain	absence_supported
+F2D4453A	GCA_910591915.1_Cetraspora_pellucida_FL966	Glomeromycota	Diversisporales	Cetraspora pellucida	FL966	genus_sample	11286	89.8	92.5	1	1	0	0	9	0	2	2		isolated_domain	absence_supported
+F232E018	GCA_910591965.1_Dentiscutata_erythropus_MA453B	Glomeromycota	Diversisporales	Dentiscutata erythropus	MA453B	genus_sample	8850	87.0	91.3	1	1	0	0	12	0	5	2	0.000363	possible_fragments	possible_fragments
+F359FEE0	GCA_003547095.1_Glomus_Soap2_v3.1	Glomeromycota	Diversisporales	Diversispora epigaea	IT104	genus_sample	452614	91.4	93.4	1	1	0	0	4	0	0	2	8.44e-07	isolated_domain	absence_supported
+F1815028	GCA_921293635.1_cclaro_assembly3	Glomeromycota	Entrophosporales	Entrophospora sp. SA101	SA101	genus_sample	17253	88.0	91.4	1	1	0	0	2	0	0	2		isolated_domain	absence_supported
+FED7A29A	GCA_946474995.1_fwild_a	Glomeromycota	Glomerales	Funneliformis geosporum	wild A	genus_sample	12220	91.3	93.3	1	1	0	0	3	0	0	2	2.96e-09	isolated_domain	absence_supported
+FC303ED2	GCA_016748015.1_ASM1674801v1	Glomeromycota	Archaeosporales	Geosiphon pyriformis	uo1	genus_sample	703035	90.1	92.1	1	1	0	0	4	0	0	2	0.00073	isolated_domain	absence_supported
+FD3A14F2	GCA_003550325.1_ASM355032v1	Glomeromycota	Diversisporales	Gigaspora rosea	DAOM 194757	genus_sample	233829	91.7	93.7	1	1	0	0	18	0	2	2	5.79e-06	isolated_domain	absence_supported
+F9C77A76	GCA_003833025.1_ASM383302v1	Glomeromycota	Glomerales	Glomus cerebriforme	JS1	genus_sample	63468	91.9	93.6	1	1	0	0	7	0	1	2	9.87e-10	isolated_domain	absence_supported
+F3A2FF18	GCA_003833135.1_ASM383313v1	Glomeromycota	Glomerales	Oehlia diaphana	SD1	genus_sample	75209	92.6	93.8	1	1	0	0	12	0	0	2	3.79e-08	isolated_domain	absence_supported
+F5931C4A	GCA_910592345.1_Paraglomus_brasilianum_BR232B	Glomeromycota	Paraglomerales	Paraglomus brasilianum	BR232B	genus_sample	23122	90.6	93.0	1	1	0	0	2	0	0	2	0.000154	isolated_domain	absence_supported
+FBDE6CDC	GCA_910592135.1_Racocetra_fulgida_IN212	Glomeromycota	Diversisporales	Racocetra fulgida	IN212	genus_sample	6323	64.7	75.4	1	1	0	0	10	0	2	2	8.54e-06	isolated_domain	inconclusive
+FDB574B3	GCF_026210795.1_ASM2621079v1	Glomeromycota	Glomerales	Rhizophagus irregularis	DAOM-197198	genus_sample	5085394	92.5	93.7	1	1	0	0	8	0	0	2	8.97e-07	isolated_domain	absence_supported
+F37C7C9A	GCA_910592325.1_Scutellospora_calospora_AU212A	Glomeromycota	Diversisporales	Scutellospora calospora	AU212A	genus_sample	6585	25.4	32.8	1	1	0	0	6	0	2	2	8.78e-07	isolated_domain	inconclusive
+F7260DEC	GCA_986392205.1_DL-bin57-T510	Glomeromycota	Glomerales	Glomus arbuscular mycorrhizal symbiont of Voyria aurantiaca		genus_sample				0	0	0	0	0	0	0	0		none	inconclusive
+F3D937C5	GCA_001661515.1_ASM166151v1	Kickxellomycota	Harpellales	Capniomyces stellatus	MIS-10-108	genus_sample	595855	80.0	84.9	1	0	0	0	0	0	0	0		none	absence_supported
+F0DE0BF4	GCA_025766305.1_Coespi1	Kickxellomycota	Kickxellales	Coemansia spiralis	RSA 1278	genus_sample	991117	91.8	94.9	1	0	0	0	0	0	0	0		none	absence_supported
+F1C537C3	GCA_027576995.1_UCR_DicrRSA1219_1.0	Kickxellomycota	Dimargaritales	Dimargaris cristalligena	RSA 1219	genus_sample	40481	87.2	92.0	1	0	0	0	0	0	0	0		none	absence_supported
+F4C3EFF5	GCA_027576915.1_UCR_DiacNRRL2925_1.0	Kickxellomycota	Kickxellales	Dipsacomyces acuminosporus	NRRL 2925	genus_sample	15058	74.3	80.4	1	0	0	0	0	0	0	0		none	absence_supported
+F4B9487E	GCA_027478255.1_UCR_DsimpRSA1455_1.1	Kickxellomycota	Dimargaritales	Dispira simplex	RSA 1455	genus_sample	21448	88.3	91.6	1	0	0	0	0	0	0	0		none	absence_supported
+F45BD9C7	GCA_003086725.1_ASM308672v1	Kickxellomycota	Harpellales	Furculomyces boomerangus	AUS-77-4	genus_sample	45117	80.9	84.3	1	0	0	0	0	0	0	0		none	absence_supported
+F9F51274	GCF_025024165.1_Kicala1	Kickxellomycota	Kickxellales	Kickxella alabastrina	RSA 675	genus_sample	607295	89.6	92.1	1	0	0	0	0	0	0	0		none	absence_supported
+F43C8248	GCF_002104995.1_Linpe1	Kickxellomycota	Kickxellales	Linderina pennispora	ATCC 12442	genus_sample	908848	91.1	94.3	1	0	0	0	0	0	0	0		none	absence_supported
+FE0E32D4	GCA_025201845.1_Marpt1	Kickxellomycota	Kickxellales	Martensiomyces pterosporus	CBS 209.56	genus_sample	120991	93.7	95.8	1	0	0	0	0	0	0	0		none	absence_supported
+F18CA942	GCA_027575805.1_UCR_MyscNBRC100468_1.0	Kickxellomycota	Kickxellales	Mycoemilia scoparia	NBRC 100468	genus_sample	67558	85.6	89.0	1	0	0	0	0	0	0	0		none	absence_supported
+F7FE4923	GCA_025201865.1_Rambr1	Kickxellomycota	Ramicandelaberales	Ramicandelaber brevisporus	CBS 109374	genus_sample	41475	76.9	80.5	1	0	0	0	0	0	0	0		none	absence_supported
+F1D30920	GCA_003097675.1_ASM309767v1	Kickxellomycota	Harpellales	Smittium angustum	AUS-126-30	genus_sample	43922	81.4	84.6	1	0	0	0	0	0	0	0		none	absence_supported
+F5C985FA	GCA_027478575.1_UCR_SaspiralisRSA2271_1.0	Kickxellomycota	Kickxellales	Spiromyces aspiralis	RSA 2271	genus_sample	4204	44.1	56.2	1	0	0	0	0	0	0	0		none	inconclusive
+F4FD0401	GCA_027575765.1_UCR_TipaRSA861_1.0	Kickxellomycota	Dimargaritales	Tieghemiomyces parasiticus	RSA 861	genus_sample	39667	87.3	90.6	1	0	0	0	0	0	0	0		none	absence_supported
+F23D95F9	GCA_052426225.1_ASM5242622v1	Kickxellomycota	Harpellales	Zancudomyces culisetae	HAW-14-8	genus_sample	2524970	75.0	79.4	1	0	0	0	0	0	0	0		none	inconclusive
+FAB251FE	GCA_016098105.1_UCR_MwolfiiNRRL6351_1.0	Mortierellomycota	Mortierellales	Actinomortierella wolfii	NRRL 6351	genus_sample	94727	95.2	96.7	1	6	1	0	12	2	0	10	3.66e-17	gellin_annotated	gellin_annotated
+F75D53DE	GCA_033807495.1_MorAD185_1_1	Mortierellomycota	Mortierellales	Benniella sp.	AD185	genus_sample	2641002	96.3	97.2	1	6	1	0	11	0	0	11	2.32e-18	gellin_annotated	gellin_annotated
+F6C0647F	GCA_057980025.1_ASM5798002v1	Mortierellomycota	Mortierellales	Cryptocalciella humilis	pcr120	genus_sample	3286268	95.9	96.6	1	6	1	0	12	0	0	12	7.5e-17	gellin_annotated	gellin_annotated
+F45BE378	GCA_016097935.1_UCR_MglobuREB-010B_1.0	Mortierellomycota	Mortierellales	Dissophora globulifera	REB-010B	genus_sample	38309	93.8	96.0	1	6	1	0	12	1	1	11	3.2e-13	gellin_annotated	gellin_annotated
+F8E71BEC	GCA_020891255.1_Epvsp_1.0	Mortierellomycota	Mortierellales	Entomortierella parvispora	E1425	genus_sample	2721976	95.7	96.9	1	6	1	0	10	2	0	9	3.99e-14	gellin_annotated	gellin_annotated
+FC41EFBB	GCA_963573315.1_gzEntParv1.1	Mortierellomycota	Mortierellales	Entomortierella parvispora		mortierello_no_gellin	2629807	66.4	67.7	1	1	0	1	11	2	0	10	2.72e-13	gellin_not_or_partly_annotated	gellin_not_or_partly_annotated
+FB220B5F	GCF_025024155.1_Mormul1	Mortierellomycota	Mortierellales	Gamsiella multidivaricata	RSA 2152	genus_sample	369630	93.9	95.3	1	2	0	1	4	0	3	3	5.11e-07	gellin_not_or_partly_annotated	gellin_not_or_partly_annotated
+F5C52743	GCA_015852425.1_UCR_Mcyst1230_1.0	Mortierellomycota	Mortierellales	Gryganskiella cystojenkinii	1230	genus_sample	38084	93.9	95.7	1	6	1	0	11	1	1	10	4.69e-14	gellin_annotated	gellin_annotated
+F67CED83	GCA_015499985.1_UCR_McamNRRL2610_1.0	Mortierellomycota	Mortierellales	Haplosporangium gracile	Z 33	genus_sample	37065	94.8	96.3	1	6	1	0	11	3	0	10	7.17e-24	gellin_annotated	gellin_annotated
+F77A1D79	GCA_001651415.1_Mortierella_elongata_AG-77_v2.0	Mortierellomycota	Mortierellales	Linnemannia elongata	AG-77	genus_sample	517143	96.0	96.8	1	6	1	0	11	2	0	10	2.01e-20	gellin_annotated	gellin_annotated
+F1D081EF	GCF_002105155.1_Lobtra1	Mortierellomycota	Mortierellales	Lobosporangium transversale	NRRL 3116	genus_sample	672590	94.7	95.9	1	6	1	0	12	1	0	12	3.31e-12	gellin_annotated	gellin_annotated
+F07749BD	GCA_015680635.1_UCR_MselenKOD1015_1.0	Mortierellomycota	Mortierellales	Lunasporangiospora selenospora	KOD1015	genus_sample	9402	84.6	91.9	1	6	1	0	12	0	0	11	2.13e-14	gellin_annotated	gellin_annotated
+F8122E67	GCA_015849295.1_UCR_MrenMES-2147_1.0	Mortierellomycota	Mortierellales	Modicella reniformis	MES-2147	genus_sample	6920	76.3	87.1	1	3	1	1	10	0	10	6	3.09e-15	gellin_annotated	gellin_annotated
+FEBE4AAC	GCA_015679415.1_UCR_MalpAD072_1.0	Mortierellomycota	Mortierellales	Mortierella alpina	AD072	mortierello_no_gellin	31585	93.9	96.2	1	2	0	1	11	0	9	5	2.98e-15	gellin_not_or_partly_annotated	gellin_not_or_partly_annotated
+F942E519	GCA_977091265.1_gzMorAlpi1	Mortierellomycota	Mortierellales	Mortierella alpina		genus_sample	3230024	96.1	96.6	1	6	2	0	21	0	0	12	1.04e-12	gellin_annotated	gellin_annotated
+F44A1BA6	GCA_000739165.1_Mort_vert_NRRL_6337_V1	Mortierellomycota	Mortierellales	Podila verticillata	NRRL 6337	genus_sample	2912254	95.1	96.1	1	5	2	0	16	0	0	9	3.2e-19	gellin_annotated	gellin_annotated
+FB85629D	GCA_015852375.1_UCR_MclonKOD947_1.0	Mortierellomycota	Mortierellales	Podila clonocystis	KOD947	mortierello_no_gellin	31992	91.5	94.8	1	1	0	0	7	1	7	2	5.24e-06	possible_fragments	possible_fragments
+F07A14D2	GCA_016097925.1_UCR_MhortAD009_1.0	Mortierellomycota	Mortierellales	Podila horticola	AD009	mortierello_no_gellin	23822	90.1	94.3	1	1	0	2	12	0	11	3	4.83e-18	gellin_not_or_partly_annotated	gellin_not_or_partly_annotated
+F46AF962	GCA_004114255.1_ASM411425v1	Zoopagomycota	Zoopagales	Acaulopage tetraceros	T-All	genus_sample	53552	81.6	85.3	1	0	0	0	0	0	0	0		none	absence_supported
+FE0E7C3D	GCA_004114315.1_ASM411431v1	Zoopagomycota	Zoopagales	Cochlonema odontosperma	E-All	genus_sample	23243	74.9	81.7	1	0	0	0	0	0	0	0		none	absence_supported
+FEB493EF	GCA_025603285.1_Piptie1	Zoopagomycota	Zoopagales	Piptocephalis tieghemiana	RSA 1565	genus_sample	131529	76.6	79.5	1	0	0	0	0	0	0	0		none	inconclusive
+F186E471	GCA_005111325.1_ASM511132v1	Zoopagomycota	Zoopagales	Stylopage hadra	SOG	genus_sample	5160	66.9	73.9	1	0	0	0	0	0	0	0		none	inconclusive
+FB2A68C7	GCA_025201365.1_Synplu1	Zoopagomycota	Zoopagales	Syncephalis plumigaleata	NRRL S24	genus_sample	741312	87.6	90.7	1	0	0	0	0	0	0	0		none	absence_supported
+F9368871	GCA_003614735.1_Thasp1	Zoopagomycota	Zoopagales	Thamnocephalis sphaerospora	RSA 1356	genus_sample	23189	71.6	77.7	1	0	0	0	0	0	0	0		none	inconclusive
+FF98D640	GCA_004114245.1_ASM411424v1	Zoopagomycota	Zoopagales	Zoopage sp. CT-All	CT-All	genus_sample	15479	61.0	68.0	1	0	0	0	0	0	0	0		none	inconclusive
+F9A17E9D	GCA_004114325.1_ASM411432v1	Zoopagomycota	Zoopagales	Zoophagus insidians	Zi-All	genus_sample	27061	73.2	79.5	1	0	0	0	0	0	0	0		none	inconclusive
