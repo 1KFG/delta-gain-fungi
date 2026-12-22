@@ -311,7 +311,7 @@ In total 31 of 391 domains have FF at this site. **No *C. replicatum* domain has
 
 ![Figure 7. Colour alignment of the Gll domains.](figures/out/fig7_gll_alignment.png)
 
-*hmmalign to the Gll profile (match columns), coloured by residue class. The red box marks the FF site and the blue boxes mark the three Q-x-W sites. **This figure is evidence for where each domain stands at the two motif sites,** not for orthology. Read d5 and d6 with their long gaps in mind.*
+*hmmalign to the Gll profile (match columns), coloured by residue class. The red box marks the FF site and the blue boxes mark the three Q-x-W sites. **This figure is evidence for where each domain stands at the two motif sites,** not for orthology. Read d5 and d6 with their long gaps in mind. The two* Nowakowskiella *proteins (`F8CE6C00_006403` and `F58B3FB2_008053`, 10 domains each) were added on 2026-12-21. Domain 1 of both reads F-F at the red box; domain 1 of* C. replicatum *reads L-F. Their domain limits come from the 678-domain profile (`tblastn_fn/profiles/GllWide.hmm`). They are not in the 401-domain tree set, so the 391-domain counts and the identity bars above do not include them.*
 
 ### HAD motif conservation {#had-conservation}
 
