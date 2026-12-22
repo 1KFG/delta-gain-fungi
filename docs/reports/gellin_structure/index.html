@@ -217,6 +217,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#tree9" id="toc-tree9" class="nav-link" data-scroll-target="#tree9">Tree rebuild with the corrected 90-aa d6</a></li>
   <li><a href="#placement-au" id="toc-placement-au" class="nav-link" data-scroll-target="#placement-au">Placement tests (AU)</a></li>
   <li><a href="#alignment-improvement" id="toc-alignment-improvement" class="nav-link" data-scroll-target="#alignment-improvement">Alignment improvement</a></li>
+  <li><a href="#rarefaction" id="toc-rarefaction" class="nav-link" data-scroll-target="#rarefaction">Mucorales sampling and position support</a></li>
   <li><a href="#diphe" id="toc-diphe" class="nav-link" data-scroll-target="#diphe">Di-phenylalanine and Q-x-W</a></li>
   <li><a href="#had-conservation" id="toc-had-conservation" class="nav-link" data-scroll-target="#had-conservation">HAD motif conservation</a></li>
   <li><a href="#species-tree" id="toc-species-tree" class="nav-link" data-scroll-target="#species-tree">Gll domains across species: the 678-domain tree</a></li>
@@ -259,7 +260,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Modified</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">December 21, 2026</p>
+      <p class="date-modified">December 22, 2026</p>
     </div>
   </div>
     
@@ -1130,6 +1131,48 @@ Limits of this section
 </ul>
 <p><strong>Reading.</strong> The structure-based alignment gives a tree no more resolved than tree B for the chytrid domains. It differs from tree B by about as much as tree A does. The pairing of chytrid domains with each other could be real, or it could come from the models: ESMFold models of divergent domains from one protein may look alike. I have not tested the two explanations apart, and I have not run the AU test on this tree.</p>
 </section>
+<section id="rarefaction" class="level3">
+<h3 class="anchored" data-anchor-id="rarefaction">Mucorales sampling and position support</h3>
+<p>I asked whether more Mucorales species would raise the support for the G1–G10 positions. I subsampled the 401-domain data set (tree B alignment, 143 columns, not re-trimmed per subset; Q.yeast+R7, 1,000 UFBoot) to <em>k</em> = 4, 6, 8 and 12 Mucorales species, 3 random draws each, plus all 16 species once (13 trees; one 10-domain protein per species, the lowest protein id). Every tree also holds 2 Mortierellomycota proteins, the 8 <em>C. replicatum</em> <code>013580</code> domains, the outgroup repeats and 6LCI (<code>bin/rarefy_prep.py</code>, <code>rarefy/run.sh</code>, <code>bin/rarefy_summary.py</code>, <code>bin/rarefy_chytrid.py</code>).</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Position</th>
+<th>UFBoot range over the 13 trees</th>
+<th>Exact clade in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>G2, G4, G5, G7, G8, G9, G10</td>
+<td>98–100 in all 13 trees</td>
+<td>all 13</td>
+</tr>
+<tr class="even">
+<td>G1</td>
+<td>81–97 at <em>k</em> = 4–12; 84 at <em>k</em> = 16</td>
+<td>0 of 13</td>
+</tr>
+<tr class="odd">
+<td>G3</td>
+<td>62–100; 66 at <em>k</em> = 16</td>
+<td>9 of 13</td>
+</tr>
+<tr class="even">
+<td>G6</td>
+<td>40–95; 93 at <em>k</em> = 16</td>
+<td>8 of 13</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Seven positions are already at 98–100 with 4 species.</strong> More species adds nothing for them.</li>
+<li><strong>G1, G3 and G6 do not improve with more species.</strong> G1 is highest at 4–6 species (81–97) and 84–91 at 12–16. It is never an exact clade; its smallest split always holds other leaves, as in the dense tree. G3 and G6 vary between draws at every <em>k</em>.</li>
+<li><strong>Chytrid placement does not improve either.</strong> For each of the 8 <em>C. replicatum</em> domains, I took the smallest clade that holds a Mucor G leaf. Its UFBoot is 3–87 across all 13 trees (largest: d3, 87 at one <em>k</em> = 4 draw) and has no trend with <em>k</em> (<code>rarefy/chytrid_by_k.tsv</code>).</li>
+<li><strong>Reading.</strong> In the range 4–16 species, the Mucorales sampling is not what limits support for G1, G3, G6 or the chytrid placements. The alignment (143 short columns) and the chytrid sequences are more likely limits. I did not test that.</li>
+</ul>
+<p><strong>Limits.</strong> Three draws per <em>k</em> give a rough spread (for example G6 at <em>k</em> = 4: 40, 88, 59). The <em>k</em> = 16 row is one run. These trees use the hmmalign alignment, not the FoldMason alignment. I did not test more than 16 species or other taxon groups.</p>
+</section>
 <section id="diphe" class="level3">
 <h3 class="anchored" data-anchor-id="diphe">Di-phenylalanine and Q-x-W</h3>
 <p><strong>Which motif.</strong> Nguyen et al.&nbsp;2021 (Curr Biol 31:271) describe a di-phenylalanine pair (GllA-1 F124/F125) in a loop of the Gll-1 domain. Alanine substitutions abolish membrane localisation in yeast. The Gll-tree session found it in the alignment as the <code>SFFARR</code> stretch (§8 of <code>all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md</code>). <strong>My first scan marked a different FF pair</strong>, the N-terminal WFFIK pair at profile columns 7–8. My first FF counts were therefore wrong, and I withdrew them. The figures here use the paper’s site: profile columns 112–113 in the Fig. 7 alignment, and 113–114 in the other session’s <code>gll_domains_87.match.afa</code>. Both alignments show <code>SFFARR</code> for the same domain, but the alignment paths differ by one column; I could not find the cause.</p>
@@ -1289,6 +1332,7 @@ Limits of this section
 <li>No null set for the Gll profile from non-gellin ricin-B proteins.</li>
 <li>The tree has 401 domains from 26 species (13 Mucorales genera plus 6 species chosen from chytrid neighbours, 7 Mortierellomycota species), one IQ-TREE run, one outgroup protein, and no alignment-trimming or model-sensitivity test. UFBoot values are not independent of each other.</li>
 <li>No test of the HGT, contamination or rate hypotheses for d1.</li>
+<li>The rarefaction (4–16 Mucorales species) uses the hmmalign alignment only, 3 draws per <em>k</em>, and no re-trimming per subset.</li>
 <li>The FoldMason tree (401 domains) has no AU placement test, and I did not test whether the chytrid–chytrid pairing comes from the structure models. The FoldMason and hmmalign alignments agree on 58 % of residue pairs (22-structure test; F1); I did not test which is more correct. The AU placement test skips the outgroup and uses one manual regraft per position. Its “Mort” candidate is a broad mixed clade.</li>
 <li>The one-column offset between the Fig. 7 alignment and the other session’s <code>gll_domains_87.match.afa</code> at the FF site is unexplained.</li>
 <li>The BFD search covered Mucoromycota, Mortierellomycota, Glomeromycota, Kickxellomycota, Entomophthoromycota, Zoopagomycota, Basidiobolomycota, Blastocladiomycota, Chytridiomycota and unassigned genomes. It did not cover Ascomycota or Basidiomycota. Criteria: length ≥ 3,000 aa and ≥ 4 Gll profile hits at E ≤ 1e-3. 39 genomes in that set had no protein file.</li>

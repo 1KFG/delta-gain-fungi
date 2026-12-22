@@ -1,0 +1,583 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: task_9.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261222
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 112 sequences with 143 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 141
+Number of distinct site patterns: 143
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.yeast+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.0383,0.0661) (0.0555,0.1871) (0.0706,0.3568) (0.1738,0.5689) (0.1624,0.9203) (0.3775,1.2438) (0.1219,2.0017)
+
+ Category  Relative_rate  Proportion
+  1         0.0661         0.0383
+  2         0.1871         0.0555
+  3         0.3568         0.0706
+  4         0.5689         0.1738
+  5         0.9203         0.1624
+  6         1.2438         0.3775
+  7         2.0017         0.1219
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -21996.8036 (s.e. 682.1781)
+Unconstrained log-likelihood (without tree): -709.6868
+Number of free parameters (#branches + #model parameters): 223
+Akaike information criterion (AIC) score: 44439.6073
+Corrected Akaike information criterion (AICc) score: 144343.6073
+Bayesian information criterion (BIC) score: 45100.3216
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 223
+Sample size (n, alignment length): 143
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 71.1750
+Sum of internal branch lengths: 22.3024 (31.3345% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0070) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Actinomortierella_ambigua|G1of8' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---Actinomortierella_ambigua|G1of8
+|
+|             +--Actinomortierella_ambigua|G2of8
+|        +----| (100)
+|        |    +--Linnemannia_hyalina|G2of6
+|     +--| (58)
+|     |  |  +--Actinomortierella_ambigua|G5of8
+|     |  +--| (99)
+|     |     +--Linnemannia_hyalina|G5of6
+|  +--| (48)
+|  |  |             +--Actinomortierella_ambigua|G4of8
+|  |  |  +----------| (100)
+|  |  |  |          +--Linnemannia_hyalina|G4of6
+|  |  +--| (49)
+|  |     |              +----Actinomortierella_ambigua|G6of8
+|  |     |     +--------| (100)
+|  |     |     |        +---Linnemannia_hyalina|G6of6
+|  |     |  +--| (45)
+|  |     |  |  +---------Actinomortierella_ambigua|G7of8
+|  |     +--| (54)
+|  |        |                    +-------Actinomortierella_ambigua|G8of8
+|  |        |                 +--| (58)
+|  |        |                 |  +-------------------------------Cladochytrium_replicatum|dX_227-355
+|  |        |              +--| (58)
+|  |        |              |  +------------------Cladochytrium_replicatum|d7
+|  |        |           +--| (44)
+|  |        |           |  +-----------------Cladochytrium_replicatum|d5
+|  |        |        +--| (38)
+|  |        |        |  +-----------------Cladochytrium_replicatum|d6
+|  |        |     +--| (49)
+|  |        |     |  +--------------Cladochytrium_replicatum|d4
+|  |        |  +--| (50)
+|  |        |  |  |                +--Backusella_circina_008542|G8of10
+|  |        |  |  |             +--| (89)
+|  |        |  |  |             |  +----Rhizopus_microsporus_000598|G8of10
+|  |        |  |  |          +--| (69)
+|  |        |  |  |          |  |        +-------Cokeromyces_recurvatus|G8of10
+|  |        |  |  |          |  |     +--| (89)
+|  |        |  |  |          |  |     |  +--Mucor_mucedo_002194|G8of10
+|  |        |  |  |          |  |  +--| (90)
+|  |        |  |  |          |  |  |  |  +----Phycomyces_nitens_002154|G8of10
+|  |        |  |  |          |  |  |  +--| (81)
+|  |        |  |  |          |  |  |     +---Radiomyces_spectabilis|G8of10
+|  |        |  |  |          |  +--| (53)
+|  |        |  |  |          |     +---Lichtheimia_corymbifera|G8of10
+|  |        |  |  +----------| (100)
+|  |        |  |             +------Cunninghamella_bertholletiae|G8of10
+|  |        +--| (60)
+|  |           |               +-----------Cladochytrium_replicatum|d1
+|  |           |            +--| (50)
+|  |           |            |  +-----------------------Cladochytrium_replicatum|d3
+|  |           |         +--| (55)
+|  |           |         |  |                    +--OUT_6LCI_A|1
+|  |           |         |  |                 +--| (73)
+|  |           |         |  |                 |  +--Cokeromyces_recurvatus|G1of10
+|  |           |         |  |              +--| (100)
+|  |           |         |  |              |  +--Mucor_mucedo_002194|G1of10
+|  |           |         |  |           +--| (90)
+|  |           |         |  |           |  +--Phycomyces_nitens_002154|G1of10
+|  |           |         |  |        +--| (84)
+|  |           |         |  |        |  +--Radiomyces_spectabilis|G1of10
+|  |           |         |  |     +--| (88)
+|  |           |         |  |     |  |  +-------Cunninghamella_bertholletiae|G1of10
+|  |           |         |  |     |  +--| (81)
+|  |           |         |  |     |     +---Rhizopus_microsporus_000598|G1of10
+|  |           |         |  |  +--| (67)
+|  |           |         |  |  |  +----Backusella_circina_008542|G1of10
+|  |           |         |  +--| (90)
+|  |           |         |     +------Lichtheimia_corymbifera|G1of10
+|  |           |     +---| (79)
+|  |           |     |   |                  +--Backusella_circina_008542|G2of10
+|  |           |     |   |               +--| (99)
+|  |           |     |   |               |  +---Rhizopus_microsporus_000598|G2of10
+|  |           |     |   |            +--| (96)
+|  |           |     |   |            |  +---Radiomyces_spectabilis|G2of10
+|  |           |     |   |         +--| (30)
+|  |           |     |   |         |  +-----Lichtheimia_corymbifera|G2of10
+|  |           |     |   |      +--| (62)
+|  |           |     |   |      |  |  +---------Cunninghamella_bertholletiae|G2of10
+|  |           |     |   |      |  +--| (63)
+|  |           |     |   |      |     +--Phycomyces_nitens_002154|G2of10
+|  |           |     |   +------| (100)
+|  |           |     |          |  +--Cokeromyces_recurvatus|G2of10
+|  |           |     |          +--| (99)
+|  |           |     |             +--Mucor_mucedo_002194|G2of10
+|  |           |  +--| (28)
+|  |           |  |  |         +----------------------Cladochytrium_replicatum|d2
+|  |           |  |  |      +--| (54)
+|  |           |  |  |      |  +--Lichtheimia_corymbifera|G3of10
+|  |           |  |  |   +--| (58)
+|  |           |  |  |   |  +----Radiomyces_spectabilis|G3of10
+|  |           |  |  +---| (68)
+|  |           |  |      |     +--Backusella_circina_008542|G3of10
+|  |           |  |      |  +--| (100)
+|  |           |  |      |  |  +--Rhizopus_microsporus_000598|G3of10
+|  |           |  |      +--| (50)
+|  |           |  |         |     +--Cokeromyces_recurvatus|G3of10
+|  |           |  |         |  +--| (95)
+|  |           |  |         |  |  +--Mucor_mucedo_002194|G3of10
+|  |           |  |         +--| (66)
+|  |           |  |            |  +---Cunninghamella_bertholletiae|G3of10
+|  |           |  |            +--| (57)
+|  |           |  |               +---Phycomyces_nitens_002154|G3of10
+|  |           +--| (34)
+|  |              |                                               +**OUT_EparNG|r1
+|  |              |                                            +--| (100)
+|  |              |                                            |  +**OUT_EparNG|r2
+|  |              |                    +-----------------------| (100)
+|  |              |                    |                       |  +**OUT_EparNG|r7
+|  |              |                    |                       +**| (92)
+|  |              |                    |                          +**OUT_EparNG|r8
+|  |              |                 +--| (58)
+|  |              |                 |  |  +--Backusella_circina_008542|G6of10
+|  |              |                 |  +**| (38)
+|  |              |                 |     +--Rhizopus_microsporus_000598|G6of10
+|  |              |        +--------| (95)
+|  |              |        |        |              +--Cokeromyces_recurvatus|G6of10
+|  |              |        |        |           +--| (100)
+|  |              |        |        |           |  +--Mucor_mucedo_002194|G6of10
+|  |              |        |        |        +--| (64)
+|  |              |        |        |        |  +--Cunninghamella_bertholletiae|G6of10
+|  |              |        |        |     +--| (61)
+|  |              |        |        |     |  +-----Lichtheimia_corymbifera|G6of10
+|  |              |        |        |  +--| (34)
+|  |              |        |        |  |  +--Phycomyces_nitens_002154|G6of10
+|  |              |        |        +--| (73)
+|  |              |        |           +--Radiomyces_spectabilis|G6of10
+|  |              |     +--| (34)
+|  |              |     |  |             +----Backusella_circina_008542|G10of10
+|  |              |     |  |          +--| (44)
+|  |              |     |  |          |  |     +----------Lichtheimia_corymbifera|G10of10
+|  |              |     |  |          |  |  +--| (63)
+|  |              |     |  |          |  |  |  +-------Rhizopus_microsporus_000598|G10of10
+|  |              |     |  |          |  +--| (57)
+|  |              |     |  |          |     +-------Radiomyces_spectabilis|G10of10
+|  |              |     |  |       +--| (53)
+|  |              |     |  |       |  |   +-------Cokeromyces_recurvatus|G10of10
+|  |              |     |  |       |  +---| (100)
+|  |              |     |  |       |      +--Mucor_mucedo_002194|G10of10
+|  |              |     |  +-------| (100)
+|  |              |     |          |  +------------Cunninghamella_bertholletiae|G10of10
+|  |              |     |          +--| (65)
+|  |              |     |             +---Phycomyces_nitens_002154|G10of10
+|  |              |  +--| (41)
+|  |              |  |  |                 +--Backusella_circina_008542|G7of10
+|  |              |  |  |              +--| (99)
+|  |              |  |  |              |  +--Rhizopus_microsporus_000598|G7of10
+|  |              |  |  |           +--| (35)
+|  |              |  |  |           |  |      +---Cokeromyces_recurvatus|G7of10
+|  |              |  |  |           |  |  +---| (96)
+|  |              |  |  |           |  |  |   +--Mucor_mucedo_002194|G7of10
+|  |              |  |  |           |  +--| (29)
+|  |              |  |  |           |     |  +------Cunninghamella_bertholletiae|G7of10
+|  |              |  |  |           |     +--| (75)
+|  |              |  |  |           |        +----Lichtheimia_corymbifera|G7of10
+|  |              |  |  |        +--| (43)
+|  |              |  |  |        |  +----Phycomyces_nitens_002154|G7of10
+|  |              |  |  +--------| (100)
+|  |              |  |           +--Radiomyces_spectabilis|G7of10
+|  |              +--| (80)
+|  |                 |                            +----Backusella_circina_008542|G4of10
+|  |                 |                        +---| (100)
+|  |                 |                        |   +----Rhizopus_microsporus_000598|G4of10
+|  |                 |                     +--| (57)
+|  |                 |                     |  +------------Cunninghamella_bertholletiae|G4of10
+|  |                 |                  +--| (69)
+|  |                 |                  |  +------Lichtheimia_corymbifera|G4of10
+|  |                 |               +--| (57)
+|  |                 |               |  +-------Radiomyces_spectabilis|G4of10
+|  |                 |            +--| (91)
+|  |                 |            |  +------Phycomyces_nitens_002154|G4of10
+|  |                 |  +---------| (100)
+|  |                 |  |         |  +-----Cokeromyces_recurvatus|G4of10
+|  |                 |  |         +--| (98)
+|  |                 |  |            +--Mucor_mucedo_002194|G4of10
+|  |                 +--| (55)
+|  |                    |                           +--Backusella_circina_008542|G5of10
+|  |                    |                        +--| (71)
+|  |                    |                        |  +---------Lichtheimia_corymbifera|G5of10
+|  |                    |                     +--| (52)
+|  |                    |                     |  +------Radiomyces_spectabilis|G5of10
+|  |                    |                  +--| (76)
+|  |                    |                  |  +----Rhizopus_microsporus_000598|G5of10
+|  |                    |               +--| (60)
+|  |                    |               |  +-----Phycomyces_nitens_002154|G5of10
+|  |                    |            +--| (78)
+|  |                    |            |  +---------Cunninghamella_bertholletiae|G5of10
+|  |                    |  +---------| (100)
+|  |                    |  |         |  +-----Cokeromyces_recurvatus|G5of10
+|  |                    |  |         +--| (82)
+|  |                    |  |            +----Mucor_mucedo_002194|G5of10
+|  |                    +--| (81)
+|  |                       |                             +-----Backusella_circina_008542|G9of10
+|  |                       |                        +----| (62)
+|  |                       |                        |    +-------Rhizopus_microsporus_000598|G9of10
+|  |                       |                     +--| (34)
+|  |                       |                     |  |        +---Cokeromyces_recurvatus|G9of10
+|  |                       |                     |  |     +--| (83)
+|  |                       |                     |  |     |  +---Mucor_mucedo_002194|G9of10
+|  |                       |                     |  |  +--| (39)
+|  |                       |                     |  |  |  +-----------------Phycomyces_nitens_002154|G9of10
+|  |                       |                     |  +--| (29)
+|  |                       |                     |     +-----------Cunninghamella_bertholletiae|G9of10
+|  |                       |                  +--| (43)
+|  |                       |                  |  +---------Radiomyces_spectabilis|G9of10
+|  |                       +------------------| (100)
+|  |                                          +----Lichtheimia_corymbifera|G9of10
++--| (66)
+|  |       +----Actinomortierella_ambigua|G3of8
+|  +-------| (100)
+|          +--Linnemannia_hyalina|G3of6
+|
++-----Linnemannia_hyalina|G1of6
+
+Tree in newick format:
+
+(Actinomortierella_ambigua|G1of8:0.3603426315,((((Actinomortierella_ambigua|G2of8:0.1329916380,Linnemannia_hyalina|G2of6:0.0719106983)100:0.4157521826,(Actinomortierella_ambigua|G5of8:0.2003762934,Linnemannia_hyalina|G5of6:0.2138342927)99:0.2147383575)58:0.0753491272,((Actinomortierella_ambigua|G4of8:0.1770106298,Linnemannia_hyalina|G4of6:0.1886247310)100:0.8147486192,(((Actinomortierella_ambigua|G6of8:0.4007241481,Linnemannia_hyalina|G6of6:0.3522033859)100:0.6762910439,Actinomortierella_ambigua|G7of8:0.7463750574)45:0.1340709886,(((((((Actinomortierella_ambigua|G8of8:0.6127740438,Cladochytrium_replicatum|dX_227-355:2.3406535047)58:0.0752561551,Cladochytrium_replicatum|d7:1.4359436541)58:0.0782025055,Cladochytrium_replicatum|d5:1.3326824370)44:0.0687106075,Cladochytrium_replicatum|d6:1.3183503911)38:0.0933346540,Cladochytrium_replicatum|d4:1.1124860663)49:0.1040304918,(((Backusella_circina_008542|G8of10:0.2639282558,Rhizopus_microsporus_000598|G8of10:0.4213263313)89:0.1512722102,(((Cokeromyces_recurvatus|G8of10:0.6004437772,Mucor_mucedo_002194|G8of10:0.1890202429)89:0.1391914617,(Phycomyces_nitens_002154|G8of10:0.3739692967,Radiomyces_spectabilis|G8of10:0.2941193434)81:0.1066744168)90:0.1362578577,Lichtheimia_corymbifera|G8of10:0.2917284269)53:0.0392936019)69:0.1398769509,Cunninghamella_bertholletiae|G8of10:0.5280133818)100:0.8172211755)50:0.1643336427,(((((Cladochytrium_replicatum|d1:0.8843000153,Cladochytrium_replicatum|d3:1.7416402666)50:0.0679330087,(((((((OUT_6LCI_A|1:0.0372289074,Cokeromyces_recurvatus|G1of10:0.2153107385)73:0.0510057022,Mucor_mucedo_002194|G1of10:0.0238819646)100:0.2460885450,Phycomyces_nitens_002154|G1of10:0.1805299484)90:0.0895430873,Radiomyces_spectabilis|G1of10:0.2395227933)84:0.0847591693,(Cunninghamella_bertholletiae|G1of10:0.5925218964,Rhizopus_microsporus_000598|G1of10:0.2904694731)81:0.0468345483)88:0.0990665202,Backusella_circina_008542|G1of10:0.3697539096)67:0.0768999837,Lichtheimia_corymbifera|G1of10:0.5152096035)90:0.1055655170)55:0.0475844031,(((((Backusella_circina_008542|G2of10:0.2124290446,Rhizopus_microsporus_000598|G2of10:0.3461234135)99:0.2597476343,Radiomyces_spectabilis|G2of10:0.3143530364)96:0.2303178924,Lichtheimia_corymbifera|G2of10:0.4752445328)30:0.0616231478,(Cunninghamella_bertholletiae|G2of10:0.7345094790,Phycomyces_nitens_002154|G2of10:0.1575222290)63:0.0893598608)62:0.1073422699,(Cokeromyces_recurvatus|G2of10:0.2637723944,Mucor_mucedo_002194|G2of10:0.1383880225)99:0.2573590030)100:0.5261209867)79:0.3075911179,(((Cladochytrium_replicatum|d2:1.6994615163,Lichtheimia_corymbifera|G3of10:0.1723068567)54:0.1338114719,Radiomyces_spectabilis|G3of10:0.3748992512)58:0.1497872718,((Backusella_circina_008542|G3of10:0.2563005699,Rhizopus_microsporus_000598|G3of10:0.2393232446)100:0.2708680030,((Cokeromyces_recurvatus|G3of10:0.2583240490,Mucor_mucedo_002194|G3of10:0.1774349594)95:0.1677607332,(Cunninghamella_bertholletiae|G3of10:0.3279358489,Phycomyces_nitens_002154|G3of10:0.3269018758)57:0.0700249113)66:0.1028938536)50:0.0585143583)68:0.3274126942)28:0.1517232146,(((((((OUT_EparNG|r1:0.0000028120,OUT_EparNG|r2:0.0000023753)100:0.0701985624,(OUT_EparNG|r7:0.0000020356,OUT_EparNG|r8:0.0000021302)92:0.0000021960)100:1.7943260710,(Backusella_circina_008542|G6of10:0.2764435465,Rhizopus_microsporus_000598|G6of10:0.1215210129)38:0.0000028731)58:0.0646388206,(((((Cokeromyces_recurvatus|G6of10:0.2784920800,Mucor_mucedo_002194|G6of10:0.1009270073)100:0.2289188409,Cunninghamella_bertholletiae|G6of10:0.2740714931)64:0.0722589722,Lichtheimia_corymbifera|G6of10:0.4534146682)61:0.0645406263,Phycomyces_nitens_002154|G6of10:0.2774754293)34:0.0278555788,Radiomyces_spectabilis|G6of10:0.2565310206)73:0.0776219303)95:0.6573276630,(((Backusella_circina_008542|G10of10:0.3644394019,((Lichtheimia_corymbifera|G10of10:0.8152939864,Rhizopus_microsporus_000598|G10of10:0.6065831460)63:0.0965587828,Radiomyces_spectabilis|G10of10:0.5981572825)57:0.0965163278)44:0.0443770999,(Cokeromyces_recurvatus|G10of10:0.5810079390,Mucor_mucedo_002194|G10of10:0.0828213538)100:0.3159621726)53:0.0560986854,(Cunninghamella_bertholletiae|G10of10:1.0137613293,Phycomyces_nitens_002154|G10of10:0.3312871909)65:0.1163655341)100:0.5841794417)34:0.0777881364,((((Backusella_circina_008542|G7of10:0.2828104427,Rhizopus_microsporus_000598|G7of10:0.1449227253)99:0.2532967859,((Cokeromyces_recurvatus|G7of10:0.2996830483,Mucor_mucedo_002194|G7of10:0.2754547362)96:0.3008265720,(Cunninghamella_bertholletiae|G7of10:0.5240046699,Lichtheimia_corymbifera|G7of10:0.4127543662)75:0.1044494618)29:0.0586879353)35:0.0597851239,Phycomyces_nitens_002154|G7of10:0.3811394550)43:0.0852948506,Radiomyces_spectabilis|G7of10:0.2633099632)100:0.6711460294)41:0.0661963189,(((((((Backusella_circina_008542|G4of10:0.3820967675,Rhizopus_microsporus_000598|G4of10:0.3708289214)100:0.2957566748,Cunninghamella_bertholletiae|G4of10:0.9692337273)57:0.0731791760,Lichtheimia_corymbifera|G4of10:0.5576506533)69:0.1301671192,Radiomyces_spectabilis|G4of10:0.5878013439)57:0.0472957576,Phycomyces_nitens_002154|G4of10:0.5271325342)91:0.2244142496,(Cokeromyces_recurvatus|G4of10:0.4459342101,Mucor_mucedo_002194|G4of10:0.2211342919)98:0.2164628377)100:0.7774122984,(((((((Backusella_circina_008542|G5of10:0.2739069543,Lichtheimia_corymbifera|G5of10:0.7856377894)71:0.1774887987,Radiomyces_spectabilis|G5of10:0.5271366654)52:0.0846255817,Rhizopus_microsporus_000598|G5of10:0.3823026338)76:0.2061985678,Phycomyces_nitens_002154|G5of10:0.4908644832)60:0.1657455244,Cunninghamella_bertholletiae|G5of10:0.7660220030)78:0.1367319129,(Cokeromyces_recurvatus|G5of10:0.4502470780,Mucor_mucedo_002194|G5of10:0.4020150484)82:0.1363954383)100:0.7823763370,((((Backusella_circina_008542|G9of10:0.5018488146,Rhizopus_microsporus_000598|G9of10:0.6027083807)62:0.3855903473,(((Cokeromyces_recurvatus|G9of10:0.3345358416,Mucor_mucedo_002194|G9of10:0.2909856111)83:0.1779204123,Phycomyces_nitens_002154|G9of10:1.3104242850)39:0.1326805774,Cunninghamella_bertholletiae|G9of10:0.8971077274)29:0.0729105851)34:0.1146884906,Radiomyces_spectabilis|G9of10:0.7863718960)43:0.0757665856,Lichtheimia_corymbifera|G9of10:0.4031879826)100:1.4139369560)81:0.2127822874)55:0.1396950688)80:0.1627591143)34:0.0854671508)60:0.1561996475)54:0.1030071910)49:0.1087082622)48:0.1091696642,(Actinomortierella_ambigua|G3of8:0.3729948904,Linnemannia_hyalina|G3of6:0.1241297658)100:0.6429541376)66:0.1467048993,Linnemannia_hyalina|G1of6:0.4964717646);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -21998.190589
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----Actinomortierella_ambigua|G1of8
+|
+|             +--Actinomortierella_ambigua|G2of8
+|        +----| (100)
+|        |    +--Linnemannia_hyalina|G2of6
+|     +--| (58)
+|     |  |  +--Actinomortierella_ambigua|G5of8
+|     |  +--| (99)
+|     |     +--Linnemannia_hyalina|G5of6
+|  +--| (48)
+|  |  |             +--Actinomortierella_ambigua|G4of8
+|  |  |  +----------| (100)
+|  |  |  |          +--Linnemannia_hyalina|G4of6
+|  |  +--| (49)
+|  |     |              +----Actinomortierella_ambigua|G6of8
+|  |     |     +--------| (100)
+|  |     |     |        +---Linnemannia_hyalina|G6of6
+|  |     |  +--| (45)
+|  |     |  |  +---------Actinomortierella_ambigua|G7of8
+|  |     +--| (54)
+|  |        |                    +-------Actinomortierella_ambigua|G8of8
+|  |        |                 +--| (58)
+|  |        |                 |  +-------------------------------Cladochytrium_replicatum|dX_227-355
+|  |        |              +--| (58)
+|  |        |              |  +------------------Cladochytrium_replicatum|d7
+|  |        |           +--| (44)
+|  |        |           |  +-----------------Cladochytrium_replicatum|d5
+|  |        |        +--| (38)
+|  |        |        |  +-----------------Cladochytrium_replicatum|d6
+|  |        |     +--| (49)
+|  |        |     |  +--------------Cladochytrium_replicatum|d4
+|  |        |  +--| (50)
+|  |        |  |  |                +--Backusella_circina_008542|G8of10
+|  |        |  |  |             +--| (89)
+|  |        |  |  |             |  +----Rhizopus_microsporus_000598|G8of10
+|  |        |  |  |          +--| (69)
+|  |        |  |  |          |  |        +-------Cokeromyces_recurvatus|G8of10
+|  |        |  |  |          |  |     +--| (89)
+|  |        |  |  |          |  |     |  +--Mucor_mucedo_002194|G8of10
+|  |        |  |  |          |  |  +--| (90)
+|  |        |  |  |          |  |  |  |  +----Phycomyces_nitens_002154|G8of10
+|  |        |  |  |          |  |  |  +--| (81)
+|  |        |  |  |          |  |  |     +---Radiomyces_spectabilis|G8of10
+|  |        |  |  |          |  +--| (53)
+|  |        |  |  |          |     +---Lichtheimia_corymbifera|G8of10
+|  |        |  |  +----------| (100)
+|  |        |  |             +------Cunninghamella_bertholletiae|G8of10
+|  |        +--| (60)
+|  |           |               +-----------Cladochytrium_replicatum|d1
+|  |           |            +--| (50)
+|  |           |            |  +----------------------Cladochytrium_replicatum|d3
+|  |           |         +--| (55)
+|  |           |         |  |                    +--OUT_6LCI_A|1
+|  |           |         |  |                 +--| (73)
+|  |           |         |  |                 |  +--Cokeromyces_recurvatus|G1of10
+|  |           |         |  |              +--| (100)
+|  |           |         |  |              |  +--Mucor_mucedo_002194|G1of10
+|  |           |         |  |           +--| (90)
+|  |           |         |  |           |  +--Phycomyces_nitens_002154|G1of10
+|  |           |         |  |        +--| (84)
+|  |           |         |  |        |  +--Radiomyces_spectabilis|G1of10
+|  |           |         |  |     +--| (88)
+|  |           |         |  |     |  |  +-------Cunninghamella_bertholletiae|G1of10
+|  |           |         |  |     |  +--| (81)
+|  |           |         |  |     |     +--Rhizopus_microsporus_000598|G1of10
+|  |           |         |  |  +--| (67)
+|  |           |         |  |  |  +----Backusella_circina_008542|G1of10
+|  |           |         |  +--| (90)
+|  |           |         |     +------Lichtheimia_corymbifera|G1of10
+|  |           |     +---| (79)
+|  |           |     |   |               +--Backusella_circina_008542|G2of10
+|  |           |     |   |            +--| (99)
+|  |           |     |   |            |  +---Rhizopus_microsporus_000598|G2of10
+|  |           |     |   |         +--| (96)
+|  |           |     |   |         |  +---Radiomyces_spectabilis|G2of10
+|  |           |     |   |      +--| (62)
+|  |           |     |   |      |  |     +---------Cunninghamella_bertholletiae|G2of10
+|  |           |     |   |      |  |  +--| (63)
+|  |           |     |   |      |  |  |  +--Phycomyces_nitens_002154|G2of10
+|  |           |     |   |      |  +--| (34)
+|  |           |     |   |      |     +-----Lichtheimia_corymbifera|G2of10
+|  |           |     |   +------| (100)
+|  |           |     |          |  +--Cokeromyces_recurvatus|G2of10
+|  |           |     |          +--| (99)
+|  |           |     |             +--Mucor_mucedo_002194|G2of10
+|  |           |  +--| (28)
+|  |           |  |  |         +----------------------Cladochytrium_replicatum|d2
+|  |           |  |  |      +--| (54)
+|  |           |  |  |      |  +--Lichtheimia_corymbifera|G3of10
+|  |           |  |  |   +--| (58)
+|  |           |  |  |   |  +----Radiomyces_spectabilis|G3of10
+|  |           |  |  +---| (68)
+|  |           |  |      |     +--Backusella_circina_008542|G3of10
+|  |           |  |      |  +--| (100)
+|  |           |  |      |  |  +--Rhizopus_microsporus_000598|G3of10
+|  |           |  |      +--| (50)
+|  |           |  |         |     +--Cokeromyces_recurvatus|G3of10
+|  |           |  |         |  +--| (95)
+|  |           |  |         |  |  +--Mucor_mucedo_002194|G3of10
+|  |           |  |         +--| (66)
+|  |           |  |            |  +---Cunninghamella_bertholletiae|G3of10
+|  |           |  |            +--| (57)
+|  |           |  |               +---Phycomyces_nitens_002154|G3of10
+|  |           +--| (34)
+|  |              |                                                          +**OUT_EparNG|r1
+|  |              |                                                       +**|
+|  |              |                                                       |  +**OUT_EparNG|r3
+|  |              |                                                    +**|
+|  |              |                                                    |  +**OUT_EparNG|r4
+|  |              |                                                 +**|
+|  |              |                                                 |  +**OUT_EparNG|r6
+|  |              |                                              +--|
+|  |              |                                              |  +**OUT_EparNG|r5
+|  |              |                                           +--| (100)
+|  |              |                                           |  +--OUT_EparNG|r2
+|  |              |                   +-----------------------| (100)
+|  |              |                   |                       |     +**OUT_EparNG|r7
+|  |              |                   |                       |  +--|
+|  |              |                   |                       |  |  +**OUT_EparNG|r9
+|  |              |                   |                       +--| (92)
+|  |              |                   |                          +--OUT_EparNG|r8
+|  |              |                +--| (58)
+|  |              |                |  |  +--Backusella_circina_008542|G6of10
+|  |              |                |  +--| (38)
+|  |              |                |     +--Rhizopus_microsporus_000598|G6of10
+|  |              |        +-------| (95)
+|  |              |        |       |              +--Cokeromyces_recurvatus|G6of10
+|  |              |        |       |           +--| (100)
+|  |              |        |       |           |  +--Mucor_mucedo_002194|G6of10
+|  |              |        |       |        +--| (64)
+|  |              |        |       |        |  +--Cunninghamella_bertholletiae|G6of10
+|  |              |        |       |     +--| (61)
+|  |              |        |       |     |  +-----Lichtheimia_corymbifera|G6of10
+|  |              |        |       |  +--| (34)
+|  |              |        |       |  |  +--Phycomyces_nitens_002154|G6of10
+|  |              |        |       +--| (73)
+|  |              |        |          +--Radiomyces_spectabilis|G6of10
+|  |              |     +--| (34)
+|  |              |     |  |             +----Backusella_circina_008542|G10of10
+|  |              |     |  |          +--| (44)
+|  |              |     |  |          |  |     +----------Lichtheimia_corymbifera|G10of10
+|  |              |     |  |          |  |  +--| (63)
+|  |              |     |  |          |  |  |  +-------Rhizopus_microsporus_000598|G10of10
+|  |              |     |  |          |  +--| (57)
+|  |              |     |  |          |     +-------Radiomyces_spectabilis|G10of10
+|  |              |     |  |       +--| (53)
+|  |              |     |  |       |  |   +-------Cokeromyces_recurvatus|G10of10
+|  |              |     |  |       |  +---| (100)
+|  |              |     |  |       |      +--Mucor_mucedo_002194|G10of10
+|  |              |     |  +-------| (100)
+|  |              |     |          |  +-------------Cunninghamella_bertholletiae|G10of10
+|  |              |     |          +--| (65)
+|  |              |     |             +---Phycomyces_nitens_002154|G10of10
+|  |              |  +--| (41)
+|  |              |  |  |                 +--Backusella_circina_008542|G7of10
+|  |              |  |  |              +--| (99)
+|  |              |  |  |              |  +--Rhizopus_microsporus_000598|G7of10
+|  |              |  |  |           +--| (35)
+|  |              |  |  |           |  |  +----Phycomyces_nitens_002154|G7of10
+|  |              |  |  |           |  +--| (34)
+|  |              |  |  |           |     +---Radiomyces_spectabilis|G7of10
+|  |              |  |  |        +--| (48)
+|  |              |  |  |        |  |  +------Cunninghamella_bertholletiae|G7of10
+|  |              |  |  |        |  +--| (75)
+|  |              |  |  |        |     +----Lichtheimia_corymbifera|G7of10
+|  |              |  |  +--------| (100)
+|  |              |  |           |  +---Cokeromyces_recurvatus|G7of10
+|  |              |  |           +--| (96)
+|  |              |  |              +--Mucor_mucedo_002194|G7of10
+|  |              +--| (80)
+|  |                 |                            +----Backusella_circina_008542|G4of10
+|  |                 |                        +---| (100)
+|  |                 |                        |   +----Rhizopus_microsporus_000598|G4of10
+|  |                 |                     +--| (57)
+|  |                 |                     |  +------------Cunninghamella_bertholletiae|G4of10
+|  |                 |                  +--| (69)
+|  |                 |                  |  +------Lichtheimia_corymbifera|G4of10
+|  |                 |               +--| (57)
+|  |                 |               |  +-------Radiomyces_spectabilis|G4of10
+|  |                 |            +--| (91)
+|  |                 |            |  +------Phycomyces_nitens_002154|G4of10
+|  |                 |  +---------| (100)
+|  |                 |  |         |  +-----Cokeromyces_recurvatus|G4of10
+|  |                 |  |         +--| (98)
+|  |                 |  |            +--Mucor_mucedo_002194|G4of10
+|  |                 +--| (55)
+|  |                    |                           +--Backusella_circina_008542|G5of10
+|  |                    |                        +--| (71)
+|  |                    |                        |  +---------Lichtheimia_corymbifera|G5of10
+|  |                    |                     +--| (52)
+|  |                    |                     |  +------Radiomyces_spectabilis|G5of10
+|  |                    |                  +--| (76)
+|  |                    |                  |  +----Rhizopus_microsporus_000598|G5of10
+|  |                    |               +--| (60)
+|  |                    |               |  +-----Phycomyces_nitens_002154|G5of10
+|  |                    |            +--| (78)
+|  |                    |            |  +---------Cunninghamella_bertholletiae|G5of10
+|  |                    |  +---------| (100)
+|  |                    |  |         |  +-----Cokeromyces_recurvatus|G5of10
+|  |                    |  |         +--| (82)
+|  |                    |  |            +----Mucor_mucedo_002194|G5of10
+|  |                    +--| (81)
+|  |                       |                             +-----Backusella_circina_008542|G9of10
+|  |                       |                        +----| (62)
+|  |                       |                        |    +-------Rhizopus_microsporus_000598|G9of10
+|  |                       |                     +--| (34)
+|  |                       |                     |  |        +---Cokeromyces_recurvatus|G9of10
+|  |                       |                     |  |     +--| (83)
+|  |                       |                     |  |     |  +---Mucor_mucedo_002194|G9of10
+|  |                       |                     |  |  +--| (39)
+|  |                       |                     |  |  |  +-----------------Phycomyces_nitens_002154|G9of10
+|  |                       |                     |  +--| (29)
+|  |                       |                     |     +-----------Cunninghamella_bertholletiae|G9of10
+|  |                       |                  +--| (43)
+|  |                       |                  |  +---------Radiomyces_spectabilis|G9of10
+|  |                       +------------------| (100)
+|  |                                          +----Lichtheimia_corymbifera|G9of10
++--| (66)
+|  |       +----Actinomortierella_ambigua|G3of8
+|  +-------| (100)
+|          +--Linnemannia_hyalina|G3of6
+|
++-----Linnemannia_hyalina|G1of6
+
+
+Consensus tree in newick format: 
+
+(Actinomortierella_ambigua|G1of8:0.3629562405,((((Actinomortierella_ambigua|G2of8:0.1329193996,Linnemannia_hyalina|G2of6:0.0720199747)100:0.4169674947,(Actinomortierella_ambigua|G5of8:0.2008810821,Linnemannia_hyalina|G5of6:0.2138087474)99:0.2133421390)58:0.0741975151,((Actinomortierella_ambigua|G4of8:0.1787031687,Linnemannia_hyalina|G4of6:0.1871638200)100:0.8137146818,(((Actinomortierella_ambigua|G6of8:0.4051498955,Linnemannia_hyalina|G6of6:0.3477386213)100:0.6831140264,Actinomortierella_ambigua|G7of8:0.7486452866)45:0.1358938103,(((((((Actinomortierella_ambigua|G8of8:0.6127147524,Cladochytrium_replicatum|dX_227-355:2.3474121203)58:0.0754780459,Cladochytrium_replicatum|d7:1.4364060593)58:0.0791886553,Cladochytrium_replicatum|d5:1.3293329478)44:0.0680731369,Cladochytrium_replicatum|d6:1.3323712543)38:0.0944215840,Cladochytrium_replicatum|d4:1.1080166779)49:0.1045227972,(((Backusella_circina_008542|G8of10:0.2643286430,Rhizopus_microsporus_000598|G8of10:0.4213878370)89:0.1512857914,(((Cokeromyces_recurvatus|G8of10:0.6006597247,Mucor_mucedo_002194|G8of10:0.1891218546)89:0.1394699792,(Phycomyces_nitens_002154|G8of10:0.3743531678,Radiomyces_spectabilis|G8of10:0.2936760954)81:0.1061785013)90:0.1364925296,Lichtheimia_corymbifera|G8of10:0.2917464780)53:0.0387933990)69:0.1354841403,Cunninghamella_bertholletiae|G8of10:0.5333068720)100:0.8220879213)50:0.1609236221,(((((Cladochytrium_replicatum|d1:0.8969201456,Cladochytrium_replicatum|d3:1.7399879381)50:0.0639652296,(((((((OUT_6LCI_A|1:0.0372670665,Cokeromyces_recurvatus|G1of10:0.2154103765)73:0.0511053600,Mucor_mucedo_002194|G1of10:0.0238084582)100:0.2464098413,Phycomyces_nitens_002154|G1of10:0.1802084069)90:0.0895896264,Radiomyces_spectabilis|G1of10:0.2400739147)84:0.0847645738,(Cunninghamella_bertholletiae|G1of10:0.5930890256,Rhizopus_microsporus_000598|G1of10:0.2899239294)81:0.0466771857)88:0.0989112789,Backusella_circina_008542|G1of10:0.3696777971)67:0.0766458645,Lichtheimia_corymbifera|G1of10:0.5162868473)90:0.1057155951)55:0.0520062913,((((Backusella_circina_008542|G2of10:0.2255414896,Rhizopus_microsporus_000598|G2of10:0.3339423342)99:0.2537784135,Radiomyces_spectabilis|G2of10:0.3281096972)96:0.2232232557,((Cunninghamella_bertholletiae|G2of10:0.7355927869,Phycomyces_nitens_002154|G2of10:0.1548682241)63:0.0924127043,Lichtheimia_corymbifera|G2of10:0.5043780048)34:0.0585424592)62:0.0996807206,(Cokeromyces_recurvatus|G2of10:0.2489431699,Mucor_mucedo_002194|G2of10:0.1525937481)99:0.2571199386)100:0.5099968032)79:0.3114660165,(((Cladochytrium_replicatum|d2:1.7044106643,Lichtheimia_corymbifera|G3of10:0.1736597512)54:0.1339156578,Radiomyces_spectabilis|G3of10:0.3740214276)58:0.1495285562,((Backusella_circina_008542|G3of10:0.2576213546,Rhizopus_microsporus_000598|G3of10:0.2379315324)100:0.2714308617,((Cokeromyces_recurvatus|G3of10:0.2574924843,Mucor_mucedo_002194|G3of10:0.1782303407)95:0.1683802847,(Cunninghamella_bertholletiae|G3of10:0.3283798037,Phycomyces_nitens_002154|G3of10:0.3272728202)57:0.0690792294)66:0.1017844531)50:0.0600071862)68:0.3261911112)28:0.1391599475,(((((((((((OUT_EparNG|r1:0.0000000000,OUT_EparNG|r3:0.0000000000):0.0000000000,OUT_EparNG|r4:0.0000000000):0.0000000000,OUT_EparNG|r6:0.0000000000):0.0000000000,OUT_EparNG|r5:0.0000000000):0.0000027199,OUT_EparNG|r2:0.0000027199)100:0.0704123402,((OUT_EparNG|r7:0.0000000000,OUT_EparNG|r9:0.0000000000):0.0000027199,OUT_EparNG|r8:0.0000027199)92:0.0000027330)100:1.7977908624,(Backusella_circina_008542|G6of10:0.2759611427,Rhizopus_microsporus_000598|G6of10:0.1217135266)38:0.0000022940)58:0.0643921234,(((((Cokeromyces_recurvatus|G6of10:0.2784608548,Mucor_mucedo_002194|G6of10:0.1010371922)100:0.2290692927,Cunninghamella_bertholletiae|G6of10:0.2743968162)64:0.0721187153,Lichtheimia_corymbifera|G6of10:0.4537418642)61:0.0655719718,Phycomyces_nitens_002154|G6of10:0.2767237018)34:0.0279319553,Radiomyces_spectabilis|G6of10:0.2575690085)73:0.0770267183)95:0.6229254149,(((Backusella_circina_008542|G10of10:0.3632896643,((Lichtheimia_corymbifera|G10of10:0.8145097852,Rhizopus_microsporus_000598|G10of10:0.6059809888)63:0.0965535591,Radiomyces_spectabilis|G10of10:0.5978920991)57:0.0996086785)44:0.0467480083,(Cokeromyces_recurvatus|G10of10:0.5806991444,Mucor_mucedo_002194|G10of10:0.0831374320)100:0.3128042984)53:0.0714070019,(Cunninghamella_bertholletiae|G10of10:1.0182031693,Phycomyces_nitens_002154|G10of10:0.3313638191)65:0.0970212920)100:0.6110689552)34:0.0688465107,((((Backusella_circina_008542|G7of10:0.2835837682,Rhizopus_microsporus_000598|G7of10:0.1432328035)99:0.2646116386,(Phycomyces_nitens_002154|G7of10:0.3786177203,Radiomyces_spectabilis|G7of10:0.3430303940)34:0.0484310583)35:0.0535017592,(Cunninghamella_bertholletiae|G7of10:0.5147198356,Lichtheimia_corymbifera|G7of10:0.4205114723)75:0.1124159223)48:0.1095263297,(Cokeromyces_recurvatus|G7of10:0.3000041695,Mucor_mucedo_002194|G7of10:0.2715261940)96:0.2364356948)100:0.6832534164)41:0.0879399725,(((((((Backusella_circina_008542|G4of10:0.3818382911,Rhizopus_microsporus_000598|G4of10:0.3707673445)100:0.2965624618,Cunninghamella_bertholletiae|G4of10:0.9693410061)57:0.0734616299,Lichtheimia_corymbifera|G4of10:0.5580099894)69:0.1296901639,Radiomyces_spectabilis|G4of10:0.5885544871)57:0.0476453100,Phycomyces_nitens_002154|G4of10:0.5269593803)91:0.2271827528,(Cokeromyces_recurvatus|G4of10:0.4484006995,Mucor_mucedo_002194|G4of10:0.2196456400)98:0.2147346155)100:0.7780191403,(((((((Backusella_circina_008542|G5of10:0.2737204202,Lichtheimia_corymbifera|G5of10:0.7861662577)71:0.1783197710,Radiomyces_spectabilis|G5of10:0.5254772086)52:0.0845605536,Rhizopus_microsporus_000598|G5of10:0.3823995942)76:0.2043188032,Phycomyces_nitens_002154|G5of10:0.4912740400)60:0.1646105875,Cunninghamella_bertholletiae|G5of10:0.7654156480)78:0.1303151463,(Cokeromyces_recurvatus|G5of10:0.4509060896,Mucor_mucedo_002194|G5of10:0.4018824962)82:0.1432960579)100:0.7532286050,((((Backusella_circina_008542|G9of10:0.5017408434,Rhizopus_microsporus_000598|G9of10:0.6032217337)62:0.3859397168,(((Cokeromyces_recurvatus|G9of10:0.3348058990,Mucor_mucedo_002194|G9of10:0.2913790588)83:0.1786981136,Phycomyces_nitens_002154|G9of10:1.3100485882)39:0.1316850280,Cunninghamella_bertholletiae|G9of10:0.8982922867)29:0.0729982540)34:0.1126845170,Radiomyces_spectabilis|G9of10:0.7871981012)43:0.0762968069,Lichtheimia_corymbifera|G9of10:0.4026525126)100:1.4161076399)81:0.2128001934)55:0.1326069348)80:0.1699199074)34:0.0913217199)60:0.1636752666)54:0.0966758994)49:0.1092087319)48:0.1107582009,(Actinomortierella_ambigua|G3of8:0.3731256500,Linnemannia_hyalina|G3of6:0.1242639185)100:0.6410917974)66:0.1479618203,Linnemannia_hyalina|G1of6:0.4952256403);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /scratch/jstajich/33443038/rar_9/t.treefile -m "Q.yeast+R7{0.0382758,0.0661375,0.0554867,0.187094,0.0706004,0.356771,0.173823,0.568904,0.162441,0.920303,0.377487,1.24384,0.121887,2.00173}" --length 143
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s task_9.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s task_9.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 22:13:50 2026
+Total CPU time used: 1684.590977 seconds (0h:28m:4s)
+Total wall-clock time used: 431.9289489 seconds (0h:7m:11s)
+

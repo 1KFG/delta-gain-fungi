@@ -1,0 +1,503 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: task_5.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261222
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 92 sequences with 143 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 141
+Number of distinct site patterns: 143
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.yeast+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.0561,0.0876) (0.0069,0.1781) (0.0898,0.3375) (0.1496,0.5465) (0.3183,0.9429) (0.3553,1.4836) (0.0240,2.2712)
+
+ Category  Relative_rate  Proportion
+  1         0.0876         0.0561
+  2         0.1781         0.0069
+  3         0.3375         0.0898
+  4         0.5465         0.1496
+  5         0.9429         0.3183
+  6         1.4836         0.3553
+  7         2.2712         0.0240
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -17324.5361 (s.e. 525.7065)
+Unconstrained log-likelihood (without tree): -709.6868
+Number of free parameters (#branches + #model parameters): 183
+Akaike information criterion (AIC) score: 35015.0722
+Corrected Akaike information criterion (AICc) score: 102359.0722
+Bayesian information criterion (BIC) score: 35557.2727
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 183
+Sample size (n, alignment length): 143
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 56.2062
+Sum of internal branch lengths: 19.9056 (35.4153% of tree length)
+
+WARNING: 1 near-zero internal branches (<0.0070) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Actinomortierella_ambigua|G1of8' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++----Actinomortierella_ambigua|G1of8
+|
+|             +--Actinomortierella_ambigua|G2of8
+|        +----| (100)
+|        |    +--Linnemannia_hyalina|G2of6
+|     +--| (19)
+|     |  |     +--Actinomortierella_ambigua|G5of8
+|     |  |  +--| (90)
+|     |  |  |  +--Linnemannia_hyalina|G5of6
+|     |  +--| (25)
+|     |     |                      +--------Actinomortierella_ambigua|G8of8
+|     |     |                   +--| (37)
+|     |     |                   |  +-----------------------------Cladochytrium_replicatum|dX_227-355
+|     |     |                +--| (46)
+|     |     |                |  +------------------Cladochytrium_replicatum|d7
+|     |     |             +--| (38)
+|     |     |             |  +------------------Cladochytrium_replicatum|d5
+|     |     |          +--| (43)
+|     |     |          |  +------------------Cladochytrium_replicatum|d6
+|     |     |       +--| (45)
+|     |     |       |  |  +------------------------Cladochytrium_replicatum|d2
+|     |     |       |  +--| (43)
+|     |     |       |     +-----------Cladochytrium_replicatum|d4
+|     |     |    +--| (21)
+|     |     |    |  |  +----------------------Cladochytrium_replicatum|d3
+|     |     |    |  +--| (16)
+|     |     |    |     |                                 +**OUT_EparNG|r1
+|     |     |    |     |                              +--| (100)
+|     |     |    |     |                              |  +**OUT_EparNG|r2
+|     |     |    |     |           +------------------| (100)
+|     |     |    |     |           |                  |  +**OUT_EparNG|r7
+|     |     |    |     |           |                  +**| (93)
+|     |     |    |     |           |                     +**OUT_EparNG|r8
+|     |     |    |     |        +--| (74)
+|     |     |    |     |        |  |          +--Choanephora_cucurbitarum_005604|G6of10
+|     |     |    |     |        |  |       +--| (91)
+|     |     |    |     |        |  |       |  +--Cokeromyces_recurvatus|G6of10
+|     |     |    |     |        |  |    +--| (98)
+|     |     |    |     |        |  |    |  +--Mucor_mucedo_002194|G6of10
+|     |     |    |     |        |  +----| (76)
+|     |     |    |     |        |       |  +--Phycomyces_blakesleeanus_009386|G6of10
+|     |     |    |     |        |       +--| (41)
+|     |     |    |     |        |          |  +----Pilobolus_umbonatus_000695|G6of10
+|     |     |    |     |        |          +--| (48)
+|     |     |    |     |        |             +---Saksenaea_oblongispora_007266|G6of10
+|     |     |    |     |     +--| (38)
+|     |     |    |     |     |  |             +---Choanephora_cucurbitarum_005604|G10of10
+|     |     |    |     |     |  |          +--| (96)
+|     |     |    |     |     |  |          |  |  +------Cokeromyces_recurvatus|G10of10
+|     |     |    |     |     |  |          |  +--| (89)
+|     |     |    |     |     |  |          |     +--Mucor_mucedo_002194|G10of10
+|     |     |    |     |     |  |       +--| (79)
+|     |     |    |     |     |  |       |  |  +----Pilobolus_umbonatus_000695|G10of10
+|     |     |    |     |     |  |       |  +--| (88)
+|     |     |    |     |     |  |       |     +----Saksenaea_oblongispora_007266|G10of10
+|     |     |    |     |     |  +-------| (100)
+|     |     |    |     |     |          +----Phycomyces_blakesleeanus_009386|G10of10
+|     |     |    |     |  +--| (37)
+|     |     |    |     |  |  |           +--Choanephora_cucurbitarum_005604|G7of10
+|     |     |    |     |  |  |        +--| (94)
+|     |     |    |     |  |  |        |  |  +---Cokeromyces_recurvatus|G7of10
+|     |     |    |     |  |  |        |  +--| (49)
+|     |     |    |     |  |  |        |     +---Mucor_mucedo_002194|G7of10
+|     |     |    |     |  |  +--------| (100)
+|     |     |    |     |  |           |     +----Phycomyces_blakesleeanus_009386|G7of10
+|     |     |    |     |  |           |  +--| (63)
+|     |     |    |     |  |           |  |  +----Saksenaea_oblongispora_007266|G7of10
+|     |     |    |     |  |           +--| (96)
+|     |     |    |     |  |              +---Pilobolus_umbonatus_000695|G7of10
+|     |     |    |     +--| (54)
+|     |     |    |        |              +-----Choanephora_cucurbitarum_005604|G4of10
+|     |     |    |        |           +--| (76)
+|     |     |    |        |           |  |  +-----Cokeromyces_recurvatus|G4of10
+|     |     |    |        |           |  +--| (90)
+|     |     |    |        |           |     +--Mucor_mucedo_002194|G4of10
+|     |     |    |        |  +--------| (100)
+|     |     |    |        |  |        |     +--Phycomyces_blakesleeanus_009386|G4of10
+|     |     |    |        |  |        |  +--| (64)
+|     |     |    |        |  |        |  |  +-----------Pilobolus_umbonatus_000695|G4of10
+|     |     |    |        |  |        +--| (90)
+|     |     |    |        |  |           +-------Saksenaea_oblongispora_007266|G4of10
+|     |     |    |        +--| (51)
+|     |     |    |           |                   +-----Choanephora_cucurbitarum_005604|G5of10
+|     |     |    |           |                +--| (55)
+|     |     |    |           |                |  +--Mucor_mucedo_002194|G5of10
+|     |     |    |           |             +--| (53)
+|     |     |    |           |             |  +-----Cokeromyces_recurvatus|G5of10
+|     |     |    |           |  +----------| (100)
+|     |     |    |           |  |          |   +-------Phycomyces_blakesleeanus_009386|G5of10
+|     |     |    |           |  |          +---| (95)
+|     |     |    |           |  |              |  +---Pilobolus_umbonatus_000695|G5of10
+|     |     |    |           |  |              +--| (87)
+|     |     |    |           |  |                 +----Saksenaea_oblongispora_007266|G5of10
+|     |     |    |           +--| (71)
+|     |     |    |              |                            +--Choanephora_cucurbitarum_005604|G9of10
+|     |     |    |              |                        +---| (77)
+|     |     |    |              |                        |   |  +------Cokeromyces_recurvatus|G9of10
+|     |     |    |              |                        |   +--| (66)
+|     |     |    |              |                        |      +--Mucor_mucedo_002194|G9of10
+|     |     |    |              |                     +--| (69)
+|     |     |    |              |                     |  +----Phycomyces_blakesleeanus_009386|G9of10
+|     |     |    |              |             +-------| (98)
+|     |     |    |              |             |       +-----Saksenaea_oblongispora_007266|G9of10
+|     |     |    |              +-------------| (100)
+|     |     |    |                            +-----------Pilobolus_umbonatus_000695|G9of10
+|     |     +----| (79)
+|     |          |           +------------Cladochytrium_replicatum|d1
+|     |          |        +--| (28)
+|     |          |        |  |                     +---Choanephora_cucurbitarum_005604|G8of10
+|     |          |        |  |                  +--| (53)
+|     |          |        |  |                  |  +--Mucor_mucedo_002194|G8of10
+|     |          |        |  |               +--| (94)
+|     |          |        |  |               |  +-------Cokeromyces_recurvatus|G8of10
+|     |          |        |  |            +--| (57)
+|     |          |        |  |            |  +----Phycomyces_blakesleeanus_009386|G8of10
+|     |          |        |  |         +--| (89)
+|     |          |        |  |         |  +---Saksenaea_oblongispora_007266|G8of10
+|     |          |        |  +---------| (100)
+|     |          |        |            +------Pilobolus_umbonatus_000695|G8of10
+|     |          |     +--| (38)
+|     |          |     |  |              +--OUT_6LCI_A|1
+|     |          |     |  |           +--| (96)
+|     |          |     |  |           |  +--Mucor_mucedo_002194|G1of10
+|     |          |     |  |        +--| (96)
+|     |          |     |  |        |  +--Cokeromyces_recurvatus|G1of10
+|     |          |     |  |     +--| (99)
+|     |          |     |  |     |  +--Choanephora_cucurbitarum_005604|G1of10
+|     |          |     |  |  +--| (78)
+|     |          |     |  |  |  +--Phycomyces_blakesleeanus_009386|G1of10
+|     |          |     |  +--| (97)
+|     |          |     |     |  +------Pilobolus_umbonatus_000695|G1of10
+|     |          |     |     +--| (92)
+|     |          |     |        +--Saksenaea_oblongispora_007266|G1of10
+|     |          |  +--| (50)
+|     |          |  |  |           +--Choanephora_cucurbitarum_005604|G2of10
+|     |          |  |  |        +--| (92)
+|     |          |  |  |        |  |  +--Cokeromyces_recurvatus|G2of10
+|     |          |  |  |        |  +--| (83)
+|     |          |  |  |        |     +--Mucor_mucedo_002194|G2of10
+|     |          |  |  +--------| (100)
+|     |          |  |           |  +--Phycomyces_blakesleeanus_009386|G2of10
+|     |          |  |           +--| (92)
+|     |          |  |              |  +--------Pilobolus_umbonatus_000695|G2of10
+|     |          |  |              +--| (98)
+|     |          |  |                 +----Saksenaea_oblongispora_007266|G2of10
+|     |          +--| (20)
+|     |             |           +--Choanephora_cucurbitarum_005604|G3of10
+|     |             |        +--| (85)
+|     |             |        |  +--Mucor_mucedo_002194|G3of10
+|     |             |     +--| (96)
+|     |             |     |  +--Cokeromyces_recurvatus|G3of10
+|     |             |  +--| (86)
+|     |             |  |  |  +--Phycomyces_blakesleeanus_009386|G3of10
+|     |             |  |  +--| (80)
+|     |             |  |     +---Saksenaea_oblongispora_007266|G3of10
+|     |             +--| (84)
+|     |                +--------Pilobolus_umbonatus_000695|G3of10
+|  +--| (39)
+|  |  |           +--Actinomortierella_ambigua|G4of8
+|  |  +-----------| (100)
+|  |              +--Linnemannia_hyalina|G4of6
++--| (63)
+|  |          +----Actinomortierella_ambigua|G3of8
+|  |  +-------| (100)
+|  |  |       +--Linnemannia_hyalina|G3of6
+|  +--| (18)
+|     |           +----Actinomortierella_ambigua|G6of8
+|     |  +--------| (100)
+|     |  |        +----Linnemannia_hyalina|G6of6
+|     +--| (45)
+|        +----------Actinomortierella_ambigua|G7of8
+|
++-----Linnemannia_hyalina|G1of6
+
+Tree in newick format:
+
+(Actinomortierella_ambigua|G1of8:0.3668330116,((((Actinomortierella_ambigua|G2of8:0.1276965799,Linnemannia_hyalina|G2of6:0.0788089636)100:0.3709451726,((Actinomortierella_ambigua|G5of8:0.1837526668,Linnemannia_hyalina|G5of6:0.2343591447)90:0.1363502190,(((((((Actinomortierella_ambigua|G8of8:0.6460978233,Cladochytrium_replicatum|dX_227-355:2.1031222046)37:0.0479945631,Cladochytrium_replicatum|d7:1.3780219410)46:0.0920969086,Cladochytrium_replicatum|d5:1.3481080456)38:0.0263810429,Cladochytrium_replicatum|d6:1.3686677148)43:0.2109816229,(Cladochytrium_replicatum|d2:1.7625539272,Cladochytrium_replicatum|d4:0.9102184204)43:0.1869481705)45:0.2067212548,(Cladochytrium_replicatum|d3:1.6625772316,((((((OUT_EparNG|r1:0.0000010080,OUT_EparNG|r2:0.0000027220)100:0.0694803302,(OUT_EparNG|r7:0.0000022234,OUT_EparNG|r8:0.0000021726)93:0.0000023155)100:1.3661178810,(((Choanephora_cucurbitarum_005604|G6of10:0.2466688774,Cokeromyces_recurvatus|G6of10:0.2003552935)91:0.0715890808,Mucor_mucedo_002194|G6of10:0.1142125883)98:0.1682662471,(Phycomyces_blakesleeanus_009386|G6of10:0.2643736236,(Pilobolus_umbonatus_000695|G6of10:0.3915094282,Saksenaea_oblongispora_007266|G6of10:0.3452431074)48:0.1107744946)41:0.1244556352)76:0.4084859065)74:0.0578907399,(((Choanephora_cucurbitarum_005604|G10of10:0.2848793497,(Cokeromyces_recurvatus|G10of10:0.4974249416,Mucor_mucedo_002194|G10of10:0.1756768587)89:0.0803146711)96:0.2180520457,(Pilobolus_umbonatus_000695|G10of10:0.3924104957,Saksenaea_oblongispora_007266|G10of10:0.4149437345)88:0.1416621153)79:0.1537255419,Phycomyces_blakesleeanus_009386|G10of10:0.3541685617)100:0.6078739863)38:0.1503119241,((Choanephora_cucurbitarum_005604|G7of10:0.1561497972,(Cokeromyces_recurvatus|G7of10:0.2837705083,Mucor_mucedo_002194|G7of10:0.3055190740)49:0.0505416696)94:0.1974391090,((Phycomyces_blakesleeanus_009386|G7of10:0.3918231106,Saksenaea_oblongispora_007266|G7of10:0.3841726102)63:0.0839586019,Pilobolus_umbonatus_000695|G7of10:0.3045736661)96:0.1608079513)100:0.6824811408)37:0.1096370902,(((Choanephora_cucurbitarum_005604|G4of10:0.4833509434,(Cokeromyces_recurvatus|G4of10:0.4392823189,Mucor_mucedo_002194|G4of10:0.2086541845)90:0.1356509939)76:0.1474176149,((Phycomyces_blakesleeanus_009386|G4of10:0.2673743182,Pilobolus_umbonatus_000695|G4of10:0.8911612717)64:0.1304459674,Saksenaea_oblongispora_007266|G4of10:0.5668306112)90:0.1917335219)100:0.6917992378,((((Choanephora_cucurbitarum_005604|G5of10:0.4252609518,Mucor_mucedo_002194|G5of10:0.2257561899)55:0.1786898782,Cokeromyces_recurvatus|G5of10:0.4407004556)53:0.1840834610,(Phycomyces_blakesleeanus_009386|G5of10:0.5742343419,(Pilobolus_umbonatus_000695|G5of10:0.3463455470,Saksenaea_oblongispora_007266|G5of10:0.4065763557)87:0.2709045840)95:0.3307501281)100:0.7842561116,((((Choanephora_cucurbitarum_005604|G9of10:0.1781567616,(Cokeromyces_recurvatus|G9of10:0.5325047819,Mucor_mucedo_002194|G9of10:0.1118562096)66:0.1393341591)77:0.2873177699,Phycomyces_blakesleeanus_009386|G9of10:0.3511901118)69:0.2599417348,Saksenaea_oblongispora_007266|G9of10:0.4265465841)98:0.6199672595,Pilobolus_umbonatus_000695|G9of10:0.8752211362)100:1.0028232720)71:0.1251828707)51:0.1705780658)54:0.1311614110)16:0.0105446094)21:0.0613565276,((((Cladochytrium_replicatum|d1:0.9482968681,(((((Choanephora_cucurbitarum_005604|G8of10:0.2999574742,Mucor_mucedo_002194|G8of10:0.1522443300)53:0.0450560082,Cokeromyces_recurvatus|G8of10:0.6080425872)94:0.1726787409,Phycomyces_blakesleeanus_009386|G8of10:0.3725396000)57:0.1024990894,Saksenaea_oblongispora_007266|G8of10:0.3267153128)89:0.2676112288,Pilobolus_umbonatus_000695|G8of10:0.5133681782)100:0.7294990318)28:0.0850812610,(((((OUT_6LCI_A|1:0.0546587963,Mucor_mucedo_002194|G1of10:0.0604463126)96:0.0875308061,Cokeromyces_recurvatus|G1of10:0.1439328526)96:0.0797994308,Choanephora_cucurbitarum_005604|G1of10:0.0556794431)99:0.1652378067,Phycomyces_blakesleeanus_009386|G1of10:0.1918291618)78:0.0679753950,(Pilobolus_umbonatus_000695|G1of10:0.5346355647,Saksenaea_oblongispora_007266|G1of10:0.1983693611)92:0.1153779347)97:0.2336071695)38:0.0630421106,((Choanephora_cucurbitarum_005604|G2of10:0.1850248502,(Cokeromyces_recurvatus|G2of10:0.2366795748,Mucor_mucedo_002194|G2of10:0.1678489612)83:0.0768379377)92:0.1498553397,(Phycomyces_blakesleeanus_009386|G2of10:0.1761658236,(Pilobolus_umbonatus_000695|G2of10:0.6302805632,Saksenaea_oblongispora_007266|G2of10:0.3515859613)98:0.2274234501)92:0.2127499240)100:0.6670005838)50:0.2786135882,((((Choanephora_cucurbitarum_005604|G3of10:0.1484260780,Mucor_mucedo_002194|G3of10:0.1596330577)85:0.1045676100,Cokeromyces_recurvatus|G3of10:0.1756863883)96:0.1676108220,(Phycomyces_blakesleeanus_009386|G3of10:0.2461296975,Saksenaea_oblongispora_007266|G3of10:0.3148404787)80:0.0820401307)86:0.1109075411,Pilobolus_umbonatus_000695|G3of10:0.6376007422)84:0.1899567499)20:0.1472508263)79:0.3877059999)25:0.1323387324)19:0.0884015539,(Actinomortierella_ambigua|G4of8:0.1995653972,Linnemannia_hyalina|G4of6:0.1705124476)100:0.8465134879)39:0.1135610664,((Actinomortierella_ambigua|G3of8:0.3676560291,Linnemannia_hyalina|G3of6:0.1318957699)100:0.5895683175,((Actinomortierella_ambigua|G6of8:0.3804090881,Linnemannia_hyalina|G6of6:0.3806718941)100:0.6858443699,Actinomortierella_ambigua|G7of8:0.7942563997)45:0.1898512068)18:0.0265260465)63:0.1387379002,Linnemannia_hyalina|G1of6:0.4858571157);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -17327.084889
+Robinson-Foulds distance between ML tree and consensus tree: 8
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++----Actinomortierella_ambigua|G1of8
+|
+|                 +--Actinomortierella_ambigua|G2of8
+|           +-----| (100)
+|           |     +--Linnemannia_hyalina|G2of6
+|        +--| (21)
+|        |  |  +--Actinomortierella_ambigua|G5of8
+|        |  +--| (90)
+|        |     +--Linnemannia_hyalina|G5of6
+|     +--| (39)
+|     |  |             +--Actinomortierella_ambigua|G4of8
+|     |  |  +----------| (100)
+|     |  |  |          +--Linnemannia_hyalina|G4of6
+|     |  +--| (29)
+|     |     |                     +--------Actinomortierella_ambigua|G8of8
+|     |     |                  +--| (37)
+|     |     |                  |  +-----------------------------Cladochytrium_replicatum|dX_227-355
+|     |     |               +--| (46)
+|     |     |               |  +-------------------Cladochytrium_replicatum|d7
+|     |     |            +--| (38)
+|     |     |            |  +------------------Cladochytrium_replicatum|d5
+|     |     |         +--| (43)
+|     |     |         |  +-------------------Cladochytrium_replicatum|d6
+|     |     |      +--| (45)
+|     |     |      |  |  +------------------------Cladochytrium_replicatum|d2
+|     |     |      |  +--| (43)
+|     |     |      |     +------------Cladochytrium_replicatum|d4
+|     |     |   +--| (21)
+|     |     |   |  |  +-----------------------Cladochytrium_replicatum|d3
+|     |     |   |  +--| (16)
+|     |     |   |     |                                             +**OUT_EparNG|r1
+|     |     |   |     |                                          +**|
+|     |     |   |     |                                          |  +**OUT_EparNG|r6
+|     |     |   |     |                                       +**|
+|     |     |   |     |                                       |  +**OUT_EparNG|r4
+|     |     |   |     |                                    +**|
+|     |     |   |     |                                    |  +**OUT_EparNG|r5
+|     |     |   |     |                                 +--|
+|     |     |   |     |                                 |  +**OUT_EparNG|r3
+|     |     |   |     |                              +--| (100)
+|     |     |   |     |                              |  +--OUT_EparNG|r2
+|     |     |   |     |           +------------------| (100)
+|     |     |   |     |           |                  |     +**OUT_EparNG|r7
+|     |     |   |     |           |                  |  +--|
+|     |     |   |     |           |                  |  |  +**OUT_EparNG|r9
+|     |     |   |     |           |                  +--| (93)
+|     |     |   |     |           |                     +--OUT_EparNG|r8
+|     |     |   |     |        +--| (74)
+|     |     |   |     |        |  |          +--Choanephora_cucurbitarum_005604|G6of10
+|     |     |   |     |        |  |       +--| (91)
+|     |     |   |     |        |  |       |  +--Cokeromyces_recurvatus|G6of10
+|     |     |   |     |        |  |    +--| (98)
+|     |     |   |     |        |  |    |  +--Mucor_mucedo_002194|G6of10
+|     |     |   |     |        |  +----| (76)
+|     |     |   |     |        |       |  +--Phycomyces_blakesleeanus_009386|G6of10
+|     |     |   |     |        |       +--| (41)
+|     |     |   |     |        |          |  +----Pilobolus_umbonatus_000695|G6of10
+|     |     |   |     |        |          +--| (48)
+|     |     |   |     |        |             +----Saksenaea_oblongispora_007266|G6of10
+|     |     |   |     |     +--| (38)
+|     |     |   |     |     |  |             +---Choanephora_cucurbitarum_005604|G10of10
+|     |     |   |     |     |  |          +--| (96)
+|     |     |   |     |     |  |          |  |  +------Cokeromyces_recurvatus|G10of10
+|     |     |   |     |     |  |          |  +--| (89)
+|     |     |   |     |     |  |          |     +--Mucor_mucedo_002194|G10of10
+|     |     |   |     |     |  |       +--| (79)
+|     |     |   |     |     |  |       |  |  +----Pilobolus_umbonatus_000695|G10of10
+|     |     |   |     |     |  |       |  +--| (88)
+|     |     |   |     |     |  |       |     +-----Saksenaea_oblongispora_007266|G10of10
+|     |     |   |     |     |  +-------| (100)
+|     |     |   |     |     |          +----Phycomyces_blakesleeanus_009386|G10of10
+|     |     |   |     |  +--| (37)
+|     |     |   |     |  |  |           +--Choanephora_cucurbitarum_005604|G7of10
+|     |     |   |     |  |  |        +--| (94)
+|     |     |   |     |  |  |        |  |  +---Cokeromyces_recurvatus|G7of10
+|     |     |   |     |  |  |        |  +--| (49)
+|     |     |   |     |  |  |        |     +---Mucor_mucedo_002194|G7of10
+|     |     |   |     |  |  +--------| (100)
+|     |     |   |     |  |           |     +----Phycomyces_blakesleeanus_009386|G7of10
+|     |     |   |     |  |           |  +--| (63)
+|     |     |   |     |  |           |  |  +----Saksenaea_oblongispora_007266|G7of10
+|     |     |   |     |  |           +--| (96)
+|     |     |   |     |  |              +---Pilobolus_umbonatus_000695|G7of10
+|     |     |   |     +--| (54)
+|     |     |   |        |               +------Choanephora_cucurbitarum_005604|G4of10
+|     |     |   |        |            +--| (76)
+|     |     |   |        |            |  |  +-----Cokeromyces_recurvatus|G4of10
+|     |     |   |        |            |  +--| (90)
+|     |     |   |        |            |     +--Mucor_mucedo_002194|G4of10
+|     |     |   |        |  +---------| (100)
+|     |     |   |        |  |         |     +--Phycomyces_blakesleeanus_009386|G4of10
+|     |     |   |        |  |         |  +--| (64)
+|     |     |   |        |  |         |  |  +-----------Pilobolus_umbonatus_000695|G4of10
+|     |     |   |        |  |         +--| (90)
+|     |     |   |        |  |            +-------Saksenaea_oblongispora_007266|G4of10
+|     |     |   |        +--| (51)
+|     |     |   |           |                   +-----Choanephora_cucurbitarum_005604|G5of10
+|     |     |   |           |                +--| (55)
+|     |     |   |           |                |  +--Mucor_mucedo_002194|G5of10
+|     |     |   |           |             +--| (53)
+|     |     |   |           |             |  +-----Cokeromyces_recurvatus|G5of10
+|     |     |   |           |  +----------| (100)
+|     |     |   |           |  |          |   +-------Phycomyces_blakesleeanus_009386|G5of10
+|     |     |   |           |  |          +---| (95)
+|     |     |   |           |  |              |  +----Pilobolus_umbonatus_000695|G5of10
+|     |     |   |           |  |              +--| (87)
+|     |     |   |           |  |                 +----Saksenaea_oblongispora_007266|G5of10
+|     |     |   |           +--| (71)
+|     |     |   |              |                             +--Choanephora_cucurbitarum_005604|G9of10
+|     |     |   |              |                         +---| (77)
+|     |     |   |              |                         |   |  +------Cokeromyces_recurvatus|G9of10
+|     |     |   |              |                         |   +--| (66)
+|     |     |   |              |                         |      +--Mucor_mucedo_002194|G9of10
+|     |     |   |              |                      +--| (69)
+|     |     |   |              |                      |  +----Phycomyces_blakesleeanus_009386|G9of10
+|     |     |   |              |             +--------| (98)
+|     |     |   |              |             |        +-----Saksenaea_oblongispora_007266|G9of10
+|     |     |   |              +-------------| (100)
+|     |     |   |                            +-----------Pilobolus_umbonatus_000695|G9of10
+|     |     +---| (79)
+|     |         |           +-------------Cladochytrium_replicatum|d1
+|     |         |        +--| (43)
+|     |         |        |  |              +--OUT_6LCI_A|1
+|     |         |        |  |           +--| (96)
+|     |         |        |  |           |  +--Mucor_mucedo_002194|G1of10
+|     |         |        |  |        +--| (96)
+|     |         |        |  |        |  +--Cokeromyces_recurvatus|G1of10
+|     |         |        |  |     +--| (99)
+|     |         |        |  |     |  +--Choanephora_cucurbitarum_005604|G1of10
+|     |         |        |  |  +--| (78)
+|     |         |        |  |  |  +--Phycomyces_blakesleeanus_009386|G1of10
+|     |         |        |  +--| (97)
+|     |         |        |     |  +------Pilobolus_umbonatus_000695|G1of10
+|     |         |        |     +--| (92)
+|     |         |        |        +--Saksenaea_oblongispora_007266|G1of10
+|     |         |     +--| (38)
+|     |         |     |  |                      +---Choanephora_cucurbitarum_005604|G8of10
+|     |         |     |  |                   +--| (53)
+|     |         |     |  |                   |  +--Mucor_mucedo_002194|G8of10
+|     |         |     |  |                +--| (94)
+|     |         |     |  |                |  +-------Cokeromyces_recurvatus|G8of10
+|     |         |     |  |             +--| (57)
+|     |         |     |  |             |  +----Phycomyces_blakesleeanus_009386|G8of10
+|     |         |     |  |          +--| (89)
+|     |         |     |  |          |  +---Saksenaea_oblongispora_007266|G8of10
+|     |         |     |  +----------| (100)
+|     |         |     |             +------Pilobolus_umbonatus_000695|G8of10
+|     |         |  +--| (50)
+|     |         |  |  |           +--Choanephora_cucurbitarum_005604|G2of10
+|     |         |  |  |        +--| (92)
+|     |         |  |  |        |  |  +--Cokeromyces_recurvatus|G2of10
+|     |         |  |  |        |  +--| (83)
+|     |         |  |  |        |     +--Mucor_mucedo_002194|G2of10
+|     |         |  |  +--------| (100)
+|     |         |  |           |  +--Phycomyces_blakesleeanus_009386|G2of10
+|     |         |  |           +--| (92)
+|     |         |  |              |  +--------Pilobolus_umbonatus_000695|G2of10
+|     |         |  |              +--| (98)
+|     |         |  |                 +----Saksenaea_oblongispora_007266|G2of10
+|     |         +--| (20)
+|     |            |           +--Choanephora_cucurbitarum_005604|G3of10
+|     |            |        +--| (85)
+|     |            |        |  +--Mucor_mucedo_002194|G3of10
+|     |            |     +--| (96)
+|     |            |     |  +--Cokeromyces_recurvatus|G3of10
+|     |            |  +--| (86)
+|     |            |  |  |  +--Phycomyces_blakesleeanus_009386|G3of10
+|     |            |  |  +--| (80)
+|     |            |  |     +---Saksenaea_oblongispora_007266|G3of10
+|     |            +--| (84)
+|     |               +--------Pilobolus_umbonatus_000695|G3of10
+|  +--| (21)
+|  |  |           +----Actinomortierella_ambigua|G6of8
+|  |  |  +--------| (100)
+|  |  |  |        +----Linnemannia_hyalina|G6of6
+|  |  +--| (45)
+|  |     +----------Actinomortierella_ambigua|G7of8
++--| (63)
+|  |        +----Actinomortierella_ambigua|G3of8
+|  +--------| (100)
+|           +--Linnemannia_hyalina|G3of6
+|
++------Linnemannia_hyalina|G1of6
+
+
+Consensus tree in newick format: 
+
+(Actinomortierella_ambigua|G1of8:0.3736398717,(((((Actinomortierella_ambigua|G2of8:0.1290751199,Linnemannia_hyalina|G2of6:0.0773102498)100:0.4143042635,(Actinomortierella_ambigua|G5of8:0.1996851935,Linnemannia_hyalina|G5of6:0.2178217821)90:0.1902069523)21:0.0321753571,((Actinomortierella_ambigua|G4of8:0.1895966366,Linnemannia_hyalina|G4of6:0.1801867726)100:0.7834981276,(((((((Actinomortierella_ambigua|G8of8:0.6400075021,Cladochytrium_replicatum|dX_227-355:2.1265139810)37:0.0511551310,Cladochytrium_replicatum|d7:1.3799110274)46:0.0926833546,Cladochytrium_replicatum|d5:1.3533760927)38:0.0316016507,Cladochytrium_replicatum|d6:1.3747542481)43:0.1916876214,(Cladochytrium_replicatum|d2:1.7434615570,Cladochytrium_replicatum|d4:0.9228985779)43:0.2046829950)45:0.1955767822,(Cladochytrium_replicatum|d3:1.6832505412,((((((((((OUT_EparNG|r1:0.0000000000,OUT_EparNG|r6:0.0000000000):0.0000000000,OUT_EparNG|r4:0.0000000000):0.0000000000,OUT_EparNG|r5:0.0000000000):0.0000000000,OUT_EparNG|r3:0.0000000000):0.0000027199,OUT_EparNG|r2:0.0000027199)100:0.0697670613,((OUT_EparNG|r7:0.0000000000,OUT_EparNG|r9:0.0000000000):0.0000027199,OUT_EparNG|r8:0.0000027199)93:0.0000024719)100:1.3383245264,(((Choanephora_cucurbitarum_005604|G6of10:0.2467476541,Cokeromyces_recurvatus|G6of10:0.2006069016)91:0.0718138487,Mucor_mucedo_002194|G6of10:0.1142194715)98:0.1664114850,(Phycomyces_blakesleeanus_009386|G6of10:0.2654217315,(Pilobolus_umbonatus_000695|G6of10:0.3924815815,Saksenaea_oblongispora_007266|G6of10:0.3449941690)48:0.1102875770)41:0.1254344762)76:0.4065474982)74:0.0709642633,(((Choanephora_cucurbitarum_005604|G10of10:0.2850839679,(Cokeromyces_recurvatus|G10of10:0.4981219043,Mucor_mucedo_002194|G10of10:0.1755621146)89:0.0801758332)96:0.2173175478,(Pilobolus_umbonatus_000695|G10of10:0.3933469781,Saksenaea_oblongispora_007266|G10of10:0.4149853903)88:0.1424492575)79:0.1510689166,Phycomyces_blakesleeanus_009386|G10of10:0.3582847331)100:0.6014650372)38:0.1438726594,((Choanephora_cucurbitarum_005604|G7of10:0.1559818210,(Cokeromyces_recurvatus|G7of10:0.2840915595,Mucor_mucedo_002194|G7of10:0.3055179092)49:0.0506896955)94:0.1997573500,((Phycomyces_blakesleeanus_009386|G7of10:0.3929385351,Saksenaea_oblongispora_007266|G7of10:0.3847766570)63:0.0825230415,Pilobolus_umbonatus_000695|G7of10:0.3062388208)96:0.1593392145)100:0.6717626658)37:0.1136837024,(((Choanephora_cucurbitarum_005604|G4of10:0.4835014218,(Cokeromyces_recurvatus|G4of10:0.4387093358,Mucor_mucedo_002194|G4of10:0.2096664672)90:0.1371875162)76:0.1494023739,((Phycomyces_blakesleeanus_009386|G4of10:0.2684389859,Pilobolus_umbonatus_000695|G4of10:0.8919367999)64:0.1315925414,Saksenaea_oblongispora_007266|G4of10:0.5651944209)90:0.1874722118)100:0.7088510256,((((Choanephora_cucurbitarum_005604|G5of10:0.4253790339,Mucor_mucedo_002194|G5of10:0.2252175011)55:0.1771884439,Cokeromyces_recurvatus|G5of10:0.4430238119)53:0.1811425114,(Phycomyces_blakesleeanus_009386|G5of10:0.5759423767,(Pilobolus_umbonatus_000695|G5of10:0.3457918760,Saksenaea_oblongispora_007266|G5of10:0.4078491274)87:0.2688371532)95:0.3330034833)100:0.7871740402,((((Choanephora_cucurbitarum_005604|G9of10:0.1784415575,(Cokeromyces_recurvatus|G9of10:0.5335585721,Mucor_mucedo_002194|G9of10:0.1119420681)66:0.1395911250)77:0.2898211730,Phycomyces_blakesleeanus_009386|G9of10:0.3503382300)69:0.2599657649,Saksenaea_oblongispora_007266|G9of10:0.4298636450)98:0.6224716503,Pilobolus_umbonatus_000695|G9of10:0.8743604569)100:0.9877722991)71:0.1181560578)51:0.1557278262)54:0.1132814120)16:0.0469444148)21:0.0650756154,((((Cladochytrium_replicatum|d1:1.0037872031,(((((OUT_6LCI_A|1:0.0547482216,Mucor_mucedo_002194|G1of10:0.0605426895)96:0.0877406199,Cokeromyces_recurvatus|G1of10:0.1441496659)96:0.0799033305,Choanephora_cucurbitarum_005604|G1of10:0.0557844910)99:0.1663424778,Phycomyces_blakesleeanus_009386|G1of10:0.1920002472)78:0.0693859930,(Pilobolus_umbonatus_000695|G1of10:0.5349046536,Saksenaea_oblongispora_007266|G1of10:0.1990119616)92:0.1137914963)97:0.1961366139)43:0.0602076111,(((((Choanephora_cucurbitarum_005604|G8of10:0.3011226956,Mucor_mucedo_002194|G8of10:0.1512863929)53:0.0457340551,Cokeromyces_recurvatus|G8of10:0.6085754790)94:0.1739827902,Phycomyces_blakesleeanus_009386|G8of10:0.3713127879)57:0.1035110343,Saksenaea_oblongispora_007266|G8of10:0.3238924157)89:0.2714776179,Pilobolus_umbonatus_000695|G8of10:0.5050870187)100:0.8005158441)38:0.0570515142,((Choanephora_cucurbitarum_005604|G2of10:0.1832711390,(Cokeromyces_recurvatus|G2of10:0.2375861429,Mucor_mucedo_002194|G2of10:0.1675463442)83:0.0789312636)92:0.1529412116,(Phycomyces_blakesleeanus_009386|G2of10:0.1767029984,(Pilobolus_umbonatus_000695|G2of10:0.6305737894,Saksenaea_oblongispora_007266|G2of10:0.3522927865)98:0.2267729263)92:0.2094475822)100:0.6751512015)50:0.2570148029,((((Choanephora_cucurbitarum_005604|G3of10:0.1488933054,Mucor_mucedo_002194|G3of10:0.1594223127)85:0.1062443781,Cokeromyces_recurvatus|G3of10:0.1741497580)96:0.1665792564,(Phycomyces_blakesleeanus_009386|G3of10:0.2461729964,Saksenaea_oblongispora_007266|G3of10:0.3153246207)80:0.0857041229)86:0.1049148606,Pilobolus_umbonatus_000695|G3of10:0.6451209196)84:0.2058738903)20:0.1233396259)79:0.3108673193)29:0.1307949753)39:0.1943066429,((Actinomortierella_ambigua|G6of8:0.3810845278,Linnemannia_hyalina|G6of6:0.3808542320)100:0.6644919323,Actinomortierella_ambigua|G7of8:0.8171559938)45:0.1908286746)21:0.0114260627,(Actinomortierella_ambigua|G3of8:0.3617530915,Linnemannia_hyalina|G3of6:0.1390173240)100:0.6357534520)63:0.1401690525,Linnemannia_hyalina|G1of6:0.4828370919);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /scratch/jstajich/33443034/rar_5/t.treefile -m "Q.yeast+R7{0.0561157,0.0875557,0.00691778,0.178059,0.0897672,0.337469,0.149584,0.546497,0.318284,0.942868,0.355288,1.4836,0.0240428,2.27122}" --length 143
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s task_5.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s task_5.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 22:11:47 2026
+Total CPU time used: 1205.349725 seconds (0h:20m:5s)
+Total wall-clock time used: 308.9612491 seconds (0h:5m:8s)
+

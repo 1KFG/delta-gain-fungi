@@ -1,0 +1,423 @@
+IQ-TREE 2.2.2.6 COVID-edition built May 27 2023
+
+Input file name: task_1.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 20261222
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 72 sequences with 143 amino-acid sites
+Number of constant sites: 0 (= 0% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 0 (= 0% of all sites)
+Number of parsimony informative sites: 139
+Number of distinct site patterns: 143
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: Q.yeast+R7
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 7 categories
+Site proportion and rates:  (0.0659,0.0917) (0.0095,0.3088) (0.0558,0.3140) (0.1440,0.5120) (0.1518,0.8928) (0.4775,1.2197) (0.0955,1.9038)
+
+ Category  Relative_rate  Proportion
+  1         0.0917         0.0659
+  2         0.3088         0.0095
+  3         0.3140         0.0558
+  4         0.5120         0.1440
+  5         0.8928         0.1518
+  6         1.2197         0.4775
+  7         1.9038         0.0955
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -14643.2926 (s.e. 414.2445)
+Unconstrained log-likelihood (without tree): -709.6868
+Number of free parameters (#branches + #model parameters): 143
+Akaike information criterion (AIC) score: 29572.5852
+Corrected Akaike information criterion (AICc) score: 70756.5852
+Bayesian information criterion (BIC) score: 29996.2720
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 143
+Sample size (n, alignment length): 143
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 51.9470
+Sum of internal branch lengths: 17.3859 (33.4686% of tree length)
+
+WARNING: 2 near-zero internal branches (<0.0070) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Actinomortierella_ambigua|G1of8' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++---Actinomortierella_ambigua|G1of8
+|
+|             +--Actinomortierella_ambigua|G2of8
+|        +----| (100)
+|        |    +--Linnemannia_hyalina|G2of6
+|     +--| (51)
+|     |  |  +--Actinomortierella_ambigua|G5of8
+|     |  +--| (97)
+|     |     +--Linnemannia_hyalina|G5of6
+|  +--| (48)
+|  |  |             +--Actinomortierella_ambigua|G4of8
+|  |  |  +----------| (100)
+|  |  |  |          +--Linnemannia_hyalina|G4of6
+|  |  +--| (47)
+|  |     |              +----Actinomortierella_ambigua|G6of8
+|  |     |     +--------| (100)
+|  |     |     |        +---Linnemannia_hyalina|G6of6
+|  |     |  +--| (41)
+|  |     |  |  |  +-------Actinomortierella_ambigua|G7of8
+|  |     |  |  +--| (54)
+|  |     |  |     +------------Actinomortierella_ambigua|G8of8
+|  |     +--| (45)
+|  |        |           +-------------Cladochytrium_replicatum|d1
+|  |        |        +--| (57)
+|  |        |        |  |     +--OUT_6LCI_A|1
+|  |        |        |  |  +--| (95)
+|  |        |        |  |  |  +--Phycomyces_nitens_002154|G1of10
+|  |        |        |  +--| (95)
+|  |        |        |     |  +------Cunninghamella_bertholletiae|G1of10
+|  |        |        |     +--| (48)
+|  |        |        |        |  +---Mucor_lusitanicus_006640|G1of10
+|  |        |        |        +--| (90)
+|  |        |        |           +-----Pilobolus_umbonatus_000695|G1of10
+|  |        |     +--| (44)
+|  |        |     |  |   +-----------------Cladochytrium_replicatum|d3
+|  |        |     |  +---| (87)
+|  |        |     |      |       +-------Cunninghamella_bertholletiae|G2of10
+|  |        |     |      |    +--| (94)
+|  |        |     |      |    |  +--Phycomyces_nitens_002154|G2of10
+|  |        |     |      +----| (99)
+|  |        |     |           |   +----Mucor_lusitanicus_006640|G2of10
+|  |        |     |           +---| (100)
+|  |        |     |               +----Pilobolus_umbonatus_000695|G2of10
+|  |        |  +--| (31)
+|  |        |  |  |           +----------------Cladochytrium_replicatum|d6
+|  |        |  |  |     +-----| (41)
+|  |        |  |  |     |     +---------------Cladochytrium_replicatum|d7
+|  |        |  |  |  +--| (21)
+|  |        |  |  |  |  +----------------------------Cladochytrium_replicatum|dX_227-355
+|  |        |  |  +--| (28)
+|  |        |  |     |            +---------Cunninghamella_bertholletiae|G8of10
+|  |        |  |     |         +--| (58)
+|  |        |  |     |         |  +-----Phycomyces_nitens_002154|G8of10
+|  |        |  |     |      +--| (43)
+|  |        |  |     |      |  +--Mucor_lusitanicus_006640|G8of10
+|  |        |  |     +------| (100)
+|  |        |  |            +------Pilobolus_umbonatus_000695|G8of10
+|  |        +--| (56)
+|  |           |          +---------------------Cladochytrium_replicatum|d2
+|  |           |     +----| (44)
+|  |           |     |    +-------------Cladochytrium_replicatum|d4
+|  |           |  +--| (25)
+|  |           |  |  |      +---Cunninghamella_bertholletiae|G3of10
+|  |           |  |  |   +--| (98)
+|  |           |  |  |   |  +---Phycomyces_nitens_002154|G3of10
+|  |           |  |  +---| (97)
+|  |           |  |      |  +--Mucor_lusitanicus_006640|G3of10
+|  |           |  |      +--| (98)
+|  |           |  |         +----Pilobolus_umbonatus_000695|G3of10
+|  |           +--| (29)
+|  |              |        +-----------------Cladochytrium_replicatum|d5
+|  |              |     +--| (11)
+|  |              |     |  |          +-----------Cunninghamella_bertholletiae|G4of10
+|  |              |     |  |       +--| (60)
+|  |              |     |  |       |  +------Phycomyces_nitens_002154|G4of10
+|  |              |     |  +-------| (99)
+|  |              |     |          |  +--Mucor_lusitanicus_006640|G4of10
+|  |              |     |          +--| (97)
+|  |              |     |             +-----Pilobolus_umbonatus_000695|G4of10
+|  |              |  +--| (15)
+|  |              |  |  |                             +**OUT_EparNG|r1
+|  |              |  |  |                          +--| (100)
+|  |              |  |  |                          |  +**OUT_EparNG|r2
+|  |              |  |  |       +------------------| (100)
+|  |              |  |  |       |                  |  +**OUT_EparNG|r7
+|  |              |  |  |       |                  +**| (92)
+|  |              |  |  |       |                     +**OUT_EparNG|r8
+|  |              |  |  |    +**| (27)
+|  |              |  |  |    |  |     +--Mucor_lusitanicus_006640|G6of10
+|  |              |  |  |    |  |  +--| (32)
+|  |              |  |  |    |  |  |  +---Phycomyces_nitens_002154|G6of10
+|  |              |  |  |    |  +--| (69)
+|  |              |  |  |    |     +----Pilobolus_umbonatus_000695|G6of10
+|  |              |  |  +----| (90)
+|  |              |  |       +--Cunninghamella_bertholletiae|G6of10
+|  |              +--| (48)
+|  |                 |                      +-----------Cunninghamella_bertholletiae|G5of10
+|  |                 |                   +--| (77)
+|  |                 |                   |  |  +--Mucor_lusitanicus_006640|G5of10
+|  |                 |                   |  +--| (71)
+|  |                 |                   |     +---Pilobolus_umbonatus_000695|G5of10
+|  |                 |        +----------| (100)
+|  |                 |        |          +----Phycomyces_nitens_002154|G5of10
+|  |                 |     +--| (77)
+|  |                 |     |  |                       +-------------Cunninghamella_bertholletiae|G9of10
+|  |                 |     |  |                   +---| (66)
+|  |                 |     |  |                   |   +------------Phycomyces_nitens_002154|G9of10
+|  |                 |     |  |               +---| (86)
+|  |                 |     |  |               |   +--------Mucor_lusitanicus_006640|G9of10
+|  |                 |     |  +---------------| (100)
+|  |                 |     |                  +------Pilobolus_umbonatus_000695|G9of10
+|  |                 |  +--| (35)
+|  |                 |  |  |       +----Cunninghamella_bertholletiae|G7of10
+|  |                 |  |  +-------| (100)
+|  |                 |  |          |     +--Mucor_lusitanicus_006640|G7of10
+|  |                 |  |          |  +--| (93)
+|  |                 |  |          |  |  +--Pilobolus_umbonatus_000695|G7of10
+|  |                 |  |          +--| (88)
+|  |                 |  |             +---Phycomyces_nitens_002154|G7of10
+|  |                 +--| (38)
+|  |                    |     +------------Cunninghamella_bertholletiae|G10of10
+|  |                    +-----| (99)
+|  |                          |     +--Mucor_lusitanicus_006640|G10of10
+|  |                          |  +--| (89)
+|  |                          |  |  +-----Pilobolus_umbonatus_000695|G10of10
+|  |                          +--| (64)
+|  |                             +---Phycomyces_nitens_002154|G10of10
++--| (64)
+|  |       +----Actinomortierella_ambigua|G3of8
+|  +-------| (100)
+|          +--Linnemannia_hyalina|G3of6
+|
++------Linnemannia_hyalina|G1of6
+
+Tree in newick format:
+
+(Actinomortierella_ambigua|G1of8:0.3537038161,((((Actinomortierella_ambigua|G2of8:0.1336818657,Linnemannia_hyalina|G2of6:0.0725545171)100:0.4299515137,(Actinomortierella_ambigua|G5of8:0.2143484009,Linnemannia_hyalina|G5of6:0.2048303702)97:0.1940035941)51:0.0776808570,((Actinomortierella_ambigua|G4of8:0.1616135456,Linnemannia_hyalina|G4of6:0.2064678649)100:0.8350201123,(((Actinomortierella_ambigua|G6of8:0.4110099227,Linnemannia_hyalina|G6of6:0.3575396346)100:0.6757157754,(Actinomortierella_ambigua|G7of8:0.6212678598,Actinomortierella_ambigua|G8of8:0.9542177247)54:0.1498257163)41:0.1130383814,((((Cladochytrium_replicatum|d1:1.0563651693,((OUT_6LCI_A|1:0.2780009617,Phycomyces_nitens_002154|G1of10:0.2110961181)95:0.1380890254,(Cunninghamella_bertholletiae|G1of10:0.5206577424,(Mucor_lusitanicus_006640|G1of10:0.3184296268,Pilobolus_umbonatus_000695|G1of10:0.4785600371)90:0.1332424372)48:0.0303129223)95:0.1648254272)57:0.1289948808,(Cladochytrium_replicatum|d3:1.3883553178,((Cunninghamella_bertholletiae|G2of10:0.6509888301,Phycomyces_nitens_002154|G2of10:0.2234967991)94:0.2081667654,(Mucor_lusitanicus_006640|G2of10:0.4030856000,Pilobolus_umbonatus_000695|G2of10:0.3847116769)100:0.3234899729)99:0.3739816465)87:0.3205524081)44:0.0611729933,(((Cladochytrium_replicatum|d6:1.2822807319,Cladochytrium_replicatum|d7:1.2249049969)41:0.4622290128,Cladochytrium_replicatum|dX_227-355:2.1631663831)21:0.0787563153,(((Cunninghamella_bertholletiae|G8of10:0.7752964407,Phycomyces_nitens_002154|G8of10:0.4931405932)58:0.1551444917,Mucor_lusitanicus_006640|G8of10:0.2908225696)43:0.1139334729,Pilobolus_umbonatus_000695|G8of10:0.5195126044)100:0.5676565138)28:0.1553241650)31:0.1448681887,(((Cladochytrium_replicatum|d2:1.6333568028,Cladochytrium_replicatum|d4:1.0446012120)44:0.3835376545,((Cunninghamella_bertholletiae|G3of10:0.3579093320,Phycomyces_nitens_002154|G3of10:0.2934739181)98:0.1699320050,(Mucor_lusitanicus_006640|G3of10:0.0823324509,Pilobolus_umbonatus_000695|G3of10:0.3817304401)98:0.2373931994)97:0.3143555832)25:0.0785725879,(((Cladochytrium_replicatum|d5:1.3475472931,((Cunninghamella_bertholletiae|G4of10:0.9258194877,Phycomyces_nitens_002154|G4of10:0.5601346448)60:0.2138139244,(Mucor_lusitanicus_006640|G4of10:0.2718494358,Pilobolus_umbonatus_000695|G4of10:0.5039537337)97:0.2903026982)99:0.6208673563)11:0.1295627727,((((OUT_EparNG|r1:0.0000010019,OUT_EparNG|r2:0.0000022119)100:0.0690407751,(OUT_EparNG|r7:0.0000010019,OUT_EparNG|r8:0.0000010019)92:0.0000022808)100:1.3936942070,((Mucor_lusitanicus_006640|G6of10:0.2110895495,Phycomyces_nitens_002154|G6of10:0.3284420038)32:0.0684359132,Pilobolus_umbonatus_000695|G6of10:0.3821867331)69:0.1293554799)27:0.0047331830,Cunninghamella_bertholletiae|G6of10:0.2926745907)90:0.4028479572)15:0.0902238946,(((((Cunninghamella_bertholletiae|G5of10:0.9340368863,(Mucor_lusitanicus_006640|G5of10:0.2888954030,Pilobolus_umbonatus_000695|G5of10:0.3476634591)71:0.1470770377)77:0.1439356704,Phycomyces_nitens_002154|G5of10:0.4141331676)100:0.8122924716,(((Cunninghamella_bertholletiae|G9of10:1.0564049723,Phycomyces_nitens_002154|G9of10:1.0072266031)66:0.3268393575,Mucor_lusitanicus_006640|G9of10:0.6662830794)86:0.3570382924,Pilobolus_umbonatus_000695|G9of10:0.5455164296)100:1.2143705580)77:0.2454862053,(Cunninghamella_bertholletiae|G7of10:0.4131803510,((Mucor_lusitanicus_006640|G7of10:0.2650483828,Pilobolus_umbonatus_000695|G7of10:0.2247014333)93:0.1606888157,Phycomyces_nitens_002154|G7of10:0.3582741931)88:0.1388171960)100:0.6312202092)35:0.0771445178,(Cunninghamella_bertholletiae|G10of10:0.9685363962,((Mucor_lusitanicus_006640|G10of10:0.2345728499,Pilobolus_umbonatus_000695|G10of10:0.4552816554)89:0.2112652758,Phycomyces_nitens_002154|G10of10:0.3199362329)64:0.0997216281)99:0.4977815915)38:0.1781899806)48:0.1287387064)29:0.1180978027)56:0.2703544583)45:0.0887337173)47:0.0888723362)48:0.1175362474,(Actinomortierella_ambigua|G3of8:0.3697304714,Linnemannia_hyalina|G3of6:0.1282226276)100:0.6359669877)64:0.1321370964,Linnemannia_hyalina|G1of6:0.5231896672);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -14643.638093
+Robinson-Foulds distance between ML tree and consensus tree: 10
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++---Actinomortierella_ambigua|G1of8
+|
+|             +--Actinomortierella_ambigua|G2of8
+|        +----| (100)
+|        |    +--Linnemannia_hyalina|G2of6
+|     +--| (51)
+|     |  |  +--Actinomortierella_ambigua|G5of8
+|     |  +--| (97)
+|     |     +--Linnemannia_hyalina|G5of6
+|  +--| (48)
+|  |  |             +--Actinomortierella_ambigua|G4of8
+|  |  |  +----------| (100)
+|  |  |  |          +--Linnemannia_hyalina|G4of6
+|  |  +--| (47)
+|  |     |              +----Actinomortierella_ambigua|G6of8
+|  |     |     +--------| (100)
+|  |     |     |        +---Linnemannia_hyalina|G6of6
+|  |     |  +--| (41)
+|  |     |  |  |  +-------Actinomortierella_ambigua|G7of8
+|  |     |  |  +--| (54)
+|  |     |  |     +------------Actinomortierella_ambigua|G8of8
+|  |     +--| (45)
+|  |        |           +-------------Cladochytrium_replicatum|d1
+|  |        |        +--| (57)
+|  |        |        |  |     +--OUT_6LCI_A|1
+|  |        |        |  |  +--| (95)
+|  |        |        |  |  |  +--Phycomyces_nitens_002154|G1of10
+|  |        |        |  +--| (95)
+|  |        |        |     |  +------Cunninghamella_bertholletiae|G1of10
+|  |        |        |     +--| (48)
+|  |        |        |        |  +---Mucor_lusitanicus_006640|G1of10
+|  |        |        |        +--| (90)
+|  |        |        |           +-----Pilobolus_umbonatus_000695|G1of10
+|  |        |     +--| (44)
+|  |        |     |  |   +-----------------Cladochytrium_replicatum|d3
+|  |        |     |  +---| (87)
+|  |        |     |      |       +-------Cunninghamella_bertholletiae|G2of10
+|  |        |     |      |    +--| (94)
+|  |        |     |      |    |  +--Phycomyces_nitens_002154|G2of10
+|  |        |     |      +----| (99)
+|  |        |     |           |   +----Mucor_lusitanicus_006640|G2of10
+|  |        |     |           +---| (100)
+|  |        |     |               +----Pilobolus_umbonatus_000695|G2of10
+|  |        |  +--| (31)
+|  |        |  |  |         +----------------Cladochytrium_replicatum|d6
+|  |        |  |  |  +------| (41)
+|  |        |  |  |  |      +---------------Cladochytrium_replicatum|d7
+|  |        |  |  +--| (28)
+|  |        |  |     |  +-----------------------------Cladochytrium_replicatum|dX_227-355
+|  |        |  |     +--| (29)
+|  |        |  |        |            +---------Cunninghamella_bertholletiae|G8of10
+|  |        |  |        |         +--| (58)
+|  |        |  |        |         |  +-----Phycomyces_nitens_002154|G8of10
+|  |        |  |        |      +--| (43)
+|  |        |  |        |      |  +--Mucor_lusitanicus_006640|G8of10
+|  |        |  |        +------| (100)
+|  |        |  |               +------Pilobolus_umbonatus_000695|G8of10
+|  |        +--| (56)
+|  |           |          +---------------------Cladochytrium_replicatum|d2
+|  |           |     +----| (44)
+|  |           |     |    +-------------Cladochytrium_replicatum|d4
+|  |           |  +--| (25)
+|  |           |  |  |      +---Cunninghamella_bertholletiae|G3of10
+|  |           |  |  |   +--| (98)
+|  |           |  |  |   |  +--Phycomyces_nitens_002154|G3of10
+|  |           |  |  +---| (97)
+|  |           |  |      |  +--Mucor_lusitanicus_006640|G3of10
+|  |           |  |      +--| (98)
+|  |           |  |         +----Pilobolus_umbonatus_000695|G3of10
+|  |           +--| (29)
+|  |              |  +-------------------Cladochytrium_replicatum|d5
+|  |              +--| (48)
+|  |                 |                                           +**OUT_EparNG|r1
+|  |                 |                                        +**|
+|  |                 |                                        |  +**OUT_EparNG|r5
+|  |                 |                                     +**|
+|  |                 |                                     |  +**OUT_EparNG|r3
+|  |                 |                                  +**|
+|  |                 |                                  |  +**OUT_EparNG|r4
+|  |                 |                               +--|
+|  |                 |                               |  +**OUT_EparNG|r6
+|  |                 |                            +--| (100)
+|  |                 |                            |  +--OUT_EparNG|r2
+|  |                 |         +------------------| (100)
+|  |                 |         |                  |     +**OUT_EparNG|r7
+|  |                 |         |                  |  +--|
+|  |                 |         |                  |  |  +**OUT_EparNG|r9
+|  |                 |         |                  +--| (92)
+|  |                 |         |                     +--OUT_EparNG|r8
+|  |                 |     +---| (90)
+|  |                 |     |   |  +--Cunninghamella_bertholletiae|G6of10
+|  |                 |     |   +--| (40)
+|  |                 |     |      |     +--Mucor_lusitanicus_006640|G6of10
+|  |                 |     |      |  +--| (37)
+|  |                 |     |      |  |  +----Pilobolus_umbonatus_000695|G6of10
+|  |                 |     |      +--| (69)
+|  |                 |     |         +---Phycomyces_nitens_002154|G6of10
+|  |                 |  +--| (25)
+|  |                 |  |  |           +-----------Cunninghamella_bertholletiae|G4of10
+|  |                 |  |  |        +--| (60)
+|  |                 |  |  |        |  +------Phycomyces_nitens_002154|G4of10
+|  |                 |  |  +--------| (99)
+|  |                 |  |           |   +--Mucor_lusitanicus_006640|G4of10
+|  |                 |  |           +---| (97)
+|  |                 |  |               +-----Pilobolus_umbonatus_000695|G4of10
+|  |                 +--| (27)
+|  |                    |                     +-----------Cunninghamella_bertholletiae|G5of10
+|  |                    |                  +--| (77)
+|  |                    |                  |  |  +--Mucor_lusitanicus_006640|G5of10
+|  |                    |                  |  +--| (71)
+|  |                    |                  |     +---Pilobolus_umbonatus_000695|G5of10
+|  |                    |        +---------| (100)
+|  |                    |        |         +----Phycomyces_nitens_002154|G5of10
+|  |                    |     +--| (77)
+|  |                    |     |  |                       +-------------Cunninghamella_bertholletiae|G9of10
+|  |                    |     |  |                   +---| (66)
+|  |                    |     |  |                   |   +------------Phycomyces_nitens_002154|G9of10
+|  |                    |     |  |               +---| (86)
+|  |                    |     |  |               |   +--------Mucor_lusitanicus_006640|G9of10
+|  |                    |     |  +---------------| (100)
+|  |                    |     |                  +------Pilobolus_umbonatus_000695|G9of10
+|  |                    |  +--| (35)
+|  |                    |  |  |       +----Cunninghamella_bertholletiae|G7of10
+|  |                    |  |  +-------| (100)
+|  |                    |  |          |     +--Mucor_lusitanicus_006640|G7of10
+|  |                    |  |          |  +--| (93)
+|  |                    |  |          |  |  +--Pilobolus_umbonatus_000695|G7of10
+|  |                    |  |          +--| (88)
+|  |                    |  |             +---Phycomyces_nitens_002154|G7of10
+|  |                    +--| (38)
+|  |                       |     +------------Cunninghamella_bertholletiae|G10of10
+|  |                       +-----| (99)
+|  |                             |     +--Mucor_lusitanicus_006640|G10of10
+|  |                             |  +--| (89)
+|  |                             |  |  +-----Pilobolus_umbonatus_000695|G10of10
+|  |                             +--| (64)
+|  |                                +---Phycomyces_nitens_002154|G10of10
++--| (64)
+|  |       +----Actinomortierella_ambigua|G3of8
+|  +-------| (100)
+|          +--Linnemannia_hyalina|G3of6
+|
++------Linnemannia_hyalina|G1of6
+
+
+Consensus tree in newick format: 
+
+(Actinomortierella_ambigua|G1of8:0.3533594518,((((Actinomortierella_ambigua|G2of8:0.1334449076,Linnemannia_hyalina|G2of6:0.0730145666)100:0.4303595219,(Actinomortierella_ambigua|G5of8:0.2145128477,Linnemannia_hyalina|G5of6:0.2049845765)97:0.1948580145)51:0.0784006559,((Actinomortierella_ambigua|G4of8:0.1616143480,Linnemannia_hyalina|G4of6:0.2064780785)100:0.8358268993,(((Actinomortierella_ambigua|G6of8:0.4102426885,Linnemannia_hyalina|G6of6:0.3591463147)100:0.6753761874,(Actinomortierella_ambigua|G7of8:0.6194249873,Actinomortierella_ambigua|G8of8:0.9575835773)54:0.1509614853)41:0.1108733700,((((Cladochytrium_replicatum|d1:1.0555013890,((OUT_6LCI_A|1:0.2782127430,Phycomyces_nitens_002154|G1of10:0.2109512531)95:0.1373316443,(Cunninghamella_bertholletiae|G1of10:0.5214701761,(Mucor_lusitanicus_006640|G1of10:0.3178227604,Pilobolus_umbonatus_000695|G1of10:0.4789735586)90:0.1330330781)48:0.0308265549)95:0.1645290053)57:0.1301167950,(Cladochytrium_replicatum|d3:1.3905291467,((Cunninghamella_bertholletiae|G2of10:0.6525193813,Phycomyces_nitens_002154|G2of10:0.2220701439)94:0.2070040545,(Mucor_lusitanicus_006640|G2of10:0.4031991578,Pilobolus_umbonatus_000695|G2of10:0.3852889319)100:0.3261121068)99:0.3730414083)87:0.3210927062)44:0.0596773608,((Cladochytrium_replicatum|d6:1.2815968748,Cladochytrium_replicatum|d7:1.1944131239)41:0.5760766063,(Cladochytrium_replicatum|dX_227-355:2.2325925865,(((Cunninghamella_bertholletiae|G8of10:0.7748933570,Phycomyces_nitens_002154|G8of10:0.4939932937)58:0.1549298700,Mucor_lusitanicus_006640|G8of10:0.2906812246)43:0.1113102079,Pilobolus_umbonatus_000695|G8of10:0.5216010698)100:0.5594873362)29:0.0132406296)28:0.1552510343)31:0.1457542364,(((Cladochytrium_replicatum|d2:1.6414588914,Cladochytrium_replicatum|d4:1.0468994091)44:0.3863153249,((Cunninghamella_bertholletiae|G3of10:0.3583200629,Phycomyces_nitens_002154|G3of10:0.2933960867)98:0.1666133690,(Mucor_lusitanicus_006640|G3of10:0.0816494028,Pilobolus_umbonatus_000695|G3of10:0.3827399318)98:0.2413717585)97:0.3142423352)25:0.0820132229,(Cladochytrium_replicatum|d5:1.5098914872,(((((((((OUT_EparNG|r1:0.0000000000,OUT_EparNG|r5:0.0000000000):0.0000000000,OUT_EparNG|r3:0.0000000000):0.0000000000,OUT_EparNG|r4:0.0000000000):0.0000000000,OUT_EparNG|r6:0.0000000000):0.0000027199,OUT_EparNG|r2:0.0000027199)100:0.0688330322,((OUT_EparNG|r7:0.0000000000,OUT_EparNG|r9:0.0000000000):0.0000027199,OUT_EparNG|r8:0.0000027199)92:0.0000022217)100:1.4262438071,(Cunninghamella_bertholletiae|G6of10:0.2888768111,((Mucor_lusitanicus_006640|G6of10:0.1859508859,Pilobolus_umbonatus_000695|G6of10:0.4119376363)37:0.0893982233,Phycomyces_nitens_002154|G6of10:0.2948519508)69:0.1492343534)40:0.0434479079)90:0.2974804444,((Cunninghamella_bertholletiae|G4of10:0.9314274344,Phycomyces_nitens_002154|G4of10:0.5531953645)60:0.1895328088,(Mucor_lusitanicus_006640|G4of10:0.2886664814,Pilobolus_umbonatus_000695|G4of10:0.4880468767)97:0.3187763356)99:0.7307174113)25:0.1301564007,(((((Cunninghamella_bertholletiae|G5of10:0.9371628464,(Mucor_lusitanicus_006640|G5of10:0.2896885022,Pilobolus_umbonatus_000695|G5of10:0.3477819238)71:0.1472896578)77:0.1465030007,Phycomyces_nitens_002154|G5of10:0.4120072158)100:0.8081343755,(((Cunninghamella_bertholletiae|G9of10:1.0581180039,Phycomyces_nitens_002154|G9of10:1.0096769246)66:0.3291373979,Mucor_lusitanicus_006640|G9of10:0.6652487037)86:0.3608173773,Pilobolus_umbonatus_000695|G9of10:0.5434036799)100:1.2222470458)77:0.2467957823,(Cunninghamella_bertholletiae|G7of10:0.4053248235,((Mucor_lusitanicus_006640|G7of10:0.2658438050,Pilobolus_umbonatus_000695|G7of10:0.2239647396)93:0.1591956969,Phycomyces_nitens_002154|G7of10:0.3604475001)88:0.1463206866)100:0.6263484371)35:0.0786578346,(Cunninghamella_bertholletiae|G10of10:0.9694880319,((Mucor_lusitanicus_006640|G10of10:0.2366894878,Pilobolus_umbonatus_000695|G10of10:0.4534730338)89:0.2122716380,Phycomyces_nitens_002154|G10of10:0.3183115458)64:0.1003295477)99:0.4951193435)38:0.1692101670)27:0.0292755794)48:0.1096119624)29:0.1144941131)56:0.2711775863)45:0.0910904597)47:0.0875455042)48:0.1150122439,(Actinomortierella_ambigua|G3of8:0.3701970462,Linnemannia_hyalina|G3of6:0.1282163791)100:0.6367974205)64:0.1331729509,Linnemannia_hyalina|G1of6:0.5239415631);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t /scratch/jstajich/33443030/rar_1/t.treefile -m "Q.yeast+R7{0.0658685,0.0917274,0.00950123,0.308768,0.055799,0.314022,0.143995,0.511951,0.151817,0.892811,0.477524,1.21971,0.0954951,1.90376}" --length 143
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s task_1.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s task_1.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Mon Dec 21 22:10:47 2026
+Total CPU time used: 970.055088 seconds (0h:16m:10s)
+Total wall-clock time used: 248.4522209 seconds (0h:4m:8s)
+
