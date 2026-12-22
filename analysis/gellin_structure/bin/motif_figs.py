@@ -1,6 +1,7 @@
 #!/usr/bin/python3.12
 """Motif tables and figures 6-8 for REPORT.md. Run from analysis/gellin_structure after:
   hmmalign --amino -o motif_figs/domains_notrim.sto bfd/gll.hmm tree9/domains.fa   (no --trim, so every residue keeps its index)
+  hmmalign --amino -o motif_figs/nowakowskiella_notrim.sto bfd/gll.hmm motif_figs/nowakowskiella_domains.fa   (Fig. 7 rows only; not in the 391-domain counts)
   bin/had_propagate.py (had_motifs/tails.aln, tail_motifs.tsv)
 Writes motif_figs/gll_motifs.tsv, figures/out/fig6_architecture_motifs.*, fig7_gll_alignment.*, fig8_had_sites.*"""
 import csv,collections,re
@@ -79,6 +80,27 @@ sel+= [(f'Mucor G{k}',f'Mucor_lusitanicus_010098|G{k}of10') for k in range(1,11)
 mort=sorted(n for n in ids if n.startswith('Entomortierella_parvispora') )
 sel+= [(f'E. parvispora dom {meta[n]["idx"]}/{meta[n]["n_in_protein"]}',n) for n in mort]
 sel=[(l,n) for l,n in sel if n in seqs]
+# Nowakowskiella: not in the 401-domain tree set; aligned to the same profile and used in this figure only
+ex=collections.OrderedDict(); erf=''
+for l in open('motif_figs/nowakowskiella_notrim.sto'):
+    l=l.rstrip('\n')
+    if l.startswith('#=GC RF'): erf+=l.split(None,2)[2]
+    elif l and l[0] not in '#/': n,s=l.split(None,1); ex[n]=ex.get(n,'')+s
+emc=[i for i,c in enumerate(erf) if c!='.']; assert len(emc)==ncol
+for n,s in ex.items(): char[n]=[s[i].upper() if s[i].isalpha() else '-' for i in emc]
+def status(n):
+    f1,f2=char[n][ffc],char[n][ffc+1]
+    st='FF' if (f1,f2)==('F','F') else ('F.' if f1=='F' else ('.F' if f2=='F' else ('gap' if '-' in (f1,f2) else 'none')))
+    q=[]
+    for c in qcols:
+        a,b=char[n][c],char[n][c+2]
+        q.append('QxW' if (a=='Q' and b=='W') else ('Qx.' if a=='Q' else ('..W' if b=='W' else ('gap' if '-' in (a,b) else 'none'))))
+    return st,';'.join(q)
+assert all(status(r[0])==r[3:5] for r in rows)   # same rule as the table
+sel=[(l.replace('Chytrid (corrected)','C. replicatum'),n) for l,n in sel]
+now=[(('Nowak. JEL0078 ' if n.startswith('F8CE6C00') else 'Nowak. JEL0407 ')+n.split('|')[1].split('/')[0],n) for n in ex]
+nc=sum(n.startswith('Cladochytrium') for _,n in sel); sel=sel[:nc]+now+sel[nc:]
+for l,n in now: print(l,n,*status(n))
 grp={'A':'AVLIMC','F':'FWY','P':'STNQ','K':'KRH','E':'DE','G':'GP'}
 colr={'A':'#c6dbef','F':'#fdae6b','P':'#c7e9c0','K':'#fb9a99','E':'#d4a1e0','G':'#e6e6a0'}
 def cc(ch):
@@ -93,11 +115,12 @@ for r,(lab,n) in enumerate(sel):
         if ch!='-': ax.text(c+0.5,nr-1-r+0.5,ch,ha='center',va='center',fontsize=6.3,family='monospace')
 ax.set_xlim(0,ncol); ax.set_ylim(0,nr); ax.set_yticks([nr-1-r+0.5 for r in range(nr)]); ax.set_yticklabels([l for l,_ in sel],fontsize=7.5)
 for t,(l,n) in zip(ax.get_yticklabels(),sel):
-    if n.startswith('Cladochytrium'): t.set_color('#D55E00'); t.set_fontweight('bold')
+    if n.startswith(('Cladochytrium','F8CE6C00','F58B3FB2')): t.set_color('#D55E00'); t.set_fontweight('bold')
 ax.set_xticks(range(0,ncol,10)); ax.set_xticklabels([str(c+1) for c in range(0,ncol,10)],fontsize=7); ax.set_xlabel('Gll profile match column')
 for s in ('top','right'): ax.spines[s].set_visible(False)
 # separators
-for yy in (nr-8,nr-18): ax.axhline(yy,color='k',lw=0.8)
+for i in range(1,nr):
+    if sel[i][1].split('|')[0].split('_dom')[0][:12]!=sel[i-1][1].split('|')[0].split('_dom')[0][:12]: ax.axhline(nr-i,color='k',lw=0.8)
 # motif highlights: outline boxes on columns
 for c in (ffc,ffc+1): ax.add_patch(Rectangle((c,0),1,nr,fill=False,edgecolor='#cc0000',lw=1.2))
 for c in qcols:
@@ -112,12 +135,12 @@ for c in qcols:
 # right-hand status
 ax.set_clip_on(False)
 for r,(lab,n) in enumerate(sel):
-    rr=[x for x in rows if x[0]==n][0]
-    ax.text(ncol+1,nr-1-r+0.5,f'FF:{rr[3]}   QxW:{rr[4].replace("QxW","+").replace("none","-").replace("gap","-")}',fontsize=6.5,va='center',family='monospace')
+    fs,qs=status(n)
+    ax.text(ncol+1,nr-1-r+0.5,f'FF:{fs}   QxW:{qs.replace("QxW","+").replace("none","-").replace("gap","-")}',fontsize=6.5,va='center',family='monospace')
 ax.text(ncol+1,nr+0.2,'status per domain',fontsize=7,style='italic')
 leg=[Patch(color=colr[k],label=l) for k,l in (('A','aliphatic / C'),('F','aromatic (FWY)'),('P','polar (STNQ)'),('K','basic (KRH)'),('E','acidic (DE)'),('G','G / P'))]
 fig.legend(handles=leg,loc='lower center',ncol=6,fontsize=8,frameon=False)
-fig.suptitle('Figure 7. Gll domains of the chytrid, Mucor lusitanicus and Entomortierella parvispora gellins, aligned to the Gll profile (hmmalign, match columns)',fontsize=10,x=0.01,ha='left')
+fig.suptitle('Figure 7. Gll domains of the Cladochytrium replicatum, Nowakowskiella (2 genomes), Mucor lusitanicus and Entomortierella parvispora gellins, aligned to the Gll profile (hmmalign, match columns)',fontsize=10,x=0.01,ha='left')
 fig.savefig('figures/out/fig7_gll_alignment.png',dpi=140); fig.savefig('figures/out/fig7_gll_alignment.pdf'); plt.close(fig)
 print('rows in Fig 7:',nr)
 
