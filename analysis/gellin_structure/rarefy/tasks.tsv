@@ -1,0 +1,14 @@
+task	k	draw	n_domains	species
+1	4	1	72	Cunninghamella bertholletiae;Mucor lusitanicus;Phycomyces nitens;Pilobolus umbonatus
+2	4	2	72	Backusella circina;Cokeromyces recurvatus;Mucor lusitanicus;Phycomyces blakesleeanus
+3	4	3	72	Lichtheimia corymbifera;Mucor lusitanicus;Phycomyces nitens;Radiomyces spectabilis
+4	6	1	92	Backusella circina;Mucor lusitanicus;Mucor mucedo;Pilobolus umbonatus;Radiomyces spectabilis;Rhizopus microsporus
+5	6	2	92	Choanephora cucurbitarum;Cokeromyces recurvatus;Mucor mucedo;Phycomyces blakesleeanus;Pilobolus umbonatus;Saksenaea oblongispora
+6	6	3	92	Apophysomyces elegans;Backusella circina;Backusella tuberculispora;Mucor lusitanicus;Phycomyces blakesleeanus;Pilobolus umbonatus
+7	8	1	112	Backusella tuberculispora;Choanephora cucurbitarum;Lichtheimia corymbifera;Mucor lusitanicus;Mucor mucedo;Phycomyces nitens;Radiomyces spectabilis;Rhizopus microsporus
+8	8	2	112	Absidia cylindrospora;Apophysomyces elegans;Backusella circina;Backusella tuberculispora;Cokeromyces recurvatus;Phycomyces blakesleeanus;Pilobolus umbonatus;Saksenaea oblongispora
+9	8	3	112	Backusella circina;Cokeromyces recurvatus;Cunninghamella bertholletiae;Lichtheimia corymbifera;Mucor mucedo;Phycomyces nitens;Radiomyces spectabilis;Rhizopus microsporus
+10	12	1	152	Absidia cylindrospora;Backusella circina;Backusella tuberculispora;Choanephora cucurbitarum;Cokeromyces recurvatus;Cunninghamella bertholletiae;Mucor lusitanicus;Phycomyces blakesleeanus;Phycomyces nitens;Pilobolus umbonatus;Rhizopus microsporus;Saksenaea oblongispora
+11	12	2	152	Absidia cylindrospora;Apophysomyces elegans;Backusella circina;Backusella tuberculispora;Cunninghamella bertholletiae;Lichtheimia corymbifera;Mucor mucedo;Phycomyces blakesleeanus;Phycomyces nitens;Pilobolus umbonatus;Radiomyces spectabilis;Rhizopus microsporus
+12	12	3	152	Absidia cylindrospora;Apophysomyces elegans;Backusella circina;Cokeromyces recurvatus;Cunninghamella bertholletiae;Lichtheimia corymbifera;Mucor lusitanicus;Mucor mucedo;Phycomyces blakesleeanus;Phycomyces nitens;Rhizopus microsporus;Saksenaea oblongispora
+13	16	1	192	Absidia cylindrospora;Apophysomyces elegans;Backusella circina;Backusella tuberculispora;Choanephora cucurbitarum;Cokeromyces recurvatus;Cunninghamella bertholletiae;Lichtheimia corymbifera;Mucor lusitanicus;Mucor mucedo;Phycomyces blakesleeanus;Phycomyces nitens;Pilobolus umbonatus;Radiomyces spectabilis;Rhizopus microsporus;Saksenaea oblongispora

@@ -185,23 +185,5 @@ hl=[Line2D([],[],marker='D',ls='',color='#cc0000',label='FF at the Nguyen et al.
 fig.legend(handles=hl,loc='lower center',ncol=5,fontsize=8,frameon=False)
 fig.tight_layout(rect=(0,0.06,1,1)); fig.savefig('figures/out/fig6_architecture_motifs.png',dpi=150); fig.savefig('figures/out/fig6_architecture_motifs.pdf'); plt.close(fig)
 
-# ---------------- Fig 8: HAD sites across tails
-tm=[l.rstrip('\n').split('\t') for l in open('had_motifs/tail_motifs.tsv')]; hd=tm[0]; tm=tm[1:]
-sites=['I Asp (8)','I Thr/Ser (12)','N124','K154','D183 (IV)','S223']
-ref=['D','T','N','K','D','S']; keep=[0,1,4,5]   # sites that share an alignment column between chytrid and Mucor
-order=sorted(tm,key=lambda r:({'Chyt':0,'Muco':1,'Mort':2}[r[1]],r[2]))
-fig,ax=plt.subplots(figsize=(6.5,0.22*len(order)+1.6))
-for r,row in enumerate(order):
-    for j,s in enumerate(keep):
-        ch=row[3+s]; ok=(ch in ('D',) and s==0) or (ch in 'TS' and s==1) or (ch=='D' and s==4) or (ch in 'S' and s==5)
-        ax.add_patch(Rectangle((j,len(order)-1-r),1,1,facecolor='#2b8a3e' if ok else ('#eeeeee' if ch=='-' else '#f4b6b6'),edgecolor='white'))
-        ax.text(j+0.5,len(order)-1-r+0.5,ch,ha='center',va='center',fontsize=7,family='monospace')
-ax.set_xlim(0,len(keep)); ax.set_ylim(0,len(order)); ax.set_xticks([j+0.5 for j in range(len(keep))]); ax.set_xticklabels([f'{sites[s]}\nreference {ref[s]}' for s in keep],fontsize=7)
-ax.set_yticks([len(order)-1-r+0.5 for r in range(len(order))]); ax.set_yticklabels([f'{r[2]} ({r[1]})' for r in order],fontsize=6)
-for t,row in zip(ax.get_yticklabels(),order):
-    if row[1]=='Chyt': t.set_color('#D55E00'); t.set_fontweight('bold')
-ax.xaxis.tick_top()
-for s in ('top','right','left','bottom'): ax.spines[s].set_visible(False)
-fig.legend(handles=[Patch(color='#2b8a3e',label='matches the 8WBK reference residue'),Patch(color='#f4b6b6',label='differs'),Patch(color='#eeeeee',label='gap')],loc='lower center',ncol=3,fontsize=7,frameon=False)
-fig.tight_layout(rect=(0,0.04,1,1)); fig.savefig('figures/out/fig8_had_sites.png',dpi=150); fig.savefig('figures/out/fig8_had_sites.pdf'); plt.close(fig)
-print('figs 6 and 8 written')
+# ---------------- Fig 8 moved to bin/fig8_had_sites.py (needs only had_motifs/tail_motifs.tsv)
+import subprocess; subprocess.run(['/usr/bin/python3.12','bin/fig8_had_sites.py'],check=True)
