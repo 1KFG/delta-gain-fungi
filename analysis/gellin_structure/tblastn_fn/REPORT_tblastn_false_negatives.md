@@ -72,11 +72,29 @@ No query matched at E ≤ 1e-3 and no Gll domain was found. The call is still **
 
 *Entomortierella parvispora* `FC41EFBB` has a 10-domain array on `OY752144.1` (2,047,948–2,053,394). BFD has no gene model there because **the whole 3.05-Mb chromosome is absent from the BFD cleaned assembly**. Cleaning removed 5 contigs, 12.5 Mb, 29.8 % of the assembly. The gene aligns over all 8,303 aa of the gellin of another strain (`F8E71BEC_003075`) at 72 % identity, with one frameshift (miniprot).
 
-::: {.callout-important}
-## This affects more than gellins
+The removed contigs are chromosomes 1, 5, 7 and 10 of the 14 nuclear chromosomes in the assembly, and one 36-kb scaffold. The source is NCBI GenBank `GCA_963573315.1` (Wellcome Sanger Institute, 2023; NCBI reference genome). The NCBI file is complete; the loss is in BFD cleaning. Their GC content (49–50 %) matches the kept chromosomes.
 
-Cleaning removed at least one contig ≥ 100 kb in 6 of the 168 genomes that have a cleaned file: *Siphonaria* sp. JEL0065 (90 % of the assembly removed), *E. parvispora* (30 %), *Irineochytrium annulatum* (13 %), *Entrophospora* sp. SA101 (11 %), *Glomus cerebriforme* (9 %) and *Allomyces macrogynus* (4 %). I did not find out why; some removals may be correct (contaminants or duplicates). Any "gene absent" result from BFD proteomes of these genomes needs a check against the raw assembly. Only these 170 genomes were compared. Table: `clean_vs_raw.tsv`.
+**Cause.** FCS-GX, the NCBI contamination screener, flagged 11 short spans on these 5 contigs as *Iodobacter*-like (beta-proteobacteria): 180,513 bp in total. Its instruction was `FIX` or `TRIM`, which means repair the span. The cleaning step of May 2026 dropped the whole contig instead. The gellin array is outside every flagged span. I did not test whether the spans are contamination, an assembly error or bacterial DNA in the fungal genome.
+
+::: {.callout-important}
+## This affects 867 BFD genomes
+
+I read all 24,839 FCS-GX reports and compared flagged contigs with the current cleaned assemblies.
+
+| Contigs ≥ 2 kb with only `FIX` or `TRIM` flags | |
+|---|---|
+| Flagged | 3,836 |
+| Absent from the cleaned assembly | 3,825, in **867 genomes** |
+| Sequence removed | 494.0 Mb |
+| Of which flagged as contaminant | 17.2 Mb |
+| Genomes that lost ≥ 1 Mb / ≥ 5 Mb / ≥ 10 Mb | 106 / 25 / 8 |
+
+The largest losses are *Puccinia striiformis* `F087AA9E` (21.4 Mb), *Podosphaera fusca* `F9F360A8` (19.2 Mb) and *Lichina confinis* `F20CBE5B` (18.1 Mb). Genes on these contigs are absent from BFD, so "gene absent" results for these genomes need a check against the raw assembly. List: `fix_trim_dropped_contigs.tsv`.
+
+The pipeline now calls AAFTF 0.8.1, whose code drops only `EXCLUDE` contigs. The existing files were not remade, because the pipeline skips genomes that already have a cleaned file.
 :::
+
+Of the 170 genomes here, 6 with a cleaned file lost a contig ≥ 100 kb (`clean_vs_raw.tsv`). They do not share one cause. *E. parvispora* and *Allomyces macrogynus* lost contigs with `FIX` spans. *Siphonaria* sp. JEL0065 lost 90 % because FCS-GX was run with the mollusc division as the expected taxon (*Siphonaria* is also a limpet genus), so its chytrid contigs were excluded. For *Irineochytrium annulatum*, *Entrophospora* sp. SA101 and *Glomus cerebriforme*, every excluded contig ≥ 100 kb was assigned to bacteria (14, 2 and 2 contigs), so those removals look correct.
 
 The other Mortierellomycotina cases look like assembly breaks: every array or fragment lies within 1 kb of a contig end, and some are on short contigs that cleaning removed.
 
@@ -110,3 +128,4 @@ Run inside an 8-CPU job. `D` is this folder.
 | Round 2 | `bin/06_round2.sh $D` | `round2/` (not in git) |
 | Call genomes | `bin/07_calls.py $D` | `genome_calls.tsv` |
 | Raw vs cleaned | `bin/08_clean_vs_raw.py $D` | `clean_vs_raw.tsv` |
+| `FIX`/`TRIM` contigs in all BFD | `bin/09a_fcs_fix_trim_census.py`, then `bin/09b_fix_trim_dropped.py` (need `mkdir -p $SCRATCH/ep`) | `fix_trim_dropped_contigs.tsv` |

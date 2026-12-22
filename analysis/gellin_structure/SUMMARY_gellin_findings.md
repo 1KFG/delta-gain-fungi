@@ -1,7 +1,7 @@
 ::: {.callout-note}
 ## What this page is, and where it stops being reliable
 
-This page is a summary of four working reports on the "gellin" protein family. It adds no new analysis. Every number is copied from one of the reports listed in [Reports behind this page](#reports-behind-this-page).
+This page is a summary of five working reports on the "gellin" protein family. It adds no new analysis. Every number is copied from one of the reports listed in [Reports behind this page](#reports-behind-this-page).
 
 **Terms.** *Gellin*: a very large protein with an N-terminal array of ricin-B-like "Gll" domains, a long low-complexity linker and a C-terminal HAD-like domain (Nguyen et al. 2021, Curr Biol 31:271). *Gll profile*: the profile HMM used here to find Gll domains. *Gellin-like*: the working definition in these reports, a protein with three or more Gll profile hits. *BFD*: the lab database of fungal genomes. *UFBoot*: ultrafast bootstrap support from IQ-TREE.
 
@@ -11,7 +11,7 @@ This page is a summary of four working reports on the "gellin" protein family. I
 
 1. All work is computational. Nothing was tested at the bench.
 2. The Gll profile was built from 7 domains of one *Mucor* protein. It has no negative set and no curated cutoff.
-3. A protein that is absent from a genome here is absent from the BFD gene models. That does not show it is absent from the genome.
+3. A protein that is absent from a genome here is absent from the BFD gene models. That does not show it is absent from the genome. For chytrids, blastoclads and a sample of other early lineages, the genomes were searched too ([Search of the genome assemblies](#genome-search)).
 4. Gene models were checked with RNA-seq for one protein only (`F3B19FD7_013580`). That check found one error.
 5. Structure results are single-sequence ESMFold models of single domains and 300-aa windows. No full-length model was made.
 6. The 678-domain tree and the 87-protein tree have no outgroup. Their roots carry no evidence.
@@ -23,7 +23,7 @@ This page is a summary of four working reports on the "gellin" protein family. I
 | Question | Answer | Evidence | Strength |
 |---|---|---|---|
 | (a) What is a gellin, and how widespread is it? | A protein with a Gll domain array, a linker and (in the published description) a C-terminal HAD-like domain. 724 BFD proteins in 373 genomes have ≥ 3 Gll domains | Gll profile search of 23,412 proteomes, i-E ≤ 1e-3 (family report §4) | Strong for the counts. The ≥ 3 rule is a working definition, not a tested cutoff |
-| (b) Is it limited to Mucoromycotina and Mortierellomycotina? | Almost. 717 of the 724 proteins are in those two subphyla. 5 are in chytrids (3 genomes). 2 are in one *Penicillium* genome and are unexplained | 612 + 105 + 5 + 2 = 724 (family report §4) | Strong for the counts. Moderate for "only": annotated proteomes were searched, not genomes |
+| (b) Is it limited to Mucoromycotina and Mortierellomycotina? | Almost. 717 of the 724 proteins are in those two subphyla. 5 are in chytrids (3 genomes). 2 are in one *Penicillium* genome and are unexplained | 612 + 105 + 5 + 2 = 724 (family report §4) | Strong for the counts. Moderate for "only": a genome search of 170 assemblies found no array in other phyla; the remaining genomes were searched as proteomes only |
 | (c) Is the C-terminal HAD-like domain present in all? | No. 46 of 87 selected proteins have a HAD-like fold in the model. 0 of 20 Mortierellomycotina proteins have one | ESMFold windows compared with 3 HAD enzymes by Foldseek; 0 of 84 linker control windows hit (domain report §10) | Moderate. No hit in a model does not prove the domain is absent |
 | (d) Is the di-phenylalanine motif conserved? | In domain 1 of Mucoromycotina: 59 of 61. In chytrids: 2 of 5. In Mortierellomycotina: 0 of 20 | Residues at profile match columns 113–114 (domain report §8) | Moderate. This is a call from one profile alignment |
 | (e) Do domain numbers d1 … d10 mean the same thing across genera? | Mostly, for d1–d5. Not for chytrid domains | The nearest domain in another genus has the same number for 566 of 678 domains (83.5%); shuffled numbers give about 11% (domain report §9) | Moderate. It does not show one-to-one orthology |
@@ -52,11 +52,30 @@ This page is a summary of four working reports on the "gellin" protein family. I
 **Five chytrid proteins in three genomes are gellin-like. All are in *Cladochytrium replicatum* and *Nowakowskiella*** (family report §4).
 
 - The proteins are `F3B19FD7_013580` (5 domains), `F3B19FD7_002675` (5) and `F3B19FD7_011026` (3) from *C. replicatum*, and `F8CE6C00_006403` (6) and `F58B3FB2_008053` (5) from two *Nowakowskiella* genomes.
-- *Cladochytrium tenue* has no hit. Three queries gave 0 hits against the BFD and NCBI proteomes. The genome sequence was not searched (family report §3).
+- *Cladochytrium tenue* has no hit. Three queries gave 0 hits against the BFD and NCBI proteomes. A `tblastn` of the genome also gave no hit, but the assembly is incomplete, so its absence is not established (family report §3; genome-search report).
 - A phmmer search of 796 genomes found the same five chytrid proteins in 3 of 83 Chytridiomycotina genomes (family report §2).
 - One Kickxellomycotina protein, *Linderina pennispora* `F43C8248_006593` (4,401 aa), matches one phmmer query at E 2.8e-13. It has no Gll profile hit. It was not examined further (family report §2).
 - Two *Penicillium* sp. W3 proteins have 10 and 8 Gll domains (`FEC17BD2_006398`, `FEC17BD2_002046`). The reports did not test whether this is contamination, horizontal transfer or a mis-assigned genome (family report §3).
 - No other Dikarya protein ≥ 2,000 aa matched, among the 42,227 Agaricomycotina and Pezizomycotina proteins with a Pfam ricin hit that were searched (family report §3).
+
+### Search of the genome assemblies: are gellins missed by annotation? {#genome-search}
+
+**No missed gellin was found in Chytridiomycota or Blastocladiomycota.** 170 raw NCBI assemblies were searched with TBLASTN and, in six frames, with Gll profiles. The queries were the *Mucor*, *Phycomyces*, *Cladochytrium* and *Nowakowskiella* gellins, then further members in a second round. None of the 102 chytrid and blastoclad genomes without an annotated gellin has an array (≥ 3 Gll domains). The absence is supported in 77 and inconclusive in 25 (genome-search report).
+
+| Group | Searched | Gellin already annotated | Missed or partly annotated | Possible fragments | Absence supported | Inconclusive |
+|---|---|---|---|---|---|---|
+| Chytridiomycota | 90 | 3 | 0 | 0 | 69 | 18 |
+| Blastocladiomycota | 15 | 0 | 0 | 0 | 8 | 7 |
+| Mortierellomycotina (sample) | 18 | 13 | **4** | 1 | 0 | 0 |
+| Glomeromycota (sample) | 16 | 0 | 0 | 1 | 12 | 3 |
+| Zoopagomycota, broad sense (sample) | 31 | 0 | 0 | 0 | 22 | 9 |
+
+*Counts are genomes. "Absence supported" means no array was found and BUSCO complete + fragmented is ≥ 80 %. "Inconclusive" means no array was found but BUSCO is lower or missing. The samples are one genome per genus, plus every Mortierellomycotina genome with no annotated gellin. "Zoopagomycota, broad sense" is four BFD phyla: Zoopagomycota, Kickxellomycota, Entomophthoromycota and Basidiobolomycota.*
+
+- **Recovery of known genes.** All 5 known chytrid loci were found, also when queries from the same genome were excluded. After the loci were cut into contigs as short as those of the poor assemblies, TBLASTN found them in 500 of 500 trials. Reversed queries gave no hit at E ≤ 1e-3.
+- **Recovery of missed genes.** All 5 Mortierellomycotina genomes with no annotated gellin have gellin-like sequence: 4 have an array and *Podila clonocystis* has possible fragments.
+- **One was missed because its chromosome was removed.** *Entomortierella parvispora* `FC41EFBB` has a 10-domain array on chromosome 5 (3.05 Mb). BFD assembly cleaning had dropped that chromosome before annotation, with chromosomes 1, 7 and 10.
+- **Limit.** Sequence that is absent from an assembly cannot be found. A gellin too divergent for all queries and profiles would also be missed; *Linderina* `F43C8248_006593` was not recovered.
 
 ### The *Cladochytrium replicatum* protein in the chytrid report
 
@@ -208,6 +227,7 @@ Linked, not embedded:
 | tree9 (rebuild with the corrected d6; two alignments, A and B) | [`gll9A.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.treefile), [`gll9A.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9A.contree), [`gll9B.treefile`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.treefile), [`gll9B.contree`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/gll9B.contree) |
 | tree9 AU tests of chytrid placements | [`auB_placement_au.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tree9/auB_placement_au.tsv) |
 | Gll profile HMM (frozen copy used for the BFD-wide search) | [`all_ZZF/gll_bfd_wide/gll.hmm`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll.hmm); original [`bfd/gll.hmm`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/bfd/gll.hmm) |
+| Genome search: call for each of 170 genomes, and all loci | [`genome_calls.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tblastn_fn/genome_calls.tsv), [`loci.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tblastn_fn/loci.tsv) |
 | Gll hits over all of BFD | [`gll_proteins_annot.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_proteins_annot.tsv), [`gll_domains_all.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/gll_bfd_wide/gll_domains_all.tsv) |
 | The 87 selected proteins | [`alignment/selected.tsv`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/alignment/selected.tsv) |
 | 678-domain alignment (profile alignment; 149 match columns) | [`gll_domains_87.hmmalign.sto`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.hmmalign.sto), [`gll_domains_87.match.afa`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/domain_alignment/gll_domains_87.match.afa); folder [`domain_alignment/`](https://github.com/1KFG/delta-gain-fungi/tree/main/analysis/gellin_structure/all_ZZF/domain_alignment) |
@@ -221,7 +241,7 @@ Linked, not embedded:
 ## Negative results
 
 1. **Pfam ricin-B does not mark the family.** 41% of the 724 gellin-like proteins have no Pfam ricin-B hit, and 4 of the 5 chytrid proteins have none (family report §2, §4).
-2. **No homologue in the *C. tenue* proteome.** 0 hits for three queries (family report §3).
+2. **No homologue in the *C. tenue* proteome.** 0 hits for three queries (family report §3). The genome search also gave no hit; it is inconclusive because BUSCO complete + fragmented is 69.9 % (genome-search report).
 3. **No new gellin-like array in the divergent scan,** and the scan missed the one known profile-negative protein (family report §5).
 4. **No HAD-like hit in 41 of 87 proteins,** including all 20 Mortierellomycotina proteins. This is a result on models, not proof of absence (domain report §10).
 5. **The HAD profile search misses about half of the structure calls:** 26 of 87 against 46 of 87 (domain report §7, §10).
@@ -231,9 +251,11 @@ Linked, not embedded:
 9. **Position assignment (G1–G10) fails beyond Mucorales** (chytrid report §Position assignment).
 10. **The aligners do not differ in a way that matters here.** Agreement with the profile is 0.883–0.898 for the top three (domain report §5).
 11. **The BFD gene model of `F3B19FD7_013580` has one error** (the 330-bp intron) (chytrid report §Gene model).
+12. **No missed gellin in 102 chytrid and blastoclad genomes.** 77 absences are supported and 25 are inconclusive (genome-search report).
 
 ## Numbers that differ between reports
 
+- **Mortierellomycotina genomes with a gellin: 95 of 100, or all 100.** 95 counts annotated proteins with ≥ 3 Gll domains. The genome search found gellin-like sequence in the other 5 (4 arrays, 1 set of possible fragments).
 - **Chytrid genomes with a gellin-like protein: 3 of 83.** The chytrid report said 1 of 83 (criteria: length ≥ 3,000 aa and ≥ 4 Gll hits). It now cites the family report: 5 proteins in 3 genomes (≥ 3 Gll hits, no length rule). The family report is the later and wider search.
 - **Gll domains in `F3B19FD7_013580`: 7 plus dX, or 5.** The chytrid report counts 6 hits at E ≤ 4.3e-5, plus d6 at E = 0.029, plus dX from a gap scan. The family and domain reports count 5 hits at i-E ≤ 1e-3. The two searches used different database sizes for the E-value (9.5 M proteins and 253,877,499), so the same domain has a different E-value in each.
 - **HAD-like: 46 of 87, 26 of 87 and 6 of 87.** These are three methods on the same proteins: structure, profile search of the last 800 aa, and profile search of the full length. The domain report §7 once said the structure call was made for 2 proteins only. That sentence is corrected (2026-12-20); §10 covers all 87.
@@ -246,7 +268,7 @@ Linked, not embedded:
 
 ## What would change these conclusions
 
-- **A `tblastn` of `F3B19FD7_013580` against the *C. tenue* genome** (`GCA_026954515.1`). A hit would mean annotation missed the gene.
+- **A search of the raw reads, or a better assembly, for the 25 inconclusive genomes,** first *C. tenue* (`GCA_026954515.1`). A hit would mean the assembly lost the gene.
 - **A rebuilt Gll profile** from Mucoromycotina, Mortierellomycotina and chytrid domains, with a non-gellin ricin-B negative set. It would settle the single-domain hits and the weak chytrid domains.
 - **Gene-model checks of the 41 proteins with no HAD-like hit,** and folding of their whole C-terminal region. Truncated models would lower the count of true absences.
 - **A rooted domain tree with more taxa and a second outgroup,** with UFBoot ≥ 95 for the chytrid domains. Present supports are 28–54 (401-domain tree) and 44–72 for 17 of 24 domains (678-domain tree).
@@ -263,13 +285,13 @@ Linked, not embedded:
 - No rebuild of the 678-domain tree with the corrected `F3B19FD7_013580` protein.
 - No AU placement test on the FoldMason tree, and no test of whether the chytrid–chytrid pairing in it comes from the structure models.
 - No test of horizontal transfer, contamination or rate differences for the chytrid proteins or the *Penicillium* proteins.
-- No search of the *C. tenue* genome sequence.
+- No search of sequencing reads, and no new gene models for the loci found in the genome search.
 - No scan of Dikarya, Microsporidia or proteins < 2,000 aa for divergent gellins.
 - No Glomeromycotina protein among the 87.
 - No scoring of the Gll-6 hydrophobic motif from the paper.
 - No membrane-binding or HAD activity test.
 - No version 2 of the Gll profile and no negative set for it.
-- No written description, in the four reports, of Figures 6–8 or of the tree9 methods.
+- No written description, in the working reports, of Figures 6–8 or of the tree9 methods.
 
 ## Reports behind this page
 
@@ -278,4 +300,5 @@ Linked, not embedded:
 | [`REPORT.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/REPORT.md) ("chytrid report") | Does the *C. replicatum* protein `F3B19FD7_013580` share the architecture, domain structure and a supported gene model with the *Mucor lusitanicus* gellin? |
 | [`all_ZZF/REPORT_gellin_family_distribution.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/REPORT_gellin_family_distribution.md) ("family report") | Which BFD genomes have gellin-like proteins, is Pfam ricin-B a marker, and are there divergent members elsewhere? |
 | [`all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/all_ZZF/REPORT_gellin_gll_domains_alignment_tree_motif_had.md) ("domain report") | How do the 678 Gll domains of 87 proteins align and group, is the F-F motif conserved, and which proteins have the HAD-like domain? |
+| [`tblastn_fn/REPORT_tblastn_false_negatives.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/tblastn_fn/REPORT_tblastn_false_negatives.md) ("genome-search report") | Are gellins missing from chytrid and blastoclad genomes, or only from their gene models? |
 | [`GLL_HMM.md`](https://github.com/1KFG/delta-gain-fungi/blob/main/analysis/gellin_structure/GLL_HMM.md) | What is the Gll profile, what does it detect, and where does it stop being reliable? |
