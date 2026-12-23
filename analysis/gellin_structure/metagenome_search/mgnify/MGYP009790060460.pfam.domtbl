@@ -1,0 +1,14 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+Ricin_B_lectin       PF00652.29   126 MGYP009790060460     -           6144   6.7e-44  149.8  18.2   1   1   4.7e-11   7.1e-07   30.2   0.2     4   126   369   495   366   495 0.86 Ricin-type beta-trefoil lectin domain
+#
+# Program:         hmmscan
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SCAN
+# Query file:      /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.faa
+# Target file:     /srv/projects/db/pfam/current/Pfam-A.hmm
+# Option settings: hmmscan -o /dev/null --domtblout /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.pfam.domtbl --cut_ga --cpu 2 /srv/projects/db/pfam/current/Pfam-A.hmm /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.faa 
+# Current dir:     /scratch/jstajich/33303472/mg
+# Date:            Tue Dec 22 15:12:48 2026
+# [ok]

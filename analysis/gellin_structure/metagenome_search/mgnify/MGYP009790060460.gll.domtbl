@@ -1,0 +1,23 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   1  10   1.6e-44   1.6e-44  137.6   1.0     2   146     4   149     3   152 0.96 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   2  10   2.4e-33   2.4e-33  101.3   0.1     2   148   197   350   196   351 0.90 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   3  10   1.1e-48   1.1e-48  151.1   1.3     1   148   362   506   362   507 0.97 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   4  10   3.2e-28   3.2e-28   84.7   0.4     2   145   526   668   525   672 0.89 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   5  10   1.7e-19   1.7e-19   56.4   0.5     2   110   705   815   704   840 0.77 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   6  10     5e-42     5e-42  129.5   0.0     1   146   888  1034   888  1037 0.95 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   7  10   5.8e-30   5.8e-30   90.3   0.0     2   147  1088  1258  1087  1260 0.82 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   8  10     8e-31     8e-31   93.1   0.0     4   147  1422  1577  1418  1579 0.86 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5   9  10   8.5e-15   8.5e-15   41.1   2.8     4   147  1631  1765  1626  1767 0.83 MGnify30-C2 phmmer hit (study ERP152745), full length
+MGYP009790060460     -           6144 Gll                  -            149  1.9e-299  964.9  75.5  10  10   3.1e-40   3.1e-40  123.7   2.1     5   148  1814  1961  1809  1962 0.90 MGnify30-C2 phmmer hit (study ERP152745), full length
+#
+# Program:         hmmsearch
+# Version:         3.3.2 (Nov 2020)
+# Pipeline mode:   SEARCH
+# Query file:      /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_gellin_tblastn/analysis/gellin_structure/bfd/gll.hmm
+# Target file:     /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.faa
+# Option settings: hmmsearch -o /dev/null --domtblout /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.gll.domtbl -E 1e-5 --domE 1e-5 /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi_wt_gellin_tblastn/analysis/gellin_structure/bfd/gll.hmm /bigdata/stajichlab/shared/projects/BFD/DeltaGain_Fungi/analysis/gellin_structure/mgnify_phmmer/MGYP009790060460.faa 
+# Current dir:     /scratch/jstajich/33303472/mg
+# Date:            Tue Dec 22 15:12:49 2026
+# [ok]
